@@ -1,0 +1,79 @@
+{
+  "slug": "injection-molding-cycle",
+  "title": "The injection molding cycle in 4 steps",
+  "summary": "Clamp, inject, cool, eject: cooling is usually the longest part of the cycle.",
+  "description": "An injection moulding cycle has four steps: the mold clamps shut, molten resin is injected, the part cools, and the mold opens to eject it. Cooling is usually the longest step, so resin choice and wall thickness drive cycle time.",
+  "tags": [
+    "injection molding",
+    "cycle time",
+    "plastic manufacturing",
+    "plastic resin"
+  ],
+  "sources": [
+    "General description of the injection moulding process"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "One plastic cap, made in seconds. Here is the cycle.",
+      "show": "One plastic cap, made in seconds. Here is the cycle.",
+      "scene": {
+        "type": "hook",
+        "left": "CLAMP",
+        "right": "EJECT",
+        "sub": "The moulding cycle"
+      }
+    },
+    {
+      "id": "clamp",
+      "say": "First, the mold clamps shut under tonnes of force. Then molten resin is injected into the cavity.",
+      "show": "First, the mold clamps shut under tonnes of force. Then molten resin is injected into the cavity.",
+      "scene": {
+        "type": "chips",
+        "kicker": "Steps 1 and 2",
+        "headline": "Clamp + inject",
+        "chips": [
+          "Clamp",
+          "Inject"
+        ]
+      }
+    },
+    {
+      "id": "cool",
+      "say": "Next, the part cools until it is solid. This is usually the longest step of the whole cycle.",
+      "show": "Next, the part cools until it is solid. This is usually the longest step of the whole cycle.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Step 3",
+        "headline": "Cooling takes longest",
+        "value": "COOL",
+        "note": "thick walls cool slower"
+      }
+    },
+    {
+      "id": "eject",
+      "say": "Finally, the mold opens and pins push the part out. Then it all starts again.",
+      "show": "Finally, the mold opens and pins push the part out. Then it all starts again.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "Step 4",
+        "headline": "Eject + repeat",
+        "chips": [
+          "Open",
+          "Eject",
+          "Repeat"
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "say": "Faster cycles start with the right resin. Talk to CanPolymer.",
+      "show": "Faster cycles start with the right resin. Talk to CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "Clamp, inject, cool, eject."
+      }
+    }
+  ]
+}

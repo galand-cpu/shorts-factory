@@ -1,0 +1,14 @@
+# secrets are written from GitHub Secrets at run time - never committed
+config/secrets/
+.env
+*.pem
+token*.json
+# keep only small status files from each video; media lives in short-lived artifacts
+output/*/*
+!output/*/job.json
+!output/*/script.json
+output/_new_media.txt
+__pycache__/
+*.pyc
+node_modules/
+.hyperframes/

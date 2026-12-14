@@ -1,0 +1,25 @@
+{
+  "slug": "pp-homopolymer-vs-copolymer",
+  "title": "PP homopolymer vs copolymer: which one do you need?",
+  "summary": "Homopolymer PP is stiffer and handles heat; copolymers add impact strength or clarity.",
+  "description": "Polypropylene comes as homopolymer, random copolymer and impact copolymer. Homopolymer is stiffest; random copolymer is clearer and more flexible; impact copolymer adds a rubber phase for toughness in the cold. Check the data sheet for your grade.",
+  "tags": ["polypropylene", "PP homopolymer", "PP copolymer", "impact copolymer", "random copolymer", "plastic resin"],
+  "sources": ["General grade descriptions for PP homopolymer, random copolymer and impact copolymer (supplier data sheets vary)"],
+  "lines": [
+    {"id": "hook", "say": "Homopolymer or copolymer? Picking the wrong P P grade can crack your part.",
+     "show": "Homopolymer or copolymer? Picking the wrong PP grade can crack your part.",
+     "scene": {"type": "hook", "left": "HOMO", "right": "COPO", "sub": "Two kinds of polypropylene"}},
+    {"id": "homo", "say": "Homopolymer is pure propylene. It is the stiffest and handles heat best, but it can turn brittle in the cold.",
+     "show": "Homopolymer is pure propylene. It is the stiffest and handles heat best, but it can turn brittle in the cold.",
+     "scene": {"type": "chips", "kicker": "Homopolymer", "headline": "Stiff + heat-resistant", "chips": ["Packaging", "Fibres", "Living hinges"]}},
+    {"id": "random", "say": "Random copolymer adds a little ethylene. It is clearer and more flexible, good for clear containers.",
+     "show": "Random copolymer adds a little ethylene. It is clearer and more flexible, good for clear containers.",
+     "scene": {"type": "chips", "side": "right", "kicker": "Random copolymer", "headline": "Clear + flexible", "chips": ["Clear containers", "Housewares"]}},
+    {"id": "impact", "say": "Impact copolymer adds a rubbery phase, so it stays tough in the cold. Think buckets, crates, and car parts.",
+     "show": "Impact copolymer adds a rubbery phase, so it stays tough in the cold. Think buckets, crates, and car parts.",
+     "scene": {"type": "chips", "side": "right", "kicker": "Impact copolymer", "headline": "Tough in the cold", "chips": ["Buckets", "Crates", "Car parts"]}},
+    {"id": "end", "say": "Not sure which grade fits your part? Talk to CanPolymer.",
+     "show": "Not sure which grade fits your part? Talk to CanPolymer.",
+     "scene": {"type": "end", "line": "Pick the grade for the job."}}
+  ]
+}

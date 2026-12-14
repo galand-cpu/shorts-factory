@@ -1,0 +1,29 @@
+{
+  "slug": "what-is-mfi",
+  "title": "What is MFI? Melt flow index in 45 seconds",
+  "summary": "MFI measures how easily molten resin flows; it guides the choice between injection, extrusion and film grades.",
+  "description": "Melt flow index (MFI, or melt flow rate) is the grams of molten resin that flow through a standard die in 10 minutes. Standard test conditions: 230 °C / 2.16 kg for PP and 190 °C / 2.16 kg for PE (ISO 1133 / ASTM D1238).",
+  "tags": ["MFI", "melt flow index", "melt flow rate", "polypropylene", "polyethylene", "plastic resin"],
+  "sources": ["ISO 1133 / ASTM D1238 melt flow rate test methods", "Typical grade ranges vary by supplier data sheet"],
+  "lines": [
+    {"id": "hook", "say": "Every resin data sheet lists M F I. Here is what that number tells you.",
+     "show": "Every resin data sheet lists MFI. Here is what that number tells you.",
+     "scene": {"type": "stat", "kicker": "Resin data sheets", "headline": "What is MFI?", "value": "MFI", "note": "melt flow index"}},
+    {"id": "test", "say": "Melt flow index is the grams of molten resin that flow through a standard die in ten minutes, under a set temperature and weight.",
+     "show": "Melt flow index is the grams of molten resin that flow through a standard die in 10 minutes, under a set temperature and weight.",
+     "scene": {"type": "stat", "kicker": "The test", "headline": "Grams per 10 minutes", "value": "g/10 min", "note": "ISO 1133 · ASTM D1238"}},
+    {"id": "conditions", "say": "Polypropylene is tested at two hundred and thirty degrees Celsius. Polyethylene at one hundred and ninety. Both with a two point one six kilogram weight.",
+     "show": "Polypropylene is tested at 230 °C. Polyethylene at 190 °C. Both with a 2.16 kg weight.",
+     "scene": {"type": "compare", "title": "Test conditions", "unit": "with a 2.16 kg weight",
+               "left": {"label": "PP", "value": "230 °C"}, "right": {"label": "PE", "value": "190 °C"}}},
+    {"id": "high", "say": "A high M F I flows easily, which suits injection moulding and thin walled parts.",
+     "show": "A high MFI flows easily, which suits injection moulding and thin-walled parts.",
+     "scene": {"type": "chips", "kicker": "High MFI", "headline": "Flows easily", "chips": ["Injection moulding", "Thin walls", "Fast cycles"]}},
+    {"id": "low", "say": "A low M F I is thicker and stronger in the melt, which suits extrusion, pipe, and blown film.",
+     "show": "A low MFI is thicker and stronger in the melt, which suits extrusion, pipe, and blown film.",
+     "scene": {"type": "chips", "side": "right", "kicker": "Low MFI", "headline": "Holds its shape", "chips": ["Extrusion", "Pipe", "Blown film"]}},
+    {"id": "end", "say": "Match the M F I to your process. Talk to CanPolymer.",
+     "show": "Match the MFI to your process. Talk to CanPolymer.",
+     "scene": {"type": "end", "line": "Match the MFI to your process."}}
+  ]
+}

@@ -1,0 +1,5 @@
+{"pellet_pour":   {"file": "pellet_pour.mp4",   "dur": 3.2, "media_start": 0.3},
+ "mold_clamp":    {"file": "mold_clamp.mp4",    "dur": 5.0, "media_start": 1.0, "hit": 1.47},
+ "polymer_chain": {"file": "polymer_chain.mp4", "dur": 3.2, "media_start": 0.0},
+ "extruder":      {"file": "extruder.mp4",      "dur": 3.2, "media_start": 0.0},
+ "pellets_macro": {"file": "pellets_macro.mp4", "dur": 3.2, "media_start": 0.0}}

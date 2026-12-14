@@ -1,0 +1,30 @@
+{
+  "slug": "hdpe-vs-ldpe",
+  "title": "HDPE vs LDPE: same polymer, different job",
+  "summary": "Both are polyethylene. Branching changes density, stiffness, melting point and use.",
+  "description": "HDPE and LDPE are both polyethylene, but chain branching changes everything: density, stiffness, melting point and where each one is used. Typical published ranges; check the data sheet for your grade.",
+  "tags": ["HDPE", "LDPE", "polyethylene", "plastic resin", "polymer", "CanPolymer"],
+  "sources": ["Typical published property ranges for HDPE and LDPE (supplier data sheets vary by grade)"],
+  "lines": [
+    {"id": "hook", "say": "H D P E or L D P E? Both are polyethylene, but they do very different jobs.",
+     "show": "HDPE or LDPE? Both are polyethylene, but they do very different jobs.",
+     "scene": {"type": "hook", "left": "HDPE", "right": "LDPE", "sub": "Same polymer. Different job."}},
+    {"id": "density", "say": "The difference is branching. H D P E chains pack tightly, at zero point nine four to zero point nine seven. Branched L D P E is lighter, at zero point nine one to zero point nine three.",
+     "show": "The difference is branching. HDPE chains pack tightly: 0.94 to 0.97. Branched LDPE is lighter: 0.91 to 0.93.",
+     "scene": {"type": "compare", "title": "Density", "unit": "g/cm³",
+               "left": {"label": "HDPE", "value": "0.94–0.97"}, "right": {"label": "LDPE", "value": "0.91–0.93"},
+               "note": "Straight chains pack tighter"}},
+    {"id": "hdpe", "say": "Tight packing makes H D P E stiffer and stronger, with a melting point around one hundred and thirty degrees Celsius. Think bottles, crates, and pipe.",
+     "show": "Tight packing makes HDPE stiffer and stronger, melting around 130 °C. Think bottles, crates, and pipe.",
+     "scene": {"type": "chips", "kicker": "HDPE", "headline": "Stiff + strong", "chips": ["Bottles", "Crates", "Pipe"]}},
+    {"id": "ldpe", "say": "L D P E is softer and more flexible, melting closer to one hundred and ten degrees. Think film, bags, and squeeze bottles.",
+     "show": "LDPE is softer and more flexible, melting closer to 110 °C. Think film, bags, and squeeze bottles.",
+     "scene": {"type": "chips", "side": "right", "kicker": "LDPE", "headline": "Soft + flexible", "chips": ["Film", "Bags", "Squeeze bottles"]}},
+    {"id": "codes", "say": "On the recycling label, H D P E is number two and L D P E is number four.",
+     "show": "On the recycling label, HDPE is #2 and LDPE is #4.",
+     "scene": {"type": "codes", "title": "Recycling codes", "items": [{"num": 2, "label": "HDPE"}, {"num": 4, "label": "LDPE"}]}},
+    {"id": "end", "say": "The right resin starts with the job. Talk to CanPolymer.",
+     "show": "The right resin starts with the job. Talk to CanPolymer.",
+     "scene": {"type": "end", "line": "The right resin starts with the job."}}
+  ]
+}

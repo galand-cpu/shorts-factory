@@ -1,0 +1,81 @@
+{
+  "slug": "virgin-vs-recycled-resin",
+  "title": "Virgin vs recycled resin: what really changes?",
+  "summary": "Recycled (PCR) resin saves material but varies more in colour, melt flow and odour than virgin resin; blends balance both.",
+  "description": "Virgin resin is made fresh from monomer, so properties are tight and consistent. Post-consumer recycled (PCR) resin can vary in melt flow, colour and odour from lot to lot. Many moulders blend PCR with virgin resin to hit sustainability targets while keeping parts consistent.",
+  "tags": [
+    "recycled plastic",
+    "PCR resin",
+    "virgin resin",
+    "sustainability",
+    "plastic resin"
+  ],
+  "sources": [
+    "General industry descriptions of virgin and post-consumer recycled resins"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Same plastic, two very different pellets. Virgin or recycled?",
+      "show": "Same plastic, two very different pellets. Virgin or recycled?",
+      "scene": {
+        "type": "hook",
+        "left": "VIRGIN",
+        "right": "PCR",
+        "sub": "Two kinds of resin"
+      }
+    },
+    {
+      "id": "virgin",
+      "say": "Virgin resin is made fresh, so every batch has the same melt flow, colour, and strength.",
+      "show": "Virgin resin is made fresh, so every batch has the same melt flow, colour, and strength.",
+      "scene": {
+        "type": "chips",
+        "kicker": "Virgin resin",
+        "headline": "Consistent",
+        "chips": [
+          "Same melt flow",
+          "Clean colour",
+          "Tight specs"
+        ]
+      }
+    },
+    {
+      "id": "pcr",
+      "say": "Recycled resin, called P C R, comes from used products. It saves material, but colour, melt flow, and odour can change from lot to lot.",
+      "show": "Recycled resin, called PCR, comes from used products. It saves material, but colour, melt flow, and odour can change from lot to lot.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "PCR resin",
+        "headline": "Greener, more variable",
+        "chips": [
+          "Lower footprint",
+          "Colour shifts",
+          "Lot changes"
+        ]
+      }
+    },
+    {
+      "id": "blend",
+      "say": "That is why many moulders blend the two, for example thirty percent recycled with virgin.",
+      "show": "That is why many moulders blend the two, for example thirty percent recycled with virgin.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Common approach",
+        "headline": "Blend them",
+        "value": "30%",
+        "note": "recycled + virgin (example)"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need recycled content that still runs well? Talk to CanPolymer.",
+      "show": "Need recycled content that still runs well? Talk to CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "Greener resin that still runs."
+      }
+    }
+  ]
+}

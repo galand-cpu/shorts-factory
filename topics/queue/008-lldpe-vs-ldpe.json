@@ -1,0 +1,87 @@
+{
+  "slug": "lldpe-vs-ldpe",
+  "title": "LLDPE vs LDPE: which film resin do you need?",
+  "summary": "LLDPE gives tougher, more puncture-resistant film; LDPE runs easily and gives good clarity; many films blend both.",
+  "description": "LDPE has long branches that make it easy to process and give good clarity. LLDPE has short branches, giving tougher film with better puncture and tear resistance. Many film producers blend the two to balance toughness and processability.",
+  "tags": [
+    "LLDPE",
+    "LDPE",
+    "polyethylene film",
+    "blown film",
+    "plastic resin"
+  ],
+  "sources": [
+    "General grade descriptions for LDPE and LLDPE film resins"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Two kinds of polyethylene film. One tears, one does not.",
+      "show": "Two kinds of polyethylene film. One tears, one does not.",
+      "scene": {
+        "type": "hook",
+        "left": "LDPE",
+        "right": "LLDPE",
+        "sub": "Film resins"
+      }
+    },
+    {
+      "id": "ldpe",
+      "say": "L D P E has long branches. It runs easily on the line and gives clear, glossy film.",
+      "show": "LDPE has long branches. It runs easily on the line and gives clear, glossy film.",
+      "scene": {
+        "type": "chips",
+        "kicker": "LDPE",
+        "headline": "Easy + clear",
+        "chips": [
+          "Easy to run",
+          "Clarity",
+          "Shrink film"
+        ]
+      }
+    },
+    {
+      "id": "lldpe",
+      "say": "L L D P E has short branches. The film is tougher, with better puncture and tear resistance.",
+      "show": "L LDPE has short branches. The film is tougher, with better puncture and tear resistance.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "LLDPE",
+        "headline": "Tough film",
+        "chips": [
+          "Puncture",
+          "Tear",
+          "Stretch wrap"
+        ]
+      }
+    },
+    {
+      "id": "blend",
+      "say": "Many film makers blend the two, to get toughness and an easy-running line.",
+      "show": "Many film makers blend the two, to get toughness and an easy-running line.",
+      "scene": {
+        "type": "compare",
+        "title": "Pick by need",
+        "unit": "or blend both",
+        "left": {
+          "label": "LDPE",
+          "value": "Clarity"
+        },
+        "right": {
+          "label": "LLDPE",
+          "value": "Toughness"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Not sure which film grade fits? Ask CanPolymer.",
+      "show": "Not sure which film grade fits? Ask CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "The right film resin."
+      }
+    }
+  ]
+}

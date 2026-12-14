@@ -1,0 +1,87 @@
+{
+  "slug": "pellet-sizes-and-shapes",
+  "title": "Why resin pellets come in different shapes",
+  "summary": "Pellet size and shape affect how resin feeds, conveys and melts; consistent pellets mean steadier processing.",
+  "description": "Resin pellets are cut as cylinders, lenses or spheres, typically a few millimetres across. Consistent size and shape help them convey, feed into the screw and melt evenly. Fines and dust from conveying can cause feeding problems and specks.",
+  "tags": [
+    "resin pellets",
+    "plastic pellets",
+    "material handling",
+    "extrusion",
+    "plastic resin"
+  ],
+  "sources": [
+    "General descriptions of pelletizing and resin handling"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Zoom in on plastic resin. Not every pellet looks the same.",
+      "show": "Zoom in on plastic resin. Not every pellet looks the same.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Resin pellets",
+        "headline": "Size matters",
+        "value": "3-5 mm",
+        "note": "a typical pellet size"
+      }
+    },
+    {
+      "id": "shapes",
+      "say": "Pellets are cut as little cylinders, lenses, or spheres, depending on how they were made.",
+      "show": "Pellets are cut as little cylinders, lenses, or spheres, depending on how they were made.",
+      "scene": {
+        "type": "chips",
+        "kicker": "Shapes",
+        "headline": "Cut three ways",
+        "chips": [
+          "Cylinders",
+          "Lenses",
+          "Spheres"
+        ]
+      }
+    },
+    {
+      "id": "why",
+      "say": "Even pellets flow through the conveyor and into the screw at a steady rate, so they melt evenly.",
+      "show": "Even pellets flow through the conveyor and into the screw at a steady rate, so they melt evenly.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "Why it matters",
+        "headline": "Steady feeding",
+        "chips": [
+          "Even flow",
+          "Even melt"
+        ]
+      }
+    },
+    {
+      "id": "fines",
+      "say": "Dust and fines from rough conveying can cause feeding problems and specks in your parts.",
+      "show": "Dust and fines from rough conveying can cause feeding problems and specks in your parts.",
+      "scene": {
+        "type": "compare",
+        "title": "Clean vs dusty",
+        "unit": "handle resin gently",
+        "left": {
+          "label": "Clean",
+          "value": "Steady"
+        },
+        "right": {
+          "label": "Fines",
+          "value": "Specks"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Clean, consistent pellets, delivered by CanPolymer.",
+      "show": "Clean, consistent pellets, delivered by CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "Consistent pellets, steady runs."
+      }
+    }
+  ]
+}
