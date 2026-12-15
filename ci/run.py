@@ -54,7 +54,6 @@ from fastapi.testclient import TestClient  # noqa: E402
 from worker import app as A, notify, pipeline, youtube  # noqa: E402
 
 C = TestClient(A.app, headers={"X-CPF-Token": os.environ["WORKER_TOKEN"]})
-CPF_SLOTS = ["09:00", "12:00", "17:00"]   # Toronto time, when buyers are at work
 NEW_MEDIA = ROOT / "output" / "_new_media.txt"   # job ids whose social.mp4 this run uploads as an artifact
 
 
@@ -125,6 +124,75 @@ def keep_media(job_id: str) -> None:
         f.write(job_id + "\n")
 
 
+# ------------------------------------------------------------------ posting times that learn
+# YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
+# every video's views 3 days after it went public are recorded with its posting hour; once a week the
+# two hours with the best median views are kept and the third slot tries an hour with the least data.
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"]}
+CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
+              "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"]}
+SLOTS_FILE = ROOT / "output" / "_slots.json"
+
+
+def record_views() -> None:
+    """Store views_72h on each public video that is 3+ days old (public statistics, read with the NTM login)."""
+    from datetime import datetime, timedelta, timezone
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=72)
+    todo = {}
+    for p in (ROOT / "output").glob("*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        if not j.get("youtube_id") or not j.get("publish_at") or "views_72h" in j or j.get("cancelled"):
+            continue
+        when = datetime.fromisoformat(str(j["publish_at"]).replace("Z", "+00:00"))
+        if when <= cutoff:
+            todo[j["youtube_id"]] = (j, when)
+    if not todo:
+        return
+    from googleapiclient.discovery import build
+    yt = build("youtube", "v3", credentials=youtube._creds("ntm"), cache_discovery=False)
+    ids = list(todo)
+    for i in range(0, len(ids), 50):
+        for it in yt.videos().list(part="statistics", id=",".join(ids[i:i + 50])).execute().get("items", []):
+            j, when = todo[it["id"]]
+            j["views_72h"] = int(it.get("statistics", {}).get("viewCount", 0))
+            j["slot"] = when.astimezone().strftime("%H:00")
+            pipeline.save_job(j)
+    log(f"views recorded for {len(ids)} video(s)")
+
+
+def slots_for(brand: str) -> list[str]:
+    from datetime import datetime
+    from statistics import median
+    data = json.loads(SLOTS_FILE.read_text(encoding="utf-8")) if SLOTS_FILE.exists() else {}
+    cur = data.get(brand) or {}
+    if cur.get("week") == datetime.now().strftime("%G-W%V"):
+        return cur["slots"]
+    try:
+        record_views()
+    except Exception as e:  # noqa: BLE001 - tuning must never stop production
+        log("view check failed:", type(e).__name__, str(e)[:150])
+    by = {}
+    for p in (ROOT / "output").glob("*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        if j.get("brand") == brand and "views_72h" in j and j.get("slot"):
+            by.setdefault(j["slot"], []).append(j["views_72h"])
+    proven = sorted((h for h, v in by.items() if len(v) >= 2), key=lambda h: -median(by[h]))[:2]
+    keep = proven + [h for h in DEFAULT_SLOTS[brand] if h not in proven][: 2 - len(proven)]
+    fresh = [h for h in CANDIDATES[brand] if h not in keep]
+    fresh.sort(key=lambda h: (len(by.get(h, [])), CANDIDATES[brand].index(h)))
+    new = sorted(keep + fresh[:1]) if by else DEFAULT_SLOTS[brand]
+    old = cur.get("slots") or DEFAULT_SLOTS[brand]
+    data[brand] = {"week": datetime.now().strftime("%G-W%V"), "slots": new,
+                   "median_views": {h: median(v) for h, v in sorted(by.items())}, "samples": {h: len(v) for h, v in by.items()}}
+    SLOTS_FILE.write_text(json.dumps(data, indent=2), encoding="utf-8")
+    if new != old:
+        name = {"ntm": "Notice the Mind", "cpf": "CanPolymer"}[brand]
+        ping(f"{name}: new posting times", f"From now on: {', '.join(new)} (Toronto). Best so far: {', '.join(proven) or 'not enough data yet'}; "
+             f"{fresh[0] if fresh else ''} is being tested.", tags="clock3")
+    log(f"{brand} slots this week: {new}")
+    return new
+
+
 # ------------------------------------------------------------------ Notice the Mind (was NTM 03)
 def produce_ntm() -> None:
     st = api("GET", "/auto/today", params={"brand": "ntm", "max": 3})
@@ -156,7 +224,7 @@ def produce_ntm() -> None:
         ping("Notice the Mind video failed", f"{job['job_id']} failed at '{job.get('step')}': {str(job.get('error'))[:300]}")
         raise RuntimeError(f"NTM job failed at {job.get('step')}")
     res = api("POST", f"/auto/{job['job_id']}/schedule",
-              json={"slots": ["08:00", "13:00", "19:00"], "min_hours": 5})
+              json={"slots": slots_for("ntm"), "min_hours": 5})
     keep_media(job["job_id"])
     gateway("ntm-status", {"ideaId": res.get("ideaId") or r["ideaId"], "status": "scheduled"})
     log(f"NTM: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
@@ -164,7 +232,9 @@ def produce_ntm() -> None:
 
 # ------------------------------------------------------------------ CanPolymer (was CPF 01 + CPF 02)
 def produce_cpf(upload: bool = True) -> None:
-    st = api("GET", "/auto/today", params={"brand": "cpf", "max": 3})
+    from datetime import date
+    per_day = 1 if date.today().weekday() >= 5 else 3   # buyers are off on weekends: 1 video Sat/Sun
+    st = api("GET", "/auto/today", params={"brand": "cpf", "max": per_day})
     if st["done"] and upload:
         log(f"CPF: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
         return
@@ -191,7 +261,7 @@ def produce_cpf(upload: bool = True) -> None:
     if not upload:
         return
     # automatic like Notice the Mind: scheduled in the next free business-hours slot, Cancel on the phone
-    res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": CPF_SLOTS, "min_hours": 5})
+    res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": slots_for("cpf"), "min_hours": 5})
     keep_media(job["job_id"])
     log(f"CPF: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
 
