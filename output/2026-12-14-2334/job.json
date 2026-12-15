@@ -7,7 +7,7 @@
   "approve_code": "B1AFAB",
   "created": "2026-12-14T23:34:41",
   "given_script": false,
-  "updated": "2026-12-15T09:40:56",
+  "updated": "2026-12-15T09:44:06",
   "title": "Do you need to dry plastic pellets? PET yes, PP no",
   "summary": "Hygroscopic resins like PET and nylon must be dried before moulding; PP and PE usually only need surface moisture removed.",
   "sources": [
@@ -22,10 +22,14 @@
   "privacy": "private",
   "publish_at": "2026-12-15T14:00:00Z",
   "ig_due": "2026-12-15T14:42:30.875980+00:00",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-15T14:42:30.875980+00:00",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "49464048887"
+  "media_run": "49464048887",
+  "ig_media_id": "17919176271572339",
+  "ig_url": "https://www.instagram.com/reel/Dg-RQTMSXe7/",
+  "fb_video_id": "1671575994665881",
+  "fb_url": "https://www.facebook.com/reel/1671575994665881"
 }
