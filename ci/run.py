@@ -238,6 +238,12 @@ def produce_cpf(upload: bool = True) -> None:
     if st["done"] and upload:
         log(f"CPF: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
         return
+    if upload:
+        try:   # don't spend a script on a video that can't be uploaded
+            youtube.check_channel("cpf")
+        except Exception as e:  # noqa: BLE001
+            log("CPF: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
+            return
     q = api("GET", "/queue/cpf")
     if q["need"] and upload:
         try:
