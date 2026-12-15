@@ -1,0 +1,118 @@
+name: factory
+
+on:
+  schedule:
+    - cron: "23 5-23/2 * * *"   # produce: every 2 h, 00:23-18:23 Toronto (UTC-5) - 3 videos a day per brand
+    - cron: "*/10 * * * *"       # poll: phone taps + due Instagram/Facebook posts
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "produce, poll, or test (renders one CanPolymer script, no uploads, nothing saved)"
+        type: choice
+        options: [produce, poll, test]
+        default: produce
+      only_brand:
+        description: "produce only this brand (blank = both)"
+        type: choice
+        options: ["", ntm, cpf]
+        default: ""
+
+permissions:
+  contents: write   # commit the small status files back
+  actions: read     # download earlier runs' video artifacts
+
+env:
+  TZ: America/Toronto
+  TASK: ${{ inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce') }}
+  ONLY_BRAND: ${{ inputs.only_brand }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    concurrency:
+      group: factory-${{ inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce') }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: worker/requirements.txt
+
+      - run: pip install -q -r worker/requirements.txt
+
+      - name: Node, FFmpeg and model cache (renders only)
+        if: env.TASK != 'poll'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - if: env.TASK != 'poll'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache
+          key: render-cache-hf0.9.23-v1
+
+      - if: env.TASK != 'poll'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npx --yes hyperframes@0.9.23 --version
+
+      - name: Secrets to files (masked; never committed)
+        env:
+          WORKER_ENV: ${{ secrets.WORKER_ENV }}
+          YT_CLIENT: ${{ secrets.YT_CLIENT }}
+          YT_TOKEN_CPF: ${{ secrets.YT_TOKEN_CPF }}
+          YT_TOKEN_NTM: ${{ secrets.YT_TOKEN_NTM }}
+        run: |
+          mkdir -p config/secrets
+          printf '%s\n' "$WORKER_ENV" > config/secrets/worker.env
+          printf '%s' "$YT_CLIENT" > config/secrets/youtube-client.json
+          printf '%s' "$YT_TOKEN_CPF" > config/secrets/youtube-token.json
+          printf '%s' "$YT_TOKEN_NTM" > config/secrets/youtube-token-ntm.json
+
+      - name: Run ${{ env.TASK }}
+        env:
+          GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
+          GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m ci.run "$TASK"
+
+      - name: Keep video files 7 days (for Instagram/Facebook posts later)
+        if: always() && env.TASK == 'produce'
+        uses: actions/upload-artifact@v7
+        with:
+          name: media-${{ github.run_id }}
+          path: output/*/social.mp4
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: ignore
+
+      - name: Preview (test runs)
+        if: always() && env.TASK == 'test'
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-${{ github.run_id }}
+          path: output/*/preview.mp4
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Save status
+        if: always() && env.TASK != 'test'
+        run: |
+          rm -rf config/secrets
+          git config user.name "factory-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A output topics
+          git diff --cached --quiet && exit 0
+          git commit -q -m "status: $TASK run ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase -X theirs && git push -q && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
