@@ -1,0 +1,107 @@
+{
+  "ideaId": "idea-2026-12-13-52207",
+  "title": "Stop Over-Explaining: The Psychology of Social Power",
+  "script": {
+    "slug": "stop-over-explaining-the-psychology-of-social-powe",
+    "title": "Stop Over-Explaining: The Psychology of Social Power",
+    "description": "Learn why the urge to over-explain actually lowers your social status. Discover how to use silence to maintain control and inner peace.",
+    "tags": [
+      "psychology",
+      "social status",
+      "fawn response",
+      "communication",
+      "social power",
+      "mental strength",
+      "self protection"
+    ],
+    "summary": "Why your brain urges you to over-explain when challenged and how to stop",
+    "sources": [
+      "Rests on the concept of the 'fawn' response popularized in stress and trauma literature (Pete Walker), describing appeasement as a survival mechanism alongside fight, flight, and freeze. The status dynamic relies on conversation analysis and social psychology research regarding linguistic over-justification, speech rate, and conversational pause endurance, where high-status individuals typically use fewer justifications and are more comfortable holding silence. Simplified for a general audience to address everyday social defensiveness rather than clinical complex trauma."
+    ],
+    "lines": [
+      {
+        "id": "l1",
+        "say": "When someone puts you on the spot, your brain makes a critical status mistake. Under sudden social pressure, your nervous system triggers an automatic appeasement reflex called the fawn response.",
+        "show": "When someone puts you on the spot, your brain makes a critical status mistake. Under sudden social pressure, your nervous system triggers an automatic appeasement reflex called the fawn response.",
+        "scene": {
+          "type": "big",
+          "kicker": "Social Pressure",
+          "headline": "The *status* mistake",
+          "sub": "The fawn response"
+        }
+      },
+      {
+        "id": "l2",
+        "say": "It floods you with urgency, convincing you that talking more will prove your innocence or competence. In group dynamics, rapid verbal padding actually registers as a submissive plea for approval.",
+        "show": "It floods you with urgency, convincing you that talking more will prove your innocence or competence. In group dynamics, rapid verbal padding actually registers as a submissive plea for approval.",
+        "scene": {
+          "type": "chips",
+          "kicker": "",
+          "headline": "The urge to talk",
+          "chips": [
+            "Urgency",
+            "Proving competence",
+            "Seeking approval"
+          ],
+          "side": "right"
+        }
+      },
+      {
+        "id": "l3",
+        "say": "The higher-status move is surprisingly counterintuitive: state your position in exactly one clear sentence, and deliberately stop talking.",
+        "show": "The higher-status move is surprisingly counterintuitive: state your position in exactly one clear sentence, and deliberately stop talking.",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "The *power* move",
+          "sub": ""
+        }
+      },
+      {
+        "id": "l4",
+        "say": "Resisting the urge to fill the ensuing silence communicates unshakeable internal security.",
+        "show": "Resisting the urge to fill the ensuing silence communicates unshakeable internal security.",
+        "scene": {
+          "type": "compare",
+          "title": "Silence communicates",
+          "left": {
+            "label": "Filling gaps",
+            "value": "Submissive"
+          },
+          "right": {
+            "label": "Holding silence",
+            "value": "Secure"
+          },
+          "note": ""
+        }
+      },
+      {
+        "id": "l5",
+        "say": "That quiet space forces the other person to reflect on their own behavior rather than dissect your defense. Mastering this calm restraint protects your inner peace, especially when someone puts you on the spot.",
+        "show": "That quiet space forces the other person to reflect on their own behavior rather than dissect your defense. Mastering this calm restraint protects your inner peace, especially when someone puts you on the spot.",
+        "scene": {
+          "type": "big",
+          "kicker": "Mastery",
+          "headline": "Protect your *peace*",
+          "sub": "Master calm restraint"
+        }
+      },
+      {
+        "id": "end",
+        "say": "Follow Notice the Mind, so you see it first.",
+        "show": "Follow Notice the Mind, so you see it first.",
+        "scene": {
+          "type": "end",
+          "line": "Master the silence."
+        }
+      }
+    ]
+  },
+  "topic": "Why your brain urges you to over-explain when challenged and how to stop",
+  "originality": "ok (max word overlap 14%)",
+  "fact_notes": "Rests on the concept of the 'fawn' response popularized in stress and trauma literature (Pete Walker), describing appeasement as a survival mechanism alongside fight, flight, and freeze. The status dynamic relies on conversation analysis and social psychology research regarding linguistic over-justification, speech rate, and conversational pause endurance, where high-status individuals typically use fewer justifications and are more comfortable holding silence. Simplified for a general audience to address everyday social defensiveness rather than clinical complex trauma.",
+  "code": "IC58A",
+  "status": "making",
+  "received": "2026-12-15T11:08:28",
+  "job_id": "2026-12-15-1108-ntm"
+}

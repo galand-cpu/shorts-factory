@@ -1,0 +1,87 @@
+{
+  "slug": "mold-shrinkage",
+  "title": "Why your plastic part comes out smaller than the mold",
+  "summary": "Plastics shrink as they cool; semi-crystalline PP and HDPE shrink much more than amorphous ABS, so molds are cut oversize.",
+  "description": "Every moulded part shrinks as it cools. Semi-crystalline resins like PP and HDPE typically shrink around 1-3%, while amorphous resins like ABS shrink well under 1%. Tool makers cut the mold oversize using the shrinkage value from the grade's data sheet. Typical ranges; check your grade.",
+  "tags": [
+    "mold shrinkage",
+    "injection molding",
+    "polypropylene",
+    "HDPE",
+    "ABS",
+    "plastic resin"
+  ],
+  "sources": [
+    "Typical mold shrinkage ranges from resin supplier data sheets (vary by grade, wall thickness and process)"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Your mold is the right size. So why is the part too small?",
+      "show": "Your mold is the right size. So why is the part too small?",
+      "scene": {
+        "type": "stat",
+        "kicker": "Injection moulding",
+        "headline": "Parts shrink",
+        "value": "1-3%",
+        "note": "typical for PP and HDPE"
+      }
+    },
+    {
+      "id": "why",
+      "say": "Hot plastic takes up more space. As it cools in the mold, it shrinks.",
+      "show": "Hot plastic takes up more space. As it cools in the mold, it shrinks.",
+      "scene": {
+        "type": "chips",
+        "kicker": "Cooling",
+        "headline": "Melt shrinks",
+        "chips": [
+          "Hot = bigger",
+          "Cool = smaller"
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "say": "Crystalline plastics like P P and H D P E shrink a lot, often one to three percent. A B S shrinks well under one percent.",
+      "show": "Crystalline plastics like PP and HDPE shrink a lot, often one to three percent. ABS shrinks well under one percent.",
+      "scene": {
+        "type": "compare",
+        "title": "Typical shrinkage",
+        "unit": "varies by grade",
+        "left": {
+          "label": "PP / HDPE",
+          "value": "1-3%"
+        },
+        "right": {
+          "label": "ABS",
+          "value": "<1%"
+        }
+      }
+    },
+    {
+      "id": "tool",
+      "say": "So tool makers cut the mold oversize, using the shrinkage number on the data sheet. Change the resin, and the part size can change too.",
+      "show": "So tool makers cut the mold oversize, using the shrinkage number on the data sheet. Change the resin, and the part size can change too.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "The fix",
+        "headline": "Oversize the mold",
+        "chips": [
+          "Data sheet value",
+          "Same resin every lot"
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "say": "Keep your parts in spec with consistent resin from CanPolymer.",
+      "show": "Keep your parts in spec with consistent resin from CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "Same resin, same size."
+      }
+    }
+  ]
+}

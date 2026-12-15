@@ -1,0 +1,31 @@
+{
+  "job_id": "2026-12-15-1112",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "8A7DA7",
+  "created": "2026-12-15T11:12:52",
+  "given_script": false,
+  "updated": "2026-12-15T11:15:45",
+  "title": "Why your plastic part comes out smaller than the mold",
+  "summary": "Plastics shrink as they cool; semi-crystalline PP and HDPE shrink much more than amorphous ABS, so molds are cut oversize.",
+  "sources": [
+    "Typical mold shrinkage ranges from resin supplier data sheets (vary by grade, wall thickness and process)"
+  ],
+  "slug": "mold-shrinkage",
+  "duration_s": 31.5,
+  "lufs": -12.1,
+  "scheduled": true,
+  "youtube_id": "GGqbFlk6dB0",
+  "youtube_url": "https://youtube.com/shorts/GGqbFlk6dB0",
+  "privacy": "private",
+  "publish_at": "2026-12-16T14:00:00Z",
+  "ig_due": "2026-12-16T14:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-16T14:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49584222723"
+}

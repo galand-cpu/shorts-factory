@@ -8,5 +8,15 @@
     ],
     "median_views": {},
     "samples": {}
+  },
+  "ntm": {
+    "week": "2026-W51",
+    "slots": [
+      "08:00",
+      "13:00",
+      "19:00"
+    ],
+    "median_views": {},
+    "samples": {}
   }
 }
