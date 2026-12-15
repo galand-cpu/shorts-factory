@@ -253,7 +253,22 @@ def run_job(job: dict) -> None:
         job["step"] = "render"; save_job(job)
         proj = d / "project"
         template.build_project(script, timing, narration, proj, _duration(narration) - 0.01, brand=brand)
-        _run([NPX, "--yes", HF, "check", "--json"], cwd=str(proj), timeout=900)
+        try:
+            _run([NPX, "--yes", HF, "check", "--json"], cwd=str(proj), timeout=900)
+        except JobError:
+            # a layout that fails the check in one style is rebuilt once in the lighter "mix" style
+            old_mix = os.environ.get("STYLE_MIX")
+            os.environ["STYLE_MIX"] = "mix"
+            try:
+                shutil.rmtree(proj, ignore_errors=True)
+                template.build_project(script, timing, narration, proj, _duration(narration) - 0.01, brand=brand)
+                _run([NPX, "--yes", HF, "check", "--json"], cwd=str(proj), timeout=900)
+                job["style_fallback"] = "mix"
+            finally:
+                if old_mix is None:
+                    os.environ.pop("STYLE_MIX", None)
+                else:
+                    os.environ["STYLE_MIX"] = old_mix
         final = d / "final.mp4"
         _run([NPX, "--yes", HF, "render", "--output", str(final)], cwd=str(proj), timeout=3600)
 
