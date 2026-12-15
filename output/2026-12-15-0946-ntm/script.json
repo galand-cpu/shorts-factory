@@ -1,0 +1,102 @@
+{
+  "slug": "the-2-second-body-reset-to-stop-anxiety-instantly",
+  "title": "The 2-Second Body Reset to Stop Anxiety Instantly",
+  "description": "Learn how subtle posture shifts can quickly interrupt your body's stress response. Discover the practical science of embodied cognition and calm your nervous system.",
+  "tags": [
+    "nervous system",
+    "anxiety relief",
+    "body language",
+    "stress relief",
+    "vagus nerve",
+    "psychology facts",
+    "calm confidence"
+  ],
+  "summary": "The two-second physical reset that tricks your autonomic nervous system into calm confidence",
+  "sources": [
+    "The concept rests on embodied cognition (Niedenthal, 2007) and the physiology of self-soothing behaviors or adaptors (Ekman & Friesen; Joe Navarro). When individuals experience social anxiety, they default to pacifying touches. Consciously reversing muscle contraction and opening postures provides afferent proprioceptive feedback via the vagal pathway to down-regulate sympathetic nervous system arousal. Note: Popular claims about hormonal surges from high-power poses suffered replication failures, so this script intentionally frames the mechanism around embodied biofeedback and parasympathetic regulation, which remains empirically sound."
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "say": "A two-second nonverbal reset can trick your nervous system into total calm.",
+      "show": "A two-second nonverbal reset can trick your nervous system into total calm.",
+      "scene": {
+        "type": "big",
+        "kicker": "Two-second shift",
+        "headline": "Reset your *nervous* system",
+        "sub": "Trigger deep calm on command"
+      }
+    },
+    {
+      "id": "l2",
+      "say": "When tension spikes in social settings, your body unconsciously relies on pacifying habits like touching your collarbone or clenching your hands. These subtle gestures whisper to your brain that you are under threat, keeping your stress hormones high.",
+      "show": "When tension spikes in social settings, your body unconsciously relies on pacifying habits like touching your collarbone or clenching your hands. These subtle gestures whisper to your brain that you are under threat, keeping your stress hormones high.",
+      "scene": {
+        "type": "big",
+        "kicker": "Pacifying habits",
+        "headline": "Hidden *stress* triggers",
+        "sub": ""
+      }
+    },
+    {
+      "id": "l3",
+      "say": "To instantly reverse the panic response, intentionally lower your shoulders and open your palms.",
+      "show": "To instantly reverse the panic response, intentionally lower your shoulders and open your palms.",
+      "scene": {
+        "type": "compare",
+        "title": "Reverse the panic response",
+        "left": {
+          "label": "Stress posture",
+          "value": "Tight & clenched"
+        },
+        "right": {
+          "label": "Reset posture",
+          "value": "Open & lowered"
+        },
+        "note": ""
+      }
+    },
+    {
+      "id": "l4",
+      "say": "Psychologists call this embodied cognition, proving that physical postures directly alter your internal emotional state.",
+      "show": "Psychologists call this embodied cognition, proving that physical postures directly alter your internal emotional state.",
+      "scene": {
+        "type": "big",
+        "kicker": "Embodied cognition",
+        "headline": "Postures reshape your *emotions*",
+        "sub": "Your body directs your mind"
+      }
+    },
+    {
+      "id": "l5",
+      "say": "When your muscles release tension, your vagus nerve fires, lowering your heart rate within seconds.",
+      "show": "When your muscles release tension, your vagus nerve fires, lowering your heart rate within seconds.",
+      "scene": {
+        "type": "big",
+        "kicker": "Vagus nerve",
+        "headline": "Slow your *heart* rate",
+        "sub": "Muscular release triggers physical ease"
+      }
+    },
+    {
+      "id": "l6",
+      "say": "Instead of fighting anxious thoughts in your head, you anchor peace directly through your posture. Master this habit, and a two-second nonverbal reset can trick your nervous system into total calm.",
+      "show": "Instead of fighting anxious thoughts in your head, you anchor peace directly through your posture. Master this habit, and a two-second nonverbal reset can trick your nervous system into total calm.",
+      "scene": {
+        "type": "big",
+        "kicker": "Daily habit",
+        "headline": "Anchor peace through *posture*",
+        "sub": "Calm your mind without struggling"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Follow Notice the Mind, so you see it first.",
+      "show": "Follow Notice the Mind, so you see it first.",
+      "scene": {
+        "type": "end",
+        "line": "Drop your shoulders right now."
+      }
+    }
+  ]
+}
