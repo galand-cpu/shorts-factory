@@ -193,6 +193,82 @@ def slots_for(brand: str) -> list[str]:
     return new
 
 
+# ------------------------------------------------------------------ stockpile (5 ready ideas/scripts per channel)
+NTM_STOCK = ROOT / "topics" / "ntm-stock"
+STOCK_TARGET = 5
+REFILL_PER_RUN = 2          # each costs one AI call (1-3 min); runs every 2 h refill the pile within a day
+ALERT_FILE = ROOT / "output" / "_stock_alert.json"
+
+
+def refill_ntm() -> int:
+    NTM_STOCK.mkdir(parents=True, exist_ok=True)
+    have, added, tries = len(list(NTM_STOCK.glob("*.json"))), 0, 0
+    while have < STOCK_TARGET and added < REFILL_PER_RUN and tries < 4:
+        tries += 1
+        try:
+            nxt = gateway("ntm-next", {}, tries=2)
+        except Exception as e:  # noqa: BLE001 - the pile is refilled on a later run
+            log("NTM stockpile: cloud unavailable now:", str(e)[:150])
+            break
+        if not nxt.get("has_idea"):
+            log("NTM stockpile: the cloud has no new idea right now")
+            break
+        idea, gate = nxt["idea"], nxt.get("gate") or {}
+        status = "stocked" if gate.get("passed") else "auto-skipped"
+        if gate.get("passed"):
+            stamp = time.strftime("%Y%m%d-%H%M%S")
+            (NTM_STOCK / f"{stamp}-{idea['ideaId']}.json").write_text(json.dumps(idea, indent=1), encoding="utf-8")
+            have += 1
+            added += 1
+            log(f"NTM stockpile: + {idea.get('title','')} ({have}/{STOCK_TARGET})")
+        else:
+            log(f"NTM stockpile: idea skipped by the quality gate - {gate.get('reasons','')}")
+        try:
+            gateway("ntm-status", {"ideaId": idea["ideaId"], "status": status}, tries=2)
+        except Exception as e:  # noqa: BLE001
+            log("cloud status failed:", str(e)[:120])
+    return have
+
+
+def refill_cpf() -> int:
+    q = api("GET", "/queue/cpf")
+    have, added, tries, titles = q["count"], 0, 0, list(q["titles"])
+    while have < STOCK_TARGET and added < REFILL_PER_RUN and tries < 3:
+        tries += 1
+        try:
+            s = gateway("cpf-script", {"titles": titles}, tries=2)
+        except Exception as e:  # noqa: BLE001
+            log("CPF stockpile: script writer unavailable now:", str(e)[:150])
+            break
+        if not s.get("script"):
+            break
+        res = api("POST", "/queue/cpf", json=s["script"])
+        have, added = res.get("count", have + 1), added + 1
+        titles.append(s["script"].get("title", ""))
+        log(f"CPF stockpile: + {s['script'].get('title','')} ({have}/{STOCK_TARGET}, by {s['script'].get('writer','')})")
+    return have
+
+
+def refill_stock(only: str = "") -> None:
+    from datetime import date
+    low = []
+    for brand, fn, label in (("ntm", refill_ntm, "Notice the Mind"), ("cpf", refill_cpf, "CanPolymer")):
+        if only and only != brand:
+            continue
+        try:
+            n = fn()
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()} stockpile refill failed:", str(e)[:200])
+            continue
+        if n < 2:
+            low.append(f"{label}: {n} ready")
+    if low:
+        sent = json.loads(ALERT_FILE.read_text(encoding="utf-8")) if ALERT_FILE.exists() else {}
+        if sent.get("date") != date.today().isoformat():   # at most one alert a day
+            ping("Video stockpile is low", "\n".join(low) + "\nThe AI writers keep failing; videos may be missed if it runs out.")
+            ALERT_FILE.write_text(json.dumps({"date": date.today().isoformat(), "low": low}), encoding="utf-8")
+
+
 # ------------------------------------------------------------------ Notice the Mind (was NTM 03)
 def produce_ntm() -> None:
     st = api("GET", "/auto/today", params={"brand": "ntm", "max": 3})
@@ -208,6 +284,14 @@ def produce_ntm() -> None:
             r = api("POST", f"/ideas/{idea['code']}/make", json={})
             log(f"NTM: re-rendering saved idea {idea['code']} as {r['job_id']} - {idea.get('title','')}")
             return finish_ntm(r, idea, now=bool(idea.get("post_now")))
+    stock = sorted(NTM_STOCK.glob("*.json"))
+    if stock:   # ideas written earlier, while the AI was available: an outage today doesn't stop the video
+        idea = json.loads(stock[0].read_text(encoding="utf-8"))
+        stock[0].unlink()
+        saved = api("POST", "/ideas", json=idea)
+        r = api("POST", f"/ideas/{saved['code']}/make", json={})
+        log(f"NTM: rendering {r['job_id']} from the stockpile ({len(stock) - 1} left) - {idea.get('title','')}")
+        return finish_ntm(r, idea)
     for attempt in range(5):  # a rejected idea is retried right away, at most 5 per run
         nxt = gateway("ntm-next", {})
         if not nxt.get("has_idea"):
@@ -264,7 +348,7 @@ def produce_cpf(upload: bool = True) -> None:
             log("CPF: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
             return
     q = api("GET", "/queue/cpf")
-    if q["need"] and upload:
+    if q["count"] == 0 and upload:
         try:
             s = gateway("cpf-script", {"titles": q["titles"]})
             if s.get("script"):
@@ -392,6 +476,7 @@ def main() -> int:
             except Exception as e:  # noqa: BLE001 - one brand failing must not stop the other
                 ok = False
                 log(f"{name.upper()} FAILED:", str(e)[:500])
+        refill_stock(only)
     elif cmd == "poll":
         poll()
     elif cmd == "test":

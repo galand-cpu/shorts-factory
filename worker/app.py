@@ -109,7 +109,7 @@ def start_job(req: JobRequest):
 
 # ---------------------------------------------------------------- CanPolymer script queue
 # The cloud writer (PSY 08) tops the queue up; CPF 01 asks GET /queue/cpf first and only orders a new
-# script when fewer than 3 are waiting. Titles already used are returned so the writer avoids repeats.
+# script when fewer than 5 are waiting. Titles already used are returned so the writer avoids repeats.
 @app.get("/queue/cpf", dependencies=[Depends(auth)])
 def queue_status():
     import json as _json
@@ -124,7 +124,7 @@ def queue_status():
     pipeline.QUEUE.mkdir(parents=True, exist_ok=True)
     q = titles(pipeline.QUEUE)
     used = titles(pipeline.USED) if pipeline.USED.exists() else []
-    return {"count": len(q), "need": len(q) < 3, "titles": (used + q)[-80:]}
+    return {"count": len(q), "need": len(q) < 5, "titles": (used + q)[-80:]}
 
 
 @app.post("/queue/cpf", dependencies=[Depends(auth)])
