@@ -1,0 +1,19 @@
+{
+  "job_id": "2026-12-14-2249",
+  "brand": "cpf",
+  "status": "ready",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "5B81C3",
+  "created": "2026-12-14T22:49:16",
+  "given_script": false,
+  "updated": "2026-12-14T22:51:40",
+  "title": "PP homopolymer vs copolymer: which one do you need?",
+  "summary": "Homopolymer PP is stiffer and handles heat; copolymers add impact strength or clarity.",
+  "sources": [
+    "General grade descriptions for PP homopolymer, random copolymer and impact copolymer (supplier data sheets vary)"
+  ],
+  "slug": "pp-homopolymer-vs-copolymer",
+  "duration_s": 31.0,
+  "lufs": -12.0
+}
