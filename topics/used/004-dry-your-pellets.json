@@ -1,0 +1,88 @@
+{
+  "slug": "dry-your-pellets",
+  "title": "Do you need to dry plastic pellets? PET yes, PP no",
+  "summary": "Hygroscopic resins like PET and nylon must be dried before moulding; PP and PE usually only need surface moisture removed.",
+  "description": "Hygroscopic resins such as PET and nylon absorb water and must be dried before processing, or the melt degrades and parts get bubbles and brittleness. PP and PE do not absorb water and usually only need surface moisture removed. Always follow the drying time and temperature on your grade's data sheet.",
+  "tags": [
+    "resin drying",
+    "PET",
+    "nylon",
+    "polypropylene",
+    "injection molding",
+    "plastic resin"
+  ],
+  "sources": [
+    "General processing guidance in resin supplier data sheets (drying conditions vary by grade)"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Wet P E T pellets can ruin a whole production run. Here is why.",
+      "show": "Wet PET pellets can ruin a whole production run. Here is why.",
+      "scene": {
+        "type": "hook",
+        "left": "WET",
+        "right": "DRY",
+        "sub": "Moisture vs your melt"
+      }
+    },
+    {
+      "id": "hyg",
+      "say": "P E T and nylon are hygroscopic. They pull water out of the air, right into the pellet.",
+      "show": "PET and nylon are hygroscopic. They pull water out of the air, right into the pellet.",
+      "scene": {
+        "type": "chips",
+        "kicker": "Hygroscopic resins",
+        "headline": "Absorb water",
+        "chips": [
+          "PET",
+          "Nylon",
+          "PC"
+        ]
+      }
+    },
+    {
+      "id": "melt",
+      "say": "Melt them wet and the water breaks the polymer chains. You get bubbles, splay marks, and brittle parts.",
+      "show": "Melt them wet and the water breaks the polymer chains. You get bubbles, splay marks, and brittle parts.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "Moulded wet",
+        "headline": "Weak parts",
+        "chips": [
+          "Bubbles",
+          "Splay marks",
+          "Brittle"
+        ]
+      }
+    },
+    {
+      "id": "pp",
+      "say": "P P and P E do not absorb water, so they usually only need surface moisture removed.",
+      "show": "PP and P E do not absorb water, so they usually only need surface moisture removed.",
+      "scene": {
+        "type": "compare",
+        "title": "Drying needed?",
+        "unit": "check your data sheet",
+        "left": {
+          "label": "PET",
+          "value": "Yes"
+        },
+        "right": {
+          "label": "PP / PE",
+          "value": "Rarely"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Ask CanPolymer for the drying specs of your grade.",
+      "show": "Ask CanPolymer for the drying specs of your grade.",
+      "scene": {
+        "type": "end",
+        "line": "Dry pellets, strong parts."
+      }
+    }
+  ]
+}
