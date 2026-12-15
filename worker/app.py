@@ -345,6 +345,10 @@ def _post_due_reels() -> list[dict]:
                 continue
             if datetime.fromisoformat(j[f"{key}_due"].replace("Z", "+00:00")) > now:
                 continue
+            # Instagram refuses a Reel that is already on the linked Facebook page ("ProcessingFailedError"
+            # forever), so Facebook waits until Instagram has posted or has definitely failed (3 tries).
+            if key == "fb" and j.get("ig_status") == "waiting" and instagram.connected(brand):
+                continue
             s = _json.loads((pipeline.job_dir(j["job_id"]) / "script.json").read_text(encoding="utf-8"))
             caption = (s.get("description") or s.get("title", "")) + "\n\n" + SOCIAL_TAIL.get(brand, "")
             try:
