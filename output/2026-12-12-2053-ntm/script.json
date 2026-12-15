@@ -1,0 +1,102 @@
+{
+  "slug": "3-silent-signs-someone-is-testing-your-limits",
+  "title": "3 Silent Signs Someone Is Testing Your Limits",
+  "description": "Learn the subtle physical cues covert manipulators use to test your personal boundaries. Spotting these body language micro-tests helps you protect your space early.",
+  "tags": [
+    "body language",
+    "dark psychology",
+    "manipulation signs",
+    "boundary testing",
+    "subtle manipulation",
+    "psychology facts",
+    "self defense"
+  ],
+  "summary": "Three silent body language signs someone is covertly testing your boundaries",
+  "sources": [
+    "Rests on Edward T. Hall's proxemics research regarding intimate and personal space violations, the foot-in-the-door compliance technique applied to touch, and Ralph Exline's research on visual dominance behavior (holding eye contact to assert status). Interpreting these signals strictly as malicious manipulation is a simplification for viewer engagement; cultural norms around proximity and eye contact vary widely and need checking."
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "say": "Manipulators always test your boundaries with tiny physical signals before doing anything serious.",
+      "show": "Manipulators always test your boundaries with tiny physical signals before doing anything serious.",
+      "scene": {
+        "type": "big",
+        "kicker": "Dark Psychology",
+        "headline": "Watch their *signals*",
+        "sub": "They test before they strike"
+      }
+    },
+    {
+      "id": "l2",
+      "say": "First, notice their proximity during casual conversation. A boundary pusher will stand just two inches inside your personal bubble to see if you step backward.",
+      "show": "First, notice their proximity during casual conversation. A boundary pusher will stand just two inches inside your personal bubble to see if you step backward.",
+      "scene": {
+        "type": "big",
+        "kicker": "Sign 1",
+        "headline": "Entering your *bubble*",
+        "sub": ""
+      }
+    },
+    {
+      "id": "l3",
+      "say": "If you hold your ground, watch their hands. They often touch your shoulder or arm casually while offering an exaggerated compliment to test compliance.",
+      "show": "If you hold your ground, watch their hands. They often touch your shoulder or arm casually while offering an exaggerated compliment to test compliance.",
+      "scene": {
+        "type": "big",
+        "kicker": "Sign 2",
+        "headline": "Unwanted casual *touch*",
+        "sub": ""
+      }
+    },
+    {
+      "id": "l4",
+      "say": "Finally, the most dangerous tell is asymmetric eye contact. They will lock eyes without blinking, waiting for you to look away first to establish subtle dominance.",
+      "show": "Finally, the most dangerous tell is asymmetric eye contact. They will lock eyes without blinking, waiting for you to look away first to establish subtle dominance.",
+      "scene": {
+        "type": "compare",
+        "title": "Asymmetric gaze",
+        "left": {
+          "label": "Manipulator",
+          "value": "Unblinking stare"
+        },
+        "right": {
+          "label": "Target",
+          "value": "Looks away first"
+        },
+        "note": ""
+      }
+    },
+    {
+      "id": "l5",
+      "say": "Recognizing these quiet behavioral tests lets you protect your space before emotional manipulation even begins.",
+      "show": "Recognizing these quiet behavioral tests lets you protect your space before emotional manipulation even begins.",
+      "scene": {
+        "type": "big",
+        "kicker": "Self Defense",
+        "headline": "Protect your *space*",
+        "sub": "Spot the tests early"
+      }
+    },
+    {
+      "id": "l6",
+      "say": "Because manipulators always test your boundaries with tiny physical signals.",
+      "show": "Because manipulators always test your boundaries with tiny physical signals.",
+      "scene": {
+        "type": "big",
+        "kicker": "Remember",
+        "headline": "Notice every *micro-move*",
+        "sub": "Tiny cues reveal everything"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Follow Notice the Mind, so you see it first.",
+      "show": "Follow Notice the Mind, so you see it first.",
+      "scene": {
+        "type": "end",
+        "line": "Protect your personal space."
+      }
+    }
+  ]
+}
