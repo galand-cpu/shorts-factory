@@ -273,6 +273,23 @@ def produce_cpf(upload: bool = True) -> None:
 
 
 # ------------------------------------------------------------------ phone taps + social posts (was NTM 04)
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+def _download_artifact(url: str, hdr: dict) -> bytes:
+    """GitHub answers with a redirect to blob storage; follow it WITHOUT the GitHub token (storage rejects it)."""
+    try:
+        urllib.request.build_opener(_NoRedirect).open(urllib.request.Request(url, headers=hdr), timeout=60)
+        raise RuntimeError("expected a redirect for the artifact download")
+    except urllib.error.HTTPError as e:
+        if e.code not in (301, 302, 303, 307, 308):
+            raise
+        loc = e.headers["Location"]
+    return urllib.request.urlopen(loc, timeout=300).read()
+
+
 def fetch_media(job: dict) -> None:
     """Download the artifact holding this job's social.mp4 (GitHub keeps them 7 days)."""
     d = pipeline.job_dir(job["job_id"])
@@ -284,7 +301,7 @@ def fetch_media(job: dict) -> None:
     arts = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=30).read())
     for a in arts.get("artifacts", []):
         if a["name"].startswith("media") and not a.get("expired"):
-            data = urllib.request.urlopen(urllib.request.Request(a["archive_download_url"], headers=hdr), timeout=300).read()
+            data = _download_artifact(a["archive_download_url"], hdr)
             with zipfile.ZipFile(io.BytesIO(data)) as z:
                 for n in z.namelist():
                     if n.startswith(job["job_id"] + "/"):
@@ -305,7 +322,7 @@ def ready_media() -> None:
         try:
             fetch_media(j)
         except Exception as e:  # noqa: BLE001
-            log("media download failed for", j["job_id"], type(e).__name__)
+            log("media download failed for", j["job_id"], type(e).__name__, str(e)[:150])
         if not (pipeline.job_dir(j["job_id"]) / "social.mp4").exists():
             later = (datetime.now(timezone.utc) + timedelta(minutes=20)).isoformat()
             for k in due:
