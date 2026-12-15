@@ -235,7 +235,12 @@ def ready_media() -> None:
 def poll() -> None:
     # 1) CanPolymer Approve / Reject taps.
     from datetime import datetime, timezone
-    for msg_id, word, code in notify.poll_cancels(since="7d", suffix="approve", words=("APPROVE", "REJECT")):
+    try:
+        taps = notify.poll_cancels(since="12h", suffix="approve", words=("APPROVE", "REJECT"))
+    except Exception as e:  # noqa: BLE001 - try again on the next poll
+        log("approval check failed:", type(e).__name__, str(e)[:120])
+        taps = []
+    for msg_id, word, code in taps:
         job = pipeline.find_by_code(code)
         if job and word == "REJECT" and job.get("status") == "awaiting":
             job.update(status="rejected", step="rejected on phone")
