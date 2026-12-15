@@ -1,0 +1,31 @@
+{
+  "job_id": "2026-12-15-0938",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "876ACE",
+  "created": "2026-12-15T09:38:58",
+  "given_script": false,
+  "updated": "2026-12-15T09:42:31",
+  "title": "Virgin vs recycled resin: what really changes?",
+  "summary": "Recycled (PCR) resin saves material but varies more in colour, melt flow and odour than virgin resin; blends balance both.",
+  "sources": [
+    "General industry descriptions of virgin and post-consumer recycled resins"
+  ],
+  "slug": "virgin-vs-recycled-resin",
+  "duration_s": 31.4,
+  "lufs": -11.8,
+  "scheduled": true,
+  "youtube_id": "HlqhKYS759w",
+  "youtube_url": "https://youtube.com/shorts/HlqhKYS759w",
+  "privacy": "private",
+  "publish_at": "2026-12-15T22:00:00Z",
+  "ig_due": "2026-12-15T22:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-15T22:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49562616599"
+}
