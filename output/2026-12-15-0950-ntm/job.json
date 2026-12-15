@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-15-0950-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "E85B5E",
+  "created": "2026-12-15T09:50:46",
+  "given_script": true,
+  "ideaId": "idea-2026-12-12-73674",
+  "idea_code": "I700E",
+  "updated": "2026-12-15T09:53:55",
+  "title": "The 2-Second Body Reset to Stop Anxiety Instantly",
+  "summary": "The two-second physical reset that tricks your autonomic nervous system into calm confidence",
+  "sources": [
+    "The concept rests on embodied cognition (Niedenthal, 2007) and the physiology of self-soothing behaviors or adaptors (Ekman & Friesen; Joe Navarro). When individuals experience social anxiety, they default to pacifying touches. Consciously reversing muscle contraction and opening postures provides afferent proprioceptive feedback via the vagal pathway to down-regulate sympathetic nervous system arousal. Note: Popular claims about hormonal surges from high-power poses suffered replication failures, so this script intentionally frames the mechanism around embodied biofeedback and parasympathetic regulation, which remains empirically sound."
+  ],
+  "slug": "the-2-second-body-reset-to-stop-anxiety-instantly",
+  "duration_s": 61.5,
+  "lufs": -12.8,
+  "scheduled": true,
+  "youtube_id": "33b8N8fM0ME",
+  "youtube_url": "https://youtube.com/shorts/33b8N8fM0ME",
+  "privacy": "private",
+  "publish_at": "2026-12-15T15:08:33Z",
+  "ig_due": "2026-12-15T15:08:33Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-15T15:08:33Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49567863081"
+}
