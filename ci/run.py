@@ -138,6 +138,7 @@ def produce_ntm() -> None:
     log(f"NTM: rendering {r['job_id']} - {idea.get('title','')}")
     job = wait_job(r["job_id"])
     if job["status"] != "ready":
+        log("error:", str(job.get("error"))[-1200:])
         ping("Notice the Mind video failed", f"{job['job_id']} failed at '{job.get('step')}': {str(job.get('error'))[:300]}")
         raise RuntimeError(f"NTM job failed at {job.get('step')}")
     res = api("POST", f"/auto/{job['job_id']}/schedule",
@@ -168,7 +169,12 @@ def produce_cpf(upload: bool = True) -> None:
     log(f"CPF: rendering {r['job_id']}")
     job = wait_job(r["job_id"])
     if job["status"] != "ready":
-        ping("CanPolymer video failed", f"{job['job_id']} failed at '{job.get('step')}': {str(job.get('error'))[:300]}")
+        log("error:", str(job.get("error"))[-1200:])
+        err = pipeline.job_dir(job["job_id"]) / "error.log"
+        if err.exists():
+            log(err.read_text(encoding="utf-8")[-2500:])
+        if upload:
+            ping("CanPolymer video failed", f"{job['job_id']} failed at '{job.get('step')}': {str(job.get('error'))[:300]}")
         raise RuntimeError(f"CPF job failed at {job.get('step')}")
     log(f"CPF: ready - {job.get('title')} (QA ok)")
     if not upload:
