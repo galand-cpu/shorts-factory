@@ -1,0 +1,136 @@
+{
+ "ideaId": "idea-2026-12-14-98137",
+ "title": "Why Your Brain Forgets to Control Your Feet",
+ "topic": "The limbic honesty effect: why your brain forgets to control your lower body when hiding feelings",
+ "originality": "ok (max word overlap 10%)",
+ "fact_notes": "Based on nonverbal research and evolutionary neuroscience outlined by Paul Ekman (leakage hypothesis) and behavioral investigator Joe Navarro. The neocortex governs conscious facial displays under social display rules, while the limbic system commands fight-or-flight motor reflexes in the lower extremities. Directional orientation of the feet (distal cues) frequently leaks an individual's subconscious desire to depart or disengage before conscious regulation intervenes.",
+ "script": {
+  "slug": "why-your-brain-forgets-to-control-your-feet",
+  "title": "Why Your Brain Forgets to Control Your Feet",
+  "description": "Discover how the limbic system betrays hidden feelings through lower body movements. Learn to read true comfort levels instantly.",
+  "tags": [
+   "psychology",
+   "body language",
+   "limbic system",
+   "nonverbal cues",
+   "behavioral psychology",
+   "mind tricks",
+   "social intelligence"
+  ],
+  "summary": "The limbic honesty effect: why your brain forgets to control your lower body when hiding feelings",
+  "sources": [
+   "Based on nonverbal research and evolutionary neuroscience outlined by Paul Ekman (leakage hypothesis) and behavioral investigator Joe Navarro. The neocortex governs conscious facial displays under social display rules, while the limbic system commands fight-or-flight motor reflexes in the lower extremities. Directional orientation of the feet (distal cues) frequently leaks an individual's subconscious desire to depart or disengage before conscious regulation intervenes."
+  ],
+  "lines": [
+   {
+    "id": "l1",
+    "say": "Your face can easily lie, but your brain completely forgets to control your feet.",
+    "show": "Your face can easily lie, but your brain completely forgets to control your feet.",
+    "scene": {
+     "type": "big",
+     "kicker": "Limbic honesty",
+     "headline": "Faces *lie*, feet tell the *truth*",
+     "sub": "Your brain forgets lower body control"
+    }
+   },
+   {
+    "id": "l2",
+    "say": "When you socialize, your conscious neocortex works overtime to manage your smile, tone, and eye contact.",
+    "show": "When you socialize, your conscious neocortex works overtime to manage your smile, tone, and eye contact.",
+    "scene": {
+     "type": "big",
+     "kicker": "Neocortex",
+     "headline": "Managing your *smile*",
+     "sub": "Conscious mind works overtime"
+    }
+   },
+   {
+    "id": "l3",
+    "say": "However, your primal limbic system still dictates your survival reflexes from deep below.",
+    "show": "However, your primal limbic system still dictates your survival reflexes from deep below.",
+    "scene": {
+     "type": "big",
+     "kicker": "Limbic system",
+     "headline": "Primal *survival* reflexes",
+     "sub": "Deep below conscious control"
+    }
+   },
+   {
+    "id": "l4",
+    "say": "Because our ancestors relied on their legs to instantly flee danger, lower limbs react automatically to discomfort.",
+    "show": "Because our ancestors relied on their legs to instantly flee danger, lower limbs react automatically to discomfort.",
+    "scene": {
+     "type": "chips",
+     "kicker": "Danger",
+     "headline": "Automatic reactions",
+     "chips": [
+      "Instant flight response",
+      "Legs react to",
+      "Ancestral survival"
+     ],
+     "side": "right"
+    }
+   },
+   {
+    "id": "l5",
+    "say": "If someone secretly wants to leave a conversation, their brain unconsciously pivots one foot toward the nearest exit.",
+    "show": "If someone secretly wants to leave a conversation, their brain unconsciously pivots one foot toward the nearest exit.",
+    "scene": {
+     "type": "big",
+     "kicker": "The escape sign",
+     "headline": "Pivoting toward the *exit*",
+     "sub": "Unconscious desire to leave"
+    }
+   },
+   {
+    "id": "l6",
+    "say": "Even if their torso stays facing you politely, their nervous system is already preparing their escape route.",
+    "show": "Even if their torso stays facing you politely, their nervous system is already preparing their escape route.",
+    "scene": {
+     "type": "compare",
+     "title": "Polite vs Primal",
+     "left": {
+      "label": "Torso",
+      "value": "Faces you"
+     },
+     "right": {
+      "label": "Nervous System",
+      "value": "Escaping"
+     },
+     "note": ""
+    }
+   },
+   {
+    "id": "l7",
+    "say": "Next time you want to read someone's true comfort level, stop watching their expressions.",
+    "show": "Next time you want to read someone's true comfort level, stop watching their expressions.",
+    "scene": {
+     "type": "big",
+     "kicker": "Read comfort",
+     "headline": "Stop watching *expressions*",
+     "sub": "Look lower instead"
+    }
+   },
+   {
+    "id": "l8",
+    "say": "Just remember that your face can easily lie, but your brain completely forgets to control your feet.",
+    "show": "Just remember that your face can easily lie, but your brain completely forgets to control your feet.",
+    "scene": {
+     "type": "big",
+     "kicker": "Final thought",
+     "headline": "Your *feet* never lie",
+     "sub": "Unfiltered honesty"
+    }
+   },
+   {
+    "id": "end",
+    "say": "Follow Notice the Mind, so you see it first.",
+    "show": "Follow Notice the Mind, so you see it first.",
+    "scene": {
+     "type": "end",
+     "line": "Notice where the feet point."
+    }
+   }
+  ]
+ }
+}
