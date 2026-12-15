@@ -1,4 +1,5 @@
 name: factory
+# runs on GitHub's timer; see README
 
 on:
   schedule:
