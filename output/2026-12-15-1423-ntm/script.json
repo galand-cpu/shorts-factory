@@ -1,0 +1,107 @@
+{
+  "slug": "why-your-brain-hears-neutral-tone-as-an-attack",
+  "title": "Why Your Brain Hears Neutral Tone as an Attack",
+  "description": "Understand why stress makes neutral voices sound hostile. Learn how to reset your brain's auditory filter.",
+  "tags": [
+    "psychology",
+    "neuroscience",
+    "stress",
+    "communication",
+    "amygdala",
+    "mental health",
+    "emotional intelligence"
+  ],
+  "summary": "Why stressed brains misinterpret neutral questions as hostile attacks",
+  "sources": [
+    "Grounds claims in affective neuroscience, specifically predictive processing in speech perception and negativity bias in emotional prosody decoding. Research indicates that elevated sympathetic arousal or hypervigilance biases the amygdala and auditory cortex to misinterpret neutral acoustic frequencies as threatening or critical. The single exhale technique references parasympathetic activation via the vagal brake to down-regulate acute physiological arousal."
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "say": "Ever hear anger in someone's voice when they were completely calm?",
+      "show": "Ever hear anger in someone's voice when they were completely calm?",
+      "scene": {
+        "type": "big",
+        "kicker": "",
+        "headline": "Hearing *Anger* in Calmness",
+        "sub": "Why it happens"
+      }
+    },
+    {
+      "id": "l2",
+      "say": "Neuroscience shows this is not just an emotional overreaction, but an auditory misfire. When your nervous system carries lingering stress, your amygdala acts like an overprotective sound engineer.",
+      "show": "Neuroscience shows this is not just an emotional overreaction, but an auditory misfire. When your nervous system carries lingering stress, your amygdala acts like an overprotective sound engineer.",
+      "scene": {
+        "type": "big",
+        "kicker": "The Science",
+        "headline": "An *Auditory* Misfire",
+        "sub": "Your stressed amygdala is listening"
+      }
+    },
+    {
+      "id": "l3",
+      "say": "It scans incoming speech, searching specifically for vocal frequencies linked to threat or rejection. Because the brain uses predictive processing, it fills in missing emotional cues before you consciously hear them.",
+      "show": "It scans incoming speech, searching specifically for vocal frequencies linked to threat or rejection. Because the brain uses predictive processing, it fills in missing emotional cues before you consciously hear them.",
+      "scene": {
+        "type": "chips",
+        "kicker": "",
+        "headline": "How it Scans",
+        "chips": [
+          "Threat frequencies",
+          "Rejection cues",
+          "Predictive processing"
+        ],
+        "side": "left"
+      }
+    },
+    {
+      "id": "l4",
+      "say": "A flat, neutral statement like \"Where were you?\" gets instantly decoded as accusatory.",
+      "show": "A flat, neutral statement like \"Where were you?\" gets instantly decoded as accusatory.",
+      "scene": {
+        "type": "big",
+        "kicker": "",
+        "headline": "*Neutral* becomes Hostile",
+        "sub": "'Where were you?' sounds accusatory"
+      }
+    },
+    {
+      "id": "l5",
+      "say": "Your partner thinks they asked a casual question, while your body prepares for battle.",
+      "show": "Your partner thinks they asked a casual question, while your body prepares for battle.",
+      "scene": {
+        "type": "compare",
+        "title": "The Perception Gap",
+        "left": {
+          "label": "Partner",
+          "value": "Casual Question"
+        },
+        "right": {
+          "label": "Your Body",
+          "value": "Preparing for Battle"
+        },
+        "note": ""
+      }
+    },
+    {
+      "id": "l6",
+      "say": "Taking one slow exhale before responding resets your auditory processing filter. Without that physical reset, you will constantly wonder...",
+      "show": "Taking one slow exhale before responding resets your auditory processing filter. Without that physical reset, you will constantly wonder...",
+      "scene": {
+        "type": "big",
+        "kicker": "The Fix",
+        "headline": "One Slow *Exhale*",
+        "sub": "Reset your auditory filter"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Follow Notice the Mind, so you see it first.",
+      "show": "Follow Notice the Mind, so you see it first.",
+      "scene": {
+        "type": "end",
+        "line": "Now you'll notice it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-15-1423-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "271880",
+  "created": "2026-12-15T14:23:42",
+  "given_script": true,
+  "ideaId": "idea-2026-12-14-35179",
+  "idea_code": "I710E",
+  "updated": "2026-12-15T14:27:12",
+  "title": "Why Your Brain Hears Neutral Tone as an Attack",
+  "summary": "Why stressed brains misinterpret neutral questions as hostile attacks",
+  "sources": [
+    "Grounds claims in affective neuroscience, specifically predictive processing in speech perception and negativity bias in emotional prosody decoding. Research indicates that elevated sympathetic arousal or hypervigilance biases the amygdala and auditory cortex to misinterpret neutral acoustic frequencies as threatening or critical. The single exhale technique references parasympathetic activation via the vagal brake to down-regulate acute physiological arousal."
+  ],
+  "slug": "why-your-brain-hears-neutral-tone-as-an-attack",
+  "duration_s": 59.1,
+  "lufs": -12.9,
+  "scheduled": true,
+  "youtube_id": "F_paSLHv_Y0",
+  "youtube_url": "https://youtube.com/shorts/F_paSLHv_Y0",
+  "privacy": "private",
+  "publish_at": "2026-12-16T13:00:00Z",
+  "ig_due": "2026-12-16T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-16T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49626506979"
+}

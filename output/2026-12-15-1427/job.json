@@ -1,0 +1,31 @@
+{
+  "job_id": "2026-12-15-1427",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "414B83",
+  "created": "2026-12-15T14:27:13",
+  "given_script": false,
+  "updated": "2026-12-15T14:29:49",
+  "title": "The injection molding cycle in 4 steps",
+  "summary": "Clamp, inject, cool, eject: cooling is usually the longest part of the cycle.",
+  "sources": [
+    "General description of the injection moulding process"
+  ],
+  "slug": "injection-molding-cycle",
+  "duration_s": 26.7,
+  "lufs": -11.9,
+  "scheduled": true,
+  "youtube_id": "ntEy6DgOna8",
+  "youtube_url": "https://youtube.com/shorts/ntEy6DgOna8",
+  "privacy": "private",
+  "publish_at": "2026-12-16T17:00:00Z",
+  "ig_due": "2026-12-16T17:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-16T17:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49626506979"
+}
