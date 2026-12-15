@@ -107,7 +107,7 @@
   "originality": "ok (max word overlap 12%)",
   "fact_notes": "The concept rests on embodied cognition (Niedenthal, 2007) and the physiology of self-soothing behaviors or adaptors (Ekman & Friesen; Joe Navarro). When individuals experience social anxiety, they default to pacifying touches. Consciously reversing muscle contraction and opening postures provides afferent proprioceptive feedback via the vagal pathway to down-regulate sympathetic nervous system arousal. Note: Popular claims about hormonal surges from high-power poses suffered replication failures, so this script intentionally frames the mechanism around embodied biofeedback and parasympathetic regulation, which remains empirically sound.",
   "code": "I700E",
-  "status": "making",
+  "status": "retry",
   "received": "2026-12-14T15:02:01",
-  "job_id": "2026-12-14-1502-ntm"
+  "post_now": true
 }

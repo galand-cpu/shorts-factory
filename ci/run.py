@@ -199,6 +199,15 @@ def produce_ntm() -> None:
     if st["done"]:
         log(f"NTM: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
         return
+    # a saved idea marked "retry" (e.g. its render failed) is made first, without asking the cloud
+    for f in sorted((ROOT / "topics" / "ntm-ideas").glob("*.json")):
+        idea = json.loads(f.read_text(encoding="utf-8"))
+        if idea.get("status") == "retry":
+            idea.update(status="waiting", job_id=None)
+            pipeline.update_idea(idea)
+            r = api("POST", f"/ideas/{idea['code']}/make", json={})
+            log(f"NTM: re-rendering saved idea {idea['code']} as {r['job_id']} - {idea.get('title','')}")
+            return finish_ntm(r, idea, now=bool(idea.get("post_now")))
     for attempt in range(5):  # a rejected idea is retried right away, at most 5 per run
         nxt = gateway("ntm-next", {})
         if not nxt.get("has_idea"):
@@ -216,17 +225,27 @@ def produce_ntm() -> None:
         return
     saved = api("POST", "/ideas", json=idea)
     r = api("POST", f"/ideas/{saved['code']}/make", json={})
-    gateway("ntm-status", {"ideaId": r["ideaId"], "status": "making"})
     log(f"NTM: rendering {r['job_id']} - {idea.get('title','')}")
+    finish_ntm(r, idea)
+
+
+def finish_ntm(r: dict, idea: dict, now: bool = False) -> None:
+    try:
+        gateway("ntm-status", {"ideaId": r["ideaId"], "status": "making"})
+    except Exception as e:  # noqa: BLE001 - status bookkeeping must not stop a video
+        log("cloud status failed:", str(e)[:120])
     job = wait_job(r["job_id"])
     if job["status"] != "ready":
         log("error:", str(job.get("error"))[-1200:])
         ping("Notice the Mind video failed", f"{job['job_id']} failed at '{job.get('step')}': {str(job.get('error'))[:300]}")
         raise RuntimeError(f"NTM job failed at {job.get('step')}")
-    res = api("POST", f"/auto/{job['job_id']}/schedule",
-              json={"slots": slots_for("ntm"), "min_hours": 5})
+    body = {"hours": 0.25} if now else {"slots": slots_for("ntm"), "min_hours": 5}   # now = public in ~15 min
+    res = api("POST", f"/auto/{job['job_id']}/schedule", json=body)
     keep_media(job["job_id"])
-    gateway("ntm-status", {"ideaId": res.get("ideaId") or r["ideaId"], "status": "scheduled"})
+    try:
+        gateway("ntm-status", {"ideaId": res.get("ideaId") or r["ideaId"], "status": "scheduled"})
+    except Exception as e:  # noqa: BLE001
+        log("cloud status failed:", str(e)[:120])
     log(f"NTM: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
 
 
