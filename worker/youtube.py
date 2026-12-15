@@ -27,7 +27,7 @@ BRAND_SCOPES = {"cpf": SCOPES + ["https://www.googleapis.com/auth/youtube"], "nt
 
 
 # Uploads for these brands are refused unless the token belongs to this exact channel.
-EXPECTED_CHANNEL = {"ntm": "UC434X68q4v_NdAbisom1WjA"}
+EXPECTED_CHANNEL = {"ntm": "UC434X68q4v_NdAbisom1WjA", "cpf": "UCvXLAcE27tCBbN7VuhTH4mQ"}
 
 
 def check_channel(brand: str) -> str:
