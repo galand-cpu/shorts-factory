@@ -317,7 +317,9 @@ def poll_cancels(brand: str = "ntm"):
     done = []
     for msg_id, _word, vid in notify.poll_cancels():
         try:
-            r = cancel_video(vid, brand)
+            owner = next((j.get("brand", brand) for j in (pipeline.load_job(p.parent.name) for p in pipeline.OUTPUT.glob("*/job.json"))
+                          if j and j.get("youtube_id") == vid), brand)
+            r = cancel_video(vid, owner)
             done.append({"youtube_id": vid, "ideaId": r.get("ideaId", "")})
             notify.send("Cancelled - stays private", f"Video {vid} will not go public.", tags="no_entry")
         except HTTPException as e:

@@ -54,6 +54,7 @@ from fastapi.testclient import TestClient  # noqa: E402
 from worker import app as A, notify, pipeline, youtube  # noqa: E402
 
 C = TestClient(A.app, headers={"X-CPF-Token": os.environ["WORKER_TOKEN"]})
+CPF_SLOTS = ["09:00", "12:00", "17:00"]   # Toronto time, when buyers are at work
 NEW_MEDIA = ROOT / "output" / "_new_media.txt"   # job ids whose social.mp4 this run uploads as an artifact
 
 
@@ -163,12 +164,9 @@ def produce_ntm() -> None:
 
 # ------------------------------------------------------------------ CanPolymer (was CPF 01 + CPF 02)
 def produce_cpf(upload: bool = True) -> None:
-    from datetime import date
-    made = [j for j in (json.loads(p.read_text(encoding="utf-8"))
-                        for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"))
-            if j.get("brand") == "cpf" and j.get("status") != "failed"]
-    if len(made) >= 3:
-        log(f"CPF: nothing to do (made today {len(made)})")
+    st = api("GET", "/auto/today", params={"brand": "cpf", "max": 3})
+    if st["done"] and upload:
+        log(f"CPF: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
         return
     q = api("GET", "/queue/cpf")
     if q["need"] and upload:
@@ -192,16 +190,10 @@ def produce_cpf(upload: bool = True) -> None:
     log(f"CPF: ready - {job.get('title')} (QA ok)")
     if not upload:
         return
-    s = json.loads((pipeline.job_dir(job["job_id"]) / "script.json").read_text(encoding="utf-8"))
-    res = youtube.upload(pipeline.job_dir(job["job_id"]) / "final.mp4", s["title"][:90] + " #Shorts",
-                         (s.get("description") or s.get("summary", "")) + "\n\n" + A.FOOTER["cpf"],
-                         s.get("tags", []), "private", brand="cpf")
-    job = pipeline.load_job(job["job_id"])
-    job.update(status="awaiting", step="awaiting approval (phone)", **res)
-    pipeline.save_job(job)
+    # automatic like Notice the Mind: scheduled in the next free business-hours slot, Cancel on the phone
+    res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": CPF_SLOTS, "min_hours": 5})
     keep_media(job["job_id"])
-    notify.approval_request(s["title"], job["approve_code"], res["youtube_id"])
-    log(f"CPF: uploaded private {res['youtube_id']}, approval request sent (code {job['approve_code']})")
+    log(f"CPF: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
 
 
 # ------------------------------------------------------------------ phone taps + social posts (was NTM 04)
