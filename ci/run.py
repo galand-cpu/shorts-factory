@@ -16,6 +16,7 @@ import os
 import secrets
 import sys
 import time
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -74,8 +75,20 @@ def api(method: str, path: str, **kw) -> dict:
     return r.json()
 
 
-def gateway(path: str, body: dict, timeout: int = 330) -> dict:
-    """The cloud n8n (ideas, scripts) through its token-protected GitHub gateway."""
+def gateway(path: str, body: dict, timeout: int = 330, tries: int = 3) -> dict:
+    """The cloud n8n (ideas, scripts) via its token-protected gateway. Gemini is sometimes briefly
+    overloaded (the cloud answers 500/503), so retry a few times, 90 s apart."""
+    for i in range(tries):
+        try:
+            return _gateway_once(path, body, timeout)
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or i == tries - 1:
+                raise
+            log(f"cloud busy ({e.code}) on {path}, retrying in 90 s")
+            time.sleep(90)
+
+
+def _gateway_once(path: str, body: dict, timeout: int) -> dict:
     req = urllib.request.Request(os.environ["GATEWAY_URL"].rstrip("/") + "/" + path, method="POST",
                                  data=json.dumps(body).encode("utf-8"),
                                  headers={"Content-Type": "application/json",
