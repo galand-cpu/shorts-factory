@@ -9,7 +9,7 @@
   "given_script": true,
   "ideaId": "idea-2026-12-14-64188",
   "idea_code": "I7F78",
-  "updated": "2026-12-16T13:17:38",
+  "updated": "2026-12-16T13:28:23",
   "title": "The 4 Hidden Levels of Mental Armor",
   "summary": "The 4 Hidden Levels of Mental Armor Against Manipulation",
   "sources": [
@@ -24,10 +24,12 @@
   "privacy": "private",
   "publish_at": "2026-12-16T18:00:00Z",
   "ig_due": "2026-12-16T18:00:00Z",
-  "ig_status": "waiting",
-  "ig_tries": 2,
+  "ig_status": "failed",
+  "ig_tries": 3,
   "fb_due": "2026-12-16T18:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "49725976535"
+  "media_run": "49725976535",
+  "fb_video_id": "2197087707557316",
+  "fb_url": "https://www.facebook.com/reel/2197087707557316"
 }
