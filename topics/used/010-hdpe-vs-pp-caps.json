@@ -1,0 +1,86 @@
+{
+  "slug": "hdpe-vs-pp-caps",
+  "title": "HDPE or PP for bottle caps?",
+  "summary": "PP caps handle heat and give a stiff, hinge-friendly closure; HDPE caps are tough, flexible and seal well.",
+  "description": "Both PP and HDPE are used for closures. PP is stiffer, handles higher temperatures (hot-fill) and makes good living hinges. HDPE is tougher and more flexible, which helps seal on carbonated and dairy bottles. Choose by product, temperature and seal design.",
+  "tags": [
+    "bottle caps",
+    "closures",
+    "HDPE",
+    "polypropylene",
+    "packaging",
+    "plastic resin"
+  ],
+  "sources": [
+    "General closure resin descriptions for PP and HDPE"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Every bottle cap is P P or H D P E. Here is how to choose.",
+      "show": "Every bottle cap is PP or HDPE. Here is how to choose.",
+      "scene": {
+        "type": "hook",
+        "left": "PP",
+        "right": "HDPE",
+        "sub": "Closure resins"
+      }
+    },
+    {
+      "id": "pp",
+      "say": "P P is stiffer and handles heat, so it suits hot filled products and flip top hinges.",
+      "show": "PP is stiffer and handles heat, so it suits hot-filled products and flip-top hinges.",
+      "scene": {
+        "type": "chips",
+        "kicker": "PP caps",
+        "headline": "Stiff + heat",
+        "chips": [
+          "Hot-fill",
+          "Flip-top hinges"
+        ]
+      }
+    },
+    {
+      "id": "hdpe",
+      "say": "H D P E is tougher and more flexible, so it helps seal milk and soda bottles.",
+      "show": "HDPE is tougher and more flexible, so it helps seal milk and soda bottles.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "HDPE caps",
+        "headline": "Tough + seals",
+        "chips": [
+          "Dairy",
+          "Carbonated drinks"
+        ]
+      }
+    },
+    {
+      "id": "pick",
+      "say": "Choose by the product, the fill temperature, and how the cap must seal.",
+      "show": "Choose by the product, the fill temperature, and how the cap must seal.",
+      "scene": {
+        "type": "compare",
+        "title": "Quick pick",
+        "unit": "check with your supplier",
+        "left": {
+          "label": "PP",
+          "value": "Heat"
+        },
+        "right": {
+          "label": "HDPE",
+          "value": "Seal"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Making caps? Get the right closure grade from CanPolymer.",
+      "show": "Making caps? Get the right closure grade from CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "The right resin for every cap."
+      }
+    }
+  ]
+}

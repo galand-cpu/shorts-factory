@@ -1,0 +1,85 @@
+{
+  "slug": "pp-vs-hdpe-living-hinges",
+  "title": "PP vs HDPE: Why Living Hinges Need Polypropylene",
+  "summary": "Polypropylene provides the molecular alignment needed for living hinges to flex millions of times without cracking unlike HDPE.",
+  "description": "Molding durable living hinges requires high flex fatigue resistance that polypropylene delivers through flow-induced molecular orientation. High-density polyethylene is prone to environmental stress cracking under repeated bending cycles. Hinge life and flex performance vary by resin grade and part design.",
+  "tags": [
+    "injection molding",
+    "polypropylene",
+    "HDPE",
+    "living hinge",
+    "plastic resin",
+    "CanPolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D1693",
+    "Plastics Engineering Handbook"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Molding a living hinge? Pick P P over H D P E every single time.",
+      "show": "Molding a living hinge? Pick PP over HDPE every single time.",
+      "scene": {
+        "type": "hook",
+        "left": "PP",
+        "right": "HDPE",
+        "sub": "Living Hinge Performance",
+        "value": "1M+ flex"
+      }
+    },
+    {
+      "id": "molecularalignment",
+      "say": "Polypropylene molecules orient along the flow path, creating fatigue resistance that withstands over one million continuous flex cycles.",
+      "show": "Polypropylene molecules orient along the flow path, creating fatigue resistance that withstands over 1,000,000 continuous flex cycles.",
+      "scene": {
+        "type": "stat",
+        "headline": "Flex Fatigue Life",
+        "kicker": "PP Chain Alignment",
+        "value": "1M+ flex"
+      }
+    },
+    {
+      "id": "hdpestresscracking",
+      "say": "H D P E quickly suffers from environmental stress cracking under repetitive bending, snapping after only dozens of cycles.",
+      "show": "HDPE quickly suffers from environmental stress cracking under repetitive bending, snapping after only dozens of cycles.",
+      "scene": {
+        "type": "compare",
+        "title": "Hinge Fatigue Resistance",
+        "unit": "Flex Cycles to Failure",
+        "value": "1M+ flex",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "toolingrules",
+      "say": "To prevent hinge failure, mold P P hot, keep wall thickness near point five millimetres, and flex immediately after ejection.",
+      "show": "To prevent hinge failure, mold PP hot, keep wall thickness near 0.5 mm, and flex immediately after ejection.",
+      "scene": {
+        "type": "chips",
+        "headline": "Optimal PP Processing",
+        "kicker": "Hinge Tooling Tips",
+        "value": "1M+ flex"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Source injection moulding grades of P P and polyethylene across Canada at CanPolymer.",
+      "show": "Source injection moulding grades of PP and polyethylene across Canada at CanPolymer.",
+      "scene": {
+        "type": "end",
+        "value": "1M+ flex",
+        "line": "Talk to CanPolymer."
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-16"
+}
