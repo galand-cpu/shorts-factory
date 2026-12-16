@@ -1,0 +1,31 @@
+{
+  "job_id": "2026-12-16-0026",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "659194",
+  "created": "2026-12-16T00:26:28",
+  "given_script": false,
+  "updated": "2026-12-16T00:28:10",
+  "title": "LLDPE vs LDPE: which film resin do you need?",
+  "summary": "LLDPE gives tougher, more puncture-resistant film; LDPE runs easily and gives good clarity; many films blend both.",
+  "sources": [
+    "General grade descriptions for LDPE and LLDPE film resins"
+  ],
+  "slug": "lldpe-vs-ldpe",
+  "duration_s": 26.1,
+  "lufs": -12.1,
+  "scheduled": true,
+  "youtube_id": "YezejK4qvd0",
+  "youtube_url": "https://youtube.com/shorts/YezejK4qvd0",
+  "privacy": "private",
+  "publish_at": "2026-12-16T22:00:00Z",
+  "ig_due": "2026-12-16T22:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-16T22:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49725976535"
+}

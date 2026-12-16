@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-16-0023-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "92E6AD",
+  "created": "2026-12-16T00:23:35",
+  "given_script": true,
+  "ideaId": "idea-2026-12-14-64188",
+  "idea_code": "I7F78",
+  "updated": "2026-12-16T00:26:27",
+  "title": "The 4 Hidden Levels of Mental Armor",
+  "summary": "The 4 Hidden Levels of Mental Armor Against Manipulation",
+  "sources": [
+    "The framework draws on George Vaillant's hierarchy of psychological defense mechanisms (contrasting immature, introjective defenses with mature cognitive coping) combined with cognitive defusion from Acceptance and Commitment Therapy (ACT) and cognitive reappraisal in emotion regulation (Gross, 1998). Level 4 utilizes Socratic questioning and reflective listening techniques often taught in assertiveness training to de-escalate manipulative confrontations without emotional reactivity. 'Mental armor' is an explanatory metaphor for these validated psychological stages."
+  ],
+  "slug": "the-4-hidden-levels-of-mental-armor",
+  "duration_s": 60.8,
+  "lufs": -13.1,
+  "scheduled": true,
+  "youtube_id": "WPzTJ5M1UWI",
+  "youtube_url": "https://youtube.com/shorts/WPzTJ5M1UWI",
+  "privacy": "private",
+  "publish_at": "2026-12-16T18:00:00Z",
+  "ig_due": "2026-12-16T18:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-16T18:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49725976535"
+}

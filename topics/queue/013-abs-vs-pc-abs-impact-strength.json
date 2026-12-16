@@ -1,0 +1,84 @@
+{
+  "slug": "abs-vs-pc-abs-impact-strength",
+  "title": "ABS vs PC-ABS: Impact Strength Under Stress",
+  "summary": "Compare ABS and polycarbonate blended ABS for impact resistance in structural parts.",
+  "description": "Understand when to upgrade from neat ABS to PC-ABS for higher impact resistance and structural rigidity in molded enclosures. Actual property ranges vary by specific resin grade and reinforcement level.",
+  "tags": [
+    "ABS",
+    "PC-ABS",
+    "injection molding",
+    "engineering plastics",
+    "impact strength"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D256 Izod test standards"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Standard A B S and P C A B S look identical in the bin, but under a drop test, their limits diverge fast.",
+      "show": "Standard ABS and PC-ABS look identical in the bin, but under a drop test, their limits diverge fast.",
+      "scene": {
+        "type": "hook",
+        "left": "ABS",
+        "right": "PC-ABS",
+        "sub": "Impact Strength Battle",
+        "unit": "Izod Impact",
+        "value": "kJ/m2"
+      }
+    },
+    {
+      "id": "body1",
+      "say": "Neat A B S gives you easy flow and a glossy finish, with notched Izod impact around two hundred joules per meter.",
+      "show": "Neat ABS gives you easy flow and a glossy finish, with notched Izod impact around 200 J/m.",
+      "scene": {
+        "type": "stat",
+        "headline": "Neat ABS Impact",
+        "kicker": "Standard Grade",
+        "note": "Values vary by grade",
+        "value": "200 J"
+      }
+    },
+    {
+      "id": "body2",
+      "say": "Blend in polycarbonate and impact resistance jumps significantly, often exceeding six hundred joules per meter for tough grades.",
+      "show": "Blend in polycarbonate and impact resistance jumps significantly, often exceeding 600 J/m for tough grades.",
+      "scene": {
+        "type": "stat",
+        "headline": "PC-ABS Blend",
+        "kicker": "High Impact",
+        "note": "Values vary by grade",
+        "value": "600 J"
+      }
+    },
+    {
+      "id": "body3",
+      "say": "Choose straight A B S for consumer housings, or step up to P C A B S when your structural part demands extreme toughness.",
+      "show": "Choose straight ABS for consumer housings, or step up to PC-ABS when your structural part demands extreme toughness.",
+      "scene": {
+        "type": "compare",
+        "title": "Application Guide",
+        "unit": "Select Resin",
+        "left": {
+          "label": "ABS",
+          "value": "Housing"
+        },
+        "right": {
+          "label": "PC-ABS",
+          "value": "Structural"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need the right structural resin? Contact CanPolymer for expert material selection today.",
+      "show": "Need the right structural resin? Contact CanPolymer for expert material selection today.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer for resin specs."
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-16"
+}
