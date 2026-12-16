@@ -1,0 +1,31 @@
+{
+  "job_id": "2026-12-16-1023",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "4A7979",
+  "created": "2026-12-16T10:23:49",
+  "given_script": false,
+  "updated": "2026-12-16T10:25:48",
+  "title": "How plastic gets its colour: masterbatch explained",
+  "summary": "Masterbatch is concentrated colour in pellet form, mixed with natural resin at a small let-down ratio.",
+  "sources": [
+    "General description of colour masterbatch and let-down ratios (ratios vary by product)"
+  ],
+  "slug": "what-is-masterbatch",
+  "duration_s": 24.8,
+  "lufs": -12.0,
+  "scheduled": true,
+  "youtube_id": "Vwrgyd9a1G8",
+  "youtube_url": "https://youtube.com/shorts/Vwrgyd9a1G8",
+  "privacy": "private",
+  "publish_at": "2026-12-17T14:00:00Z",
+  "ig_due": "2026-12-17T14:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-17T14:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49831883560"
+}

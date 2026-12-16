@@ -1,0 +1,87 @@
+{
+  "slug": "what-is-masterbatch",
+  "title": "How plastic gets its colour: masterbatch explained",
+  "summary": "Masterbatch is concentrated colour in pellet form, mixed with natural resin at a small let-down ratio.",
+  "description": "Masterbatch is pigment or additive concentrated in a carrier resin and supplied as pellets. Moulders mix a small amount, often a few percent, into natural resin at the machine. The let-down ratio on the masterbatch data sheet tells you how much to add.",
+  "tags": [
+    "masterbatch",
+    "plastic colour",
+    "colour concentrate",
+    "injection molding",
+    "plastic resin"
+  ],
+  "sources": [
+    "General description of colour masterbatch and let-down ratios (ratios vary by product)"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Most plastic pellets start out clear or white. So where does the colour come from?",
+      "show": "Most plastic pellets start out clear or white. So where does the colour come from?",
+      "scene": {
+        "type": "stat",
+        "kicker": "Plastic colour",
+        "headline": "Masterbatch",
+        "value": "2-4%",
+        "note": "a typical let-down ratio"
+      }
+    },
+    {
+      "id": "what",
+      "say": "Masterbatch is pigment packed into pellets, in the same kind of resin.",
+      "show": "Masterbatch is pigment packed into pellets, in the same kind of resin.",
+      "scene": {
+        "type": "chips",
+        "kicker": "Masterbatch",
+        "headline": "Colour in pellets",
+        "chips": [
+          "Pigment",
+          "Carrier resin"
+        ]
+      }
+    },
+    {
+      "id": "mix",
+      "say": "At the machine, a small amount is mixed into natural resin, often just a few percent.",
+      "show": "At the machine, a small amount is mixed into natural resin, often just a few percent.",
+      "scene": {
+        "type": "compare",
+        "title": "Mix at the machine",
+        "unit": "check the data sheet",
+        "left": {
+          "label": "Natural",
+          "value": "~97%"
+        },
+        "right": {
+          "label": "Colour",
+          "value": "~3%"
+        }
+      }
+    },
+    {
+      "id": "more",
+      "say": "Masterbatch can also add things like U V protection or anti static.",
+      "show": "Masterbatch can also add things like UV protection or anti-static.",
+      "scene": {
+        "type": "chips",
+        "side": "right",
+        "kicker": "Not just colour",
+        "headline": "Additives too",
+        "chips": [
+          "UV protection",
+          "Anti-static",
+          "Slip"
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "say": "Get natural resin that takes colour evenly, from CanPolymer.",
+      "show": "Get natural resin that takes colour evenly, from CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "Colour starts with clean resin."
+      }
+    }
+  ]
+}
