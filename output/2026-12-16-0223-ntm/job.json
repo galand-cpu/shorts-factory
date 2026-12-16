@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-16-0223-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "38682D",
+  "created": "2026-12-16T02:23:45",
+  "given_script": true,
+  "ideaId": "idea-2026-12-14-57975",
+  "idea_code": "I2B26",
+  "updated": "2026-12-16T02:27:27",
+  "title": "Protect Yourself from False Intimacy",
+  "summary": "The false vulnerability trap: why toxic peers overshare early to extract your secrets",
+  "sources": [
+    "Based on Gouldner's Norm of Reciprocity (1960) and Altman and Taylor's Social Penetration Theory (1973). The script addresses the manipulation tactic colloquially known as manufactured intimacy or forced boundary crossing, where calculated self-disclosure is used prematurely to induce reciprocal vulnerability for social leverage. The term 'manufactured intimacy' is a descriptive behavioral communication framework rather than a clinical diagnostic category."
+  ],
+  "slug": "protect-yourself-from-false-intimacy",
+  "duration_s": 60.3,
+  "lufs": -13.1,
+  "scheduled": true,
+  "youtube_id": "Kcyhrelq8ro",
+  "youtube_url": "https://youtube.com/shorts/Kcyhrelq8ro",
+  "privacy": "private",
+  "publish_at": "2026-12-17T00:00:00Z",
+  "ig_due": "2026-12-17T00:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-17T00:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49743226384"
+}
