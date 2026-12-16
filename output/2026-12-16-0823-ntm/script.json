@@ -1,0 +1,125 @@
+{
+  "slug": "why-one-appointment-freezes-your-entire-day",
+  "title": "Why One Appointment Freezes Your Entire Day",
+  "description": "Discover why an afternoon appointment paralyzes your entire morning and how waiting mode actually works. Learn how to reclaim your time from cognitive anchors.",
+  "tags": [
+    "waiting mode",
+    "adhd",
+    "psychology",
+    "executive function",
+    "productivity",
+    "mental health",
+    "brain hacks"
+  ],
+  "summary": "Why having an afternoon appointment paralyzes your entire morning into waiting mode",
+  "sources": [
+    "Waiting mode is a recognized phenomenon in clinical psychology and executive functioning literature, often linked to anticipatory anxiety, prospective memory load, and task-switching costs (frequently documented in ADHD and neurodivergent executive dysfunction models, e.g., Russell Barkley's work on working memory and time horizons). The script simplifies this as working memory guarding against missed commitments. Note: 'Waiting mode' is widely used in clinical psychoeducation, though it is a descriptive operational term rather than a formal DSM diagnosis (needs checking if framed as a standalone clinical disorder)."
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "say": "If you have plans at three, you literally cannot do anything all morning.",
+      "show": "If you have plans at three, you literally cannot do anything all morning.",
+      "scene": {
+        "type": "big",
+        "kicker": "The Trap",
+        "headline": "Morning *Paralysis*",
+        "sub": "If plans ruin your entire day"
+      }
+    },
+    {
+      "id": "l2",
+      "say": "You sit frozen, checking the clock every ten minutes, feeling intensely guilty for wasting time.",
+      "show": "You sit frozen, checking the clock every ten minutes, feeling intensely guilty for wasting time.",
+      "scene": {
+        "type": "chips",
+        "kicker": "The Habit",
+        "headline": "Why You Freeze",
+        "chips": [
+          "Checking the clock",
+          "Wasting hours",
+          "Guilt"
+        ],
+        "side": "right"
+      }
+    },
+    {
+      "id": "l3",
+      "say": "Psychologists call this waiting mode, and you are not just being lazy.",
+      "show": "Psychologists call this waiting mode, and you are not just being lazy.",
+      "scene": {
+        "type": "big",
+        "kicker": "The Truth",
+        "headline": "Not *Lazy*",
+        "sub": "Psychologists call this waiting mode"
+      }
+    },
+    {
+      "id": "l4",
+      "say": "Your executive function treats an upcoming event as a high-stakes cognitive anchor.",
+      "show": "Your executive function treats an upcoming event as a high-stakes cognitive anchor.",
+      "scene": {
+        "type": "big",
+        "kicker": "The Brain",
+        "headline": "Cognitive *Anchor*",
+        "sub": "Your executive function treats events as high"
+      }
+    },
+    {
+      "id": "l5",
+      "say": "Because deep tasks require full mental immersion, your working memory refuses to start them. Your brain genuinely fears that getting absorbed in real work will make you miss your appointment.",
+      "show": "Because deep tasks require full mental immersion, your working memory refuses to start them. Your brain genuinely fears that getting absorbed in real work will make you miss your appointment.",
+      "scene": {
+        "type": "compare",
+        "title": "Fear of Immersion",
+        "left": {
+          "label": "Deep Work",
+          "value": "Blocked"
+        },
+        "right": {
+          "label": "Brain",
+          "value": "Fearful"
+        },
+        "note": "Working memory refuses to start tasks"
+      }
+    },
+    {
+      "id": "l6",
+      "say": "To protect you, your nervous system triggers an anticipatory freeze, keeping you on passive alert.",
+      "show": "To protect you, your nervous system triggers an anticipatory freeze, keeping you on passive alert.",
+      "scene": {
+        "type": "big",
+        "kicker": "Nervous System",
+        "headline": "Anticipatory *Freeze*",
+        "sub": "Keeping you on passive alert"
+      }
+    },
+    {
+      "id": "l7",
+      "say": "Outsourcing the alert to a loud external timer frees your brain from holding the clock. Without that safe external signal, you stay stuck in the exact trap where...",
+      "show": "Outsourcing the alert to a loud external timer frees your brain from holding the clock. Without that safe external signal, you stay stuck in the exact trap where...",
+      "scene": {
+        "type": "compare",
+        "title": "The Solution",
+        "left": {
+          "label": "External Timer",
+          "value": "Freedom"
+        },
+        "right": {
+          "label": "No Signal",
+          "value": "Stuck"
+        },
+        "note": "Stop holding the clock in your head"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Follow Notice the Mind, so you see it first.",
+      "show": "Follow Notice the Mind, so you see it first.",
+      "scene": {
+        "type": "end",
+        "line": "Break the waiting mode trap."
+      }
+    }
+  ]
+}

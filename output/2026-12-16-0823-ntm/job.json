@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-16-0823-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "19A363",
+  "created": "2026-12-16T08:23:59",
+  "given_script": true,
+  "ideaId": "idea-2026-12-14-37205",
+  "idea_code": "I054A",
+  "updated": "2026-12-16T08:28:19",
+  "title": "Why One Appointment Freezes Your Entire Day",
+  "summary": "Why having an afternoon appointment paralyzes your entire morning into waiting mode",
+  "sources": [
+    "Waiting mode is a recognized phenomenon in clinical psychology and executive functioning literature, often linked to anticipatory anxiety, prospective memory load, and task-switching costs (frequently documented in ADHD and neurodivergent executive dysfunction models, e.g., Russell Barkley's work on working memory and time horizons). The script simplifies this as working memory guarding against missed commitments. Note: 'Waiting mode' is widely used in clinical psychoeducation, though it is a descriptive operational term rather than a formal DSM diagnosis (needs checking if framed as a standalone clinical disorder)."
+  ],
+  "slug": "why-one-appointment-freezes-your-entire-day",
+  "duration_s": 57.7,
+  "lufs": -13.0,
+  "scheduled": true,
+  "youtube_id": "rKaT8oCWzz0",
+  "youtube_url": "https://youtube.com/shorts/rKaT8oCWzz0",
+  "privacy": "private",
+  "publish_at": "2026-12-17T13:00:00Z",
+  "ig_due": "2026-12-17T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-17T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49806826821"
+}
