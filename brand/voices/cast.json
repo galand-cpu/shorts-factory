@@ -1,0 +1,54 @@
+{
+ "cpf_narrator": {
+  "voice": "Male, mid forties, North American accent. Low, warm, confident documentary narrator. Measured pace, dry authority, close to the microphone.",
+  "text": "Every shipment tells two stories. The one on the invoice, and the one in the box."
+ },
+ "cpf_buyer": {
+  "voice": "Female, late thirties, North American accent. Calm, sharp, precise professional buyer. Controlled, slightly skeptical, never raises her voice.",
+  "text": "I read the whole contract last night. So let's start with page nine, shall we?"
+ },
+ "cpf_rep": {
+  "voice": "Male, early fifties, North American accent. Smooth, fast-talking salesman, overly friendly, a little too confident.",
+  "text": "My friend, for you? Best price in the country. You will not find better, trust me."
+ },
+ "cpf_plant": {
+  "voice": "Male, late fifties, North American accent. Gruff, tired factory plant manager with a gravelly voice. Blunt and direct.",
+  "text": "Line four is down again. That's the third time this week, and I want to know why."
+ },
+ "ntm_narrator": {
+  "voice": "Female, early thirties, North American accent. Intimate, curious storyteller with a low, soft voice. Wry, a hint of suspense, natural pauses.",
+  "text": "You have done this before. You just never noticed the moment it happened."
+ },
+ "ntm_him": {
+  "voice": "Male, late twenties, North American accent. Ordinary, likeable guy. Conversational, slightly anxious, expressive.",
+  "text": "Okay, so, I might have said something stupid. Like, really stupid."
+ },
+ "ntm_her": {
+  "voice": "Female, late twenties, North American accent. Bright, quick, expressive, natural conversational tone.",
+  "text": "Wait, hold on. You actually told her that? To her face?"
+ },
+ "ntm_elder": {
+  "voice": "Male, around seventy, North American accent. Gentle, slow, amused grandfatherly voice with a slight rasp.",
+  "text": "I was exactly like you once. It took me forty years to see it."
+ },
+ "cpf_engineer": {
+  "voice": "Female, early forties, North American accent. Clear, composed laboratory engineer. Precise and quietly confident, a slightly low voice.",
+  "text": "I ran it twice. Same machine, same settings, and two very different answers."
+ },
+ "cpf_driver": {
+  "voice": "Male, early forties, North American accent. Relaxed truck driver with a deep, rough, unhurried voice. Dry humour.",
+  "text": "I just drive the truck, boss. What's inside the bags is between you and them."
+ },
+ "ntm_boss": {
+  "voice": "Male, mid fifties, North American accent. Deep, formal, slow office manager. Accidentally intimidating, very even tone.",
+  "text": "Do you have a minute? Close the door behind you, please. It won't take long."
+ },
+ "ntm_friend": {
+  "voice": "Female, early twenties, North American accent. Playful, teasing, energetic best friend with a slightly raspy voice.",
+  "text": "Oh my god, you are doing it again. You are literally doing it right now!"
+ },
+ "ntm_brain": {
+  "voice": "Male cartoon character, high-pitched, nasal, frantic and dramatic. Talks fast, always on the edge of panic, very expressive and funny.",
+  "text": "This is bad. This is so bad! Everybody stay calm! I am not calm! Nobody is calm!"
+ }
+}
