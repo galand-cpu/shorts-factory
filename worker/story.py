@@ -27,7 +27,7 @@ PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street"
 MOODS = {"calm", "happy", "smug", "worried", "panic", "angry", "sad", "shocked", "bored", "thinking", "embarrassed"}
 # character voice -> (Kokoro voice, speed). Qwen uses brand/voices/<name>.wav when it exists.
 VOICES = {"cpf_narrator": ("bm_george", 1.04), "cpf_buyer": ("af_heart", 1.05), "cpf_rep": ("am_puck", 1.1), "cpf_plant": ("am_onyx", 1.05),
-          "cpf_engineer": ("af_bella", 1.05), "cpf_driver": ("am_fenrir", 1.05), "ntm_narrator": ("am_michael", 1.06), "ntm_him": ("am_liam", 1.1),
+          "cpf_engineer": ("af_bella", 1.05), "cpf_driver": ("am_fenrir", 1.05), "ntm_narrator": ("af_bella", 1.04), "ntm_him": ("am_liam", 1.1),
           "ntm_her": ("af_nova", 1.1), "ntm_elder": ("bm_fable", 1.0), "ntm_boss": ("bm_george", 1.05), "ntm_friend": ("af_sky", 1.1), "ntm_brain": ("am_adam", 1.2)}
 
 
@@ -329,6 +329,38 @@ def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> Non
 <script src="assets/{brand}.js"></script><script src="assets/kit.js"></script>
 <script>const tl=gsap.timeline({{paused:true}}),clk={{t:0}};tl.to(clk,{{t:{total},duration:{total},ease:"none",onUpdate:()=>paint(tl.time())}},0);window.__timelines=window.__timelines||{{}};window.__timelines["main"]=tl;</script>
 </body></html>''', encoding="utf-8")
+
+
+def looks_ok(video: Path, timing: dict) -> dict:
+    """Automatic picture check: every shot must show something, and neighbouring shots must not be the same picture."""
+    import io
+    from PIL import Image
+    pics = []
+    for l in timing["lines"]:
+        at = l["s"] + min(1.6, l["d"] * .7)
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{at:.2f}", "-i", str(video), "-frames:v", "1", "-vf", "scale=90:160", "-f", "image2pipe", "-c:v", "png", "-"], capture_output=True)
+        pics.append(np.asarray(Image.open(io.BytesIO(r.stdout)).convert("RGB"), dtype="float32"))
+    flat = [i + 1 for i, p in enumerate(pics) if p[:105].std() < 9]
+    if flat:
+        raise StoryError(f"shot {flat} is almost empty")
+    diff = [float(np.abs(a - b).mean()) for a, b in zip(pics, pics[1:])]
+    if sum(d > 12 for d in diff) < len(diff) * .5:
+        raise StoryError("too many shots look the same")
+    return {"shots": len(pics), "shot_change": round(float(np.mean(diff)), 1)}
+
+
+def make(s: dict, brand: str, d: Path) -> dict:
+    """Story -> d/final.mp4 (before the shared QA in pipeline.run_job). Raises if any check fails."""
+    from .pipeline import HF, NPX
+    (d / "voice").mkdir(parents=True, exist_ok=True)
+    engine = make_voices(s, brand, d / "voice")
+    timing = mix(s, brand, d / "voice", d / "narration.wav")
+    (d / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
+    shutil.rmtree(d / "project", ignore_errors=True)
+    build(s, brand, timing, d / "narration.wav", d / "project")
+    _run([NPX, "--yes", HF, "check", "--json"], cwd=str(d / "project"), timeout=900)
+    _run([NPX, "--yes", HF, "render", "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)
+    return {"voice_engine": engine, **looks_ok(d / "final.mp4", timing)}
 
 
 if __name__ == "__main__":      # python -m worker.story <brand> <story.json> <folder>: voices + project, no render

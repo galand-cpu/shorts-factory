@@ -375,6 +375,58 @@ def produce_cpf(upload: bool = True) -> None:
     log(f"CPF: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
 
 
+# ------------------------------------------------------------------ story episodes (both channels)
+def write_story(brand: str) -> dict:
+    from worker import writer
+
+    def ask(request: dict) -> str:
+        r = gateway("story", {"request": request}, timeout=600, tries=2)
+        log(f"{brand.upper()} story draft by {r.get('via')}")
+        return r["text"]
+    return writer.write(brand, ask)
+
+
+def make_story(brand: str) -> dict:
+    """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
+    from ci import voice_lab
+    from worker import writer
+    s = write_story(brand)
+    log(f"{brand.upper()} story: {s['title']} | {s.get('plot', '')}")
+    try:
+        voice_lab.setup()
+    except Exception as e:  # noqa: BLE001 - Kokoro takes over
+        log("expressive voices could not be set up:", str(e)[:200])
+    job = pipeline.new_job(brand, s, {"ideaId": "story-" + s["slug"]})
+    A._launch(job)
+    job = wait_job(job["job_id"])
+    if job["status"] != "ready":
+        raise RuntimeError(f"{brand} story failed at {job.get('step')}: {str(job.get('error'))[:500]}")
+    writer.remember(s)
+    log(f"{brand.upper()} story ready: {job.get('duration_s')} s, voices {job.get('voice_engine')}, shots {job.get('shots')}, change {job.get('shot_change')}")
+    return job
+
+
+def test_stories() -> int:
+    """Preview episodes only: no uploads, nothing saved to the channels."""
+    import shutil
+    done = 0
+    for brand in ("cpf", "ntm", "cpf", "ntm"):
+        try:
+            job = make_story(brand)
+            d = pipeline.job_dir(job["job_id"])
+            shutil.copy(d / "final.mp4", d / "preview.mp4")      # full quality for the owner to judge
+            side = ROOT / "output" / f"{job['job_id']}"
+            log("story file:", json.dumps(json.loads((side / "script.json").read_text(encoding="utf-8")), ensure_ascii=True)[:6000])
+            heard = side / "voice" / "heard.json"
+            if heard.exists():
+                log("listen check:", heard.read_text(encoding="utf-8").replace("\n", "")[:3000])
+            done += 1
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()} STORY FAILED:", str(e)[:800])
+    log(f"{done} of 4 preview episodes made")
+    return 0 if done else 1
+
+
 # ------------------------------------------------------------------ phone taps + social posts (was NTM 04)
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k):
@@ -480,8 +532,7 @@ def main() -> int:
     elif cmd == "poll":
         poll()
     elif cmd == "test" and os.environ.get("ONLY_BRAND") == "ntm":   # branch-only: voice test
-        from ci import voice_lab
-        return voice_lab.design()
+        return test_stories()
     elif cmd == "test":
         produce_cpf(upload=False)
     return 0 if ok else 1
