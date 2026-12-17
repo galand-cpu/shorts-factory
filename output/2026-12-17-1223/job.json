@@ -1,0 +1,32 @@
+{
+  "job_id": "2026-12-17-1223",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "3B676B",
+  "created": "2026-12-17T12:23:51",
+  "given_script": false,
+  "updated": "2026-12-17T12:27:19",
+  "title": "ABS vs PC-ABS: Impact Strength Under Stress",
+  "summary": "Compare ABS and polycarbonate blended ABS for impact resistance in structural parts.",
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D256 Izod test standards"
+  ],
+  "slug": "abs-vs-pc-abs-impact-strength",
+  "duration_s": 39.4,
+  "lufs": -11.9,
+  "scheduled": true,
+  "youtube_id": "KOqdsjMdeSE",
+  "youtube_url": "https://youtube.com/shorts/KOqdsjMdeSE",
+  "privacy": "private",
+  "publish_at": "2026-12-18T17:00:00Z",
+  "ig_due": "2026-12-18T17:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-18T17:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50112990930"
+}
