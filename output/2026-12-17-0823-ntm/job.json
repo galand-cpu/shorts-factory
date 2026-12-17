@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-17-0823-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "1D392C",
+  "created": "2026-12-17T08:23:41",
+  "given_script": true,
+  "ideaId": "idea-2026-12-16-81812",
+  "idea_code": "IBE19",
+  "updated": "2026-12-17T08:28:15",
+  "title": "3 Signs You Are Immune to Manipulation",
+  "summary": "Signs you possess natural psychological autonomy that manipulators avoid",
+  "sources": [
+    "The script rests on clinical concepts of high internal locus of evaluation (Carl Rogers), emotional differentiation (Bowen family systems theory), and the informal behavioral defense known in counseling psychology as the 'Gray Rock' technique (extinguishing predatory behavior via non-reactivity and low emotional yield). Needs checking: whether non-reactivity consistently deters high-Machiavellian individuals across all social contexts or occasionally triggers temporary boundary extinction bursts."
+  ],
+  "slug": "3-signs-you-are-immune-to-manipulation",
+  "duration_s": 64.7,
+  "lufs": -13.1,
+  "scheduled": true,
+  "youtube_id": "qyWEdK8wVe0",
+  "youtube_url": "https://youtube.com/shorts/qyWEdK8wVe0",
+  "privacy": "private",
+  "publish_at": "2026-12-18T13:00:00Z",
+  "ig_due": "2026-12-18T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-18T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50062949004"
+}
