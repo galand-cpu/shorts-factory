@@ -105,6 +105,11 @@ def validate(s: dict, brand: str) -> dict:
         for k in {"two": ("a", "b"), "solo": (l.get("focus") or l["who"],), "dream": (l.get("focus") or "a",), "brain": ("brain",), "cards": ("brain",)}.get(l["view"], ()) if brand == "ntm" else ():
             if l["faces"].get(k, "calm") == "calm":      # a face that reacts, even when the writer forgot it
                 l["faces"][k] = face(l.get("how", "") if k == l["who"] else "", l["text"], k == l["who"], n)
+        if brand == "cpf":      # the split-flap board shows at most 8 characters
+            vals = [x.split("|", 1)[1].strip() for x in (l.get("items") or []) if "|" in str(x)] if l["view"] == "versus" else []
+            vals += [str((l.get("hud") or {}).get("value") or "")]
+            if any(len(v) > 8 for v in vals):
+                bad.append(f"line {n + 1}: board values must be at most 7 characters (got {max(vals, key=len)!r})")
         if l.get("phone") == "none":
             l["phone"] = ""
         if brand == "cpf" and l["who"] == "narr" and l["view"] in ("talk", "two"):

@@ -145,6 +145,7 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
 - The last line is the Brain, proving it learned nothing (view end).""" if brand == "ntm" else """
 - The lesson must be shown by what happens, and be technically exact as written below. Do not add technical claims, standards or numbers that are not in the lesson, except simple example prices and quantities.
 - Put every number anybody says or shows into "facts" (e.g. "quoted price $0.58"). For every sum, add it to "math", e.g. {"left":"0.58+0.05","equals":"0.63"}. Set example true if prices, costs or test results are invented.
+- Never invent how a failure works, test conditions or temperatures; only the lesson's own cause may explain the failure. No extremes like "strength zero" or "every bin failed".
 - Say things precisely. Never "one is high, one is low": say high or low in WHAT (melt flow, moisture, price). A buyer must be able to repeat the problem in one sentence.
 - The narrator is never seen: for narr use doc, versus, line, test, map, msg, list or end, never talk or two. narr speaks in full sentences, not a row of one-word questions.
 - There must be a clear price for being wrong: parts scrapped, a line stopped, a truck waiting, a customer calling. The viewer feels it before the answer comes. Each line pushes the problem further; no filler.
