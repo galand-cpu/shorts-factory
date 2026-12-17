@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-17-0223-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "0D2DD9",
+  "created": "2026-12-17T02:23:35",
+  "given_script": true,
+  "ideaId": "idea-2026-12-15-98556",
+  "idea_code": "I88E7",
+  "updated": "2026-12-17T02:26:12",
+  "title": "Every Level Of Psychological Armor \ud83d\udee1\ufe0f #shorts",
+  "summary": "Every Level Of Psychological Armor \ud83d\udee1\ufe0f #shorts",
+  "sources": [
+    "Based on psychological concepts of interpersonal boundary setting, emotional reactivity reduction, and the grey rock method. The tier structure is a pedagogical framing device to make cognitive self-regulation stages engaging. Needs checking on precise neurological correlates of emotional detachment under social stress."
+  ],
+  "slug": "every-level-of-psychological-armor-shorts",
+  "duration_s": 56.5,
+  "lufs": -13.0,
+  "scheduled": true,
+  "youtube_id": "XsnMEgAFubo",
+  "youtube_url": "https://youtube.com/shorts/XsnMEgAFubo",
+  "privacy": "private",
+  "publish_at": "2026-12-18T00:00:00Z",
+  "ig_due": "2026-12-18T00:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-18T00:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50000206363"
+}
