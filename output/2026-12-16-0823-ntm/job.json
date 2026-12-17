@@ -9,7 +9,7 @@
   "given_script": true,
   "ideaId": "idea-2026-12-14-37205",
   "idea_code": "I054A",
-  "updated": "2026-12-16T08:28:19",
+  "updated": "2026-12-17T08:14:03",
   "title": "Why One Appointment Freezes Your Entire Day",
   "summary": "Why having an afternoon appointment paralyzes your entire morning into waiting mode",
   "sources": [
@@ -25,7 +25,7 @@
   "publish_at": "2026-12-17T13:00:00Z",
   "ig_due": "2026-12-17T13:00:00Z",
   "ig_status": "waiting",
-  "ig_tries": 0,
+  "ig_tries": 1,
   "fb_due": "2026-12-17T13:00:00Z",
   "fb_status": "waiting",
   "fb_tries": 0,
