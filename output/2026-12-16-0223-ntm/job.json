@@ -9,7 +9,7 @@
   "given_script": true,
   "ideaId": "idea-2026-12-14-57975",
   "idea_code": "I2B26",
-  "updated": "2026-12-16T19:17:45",
+  "updated": "2026-12-16T19:28:27",
   "title": "Protect Yourself from False Intimacy",
   "summary": "The false vulnerability trap: why toxic peers overshare early to extract your secrets",
   "sources": [
@@ -24,10 +24,12 @@
   "privacy": "private",
   "publish_at": "2026-12-17T00:00:00Z",
   "ig_due": "2026-12-17T00:00:00Z",
-  "ig_status": "waiting",
-  "ig_tries": 2,
+  "ig_status": "failed",
+  "ig_tries": 3,
   "fb_due": "2026-12-17T00:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "49743226384"
+  "media_run": "49743226384",
+  "fb_video_id": "2602915460205814",
+  "fb_url": "https://www.facebook.com/reel/2602915460205814"
 }
