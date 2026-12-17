@@ -1,0 +1,91 @@
+{
+  "slug": "hdpe-mfi-blow-molding",
+  "title": "HDPE Melt Flow for Blow Molding",
+  "summary": "High-density polyethylene blow molding requires a low melt flow index to prevent parison sag.",
+  "description": "Discover why choosing the right melt index for HDPE blow molding prevents parison sag and keeps wall thickness uniform. Ranges and processing parameters vary by grade and part geometry.",
+  "tags": [
+    "HDPE",
+    "blow molding",
+    "melt flow index",
+    "canpolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D1238"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Why does H D P E drop and sag before the mold even closes?",
+      "show": "Why does HDPE drop and sag before the mold even closes?",
+      "scene": {
+        "type": "hook",
+        "left": "SUDDEN",
+        "right": "SAG",
+        "sub": "Parison drop issues",
+        "title": "HDPE Blow Molding",
+        "unit": "Melt Flow",
+        "value": "0.3 MFI"
+      }
+    },
+    {
+      "id": "line2",
+      "say": "For heavy containers, you need a low melt flow index, often near zero point three grams per ten minutes.",
+      "show": "For heavy containers, you need a low melt flow index, often near 0.3 g/10 min.",
+      "scene": {
+        "type": "stat",
+        "headline": "Low Melt Flow",
+        "kicker": "High Viscosity",
+        "note": "Prevents parison sag",
+        "value": "0.3 g"
+      }
+    },
+    {
+      "id": "line3",
+      "say": "Higher melt flow grades cause the hanging tube to stretch under its own weight, leaving thin walls at the top.",
+      "show": "Higher melt flow grades cause the hanging tube to stretch under its own weight, leaving thin walls at the top.",
+      "scene": {
+        "type": "compare",
+        "headline": "Wall Thickness",
+        "kicker": "Weight Control",
+        "note": "Avoid uneven stretching",
+        "title": "Melt Index Impact",
+        "unit": "Grams per 10 min",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "line4",
+      "say": "Match your molecular weight to the part size, because properties vary widely across different extrusion grades.",
+      "show": "Match your molecular weight to the part size, because properties vary widely across different extrusion grades.",
+      "scene": {
+        "type": "chips",
+        "chips": [
+          "Match Weight",
+          "Check Viscosity",
+          "Test Samples"
+        ],
+        "headline": "Grade Selection",
+        "kicker": "Expert Tip",
+        "note": "Varies by grade"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need the right HDPE grade? Contact CanPolymer today.",
+      "show": "Need the right HDPE grade? Contact CanPolymer today.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer today"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-17"
+}

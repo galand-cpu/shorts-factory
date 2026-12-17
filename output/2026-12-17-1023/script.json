@@ -1,0 +1,84 @@
+{
+  "slug": "homo-pp-vs-copo-cold-impact",
+  "title": "Homo-PP vs Co-PP: Impact at Sub-Zero Temperatures",
+  "summary": "Impact copolymer PP prevents brittle cracking in sub-zero applications where homopolymer PP fails.",
+  "description": "Homopolymer polypropylene suffers from brittle failure near freezing due to its glass transition temperature. Switching to an impact copolymer introduces ethylene rubber domains that preserve notched Izod impact down to sub-zero temperatures. Specific impact strength and stiffness properties vary by resin grade.",
+  "tags": [
+    "polypropylene",
+    "homopolymer PP",
+    "copolymer PP",
+    "injection molding",
+    "plastics engineering",
+    "resin selection"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D256",
+    "ISO 179"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Molding thin wall freezer tubs? Standard homo P P containers often shatter on drop tests below zero.",
+      "show": "Molding thin wall freezer tubs? Standard homo-PP containers often shatter on drop tests below 0 \u00b0C.",
+      "scene": {
+        "type": "hook",
+        "left": "HOMO",
+        "right": "COPO",
+        "sub": "Sub-zero impact performance"
+      }
+    },
+    {
+      "id": "glasstrans",
+      "say": "Homo P P provides superior flexural modulus and part clarity, but its glass transition sits around zero degrees Celsius.",
+      "show": "Homo-PP provides superior flexural modulus and part clarity, but its glass transition sits around 0 \u00b0C.",
+      "scene": {
+        "type": "compare",
+        "title": "Glass Transition",
+        "unit": "Deg C",
+        "value": "~0 \u00b0C vs <-20 \u00b0C",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "rubberphase",
+      "say": "Switching to an impact copolymer incorporates dispersed ethylene propylene rubber domains right into the crystalline matrix.",
+      "show": "Switching to an impact copolymer incorporates dispersed ethylene-propylene rubber domains right into the crystalline matrix.",
+      "scene": {
+        "type": "stat",
+        "headline": "Ethylene Rubber",
+        "kicker": "Microstructure",
+        "value": "Matrix"
+      }
+    },
+    {
+      "id": "tradeoffs",
+      "say": "That preserves high notched izod impact down past minus twenty Celsius, though exact values vary by resin grade.",
+      "show": "That preserves high notched Izod impact down past -20 \u00b0C, though exact values vary by resin grade.",
+      "scene": {
+        "type": "chips",
+        "headline": "Toughness Tradeoffs",
+        "kicker": "Key Metrics",
+        "note": "Ranges vary by grade",
+        "value": "78 J/m"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Source consistent homo and copolymer injection grades across Canada with CanPolymer.",
+      "show": "Source consistent homo and copolymer injection grades across Canada with CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "Consistent PP Grades Across Canada"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-15"
+}
