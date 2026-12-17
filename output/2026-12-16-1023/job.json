@@ -7,7 +7,7 @@
   "approve_code": "4A7979",
   "created": "2026-12-16T10:23:49",
   "given_script": false,
-  "updated": "2026-12-16T10:25:48",
+  "updated": "2026-12-17T09:03:17",
   "title": "How plastic gets its colour: masterbatch explained",
   "summary": "Masterbatch is concentrated colour in pellet form, mixed with natural resin at a small let-down ratio.",
   "sources": [
@@ -22,10 +22,14 @@
   "privacy": "private",
   "publish_at": "2026-12-17T14:00:00Z",
   "ig_due": "2026-12-17T14:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-17T14:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "49831883560"
+  "media_run": "49831883560",
+  "ig_media_id": "17927595855454371",
+  "ig_url": "https://www.instagram.com/reel/DhDWL0PT1GO/",
+  "fb_video_id": "1178835287955931",
+  "fb_url": "https://www.facebook.com/reel/1178835287955931"
 }
