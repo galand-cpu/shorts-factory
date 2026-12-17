@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-17-0023-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "D8AC1F",
+  "created": "2026-12-17T00:23:36",
+  "given_script": true,
+  "ideaId": "idea-2026-12-14-98137",
+  "idea_code": "I5805",
+  "updated": "2026-12-17T00:26:49",
+  "title": "Why Your Brain Forgets to Control Your Feet",
+  "summary": "The limbic honesty effect: why your brain forgets to control your lower body when hiding feelings",
+  "sources": [
+    "Based on nonverbal research and evolutionary neuroscience outlined by Paul Ekman (leakage hypothesis) and behavioral investigator Joe Navarro. The neocortex governs conscious facial displays under social display rules, while the limbic system commands fight-or-flight motor reflexes in the lower extremities. Directional orientation of the feet (distal cues) frequently leaks an individual's subconscious desire to depart or disengage before conscious regulation intervenes."
+  ],
+  "slug": "why-your-brain-forgets-to-control-your-feet",
+  "duration_s": 59.0,
+  "lufs": -13.0,
+  "scheduled": true,
+  "youtube_id": "kN5ebdarCqw",
+  "youtube_url": "https://youtube.com/shorts/kN5ebdarCqw",
+  "privacy": "private",
+  "publish_at": "2026-12-17T18:00:00Z",
+  "ig_due": "2026-12-17T18:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-17T18:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "49983204860"
+}
