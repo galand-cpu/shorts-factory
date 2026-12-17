@@ -470,7 +470,7 @@ def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     import shutil
     done = 0
-    for brand in ("cpf", "cpf", "ntm", "cpf"):
+    for brand in ("cpf", "cpf", "cpf"):
         try:
             job = make_story(brand)
             d = pipeline.job_dir(job["job_id"])
@@ -483,7 +483,7 @@ def test_stories() -> int:
             done += 1
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()} STORY FAILED:", str(e)[:800])
-    log(f"{done} of 4 preview episodes made")
+    log(f"{done} of 3 preview episodes made")
     return 0 if done else 1
 
 

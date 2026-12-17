@@ -105,6 +105,10 @@ def validate(s: dict, brand: str) -> dict:
         for k in {"two": ("a", "b"), "solo": (l.get("focus") or l["who"],), "dream": (l.get("focus") or "a",), "brain": ("brain",), "cards": ("brain",)}.get(l["view"], ()) if brand == "ntm" else ():
             if l["faces"].get(k, "calm") == "calm":      # a face that reacts, even when the writer forgot it
                 l["faces"][k] = face(l.get("how", "") if k == l["who"] else "", l["text"], k == l["who"], n)
+        if l.get("phone") == "none":
+            l["phone"] = ""
+        if brand == "cpf" and l["who"] == "narr" and l["view"] in ("talk", "two"):
+            bad.append(f"line {n + 1}: the narrator is never seen, so it cannot use {l['view']}")
         l["items"] = [str(x)[:60] for x in (l.get("items") or [])]
         l["pause"] = min(1.0, max(0.05, float(l.get("pause") or 0.18)))
         need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1}.get(l["view"], 0)
@@ -322,7 +326,7 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
     y = voice + fx + bed * duck.astype("float32") * (.085 if brand == "ntm" else .10)
     raw = out.with_name("mix-raw.wav")
     sf.write(str(raw), np.clip(y * .8, -1, 1), SR, subtype="PCM_16")
-    _run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-t", f"{total:.3f}", "-c:a", "pcm_s16le", str(out)])
+    _run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-ac", "2", "-t", f"{total:.3f}", "-c:a", "pcm_s16le", str(out)])
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(out), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
     lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1])      # land every episode on the same loudness
     if abs(lufs + 14) > .3:

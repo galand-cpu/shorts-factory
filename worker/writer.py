@@ -63,7 +63,7 @@ def _schema(brand: str) -> dict:
                  "hat": {"type": "STRING", "enum": ["none", "helmet", "crown", "party", "detective", "judge", "headset"]}, "prop": {"type": "STRING", "enum": ["phone", "cake", "coffee", "trophy", "book", "plant"]}}
     else:
         tone = {"type": "STRING", "enum": ["bad", "good", "warn"]}
-        line |= {"hud": {"type": "OBJECT", "properties": {"head": STR, "value": STR, "label": STR, "tone": tone}}, "phone": {"type": "STRING", "enum": ["", "hand", "headset"]}, "stamp": STR, "tone": tone, "query": STR,
+        line |= {"hud": {"type": "OBJECT", "properties": {"head": STR, "value": STR, "label": STR, "tone": tone}}, "phone": {"type": "STRING", "enum": ["none", "hand", "headset"]}, "stamp": STR, "tone": tone, "query": STR,
                  "item": {"type": "STRING", "enum": ["bucket", "bottle", "cap", "crate", "film", "pipe", "bag"]}, "kind": {"type": "STRING", "enum": ["drop", "flow", "dry", "pull"]}, "value": STR,
                  "count": {"type": "OBJECT", "properties": {"name": STR, "times": INT, "each": NUM, "prefix": STR, "suffix": STR, "item": STR, "load": STR}}}
     top = {"title": STR, "description": STR, "tags": LIST, "hook": STR, "plot": STR, "people": {"type": "OBJECT", "properties": {"a": person, "b": person}, "required": ["a", "b"]},
@@ -134,6 +134,7 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
 - Line 1 must make a stranger stop: conflict or a strange statement in at most 7 words. "hook" is the on-screen headline for the first seconds, max 5 words, and it must not repeat line 1.
 - Use at least 6 different views and never the same view more than 2 times in a row. Change the place when the story moves.
 - "how" is an acting note for the voice actor (e.g. "quietly, caught out"). "pause" is the silence after the line in seconds: 0.1 for quick replies, 0.6-0.9 right before a twist or after an awkward answer.
+- Words and numbers on screen (big, items, hud, stamp) must agree with what is being said at that moment.
 - Write numbers as digits and units normally ($0.58, 230°C, 44,000 lb). The voice reads them correctly.
 - The whole story must make sense to someone who hears it once with no explanation: who wants what, what goes wrong, what changes.
 - Plain spoken English. No hashtags, no emoji, no "did you know", no greeting. Original characters, no real people or brands."""
@@ -144,6 +145,8 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
 - The last line is the Brain, proving it learned nothing (view end).""" if brand == "ntm" else """
 - The lesson must be shown by what happens, and be technically exact as written below. Do not add technical claims, standards or numbers that are not in the lesson, except simple example prices and quantities.
 - Put every number anybody says or shows into "facts" (e.g. "quoted price $0.58"). For every sum, add it to "math", e.g. {"left":"0.58+0.05","equals":"0.63"}. Set example true if prices, costs or test results are invented.
+- Say things precisely. Never "one is high, one is low": say high or low in WHAT (melt flow, moisture, price). A buyer must be able to repeat the problem in one sentence.
+- The narrator is never seen: for narr use doc, versus, line, test, map, msg, list or end, never talk or two. narr speaks in full sentences, not a row of one-word questions.
 - There must be a clear price for being wrong: parts scrapped, a line stopped, a truck waiting, a customer calling. The viewer feels it before the answer comes. Each line pushes the problem further; no filler.
 - "hook" names the danger in plain words, e.g. "Same bag. Different plastic." Not a vague title.
 - The narrator speaks at most 4 lines. Second to last line: the questions to ask (view list). Every row of the list has a different reason. Last line is one natural sentence like "Or send CanPolymer your grade, volume and city." (view end).""")
