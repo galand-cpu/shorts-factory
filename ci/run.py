@@ -479,6 +479,9 @@ def main() -> int:
         refill_stock(only)
     elif cmd == "poll":
         poll()
+    elif cmd == "test" and os.environ.get("ONLY_BRAND") == "ntm":   # branch-only: voice test
+        from ci import voice_lab
+        return voice_lab.main()
     elif cmd == "test":
         produce_cpf(upload=False)
     return 0 if ok else 1
