@@ -39,8 +39,14 @@ STR, NUM, INT, BOOL = {"type": "STRING"}, {"type": "NUMBER"}, {"type": "INTEGER"
 LIST = {"type": "ARRAY", "items": STR}
 
 
+def _has_footage() -> bool:
+    from . import assets
+    return bool(assets._key("PEXELS_API_KEY") or assets._key("PIXABAY_API_KEY"))
+
+
 def _schema(brand: str) -> dict:
     ntm = brand == "ntm"
+    views = sorted(story.VIEWS[brand] - (set() if _has_footage() else {"clip"}))
     person = {"name": STR, "voice": {"type": "STRING", "enum": [v for v in story.VOICES if v.startswith(brand) and v not in ("ntm_brain", "ntm_narrator", "cpf_narrator")]}}
     if ntm:
         person |= {"hair": {"type": "STRING", "enum": ["messy", "short", "long", "curly", "bun", "bald", "cap"]}, "hair_color": INT, "skin": INT,
@@ -50,14 +56,14 @@ def _schema(brand: str) -> dict:
                    "hair": {"type": "STRING", "enum": ["short", "long", "bald"]}, "glasses": BOOL, "beard": BOOL}
     person = {"type": "OBJECT", "properties": person, "required": ["name", "voice"]}
     line = {"who": {"type": "STRING", "enum": ["a", "b", "narr"] + (["brain"] if ntm else [])}, "text": STR, "how": STR, "pause": NUM,
-            "view": {"type": "STRING", "enum": sorted(story.VIEWS[brand])}, "place": {"type": "STRING", "enum": sorted(story.PLACES[brand])}, "items": LIST, "big": STR}
+            "view": {"type": "STRING", "enum": views}, "place": {"type": "STRING", "enum": sorted(story.PLACES[brand])}, "items": LIST, "big": STR}
     mood = {"type": "STRING", "enum": sorted(story.MOODS)}
     if ntm:
         line |= {"faces": {"type": "OBJECT", "properties": {"a": mood, "b": mood, "brain": mood}}, "focus": {"type": "STRING", "enum": ["a", "b"]}, "place2": STR, "typing": BOOL, "slow": BOOL,
                  "hat": {"type": "STRING", "enum": ["none", "helmet", "crown", "party", "detective", "judge", "headset"]}, "prop": {"type": "STRING", "enum": ["phone", "cake", "coffee", "trophy", "book", "plant"]}}
     else:
         tone = {"type": "STRING", "enum": ["bad", "good", "warn"]}
-        line |= {"hud": {"type": "OBJECT", "properties": {"head": STR, "value": STR, "label": STR, "tone": tone}}, "phone": {"type": "STRING", "enum": ["", "hand", "headset"]}, "stamp": STR, "tone": tone,
+        line |= {"hud": {"type": "OBJECT", "properties": {"head": STR, "value": STR, "label": STR, "tone": tone}}, "phone": {"type": "STRING", "enum": ["", "hand", "headset"]}, "stamp": STR, "tone": tone, "query": STR,
                  "item": {"type": "STRING", "enum": ["bucket", "bottle", "cap", "crate", "film", "pipe", "bag"]}, "kind": {"type": "STRING", "enum": ["drop", "flow", "dry", "pull"]}, "value": STR,
                  "count": {"type": "OBJECT", "properties": {"name": STR, "times": INT, "each": NUM, "prefix": STR, "suffix": STR, "item": STR, "load": STR}}}
     top = {"title": STR, "description": STR, "tags": LIST, "hook": STR, "plot": STR, "people": {"type": "OBJECT", "properties": {"a": person, "b": person}, "required": ["a", "b"]},
@@ -85,7 +91,7 @@ GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - two: both people face to face. Same hud.
 - doc: a document. big = its name, items = 2-5 rows "Label|value" ("Temperature|blank" for an empty box that gets circled). Optional stamp (max 2 words).
 - versus: two values. items = exactly 2 rows "Label|value" (value max 7 characters). Optional stamp, tone.
-- count: a running total. count {name: "Truck", times: whole number, each: number, prefix: "$", item: truck/bucket/bottle/cap/crate/film/pipe/bag, load: "44,000 LB"}. big = what is being counted. The total is calculated for you as times x each; say that exact total in the text.
+- count: something that adds up step by step, only when it repeats 3 or more times. count {name: "Truck", times: whole number, each: number, prefix: "$", item: truck/bucket/bottle/cap/crate/film/pipe/bag, load: "44,000 LB"}. big = what is being counted. The total is calculated for you as times x each; say that exact total in the text.
 - line: a production line. item, tone bad or good, big, stamp.
 - test: kind drop/flow/dry/pull, item, tone, big, stamp; value for flow (e.g. "230°C").
 - clock: countdown. value "04:59", big.
@@ -93,6 +99,10 @@ GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - msg: a message on a screen. big = sender, items = 1-3 short lines.
 - list: the takeaway. big = heading, items = 2-3 rows "Question?|why, max 5 words".
 - end: the last line only. Names CanPolymer and says what to send (grade, volume, city)."""}
+
+
+CLIP_NOTE = '''
+- clip: real footage behind the words. Use it 2-3 times for places and machines. query = 2-4 plain English search words, e.g. "injection moulding machine", "container port night". Optional big or hud.'''
 
 
 def _log() -> list:
@@ -125,14 +135,18 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
 - Use at least 6 different views and never the same view more than 2 times in a row. Change the place when the story moves.
 - "how" is an acting note for the voice actor (e.g. "quietly, caught out"). "pause" is the silence after the line in seconds: 0.1 for quick replies, 0.6-0.9 right before a twist or after an awkward answer.
 - Write numbers as digits and units normally ($0.58, 230°C, 44,000 lb). The voice reads them correctly.
+- The whole story must make sense to someone who hears it once with no explanation: who wants what, what goes wrong, what changes.
 - Plain spoken English. No hashtags, no emoji, no "did you know", no greeting. Original characters, no real people or brands."""
     rules += ("""
 - The narrator (narr) speaks at most 3 lines: names the idea once, gives one thing to do. The Brain speaks 2-4 lines and is funny because it is so sure.
+- Give "faces" for every two, solo, dream and split shot. Faces react: the listener is never just calm.
 - Do not diagnose anyone and give no medical advice. State the idea exactly as in the lesson; do not add statistics, years or study results that are not in it.
 - The last line is the Brain, proving it learned nothing (view end).""" if brand == "ntm" else """
 - The lesson must be shown by what happens, and be technically exact as written below. Do not add technical claims, standards or numbers that are not in the lesson, except simple example prices and quantities.
 - Put every number anybody says or shows into "facts" (e.g. "quoted price $0.58"). For every sum, add it to "math", e.g. {"left":"0.58+0.05","equals":"0.63"}. Set example true if prices, costs or test results are invented.
-- The narrator speaks at most 4 lines. Second to last line: the questions to ask (view list). Last line names CanPolymer (view end).""")
+- There must be a clear price for being wrong: parts scrapped, a line stopped, a truck waiting, a customer calling. The viewer feels it before the answer comes. Each line pushes the problem further; no filler.
+- "hook" names the danger in plain words, e.g. "Same bag. Different plastic." Not a vague title.
+- The narrator speaks at most 4 lines. Second to last line: the questions to ask (view list). Every row of the list has a different reason. Last line is one natural sentence like "Or send CanPolymer your grade, volume and city." (view end).""")
     fix = f"\n\nYour last version was rejected: {problems}. Write a corrected, complete story." if problems else ""
     return f"""{head}
 
@@ -151,7 +165,7 @@ Do not use these first names: {names}
 RULES
 {rules}
 
-{GUIDE[brand]}
+{GUIDE[brand]}{CLIP_NOTE if brand == "cpf" and _has_footage() else ""}
 
 "title": max 60 characters, makes people curious, true. "plot": the story in one sentence. "description": 2 plain sentences for YouTube.{fix}"""
 

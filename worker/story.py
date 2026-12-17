@@ -21,7 +21,7 @@ KIT = ROOT / "brand" / "story"
 SFX = ROOT / "brand" / "sfx"
 SR = 48000
 VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "end"},
-         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "end"}}
+         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "end"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
           "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"}}
 MOODS = {"calm", "happy", "smug", "worried", "panic", "angry", "sad", "shocked", "bored", "thinking", "embarrassed"}
@@ -66,6 +66,19 @@ def _numbers(s: str) -> set[str]:
     return {m.replace(",", "").rstrip(".").lstrip("0") or "0" for m in re.findall(r"\d[\d,]*(?:\.\d+)?", str(s))}
 
 
+FACES = (("panic", "panic|frantic|scream|alarm|terrif|shout"), ("angry", "angr|furious|annoy|irritat|stern|demand|snap"), ("sad", "sad|defeat|hurt|disappoint"), ("embarrassed", "embarrass|awkward|sheepish|caught"),
+         ("shocked", "shock|surpris|stunned|disbelie|confus"), ("smug", "smug|sly|confiden|proud|triumph|deadpan|dry|sarcas"), ("worried", "worr|nervous|anxi|hesita|whisper|unsure|uneasy"), ("happy", "happ|cheer|warm|bright|relie|laugh|friendly|sweet|excited"), ("bored", "bored|flat|tired|monoton"), ("thinking", "think|curious|wonder|slow"))
+
+
+def face(how: str, text: str, speaking: bool, n: int) -> str:
+    for m, words in FACES:
+        if re.search(words, how.lower()):
+            return m
+    if speaking:
+        return "shocked" if text.endswith(("?!", "!")) else "thinking" if text.endswith("?") else "calm"
+    return ("worried", "shocked", "thinking", "bored")[n % 4]      # the listener reacts too
+
+
 def validate(s: dict, brand: str) -> dict:
     """Repair small slips, refuse anything that would look broken or claim an unsupported number."""
     bad = []
@@ -89,6 +102,9 @@ def validate(s: dict, brand: str) -> dict:
         if l.get("place") not in PLACES[brand]:
             l["place"] = next((x.get("place") for x in reversed(lines[:n]) if x.get("place") in PLACES[brand]), "livingroom" if brand == "ntm" else "office")
         l["faces"] = {k: (v if v in MOODS else "calm") for k, v in (l.get("faces") or {}).items()}
+        for k in {"two": ("a", "b"), "solo": (l.get("focus") or l["who"],), "dream": (l.get("focus") or "a",), "brain": ("brain",), "cards": ("brain",)}.get(l["view"], ()) if brand == "ntm" else ():
+            if l["faces"].get(k, "calm") == "calm":      # a face that reacts, even when the writer forgot it
+                l["faces"][k] = face(l.get("how", "") if k == l["who"] else "", l["text"], k == l["who"], n)
         l["items"] = [str(x)[:60] for x in (l.get("items") or [])]
         l["pause"] = min(1.0, max(0.05, float(l.get("pause") or 0.18)))
         need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1}.get(l["view"], 0)
@@ -108,6 +124,13 @@ def validate(s: dict, brand: str) -> dict:
         _check_numbers(s, bad)
         if not any("canpolymer" in l["text"].lower() for l in lines[-2:]):
             bad.append("the ending does not name CanPolymer")
+    for n, l in enumerate(lines):
+        if l["view"] == "list":
+            subs = [x.split("|", 1)[1].strip().lower() for x in l["items"] if "|" in x]
+            if len(subs) != len(set(subs)):
+                bad.append(f"line {n + 1}: every row of the list needs its own reason")
+    if brand == "cpf" and len(lines[-1]["text"].split()) < 6:
+        bad.append("the last line must be one full natural sentence that names CanPolymer")
     if bad:
         raise StoryError("; ".join(bad))
     return s
@@ -126,6 +149,8 @@ def _check_numbers(s: dict, bad: list) -> None:
             except (KeyError, TypeError, ValueError):
                 bad.append(f"line {n + 1}: count needs times and each")
                 continue
+            if not 3 <= times <= 400 or each <= 0:
+                bad.append(f"line {n + 1}: count must repeat 3 to 400 times (it adds up something that grows); use talk or versus for a single number")
             total = round(times * each, 2)
             q.update(times=times, each=int(each) if each == int(each) else each)
             known |= _numbers(f"{total:g}") | _numbers(f"{total:.0f}") | _numbers(str(times)) | _numbers(f"{each:g}")
@@ -298,10 +323,37 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
     raw = out.with_name("mix-raw.wav")
     sf.write(str(raw), np.clip(y * .8, -1, 1), SR, subtype="PCM_16")
     _run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-t", f"{total:.3f}", "-c:a", "pcm_s16le", str(out)])
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(out), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1])      # land every episode on the same loudness
+    if abs(lufs + 14) > .3:
+        tmp = out.with_name("mix-level.wav")
+        _run(["ffmpeg", "-v", "error", "-y", "-i", str(out), "-af", f"volume={-14 - lufs:.2f}dB,alimiter=limit=0.84:level=false,aresample=48000", "-c:a", "pcm_s16le", str(tmp)])
+        shutil.move(str(tmp), str(out))
     return {"total": total, "lines": [{"who": l["who"], "say": l["text"], "s": round(clips[i][0], 3), "d": round(len(clips[i][1]) / SR, 3)} for i, l in enumerate(lines)]}
 
 
 # ------------------------------------------------------------------ project
+def footage(s: dict, brand: str) -> None:
+    """Real footage for "clip" shots. Without a library (or a match) the shot becomes a normal drawn one."""
+    from . import assets
+    used = []
+    for l in s["lines"]:
+        if l["view"] != "clip":
+            continue
+        row = None
+        try:
+            row = assets.find(brand, l.get("query") or l.get("big") or "factory") or assets.usable(brand, video=s["slug"])
+        except (Exception, SystemExit) as e:  # noqa: BLE001 - a library problem never stops a video
+            print("footage:", type(e).__name__, str(e)[:120], flush=True)
+        if row and row["file"] not in used:
+            l["file"] = row["file"]
+            used.append(row["file"])
+        else:
+            l["view"] = "talk"
+    if used:
+        s["description"] = s.get("description", "") + "\n\n" + assets.credits(used)
+
+
 def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> None:
     a = proj / "assets"
     a.mkdir(parents=True, exist_ok=True)
@@ -313,6 +365,13 @@ def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> Non
     if brand == "cpf" and bg.exists():      # resin pellets behind the see-through cards
         shutil.copy(bg, a / "bg.mp4")
         vid = f'<video id="bg" class="clip" src="assets/bg.mp4" data-start="0" data-duration="{min(total, 41.5):.2f}" data-track-index="9" muted playsinline style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;z-index:0"></video>'
+    from .assets import LIB
+    for i, l in enumerate(s["lines"]):
+        if l.get("view") == "clip" and l.get("file"):
+            at = timing["lines"][i]["s"] - .1
+            end = timing["lines"][i + 1]["s"] - .1 if i + 1 < len(timing["lines"]) else total
+            _run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "3", "-i", str(LIB / l["file"]), "-t", f"{end - at:.2f}", "-an", "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30", "-c:v", "libx264", "-crf", "20", "-g", "30", str(a / f"clip{i}.mp4")])
+            vid += f'<video id="clip{i}" class="clip" src="assets/clip{i}.mp4" data-start="{max(0, at):.3f}" data-duration="{end - max(0, at):.3f}" data-track-index="{50 + i}" muted playsinline style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;z-index:1"></video>'
     js = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
     (proj / "hyperframes.json").write_text('{"paths":{"blocks":"compositions","assets":"assets"}}', encoding="utf-8")
     (proj / "index.html").write_text(f'''<!doctype html>
@@ -357,6 +416,8 @@ def make(s: dict, brand: str, d: Path) -> dict:
     timing = mix(s, brand, d / "voice", d / "narration.wav")
     (d / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
     shutil.rmtree(d / "project", ignore_errors=True)
+    footage(s, brand)
+    (d / "script.json").write_text(json.dumps(s, indent=2, ensure_ascii=False), encoding="utf-8")
     build(s, brand, timing, d / "narration.wav", d / "project")
     _run([NPX, "--yes", HF, "check", "--json"], cwd=str(d / "project"), timeout=900)
     _run([NPX, "--yes", HF, "render", "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)

@@ -251,6 +251,10 @@ def refill_cpf() -> int:
 
 def refill_stock(only: str = "") -> None:
     from datetime import date
+    live = ROOT / "brand" / "story" / "live.json"
+    for brand, n in (json.loads(live.read_text(encoding="utf-8")) if live.exists() else {}).items():
+        if n and (not only or only == brand):
+            refill_stories(brand)
     low = []
     for brand, fn, label in (("ntm", refill_ntm, "Notice the Mind"), ("cpf", refill_cpf, "CanPolymer")):
         if only and only != brand:
@@ -274,6 +278,8 @@ def produce_ntm() -> None:
     st = api("GET", "/auto/today", params={"brand": "ntm", "max": 3})
     if st["done"]:
         log(f"NTM: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
+        return
+    if story_turn("ntm") and produce_story("ntm"):
         return
     # a saved idea marked "retry" (e.g. its render failed) is made first, without asking the cloud
     for f in sorted((ROOT / "topics" / "ntm-ideas").glob("*.json")):
@@ -347,6 +353,8 @@ def produce_cpf(upload: bool = True) -> None:
         except Exception as e:  # noqa: BLE001
             log("CPF: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
             return
+    if upload and story_turn("cpf") and produce_story("cpf"):
+        return
     q = api("GET", "/queue/cpf")
     if q["count"] == 0 and upload:
         try:
@@ -386,11 +394,39 @@ def write_story(brand: str) -> dict:
     return writer.write(brand, ask)
 
 
+STORY_STOCK = ROOT / "topics" / "story-stock"
+
+
+def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
+    """Keep five finished, checked scripts per channel; each is remembered at once so the next one differs from it."""
+    from worker import writer
+    d = STORY_STOCK / brand
+    d.mkdir(parents=True, exist_ok=True)
+    have = len(list(d.glob("*.json")))
+    for _ in range(min(per_run, target - have)):
+        try:
+            s = write_story(brand)
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()} story stock: writer unavailable now:", str(e)[:200])
+            break
+        writer.remember(s)
+        (d / f"{time.strftime('%Y%m%d-%H%M%S')}-{s['slug'][:40]}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+        have += 1
+        log(f"{brand.upper()} story stock: + {s['title']} ({have}/{target})")
+    return have
+
+
 def make_story(brand: str) -> dict:
     """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
     from ci import voice_lab
     from worker import writer
-    s = write_story(brand)
+    stock = sorted((STORY_STOCK / brand).glob("*.json"))
+    if stock:      # written earlier, so an AI outage today doesn't matter
+        s = json.loads(stock[0].read_text(encoding="utf-8"))
+        stock[0].unlink()
+    else:
+        s = write_story(brand)
+        writer.remember(s)
     log(f"{brand.upper()} story: {s['title']} | {s.get('plot', '')}")
     try:
         voice_lab.setup()
@@ -401,16 +437,40 @@ def make_story(brand: str) -> dict:
     job = wait_job(job["job_id"])
     if job["status"] != "ready":
         raise RuntimeError(f"{brand} story failed at {job.get('step')}: {str(job.get('error'))[:500]}")
-    writer.remember(s)
     log(f"{brand.upper()} story ready: {job.get('duration_s')} s, voices {job.get('voice_engine')}, shots {job.get('shots')}, change {job.get('shot_change')}")
     return job
+
+
+def story_turn(brand: str) -> bool:
+    """brand/story/live.json = story episodes per day and channel (0 = off). The rest keep the earlier style."""
+    from datetime import date
+    f = ROOT / "brand" / "story" / "live.json"
+    want = int(json.loads(f.read_text(encoding="utf-8")).get(brand, 0)) if f.exists() else 0
+    made = 0
+    for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        made += j.get("brand") == brand and j.get("kind") == "story" and j.get("status") in ("ready", "published")
+    return made < want
+
+
+def produce_story(brand: str) -> bool:
+    """True when an episode was made and scheduled. False = this channel's earlier style takes over, so no slot is missed."""
+    try:
+        job = make_story(brand)
+    except Exception as e:  # noqa: BLE001
+        log(f"{brand.upper()} story not used:", str(e)[:500])
+        return False
+    res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": slots_for(brand), "min_hours": 5})
+    keep_media(job["job_id"])
+    log(f"{brand.upper()}: story scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
+    return True
 
 
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     import shutil
     done = 0
-    for brand in ("cpf", "ntm", "cpf", "ntm"):
+    for brand in ("cpf", "cpf", "ntm", "cpf"):
         try:
             job = make_story(brand)
             d = pipeline.job_dir(job["job_id"])

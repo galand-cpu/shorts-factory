@@ -64,6 +64,7 @@ const ITEM={bucket:b=>{path([[-95,-90],[95,-90],[72,100],[-72,100]],b?'#5a2724':
  bag:b=>{rr(-85,-110,170,220,26,b?'#5a2724':'#e9edf2','#0b0e13',8);c.fillStyle='#2F80ED';c.fillRect(-80,-30,160,50);txt('25 KG',0,-4,44,'#fff');if(b)path([[-85,60],[-20,40],[10,80],[85,60]],null,RED,11,false)}};
 const item=(n,b)=>(ITEM[n]||ITEM.bucket)(b);
 const VIEW={
+ clip:(t,k,l,i)=>{const g=c.createLinearGradient(0,0,0,1920);g.addColorStop(0,'rgba(5,8,12,.72)');g.addColorStop(.35,'rgba(5,8,12,.18)');g.addColorStop(.7,'rgba(5,8,12,.3)');g.addColorStop(1,'rgba(5,8,12,.6)');c.fillStyle=g;c.fillRect(0,0,W,H);hud(t,i);if(l.big&&!(l.hud||{}).head&&i)headl(l.big,250,112,'#fff')},
  talk:(t,k,l,i)=>{const id=P[l.who]?l.who:(P[l.focus]?l.focus:'a'),s=id=='b'?-1:1,pid=P[l.focus]?l.focus:id;cam(t,(1.02+.05*(i%3))*push(k),540,900,()=>{room(t,l.place);at(s>0?560:520,1080,1,0,()=>person(t,pid,{side:s,phone:l.phone||''}))});hud(t,i);wave(t,l.who)},
  two:(t,k,l,i)=>{cam(t,push(k),540,900,()=>{room(t,l.place);at(800,1010,.86,0,()=>person(t,'b',{side:-1}));at(285,1130,.95,0,()=>person(t,'a',{side:1}))});hud(t,i);wave(t,l.who)},
  doc:(t,k,l)=>{cam(t,1+.05*seg(k,0,3),540,800,()=>{room(t,l.place);at(540,700,1,-.015,()=>{const it=(l.items||[]).slice(0,5),h=270+it.length*140;at(0,-h/2+20,1,0,()=>{hold(()=>{c.shadowColor='rgba(0,0,0,.7)';c.shadowBlur=60;rr(-470,0,940,h,8,PAPER)});txt(String(l.big||'PURCHASE ORDER').toUpperCase(),-425,84,60,INK,{...B,a:'left',max:850});path([[-425,142],[425,142]],null,INK,6,false);
