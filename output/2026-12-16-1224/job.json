@@ -7,7 +7,7 @@
   "approve_code": "3A0CCA",
   "created": "2026-12-16T12:24:11",
   "given_script": false,
-  "updated": "2026-12-16T12:25:55",
+  "updated": "2026-12-17T12:07:41",
   "title": "HDPE or PP for bottle caps?",
   "summary": "PP caps handle heat and give a stiff, hinge-friendly closure; HDPE caps are tough, flexible and seal well.",
   "sources": [
@@ -22,10 +22,14 @@
   "privacy": "private",
   "publish_at": "2026-12-17T17:00:00Z",
   "ig_due": "2026-12-17T17:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-17T17:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "49858363277"
+  "media_run": "49858363277",
+  "ig_media_id": "17869605969686363",
+  "ig_url": "https://www.instagram.com/reel/DhDrR28OPC0/",
+  "fb_video_id": "1108852192179845",
+  "fb_url": "https://www.facebook.com/reel/1108852192179845"
 }
