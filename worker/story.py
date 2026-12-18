@@ -79,6 +79,18 @@ def face(how: str, text: str, speaking: bool, n: int) -> str:
     return ("worried", "shocked", "thinking", "bored")[n % 4]      # the listener reacts too
 
 
+INSTEAD = {"split": "solo", "cards": "brain", "phone": "solo", "file": "two", "doc": "talk", "versus": "talk", "map": "line", "msg": "talk"}
+
+
+def _repair(l: dict, brand: str) -> None:
+    """A shot without its labels becomes a simpler shot: a good line is not thrown away for that."""
+    need = {"cards": 2, "phone": 1, "split": 2, "file": 2, "doc": 2, "versus": 2, "map": 2, "msg": 1}.get(l["view"], 0)
+    if len([x for x in (l.get("items") or []) if str(x).strip()]) < need:
+        l["view"] = INSTEAD[l["view"]]
+    if brand == "cpf" and l.get("who") == "narr" and l["view"] in ("talk", "two"):      # the narrator is never seen
+        l["view"] = "line"
+
+
 def validate(s: dict, brand: str) -> dict:
     """Repair small slips, refuse anything that would look broken or claim an unsupported number."""
     bad = []
@@ -101,26 +113,25 @@ def validate(s: dict, brand: str) -> dict:
             l["view"] = "solo" if brand == "ntm" else "talk"
         if l.get("place") not in PLACES[brand]:
             l["place"] = next((x.get("place") for x in reversed(lines[:n]) if x.get("place") in PLACES[brand]), "livingroom" if brand == "ntm" else "office")
+        _repair(l, brand)
         l["faces"] = {k: (v if v in MOODS else "calm") for k, v in (l.get("faces") or {}).items()}
         for k in {"two": ("a", "b"), "solo": (l.get("focus") or l["who"],), "dream": (l.get("focus") or "a",), "brain": ("brain",), "cards": ("brain",)}.get(l["view"], ()) if brand == "ntm" else ():
             if l["faces"].get(k, "calm") == "calm":      # a face that reacts, even when the writer forgot it
                 l["faces"][k] = face(l.get("how", "") if k == l["who"] else "", l["text"], k == l["who"], n)
         if brand == "cpf":      # the split-flap board shows at most 8 characters
-            vals = [x.split("|", 1)[1].strip() for x in (l.get("items") or []) if "|" in str(x)] if l["view"] == "versus" else []
-            vals += [str((l.get("hud") or {}).get("value") or "")]
-            if any(len(v) > 8 for v in vals):
-                bad.append(f"line {n + 1}: board values must be at most 7 characters (got {max(vals, key=len)!r})")
+            if len(str((l.get("hud") or {}).get("value") or "")) > 8:
+                l["hud"] = {}
+            if l["view"] == "versus" and any(len(str(x).split("|", 1)[-1].strip()) > 8 for x in l.get("items") or []):
+                l["view"] = "doc"      # a sheet of paper has room for longer values
         if l.get("phone") == "none":
             l["phone"] = ""
-        if brand == "cpf" and l["who"] == "narr" and l["view"] in ("talk", "two"):
-            bad.append(f"line {n + 1}: the narrator is never seen, so it cannot use {l['view']}")
         l["items"] = [str(x)[:60] for x in (l.get("items") or [])]
         l["pause"] = min(1.0, max(0.05, float(l.get("pause") or 0.18)))
         if l["view"] == "quiz":
             l["pick"] = l.get("pick") if l.get("pick") in (1, 2) else 0
             if not l["pick"]:
                 l["pause"] = 1.3      # time for the viewer to choose
-        need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1, "quiz": 2, "file": 2, "news": 1}.get(l["view"], 0)
+        need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1, "quiz": 2, "file": 2}.get(l["view"], 0)
         if len(l["items"]) < need:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
     if lines and lines[-1]["view"] != "end":

@@ -81,7 +81,7 @@ def _schema(brand: str) -> dict:
                  "item": {"type": "STRING", "enum": ["bucket", "bottle", "cap", "crate", "film", "pipe", "bag"]}, "kind": {"type": "STRING", "enum": ["drop", "flow", "dry", "pull"]}, "value": STR,
                  "count": {"type": "OBJECT", "properties": {"name": STR, "times": INT, "each": NUM, "prefix": STR, "suffix": STR, "item": STR, "load": STR}}}
     top = {"title": STR, "description": STR, "tags": LIST, "hook": STR, "plot": STR, "people": {"type": "OBJECT", "properties": {"a": person, "b": person}, "required": ["a", "b"]},
-           "lines": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": line, "required": ["who", "text", "how", "pause", "view"]}}}
+           "lines": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": line, "required": ["who", "text", "how", "pause", "view", "items"]}}}
     if not ntm:
         top |= {"facts": LIST, "math": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {"left": STR, "equals": STR}, "required": ["left", "equals"]}}, "example": BOOL}
     return {"type": "OBJECT", "properties": top, "required": [k for k in top if k != "math"]}

@@ -388,7 +388,7 @@ def write_story(brand: str, fmt: str = "") -> dict:
     from worker import writer
 
     def ask(request: dict) -> str:
-        r = gateway("story", {"request": request}, timeout=600, tries=2)
+        r = gateway("story", {"request": request}, timeout=960, tries=2)
         log(f"{brand.upper()} story draft by {r.get('via')}")
         return r["text"]
     s = writer.write(brand, ask, fmt=fmt)
@@ -418,12 +418,14 @@ def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
     return have
 
 
-def make_story(brand: str, fmt: str = "") -> dict:
+def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
     from ci import voice_lab
     from worker import writer
     stock = sorted((STORY_STOCK / brand).glob("*.json"))
-    if stock:      # written earlier, so an AI outage today doesn't matter
+    if ready:
+        s = ready
+    elif stock:      # written earlier, so an AI outage today doesn't matter
         s = json.loads(stock[0].read_text(encoding="utf-8"))
         stock[0].unlink()
     else:
@@ -471,10 +473,13 @@ def produce_story(brand: str) -> bool:
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     import shutil
-    done = 0
-    for brand, fmt in (("ntm", "guess"), ("cpf", "choose"), ("ntm", "news"), ("cpf", "casefile")):
+    from concurrent.futures import ThreadPoolExecutor
+    done, plan = 0, (("ntm", "", 0), ("cpf", "", 0), ("ntm", "news", 1), ("cpf", "casefile", 1))
+    ex = ThreadPoolExecutor(2)      # the last two are written while the first two (from the stockpile) are being made
+    later = {f: ex.submit(write_story, b, f) for b, f, new in plan if new}
+    for brand, fmt, new in plan:
         try:
-            job = make_story(brand, fmt)
+            job = make_story(brand, fmt, later[fmt].result() if new else None)
             d = pipeline.job_dir(job["job_id"])
             shutil.copy(d / "final.mp4", d / "preview.mp4")      # full quality for the owner to judge
             side = ROOT / "output" / f"{job['job_id']}"
