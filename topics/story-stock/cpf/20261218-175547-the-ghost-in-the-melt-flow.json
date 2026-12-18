@@ -1,0 +1,184 @@
+{
+ "title": "The Ghost in the Melt Flow",
+ "description": "An experienced lab engineer tests a batch of recycled resin that looks identical to the last, but fails under pressure. The buyer learns why relying on batch averages is a costly mistake.",
+ "tags": [
+  "recycled resin",
+  "melt flow",
+  "canpolymer"
+ ],
+ "hook": "Same pellets. Different melt.",
+ "plot": "A buyer discovers that trusting a single average melt flow value for recycled resin leads to catastrophic part failure.",
+ "people": {
+  "a": {
+   "name": "Dr. Vance",
+   "voice": "cpf_engineer",
+   "glasses": true,
+   "hair": "short",
+   "light": "amber",
+   "role": "lab",
+   "beard": false
+  },
+  "b": {
+   "name": "Hayes",
+   "voice": "cpf_buyer",
+   "beard": false,
+   "hair": "bald",
+   "light": "cool",
+   "role": "buyer"
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "Tell me what is wrong with this sample.",
+   "how": "flatly, dropping a small jar on the steel desk",
+   "pause": 0.6,
+   "view": "clock",
+   "items": [],
+   "big": "00:15",
+   "phone": "",
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "It matches the 12 melt flow index we ordered.",
+   "how": "confidently",
+   "pause": 0.3,
+   "view": "talk",
+   "items": [],
+   "phone": "",
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "Look closer at the shear line.",
+   "how": "quietly",
+   "pause": 0.7,
+   "view": "test",
+   "items": [],
+   "kind": "flow",
+   "tone": "bad",
+   "value": "18 MFI",
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Is the average off by 6?",
+   "how": "frowning",
+   "pause": 0.2,
+   "view": "versus",
+   "items": [
+    "Spec|12 MFI",
+    "Lot|18 MFI"
+   ],
+   "tone": "bad",
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "Averages hide the range. Half this lot runs at 6, half at 18.",
+   "how": "sharply",
+   "pause": 0.8,
+   "view": "doc",
+   "items": [
+    "Min|6 MFI",
+    "Max|18 MFI"
+   ],
+   "stamp": "REJECT",
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Our injection press just seized on the high side.",
+   "how": "suddenly tense",
+   "pause": 0.6,
+   "view": "line",
+   "items": [],
+   "item": "bucket",
+   "tone": "bad",
+   "value": "JAMMED",
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Recycled resin varies more than virgin material from lot to lot.",
+   "how": "firmly",
+   "pause": 0.4,
+   "view": "doc",
+   "items": [
+    "Virgin|Stable",
+    "Recycled|Variable"
+   ],
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Agree on a strict range and demand results for every single lot.",
+   "how": "authoritative",
+   "pause": 0.5,
+   "view": "list",
+   "items": [
+    "Range agreed?|Prevents machine jams",
+    "Per lot results?|Stops hidden failures"
+   ],
+   "place": "office",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Or send CanPolymer your grade, volume and city.",
+   "how": "resolutely",
+   "pause": 0.1,
+   "view": "end",
+   "items": [],
+   "place": "office",
+   "faces": {}
+  }
+ ],
+ "facts": [
+  "ordered melt flow 12",
+  "lot melt flow 18",
+  "lot melt flow min 6",
+  "lot melt flow max 18",
+  "Recycled resin can vary more from lot to lot than virgin resin, in melt flow and colour. Agree on a range and ask for results per lot, not one average."
+ ],
+ "example": false,
+ "math": [],
+ "slug": "the-ghost-in-the-melt-flow",
+ "editor": {
+  "hook": 8,
+  "surprise": 7,
+  "fun": 6,
+  "clear": 8,
+  "fix": "Cut the clock timer and talk cues as they clutter the visual flow. Speed up the dialogue to hit the machine jam consequence faster for immediate tension."
+ },
+ "brand": "cpf",
+ "music": "warm",
+ "theme": 3,
+ "ingredients": {
+  "format": "mentor",
+  "lesson": "recycled-consistency",
+  "shape": "NEGOTIATION: a calm buyer finds the hidden problem with short questions until the seller runs out of answers.",
+  "opener": "start with a clock",
+  "cast": "lab engineer (a) and buyer (b)",
+  "place": "office"
+ },
+ "lesson": {
+  "id": "recycled-consistency",
+  "name": "Recycled resin needs a range",
+  "fact": "Recycled resin can vary more from lot to lot than virgin resin, in melt flow and colour. Agree on a range and ask for results per lot, not one average.",
+  "source": "Recycled resin practice"
+ },
+ "summary": "A buyer discovers that trusting a single average melt flow value for recycled resin leads to catastrophic part failure.",
+ "sources": [
+  "Recycled resin practice"
+ ],
+ "writer_tries": 2
+}
