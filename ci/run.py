@@ -387,8 +387,13 @@ def produce_cpf(upload: bool = True) -> None:
 def write_story(brand: str, fmt: str = "") -> dict:
     from worker import writer
 
+    t0 = time.time()
+
     def ask(request: dict) -> str:
-        r = gateway("story", {"request": request}, timeout=960, tries=2)
+        gone = time.time() - t0      # on a slow AI day stop early: the stockpile or the earlier style covers the slot
+        if gone > 1500:
+            raise RuntimeError("the AI is too slow right now")
+        r = gateway("story", {"request": request}, timeout=960, tries=2 if gone < 600 else 1)
         log(f"{brand.upper()} story draft by {r.get('via')}")
         return r["text"]
     s = writer.write(brand, ask, fmt=fmt)
@@ -473,13 +478,11 @@ def produce_story(brand: str) -> bool:
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     import shutil
-    from concurrent.futures import ThreadPoolExecutor
-    done, plan = 0, (("ntm", "", 0), ("cpf", "", 0), ("ntm", "news", 1), ("cpf", "casefile", 1))
-    ex = ThreadPoolExecutor(2)      # the last two are written while the first two (from the stockpile) are being made
-    later = {f: ex.submit(write_story, b, f) for b, f, new in plan if new}
-    for brand, fmt, new in plan:
+    done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
+    plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
+    for brand, f in plan:
         try:
-            job = make_story(brand, fmt, later[fmt].result() if new else None)
+            job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
             d = pipeline.job_dir(job["job_id"])
             shutil.copy(d / "final.mp4", d / "preview.mp4")      # full quality for the owner to judge
             side = ROOT / "output" / f"{job['job_id']}"
@@ -490,7 +493,7 @@ def test_stories() -> int:
             done += 1
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()} STORY FAILED:", str(e)[:800])
-    log(f"{done} of 4 preview episodes made")
+    log(f"{done} of {len(plan)} preview episodes made")
     return 0 if done else 1
 
 

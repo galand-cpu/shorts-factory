@@ -15,9 +15,10 @@
    "name": "Miller",
    "voice": "cpf_buyer",
    "glasses": true,
-   "hair": "short",
+   "hair": "long",
    "light": "cool",
-   "role": "lab"
+   "role": "lab",
+   "beard": false
   },
   "b": {
    "name": "Gagnon",
@@ -126,7 +127,7 @@
   },
   {
    "who": "narr",
-   "text": "Contamination causes weak layers that peel and crack.",
+   "text": "Contamination can cause weak layers that peel and crack.",
    "how": "calm, ominous",
    "pause": 0.3,
    "view": "test",
@@ -134,11 +135,12 @@
    "place": "lab",
    "stamp": "PEELING",
    "faces": {},
-   "items": []
+   "items": [],
+   "tone": "bad"
   },
   {
    "who": "narr",
-   "text": "Sign Lot A. One wrong bag scraps entire runs.",
+   "text": "Sign Lot A. One wrong bag can scrap a whole run.",
    "how": "decisive, direct",
    "pause": 0.5,
    "view": "quiz",

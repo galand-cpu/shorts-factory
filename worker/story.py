@@ -99,6 +99,9 @@ def validate(s: dict, brand: str) -> dict:
             raise StoryError(f"story has no {k}")
     s["slug"] = re.sub(r"[^a-z0-9]+", "-", s["slug"].lower()).strip("-")[:60]
     people, lines = s["people"], s["lines"]
+    for p in people.values():      # a woman's voice never comes out of a beard
+        if p.get("voice") in ("ntm_her", "ntm_friend", "cpf_buyer", "cpf_engineer"):
+            p["beard"] = False
     if not 8 <= len(lines) <= 18:
         bad.append(f"{len(lines)} lines (needs 8-18)")
     for n, l in enumerate(lines):
@@ -123,6 +126,9 @@ def validate(s: dict, brand: str) -> dict:
                 l["hud"] = {}
             if l["view"] == "versus" and any(len(str(x).split("|", 1)[-1].strip()) > 8 for x in l.get("items") or []):
                 l["view"] = "doc"      # a sheet of paper has room for longer values
+        if brand == "cpf" and l["view"] in ("test", "line", "map", "file") and l.get("tone") not in ("good", "bad"):
+            mark = f"{l.get('stamp') or ''} {l.get('big') or ''} {l['text']}".lower()
+            l["tone"] = "bad" if re.search(r"crack|peel|fail|brittle|scrap|snap|wrong|reject|wet|broke|split|weak|shatter|missing|stopp|lost", mark) else "good" if l.get("stamp") else ""
         if l.get("phone") == "none":
             l["phone"] = ""
         l["items"] = [str(x)[:60] for x in (l.get("items") or [])]

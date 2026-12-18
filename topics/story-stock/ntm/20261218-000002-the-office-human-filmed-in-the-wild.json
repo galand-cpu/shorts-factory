@@ -1,0 +1,201 @@
+{
+ "title": "The Office Human, Filmed in the Wild",
+ "slug": "the-office-human-filmed-in-the-wild",
+ "hook": "He has no idea either",
+ "plot": "A nature documentary follows an office worker who nods at a word nobody in the room understands, including the boss who said it.",
+ "description": "A rare look at the office human pretending to understand. Often everyone in the room has the same question, and nobody says it.",
+ "tags": [
+  "psychology",
+  "office humor",
+  "pluralistic ignorance",
+  "meetings",
+  "funny"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "ntm_him",
+   "hair": "short",
+   "hair_color": 0,
+   "skin": 4,
+   "top": "green",
+   "outfit": "suit",
+   "glasses": true,
+   "beard": false
+  },
+  "b": {
+   "name": "Gordon",
+   "voice": "ntm_boss",
+   "hair": "bald",
+   "skin": 1,
+   "top": "blue",
+   "outfit": "suit",
+   "glasses": false,
+   "beard": true
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Here we see the office human. He is lost.",
+   "how": "hushed nature documentary",
+   "view": "wild",
+   "pause": 0.2,
+   "items": [
+    "Nods when confused"
+   ],
+   "place": "office",
+   "big": "Office human",
+   "faces": {
+    "a": "worried"
+   }
+  },
+  {
+   "who": "b",
+   "text": "So we simply synergize the pipeline. Questions?",
+   "how": "deep, very confident",
+   "view": "two",
+   "pause": 0.6,
+   "items": [],
+   "place": "office",
+   "faces": {
+    "b": "smug",
+    "a": "thinking"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "He checks the herd. The herd is nodding. So he nods.",
+   "how": "whispering, fascinated",
+   "view": "wild",
+   "pause": 0.2,
+   "items": [
+    "Hides all signs of panic"
+   ],
+   "place": "office",
+   "big": "Defence nod",
+   "faces": {
+    "a": "embarrassed"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Do not ask! We are the only idiot in here!",
+   "how": "frantic whisper",
+   "view": "brain",
+   "pause": 0.2,
+   "items": [],
+   "place": "control",
+   "faces": {
+    "brain": "panic"
+   },
+   "hat": "helmet"
+  },
+  {
+   "who": "narr",
+   "text": "But listen closely. Every human here is thinking the same thing.",
+   "how": "slow, delighted",
+   "view": "crowd",
+   "pause": 0.5,
+   "items": [],
+   "place": "office",
+   "big": "ignore",
+   "faces": {
+    "a": "worried"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Sorry. What does synergize mean?",
+   "how": "small brave voice",
+   "view": "solo",
+   "pause": 0.9,
+   "items": [],
+   "place": "office",
+   "faces": {
+    "a": "worried"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Honestly? I was hoping someone would tell me.",
+   "how": "deflated, relieved",
+   "view": "two",
+   "pause": 0.2,
+   "items": [],
+   "place": "office",
+   "faces": {
+    "b": "embarrassed",
+    "a": "shocked"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Pluralistic ignorance: everyone has the same doubt, thinks they are the only one, and nobody says it.",
+   "how": "warm and clear",
+   "view": "title",
+   "pause": 0.2,
+   "items": [
+    "What they show: nodding",
+    "Help"
+   ],
+   "big": "Silent doubt",
+   "faces": {
+    "brain": "shocked"
+   },
+   "place": "office"
+  },
+  {
+   "who": "narr",
+   "text": "Ask the question. The herd will thank you.",
+   "how": "quiet, warm",
+   "view": "wild",
+   "pause": 0.2,
+   "items": [
+    "Two humans being honest"
+   ],
+   "place": "office",
+   "alone": false,
+   "big": "Rare sight",
+   "faces": {
+    "a": "happy",
+    "b": "happy"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "I knew it all along. What is a pipeline?",
+   "how": "proud, then lost",
+   "view": "end",
+   "pause": 0.2,
+   "items": [],
+   "prop": "book",
+   "faces": {
+    "brain": "smug"
+   },
+   "place": "office"
+  }
+ ],
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 3,
+ "ingredients": {
+  "format": "wild",
+  "lesson": "pluralistic",
+  "shape": "EXPERIMENT: a famous experiment is replayed with ordinary people in a modern place.",
+  "opener": "start with a very calm line that is clearly a lie",
+  "cast": "a boss and an employee",
+  "place": "office"
+ },
+ "lesson": {
+  "id": "pluralistic",
+  "name": "Pluralistic ignorance",
+  "fact": "Everyone can privately disagree while thinking they are the only one, because nobody says it.",
+  "source": "Prentice & Miller (1993)"
+ },
+ "summary": "A nature documentary follows an office worker who nods at a word nobody in the room understands, including the boss who said it.",
+ "sources": [
+  "Prentice & Miller (1993)"
+ ],
+ "writer_tries": 1
+}
