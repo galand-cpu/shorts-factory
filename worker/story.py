@@ -46,13 +46,14 @@ def spoken(text: str) -> str:
     """What the voice reads. Captions keep the written form, so the two can never disagree."""
     from num2words import num2words as nw
 
-    def words(s: str) -> str:
+    def words(s: str, money: bool = False) -> str:      # 1960 is a year; 1,960 and $1960 are amounts
+        year = not money and re.fullmatch(r"(19|20)\d\d", s)
         s = s.replace(",", "")
-        return nw(float(s)) if "." in s else (nw(int(s), to="year") if re.fullmatch(r"(19|20)\d\d", s) else nw(int(s)))
+        return nw(float(s)) if "." in s else (nw(int(s), to="year") if year else nw(int(s)))
     t = text.replace("—", ", ").replace("–", "-")
     t = re.sub(r"\$0?\.(\d\d)\b", lambda m: words(str(int(m[1]))) + " cents", t)
-    t = re.sub(r"\$(\d[\d,]*)\.(\d\d)\b", lambda m: f"{words(m[1])} dollars and {words(str(int(m[2])))} cents" if int(m[2]) else words(m[1]) + " dollars", t)
-    t = re.sub(r"\$(\d[\d,]*)", lambda m: words(m[1]) + (" dollar" if m[1] == "1" else " dollars"), t)
+    t = re.sub(r"\$(\d[\d,]*)\.(\d\d)\b", lambda m: f"{words(m[1], True)} dollars and {words(str(int(m[2])))} cents" if int(m[2]) else words(m[1], True) + " dollars", t)
+    t = re.sub(r"\$(\d[\d,]*)", lambda m: words(m[1], True) + (" dollar" if m[1] == "1" else " dollars"), t)
     t = re.sub(r"(\d[\d,.]*)\s*¢", lambda m: words(m[1]) + (" cent" if m[1] == "1" else " cents"), t)
     t = re.sub(r"(-?\d+)\s*-\s*(\d+)(?=\s*(°|%|g|days|hours))", r"\1 to \2", t)
     t = re.sub(r"-(\d+)\s*°C", lambda m: f"minus {words(m[1])} degrees", t)

@@ -35,7 +35,9 @@ def heard(w, sr):
 def letters(s):      # numbers, spelling and spaces are written differently by the listener, so compare sounds loosely
     from num2words import num2words
     s = re.sub(r"\$\s?0?\.(\d\d)", r"\1 cents", s)
+    s = re.sub(r"\$([1-9][\d,]*)\.(\d\d)\b", lambda m: f"{m[1]} dollars" + (f" and {int(m[2])} cents" if int(m[2]) else ""), s)
     s = re.sub(r"\$([\d,.]*\d)", r"\1 dollars", s).replace("%", " percent").replace("°C", " degrees").replace("°", " degrees")
+    s = re.sub(r"(?<![\d,.])(?:19|20)\d\d(?![\d,]*\d| dollars| percent| degrees)", lambda m: num2words(int(m[0]), to="year"), s)      # years are said as years
     s = re.sub(r"\d[\d,]*(?:\.\d+)?", lambda m: num2words(float(m[0].replace(",", "")) if "." in m[0] else int(m[0].replace(",", ""))), s)
     return re.sub(r"[^a-z]", "", s.lower().replace(" and ", " "))
 
