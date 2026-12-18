@@ -257,7 +257,7 @@ def make_voices(s: dict, brand: str, d: Path) -> str:
             _qwen(jobs, d)
             return "qwen"
         except Exception as e:  # noqa: BLE001 - never miss a video because the better voice is unavailable
-            print("Qwen voices unavailable, using Kokoro:", str(e)[:300], flush=True)
+            print("Qwen voices unavailable, using Kokoro:", " ".join(str(e).split())[-300:], flush=True)
     _kokoro(jobs, d)
     return "kokoro"
 
