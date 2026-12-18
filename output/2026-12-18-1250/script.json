@@ -1,0 +1,91 @@
+{
+  "slug": "talc-vs-caco3-filled-pp",
+  "title": "Talc vs Calcium Carbonate: Choosing Filled PP",
+  "summary": "Compare talc and calcium carbonate mineral fillers in polypropylene to balance part stiffness, impact toughness, and cycle times.",
+  "description": "Learn the practical differences between talc and calcium carbonate fillers in polypropylene injection molding. Talc dramatically enhances flexural stiffness and heat deflection temperature, whereas calcium carbonate preserves impact resistance and speeds up cycle cooling. Exact property shifts vary by base polymer grade and filler loading percentage.",
+  "tags": [
+    "polypropylene",
+    "mineral filled PP",
+    "talc filled PP",
+    "calcium carbonate",
+    "injection molding",
+    "resin selection"
+  ],
+  "sources": [
+    "resin supplier technical data sheets",
+    "ASTM D790 flexural properties guidelines",
+    "ASTM D256 Izod impact standards"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Moulding automotive or appliance parts in P P? Choosing between talc and calcium carbonate changes everything.",
+      "show": "Molding automotive or appliance parts in PP? Choosing between talc and calcium carbonate changes everything.",
+      "scene": {
+        "type": "hook",
+        "left": "TALC",
+        "right": "CACO3",
+        "sub": "Filled PP comparison"
+      }
+    },
+    {
+      "id": "stiffness",
+      "say": "Talc gives P P significantly higher flexural stiffness and heat deflection temperatures under mechanical load.",
+      "show": "Talc gives PP significantly higher flexural stiffness and heat deflection temperatures under mechanical load.",
+      "scene": {
+        "type": "compare",
+        "title": "Flexural Modulus",
+        "unit": "stiffness boost",
+        "value": "+100 % vs +40 % flexural modulus at 20 % filler loading (typical range for standard homopolymer grades; varies by loading and base resin). Data: ISO 178 / ASTM D790 supplier data sheets, standard lab test samples (e.g. 23 \u00b0C). Left: Talc +100 % / Right: CaCO3 +40 % / Unit: vs unfilled PP / Note: varies by filler grade and loading ratio (20-40 % typical). Source: resin supplier technical data sheets, mineral filler compounding guides. Visual: horizontal split-bar comparison showing relative stiffness gain over neat PP, with bold labels: Talc +100 %, CaCO3 +40 %.",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "impact",
+      "say": "Calcium carbonate preserves impact strength better and improves thermal conductivity to trim cycle times.",
+      "show": "Calcium carbonate preserves impact strength better and improves thermal conductivity to trim cycle times.",
+      "scene": {
+        "type": "compare",
+        "title": "Impact Toughness",
+        "unit": "Izod retention",
+        "value": "CaCO3 retains up to 70 % of neat PP notched Izod impact vs 40-50 % for talc-filled compounds (typical data at 20 % loading; varies by particle size and base resin grade). Data: ISO 180 / ASTM D256 supplier data sheets, standard lab test samples (e.g. 23 \u00b0C). Left: Talc lower impact / Right: CaCO3 higher impact / Unit: relative Izod / Note: depends on base PP and surface treatment. Source: resin supplier technical data sheets, plastics compounding handbooks. Visual: two-column comparison card showing Izod impact bars, Talc marked 'lower impact', CaCO3 marked 'higher impact'.",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "usage",
+      "say": "Use talc for rigid under-hood covers, and calcium carbonate for durable crates or thin-wall packaging.",
+      "show": "Use talc for rigid under-hood covers, and calcium carbonate for durable crates or thin-wall packaging.",
+      "scene": {
+        "type": "chips",
+        "kicker": "Best Match",
+        "line": "Source filled PP compounds today",
+        "value": "Talc for stiffness | CaCO3 for impact | Talc for HDT"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Get prime filled and unfilled P P compounds for your press from CanPolymer.",
+      "show": "Get prime filled and unfilled PP compounds for your press from CanPolymer.",
+      "scene": {
+        "type": "end",
+        "line": "Source filled PP compounds today"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-17"
+}
