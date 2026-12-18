@@ -20,8 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 KIT = ROOT / "brand" / "story"
 SFX = ROOT / "brand" / "sfx"
 SR = 48000
-VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "end"},
-         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "end"}}
+VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end"},
+         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
           "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"}}
 MOODS = {"calm", "happy", "smug", "worried", "panic", "angry", "sad", "shocked", "bored", "thinking", "embarrassed"}
@@ -116,7 +116,11 @@ def validate(s: dict, brand: str) -> dict:
             bad.append(f"line {n + 1}: the narrator is never seen, so it cannot use {l['view']}")
         l["items"] = [str(x)[:60] for x in (l.get("items") or [])]
         l["pause"] = min(1.0, max(0.05, float(l.get("pause") or 0.18)))
-        need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1}.get(l["view"], 0)
+        if l["view"] == "quiz":
+            l["pick"] = l.get("pick") if l.get("pick") in (1, 2) else 0
+            if not l["pick"]:
+                l["pause"] = 1.3      # time for the viewer to choose
+        need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1, "quiz": 2, "file": 2, "news": 1}.get(l["view"], 0)
         if len(l["items"]) < need:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
     if lines and lines[-1]["view"] != "end":
@@ -284,7 +288,7 @@ def music(total: float, mood: str, seed: int) -> np.ndarray:
     return (y * fade / max(1e-6, float(np.abs(y).max()))).astype("float32")
 
 
-HITS = {"title": ("impact", 0, .32), "doc": ("whoosh", -.1, .3), "versus": ("flaps", .95, .6), "cards": ("whoosh", -.05, .35), "count": ("truck", 0, .4), "end": ("whoosh", -.1, .3),
+HITS = {"quiz": ("whoosh", -.05, .35), "news": ("impact", 0, .25), "file": ("whoosh", -.1, .3), "title": ("impact", 0, .32), "doc": ("whoosh", -.1, .3), "versus": ("flaps", .95, .6), "cards": ("whoosh", -.05, .35), "count": ("truck", 0, .4), "end": ("whoosh", -.1, .3),
         "line": ("clank", 1.1, .4), "test": ("impact", 1.0, .4), "dream": ("whoosh", -.1, .35), "split": ("whoosh", -.05, .35), "list": ("whoosh", -.1, .25), "msg": ("whoosh", -.05, .25), "crowd": ("impact", 0, .25)}
 
 
@@ -372,7 +376,8 @@ def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> Non
     total, vid = timing["total"], ""
     bg = KIT / "pellets_bg.mp4"
     if brand == "cpf" and bg.exists():      # resin pellets behind the see-through cards
-        shutil.copy(bg, a / "bg.mp4")
+        # same resin pellets, a different colour mood each episode
+        _run(["ffmpeg", "-v", "error", "-y", "-i", str(bg), "-an", "-vf", f"hue=h={(0, 24, -28, 60, 180)[int(s.get('theme') or 0) % 5]}", "-c:v", "libx264", "-crf", "20", "-g", "30", "-pix_fmt", "yuv420p", str(a / "bg.mp4")])
         vid = f'<video id="bg" class="clip" src="assets/bg.mp4" data-start="0" data-duration="{min(total, 41.5):.2f}" data-track-index="9" muted playsinline style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;z-index:0"></video>'
     from .assets import LIB
     for i, l in enumerate(s["lines"]):

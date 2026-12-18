@@ -384,14 +384,16 @@ def produce_cpf(upload: bool = True) -> None:
 
 
 # ------------------------------------------------------------------ story episodes (both channels)
-def write_story(brand: str) -> dict:
+def write_story(brand: str, fmt: str = "") -> dict:
     from worker import writer
 
     def ask(request: dict) -> str:
         r = gateway("story", {"request": request}, timeout=600, tries=2)
         log(f"{brand.upper()} story draft by {r.get('via')}")
         return r["text"]
-    return writer.write(brand, ask)
+    s = writer.write(brand, ask, fmt=fmt)
+    log(f"{brand.upper()} story told as {s['ingredients']['format']}, editor {s.get('editor')}, try {s['writer_tries']}")
+    return s
 
 
 STORY_STOCK = ROOT / "topics" / "story-stock"
@@ -416,7 +418,7 @@ def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
     return have
 
 
-def make_story(brand: str) -> dict:
+def make_story(brand: str, fmt: str = "") -> dict:
     """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
     from ci import voice_lab
     from worker import writer
@@ -425,7 +427,7 @@ def make_story(brand: str) -> dict:
         s = json.loads(stock[0].read_text(encoding="utf-8"))
         stock[0].unlink()
     else:
-        s = write_story(brand)
+        s = write_story(brand, fmt)
         writer.remember(s)
     log(f"{brand.upper()} story: {s['title']} | {s.get('plot', '')}")
     try:
@@ -470,9 +472,9 @@ def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     import shutil
     done = 0
-    for brand in ("cpf", "cpf", "cpf"):
+    for brand, fmt in (("ntm", "guess"), ("cpf", "choose"), ("ntm", "news"), ("cpf", "casefile")):
         try:
-            job = make_story(brand)
+            job = make_story(brand, fmt)
             d = pipeline.job_dir(job["job_id"])
             shutil.copy(d / "final.mp4", d / "preview.mp4")      # full quality for the owner to judge
             side = ROOT / "output" / f"{job['job_id']}"
@@ -483,7 +485,7 @@ def test_stories() -> int:
             done += 1
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()} STORY FAILED:", str(e)[:800])
-    log(f"{done} of 3 preview episodes made")
+    log(f"{done} of 4 preview episodes made")
     return 0 if done else 1
 
 

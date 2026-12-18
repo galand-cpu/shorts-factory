@@ -191,6 +191,54 @@
    "name": "Getting used to it",
    "fact": "We get used to new things, so the excitement of a purchase or win usually fades sooner than we expect.",
    "source": "Frederick & Loewenstein (1999)"
+  },
+  {
+   "id": "self-testing",
+   "name": "Testing beats rereading",
+   "fact": "Trying to recall something from memory usually helps you remember it later better than reading it again, even though rereading feels easier.",
+   "source": "Roediger & Karpicke (2006)"
+  },
+  {
+   "id": "spacing",
+   "name": "Spread it out",
+   "fact": "The same study time spread over several days usually sticks better than one long session.",
+   "source": "Cepeda et al. (2006)"
+  },
+  {
+   "id": "explain-it",
+   "name": "We know less than we think",
+   "fact": "People often feel they understand how everyday things work until they try to explain them step by step.",
+   "source": "Rozenblit & Keil (2002)"
+  },
+  {
+   "id": "mere-exposure",
+   "name": "Familiar feels good",
+   "fact": "We tend to like things more simply because we have seen them before.",
+   "source": "Zajonc (1968)"
+  },
+  {
+   "id": "endowment",
+   "name": "Mine is worth more",
+   "fact": "People often ask more to give up something they own than they would pay to get the same thing.",
+   "source": "Kahneman, Knetsch & Thaler (1990)"
+  },
+  {
+   "id": "hindsight",
+   "name": "I knew it all along",
+   "fact": "After we learn how something ended, it feels more predictable than it was.",
+   "source": "Fischhoff (1975)"
+  },
+  {
+   "id": "leading-question",
+   "name": "A question can change a memory",
+   "fact": "The wording of a question can change what people remember about something they saw.",
+   "source": "Loftus & Palmer (1974)"
+  },
+  {
+   "id": "unseen",
+   "name": "Looking is not seeing",
+   "fact": "When we concentrate hard on one thing, we can miss something obvious right in front of us.",
+   "source": "Simons & Chabris (1999)"
   }
  ],
  "cpf": [
@@ -349,6 +397,30 @@
    "name": "Half a truck is not half the price",
    "fact": "Freight for a part load usually costs more per pound than a full truck. Compare the delivered cost at the quantity you really order.",
    "source": "General freight practice"
+  },
+  {
+   "id": "nylon-drying",
+   "name": "Nylon drinks water from the air",
+   "fact": "Nylon pellets absorb moisture from the air. If they are not dried before molding, parts can show splay marks and lose strength.",
+   "source": "Resin processing guides"
+  },
+  {
+   "id": "purge",
+   "name": "The last job is still in the barrel",
+   "fact": "Resin left in the machine from the previous job can contaminate the next one. Purge properly between materials and colours.",
+   "source": "Processing practice"
+  },
+  {
+   "id": "food-contact",
+   "name": "Food contact belongs to the exact grade",
+   "fact": "Being polypropylene or polyethylene does not make a resin approved for food contact. Ask for the compliance letter for the exact grade.",
+   "source": "Food-contact compliance practice"
+  },
+  {
+   "id": "flow-toughness",
+   "name": "Easier flow usually costs toughness",
+   "fact": "Within the same resin family, a higher melt flow usually fills a mold more easily but gives a less tough part.",
+   "source": "Resin data sheets"
   }
  ]
 }

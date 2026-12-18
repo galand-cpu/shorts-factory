@@ -35,6 +35,20 @@ OPENERS = {"ntm": ["start in the middle of an argument", "start with a text mess
 CAST_NTM = ["two coworkers", "two roommates", "a couple on a third date", "a parent and a teenager", "two old friends", "strangers in a queue", "a boss and an employee", "siblings", "a grandparent and a grandchild", "a student and a teacher", "neighbours", "teammates"]
 CAST_CPF = ["buyer (a) and salesman (b)", "plant manager (a) and truck driver (b)", "lab engineer (a) and buyer (b)", "senior buyer (a) and new buyer (b)", "plant manager (a) and lab engineer (b)", "auditor (a) and plant manager (b)", "buyer (a) and plant manager (b)"]
 
+# How the episode is told. The art style stays; this changes the whole structure. "needs" = shots that must appear.
+FORMATS = {"ntm": [
+    {"id": "sitcom", "music": "playful", "needs": [], "how": "SITCOM SCENE: two people and the Brain in one scene that goes wrong, told through dialogue."},
+    {"id": "guess", "music": "playful", "needs": ["quiz"], "how": "YOU DECIDE: the viewer must bet on what a person will do. Set up the situation fast, show a quiz shot (two believable answers, no pick) and dare the viewer to choose. Keep playing the scene. Later show the same quiz shot again with pick = the true answer, which should surprise most people, then say why."},
+    {"id": "news", "music": "tense", "needs": ["news"], "how": "BRAIN NEWS: the Brain is a dead-serious news anchor reporting a tiny everyday event as a world crisis (news shots, at least 2), with live cuts to the people it happened to, who are much calmer. The truth arrives as an embarrassing correction."},
+    {"id": "wild", "music": "warm", "needs": ["wild"], "how": "NATURE DOCUMENTARY: the narrator whispers about ordinary humans as if they were rare animals in the wild (wild shots, at least 2). The people do not know they are watched; the Brain is annoyed at being observed. Here the narrator may speak up to 6 lines, dry and funny."},
+    {"id": "twist", "music": "warm", "needs": [], "how": "WRONG STORY: the first half makes the viewer believe one thing about a person; one detail flips it completely and the viewer realises they did the mistake themselves. Warm, a little moving, with one laugh."}],
+ "cpf": [
+    {"id": "thriller", "music": "tense", "needs": [], "how": "THRILLER SCENE: two people, one problem, rising pressure."},
+    {"id": "choose", "music": "tense", "needs": ["quiz"], "how": "WHICH ONE WOULD YOU SIGN?: the viewer is the buyer. Show two offers, lots or grades with a quiz shot (no pick) and let them choose. Two people argue for each side. A hidden detail appears. Then the same quiz shot again with pick = the right one, and why."},
+    {"id": "casefile", "music": "tense", "needs": ["file"], "how": "CASE FILE: a closed investigation, told like true crime. Open with a file shot (evidence), question one person, follow 2-3 clues in order, name the cause at the end. Here the narrator may speak up to 6 lines."},
+    {"id": "rewind", "music": "tense", "needs": ["clock"], "how": "REWIND: start with the damage, then go back step by step (clock shots such as 3 HOURS EARLIER) to the one small decision that caused it."},
+    {"id": "mentor", "music": "warm", "needs": [], "how": "THE TEST: an experienced person hands a newcomer something that looks fine and asks 'what is wrong with it?'. The newcomer guesses wrong twice; the viewer tries too; the answer was in plain sight from the first shot."}]}
+
 STR, NUM, INT, BOOL = {"type": "STRING"}, {"type": "NUMBER"}, {"type": "INTEGER"}, {"type": "BOOLEAN"}
 LIST = {"type": "ARRAY", "items": STR}
 
@@ -59,11 +73,11 @@ def _schema(brand: str) -> dict:
             "view": {"type": "STRING", "enum": views}, "place": {"type": "STRING", "enum": sorted(story.PLACES[brand])}, "items": LIST, "big": STR}
     mood = {"type": "STRING", "enum": sorted(story.MOODS)}
     if ntm:
-        line |= {"faces": {"type": "OBJECT", "properties": {"a": mood, "b": mood, "brain": mood}}, "focus": {"type": "STRING", "enum": ["a", "b"]}, "place2": STR, "typing": BOOL, "slow": BOOL,
+        line |= {"faces": {"type": "OBJECT", "properties": {"a": mood, "b": mood, "brain": mood}}, "focus": {"type": "STRING", "enum": ["a", "b"]}, "place2": STR, "pick": INT, "alone": BOOL, "typing": BOOL, "slow": BOOL,
                  "hat": {"type": "STRING", "enum": ["none", "helmet", "crown", "party", "detective", "judge", "headset"]}, "prop": {"type": "STRING", "enum": ["phone", "cake", "coffee", "trophy", "book", "plant"]}}
     else:
         tone = {"type": "STRING", "enum": ["bad", "good", "warn"]}
-        line |= {"hud": {"type": "OBJECT", "properties": {"head": STR, "value": STR, "label": STR, "tone": tone}}, "phone": {"type": "STRING", "enum": ["none", "hand", "headset"]}, "stamp": STR, "tone": tone, "query": STR,
+        line |= {"hud": {"type": "OBJECT", "properties": {"head": STR, "value": STR, "label": STR, "tone": tone}}, "phone": {"type": "STRING", "enum": ["none", "hand", "headset"]}, "stamp": STR, "tone": tone, "query": STR, "pick": INT,
                  "item": {"type": "STRING", "enum": ["bucket", "bottle", "cap", "crate", "film", "pipe", "bag"]}, "kind": {"type": "STRING", "enum": ["drop", "flow", "dry", "pull"]}, "value": STR,
                  "count": {"type": "OBJECT", "properties": {"name": STR, "times": INT, "each": NUM, "prefix": STR, "suffix": STR, "item": STR, "load": STR}}}
     top = {"title": STR, "description": STR, "tags": LIST, "hook": STR, "plot": STR, "people": {"type": "OBJECT", "properties": {"a": person, "b": person}, "required": ["a", "b"]},
@@ -85,6 +99,9 @@ GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - split: old way / new way. items = exactly 2 labels (1-2 words). place and place2.
 - title: names the psychology idea. big = its name, items = exactly 2: what really happened, what the brain added (max 4 words each).
 - check: a checklist. big = heading, items = 2-4 like "ok: She said fine" or "x: She hates me".
+- quiz: the viewer chooses. big = the question (max 5 words), items = exactly 2 short answers (max 4 words each). pick = 0 while they think; show it again later with pick 1 or 2 for the true answer.
+- news: the Brain as news anchor. big = headline (max 4 words), items = 1-3 short funny ticker lines.
+- wild: a person seen through leaves like a nature film. big = species name card (max 3 words), items = 1 dry detail. alone false shows both people.
 - end: the last line only: one last joke by the brain. Pick a prop.""",
          "cpf": """SHOTS (view) you can use, and what each needs:
 - talk: one person speaking, film-noir silhouette. Optional hud {head: max 4 words, value: max 7 characters like $0.63 or 48 H, tone}. The board stays while people talk and flips when the value changes, so use it to build tension.
@@ -98,6 +115,8 @@ GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - map: where the material travelled. items = 2-4 places (1 word), stamp.
 - msg: a message on a screen. big = sender, items = 1-3 short lines.
 - list: the takeaway. big = heading, items = 2-3 rows "Question?|why, max 5 words".
+- quiz: the viewer chooses. big = the question (max 5 words), items = exactly 2 rows "Title|detail" (max 4 words each). pick = 0 while they think; show it again later with pick 1 or 2 for the right one.
+- file: an investigation folder with an evidence photo. big = case name (max 3 words), item, tone, items = 2-3 clue notes (max 3 words each), optional stamp.
 - end: the last line only. Names CanPolymer and says what to send (grade, volume, city)."""}
 
 
@@ -118,7 +137,7 @@ def pick(brand: str, seed: int | None = None) -> dict:
         pool = [o for o in options if (o["id"] if isinstance(o, dict) else o) not in recent] or list(options)
         return rng.choice(pool)
     L = LESSONS[brand]
-    return {"lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
+    return {"format": fresh(FORMATS[brand], "format", 4), "lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
             "cast": fresh(CAST_NTM if brand == "ntm" else CAST_CPF, "cast", 5), "place": fresh(sorted(story.PLACES[brand] - {"control", "stage"}), "place", 5)}
 
 
@@ -158,11 +177,12 @@ THE ONE IDEA (checked; keep it exact):
 {l['name']}: {l['fact']}
 
 THIS EPISODE
-Plot shape: {p['shape']}
+HOW IT IS TOLD (this decides the structure and wins over the general rules): {p['format']['how']}
+Plot idea, use it only where it fits: {p['shape']}
 Opening: {p['opener']}
 People: {p['cast']}
 Main place: {p['place']}
-Combine these into ONE specific, surprising little story. The plot must be different from all of these earlier episodes (different situation, different object, different twist):
+Combine these into ONE specific, surprising little story about something viewers have not seen in a video before. Something changes or gets worse every 3-4 seconds, and there is one turn nobody sees coming. The plot must be different from all of these earlier episodes (different situation, different object, different twist):
 {used}
 Do not use these first names: {names}
 
@@ -193,9 +213,11 @@ def too_similar(s: dict, brand: str) -> str:
     return ""
 
 
-def write(brand: str, ask, seed: int | None = None, tries: int = 4) -> dict:
+def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "") -> dict:
     """ask(request) -> text of the model's JSON reply. Returns a checked story; raises if none passes."""
     p, problems = pick(brand, seed), ""
+    if fmt:
+        p["format"] = next(f for f in FORMATS[brand] if f["id"] == fmt)
     for n in range(tries):
         raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, problems)}]}],
                    "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .7}})
@@ -205,15 +227,46 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 4) -> dict:
             if brand == "cpf":
                 s["facts"] = list(s.get("facts") or []) + [p["lesson"]["fact"]]
             s = story.validate(s, brand)
-            problems = too_similar(s, brand)
+            missing = [v for v in p["format"]["needs"] if v not in [l["view"] for l in s["lines"]]]
+            if "quiz" in p["format"]["needs"]:
+                picks = [l["pick"] for l in s["lines"] if l["view"] == "quiz"]
+                if not (picks and picks[0] == 0 and any(picks[1:])):
+                    missing.append("quiz first with pick 0 and later with the answer in pick")
+            problems = f"this format needs these shots: {', '.join(missing)}" if missing else too_similar(s, brand) or critic(s, brand, p, ask)
         except (story.StoryError, KeyError, TypeError, ValueError, AttributeError) as e:
             problems = str(e)[:600]
         if not problems:
-            s.update(brand=brand, ingredients={k: (v["id"] if isinstance(v, dict) else v) for k, v in p.items()}, lesson=p["lesson"],
+            s.update(brand=brand, music=p["format"]["music"], theme=len([x for x in _log() if x["brand"] == brand]) % 5, ingredients={k: (v["id"] if isinstance(v, dict) else v) for k, v in p.items()}, lesson=p["lesson"],
                      summary=s.get("plot", ""), sources=[p["lesson"]["source"]], writer_tries=n + 1)
             return s
         print(f"{brand} story try {n + 1}: {problems}", flush=True)
     raise story.StoryError(f"no good {brand} story after {tries} tries: {problems}")
+
+
+def critic(s: dict, brand: str, p: dict, ask) -> str:
+    """A second, separate AI call reads the script like a bored viewer and a strict expert. Empty text = good enough."""
+    score = {"type": "INTEGER"}
+    script = "\n".join(f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]" for l in s["lines"])
+    who = "someone scrolling comedy clips on their phone" if brand == "ntm" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
+    raw = ask({"contents": [{"parts": [{"text": f"""You are a hard-to-please short video editor. Audience: {who}. Judge this 30-second script. Be strict: 5 is average, 8 is something you would send to a friend.
+
+THE FACT IT MUST TEACH (checked, correct): {p['lesson']['fact']}
+HOOK ON SCREEN: {s.get('hook', '')}
+SCRIPT:
+{script}
+
+Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+               "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "wrong", "fix"],
+                   "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "wrong": LIST, "fix": STR}}}})
+    r = json.loads(raw)
+    marks = {k: int(r[k]) for k in ("hook", "surprise", "fun", "clear")}
+    s["editor"] = {**marks, "fix": str(r.get("fix", ""))[:300]}
+    wrong = [str(x) for x in r.get("wrong") or [] if str(x).strip()]
+    if wrong:
+        return "not accurate: " + "; ".join(wrong)[:400]
+    if min(marks.values()) < 6 or sum(marks.values()) < 27:
+        return f"a strict editor found it not good enough ({marks}): {s['editor']['fix']}"
+    return ""
 
 
 def remember(s: dict) -> None:
