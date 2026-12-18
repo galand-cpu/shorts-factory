@@ -7,7 +7,7 @@
   "approve_code": "BBC06F",
   "created": "2026-12-17T10:23:53",
   "given_script": false,
-  "updated": "2026-12-17T10:27:49",
+  "updated": "2026-12-18T09:01:37",
   "title": "Homo-PP vs Co-PP: Impact at Sub-Zero Temperatures",
   "summary": "Impact copolymer PP prevents brittle cracking in sub-zero applications where homopolymer PP fails.",
   "sources": [
@@ -24,10 +24,14 @@
   "privacy": "private",
   "publish_at": "2026-12-18T14:00:00Z",
   "ig_due": "2026-12-18T14:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-18T14:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50087536530"
+  "media_run": "50087536530",
+  "ig_media_id": "18132181768913975",
+  "ig_url": "https://www.instagram.com/reel/DhF6xxFOOy1/",
+  "fb_video_id": "2424880004992107",
+  "fb_url": "https://www.facebook.com/reel/2424880004992107"
 }
