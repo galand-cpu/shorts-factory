@@ -1,0 +1,117 @@
+{
+  "ideaId": "idea-2026-12-17-78988",
+  "title": "The 5 Levels of Social Intuition \ud83e\udde0",
+  "script": {
+    "slug": "the-5-levels-of-social-intuition",
+    "title": "The 5 Levels of Social Intuition \ud83e\udde0",
+    "description": "Discover the five distinct levels of social intelligence and see where you truly stand among others. Learn how to read hidden cues and subtle human behavior.",
+    "tags": [
+      "psychology",
+      "social intelligence",
+      "social intuition",
+      "body language",
+      "human behavior",
+      "mind",
+      "awareness"
+    ],
+    "summary": "The 5 Levels of Social Intuition",
+    "sources": [
+      "The content is based on Paul Ekman's research on micro-expressions and Daniel Goleman's theories on Social Intelligence. The 'levels' are a pedagogical hierarchy created for storytelling and are not a clinical diagnostic tool."
+    ],
+    "lines": [
+      {
+        "id": "l1",
+        "say": "Most people are socially blind without even realizing it.",
+        "show": "Most people are socially blind without even realizing it.",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "Are You *Socially* Blind?",
+          "sub": "Most people miss the obvious."
+        }
+      },
+      {
+        "id": "l2",
+        "say": "Level one is Basic Reaction, where you only see obvious emotions like anger or joy.",
+        "show": "Level one is Basic Reaction, where you only see obvious emotions like anger or joy.",
+        "scene": {
+          "type": "big",
+          "kicker": "Level 1",
+          "headline": "Level One: *Basic* Reaction",
+          "sub": "Seeing only obvious emotions."
+        }
+      },
+      {
+        "id": "l3",
+        "say": "Level two is Pattern Recognition, where you notice when words don't match a person's tone.",
+        "show": "Level two is Pattern Recognition, where you notice when words don't match a person's tone.",
+        "scene": {
+          "type": "big",
+          "kicker": "Level 2",
+          "headline": "Level Two: *Pattern* Recognition",
+          "sub": "Words versus tone."
+        }
+      },
+      {
+        "id": "l4",
+        "say": "Level three is Contextual Reading, allowing you to sense the unspoken tension in a room.",
+        "show": "Level three is Contextual Reading, allowing you to sense the unspoken tension in a room.",
+        "scene": {
+          "type": "big",
+          "kicker": "Level 3",
+          "headline": "Level Three: *Contextual* Reading",
+          "sub": "Sensing unspoken tension."
+        }
+      },
+      {
+        "id": "l5",
+        "say": "Level four is Micro-Expression Mastery, where you catch the split-second shifts in a face.",
+        "show": "Level four is Micro-Expression Mastery, where you catch the split-second shifts in a face.",
+        "scene": {
+          "type": "big",
+          "kicker": "Level 4",
+          "headline": "Level Four: *Micro* Mastery",
+          "sub": "Catching split-second shifts."
+        }
+      },
+      {
+        "id": "l6",
+        "say": "But level five is true Intuitive Synthesis, where you sense intent before a word is even spoken.",
+        "show": "But level five is true Intuitive Synthesis, where you sense intent before a word is even spoken.",
+        "scene": {
+          "type": "big",
+          "kicker": "Level 5",
+          "headline": "Level Five: *Intuitive* Synthesis",
+          "sub": "Sensing intent instantly."
+        }
+      },
+      {
+        "id": "l7",
+        "say": "If you struggle to read others, it's because...",
+        "show": "If you struggle to read others, it's because...",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "Why You *Struggle*",
+          "sub": "The hidden missing link."
+        }
+      },
+      {
+        "id": "end",
+        "say": "Follow Notice the Mind, so you see it first.",
+        "show": "Follow Notice the Mind, so you see it first.",
+        "scene": {
+          "type": "end",
+          "line": "Train your social intuition."
+        }
+      }
+    ]
+  },
+  "topic": "The 5 Levels of Social Intuition",
+  "originality": "ok (max word overlap 40%)",
+  "fact_notes": "The content is based on Paul Ekman's research on micro-expressions and Daniel Goleman's theories on Social Intelligence. The 'levels' are a pedagogical hierarchy created for storytelling and are not a clinical diagnostic tool.",
+  "code": "IB01C",
+  "status": "making",
+  "received": "2026-12-18T08:24:43",
+  "job_id": "2026-12-18-0824-ntm"
+}
