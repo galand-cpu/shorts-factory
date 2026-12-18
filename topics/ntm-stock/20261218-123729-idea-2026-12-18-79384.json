@@ -1,0 +1,126 @@
+{
+ "ideaId": "idea-2026-12-18-79384",
+ "title": "Why You Go Blank During Arguments",
+ "topic": "Why your brain goes completely silent in intense arguments (emotional flooding versus stonewalling)",
+ "originality": "ok (max word overlap 8%)",
+ "fact_notes": "Grounds claims in John Gottman and Robert Levenson's research on 'diffuse physiological arousal' (emotional flooding). When emotional arousal causes the heart rate to exceed roughly 100 bpm, the sympathetic nervous system triggers fight-flight-freeze, suppressing higher-order prefrontal executive functions including Broca's area (verbal processing). Gottman emphasizes distinguishing between deliberate stonewalling and involuntary physiological shutdown, advocating a minimum 20-minute physical timeout to metabolize stress hormones like cortisol and adrenaline before resuming productive dialogue.",
+ "script": {
+  "slug": "why-you-go-blank-during-arguments",
+  "title": "Why You Go Blank During Arguments",
+  "description": "When conflict escalates, your nervous system can trigger a freeze response that shuts down speech. Understanding emotional flooding helps prevent misunderstandings and allows both partners to reset.",
+  "tags": [
+   "emotional flooding",
+   "nervous system freeze",
+   "psychology facts",
+   "relationship conflict",
+   "amygdala hijack",
+   "communication tips",
+   "freeze response",
+   "conflict resolution"
+  ],
+  "summary": "Why your brain goes completely silent in intense arguments (emotional flooding versus stonewalling)",
+  "sources": [
+   "Grounds claims in John Gottman and Robert Levenson's research on 'diffuse physiological arousal' (emotional flooding). When emotional arousal causes the heart rate to exceed roughly 100 bpm, the sympathetic nervous system triggers fight-flight-freeze, suppressing higher-order prefrontal executive functions including Broca's area (verbal processing). Gottman emphasizes distinguishing between deliberate stonewalling and involuntary physiological shutdown, advocating a minimum 20-minute physical timeout to metabolize stress hormones like cortisol and adrenaline before resuming productive dialogue."
+  ],
+  "lines": [
+   {
+    "id": "l1",
+    "say": "If your mind goes completely blank during heated arguments, you are not being cold. You might be experiencing what psychologists call emotional flooding.",
+    "show": "If your mind goes completely blank during heated arguments, you are not being cold. You might be experiencing what psychologists call emotional flooding.",
+    "scene": {
+     "type": "big",
+     "kicker": "The Freeze Response",
+     "headline": "Why arguments turn you *blank*",
+     "sub": "It is called emotional flooding"
+    }
+   },
+   {
+    "id": "l2",
+    "say": "When an emotionally charged moment spikes your heart rate past one hundred beats per minute, your amygdala takes over.",
+    "show": "When an emotionally charged moment spikes your heart rate past one hundred beats per minute, your amygdala takes over.",
+    "scene": {
+     "type": "big",
+     "kicker": "",
+     "headline": "Heart rate *crosses* threshold",
+     "sub": ""
+    }
+   },
+   {
+    "id": "l3",
+    "say": "To survive perceived danger, your nervous system redirects blood away from your prefrontal cortex, the center for language. This involuntary freeze response physically locks up your ability to articulate clear thoughts.",
+    "show": "To survive perceived danger, your nervous system redirects blood away from your prefrontal cortex, the center for language. This involuntary freeze response physically locks up your ability to articulate clear thoughts.",
+    "scene": {
+     "type": "chips",
+     "kicker": "",
+     "headline": "Language centers lock up",
+     "chips": [
+      "Blood drains away",
+      "Speech shuts down",
+      "Survival takes over"
+     ],
+     "side": "left"
+    }
+   },
+   {
+    "id": "l4",
+    "say": "Partners often mistake this sudden silence for uncaring stonewalling or intentional detachment.",
+    "show": "Partners often mistake this sudden silence for uncaring stonewalling or intentional detachment.",
+    "scene": {
+     "type": "compare",
+     "title": "A common relational misunderstanding",
+     "left": {
+      "label": "Assumed",
+      "value": "Cold stonewalling"
+     },
+     "right": {
+      "label": "Reality",
+      "value": "Involuntary freeze"
+     },
+     "note": ""
+    }
+   },
+   {
+    "id": "l5",
+    "say": "Yet forcing a conversation while flooded only deepens the internal paralysis.",
+    "show": "Yet forcing a conversation while flooded only deepens the internal paralysis.",
+    "scene": {
+     "type": "big",
+     "kicker": "",
+     "headline": "Forcing speech deepens *paralysis*",
+     "sub": "Pressure locks the brain harder"
+    }
+   },
+   {
+    "id": "l6",
+    "say": "A twenty-minute break lets your nervous system settle and restores logic.",
+    "show": "A twenty-minute break lets your nervous system settle and restores logic.",
+    "scene": {
+     "type": "big",
+     "kicker": "",
+     "headline": "Time needed to *recover*",
+     "sub": ""
+    }
+   },
+   {
+    "id": "l7",
+    "say": "Without that quiet reset, survival mode stays active, which explains why your mind goes completely blank during heated arguments.",
+    "show": "Without that quiet reset, survival mode stays active, which explains why your mind goes completely blank during heated arguments.",
+    "scene": {
+     "type": "big",
+     "kicker": "",
+     "headline": "Survival mode *silences* you",
+     "sub": "A biological pause, not coldness"
+    }
+   },
+   {
+    "id": "end",
+    "say": "Follow Notice the Mind, so you see it first.",
+    "show": "Follow Notice the Mind, so you see it first.",
+    "scene": {
+     "type": "end",
+     "line": "Now you understand the silence."
+    }
+   }
+  ]
+ }
+}
