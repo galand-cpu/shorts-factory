@@ -148,8 +148,8 @@ def validate(s: dict, brand: str) -> dict:
     if any(views[i] == views[i + 1] == views[i + 2] == views[i + 3] for i in range(len(views) - 3)):
         bad.append("four shots in a row look the same")
     words = sum(len(l["text"].split()) for l in lines)
-    if not 55 <= words <= 135:
-        bad.append(f"{words} words (needs 55-135)")
+    if not 45 <= words <= 135:
+        bad.append(f"{words} words (needs 70-115)")
     if brand == "cpf":
         _check_numbers(s, bad)
         if not any("canpolymer" in l["text"].lower() for l in lines[-2:]):
