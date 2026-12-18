@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-18-1231",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "0501E3",
+  "created": "2026-12-18T12:31:22",
+  "given_script": false,
+  "updated": "2026-12-18T12:33:56",
+  "title": "Talc vs Calcium Carbonate: Choosing Filled PP",
+  "summary": "Compare talc and calcium carbonate mineral fillers in polypropylene to balance part stiffness, impact toughness, and cycle times.",
+  "sources": [
+    "resin supplier technical data sheets",
+    "ASTM D790 flexural properties guidelines",
+    "ASTM D256 Izod impact standards"
+  ],
+  "slug": "talc-vs-caco3-filled-pp",
+  "duration_s": 35.2,
+  "lufs": -12.0,
+  "scheduled": true,
+  "youtube_id": "H1JT4bgPdI4",
+  "youtube_url": "https://youtube.com/shorts/H1JT4bgPdI4",
+  "privacy": "private",
+  "publish_at": "2026-12-19T17:00:00Z",
+  "ig_due": "2026-12-19T17:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-19T17:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50349976306"
+}

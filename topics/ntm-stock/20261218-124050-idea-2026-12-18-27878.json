@@ -1,0 +1,123 @@
+{
+ "ideaId": "idea-2026-12-18-27878",
+ "title": "The 4 Levels of Breaking Conversational Traps",
+ "topic": "The 4 psychological levels of breaking a conversational frame when put on the spot",
+ "originality": "ok (max word overlap 8%)",
+ "fact_notes": "Grounds claims in Erving Goffman's Frame Analysis along with Kahneman and Tversky's framing effect research in cognitive psychology. The script translates the linguistic concept of 'presupposition manipulation' (loaded questions) and meta-communicative boundary defense into sequential, digestible tiers.",
+ "script": {
+  "slug": "the-4-levels-of-breaking-conversational-traps",
+  "title": "The 4 Levels of Breaking Conversational Traps",
+  "description": "Learn how to spot rhetorical traps and stop defending yourself against loaded assumptions. Master frame control by advancing through four distinct communication tiers.",
+  "tags": [
+   "frame control",
+   "psychology",
+   "communication skills",
+   "verbal self defense",
+   "rhetoric",
+   "boundaries",
+   "critical thinking"
+  ],
+  "summary": "The 4 psychological levels of breaking a conversational frame when put on the spot",
+  "sources": [
+   "Grounds claims in Erving Goffman's Frame Analysis along with Kahneman and Tversky's framing effect research in cognitive psychology. The script translates the linguistic concept of 'presupposition manipulation' (loaded questions) and meta-communicative boundary defense into sequential, digestible tiers."
+  ],
+  "lines": [
+   {
+    "id": "l1",
+    "say": "Most people fight back inside an argument, but masters break the frame entirely.",
+    "show": "Most people fight back inside an argument, but masters break the frame entirely.",
+    "scene": {
+     "type": "big",
+     "kicker": "Conversational Traps",
+     "headline": "Never fight their *rules*",
+     "sub": "Masters break the frame entirely"
+    }
+   },
+   {
+    "id": "l2",
+    "say": "At Level One, you experience Frame Absorption, immediately accepting an unfair premise and scrambling to prove your innocence.",
+    "show": "At Level One, you experience Frame Absorption, immediately accepting an unfair premise and scrambling to prove your innocence.",
+    "scene": {
+     "type": "compare",
+     "title": "Level 1: Frame Absorption",
+     "left": {
+      "label": "The Premise",
+      "value": "Accepted blindly"
+     },
+     "right": {
+      "label": "The Reaction",
+      "value": "Scrambling defense"
+     },
+     "note": ""
+    }
+   },
+   {
+    "id": "l3",
+    "say": "At Level Two, you shift to Counter-Resistance, furiously debating their points while staying trapped inside their artificial rules.",
+    "show": "At Level Two, you shift to Counter-Resistance, furiously debating their points while staying trapped inside their artificial rules.",
+    "scene": {
+     "type": "compare",
+     "title": "Level 2: Counter Resistance",
+     "left": {
+      "label": "Your Action",
+      "value": "Debating points"
+     },
+     "right": {
+      "label": "Your Status",
+      "value": "Still trapped"
+     },
+     "note": ""
+    }
+   },
+   {
+    "id": "l4",
+    "say": "At Level Three, you reach Frame Interruption, calmly exposing the loaded assumption behind their question rather than answering it.",
+    "show": "At Level Three, you reach Frame Interruption, calmly exposing the loaded assumption behind their question rather than answering it.",
+    "scene": {
+     "type": "big",
+     "kicker": "Level Three",
+     "headline": "Level 3: Frame *Interruption*",
+     "sub": ""
+    }
+   },
+   {
+    "id": "l5",
+    "say": "Finally, Level Four is the Frame Reset. Instead of defending yourself, you let awkward silence do the work and re-anchor the discussion to observable facts.",
+    "show": "Finally, Level Four is the Frame Reset. Instead of defending yourself, you let awkward silence do the work and re-anchor the discussion to observable facts.",
+    "scene": {
+     "type": "compare",
+     "title": "Level 4: The Reset",
+     "left": {
+      "label": "Old Habit",
+      "value": "Defending yourself"
+     },
+     "right": {
+      "label": "New Anchor",
+      "value": "Silence and facts"
+     },
+     "note": ""
+    }
+   },
+   {
+    "id": "l6",
+    "say": "Recognizing these cognitive tiers prevents you from ever taking the bait, which explains why...",
+    "show": "Recognizing these cognitive tiers prevents you from ever taking the bait, which explains why...",
+    "scene": {
+     "type": "big",
+     "kicker": "Mental Immunity",
+     "headline": "Never take the *bait*",
+     "sub": "Spot the frame instantly"
+    }
+   },
+   {
+    "id": "end",
+    "say": "Follow Notice the Mind, so you see it first.",
+    "show": "Follow Notice the Mind, so you see it first.",
+    "scene": {
+     "type": "end",
+     "line": "Control your frame."
+    }
+   }
+  ]
+ }
+}

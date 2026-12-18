@@ -7,7 +7,7 @@
   "approve_code": "3B676B",
   "created": "2026-12-17T12:23:51",
   "given_script": false,
-  "updated": "2026-12-17T12:27:19",
+  "updated": "2026-12-18T12:13:35",
   "title": "ABS vs PC-ABS: Impact Strength Under Stress",
   "summary": "Compare ABS and polycarbonate blended ABS for impact resistance in structural parts.",
   "sources": [
@@ -23,10 +23,14 @@
   "privacy": "private",
   "publish_at": "2026-12-18T17:00:00Z",
   "ig_due": "2026-12-18T17:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-18T17:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50112990930"
+  "media_run": "50112990930",
+  "ig_media_id": "17915578317668204",
+  "ig_url": "https://www.instagram.com/reel/DhGQutaKB6-/",
+  "fb_video_id": "2562860584202435",
+  "fb_url": "https://www.facebook.com/reel/2562860584202435"
 }

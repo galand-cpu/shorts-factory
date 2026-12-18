@@ -1,0 +1,81 @@
+{
+  "slug": "lldpe-butene-vs-hexene-film",
+  "title": "LLDPE Film: Butene vs Hexene Dart Impact",
+  "summary": "Hexene comonomers provide substantially higher dart impact and tear resistance than butene grades in blown film applications.",
+  "description": "Choosing between butene and hexene LLDPE depends on the required film puncture resistance and target gauge. While hexene grades double dart drop strength to enable downgauging, they demand higher extrusion backpressure. Exact mechanical properties vary by resin grade, density, and processing parameters.",
+  "tags": [
+    "LLDPE",
+    "blown film",
+    "extrusion",
+    "plastic resin",
+    "packaging"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D1709 Dart Drop Test"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Why do thin L L D P E stretch films split on the pallet under load?",
+      "show": "Why do thin LLDPE stretch films split on the pallet under load?",
+      "scene": {
+        "type": "hook",
+        "left": "BUTENE",
+        "right": "HEXENE",
+        "sub": "Film Puncture Resistance"
+      }
+    },
+    {
+      "id": "dartimpact",
+      "say": "Standard butene C four resins provide baseline puncture strength near one hundred grams dart impact.",
+      "show": "Standard butene C4 resins provide baseline puncture strength near 100 g dart impact.",
+      "scene": {
+        "type": "stat",
+        "headline": "Dart Drop Impact",
+        "kicker": "C4 Butene Resin",
+        "value": "100 g"
+      }
+    },
+    {
+      "id": "comparehexene",
+      "say": "Switching to hexene C six doubles dart drop strength up to three hundred grams, enabling serious downgauging.",
+      "show": "Switching to hexene C6 doubles dart drop strength up to 300 g, enabling serious downgauging.",
+      "scene": {
+        "type": "compare",
+        "title": "Dart Drop Impact",
+        "unit": "grams ASTM D1709",
+        "value": "300 g",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "tradeoffs",
+      "say": "Hexene comonomer chains boost tear resistance and tensile strength, though extrusion backpressures run higher.",
+      "show": "Hexene comonomer chains boost tear resistance and tensile strength, though extrusion backpressures run higher.",
+      "scene": {
+        "type": "chips",
+        "headline": "C6 Film Advantages",
+        "kicker": "Performance Gains",
+        "value": "Tear"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Source the right prime L L D P E film grade with CanPolymer today.",
+      "show": "Source the right prime LLDPE film grade with CanPolymer today.",
+      "scene": {
+        "type": "end",
+        "line": "Talk to CanPolymer."
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-18"
+}
