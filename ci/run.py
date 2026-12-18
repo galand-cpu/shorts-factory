@@ -477,6 +477,10 @@ def produce_story(brand: str) -> bool:
 
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
+    cast = json.loads((ROOT / "brand" / "voices" / "cast.json").read_text(encoding="utf-8"))
+    if any(not (ROOT / "brand" / "voices" / f"{k}.wav").exists() for k in cast):      # new characters need a voice first
+        from ci import voice_lab
+        return voice_lab.design()
     import shutil
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
     plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)

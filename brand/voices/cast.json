@@ -50,5 +50,25 @@
  "ntm_brain": {
   "voice": "Male cartoon character, high-pitched, nasal, frantic and dramatic. Talks fast, always on the edge of panic, very expressive and funny.",
   "text": "This is bad. This is so bad! Everybody stay calm! I am not calm! Nobody is calm!"
+ },
+ "mot_narrator": {
+  "voice": "Male, early sixties, North American accent. Rich, warm, weathered storyteller. Slow and sincere, quiet strength, close to the microphone.",
+  "text": "Nobody clapped that day. But something had changed, and only one person knew it."
+ },
+ "mot_woman": {
+  "voice": "Female, early thirties, North American accent. Honest, tired, down to earth. Natural and emotional, a little breathless.",
+  "text": "I really tried this time. I did. And it still wasn't enough."
+ },
+ "mot_coach": {
+  "voice": "Female, late sixties, North American accent. Gravelly, dry, kind old coach. Blunt, unhurried, with a smile underneath.",
+  "text": "Sit down, catch your breath, and stop telling me what you can't do."
+ },
+ "mot_young": {
+  "voice": "Male, around twenty, North American accent. Frustrated, sincere young man. Conversational, quick, expressive.",
+  "text": "It broke again. I fixed it, and it broke again. What is the point?"
+ },
+ "mot_dad": {
+  "voice": "Male, mid fifties, North American accent. Calm, patient father with a low, soft voice. Gentle humour, speaks slowly.",
+  "text": "Well, the good news is the house is still standing. Come on, show me."
  }
 }
