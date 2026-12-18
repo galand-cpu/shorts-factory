@@ -79,12 +79,12 @@ const VIEW={
    man(t,550,G,1.35,l.pose||'slump',{id:'a',mood:M(l,'a','sad'),look:0});(l.items||[]).slice(0,3).forEach((s,n)=>{const z=back(seg(k,.15+n*.35,.25));if(z>0)at([270,800,540][n],[330,400,190][n],z,(n-1)*.04,()=>{c.font='700 84px Oswald';const w=Math.min(470,c.measureText(s.toUpperCase()).width)+60;rr(-w/2,-62,w,124,26,CHALK,INK,9);txt(s.toUpperCase(),0,5,84,INK,{max:470})})})}),
  // small figure, huge dark
  alone:(t,k,l)=>cam(t,1.02+.05*seg(k,0,5),540,715,()=>{sky(t,0);ground(G,'#070916');path([[540,-300],[540,-300],[860,G],[220,G]],'rgba(255,233,168,.1)');el(540,G+4,320,34,'rgba(255,233,168,.2)');if(l.rain)rain(t,90);man(t,540,G,l.zoom||.95,l.pose||'sit',{id:'a',mood:M(l,'a','sad'),look:.1});big(l.big,k)}),
- wall:(t,k,l)=>cam(t,punch(k),540,675,()=>{sky(t);ground();const h=l.hits||2,per=.62,n=Math.min(h,Math.floor(k/per)),ph=n>=h?1:(k%per)/per,win=l.win&&n>=h,x0=690;
+ wall:(t,k,l)=>cam(t,punch(k),540,675,()=>{sky(t);ground();const h=l.hits||2,per=wallBeat(l),n=Math.min(h,Math.floor(k/per)),ph=n>=h?1:(k%per)/per,win=l.win&&n>=h,x0=690;
    if(!win){rr(x0,140,620,G-140,0,'#2A2F55',CHALK,10);for(let r=0;r<9;r++){path([[x0,140+r*115],[1310,140+r*115]],null,'rgba(247,244,234,.25)',6,false);for(let i=0;i<3;i++)path([[x0+110+i*190-(r%2)*80,140+r*115],[x0+110+i*190-(r%2)*80,255+r*115]],null,'rgba(247,244,234,.25)',6,false)}
      for(let i=0;i<(+l.cracks||0)+n*2;i++){const a=2.1+i*.62+rnd(i);path([[x0+10,760],[x0+10+Math.abs(Math.cos(a))*90,760+Math.sin(a)*120],[x0+60+Math.abs(Math.cos(a*1.3))*190,760+Math.sin(a*1.2)*(190+i*14)]],null,GOLD,9,false)}
      if(l.big)txt(l.big.toUpperCase(),x0+200,470,130,CHALK,{max:330,st:INK,sw:18})}
    else{const q=k-h*per;for(let i=0;i<22;i++){const vx=120+rnd(i)*620,vy=-500-rnd(i+9)*700;at(x0+rnd(i+3)*330+vx*q,Math.min(G-20,220+rnd(i+20)*860+vy*q+1500*q*q),1,q*(rnd(i)*8-4),()=>rr(-60,-38,120,76,6,'#2A2F55',CHALK,8))}}
-   const x=win?480+seg(k,h*per,.9)*130:lerp(330,505,ph<.6?io(ph/.6):1-io((ph-.6)/.4)*(n>=h-1&&l.win?0:1));man(t,x,G,1.35,win?'cheer':ph<.62?runP(ph*9,24):'brace',{id:'a',mood:win?'happy':M(l,'a','angry')});if(win)big(l.top||l.big2,k,330,GOLD,170,h*per+.1)},hitShake(k%.62,.37)),
+   const x=win?480+seg(k,h*per,.9)*130:lerp(330,505,ph<.6?io(ph/.6):1-io((ph-.6)/.4)*(n>=h-1&&l.win?0:1));man(t,x,G,1.35,win?'cheer':ph<.62?runP(ph*9,24):'brace',{id:'a',mood:win?'happy':M(l,'a','angry')});if(win)big(l.top||l.big2,k,330,GOLD,170,h*per+.1)},hitShake(k%wallBeat(l),.6*wallBeat(l))),
  // dragging a weight with a name on it; l.win = the chain opens
  chain:(t,k,l)=>cam(t,punch(k),540,675,()=>{sky(t);ground();const win=l.win?seg(k,.5,.3):0,v=win?1:.35,n=30+k*(win?2.4:1.1),r=l.size||170,bx=win?250-seg(k,.5,1.4)*420:250,by=G-r;dust(n*.12,win?600:500);rock(bx,by,r,0,l.big);
    const fx=660+(win?seg(k,.6,1.4)*140:0),hip=178,fs=feet(n,82,0,hip,30),ax=fx+fs[0][0]*1.35*0-60,ay=G-26;if(win<1)for(let i=0;i<9;i++){const q=i/8,sag=Math.sin(q*3.14)*(34+win*60);at(lerp(bx+r*.9,ax,q)+(win?(i%2?-1:1)*win*70:0),lerp(by+20,ay,q)+sag*(win?1:.3)+win*40,1,i%2?.5:-.3,()=>el(0,0,25,14,null,'#B9BECF',8))}
@@ -113,6 +113,7 @@ const VIEW={
  bye:(t,k,l)=>cam(t,punch(k),540,675,()=>{sky(t,Math.max(.8,hope(t)));ground();man(t,540,G,1.35,said(t,'b')?'jab':'hips',{id:'b',mood:M(l,'b','smug'),look:.15});card(k,l)}),
  end:(t,k,l)=>{VIEW.stairs(t,k,{...l,big:'',n:null,faces:{a:'happy'}});card(k,l)}};
 function card(k,l){at(540,230,back(seg(k,.1,.3)),-.015,()=>{rr(-440,-108,880,216,18,GOLD,INK,12);txt('UNSTOPPABLE STEPS',0,8,150,INK,{max:790})})}
+const wallBeat=l=>l.win?cl(((l._d||3)-1.1)/(l.hits||2),.35,1.2):.62;   // the last hit always lands before the line ends
 const hitShake=(k,a)=>k>a&&k<a+.3?26*(1-(k-a)/.3):0;
 function says(t){const l=LINES[idx(t)];if(!l||t>l.s+l.d+.25||t<l.s-.02)return;const ws=l.say.split(' '),tot=ws.reduce((a,w)=>a+w.length+2,0),g=[];let a=0,b=[],cur=0;const st=ws.map(w=>{const s=l.s+l.d*a/tot;a+=w.length+2;return s});st.forEach((s,i)=>{if(t>=s)cur=i});
   ws.forEach((w,i)=>{b.push(i);if(b.length>=3||(/[.?!,]$/.test(w)&&b.length>1)){g.push(b);b=[]}});if(b.length)g.push(b);const q=g.find(x=>x.includes(cur)),z=104;c.font=`800 ${z}px Montserrat`;const sp=26,w=q.map(i=>c.measureText(ws[i].toUpperCase()).width),W2=w.reduce((x,y)=>x+y,0)+sp*(q.length-1);

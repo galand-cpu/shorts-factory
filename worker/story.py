@@ -337,14 +337,15 @@ HITS = {"quiz": ("whoosh", -.05, .35), "news": ("impact", 0, .25), "file": ("who
         "line": ("clank", 1.1, .4), "test": ("impact", 1.0, .4), "dream": ("whoosh", -.1, .35), "split": ("whoosh", -.05, .35), "list": ("whoosh", -.1, .25), "msg": ("whoosh", -.05, .25), "crowd": ("impact", 0, .25)}
 
 
-def mot_hits(l: dict, prev: dict) -> list:
+def mot_hits(l: dict, prev: dict, dur: float = 3.0) -> list:
     """Sounds for the stick man, timed to what the picture does (see VIEW in brand/story/mot.js)."""
     v = l["view"]
     if v == "fall":
         return [("impact", .77, .6)]
     if v == "wall":
         n = int(l.get("hits") or 2)
-        return [("impact", .27 + .62 * i, .4) for i in range(n)] + ([("impact", .62 * n - .1, .7)] if l.get("win") else [])
+        beat = min(1.2, max(.35, (dur - 1.1) / n)) if l.get("win") else .62      # same sum as wallBeat in mot.js
+        return [("impact", beat * (i + .6) - .1, .4) for i in range(n)] + ([("impact", beat * n - .1, .7)] if l.get("win") else [])
     if v == "chain":
         return [("clank", .4, .55)] if l.get("win") else [("clank", .1, .18)]
     if v == "pop" and l.get("out") != 0:
@@ -385,7 +386,7 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
         if i == 0:
             put(fx, 0, _load(SFX / "impact.wav"), .35)
         elif brand == "mot":
-            for f, off, v in mot_hits(l, lines[i - 1]):
+            for f, off, v in mot_hits(l, lines[i - 1], (clips[i + 1][0] if i + 1 < len(clips) else total) - at):
                 put(fx, at + off, _load(SFX / f"{f}.wav"), v)
             continue
         elif l["view"] in HITS and l["view"] != lines[i - 1]["view"]:
