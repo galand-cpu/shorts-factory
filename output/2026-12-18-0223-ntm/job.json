@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-18-0223-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "1B75F8",
+  "created": "2026-12-18T02:23:53",
+  "given_script": true,
+  "ideaId": "idea-2026-12-16-7394",
+  "idea_code": "IC47D",
+  "updated": "2026-12-18T02:27:34",
+  "title": "Why Overwhelmed Brains Break Eye Contact",
+  "summary": "The unconscious body language cues of social overload and cognitive fatigue",
+  "sources": [
+    "Rests on the psychological concept of cognitive offloading via gaze aversion (Glenberg et al., Doherty-Sneddon et al.), where breaking mutual gaze frees up working memory during demanding cognitive or emotional processing. Neck-protecting shoulder elevations and inward thumb clasping reflect documented autonomic nervous system pacifying behaviors (Navarro, physiological stress research). Simplified by grouping distinct cognitive and motor reflexes into a unified social fatigue response."
+  ],
+  "slug": "why-overwhelmed-brains-break-eye-contact",
+  "duration_s": 59.8,
+  "lufs": -12.7,
+  "scheduled": true,
+  "youtube_id": "kKwwJ8eNPjw",
+  "youtube_url": "https://youtube.com/shorts/kKwwJ8eNPjw",
+  "privacy": "private",
+  "publish_at": "2026-12-19T00:00:00Z",
+  "ig_due": "2026-12-19T00:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-19T00:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50247652506"
+}

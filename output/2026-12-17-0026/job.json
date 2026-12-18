@@ -7,7 +7,7 @@
   "approve_code": "6E3993",
   "created": "2026-12-17T00:26:50",
   "given_script": false,
-  "updated": "2026-12-17T00:29:08",
+  "updated": "2026-12-17T17:01:37",
   "title": "Why resin pellets come in different shapes",
   "summary": "Pellet size and shape affect how resin feeds, conveys and melts; consistent pellets mean steadier processing.",
   "sources": [
@@ -22,10 +22,14 @@
   "privacy": "private",
   "publish_at": "2026-12-17T22:00:00Z",
   "ig_due": "2026-12-17T22:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-17T22:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "49983204860"
+  "media_run": "49983204860",
+  "ig_media_id": "18145216729747488",
+  "ig_url": "https://www.instagram.com/reel/DhEM60LzaRr/",
+  "fb_video_id": "1877962350201146",
+  "fb_url": "https://www.facebook.com/reel/1877962350201146"
 }

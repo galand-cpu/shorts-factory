@@ -1,0 +1,140 @@
+{
+  "ideaId": "idea-2026-12-16-7394",
+  "title": "Why Overwhelmed Brains Break Eye Contact",
+  "script": {
+    "slug": "why-overwhelmed-brains-break-eye-contact",
+    "title": "Why Overwhelmed Brains Break Eye Contact",
+    "description": "Discover the unconscious body language cues that reveal a drained social battery and cognitive fatigue. Learn how your nervous system naturally shields you from burnout.",
+    "tags": [
+      "body language",
+      "psychology",
+      "social anxiety",
+      "burnout",
+      "mental fatigue",
+      "mindfulness",
+      "neuroscience"
+    ],
+    "summary": "The unconscious body language cues of social overload and cognitive fatigue",
+    "sources": [
+      "Rests on the psychological concept of cognitive offloading via gaze aversion (Glenberg et al., Doherty-Sneddon et al.), where breaking mutual gaze frees up working memory during demanding cognitive or emotional processing. Neck-protecting shoulder elevations and inward thumb clasping reflect documented autonomic nervous system pacifying behaviors (Navarro, physiological stress research). Simplified by grouping distinct cognitive and motor reflexes into a unified social fatigue response."
+    ],
+    "lines": [
+      {
+        "id": "l1",
+        "say": "If you struggle to hold eye contact during intense conversations, you aren't being rude.",
+        "show": "If you struggle to hold eye contact during intense conversations, you aren't being rude.",
+        "scene": {
+          "type": "big",
+          "kicker": "Signal 1",
+          "headline": "Breaking *Eye* Contact",
+          "sub": "It is not about being rude."
+        }
+      },
+      {
+        "id": "l2",
+        "say": "Your brain is simply experiencing acute cognitive overload.",
+        "show": "Your brain is simply experiencing acute cognitive overload.",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "Acute Cognitive *Overload*",
+          "sub": "Your brain needs a break."
+        }
+      },
+      {
+        "id": "l3",
+        "say": "Reading another person's facial micro-expressions requires massive amounts of mental bandwidth.",
+        "show": "Reading another person's facial micro-expressions requires massive amounts of mental bandwidth.",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "Mental *Bandwidth*",
+          "sub": "Micro-expressions require heavy processing."
+        }
+      },
+      {
+        "id": "l4",
+        "say": "When you need to retrieve complex thoughts or manage sensory fatigue, your gaze instinctively shifts away to offload working memory.",
+        "show": "When you need to retrieve complex thoughts or manage sensory fatigue, your gaze instinctively shifts away to offload working memory.",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "Shifting Your *Gaze*",
+          "sub": "An instinct to offload working memory."
+        }
+      },
+      {
+        "id": "l5",
+        "say": "At the same time, your shoulders may subtly rise toward your neck in an ancient mammalian defense posture.",
+        "show": "At the same time, your shoulders may subtly rise toward your neck in an ancient mammalian defense posture.",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "Ancient Defense *Posture*",
+          "sub": "Shoulders rising toward your neck."
+        }
+      },
+      {
+        "id": "l6",
+        "say": "You might even catch your thumbs folding tightly inside your fists to pacify an overstimulated nervous system.",
+        "show": "You might even catch your thumbs folding tightly inside your fists to pacify an overstimulated nervous system.",
+        "scene": {
+          "type": "chips",
+          "kicker": "",
+          "headline": "Pacifying the Nervous System",
+          "chips": [
+            "Thumbs folding",
+            "Tucked fists",
+            "Overstimulated"
+          ],
+          "side": "right"
+        }
+      },
+      {
+        "id": "l7",
+        "say": "These physical cues are not evidence of social detachment, but automated shields designed to prevent mental burnout.",
+        "show": "These physical cues are not evidence of social detachment, but automated shields designed to prevent mental burnout.",
+        "scene": {
+          "type": "compare",
+          "title": "Shields Against Burnout",
+          "left": {
+            "label": "Not Detachment",
+            "value": "Defensive"
+          },
+          "right": {
+            "label": "Automated",
+            "value": "Shield"
+          },
+          "note": ""
+        }
+      },
+      {
+        "id": "l8",
+        "say": "Remember this the next time you struggle to hold eye contact during intense conversations.",
+        "show": "Remember this the next time you struggle to hold eye contact during intense conversations.",
+        "scene": {
+          "type": "big",
+          "kicker": "",
+          "headline": "Remember *This*",
+          "sub": "Next time you struggle with eye contact."
+        }
+      },
+      {
+        "id": "end",
+        "say": "Follow Notice the Mind, so you see it first.",
+        "show": "Follow Notice the Mind, so you see it first.",
+        "scene": {
+          "type": "end",
+          "line": "Protect your energy."
+        }
+      }
+    ]
+  },
+  "topic": "The unconscious body language cues of social overload and cognitive fatigue",
+  "originality": "ok (max word overlap 9%)",
+  "fact_notes": "Rests on the psychological concept of cognitive offloading via gaze aversion (Glenberg et al., Doherty-Sneddon et al.), where breaking mutual gaze frees up working memory during demanding cognitive or emotional processing. Neck-protecting shoulder elevations and inward thumb clasping reflect documented autonomic nervous system pacifying behaviors (Navarro, physiological stress research). Simplified by grouping distinct cognitive and motor reflexes into a unified social fatigue response.",
+  "code": "IC47D",
+  "status": "making",
+  "received": "2026-12-18T02:23:53",
+  "job_id": "2026-12-18-0223-ntm"
+}

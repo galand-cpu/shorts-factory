@@ -1,0 +1,84 @@
+{
+  "slug": "acetal-vs-nylon-moisture-absorption",
+  "title": "Acetal vs Nylon: Moisture Absorption in Parts",
+  "summary": "Comparing dimensional stability and moisture absorption between acetal and nylon engineering resins.",
+  "description": "Discover why acetal and nylon behave differently when exposed to moisture in your facility. We compare water absorption rates and dimensional stability for precision molded components. Exact performance ranges vary by specific grade and environmental conditions.",
+  "tags": [
+    "acetal",
+    "nylon",
+    "engineering plastics",
+    "moisture absorption",
+    "canpolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D570"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "P O M stays stable in wet air, while P A six absorbs moisture and swells.",
+      "show": "POM stays stable in wet air, while PA6 absorbs moisture and swells.",
+      "scene": {
+        "type": "hook",
+        "left": "POM",
+        "right": "PA6",
+        "sub": "Moisture absorption compared",
+        "title": "Acetal vs Nylon"
+      }
+    },
+    {
+      "id": "body1",
+      "say": "Acetal water absorption stays under zero point nine percent, keeping tight tolerances.",
+      "show": "Acetal water absorption stays under 0.9%, keeping tight tolerances.",
+      "scene": {
+        "type": "stat",
+        "headline": "Acetal Absorption",
+        "kicker": "Low moisture",
+        "note": "Values vary by grade",
+        "unit": "percent",
+        "value": "< 0.9"
+      }
+    },
+    {
+      "id": "body2",
+      "say": "Nylon can absorb up to nine percent water, changing part dimensions significantly.",
+      "show": "Nylon can absorb up to 9% water, changing part dimensions significantly.",
+      "scene": {
+        "type": "stat",
+        "headline": "Nylon Absorption",
+        "kicker": "High moisture",
+        "note": "Varies by humidity",
+        "unit": "percent",
+        "value": "Up to 9"
+      }
+    },
+    {
+      "id": "body3",
+      "say": "Choose acetal for gears and bearings where wet dimensional stability matters most.",
+      "show": "Choose acetal for gears and bearings where wet dimensional stability matters most.",
+      "scene": {
+        "type": "chips",
+        "chips": [
+          "Gears",
+          "Bearings",
+          "Precision"
+        ],
+        "headline": "Best Uses",
+        "kicker": "Part design",
+        "note": "Select engineering resin"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need the right engineering resin? Contact CanPolymer today.",
+      "show": "Need the right engineering resin? Contact CanPolymer today.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer today",
+        "side": "right"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-18"
+}

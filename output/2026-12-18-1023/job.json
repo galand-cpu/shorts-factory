@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-18-1023",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "EA6DF1",
+  "created": "2026-12-18T10:23:56",
+  "given_script": false,
+  "updated": "2026-12-18T10:28:15",
+  "title": "PP vs HDPE: Why Living Hinges Need Polypropylene",
+  "summary": "Polypropylene provides the molecular alignment needed for living hinges to flex millions of times without cracking unlike HDPE.",
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D1693",
+    "Plastics Engineering Handbook"
+  ],
+  "slug": "pp-vs-hdpe-living-hinges",
+  "duration_s": 38.7,
+  "lufs": -11.7,
+  "scheduled": true,
+  "youtube_id": "wEBFpRKm9M8",
+  "youtube_url": "https://youtube.com/shorts/wEBFpRKm9M8",
+  "privacy": "private",
+  "publish_at": "2026-12-19T14:00:00Z",
+  "ig_due": "2026-12-19T14:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-19T14:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50325800706"
+}

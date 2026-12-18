@@ -1,0 +1,84 @@
+{
+  "slug": "pet-amorphous-vs-crystalline",
+  "title": "PET: Amorphous vs Crystalline Explained",
+  "summary": "Explaining how cooling rates affect PET transparency and crystallinity.",
+  "description": "Learn how cooling speeds determine if PET is amorphous and clear or crystalline and opaque. Processing temperatures typically range from 230 to 280 \u00b0C, depending on the grade.",
+  "tags": [
+    "PET",
+    "plastic injection molding",
+    "polymer science",
+    "CanPolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "polymer processing handbooks"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "P E T: Amorphous or Crystalline? Your cooling rate decides if it's clear or opaque.",
+      "show": "PET: Amorphous or Crystalline? Cooling Rate = Clarity",
+      "scene": {
+        "type": "hook",
+        "left": "CLEAR",
+        "right": "OPAQUE",
+        "sub": "Cooling Rate"
+      }
+    },
+    {
+      "id": "body1",
+      "say": "Rapid cooling locks P E T in an amorphous state, keeping it transparent for bottles.",
+      "show": "Rapid Cooling: Amorphous State (Transparent)",
+      "scene": {
+        "type": "stat",
+        "headline": "Amorphous State",
+        "value": "Transparent",
+        "kicker": "Fast Cool",
+        "note": "Common for PET bottles"
+      }
+    },
+    {
+      "id": "body2",
+      "say": "Slow cooling allows crystals to form. Crystalline P E T is opaque and heat resistant.",
+      "show": "Slow Cooling: Crystalline State (Opaque)",
+      "scene": {
+        "type": "compare",
+        "title": "Cooling Effect",
+        "unit": "Clarity",
+        "note": "Increases thermal stability",
+        "left": {
+          "label": "Fast",
+          "value": "Clear"
+        },
+        "right": {
+          "label": "Slow",
+          "value": "Opaque"
+        }
+      }
+    },
+    {
+      "id": "body3",
+      "say": "Processing temperatures typically range from two hundred thirty to two hundred eighty degrees Celsius, depending on the grade.",
+      "show": "Melt Temp: 230-280 \u00b0C (Grade Dependent)",
+      "scene": {
+        "type": "chips",
+        "headline": "Melt Temp",
+        "kicker": "Processing Range",
+        "chips": [
+          "230-280 \u00b0C",
+          "Grade Dependent"
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "say": "Source your P E T from CanPolymer.",
+      "show": "Source PET from CanPolymer",
+      "scene": {
+        "type": "end",
+        "line": "Get PET at CanPolymer"
+      }
+    }
+  ],
+  "writer": "PSY 08 (gemma-4-31b-it) 2026-12-16"
+}

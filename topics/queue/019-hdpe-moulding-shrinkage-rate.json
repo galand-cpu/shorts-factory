@@ -1,0 +1,91 @@
+{
+  "slug": "hdpe-moulding-shrinkage-rate",
+  "title": "HDPE Moulding Shrinkage: What to Expect",
+  "summary": "Understand HDPE mould shrinkage rates to prevent dimensional defects in your final parts.",
+  "description": "Learn how high-density polyethylene shrinkage impacts your tool design and finished part dimensions. Ranges vary by grade and processing conditions. Contact CanPolymer for your next resin run.",
+  "tags": [
+    "HDPE",
+    "plastic shrinkage",
+    "injection moulding",
+    "canpolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "standard moulding guidelines"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Why does your H D P E part always shrink more than your A B S part?",
+      "show": "Why does your HDPE part always shrink more than your ABS part?",
+      "scene": {
+        "type": "hook",
+        "left": "HDPE",
+        "right": "ABS",
+        "sub": "Mould shrinkage differences",
+        "unit": "percent",
+        "value": "1.5"
+      }
+    },
+    {
+      "id": "body1",
+      "say": "High density polyethylene can shrink up to three percent during cooling due to high crystallinity.",
+      "show": "High-density polyethylene can shrink up to 3% during cooling due to high crystallinity.",
+      "scene": {
+        "type": "stat",
+        "headline": "High Crystallinity",
+        "kicker": "Cooling phase",
+        "note": "Ranges vary by grade",
+        "value": "3.0%"
+      }
+    },
+    {
+      "id": "body2",
+      "say": "Amorphous resins like A B S typically stay under zero point eight percent.",
+      "show": "Amorphous resins like ABS typically stay under 0.8%.",
+      "scene": {
+        "type": "compare",
+        "headline": "Amorphous vs Crystalline",
+        "kicker": "Shrinkage Rate",
+        "note": "Tool design must account for this",
+        "title": "ABS Comparison",
+        "unit": "percent",
+        "value": "0.8%",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "body3",
+      "say": "Packing pressure and melt temperature will adjust your final part dimensions significantly.",
+      "show": "Packing pressure and melt temperature will adjust your final part dimensions significantly.",
+      "scene": {
+        "type": "chips",
+        "chips": [
+          "Pack pressure",
+          "Melt temp",
+          "Tool cooling"
+        ],
+        "headline": "Process Control",
+        "kicker": "Variables",
+        "note": "Test before production"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need consistent H D P E resin? Contact CanPolymer today.",
+      "show": "Need consistent HDPE resin? Contact CanPolymer today.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer for resin supply"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-18"
+}

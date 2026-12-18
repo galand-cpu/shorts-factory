@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-18-0824-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "1FF9EB",
+  "created": "2026-12-18T08:24:43",
+  "given_script": true,
+  "ideaId": "idea-2026-12-17-78988",
+  "idea_code": "IB01C",
+  "updated": "2026-12-18T08:27:37",
+  "title": "The 5 Levels of Social Intuition \ud83e\udde0",
+  "summary": "The 5 Levels of Social Intuition",
+  "sources": [
+    "The content is based on Paul Ekman's research on micro-expressions and Daniel Goleman's theories on Social Intelligence. The 'levels' are a pedagogical hierarchy created for storytelling and are not a clinical diagnostic tool."
+  ],
+  "slug": "the-5-levels-of-social-intuition",
+  "duration_s": 43.5,
+  "lufs": -13.2,
+  "scheduled": true,
+  "youtube_id": "8q-n14HHzlg",
+  "youtube_url": "https://youtube.com/shorts/8q-n14HHzlg",
+  "privacy": "private",
+  "publish_at": "2026-12-19T13:00:00Z",
+  "ig_due": "2026-12-19T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-19T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50304374066"
+}
