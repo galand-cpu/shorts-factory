@@ -1,0 +1,181 @@
+{
+ "slug": "coach-starting-monday",
+ "title": "He Said \"I'll Start Monday.\" His Fridge Answered.",
+ "hook": "Starting Monday?",
+ "music": "playful",
+ "brand": "mot",
+ "theme": 0,
+ "dawn": 0.22,
+ "plot": "Dev missed three runs and wants to restart on Monday, until the coach steps out of the fridge with a lesson about dropped plates.",
+ "description": "Missed a few days and waiting for a fresh start? Coach Ruth is in the fridge, and she is not waiting for Monday.",
+ "tags": [
+  "motivation",
+  "tough love",
+  "habits",
+  "discipline",
+  "funny"
+ ],
+ "sources": [],
+ "people": {
+  "a": {
+   "name": "Dev",
+   "voice": "mot_young",
+   "skin": 2,
+   "hair": "short",
+   "hair_color": 0,
+   "beard": true,
+   "top": "mustard",
+   "bottom": "navy"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach",
+   "skin": 3,
+   "hair": "short",
+   "hair_color": 4,
+   "glasses": true,
+   "top": "teal",
+   "bottom": "grey",
+   "whistle": true
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "I'll start again on Monday.",
+   "how": "sighing, reaching for a snack",
+   "view": "fridge",
+   "pause": 0.4,
+   "place": "kitchen",
+   "faces": {
+    "a": "bored"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Which Monday?",
+   "how": "deadpan, sudden",
+   "view": "fridge",
+   "pause": 0.5,
+   "place": "kitchen",
+   "out": 1,
+   "faces": {
+    "a": "shocked",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Why are you in my fridge?",
+   "how": "shocked, loud whisper",
+   "view": "close",
+   "pause": 0.3,
+   "place": "kitchen",
+   "faces": {
+    "a": "panic"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Waiting for Monday. It gets cold in here.",
+   "how": "dry, unbothered",
+   "view": "fridge",
+   "pause": 0.5,
+   "place": "kitchen",
+   "out": 0,
+   "faces": {
+    "a": "embarrassed",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "a",
+   "text": "I missed three runs. I ruined it.",
+   "how": "defeated",
+   "view": "wide",
+   "pause": 0.45,
+   "place": "kitchen",
+   "pose": "stand",
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Listen. When you drop one plate, you don't smash the rest.",
+   "how": "firm, straight to the viewer",
+   "view": "plates",
+   "pause": 0.6
+  },
+  {
+   "who": "b",
+   "text": "So no big speech. No fresh start. Just today.",
+   "how": "blunt, kind underneath",
+   "view": "coach",
+   "pause": 0.4,
+   "col": 1,
+   "pose": "jab",
+   "big": "Just today",
+   "faces": {
+    "b": "angry"
+   }
+  },
+  {
+   "who": "a",
+   "text": "It's eleven at night!",
+   "how": "protesting",
+   "view": "clock",
+   "pause": 0.3,
+   "place": "kitchen",
+   "time": "11:00",
+   "big": "11 PM"
+  },
+  {
+   "who": "b",
+   "text": "Then you have an hour. Shoes.",
+   "how": "dry order",
+   "view": "coach",
+   "pause": 0.5,
+   "col": 0,
+   "pose": "hips",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "This is ridiculous.",
+   "how": "out of breath, half laughing",
+   "view": "jog",
+   "pause": 0.3,
+   "place": "street",
+   "faces": {
+    "a": "embarrassed",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Ridiculous still counts.",
+   "how": "pleased, jogging",
+   "view": "jog",
+   "pause": 0.5,
+   "place": "street",
+   "faces": {
+    "a": "happy",
+    "b": "happy"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Don't wait for Monday. Give me ten minutes today.",
+   "how": "straight to the viewer, warm but firm",
+   "view": "bye",
+   "pause": 0.2,
+   "col": 2,
+   "faces": {
+    "b": "smug"
+   }
+  }
+ ]
+}

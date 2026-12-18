@@ -22,10 +22,10 @@ SFX = ROOT / "brand" / "sfx"
 SR = 48000
 VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end"},
          "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"},
-         "mot": {"close", "wide", "two", "robot", "bin", "true", "notes", "words", "end"}}
+         "mot": {"close", "wide", "two", "robot", "bin", "true", "notes", "words", "end", "bed", "fridge", "coach", "foot", "plates", "clock", "jog", "bye"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
           "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"},
-          "mot": {"track", "garage", "street", "hill"}}
+          "mot": {"track", "garage", "street", "hill", "bedroom", "kitchen"}}
 MOODS = {"calm", "happy", "smug", "worried", "panic", "angry", "sad", "shocked", "bored", "thinking", "embarrassed"}
 # character voice -> (Kokoro voice, speed). Qwen uses brand/voices/<name>.wav when it exists.
 VOICES = {"cpf_narrator": ("bm_george", 1.04), "cpf_buyer": ("af_heart", 1.05), "cpf_rep": ("am_puck", 1.1), "cpf_plant": ("am_onyx", 1.05),
@@ -144,9 +144,9 @@ def validate(s: dict, brand: str) -> dict:
         need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1, "quiz": 2, "file": 2}.get(l["view"], 0)
         if len(l["items"]) < need:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
-    if lines and lines[-1]["view"] != "end":
+    if lines and lines[-1]["view"] not in ("end", "bye"):
         bad.append("the last line must use the end view")
-    views = [l["view"] + str(l.get("art") or "") for l in lines]
+    views = [l["view"] + str(l.get("art") or l.get("col") or "") for l in lines]
     if len(set(views)) < (5 if brand == "ntm" else 4):
         bad.append(f"only {len(set(views))} kinds of shot")
     if any(views[i] == views[i + 1] == views[i + 2] == views[i + 3] for i in range(len(views) - 3)):
