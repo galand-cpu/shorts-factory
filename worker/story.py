@@ -21,14 +21,17 @@ KIT = ROOT / "brand" / "story"
 SFX = ROOT / "brand" / "sfx"
 SR = 48000
 VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end"},
-         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"}}
+         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"},
+         "mot": {"close", "wide", "two", "robot", "bin", "true", "notes", "words", "end"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
-          "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"}}
+          "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"},
+          "mot": {"track", "garage", "street", "hill"}}
 MOODS = {"calm", "happy", "smug", "worried", "panic", "angry", "sad", "shocked", "bored", "thinking", "embarrassed"}
 # character voice -> (Kokoro voice, speed). Qwen uses brand/voices/<name>.wav when it exists.
 VOICES = {"cpf_narrator": ("bm_george", 1.04), "cpf_buyer": ("af_heart", 1.05), "cpf_rep": ("am_puck", 1.1), "cpf_plant": ("am_onyx", 1.05),
           "cpf_engineer": ("af_bella", 1.05), "cpf_driver": ("am_fenrir", 1.05), "ntm_narrator": ("af_bella", 1.04), "ntm_him": ("am_liam", 1.1),
-          "ntm_her": ("af_nova", 1.1), "ntm_elder": ("bm_fable", 1.0), "ntm_boss": ("bm_george", 1.05), "ntm_friend": ("af_sky", 1.1), "ntm_brain": ("am_adam", 1.2)}
+          "ntm_her": ("af_nova", 1.1), "ntm_elder": ("bm_fable", 1.0), "ntm_boss": ("bm_george", 1.05), "ntm_friend": ("af_sky", 1.1), "ntm_brain": ("am_adam", 1.2),
+          "mot_narrator": ("bm_george", .98), "mot_woman": ("af_heart", 1.0), "mot_coach": ("bf_emma", .98), "mot_young": ("am_liam", 1.05), "mot_dad": ("am_michael", .98)}
 
 
 class StoryError(Exception):
@@ -113,9 +116,9 @@ def validate(s: dict, brand: str) -> dict:
         if l.get("who") not in people and l.get("who") not in ("narr", "brain"):
             l["who"] = "narr"
         if l.get("view") not in VIEWS[brand]:
-            l["view"] = "solo" if brand == "ntm" else "talk"
+            l["view"] = {"ntm": "solo", "mot": "close"}.get(brand, "talk")
         if l.get("place") not in PLACES[brand]:
-            l["place"] = next((x.get("place") for x in reversed(lines[:n]) if x.get("place") in PLACES[brand]), "livingroom" if brand == "ntm" else "office")
+            l["place"] = next((x.get("place") for x in reversed(lines[:n]) if x.get("place") in PLACES[brand]), {"ntm": "livingroom", "mot": "hill"}.get(brand, "office"))
         _repair(l, brand)
         l["faces"] = {k: (v if v in MOODS else "calm") for k, v in (l.get("faces") or {}).items()}
         for k in {"two": ("a", "b"), "solo": (l.get("focus") or l["who"],), "dream": (l.get("focus") or "a",), "brain": ("brain",), "cards": ("brain",)}.get(l["view"], ()) if brand == "ntm" else ():
@@ -142,7 +145,7 @@ def validate(s: dict, brand: str) -> dict:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
     if lines and lines[-1]["view"] != "end":
         bad.append("the last line must use the end view")
-    views = [l["view"] for l in lines]
+    views = [l["view"] + str(l.get("art") or "") for l in lines]
     if len(set(views)) < (5 if brand == "ntm" else 4):
         bad.append(f"only {len(set(views))} kinds of shot")
     if any(views[i] == views[i + 1] == views[i + 2] == views[i + 3] for i in range(len(views) - 3)):
@@ -223,7 +226,7 @@ def cast(s: dict, brand: str, who: str) -> str:
     v = (s["people"].get(who) or {}).get("voice", "")
     if v in VOICES and v.startswith(brand):
         return v
-    return {"cpf": {"a": "cpf_buyer", "b": "cpf_rep"}, "ntm": {"a": "ntm_him", "b": "ntm_her"}}[brand].get(who, f"{brand}_narrator")
+    return {"cpf": {"a": "cpf_buyer", "b": "cpf_rep"}, "ntm": {"a": "ntm_him", "b": "ntm_her"}, "mot": {"a": "mot_young", "b": "mot_coach"}}[brand].get(who, f"{brand}_narrator")
 
 
 def _kokoro(jobs: list[dict], d: Path) -> None:
@@ -345,7 +348,7 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
         if l["view"] == "clock":
             put(fx, at, _load(SFX / "clock.wav")[: int((len(clips[i][1]) / SR + l["pause"]) * SR)], .5)
         prev = hud or prev
-    bed = music(total, s.get("music") or ("playful" if brand == "ntm" else "tense"), sum(map(ord, s["slug"])))
+    bed = music(total, s.get("music") or {"ntm": "playful", "mot": "warm"}.get(brand, "tense"), sum(map(ord, s["slug"])))
     win = int(.12 * SR)
     level = np.convolve(np.abs(voice)[::64], np.ones(win // 64) / (win // 64), "same")
     duck = np.interp(np.arange(n), np.arange(len(level)) * 64, 1 - .55 * np.clip(level / .03, 0, 1))

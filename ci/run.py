@@ -483,7 +483,7 @@ def test_stories() -> int:
         return voice_lab.design()
     import shutil
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
-    plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
+    plan = [("mot", f) for f in sorted((ROOT / "brand" / "story" / "samples-mot").glob("*.json"))]
     for brand, f in plan:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
