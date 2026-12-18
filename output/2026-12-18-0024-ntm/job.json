@@ -1,0 +1,33 @@
+{
+  "job_id": "2026-12-18-0024-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "42CC53",
+  "created": "2026-12-18T00:24:31",
+  "given_script": true,
+  "ideaId": "idea-2026-12-16-99369",
+  "idea_code": "I89ED",
+  "updated": "2026-12-18T00:27:14",
+  "title": "Turn Criticism Into Respect \ud83d\udc80 | 3 Psychology Hacks",
+  "summary": "Turn Criticism Into Respect \ud83d\udc80 | 3 Psychology Hacks",
+  "sources": [
+    "The claims rest on the psychological principles of the reactance theory, physiological stress responses (cortisol and the fight-or-flight mechanism), and nonverbal dominance displays such as maintaining a low vocal pitch and deliberate silence. Needs checking regarding specific neurological timelines of cortisol spikes."
+  ],
+  "slug": "turn-criticism-into-respect-3-psychology-hacks",
+  "duration_s": 54.2,
+  "lufs": -12.9,
+  "scheduled": true,
+  "youtube_id": "RHG9McynIds",
+  "youtube_url": "https://youtube.com/shorts/RHG9McynIds",
+  "privacy": "private",
+  "publish_at": "2026-12-18T18:00:00Z",
+  "ig_due": "2026-12-18T18:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-18T18:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "50231812022"
+}
