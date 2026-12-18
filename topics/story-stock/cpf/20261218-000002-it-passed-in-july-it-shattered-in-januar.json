@@ -142,7 +142,7 @@
    "view": "versus",
    "pause": 0.5,
    "items": [
-    "Homo PP|BRITTLE",
+    "Homopolymer|BRITTLE",
     "Impact PP|TOUGH"
    ],
    "tone": "",
