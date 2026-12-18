@@ -22,7 +22,7 @@ SFX = ROOT / "brand" / "sfx"
 SR = 48000
 VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end"},
          "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"},
-         "mot": {"close", "wide", "two", "robot", "bin", "true", "notes", "words", "end", "bed", "fridge", "coach", "foot", "plates", "clock", "jog", "bye"}}
+         "mot": {"stairs", "push", "run", "fall", "getup", "crowd", "alone", "wall", "chain", "lift", "bed", "desk", "pop", "two", "close", "coach", "words", "count", "summit", "bye", "end"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
           "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"},
           "mot": {"track", "garage", "street", "hill", "bedroom", "kitchen"}}
@@ -146,7 +146,7 @@ def validate(s: dict, brand: str) -> dict:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
     if lines and lines[-1]["view"] not in ("end", "bye"):
         bad.append("the last line must use the end view")
-    views = [l["view"] + str(l.get("art") or l.get("col") or "") for l in lines]
+    views = [l["view"] + str(l.get("art") or l.get("col") or l.get("from") or "") for l in lines]
     if len(set(views)) < (5 if brand == "ntm" else 4):
         bad.append(f"only {len(set(views))} kinds of shot")
     if any(views[i] == views[i + 1] == views[i + 2] == views[i + 3] for i in range(len(views) - 3)):
@@ -293,6 +293,30 @@ def music(total: float, mood: str, seed: int) -> np.ndarray:
                 note(k * beat, semis(scale[(pat[k % 8] + (k // 16) % 2) % 8] + 12), .42, .16)
             if k % 4 == 0:
                 note(k * beat, semis([0, 9, 5, 7][(k // 8) % 4]), .7, .30)
+    elif mood == "drive":      # a pulse that grows: low notes first, then drums, then the lift near the end
+        beat = float(rng.choice([.5, .52, .545]))
+        prog = [[0, 8, 3, 10], [0, 3, 8, 10], [0, 10, 8, 3]][int(rng.integers(3))]
+        for k in range(int(total / (beat / 2))):
+            at, pos = k * beat / 2, k * beat / 2 / total
+            ch = prog[int(at / (beat * 4)) % 4]
+            note(at, semis(ch), .24, .20 + .10 * pos)
+            if pos > .12:
+                note(at, semis(ch + [24, 31, 27, 36][k % 4]), .5, .05 + .06 * pos)
+            if k % 8 == 0:
+                for q in (12, 19, 24):
+                    note(at, semis(ch + q), beat * 4, .03 + .05 * pos)
+            if pos > .25 and k % 2 == 0:
+                m = int(.22 * SR)
+                i = int(at * SR)
+                j = min(len(y) - i, m)
+                if j > 0:
+                    q = np.arange(j) / SR
+                    y[i:i + j] += (np.sin(2 * np.pi * (48 * q + 9 * (1 - np.exp(-q * 30)))) * np.exp(-q * 16) * (.30 + .35 * pos)).astype("float32")
+            if pos > .45 and k % 4 == 2:
+                i = int(at * SR)
+                j = min(len(y) - i, int(.12 * SR))
+                if j > 0:
+                    y[i:i + j] += (rng.standard_normal(j) * np.exp(-np.arange(j) / SR * 38) * .10).astype("float32")
     elif mood == "warm":
         for k in range(int(total / 2.6) + 1):
             for iv in ([0, 7, 12, 16], [9, 12, 16, 21], [5, 12, 17, 21], [7, 14, 19, 23])[k % 4]:
@@ -311,6 +335,25 @@ def music(total: float, mood: str, seed: int) -> np.ndarray:
 
 HITS = {"quiz": ("whoosh", -.05, .35), "news": ("impact", 0, .25), "file": ("whoosh", -.1, .3), "title": ("impact", 0, .32), "doc": ("whoosh", -.1, .3), "versus": ("flaps", .95, .6), "cards": ("whoosh", -.05, .35), "count": ("truck", 0, .4), "end": ("whoosh", -.1, .3),
         "line": ("clank", 1.1, .4), "test": ("impact", 1.0, .4), "dream": ("whoosh", -.1, .35), "split": ("whoosh", -.05, .35), "list": ("whoosh", -.1, .25), "msg": ("whoosh", -.05, .25), "crowd": ("impact", 0, .25)}
+
+
+def mot_hits(l: dict, prev: dict) -> list:
+    """Sounds for the stick man, timed to what the picture does (see VIEW in brand/story/mot.js)."""
+    v = l["view"]
+    if v == "fall":
+        return [("impact", .77, .6)]
+    if v == "wall":
+        n = int(l.get("hits") or 2)
+        return [("impact", .27 + .62 * i, .4) for i in range(n)] + ([("impact", .62 * n - .1, .7)] if l.get("win") else [])
+    if v == "chain":
+        return [("clank", .4, .55)] if l.get("win") else [("clank", .1, .18)]
+    if v == "pop" and l.get("out") != 0:
+        return [("whoosh", 0, .45), ("impact", .2, .3)]
+    if v == "lift":
+        return [("clank", .35, .4)]
+    if v == "push" and l.get("slip"):
+        return [("whoosh", 0, .4)]
+    return [("whoosh", -.08, .28)] if v != prev["view"] and v in ("coach", "words", "summit", "bye", "end", "crowd", "run", "count") else []
 
 
 def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
@@ -341,6 +384,10 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
         at, hud = clips[i][0], (l.get("hud") or {}).get("value")
         if i == 0:
             put(fx, 0, _load(SFX / "impact.wav"), .35)
+        elif brand == "mot":
+            for f, off, v in mot_hits(l, lines[i - 1]):
+                put(fx, at + off, _load(SFX / f"{f}.wav"), v)
+            continue
         elif l["view"] in HITS and l["view"] != lines[i - 1]["view"]:
             f, off, v = HITS[l["view"]]
             put(fx, at + off, _load(SFX / f"{f}.wav"), v if not (f == "truck" and (l.get("count") or {}).get("item", "truck") != "truck") else .12)
@@ -349,7 +396,7 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
         if l["view"] == "clock":
             put(fx, at, _load(SFX / "clock.wav")[: int((len(clips[i][1]) / SR + l["pause"]) * SR)], .5)
         prev = hud or prev
-    bed = music(total, s.get("music") or {"ntm": "playful", "mot": "warm"}.get(brand, "tense"), sum(map(ord, s["slug"])))
+    bed = music(total, s.get("music") or {"ntm": "playful", "mot": "drive"}.get(brand, "tense"), sum(map(ord, s["slug"])))
     win = int(.12 * SR)
     level = np.convolve(np.abs(voice)[::64], np.ones(win // 64) / (win // 64), "same")
     duck = np.interp(np.arange(n), np.arange(len(level)) * 64, 1 - .55 * np.clip(level / .03, 0, 1))
