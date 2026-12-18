@@ -584,8 +584,27 @@ def poll() -> None:
         log("poll:", json.dumps(r)[:600])
 
 
+def use_latest(cmd: str) -> None:
+    """A run that waited in line was handed the records from when it was queued, and would repeat the video the run
+    before it just made. Load the newest records (and code) first; if that fails, stop rather than post twice."""
+    import subprocess
+    if os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("GITHUB_REF_NAME") != "main" or cmd == "test" or os.environ.get("FACTORY_LATEST"):
+        return
+    for wait in (0, 10, 30):
+        time.sleep(wait)
+        if subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", "main"], cwd=ROOT).returncode == 0:
+            break
+    else:
+        raise SystemExit("could not load the newest records; the next run tries again")
+    subprocess.run(["git", "reset", "-q", "--hard", "FETCH_HEAD"], cwd=ROOT, check=True)
+    os.environ["FACTORY_LATEST"] = "1"
+    sys.stdout.flush()
+    os.execv(sys.executable, [sys.executable, "-m", "ci.run", *sys.argv[1:]])
+
+
 def main() -> int:
     cmd = sys.argv[1] if len(sys.argv) > 1 else "produce"
+    use_latest(cmd)
     NEW_MEDIA.parent.mkdir(parents=True, exist_ok=True)
     ok = True
     if cmd == "produce":
