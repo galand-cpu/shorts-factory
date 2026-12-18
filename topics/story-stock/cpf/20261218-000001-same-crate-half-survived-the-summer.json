@@ -1,0 +1,208 @@
+{
+ "title": "Same Crate. Only Half Survived the Summer.",
+ "slug": "same-crate-half-survived-the-summer",
+ "hook": "Same crate. Different summer.",
+ "plot": "Cracked crates come back from a farm; the investigator finds that the only difference from the good ones is where they were stored.",
+ "description": "Two crates from one order. One cracked, one did not. Plain PP and PE need UV protection if the part lives outdoors.",
+ "tags": [
+  "plastic resin",
+  "polypropylene",
+  "UV stabilizer",
+  "quality control",
+  "manufacturing"
+ ],
+ "people": {
+  "a": {
+   "name": "Reyes",
+   "voice": "cpf_engineer",
+   "role": "lab",
+   "light": "cool",
+   "hair": "long",
+   "glasses": true,
+   "beard": false
+  },
+  "b": {
+   "name": "Doyle",
+   "voice": "cpf_plant",
+   "role": "plant",
+   "light": "amber",
+   "hair": "short",
+   "beard": true
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "One order of crates. Half of them are breaking.",
+   "how": "low, true crime narrator",
+   "view": "file",
+   "pause": 0.2,
+   "items": [
+    "One order",
+    "Half broken"
+   ],
+   "place": "desk",
+   "big": "Case: the crates",
+   "item": "crate",
+   "tone": "bad",
+   "stamp": "Open",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Bad resin. Has to be.",
+   "how": "gruff, certain",
+   "view": "talk",
+   "pause": 0.2,
+   "items": [],
+   "place": "factory",
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "Same lot. Same machine. Same day.",
+   "how": "calm, reading",
+   "view": "doc",
+   "pause": 0.5,
+   "items": [
+    "Lot|Same",
+    "Machine|Same",
+    "Day|Same"
+   ],
+   "place": "lab",
+   "big": "Production record",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Then why do these snap in my hands?",
+   "how": "frustrated",
+   "view": "two",
+   "pause": 0.4,
+   "items": [],
+   "place": "factory",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "The investigator asked one question. Where did they live?",
+   "how": "slow, building",
+   "view": "map",
+   "pause": 0.6,
+   "items": [
+    "Plant",
+    "Warehouse",
+    "Field"
+   ],
+   "big": "Two lives",
+   "tone": "",
+   "place": "factory",
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "The good ones stayed indoors.",
+   "how": "measured",
+   "view": "talk",
+   "pause": 0.2,
+   "items": [],
+   "place": "warehouse",
+   "hud": {
+    "head": "Good crates",
+    "value": "INDOORS",
+    "tone": "good"
+   },
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "The broken ones sat in the sun.",
+   "how": "quiet, certain",
+   "view": "talk",
+   "pause": 0.7,
+   "items": [],
+   "place": "yard",
+   "hud": {
+    "head": "Broken crates",
+    "value": "SUN",
+    "tone": "bad"
+   },
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "We never asked for outdoor grade.",
+   "how": "realising, heavy",
+   "view": "two",
+   "pause": 0.5,
+   "items": [],
+   "place": "yard",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Plain polypropylene and polyethylene turn brittle outdoors.",
+   "how": "grave, clear",
+   "view": "test",
+   "pause": 0.2,
+   "items": [],
+   "kind": "drop",
+   "item": "crate",
+   "tone": "bad",
+   "big": "After the sun",
+   "stamp": "Brittle",
+   "place": "yard",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Ask these two questions before the next order.",
+   "how": "direct",
+   "view": "list",
+   "pause": 0.2,
+   "items": [
+    "Will it live outside?|Sun makes plain grades brittle",
+    "Is it UV stabilized?|Grade or masterbatch, in writing"
+   ],
+   "big": "Case closed",
+   "place": "yard",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Or send CanPolymer your grade, volume and city.",
+   "how": "calm",
+   "view": "end",
+   "pause": 0.2,
+   "items": [],
+   "place": "yard",
+   "faces": {}
+  }
+ ],
+ "facts": [
+  "Unstabilized PP and PE become brittle outdoors. Parts that live in the sun need a UV-stabilized grade or a UV masterbatch."
+ ],
+ "example": true,
+ "brand": "cpf",
+ "music": "tense",
+ "theme": 1,
+ "ingredients": {
+  "format": "casefile",
+  "lesson": "uv",
+  "shape": "INVESTIGATION: parts failed at a customer; someone follows the paper trail back to one blank box.",
+  "opener": "start with a part breaking",
+  "cast": "plant manager (a) and lab engineer (b)",
+  "place": "lab"
+ },
+ "lesson": {
+  "id": "uv",
+  "name": "Plain PP does not like the sun",
+  "fact": "Unstabilized PP and PE become brittle outdoors. Parts that live in the sun need a UV-stabilized grade or a UV masterbatch.",
+  "source": "Resin data sheets"
+ },
+ "summary": "Cracked crates come back from a farm; the investigator finds that the only difference from the good ones is where they were stored.",
+ "sources": [
+  "Resin data sheets"
+ ],
+ "writer_tries": 1
+}

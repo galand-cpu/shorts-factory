@@ -1,0 +1,426 @@
+{
+ "ntm": [
+  {
+   "id": "catastrophizing",
+   "name": "Catastrophizing",
+   "fact": "When something is unclear, the mind can jump to the worst possible ending and treat it as likely. Asking \"what do I actually know?\" separates facts from guesses.",
+   "source": "Beck's cognitive therapy, common thinking errors"
+  },
+  {
+   "id": "mind-reading",
+   "name": "Mind reading",
+   "fact": "We often treat a guess about what someone thinks of us as if it were a fact. Asking them beats guessing.",
+   "source": "Beck's cognitive therapy, common thinking errors"
+  },
+  {
+   "id": "spotlight",
+   "name": "The spotlight effect",
+   "fact": "People overestimate how much others notice their looks and mistakes.",
+   "source": "Gilovich, Medvec & Savitsky (2000)"
+  },
+  {
+   "id": "liking-gap",
+   "name": "The liking gap",
+   "fact": "After a conversation with someone new, people tend to underestimate how much the other person liked them.",
+   "source": "Boothby et al. (2018)"
+  },
+  {
+   "id": "transparency",
+   "name": "The illusion of transparency",
+   "fact": "We overestimate how visible our feelings, such as nervousness, are to other people.",
+   "source": "Gilovich, Savitsky & Medvec (1998)"
+  },
+  {
+   "id": "confirmation",
+   "name": "Confirmation bias",
+   "fact": "Once we believe something, we notice what fits and skip what doesn't. Looking for one thing that would prove you wrong helps.",
+   "source": "Nickerson (1998) review"
+  },
+  {
+   "id": "attribution",
+   "name": "The fundamental attribution error",
+   "fact": "When others slip up we blame their character; when we slip up we blame the situation.",
+   "source": "Ross (1977); Jones & Nisbett (1971)"
+  },
+  {
+   "id": "planning",
+   "name": "The planning fallacy",
+   "fact": "We expect tasks to take less time than they do, even when the same kind of task ran late before. Asking how long it took last time gives a better guess.",
+   "source": "Kahneman & Tversky (1979); Buehler et al. (1994)"
+  },
+  {
+   "id": "ikea",
+   "name": "The IKEA effect",
+   "fact": "People value things more when they built them themselves.",
+   "source": "Norton, Mochon & Ariely (2012)"
+  },
+  {
+   "id": "unfinished",
+   "name": "Unfinished business",
+   "fact": "Unfinished goals keep popping into your head. Writing down a specific plan for them can quiet the thoughts.",
+   "source": "Masicampo & Baumeister (2011)"
+  },
+  {
+   "id": "peak-end",
+   "name": "The peak-end rule",
+   "fact": "We judge an experience mostly by its strongest moment and its ending, not by its total length.",
+   "source": "Kahneman et al. (1993)"
+  },
+  {
+   "id": "bystander",
+   "name": "Diffusion of responsibility",
+   "fact": "When many people could help, each one can feel less responsible. Asking one specific person makes help more likely.",
+   "source": "Darley & Latane (1968)"
+  },
+  {
+   "id": "sunk-cost",
+   "name": "The sunk cost effect",
+   "fact": "We keep going with something because of what we already spent, even when stopping would be better. Ask: would I start this today?",
+   "source": "Arkes & Blumer (1985)"
+  },
+  {
+   "id": "impact-bias",
+   "name": "The impact bias",
+   "fact": "We overestimate how long good and bad events will affect how we feel.",
+   "source": "Wilson & Gilbert (2003)"
+  },
+  {
+   "id": "pluralistic",
+   "name": "Pluralistic ignorance",
+   "fact": "Everyone can privately disagree while thinking they are the only one, because nobody says it.",
+   "source": "Prentice & Miller (1993)"
+  },
+  {
+   "id": "negativity",
+   "name": "Negativity bias",
+   "fact": "Bad moments usually hit harder and stick longer than good ones of the same size.",
+   "source": "Baumeister et al. (2001)"
+  },
+  {
+   "id": "false-consensus",
+   "name": "The false consensus effect",
+   "fact": "We overestimate how many people share our opinions and habits.",
+   "source": "Ross, Greene & House (1977)"
+  },
+  {
+   "id": "reactance",
+   "name": "Reactance",
+   "fact": "When people feel their freedom is being taken away, they want the forbidden option more. Offering a choice works better than an order.",
+   "source": "Brehm (1966)"
+  },
+  {
+   "id": "foot-in-door",
+   "name": "Foot in the door",
+   "fact": "People who agree to a small request are more likely to agree to a bigger one later. Noticing it helps you say no.",
+   "source": "Freedman & Fraser (1966)"
+  },
+  {
+   "id": "anchoring",
+   "name": "Anchoring",
+   "fact": "The first number we hear pulls our later guesses toward it, even when it means little.",
+   "source": "Tversky & Kahneman (1974)"
+  },
+  {
+   "id": "change-blind",
+   "name": "Change blindness",
+   "fact": "We can miss surprisingly large changes right in front of us when our attention is elsewhere.",
+   "source": "Simons & Levin (1998)"
+  },
+  {
+   "id": "name-it",
+   "name": "Naming the feeling",
+   "fact": "Putting a feeling into words can take some of its heat away.",
+   "source": "Lieberman et al. (2007)"
+  },
+  {
+   "id": "self-distance",
+   "name": "Talking to yourself by name",
+   "fact": "Using your own name instead of \"I\" when you talk to yourself can make stress easier to handle.",
+   "source": "Kross et al. (2014)"
+  },
+  {
+   "id": "halo",
+   "name": "The halo effect",
+   "fact": "One good quality, such as good looks or confidence, makes us assume other good qualities.",
+   "source": "Thorndike (1920); Nisbett & Wilson (1977)"
+  },
+  {
+   "id": "ben-franklin",
+   "name": "The Ben Franklin effect",
+   "fact": "Doing someone a small favour can make us like them more.",
+   "source": "Jecker & Landy (1969)"
+  },
+  {
+   "id": "beautiful-mess",
+   "name": "The beautiful mess effect",
+   "fact": "We judge our own vulnerable moments, such as admitting a mistake, more harshly than other people do.",
+   "source": "Bruk, Scholl & Bless (2018)"
+  },
+  {
+   "id": "thank-you",
+   "name": "The thank-you gap",
+   "fact": "People underestimate how happy a thank-you note makes the person who gets it, and overestimate how awkward it feels.",
+   "source": "Kumar & Epley (2018)"
+  },
+  {
+   "id": "strangers",
+   "name": "Talking to strangers",
+   "fact": "People expect talking to a stranger to be worse than sitting in silence, but often enjoy the trip more when they talk.",
+   "source": "Epley & Schroeder (2014)"
+  },
+  {
+   "id": "curse-knowledge",
+   "name": "The curse of knowledge",
+   "fact": "Once we know something, it is hard to imagine not knowing it, so we explain too little.",
+   "source": "Camerer, Loewenstein & Weber (1989)"
+  },
+  {
+   "id": "naive-realism",
+   "name": "Naive realism",
+   "fact": "We feel we see the world as it is, so people who disagree seem uninformed or biased.",
+   "source": "Ross & Ward (1996)"
+  },
+  {
+   "id": "if-then",
+   "name": "If-then plans",
+   "fact": "Deciding \"if this happens, then I will do that\" makes people more likely to follow through than a vague goal.",
+   "source": "Gollwitzer (1999)"
+  },
+  {
+   "id": "adaptation",
+   "name": "Getting used to it",
+   "fact": "We get used to new things, so the excitement of a purchase or win usually fades sooner than we expect.",
+   "source": "Frederick & Loewenstein (1999)"
+  },
+  {
+   "id": "self-testing",
+   "name": "Testing beats rereading",
+   "fact": "Trying to recall something from memory usually helps you remember it later better than reading it again, even though rereading feels easier.",
+   "source": "Roediger & Karpicke (2006)"
+  },
+  {
+   "id": "spacing",
+   "name": "Spread it out",
+   "fact": "The same study time spread over several days usually sticks better than one long session.",
+   "source": "Cepeda et al. (2006)"
+  },
+  {
+   "id": "explain-it",
+   "name": "We know less than we think",
+   "fact": "People often feel they understand how everyday things work until they try to explain them step by step.",
+   "source": "Rozenblit & Keil (2002)"
+  },
+  {
+   "id": "mere-exposure",
+   "name": "Familiar feels good",
+   "fact": "We tend to like things more simply because we have seen them before.",
+   "source": "Zajonc (1968)"
+  },
+  {
+   "id": "endowment",
+   "name": "Mine is worth more",
+   "fact": "People often ask more to give up something they own than they would pay to get the same thing.",
+   "source": "Kahneman, Knetsch & Thaler (1990)"
+  },
+  {
+   "id": "hindsight",
+   "name": "I knew it all along",
+   "fact": "After we learn how something ended, it feels more predictable than it was.",
+   "source": "Fischhoff (1975)"
+  },
+  {
+   "id": "leading-question",
+   "name": "A question can change a memory",
+   "fact": "The wording of a question can change what people remember about something they saw.",
+   "source": "Loftus & Palmer (1974)"
+  },
+  {
+   "id": "unseen",
+   "name": "Looking is not seeing",
+   "fact": "When we concentrate hard on one thing, we can miss something obvious right in front of us.",
+   "source": "Simons & Chabris (1999)"
+  }
+ ],
+ "cpf": [
+  {
+   "id": "delivered-price",
+   "name": "Delivered price beats unit price",
+   "fact": "A low price per pound can leave out freight, packaging and extra fees. Only compare quotes on the same basis: delivered, everything included.",
+   "source": "General purchasing practice; Incoterms"
+  },
+  {
+   "id": "mfi-condition",
+   "name": "Melt flow needs a test condition",
+   "fact": "A melt flow number only means something with its test temperature and load. PP is normally tested at 230°C with 2.16 kg and PE at 190°C with 2.16 kg. Numbers from different conditions cannot be compared.",
+   "source": "ISO 1133 / ASTM D1238"
+  },
+  {
+   "id": "cold-impact",
+   "name": "Homopolymer PP in the cold",
+   "fact": "Homopolymer PP gets brittle in freezing temperatures. Impact copolymer PP keeps much more of its toughness in the cold, so parts used or shipped in winter usually need it.",
+   "source": "Resin data sheets"
+  },
+  {
+   "id": "pet-drying",
+   "name": "Wet PET breaks down",
+   "fact": "PET must be dried before melting. Moisture in hot melt cuts the polymer chains, so bottles and parts lose strength even if they look fine.",
+   "source": "PET processing guides"
+  },
+  {
+   "id": "abs-drying",
+   "name": "Silver streaks are often water",
+   "fact": "ABS takes up moisture from the air. If it is not dried before moulding, the water turns to steam and leaves silver streaks, called splay.",
+   "source": "ABS processing guides"
+  },
+  {
+   "id": "coa-vs-tds",
+   "name": "A data sheet is not a certificate",
+   "fact": "A data sheet shows typical values for a grade. A certificate of analysis shows the results for the lot you are receiving. Ask for the certificate for your lot number.",
+   "source": "General quality practice"
+  },
+  {
+   "id": "lot-mixing",
+   "name": "Check the lot number, not just the grade",
+   "fact": "Two lots of the same grade can sit at opposite ends of the specification. When a machine is set for one, the other can run differently, so keep lots separate and traceable.",
+   "source": "Resin supplier specifications"
+  },
+  {
+   "id": "recycled-consistency",
+   "name": "Recycled resin needs a range",
+   "fact": "Recycled resin can vary more from lot to lot than virgin resin, in melt flow and colour. Agree on a range and ask for results per lot, not one average.",
+   "source": "Recycled resin practice"
+  },
+  {
+   "id": "regrind",
+   "name": "Regrind changes the melt",
+   "fact": "Every pass through a machine can shorten PP chains, so its melt flow goes up and toughness can go down. Control the regrind percentage and keep it constant.",
+   "source": "Polymer processing handbooks"
+  },
+  {
+   "id": "uv",
+   "name": "Plain PP does not like the sun",
+   "fact": "Unstabilized PP and PE become brittle outdoors. Parts that live in the sun need a UV-stabilized grade or a UV masterbatch.",
+   "source": "Resin data sheets"
+  },
+  {
+   "id": "escr",
+   "name": "The bottle that cracked on the shelf",
+   "fact": "HDPE can crack slowly when stress and some chemicals such as detergents act together. This is environmental stress cracking. Ask for the ESCR value, not only the strength.",
+   "source": "ASTM D1693"
+  },
+  {
+   "id": "shrinkage",
+   "name": "Same mould, wrong size",
+   "fact": "PP shrinks far more in the mould than ABS, roughly 1 to 2.5% against 0.4 to 0.7%. Changing the resin in a mould cut for another one can put parts out of size.",
+   "source": "Moulding design guides"
+  },
+  {
+   "id": "flow-process",
+   "name": "Right resin, wrong process",
+   "fact": "Extrusion blow moulding needs a low melt flow so the hot tube holds its shape. Thin-wall injection moulding needs a high one so the mould fills. Same polymer, different job.",
+   "source": "Processing guides"
+  },
+  {
+   "id": "density-cost",
+   "name": "Price per pound is not price per part",
+   "fact": "PP has a lower density than ABS, about 0.90 against 1.05 g/cm3, so one pound fills more parts. Compare the cost per part, not only the cost per pound.",
+   "source": "Resin data sheets"
+  },
+  {
+   "id": "masterbatch",
+   "name": "A little colour, a big change",
+   "fact": "Masterbatch is added at a set let-down rate, for example 2%. Dosing too much costs money and can weaken the part; too little leaves streaks. The carrier resin should suit your base resin.",
+   "source": "Masterbatch supplier guides"
+  },
+  {
+   "id": "cold-bags",
+   "name": "Let cold bags warm up first",
+   "fact": "Bags brought from a freezing yard into a warm plant can collect condensation when opened. Let them warm up closed before use.",
+   "source": "Resin handling guides"
+  },
+  {
+   "id": "drop-in",
+   "name": "\"Drop-in\" still needs a trial",
+   "fact": "Two grades with the same melt flow can still differ in additives, stiffness and how they run. Run a small trial before approving a switch.",
+   "source": "General quality practice"
+  },
+  {
+   "id": "pp-in-pe",
+   "name": "One wrong bag",
+   "fact": "PP and PE look alike as pellets but do not blend well. Contamination can cause weak layers that peel or crack. Check labels and keep silos and bags separate.",
+   "source": "Polymer processing handbooks"
+  },
+  {
+   "id": "pcr-proof",
+   "name": "Recycled content needs paper",
+   "fact": "A recycled content claim is only as good as its documents. Ask what share is post-consumer, how it is calculated, and who verified it.",
+   "source": "ISO 14021 principles"
+  },
+  {
+   "id": "quote-expiry",
+   "name": "A resin quote has an end date",
+   "fact": "Resin prices move with the market, so quotes are valid for a limited time. Check the validity date before you build a budget on it.",
+   "source": "General purchasing practice"
+  },
+  {
+   "id": "random-copo",
+   "name": "The cloudy container",
+   "fact": "Homopolymer PP is naturally hazy. Random copolymer PP, often with a clarifier, is chosen when people need to see what is inside.",
+   "source": "Resin data sheets"
+  },
+  {
+   "id": "talc",
+   "name": "Stiffer is also heavier",
+   "fact": "Talc makes PP stiffer and shrink less, but it also raises the density and can lower impact strength. Check the part weight before switching.",
+   "source": "Filled PP data sheets"
+  },
+  {
+   "id": "lldpe",
+   "name": "The film that tore",
+   "fact": "LLDPE film usually resists puncture and tearing better than LDPE film of the same thickness. LDPE is easier to process and often clearer, so many films are a blend.",
+   "source": "Film extrusion guides"
+  },
+  {
+   "id": "change-notice",
+   "name": "Ask about changes",
+   "fact": "A supplier can change a plant, an additive or a source while the grade name stays the same. Agree in writing that you will be told before any change ships.",
+   "source": "General quality practice"
+  },
+  {
+   "id": "retain-sample",
+   "name": "Keep one bag of evidence",
+   "fact": "Keeping a small labelled sample of every lot lets you test it later if parts fail. Without it, the argument is only opinions.",
+   "source": "General quality practice"
+  },
+  {
+   "id": "truckload",
+   "name": "Half a truck is not half the price",
+   "fact": "Freight for a part load usually costs more per pound than a full truck. Compare the delivered cost at the quantity you really order.",
+   "source": "General freight practice"
+  },
+  {
+   "id": "nylon-drying",
+   "name": "Nylon drinks water from the air",
+   "fact": "Nylon pellets absorb moisture from the air. If they are not dried before molding, parts can show splay marks and lose strength.",
+   "source": "Resin processing guides"
+  },
+  {
+   "id": "purge",
+   "name": "The last job is still in the barrel",
+   "fact": "Resin left in the machine from the previous job can contaminate the next one. Purge properly between materials and colours.",
+   "source": "Processing practice"
+  },
+  {
+   "id": "food-contact",
+   "name": "Food contact belongs to the exact grade",
+   "fact": "Being polypropylene or polyethylene does not make a resin approved for food contact. Ask for the compliance letter for the exact grade.",
+   "source": "Food-contact compliance practice"
+  },
+  {
+   "id": "flow-toughness",
+   "name": "Easier flow usually costs toughness",
+   "fact": "Within the same resin family, a higher melt flow usually fills a mold more easily but gives a less tough part.",
+   "source": "Resin data sheets"
+  }
+ ]
+}

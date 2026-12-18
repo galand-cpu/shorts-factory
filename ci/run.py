@@ -251,6 +251,10 @@ def refill_cpf() -> int:
 
 def refill_stock(only: str = "") -> None:
     from datetime import date
+    live = ROOT / "brand" / "story" / "live.json"
+    for brand, n in (json.loads(live.read_text(encoding="utf-8")) if live.exists() else {}).items():
+        if n and (not only or only == brand):
+            refill_stories(brand)
     low = []
     for brand, fn, label in (("ntm", refill_ntm, "Notice the Mind"), ("cpf", refill_cpf, "CanPolymer")):
         if only and only != brand:
@@ -274,6 +278,8 @@ def produce_ntm() -> None:
     st = api("GET", "/auto/today", params={"brand": "ntm", "max": 3})
     if st["done"]:
         log(f"NTM: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
+        return
+    if story_turn("ntm") and produce_story("ntm"):
         return
     # a saved idea marked "retry" (e.g. its render failed) is made first, without asking the cloud
     for f in sorted((ROOT / "topics" / "ntm-ideas").glob("*.json")):
@@ -347,6 +353,8 @@ def produce_cpf(upload: bool = True) -> None:
         except Exception as e:  # noqa: BLE001
             log("CPF: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
             return
+    if upload and story_turn("cpf") and produce_story("cpf"):
+        return
     q = api("GET", "/queue/cpf")
     if q["count"] == 0 and upload:
         try:
@@ -373,6 +381,120 @@ def produce_cpf(upload: bool = True) -> None:
     res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": slots_for("cpf"), "min_hours": 5})
     keep_media(job["job_id"])
     log(f"CPF: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
+
+
+# ------------------------------------------------------------------ story episodes (both channels)
+def write_story(brand: str, fmt: str = "") -> dict:
+    from worker import writer
+
+    t0 = time.time()
+
+    def ask(request: dict) -> str:
+        gone = time.time() - t0      # on a slow AI day stop early: the stockpile or the earlier style covers the slot
+        if gone > 1500:
+            raise RuntimeError("the AI is too slow right now")
+        r = gateway("story", {"request": request}, timeout=960, tries=2 if gone < 600 else 1)
+        log(f"{brand.upper()} story draft by {r.get('via')}")
+        return r["text"]
+    s = writer.write(brand, ask, fmt=fmt)
+    log(f"{brand.upper()} story told as {s['ingredients']['format']}, editor {s.get('editor')}, try {s['writer_tries']}")
+    return s
+
+
+STORY_STOCK = ROOT / "topics" / "story-stock"
+
+
+def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
+    """Keep five finished, checked scripts per channel; each is remembered at once so the next one differs from it."""
+    from worker import writer
+    d = STORY_STOCK / brand
+    d.mkdir(parents=True, exist_ok=True)
+    have = len(list(d.glob("*.json")))
+    for _ in range(min(per_run, target - have)):
+        try:
+            s = write_story(brand)
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()} story stock: writer unavailable now:", str(e)[:200])
+            break
+        writer.remember(s)
+        (d / f"{time.strftime('%Y%m%d-%H%M%S')}-{s['slug'][:40]}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+        have += 1
+        log(f"{brand.upper()} story stock: + {s['title']} ({have}/{target})")
+    return have
+
+
+def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
+    """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
+    from ci import voice_lab
+    from worker import writer
+    stock = sorted((STORY_STOCK / brand).glob("*.json"))
+    if ready:
+        s = ready
+    elif stock:      # written earlier, so an AI outage today doesn't matter
+        s = json.loads(stock[0].read_text(encoding="utf-8"))
+        stock[0].unlink()
+    else:
+        s = write_story(brand, fmt)
+        writer.remember(s)
+    log(f"{brand.upper()} story: {s['title']} | {s.get('plot', '')}")
+    try:
+        voice_lab.setup()
+    except Exception as e:  # noqa: BLE001 - Kokoro takes over
+        log("expressive voices could not be set up:", str(e)[:200])
+    job = pipeline.new_job(brand, s, {"ideaId": "story-" + s["slug"]})
+    A._launch(job)
+    job = wait_job(job["job_id"])
+    if job["status"] != "ready":
+        raise RuntimeError(f"{brand} story failed at {job.get('step')}: {str(job.get('error'))[:500]}")
+    log(f"{brand.upper()} story ready: {job.get('duration_s')} s, voices {job.get('voice_engine')}, shots {job.get('shots')}, change {job.get('shot_change')}")
+    return job
+
+
+def story_turn(brand: str) -> bool:
+    """brand/story/live.json = story episodes per day and channel (0 = off). The rest keep the earlier style."""
+    from datetime import date
+    f = ROOT / "brand" / "story" / "live.json"
+    want = int(json.loads(f.read_text(encoding="utf-8")).get(brand, 0)) if f.exists() else 0
+    made = 0
+    for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        made += j.get("brand") == brand and j.get("kind") == "story" and j.get("status") in ("ready", "published")
+    return made < want
+
+
+def produce_story(brand: str) -> bool:
+    """True when an episode was made and scheduled. False = this channel's earlier style takes over, so no slot is missed."""
+    try:
+        job = make_story(brand)
+    except Exception as e:  # noqa: BLE001
+        log(f"{brand.upper()} story not used:", str(e)[:500])
+        return False
+    res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": slots_for(brand), "min_hours": 5})
+    keep_media(job["job_id"])
+    log(f"{brand.upper()}: story scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
+    return True
+
+
+def test_stories() -> int:
+    """Preview episodes only: no uploads, nothing saved to the channels."""
+    import shutil
+    done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
+    plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
+    for brand, f in plan:
+        try:
+            job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
+            d = pipeline.job_dir(job["job_id"])
+            shutil.copy(d / "final.mp4", d / "preview.mp4")      # full quality for the owner to judge
+            side = ROOT / "output" / f"{job['job_id']}"
+            log("story file:", json.dumps(json.loads((side / "script.json").read_text(encoding="utf-8")), ensure_ascii=True)[:6000])
+            heard = side / "voice" / "heard.json"
+            if heard.exists():
+                log("listen check:", heard.read_text(encoding="utf-8").replace("\n", "")[:3000])
+            done += 1
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()} STORY FAILED:", str(e)[:800])
+    log(f"{done} of {len(plan)} preview episodes made")
+    return 0 if done else 1
 
 
 # ------------------------------------------------------------------ phone taps + social posts (was NTM 04)
@@ -479,6 +601,8 @@ def main() -> int:
         refill_stock(only)
     elif cmd == "poll":
         poll()
+    elif cmd == "test" and os.environ.get("ONLY_BRAND") == "ntm":   # branch-only: voice test
+        return test_stories()
     elif cmd == "test":
         produce_cpf(upload=False)
     return 0 if ok else 1

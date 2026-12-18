@@ -146,6 +146,10 @@ def next_script() -> tuple[dict, Path | None]:
 def validate_script(s: dict) -> None:
     if not s.get("slug") or not s.get("title") or not s.get("lines"):
         raise JobError("Script is missing slug, title or lines.")
+    if s.get("people"):      # a story episode: checked by worker.story
+        from . import story
+        story.validate(s, s.get("brand", "ntm"))
+        return
     for ln in s["lines"]:
         for k in ("id", "say", "show", "scene"):
             if k not in ln:
@@ -246,6 +250,17 @@ def run_job(job: dict) -> None:
         (d / "script.json").write_text(json.dumps(script, indent=2), encoding="utf-8")
         job.update(title=script["title"], summary=script.get("summary", ""), sources=script.get("sources", []),
                    slug=script["slug"])
+
+        if script.get("people"):
+            from . import story
+            job["step"] = "story"; save_job(job)
+            final = d / "final.mp4"
+            job.update(story.make(script, brand, d), kind="story", plot=script.get("plot", ""))
+            job["step"] = "qa"; save_job(job)
+            job.update(qa(final, MAX_SECONDS.get(brand, 60.5)))
+            make_preview(final, d)
+            job.update(status="ready", step="awaiting approval"); save_job(job)
+            return
 
         job["step"] = "voice"; save_job(job)
         narration, timing = make_voice(script, d, BRAND_VOICE.get(brand, VOICE))
