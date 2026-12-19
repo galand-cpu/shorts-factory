@@ -490,6 +490,15 @@ def test_stories() -> int:
     keep = ROOT / "output" / "_mot-scripts"
     keep.mkdir(parents=True, exist_ok=True)
     from worker import writer
+    for fmt, name in writer.EXAMPLE.items() if MOT_WRITE_ONLY else ():      # is the editor fair? It must like the hand-made ones
+        x = json.loads((ROOT / "brand" / "story" / "samples-mot" / f"{name}.json").read_text(encoding="utf-8"))
+        x = writer.story.validate(x, "mot")
+        lesson = next(i for i in writer.LESSONS["mot"] if i["id"] == {"edit": "later-weight", "coach": "smaller-step", "fable": "heavy-grows-you", "days": "plan-b-day", "argument": "perfect-trap"}[fmt])
+        try:
+            verdict = writer.critic_mot(x, {"lesson": lesson}, lambda q: gateway("story", {"request": q}, timeout=600, tries=2)["text"])
+            log(f"EDITOR ON MY OWN {name}: {x['editor']} {verdict}")
+        except Exception as e:  # noqa: BLE001
+            log("editor check failed:", str(e)[:200])
     for fmt in want:
         try:
             s = write_story("mot", fmt)

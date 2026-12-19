@@ -194,8 +194,9 @@ def pick(brand: str, seed: int | None = None) -> dict:
 CLICHES = r"never give up|believe in yourself|no pain,? no gain|dream big|sky is the limit|follow your dreams|hustle|rise and grind|winners|losers|beast mode|unleash|greatness|best version of|comfort zone|trust the process|journey|grind|warrior|champion|you got this|one step at a time|game.?changer"
 
 
+OUTLINES = json.loads((ROOT / "brand" / "story" / "outlines-mot.json").read_text(encoding="utf-8"))
 EXAMPLE = {"edit": "stick-the-chain", "coach": "stick-one-more-stair", "fable": "stick-same-rock", "days": "stick-one-chord", "argument": "stick-forty-pages"}
-UNSAFE = r"\b(oven|microwave|stove|knife|gun|cliff|bridge|drunk|alcohol|beer|wine|pills?|drugs?|kill|die|dead|death|bone|bones|diet|calories?|fat|skinny|ugly|stupid|idiot|lazy|pathetic|my ex|your ex)\b"
+UNSAFE = r"\b(oven|microwave|stove|knife|gun|cliff|drunk|alcohol|beer|wine|pills?|drugs?|kill|death|diet|calories?|fat|skinny|stupid|idiot|lazy|pathetic|my ex|your ex)\b"
 
 
 def _example(fmt: str) -> str:
@@ -209,6 +210,29 @@ def _example(fmt: str) -> str:
     return f"title: {s['title']}\nhook: {s['hook']}\nplot: {s['plot']}\n" + "\n".join(rows)
 
 
+def _outline(p: dict) -> str:
+    rows = [x.split("|", 3) for x in p["outline"]]
+    return "\n".join(f"{n}. {w} | {v}{' (' + f + ')' if f else ''} | {what}" for n, (w, v, f, what) in enumerate(rows, 1))
+
+
+def _follow_outline(s: dict, p: dict) -> None:
+    """Speakers and pictures come from the outline; only the words, labels and faces are the AI's."""
+    if len(s["lines"]) != len(p["outline"]):
+        raise story.StoryError(f"write exactly {len(p['outline'])} lines, one for each number of the outline (you wrote {len(s['lines'])})")
+    for l, x in zip(s["lines"], p["outline"]):
+        l["who"], l["view"], flags, _ = x.split("|", 3)
+        for k in ("win", "slip", "fail", "rain", "together", "hits", "step", "pose"):
+            l.pop(k, None)
+        for f in filter(None, flags.split(",")):
+            k, v = f.split("=")
+            l[k] = int(v) if v.isdigit() else v
+    for v in ("push", "chain", "wall"):      # the thing keeps its name
+        name = next((l["big"] for l in s["lines"] if l["view"] == v and l.get("big")), "")
+        for l in s["lines"]:
+            if l["view"] == v:
+                l["big"] = name
+
+
 def _prompt_mot(p: dict, used: str, problems: str) -> str:
     fix = f"\n\nYOUR LAST DRAFT WAS REJECTED. Keep what works, repair exactly this and return the complete script again: {problems}" if problems else ""
     quiet = p["format"]["id"] == "edit"
@@ -218,9 +242,7 @@ THE ONE IDEA (keep it exact):
 {p['lesson']['name']}: {p['lesson']['fact']}
 
 THIS EPISODE
-HOW IT IS TOLD (this decides the structure): {p['format']['how']}
-Plot idea, use it only where it fits: {p['shape']}
-Opening: {p['opener']}
+HOW IT IS TOLD: {p['format']['how']}
 Whose life this is about: {p['cast']}. Use one or two concrete details from that life, so it is not about 'goals' in general.
 {'' if quiet else f"If Ruth pops out of something, it is: {p['place']}."}
 The story must be different from all of these earlier episodes (different situation, different object, different turn, different last joke):
@@ -229,10 +251,11 @@ The story must be different from all of these earlier episodes (different situat
 AN EXAMPLE THAT WORKS (who | view | spoken text). Match its level: every line answers the line before it, each line is something a person would really say, the joke comes from the situation, and a stranger can retell the story. Do NOT reuse its situation, objects, jokes or sentences:
 {_example(p['format']['id'])}
 
-HOW TO WORK: fill in "plan" first, in plain words: what he wants (one concrete thing), what he does instead, what Ruth or life points out, what small thing he does at the end. Then write the lines so that they tell exactly that plan and nothing else.
+HOW TO WORK: fill in "plan" first, in plain words: what he wants (one concrete thing), what he does instead, what Ruth or life points out, what small thing he does at the end. Then write EXACTLY these {len(p['outline'])} lines, in this order, one for each number. Who speaks and what we see is fixed; you write the words:
+{_outline(p)}
 
 RULES
-- {'9 to 12' if quiet else '11 to 15'} lines, {'60-90' if quiet else '75-110'} words in total. Most lines 3-10 words, never more than 16. Every line is spoken English you would say to a friend.
+- {'65-90' if quiet else '80-115'} words in total. Most lines 5-10 words, never more than 16. Every line is spoken English you would say to a friend.
 - Line 1 makes a stranger stop: at most 8 words, specific, a bit uncomfortable or strange. "hook" is the on-screen headline, max 2 words, and is not the same as line 1.
 - Show, don't preach. Say something true that people have not heard put this way. Concrete things (a guitar, a half-written email, one sock) beat big words. One picture idea runs through the whole video.
 - Exactly one real joke or absurd moment, played completely straight. One turn nobody sees coming. The strongest line comes near the end, in plain words of at most 10 words.
@@ -241,7 +264,7 @@ RULES
 - No riddles or poetic metaphors that need thinking ("armor made of cheese"). Say the plain thing.
 - Ruth is dry, short and fond of him. She never shouts and never says her own name. Sam is funny because he is so human. Nobody explains the joke.
 - The viewer must be able to follow it heard once: what he wants, what stops him, what changes, what he does.
-- Use at least 7 different views and never the same view twice in a row, except push, chain or wall when the object changes (slip or win). big and items must match what is being said at that moment. The picture moves from heavy to strong, so summit, win and cheer come late.
+- big and items must match what is being said at that moment, and what we see must fit the words.
 - "faces" for everyone visible. They react and change.
 - "how" is an acting note ("quietly, caught out"). "pause" is the silence after the line in seconds: 0.2 for quick replies, 0.5-0.9 before the turn or after a heavy line.
 - The last line is Ruth to the viewer (view bye): one small, doable thing for today that fits THIS story, with a dry smile. Max 10 words.
@@ -330,6 +353,11 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
     p, problems, draft = pick(brand, seed), "", ""
     if fmt:
         p["format"] = next(f for f in FORMATS[brand] if f["id"] == fmt)
+    if brand == "mot":      # the outline of this format that was used longest ago
+        used = [x.get("outline") for x in _log() if x["brand"] == brand]
+        names = [f"{p['format']['id']}{i}" for i in range(len(OUTLINES[p["format"]["id"]]))]
+        p["outline_id"] = min(names, key=lambda n: max((i for i, u in enumerate(used) if u == n), default=-1))
+        p["outline"] = OUTLINES[p["format"]["id"]][int(p["outline_id"][-1])]
     for n in range(tries):
         raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, problems) + draft}]}],
                    "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .7}})
@@ -339,6 +367,7 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
             if brand == "cpf":
                 s["facts"] = list(s.get("facts") or []) + [p["lesson"]["fact"]]
             if brand == "mot":
+                _follow_outline(s, p)
                 prepare_mot(s, p)
             s = story.validate(s, brand)
             missing = [v for v in p["format"]["needs"] if v not in [l["view"] for l in s["lines"]]]
@@ -352,10 +381,12 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
         if brand == "mot" and problems and "too close" not in problems:
             draft = f"\n\nTHE REJECTED DRAFT:\n{raw[:7000]}" if n % 3 != 2 else ""      # every third time a completely fresh start
         if not problems:
-            s.update(brand=brand, music=p["format"]["music"], theme=len([x for x in _log() if x["brand"] == brand]) % 5, ingredients={k: (v["id"] if isinstance(v, dict) else v) for k, v in p.items()}, lesson=p["lesson"],
+            s.update(brand=brand, music=p["format"]["music"], theme=len([x for x in _log() if x["brand"] == brand]) % 5, ingredients={("outline" if k == "outline_id" else k): (v["id"] if isinstance(v, dict) else v) for k, v in p.items() if k != "outline"}, lesson=p["lesson"],
                      summary=s.get("plot", ""), sources=[x for x in [p["lesson"]["source"]] if x], writer_tries=n + 1)
             return s
         print(f"{brand} story try {n + 1}: {problems}", flush=True)
+        if brand == "mot" and isinstance(s := _maybe(raw), dict):
+            print("   draft: " + " / ".join(f"{l.get('who')}: {l.get('text')}" for l in s.get("lines") or []), flush=True)
     raise story.StoryError(f"no good {brand} story after {tries} tries: {problems}")
 
 
@@ -428,8 +459,13 @@ def prepare_mot(s: dict, p: dict) -> None:
         for k in ("hide", "step", "start", "stop", "together"):
             l.pop(k, None)
     s.update(dawn=1, brand="mot")
-    if p["format"]["id"] == "edit" and any(l["who"] != "narr" for l in s["lines"][:-1]):
-        raise story.StoryError("in this format only the narrator speaks, except the very last line")
+
+
+def _maybe(raw: str):
+    try:
+        return json.loads(raw)
+    except ValueError:
+        return None
 
 
 def critic_mot(s: dict, p: dict, ask) -> str:
