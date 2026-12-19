@@ -422,5 +422,247 @@
    "fact": "Within the same resin family, a higher melt flow usually fills a mold more easily but gives a less tough part.",
    "source": "Resin data sheets"
   }
+ ],
+ "mot": [
+  {
+   "id": "smaller-step",
+   "name": "Make the step smaller",
+   "fact": "When something feels too big to start, shrink the first step until it is almost silly. A tiny start still counts as starting.",
+   "source": ""
+  },
+  {
+   "id": "later-weight",
+   "name": "Later gets heavier",
+   "fact": "A task you keep putting off takes up space in your head every day. Doing a small piece of it today is often lighter than carrying it.",
+   "source": ""
+  },
+  {
+   "id": "messy-start",
+   "name": "Start messy",
+   "fact": "The first try is allowed to be bad. You can improve something that exists, and you can't improve something you never began.",
+   "source": ""
+  },
+  {
+   "id": "back-after-miss",
+   "name": "Miss one, come back",
+   "fact": "Missing one day does not erase the days before it. What matters most is coming back the next day.",
+   "source": ""
+  },
+  {
+   "id": "no-audience",
+   "name": "Nobody claps at the start",
+   "fact": "Early effort is usually invisible. No applause does not mean nothing is happening.",
+   "source": ""
+  },
+  {
+   "id": "own-race",
+   "name": "Your own staircase",
+   "fact": "Comparing your beginning with someone else's middle hides your own progress. Compare yourself with where you were last month.",
+   "source": ""
+  },
+  {
+   "id": "ask-help",
+   "name": "Asking is a move",
+   "fact": "Asking for help is an action. It often gets you moving sooner than struggling alone in silence.",
+   "source": ""
+  },
+  {
+   "id": "rest-not-quit",
+   "name": "Rest is not quitting",
+   "fact": "Stopping to rest and giving up are different things. Rest so you can continue.",
+   "source": ""
+  },
+  {
+   "id": "waiting-ready",
+   "name": "Ready comes after",
+   "fact": "Waiting to feel ready can take forever. Confidence usually grows after you have started, from having done it.",
+   "source": ""
+  },
+  {
+   "id": "boring-days",
+   "name": "Boring days count",
+   "fact": "Most progress is made on ordinary days that nobody would film. Showing up on a dull day still counts.",
+   "source": ""
+  },
+  {
+   "id": "fear-along",
+   "name": "Bring the fear along",
+   "fact": "Being brave does not mean feeling no fear. You can be nervous and take the step anyway.",
+   "source": ""
+  },
+  {
+   "id": "no-to-others",
+   "name": "Every yes costs",
+   "fact": "Each yes uses time and energy that could go somewhere else. Saying no to one thing protects another.",
+   "source": ""
+  },
+  {
+   "id": "fall-info",
+   "name": "A fall tells you something",
+   "fact": "A failed try shows you what to change. Use it as information for the next try.",
+   "source": ""
+  },
+  {
+   "id": "same-hour",
+   "name": "Give it a place in the day",
+   "fact": "A goal without a time stays a wish. Deciding when and where you will do it makes it easier to begin.",
+   "source": ""
+  },
+  {
+   "id": "phone-away",
+   "name": "Put it in the other room",
+   "fact": "It is easier to resist a distraction that is not within reach. Change the room so you need less willpower.",
+   "source": ""
+  },
+  {
+   "id": "finish-one",
+   "name": "Finish one thing",
+   "fact": "Ten things half done can feel worse than one thing finished. Choose one and close it.",
+   "source": ""
+  },
+  {
+   "id": "slow-moves",
+   "name": "Slow still moves",
+   "fact": "Going slowly still gets you closer. Speed matters less than not stopping for good.",
+   "source": ""
+  },
+  {
+   "id": "opinions",
+   "name": "Opinions are light",
+   "fact": "Other people's opinions come easily to them, because they do not have to do your work. You can listen and still choose.",
+   "source": ""
+  },
+  {
+   "id": "old-you",
+   "name": "Look back once",
+   "fact": "When you only look at how far is left, you miss how far you have come. Look back now and then, then carry on.",
+   "source": ""
+  },
+  {
+   "id": "two-minutes",
+   "name": "Two minutes first",
+   "fact": "Promise yourself only two minutes. Starting is often the hardest part, and you may stop after that.",
+   "source": ""
+  },
+  {
+   "id": "mood-follows",
+   "name": "Do not wait for the mood",
+   "fact": "Motivation does not always come first. Sometimes it turns up after you have begun.",
+   "source": ""
+  },
+  {
+   "id": "perfect-trap",
+   "name": "Perfect is a locked door",
+   "fact": "Waiting for the perfect plan can be a way of hiding. A simple plan you use beats a perfect one you don't.",
+   "source": ""
+  },
+  {
+   "id": "carry-less",
+   "name": "Put something down",
+   "fact": "You may be tired because you carry too much at once. Choosing what to put down is also progress.",
+   "source": ""
+  },
+  {
+   "id": "promise-self",
+   "name": "Keep one small promise",
+   "fact": "Keeping small promises to yourself builds trust in yourself. Make the promise small enough to keep.",
+   "source": ""
+  },
+  {
+   "id": "plan-b-day",
+   "name": "Have a bad-day version",
+   "fact": "Decide in advance what the smallest version of your habit is. On a bad day you do that one.",
+   "source": ""
+  },
+  {
+   "id": "new-path",
+   "name": "Turning around is allowed",
+   "fact": "Leaving a path that is wrong for you is not failing. Being far along it is not a reason to keep walking.",
+   "source": ""
+  },
+  {
+   "id": "early-ugly",
+   "name": "Everyone was bad first",
+   "fact": "People who are good at something were once bad at it. Being a beginner is part of the way.",
+   "source": ""
+  },
+  {
+   "id": "one-person",
+   "name": "One person is enough",
+   "fact": "You don't need a crowd behind you. One person who believes in you, even yourself, can be enough to take the next step.",
+   "source": ""
+  },
+  {
+   "id": "doubt-voice",
+   "name": "Doubt talks a lot",
+   "fact": "A thought like 'I can't' is a thought, not a fact. You can hear it and still try.",
+   "source": ""
+  },
+  {
+   "id": "small-win",
+   "name": "Count the small win",
+   "fact": "Noticing a small win makes it easier to come back tomorrow. Say it out loud or write it down.",
+   "source": ""
+  },
+  {
+   "id": "restart",
+   "name": "Restarting is a skill",
+   "fact": "You will stop sometimes. Learning to start again quickly is worth more than never stopping.",
+   "source": ""
+  },
+  {
+   "id": "busy-vs-forward",
+   "name": "Busy is not forward",
+   "fact": "You can run all day and stay in the same place. Ask which one thing moves you forward and do that first.",
+   "source": ""
+  },
+  {
+   "id": "long-way",
+   "name": "The long way round",
+   "fact": "Detours feel like lost time, but you can learn things there that you use later.",
+   "source": ""
+  },
+  {
+   "id": "heavy-grows-you",
+   "name": "Same weight, stronger you",
+   "fact": "Practice does not make the task smaller. It makes you better at carrying it.",
+   "source": ""
+  },
+  {
+   "id": "say-it-plain",
+   "name": "Say what you want",
+   "fact": "You can't walk toward something you never name. Say in one plain sentence what you want.",
+   "source": ""
+  },
+  {
+   "id": "not-a-race",
+   "name": "Arriving is arriving",
+   "fact": "There is no age by which everything must be done. Starting late is still starting.",
+   "source": ""
+  },
+  {
+   "id": "let-them-laugh",
+   "name": "Let them laugh",
+   "fact": "People may laugh when you try something new. Their laugh lasts a few seconds and your progress stays.",
+   "source": ""
+  },
+  {
+   "id": "night-brain",
+   "name": "Problems look bigger at night",
+   "fact": "Tired, everything looks worse. Sleep first, then decide.",
+   "source": ""
+  },
+  {
+   "id": "leave-it-ready",
+   "name": "Leave it ready",
+   "fact": "Prepare the first step the evening before. Then the morning asks for less effort.",
+   "source": ""
+  },
+  {
+   "id": "thank-yesterday",
+   "name": "Thank yesterday's you",
+   "fact": "What you do today is a favour to the person you will be tomorrow.",
+   "source": ""
+  }
  ]
 }

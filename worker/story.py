@@ -146,8 +146,8 @@ def validate(s: dict, brand: str) -> dict:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
     if lines and lines[-1]["view"] not in ("end", "bye"):
         bad.append("the last line must use the end view")
-    views = [l["view"] + str(l.get("art") or l.get("col") or l.get("from") or "") for l in lines]
-    if len(set(views)) < (5 if brand == "ntm" else 4):
+    views = [l["view"] + str(l.get("art") or l.get("col") or l.get("from") or "") + ("!" if l.get("win") or l.get("slip") else "") for l in lines]
+    if len(set(views)) < {"ntm": 5, "mot": 6}.get(brand, 4):
         bad.append(f"only {len(set(views))} kinds of shot")
     if any(views[i] == views[i + 1] == views[i + 2] == views[i + 3] for i in range(len(views) - 3)):
         bad.append("four shots in a row look the same")

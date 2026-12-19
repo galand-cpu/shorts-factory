@@ -475,6 +475,9 @@ def produce_story(brand: str) -> bool:
     return True
 
 
+MOT_TEST, MOT_WRITE_ONLY = "edit coach fable days argument", True
+
+
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     cast = json.loads((ROOT / "brand" / "voices" / "cast.json").read_text(encoding="utf-8"))
@@ -483,7 +486,24 @@ def test_stories() -> int:
         return voice_lab.design()
     import shutil
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
-    plan = [("mot", f) for f in sorted((ROOT / "brand" / "story" / "samples-mot").glob("stick-the-*.json"))]
+    plan, want = [], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
+    keep = ROOT / "output" / "_mot-scripts"
+    keep.mkdir(parents=True, exist_ok=True)
+    from worker import writer
+    for fmt in want:
+        try:
+            s = write_story("mot", fmt)
+            writer.remember(s)
+        except Exception as e:  # noqa: BLE001
+            log(f"MOT {fmt} not written:", str(e)[:500])
+            continue
+        f = keep / f"{fmt}-{s['slug'][:40]}.json"
+        f.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+        log("MOT SCRIPT " + json.dumps(s, ensure_ascii=True))
+        plan.append(("mot", f))
+    if MOT_WRITE_ONLY:
+        log(f"{len(plan)} of {len(want)} scripts written")
+        return 0 if plan else 1
     for brand, f in plan:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))

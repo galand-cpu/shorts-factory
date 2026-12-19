@@ -49,6 +49,20 @@ FORMATS = {"ntm": [
     {"id": "rewind", "music": "tense", "needs": ["clock"], "how": "REWIND: start with the damage, then go back step by step (clock shots such as 3 HOURS EARLIER) to the one small decision that caused it."},
     {"id": "mentor", "music": "warm", "needs": [], "how": "THE TEST: an experienced person hands a newcomer something that looks fine and asks 'what is wrong with it?'. The newcomer guesses wrong twice; the viewer tries too; the answer was in plain sight from the first shot."}]}
 
+SHAPES["mot"] = ["TUG OF WAR: something pulls back just as hard as he pulls.", "WRONG TOOL: he tries the biggest, loudest solution first; the small one works.", "THE THIEF: something small keeps stealing from him in plain sight.",
+                 "THE COPY: he meets another version of himself, from yesterday or next year.", "THE QUEUE: he waits politely for something that was never going to call his number.", "THE GIFT: the annoying thing turns out to be useful.",
+                 "REVERSE: everything he does makes it worse until he does less.", "THE BET: somebody bets against him, and he is tempted to agree.", "LOST MAP: he has a plan for everything except the next five minutes.",
+                 "THE INVENTORY: he counts what he is carrying and finds something that is not his.", "THE ECHO: what he says to himself comes back from somewhere unexpected.", "LAST IN LINE: he starts after everyone else and notices something they missed."]
+OPENERS["mot"] = ["start in the middle of the effort", "start one second before he gives up", "start with a blunt statement to the viewer", "start with a ridiculous excuse", "start with a very short sentence of four words or fewer", "start with what everybody does wrong at night", "start with the thing he is dragging, named", "start with a quiet confession"]
+CAST_MOT = ["a student behind on everything", "someone learning an instrument", "someone at their first gym week", "someone writing a book", "someone who wants to change jobs", "someone learning to cook", "someone saving money slowly", "someone learning a language", "someone starting a small business", "someone training for a first 5K", "someone cleaning a house that fights back", "someone who wants to call an old friend", "someone learning to draw", "someone going back to school later in life"]
+HIDES = ["box", "bin", "bush", "laundry", "hole"]
+FORMATS["mot"] = [
+    {"id": "edit", "music": "drive", "needs": [], "how": "MOTIVATIONAL EDIT: only the narrator speaks, straight to the viewer ('you'), low and serious. Short sentences that build like a drum. One strong picture idea (a weight, a wall, a staircase, a rock) comes back and changes meaning. It turns from heavy to strong two thirds in. Ruth speaks only the very last line, dry and funny."},
+    {"id": "coach", "music": "drive", "needs": ["pop"], "how": "COACH AMBUSH: Sam gives up in a funny, human way. Then coach Ruth pops out of somewhere absurd and takes him apart with short dry questions. He argues. She gives him one small thing to do. He does it. The narrator speaks 2 to 4 lines."},
+    {"id": "fable", "music": "drive", "needs": [], "how": "FABLE: the narrator tells a tiny tale about Sam and ONE object (a rock, a wall, a staircase, a chain). It happens again and again, each time a little different, until the reader sees the point before it is said. Dry humour. Ruth may turn up once."},
+    {"id": "days", "music": "drive", "needs": ["count"], "how": "DAY COUNT: we jump through the days (Day 1, Day 4, Day 5...). Mostly small, funny, unglamorous moments. One day goes badly. Then a count shot carries us forward. The last day is quietly different from day 1."},
+    {"id": "argument", "music": "drive", "needs": [], "how": "THE ARGUMENT: Sam argues with Ruth from the first line. Every excuse is cleverer than the last and every answer is shorter than the last. He loses by winning the argument and noticing it did not help. The narrator speaks at most 2 lines."}]
+
 STR, NUM, INT, BOOL = {"type": "STRING"}, {"type": "NUMBER"}, {"type": "INTEGER"}, {"type": "BOOLEAN"}
 LIST = {"type": "ARRAY", "items": STR}
 
@@ -58,7 +72,19 @@ def _has_footage() -> bool:
     return bool(assets._key("PEXELS_API_KEY") or assets._key("PIXABAY_API_KEY"))
 
 
+def _schema_mot() -> dict:
+    mood, enum = {"type": "STRING", "enum": sorted(story.MOODS)}, lambda *x: {"type": "STRING", "enum": list(x)}
+    line = {"who": enum("a", "b", "narr"), "text": STR, "how": STR, "pause": NUM, "view": enum(*sorted(story.VIEWS["mot"] - {"end"})), "big": STR, "items": LIST,
+            "faces": {"type": "OBJECT", "properties": {"a": mood, "b": mood}}, "pose": enum("stand", "slump", "hips", "talk", "think", "shrug", "sit", "cheer"), "hide": enum(*HIDES),
+            "win": BOOL, "slip": BOOL, "fail": BOOL, "rain": BOOL, "together": BOOL, "hits": INT, "step": INT, "start": INT, "stop": INT}
+    top = {"title": STR, "description": STR, "tags": LIST, "hook": STR, "plot": STR,
+           "lines": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": line, "required": ["who", "text", "how", "pause", "view", "faces"]}}}
+    return {"type": "OBJECT", "properties": top, "required": list(top)}
+
+
 def _schema(brand: str) -> dict:
+    if brand == "mot":
+        return _schema_mot()
     ntm = brand == "ntm"
     views = sorted(story.VIEWS[brand] - (set() if _has_footage() else {"clip"}))
     person = {"name": STR, "voice": {"type": "STRING", "enum": [v for v in story.VOICES if v.startswith(brand) and v not in ("ntm_brain", "ntm_narrator", "cpf_narrator")]}}
@@ -120,6 +146,28 @@ GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - end: the last line only. Names CanPolymer and says what to send (grade, volume, city)."""}
 
 
+GUIDE["mot"] = """SHOTS (view) you can use. Sam is a white stick man (a), Ruth is the coach: an older woman with a red cap, glasses and a whistle (b). The picture must SHOW what the line says.
+- stairs: Sam climbs an endless staircase. step = the number on the stairs.
+- push: Sam pushes a huge rock uphill. big = the rock's name (1 word). slip true = it rolls back down.
+- chain: Sam drags a ball and chain. big = the weight's name (1 word). win true = the chain opens.
+- wall: Sam runs at a brick wall. big = the wall's name (1 word), hits = 1 to 3. win true = it smashes on the last word of the line.
+- run: Sam runs through the city. rain true. together true = Ruth runs next to him.
+- fall: Sam runs, trips and lands on his face.
+- getup: Sam gets up from the floor.
+- lift: Sam lifts a heavy barbell. fail true = he can't.
+- alone: Sam, tiny, in one spotlight in the dark. pose sit or stand. rain true.
+- crowd: grey people point and laugh at Sam. items = 2-3 things they shout (max 2 words each).
+- bed: Sam in bed, awake, with an alarm clock.
+- desk: Sam works late at a desk with a lamp.
+- pop: Ruth suddenly rises out of something next to Sam. hide = box, bin, bush, laundry or hole. Her first line is here.
+- two: Sam and Ruth talk face to face (only after she has appeared).
+- close: big close-up of whoever speaks.
+- coach: Ruth alone on a bright stage, straight to the viewer. big = the key words (max 2 words).
+- words: 2-3 single words slam onto the screen one by one (items), exactly as they are spoken.
+- count: a number races upward while Sam runs. start, stop, big = what is counted (1 word, e.g. Day).
+- summit: Sam on a mountain top with a flag at sunrise. Only near the end.
+- bye: the LAST line only, always Ruth, to the viewer."""
+
 CLIP_NOTE = '''
 - clip: real footage behind the words. Use it 2-3 times for places and machines. query = 2-4 plain English search words, e.g. "injection moulding machine", "container port night". Optional big or hud.'''
 
@@ -138,7 +186,46 @@ def pick(brand: str, seed: int | None = None) -> dict:
         return rng.choice(pool)
     L = LESSONS[brand]
     return {"format": fresh(FORMATS[brand], "format", 4), "lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
-            "cast": fresh(CAST_NTM if brand == "ntm" else CAST_CPF, "cast", 5), "place": fresh(sorted(story.PLACES[brand] - {"control", "stage"}), "place", 5)}
+            "cast": fresh({"ntm": CAST_NTM, "cpf": CAST_CPF, "mot": CAST_MOT}[brand], "cast", 5), "place": fresh(HIDES if brand == "mot" else sorted(story.PLACES[brand] - {"control", "stage"}), "place", 3 if brand == "mot" else 5)}
+
+
+CLICHES = r"never give up|believe in yourself|no pain,? no gain|dream big|sky is the limit|follow your dreams|hustle|rise and grind|winners|losers|beast mode|unleash|greatness|best version of|comfort zone|trust the process|journey|grind|warrior|champion|you got this|one step at a time|game.?changer"
+
+
+def _prompt_mot(p: dict, used: str, problems: str) -> str:
+    fix = f"\n\nYour last version was rejected: {problems}. Write a corrected, complete script." if problems else ""
+    quiet = p["format"]["id"] == "edit"
+    return f"""You write 25-40 second stick man videos for the motivation channel Unstoppable Steps. They feel like a friend who is honest with you and a little funny. A stranger should stop scrolling, feel caught, laugh once, and then get up and do one small thing.
+
+THE ONE IDEA (keep it exact):
+{p['lesson']['name']}: {p['lesson']['fact']}
+
+THIS EPISODE
+HOW IT IS TOLD (this decides the structure): {p['format']['how']}
+Plot idea, use it only where it fits: {p['shape']}
+Opening: {p['opener']}
+Whose life this is about: {p['cast']}. Use one or two concrete details from that life, so it is not about 'goals' in general.
+{'' if quiet else f"If Ruth pops out of something, it is: {p['place']}."}
+The story must be different from all of these earlier episodes (different situation, different object, different turn, different last joke):
+{used}
+
+RULES
+- {'9 to 12' if quiet else '11 to 15'} lines, {'60-90' if quiet else '75-110'} words in total. Most lines 3-10 words, never more than 16. Every line is spoken English you would say to a friend.
+- Line 1 makes a stranger stop: at most 8 words, specific, a bit uncomfortable or strange. "hook" is the on-screen headline, max 2 words, and is not the same as line 1.
+- Show, don't preach. Say something true that people have not heard put this way. Concrete things (a guitar, a half-written email, one sock) beat big words. One picture idea runs through the whole video.
+- Exactly one real joke or absurd moment, played completely straight. One turn nobody sees coming. The strongest line comes near the end, in plain words of at most 10 words.
+- Forbidden: {CLICHES.replace('|', ', ').replace(',?', ',').replace('.?', ' ')}; "it's not X, it's Y" sentences; rhyming slogans; three-part lists of big nouns.
+- Kind underneath: never shame anybody for their body, money, illness, tiredness or sadness. Never say pain should be ignored, that rest is weak, or that effort guarantees success. No medical advice. No statistics, studies, quotes or famous people.
+- Ruth is dry, short and fond of him. She never shouts and never says her own name. Sam is funny because he is so human. Nobody explains the joke.
+- The viewer must be able to follow it heard once: what he wants, what stops him, what changes, what he does.
+- Use at least 7 different views and never the same view twice in a row, except push, chain or wall when the object changes (slip or win). big and items must match what is being said at that moment. The picture moves from heavy to strong, so summit, win and cheer come late.
+- "faces" for everyone visible. They react and change.
+- "how" is an acting note ("quietly, caught out"). "pause" is the silence after the line in seconds: 0.2 for quick replies, 0.5-0.9 before the turn or after a heavy line.
+- The last line is Ruth to the viewer (view bye): one small, doable thing for today that fits THIS story, with a dry smile. Max 10 words.
+
+{GUIDE['mot']}
+
+"title": max 60 characters, makes people curious, true. "plot": the story in one sentence, naming the object and the turn. "description": 2 plain sentences for YouTube. "tags": 5 words.{fix}"""
 
 
 def prompt(brand: str, p: dict, problems: str = "") -> str:
@@ -146,6 +233,8 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
     used = "\n".join(f"- {x['title']}: {x.get('plot', '')}" for x in old) or "- (none yet)"
     names = ", ".join(sorted({n for x in old[-10:] for n in x.get("names", [])})) or "none"
     l = p["lesson"]
+    if brand == "mot":
+        return _prompt_mot(p, used, problems)
     head = ("You write 30-40 second animated comedy-dramas for the psychology channel Notice the Mind. Think of a tiny sitcom scene with a twist: real people, real dialogue, a Brain character who makes everything worse, and one true idea the viewer keeps."
             if brand == "ntm" else
             "You write 30-40 second thrillers for CanPolymer, a Canadian plastic resin supplier. The viewers buy resin or run plants. Serious and tense, like a scene from a good film about business: short lines, subtext, a problem that gets worse, then the answer. No jokes, no cartoon talk, no slogans.")
@@ -226,6 +315,8 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
             s["slug"] = s.get("slug") or s["title"]
             if brand == "cpf":
                 s["facts"] = list(s.get("facts") or []) + [p["lesson"]["fact"]]
+            if brand == "mot":
+                prepare_mot(s, p)
             s = story.validate(s, brand)
             missing = [v for v in p["format"]["needs"] if v not in [l["view"] for l in s["lines"]]]
             if "quiz" in p["format"]["needs"]:
@@ -237,17 +328,90 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
             problems = str(e)[:600]
         if not problems:
             s.update(brand=brand, music=p["format"]["music"], theme=len([x for x in _log() if x["brand"] == brand]) % 5, ingredients={k: (v["id"] if isinstance(v, dict) else v) for k, v in p.items()}, lesson=p["lesson"],
-                     summary=s.get("plot", ""), sources=[p["lesson"]["source"]], writer_tries=n + 1)
+                     summary=s.get("plot", ""), sources=[x for x in [p["lesson"]["source"]] if x], writer_tries=n + 1)
             return s
         print(f"{brand} story try {n + 1}: {problems}", flush=True)
     raise story.StoryError(f"no good {brand} story after {tries} tries: {problems}")
+
+
+def prepare_mot(s: dict, p: dict) -> None:
+    """Turn the writer's plain labels into what the stick man pictures need, and refuse tired slogans."""
+    s["people"] = {"a": {"name": "Sam", "voice": "mot_young"}, "b": {"name": "Ruth", "voice": "mot_coach"}}
+    s["hook"] = " ".join(str(s.get("hook") or "").split()[:3]).strip(" .")
+    text, seen = " ".join([s["title"], s["hook"]] + [str(l.get("text", "")) for l in s["lines"]]), False
+    if m := re.search(CLICHES, text.lower()):
+        raise story.StoryError(f"it uses the tired phrase '{m[0]}'; say it in a fresh, concrete way")
+    if m := re.search(r"\b(\d+ ?%|percent|study|studies|scientists|research(ers)?)\b", text.lower()):
+        raise story.StoryError(f"it mentions '{m[0]}'; no statistics or studies")
+    last = s["lines"][-1]
+    if last.get("who") != "b":
+        raise story.StoryError("the last line must be spoken by Ruth (b) to the viewer, view bye")
+    for n, l in enumerate(s["lines"]):
+        v, final = l.get("view"), l is last
+        if final:
+            l["view"] = v = "bye"
+        elif v in ("bye", "end"):
+            l["view"] = v = "coach" if l.get("who") == "b" else "stairs"
+        if v == "pop" and seen:
+            l["view"] = v = "two"
+        if v == "pop":
+            l["who"], l["from"] = "b", l.get("hide") if l.get("hide") in HIDES else p["place"] if p["place"] in HIDES else "box"
+        if v in ("two", "run") and not seen and l.get("who") != "b" and v == "two":      # nobody meets the coach before she turns up
+            l["view"] = v = "close"
+        if l.get("who") == "b" and v in ("alone", "bed", "getup", "fall", "crowd", "desk", "lift"):      # whoever speaks is in the picture
+            l["view"] = v = "two" if seen else "close"
+        if v == "close":
+            l["focus"] = "b" if l.get("who") == "b" else "a"
+        if v == "coach":
+            l["col"], l["who"] = n % 4, l["who"]
+        l["with"] = 1 if v == "run" and l.get("together") and seen else 0
+        seen = seen or l.get("who") == "b" or v == "coach"
+        words = str(l.get("big") or "").strip(" .!").split()
+        l["big"] = " ".join(words[:1 if v in ("push", "chain", "wall", "count") else 2])
+        if v in ("stairs", "alone", "two", "close", "bed", "desk", "getup", "run", "fall", "pop", "summit", "crowd", "lift", "bye"):
+            l["big"] = ""
+        if v in ("push", "chain", "wall") and not l["big"]:
+            l["big"] = next((x["big"] for x in reversed(s["lines"][:n]) if x.get("big") and x.get("view") in ("push", "chain", "wall")), "Later")
+        l["items"] = [" ".join(str(x).split()[:3]) for x in (l.get("items") or [])][:3] if v in ("words", "crowd") else []
+        if v == "words":
+            said = set(re.findall(r"[a-z']+", l["text"].lower()))
+            if len(l["items"]) < 2 or not all(set(re.findall(r"[a-z']+", x.lower())) <= said for x in l["items"]):
+                l["view"], l["items"] = "stairs", []
+        if v == "crowd" and len(l["items"]) < 2:
+            l["items"] = ["Ha ha", "Told you"]
+        if v == "count":
+            a, b = int(l.get("start") or 1), int(l.get("stop") or 0)
+            if b <= a:
+                raise story.StoryError(f"line {n + 1}: count needs start and a bigger stop")
+            l.update({"from": a, "to": min(b, 9999), "big": l["big"] or "Day"})
+        if v == "wall":
+            l["hits"] = min(3, max(1, int(l.get("hits") or 2)))
+            if l.get("win"):
+                l["pause"] = max(.7, float(l.get("pause") or 0))
+        if v == "chain" and l.get("win"):
+            l["pause"] = max(.5, float(l.get("pause") or 0))
+        if v == "fall":
+            l["pause"] = max(.6, float(l.get("pause") or 0))
+        l["n"] = max(1, int(l.get("step") or 1)) if v == "stairs" and l.get("step") else None
+        if v == "lift" and l.get("fail"):
+            l.setdefault("faces", {})["a"] = "panic"
+        if l.get("pose") and (v not in ("alone", "crowd", "close", "summit", "getup") or (v == "close" and l["pose"] in ("sit", "stand"))):
+            l["pose"] = ""
+        for k in ("hide", "step", "start", "stop", "together"):
+            l.pop(k, None)
+    s.update(dawn=1, brand="mot")
+    if p["format"]["id"] == "edit" and any(l["who"] != "narr" for l in s["lines"][:-1]):
+        raise story.StoryError("in this format only the narrator speaks, except the very last line")
+
+
+MOT_NOTE = " This is a stick man cartoon: a coach climbing out of a box, talking rocks and endless stairs are jokes, never wrong. Also put into wrong: anything that shames people, calls rest weak, tells people to ignore pain or illness, or promises that effort guarantees success. Score fun low if it sounds like a poster slogan."
 
 
 def critic(s: dict, brand: str, p: dict, ask) -> str:
     """A second, separate AI call reads the script like a bored viewer and a strict expert. Empty text = good enough."""
     score = {"type": "INTEGER"}
     script = "\n".join(f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]" for l in s["lines"])
-    who = "someone scrolling comedy clips on their phone" if brand == "ntm" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
+    who = "someone scrolling comedy clips on their phone" if brand == "ntm" else "a tired person in bed scrolling, who rolls their eyes at motivational slogans but shares one that feels true" if brand == "mot" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
     raw = ask({"contents": [{"parts": [{"text": f"""You are a hard-to-please short video editor. Audience: {who}. Judge this 30-second script. Be strict: 5 is average, 8 is something you would send to a friend.
 
 THE FACT IT MUST TEACH (checked, correct): {p['lesson']['fact']}
@@ -255,7 +419,7 @@ HOOK ON SCREEN: {s.get('hook', '')}
 SCRIPT:
 {script}
 
-Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed.{MOT_NOTE if brand == "mot" else ""} Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
                "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "wrong", "fix"],
                    "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "wrong": LIST, "fix": STR}}}})
     r = json.loads(raw)
