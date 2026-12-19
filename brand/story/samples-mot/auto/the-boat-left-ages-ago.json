@@ -1,0 +1,289 @@
+{
+ "plan": {
+  "wants": "learn French verbs",
+  "does_instead": "stares at an empty notebook",
+  "turn": "Ruth pops out of a floor hole",
+  "small_step": "write one French word",
+  "joke": "Ruth lives in the floorboards"
+ },
+ "plot": "Sam gives up on learning French because he is too old, until Ruth pops out of a hole in the floor to make him write one word.",
+ "lines": [
+  {
+   "who": "a",
+   "text": "My brain closed for renovations in nineteen ninety-eight.",
+   "how": "deadpan",
+   "pause": 0.3,
+   "view": "close",
+   "faces": {
+    "a": "bored"
+   },
+   "focus": "a",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Sam stared at his French dictionary for four hours.",
+   "how": "dry",
+   "pause": 0.3,
+   "view": "desk",
+   "faces": {
+    "a": "sad"
+   },
+   "items": [],
+   "with": 0,
+   "big": "",
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Meanwhile, teenagers on the internet learned three languages before breakfast.",
+   "how": "fast",
+   "pause": 0.4,
+   "view": "crowd",
+   "faces": {
+    "a": "worried"
+   },
+   "items": [
+    "So fluent",
+    "Easy"
+   ],
+   "with": 0,
+   "big": "",
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "I missed the boat.",
+   "how": "quietly, caught out",
+   "pause": 0.5,
+   "view": "alone",
+   "faces": {
+    "a": "sad"
+   },
+   "pose": "sit",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "What boat?",
+   "how": "sharp",
+   "pause": 0.3,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   },
+   "from": "hole",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "How did you get under the rug?",
+   "how": "panicked",
+   "pause": 0.3,
+   "view": "two",
+   "faces": {
+    "a": "panic",
+    "b": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Are you resting or just hiding?",
+   "how": "steady",
+   "pause": 0.4,
+   "view": "close",
+   "faces": {
+    "a": "embarrassed",
+    "b": "smug"
+   },
+   "focus": "b",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "My memory is like wet cardboard now.",
+   "how": "sighing",
+   "pause": 0.5,
+   "view": "two",
+   "faces": {
+    "a": "sad",
+    "b": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Starting late is still starting.",
+   "how": "firm",
+   "pause": 0.4,
+   "view": "coach",
+   "faces": {
+    "a": "thinking",
+    "b": "calm"
+   },
+   "big": "Still starting",
+   "col": 0,
+   "with": 0,
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "I could write one word.",
+   "how": "softly",
+   "pause": 0.3,
+   "view": "close",
+   "faces": {
+    "a": "calm"
+   },
+   "focus": "a",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "So Sam wrote the word for bread on the page.",
+   "how": "calm",
+   "pause": 0.4,
+   "view": "getup",
+   "faces": {
+    "a": "happy"
+   },
+   "items": [],
+   "with": 0,
+   "big": "",
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "The next day he added cheese. Then tea.",
+   "how": "dry",
+   "pause": 0.4,
+   "view": "stairs",
+   "faces": {
+    "a": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": 2,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Look at him go.",
+   "how": "smug",
+   "pause": 0.3,
+   "view": "two",
+   "faces": {
+    "a": "happy",
+    "b": "smug"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Write one word tonight. No fuss.",
+   "how": "warm",
+   "pause": 0.5,
+   "view": "bye",
+   "faces": {
+    "b": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  }
+ ],
+ "hook": "Starting late",
+ "title": "The Boat Left Ages Ago",
+ "description": "Sam thinks he is too old to learn a language. Ruth pops out of the floor to prove him wrong.",
+ "tags": [
+  "french",
+  "starting",
+  "age",
+  "learning",
+  "unstoppable"
+ ],
+ "slug": "the-boat-left-ages-ago",
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "dawn": 1,
+ "brand": "mot",
+ "editor": {
+  "hook": 5,
+  "surprise": 4,
+  "fun": 6,
+  "clear": 8,
+  "fix": "Cut the random rug joke to keep the pacing tight. Change the final line to a stronger visual punch about dropping the dictionary and just eating the bread.",
+  "retell": "Sam thinks he is too old to learn French because he started late, but after Ruth encourages him, he begins by writing just one word.",
+  "sum": 23
+ },
+ "music": "drive",
+ "theme": 0,
+ "ingredients": {
+  "format": "coach",
+  "lesson": "not-a-race",
+  "shape": "THE COPY: he meets another version of himself, from yesterday or next year.",
+  "opener": "start in the middle of the effort",
+  "cast": "someone learning a language",
+  "place": "hole",
+  "outline": "coach0"
+ },
+ "lesson": {
+  "id": "not-a-race",
+  "name": "Arriving is arriving",
+  "fact": "There is no age by which everything must be done. Starting late is still starting.",
+  "source": ""
+ },
+ "summary": "Sam gives up on learning French because he is too old, until Ruth pops out of a hole in the floor to make him write one word.",
+ "sources": [],
+ "writer_tries": 5
+}

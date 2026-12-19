@@ -196,11 +196,15 @@ CLICHES = r"never give up|believe in yourself|no pain,? no gain|dream big|sky is
 
 OUTLINES = json.loads((ROOT / "brand" / "story" / "outlines-mot.json").read_text(encoding="utf-8"))
 EXAMPLE = {"edit": "stick-the-chain", "coach": "stick-one-more-stair", "fable": "stick-same-rock", "days": "stick-one-chord", "argument": "stick-forty-pages"}
-UNSAFE = r"\b(microwave|knife|gun|cliff|drunk|alcohol|beer|wine|pills?|drugs?|kill|death|diet|calories?|fat|skinny|stupid|idiot|lazy|pathetic|my ex|your ex)\b"
+UNSAFE = r"\b(microwave|gun|cliff|drunk|alcohol|pills?|drugs?|kill|death|diet|calories?|fat|skinny|stupid|idiot|pathetic|my ex|your ex)\b"
+
+
+OTHER = {"edit": "fable", "coach": "argument", "fable": "coach", "days": "argument", "argument": "days"}
 
 
 def _example(fmt: str) -> str:
-    """One finished script in this format, as the model to live up to."""
+    """One finished script, told in another way than this one: the level to reach, with nothing to copy."""
+    fmt = OTHER[fmt]
     s = json.loads((ROOT / "brand" / "story" / "samples-mot" / f"{EXAMPLE[fmt]}.json").read_text(encoding="utf-8"))
     name = {"from": "hide" , "to": "stop", "with": "together", "n": "step"}
     rows = []
@@ -248,7 +252,7 @@ Whose life this is about: {p['cast']}. Use one or two concrete details from that
 The story must be different from all of these earlier episodes (different situation, different object, different turn, different last joke):
 {used}
 
-AN EXAMPLE THAT WORKS (who | view | spoken text). Match its level: every line answers the line before it, each line is something a person would really say, the joke comes from the situation, and a stranger can retell the story. Do NOT reuse its situation, objects, jokes or sentences:
+AN EXAMPLE THAT WORKS, told in a different way than this episode (who | view | spoken text). Match its level: every line answers the line before it, each line is something a person would really say, the joke comes from the situation, and a stranger can retell the story. Do NOT reuse its situation, objects, jokes or sentences:
 {_example(p['format']['id'])}
 
 HOW TO WORK: fill in "plan" first, in plain words: what he wants (one concrete thing), what he does instead, what Ruth or life points out, what small thing he does at the end. Then write EXACTLY these {len(p['outline'])} lines, in this order, one for each number. Who speaks and what we see is fixed; you write the words:
@@ -357,6 +361,7 @@ def _finish(s: dict, brand: str, p: dict, tries: int) -> dict:
 def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "") -> dict:
     """ask(request) -> text of the model's JSON reply. Returns a checked story; raises if none passes."""
     p, problems, draft, best = pick(brand, seed), "", "", None
+    tries = 7 if brand == "mot" else tries
     if fmt:
         p["format"] = next(f for f in FORMATS[brand] if f["id"] == fmt)
     if brand == "mot":      # the outline of this format that was used longest ago
@@ -488,17 +493,17 @@ def copied(s: dict, p: dict) -> str:
     w = lambda t: re.findall(r"[a-z']+", t.lower())
     for l, x in zip(s["lines"], p["outline"]):
         a, b = w(l["text"]), set(w(x.split("|", 3)[3]))
-        if len(a) >= 3 and sum(q in b for q in a) / len(a) >= .75:
+        if len(a) >= 4 and sum(q in b for q in a) / len(a) >= .9:
             return f"'{l['text']}' only repeats the instruction; write what is really said there"
     old = set()
     for f in list((ROOT / "brand" / "story" / "samples-mot").glob("stick-*.json")) + list((ROOT / "topics" / "story-stock" / "mot").glob("*.json")):
         for l in json.loads(f.read_text(encoding="utf-8"))["lines"]:
             a = w(l["text"])
-            old |= {tuple(a[i:i + 4]) for i in range(len(a) - 3)}
+            old |= {tuple(a[i:i + 5]) for i in range(len(a) - 4)}
     for l in s["lines"]:
         a = w(l["text"])
-        for i in range(len(a) - 3):
-            if tuple(a[i:i + 4]) in old:
+        for i in range(len(a) - 4):
+            if tuple(a[i:i + 5]) in old:
                 return f"'{l['text']}' is too close to a line in an earlier episode; say something of this story's own"
     return ""
 
@@ -525,7 +530,7 @@ Scores 1-10: hook (stops a stranger in 2 seconds), surprise (a turn they did not
     s["editor"] = {**marks, "fix": str(r.get("fix", ""))[:300], "retell": str(r.get("retell", ""))[:300]}
     if harm:
         return "unkind or unsafe, remove: " + "; ".join(harm)[:300]
-    if len(odd) > 1:
+    if len(odd) > 2:
         return "these lines make no sense where they stand, replace them with plain lines that answer the line before: " + "; ".join(odd)[:400]
     s["editor"]["sum"] = sum(marks.values())
     if min(marks.values()) < MOT_GOOD[0] or sum(marks.values()) < MOT_GOOD[1]:

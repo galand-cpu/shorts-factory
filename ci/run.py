@@ -475,7 +475,7 @@ def produce_story(brand: str) -> bool:
     return True
 
 
-MOT_TEST, MOT_WRITE_ONLY = "edit coach fable days argument", True
+MOT_TEST, MOT_WRITE_ONLY = "fable days argument edit", False
 
 
 def test_stories() -> int:
@@ -486,7 +486,8 @@ def test_stories() -> int:
         return voice_lab.design()
     import shutil
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
-    plan, want = [], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
+    ready = sorted((ROOT / "brand" / "story" / "samples-mot" / "auto").glob("*.json"))
+    plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
     keep = ROOT / "output" / "_mot-scripts"
     keep.mkdir(parents=True, exist_ok=True)
     from worker import writer
@@ -504,7 +505,7 @@ def test_stories() -> int:
     if MOT_WRITE_ONLY:
         log(f"{len(plan)} of {len(want)} scripts written")
         return 0 if plan else 1
-    for brand, f in plan:
+    for brand, f in plan[:4]:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
             d = pipeline.job_dir(job["job_id"])
