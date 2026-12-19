@@ -7,7 +7,7 @@
   "approve_code": "BA9989",
   "created": "2026-12-18T00:27:15",
   "given_script": false,
-  "updated": "2026-12-18T00:29:17",
+  "updated": "2026-12-18T17:01:37",
   "title": "PET: Amorphous vs Crystalline Explained",
   "summary": "Explaining how cooling rates affect PET transparency and crystallinity.",
   "sources": [
@@ -23,10 +23,14 @@
   "privacy": "private",
   "publish_at": "2026-12-18T22:00:00Z",
   "ig_due": "2026-12-18T22:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-18T22:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50231812022"
+  "media_run": "50231812022",
+  "ig_media_id": "17890562979504333",
+  "ig_url": "https://www.instagram.com/reel/DhGxtjOOeF2/",
+  "fb_video_id": "1631052958706856",
+  "fb_url": "https://www.facebook.com/reel/1631052958706856"
 }
