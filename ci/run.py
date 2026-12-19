@@ -479,7 +479,7 @@ def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     import shutil
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
-    plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
+    plan = [(b, ROOT / "samples-voice" / f"{b}.json") for b in ("ntm", "cpf")]
     for brand, f in plan:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
@@ -621,8 +621,7 @@ def main() -> int:
     elif cmd == "poll":
         poll()
     elif cmd == "test" and os.environ.get("ONLY_BRAND") == "ntm":   # branch-only: voice test
-        from ci import audition_lab
-        return audition_lab.main()
+        return test_stories()
     elif cmd == "test":
         produce_cpf(upload=False)
     return 0 if ok else 1

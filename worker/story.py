@@ -27,7 +27,7 @@ PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street"
 MOODS = {"calm", "happy", "smug", "worried", "panic", "angry", "sad", "shocked", "bored", "thinking", "embarrassed"}
 # character voice -> (Kokoro voice, speed). Qwen uses brand/voices/<name>.wav when it exists.
 VOICES = {"cpf_narrator": ("bm_george", 1.04), "cpf_buyer": ("af_heart", 1.05), "cpf_rep": ("am_puck", 1.1), "cpf_plant": ("am_onyx", 1.05),
-          "cpf_engineer": ("af_bella", 1.05), "cpf_driver": ("am_fenrir", 1.05), "ntm_narrator": ("af_bella", 1.04), "ntm_him": ("am_liam", 1.1),
+          "cpf_engineer": ("af_bella", 1.05), "cpf_driver": ("am_fenrir", 1.05), "ntm_narrator": ("bm_george", 1.04), "ntm_him": ("am_liam", 1.1),
           "ntm_her": ("af_nova", 1.1), "ntm_elder": ("bm_fable", 1.0), "ntm_boss": ("bm_george", 1.05), "ntm_friend": ("af_sky", 1.1), "ntm_brain": ("am_adam", 1.2)}
 
 
@@ -243,7 +243,7 @@ def _qwen(jobs: list[dict], d: Path) -> None:
         raise StoryError("Qwen voices are not set up here")
     (d / "jobs.json").write_text(json.dumps(jobs), encoding="utf-8")
     env = {k: v for k, v in os.environ.items() if not any(x in k for x in ("TOKEN", "GATEWAY", "SECRET"))}
-    _run([py, str(ROOT / "worker" / "qwen_say.py"), str(d)], env=env, timeout=5400)
+    _run([py, str(ROOT / "worker" / "flow_say.py"), "episode", str(d)], env=env, timeout=5400)
 
 
 def make_voices(s: dict, brand: str, d: Path) -> str:
@@ -311,17 +311,23 @@ HITS = {"quiz": ("whoosh", -.05, .35), "news": ("impact", 0, .25), "file": ("who
 
 
 def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
-    lines, t, clips = s["lines"], .12, []
+    lines, t, clips, loud = s["lines"], .12, [], []
+    for i in range(len(lines)):      # how loud each line was spoken, so a whisper can stay quieter than a shout
+        x = _load(vdir / f"{i:02d}.wav")
+        lv = np.sqrt(np.convolve(x ** 2, np.ones(2400) / 2400, "same"))
+        loud.append(20 * np.log10(float(np.sqrt((lv[lv > lv.max() * .1] ** 2).mean())) + 1e-9) if len(x) and lv.max() > 0 else -60.0)
+    mid = float(np.median(loud))
     for i, l in enumerate(lines):
         src, dst = vdir / f"{i:02d}.wav", vdir / f"{i:02d}c.wav"
         fx = "highpass=f=380,lowpass=f=3300,acompressor=threshold=-20dB:ratio=4," if l.get("phone") == "hand" and brand == "cpf" else ""
-        cut = "silenceremove=start_periods=1:start_threshold=-45dB"
-        _run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-af", f"aresample=48000,{cut},areverse,{cut},areverse,{fx}loudnorm=I=-16:TP=-2,aresample=48000", str(dst)])
+        gain = -21 + .45 * max(-12, min(8, loud[i] - mid)) - loud[i]
+        cut = "silenceremove=start_periods=1:start_threshold=-52dB:start_silence=0.05"
+        _run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-af", f"aresample=48000,volume={gain:.2f}dB,{cut},afade=t=in:d=0.012,areverse,{cut},afade=t=in:d=0.05,areverse,{fx}alimiter=limit=0.8:level=false,aresample=48000", str(dst)])
         x = _load(dst)
         if len(x) < .15 * SR:
             raise StoryError(f"line {i + 1} has no voice")
         clips.append((t, x))
-        t += len(x) / SR + l["pause"]
+        t += len(x) / SR + max(.04, l["pause"] - .1)      # line endings keep 0.05 s of their own on each side
     total = round(t - lines[-1]["pause"] + 1.3, 2)
     n = int(total * SR)
     voice, fx = np.zeros(n, "float32"), np.zeros(n, "float32")
@@ -347,6 +353,8 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
             put(fx, at, _load(SFX / "clock.wav")[: int((len(clips[i][1]) / SR + l["pause"]) * SR)], .5)
         prev = hud or prev
     bed = music(total, s.get("music") or ("playful" if brand == "ntm" else "tense"), sum(map(ord, s["slug"])))
+    room = np.convolve(np.random.default_rng(3).normal(0, 1, n), np.ones(24) / 24, "same")
+    bed = bed + (.035 * room / max(1e-9, float(np.abs(room).std()))).astype("float32")      # room sound: pauses are never dead silent
     win = int(.12 * SR)
     level = np.convolve(np.abs(voice)[::64], np.ones(win // 64) / (win // 64), "same")
     duck = np.interp(np.arange(n), np.arange(len(level)) * 64, 1 - .55 * np.clip(level / .03, 0, 1))

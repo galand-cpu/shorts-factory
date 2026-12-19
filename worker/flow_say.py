@@ -149,5 +149,44 @@ def main(folder):
     (d / "report.json").write_text(json.dumps(list(rep.values()), indent=1), encoding="utf-8")
 
 
+def episode(folder):
+    """One video: folder/jobs.json -> folder/NN.wav + heard.json. Every line is acted; the take most like the character is kept."""
+    d = Path(folder)
+    jobs = json.loads((d / "jobs.json").read_text(encoding="utf-8"))
+    m, sr, seen = q.load("Qwen3-TTS-12Hz-1.7B-VoiceDesign"), 24000, {}
+    ok = lambda j, e: e <= (.12 if len(j["say"].split()) > 3 else .25)
+    for j in jobs:
+        n, takes = len(j["say"].split()), []
+        for t in range(5):
+            torch.manual_seed(77 + 1000 * t + sum(map(ord, j["say"])))
+            ins = f"{q.CAST[j['voice']]['voice']} How this line is said: {j['how'] or 'natural'}. {NATURAL}"
+            w, sr = m.generate_voice_design(text=j["say"], language="English", instruct=ins, max_new_tokens=int(12.5 * (3 + n * .9)))
+            w = np.asarray(w[0], dtype="float32")
+            got = q.heard(w, sr)
+            takes.append((w, q.miss(j["say"], got) + (.5 if len(w) / sr > 2.5 + n * .8 else 0), got))
+            if t >= 2 and any(ok(j, x[1]) for x in takes):
+                break
+        seen[j["id"]] = takes
+    del m
+    gc.collect()
+    m = q.load("Qwen3-TTS-12Hz-1.7B-Base")
+
+    def print_of(x):
+        v = m.model.extract_speaker_embedding(audio=np.asarray(x, dtype="float32"), sr=24000).float().flatten().cpu().numpy()
+        return v / np.linalg.norm(v)
+    ref = {v: print_of(sf.read(str(q.VOICES / f"{v}.wav"))[0]) for v in {j["voice"] for j in jobs}}
+    report = []
+    for j in jobs:
+        takes = seen[j["id"]]
+        like = [float(print_of(x[0]) @ ref[j["voice"]]) for x in takes]
+        good = [k for k, x in enumerate(takes) if ok(j, x[1])] or [min(range(len(takes)), key=lambda k: takes[k][1])]
+        k = max(good, key=lambda k: like[k])
+        if takes[k][1] > .45:
+            raise SystemExit(f"line {j['id']} could not be said clearly: {j['say']} / {takes[k][2]}")
+        sf.write(str(d / f"{j['id']}.wav"), takes[k][0], sr)
+        report.append({"id": j["id"], "said": j["say"], "heard": takes[k][2], "off": round(takes[k][1], 2), "same_person": round(like[k], 3), "pitch_move": flow(takes[k][0], sr)})
+    (d / "heard.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    episode(sys.argv[2]) if sys.argv[1] == "episode" else main(sys.argv[1])

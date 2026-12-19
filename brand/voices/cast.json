@@ -1,31 +1,31 @@
 {
  "cpf_narrator": {
-  "voice": "Male, mid forties, North American accent. Low, warm, confident documentary narrator. Measured pace, dry authority, close to the microphone.",
-  "text": "Every shipment tells two stories. The one on the invoice, and the one in the box."
+  "voice": "Male, late fifties, North American accent. Gravelly, seasoned, unhurried, like an old investigator remembering a case.",
+  "text": "Two pallets. Same white pellets. Same price, almost. One of them was about to shut down the whole line... and the only clue was printed on the bag."
  },
  "cpf_buyer": {
-  "voice": "Female, late thirties, North American accent. Calm, sharp, precise professional buyer. Controlled, slightly skeptical, never raises her voice.",
-  "text": "I read the whole contract last night. So let's start with page nine, shall we?"
+  "voice": "Female, late thirties, North American accent. Calm, sharp, professional buyer, slightly sceptical, low voice.",
+  "text": "Don't sign for that pallet. Look closer. That bag says P P. The order says P E. So before anyone opens it... tell me how it got here."
  },
  "cpf_rep": {
   "voice": "Male, early fifties, North American accent. Smooth, fast-talking salesman, overly friendly, a little too confident.",
   "text": "My friend, for you? Best price in the country. You will not find better, trust me."
  },
  "cpf_plant": {
-  "voice": "Male, late fifties, North American accent. Gruff, tired factory plant manager with a gravelly voice. Blunt and direct.",
-  "text": "Line four is down again. That's the third time this week, and I want to know why."
+  "voice": "Male, mid forties, North American accent. Strong, deep, frustrated but controlled shift supervisor.",
+  "text": "Line four's down again. Third time this week. And every time, somebody tells me it's the machine. It's not the machine."
  },
  "ntm_narrator": {
-  "voice": "Female, early thirties, North American accent. Intimate, curious storyteller with a low, soft voice. Wry, a hint of suspense, natural pauses.",
-  "text": "You have done this before. You just never noticed the moment it happened."
+  "voice": "Male, late forties, British accent. Dry, witty, gentle nature documentary presenter.",
+  "text": "You know that feeling when you walk into a room, and completely forget why? Yeah. That's not your memory failing. Your brain just closed a chapter... and it took your reason with it."
  },
  "ntm_him": {
-  "voice": "Male, late twenties, North American accent. Ordinary, likeable guy. Conversational, slightly anxious, expressive.",
-  "text": "Okay, so, I might have said something stupid. Like, really stupid."
+  "voice": "Male, mid twenties, North American accent. Energetic, boyish, quick talker who laughs at himself.",
+  "text": "Okay, so, I waved at her. And she wasn't waving at me. She was waving at the guy behind me! So now, obviously... I have to move to another city."
  },
  "ntm_her": {
-  "voice": "Female, late twenties, North American accent. Bright, quick, expressive, natural conversational tone.",
-  "text": "Wait, hold on. You actually told her that? To her face?"
+  "voice": "Female, early thirties, North American accent. Calm, sarcastic, slightly raspy voice, dry humour.",
+  "text": "Wait, wait, hold on. You told her that? To her face? Oh no. No, no, no. Okay... what did she say?"
  },
  "ntm_elder": {
   "voice": "Male, around seventy, North American accent. Gentle, slow, amused grandfatherly voice with a slight rasp.",
@@ -48,7 +48,7 @@
   "text": "Oh my god, you are doing it again. You are literally doing it right now!"
  },
  "ntm_brain": {
-  "voice": "Male cartoon character, high-pitched, nasal, frantic and dramatic. Talks fast, always on the edge of panic, very expressive and funny.",
-  "text": "This is bad. This is so bad! Everybody stay calm! I am not calm! Nobody is calm!"
+  "voice": "Male, forties, over-the-top breaking news anchor, deep dramatic voice that keeps cracking into panic.",
+  "text": "Breaking news! He waved back. I repeat, he waved back! Okay, nobody panic. ...I'm panicking. Why did we do that? Why do we ever do anything?"
  }
 }
