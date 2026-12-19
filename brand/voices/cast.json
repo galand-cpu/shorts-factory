@@ -8,8 +8,8 @@
   "text": "Don't sign for that pallet. Look closer. That bag says P P. The order says P E. So before anyone opens it... tell me how it got here."
  },
  "cpf_rep": {
-  "voice": "Male, early fifties, North American accent. Smooth, fast-talking salesman, overly friendly, a little too confident.",
-  "text": "My friend, for you? Best price in the country. You will not find better, trust me."
+  "voice": "Male, early forties, North American accent. Level-headed, precise, quietly firm procurement manager.",
+  "text": "Don't sign for that pallet. Look closer. That bag says P P. The order says P E. So before anyone opens it... tell me how it got here."
  },
  "cpf_plant": {
   "voice": "Male, late fifties, North American accent. Gruff, gravelly, tired factory plant manager, blunt.",
@@ -32,20 +32,20 @@
   "text": "I was exactly like you once. It took me forty years to see it."
  },
  "cpf_engineer": {
-  "voice": "Female, early forties, North American accent. Clear, composed laboratory engineer. Precise and quietly confident, a slightly low voice.",
-  "text": "I ran it twice. Same machine, same settings, and two very different answers."
+  "voice": "Female, mid forties, North American accent. Direct, no-nonsense, confident, a little weary.",
+  "text": "Don't sign for that pallet. Look closer. That bag says P P. The order says P E. So before anyone opens it... tell me how it got here."
  },
  "cpf_driver": {
-  "voice": "Male, early forties, North American accent. Relaxed truck driver with a deep, rough, unhurried voice. Dry humour.",
-  "text": "I just drive the truck, boss. What's inside the bags is between you and them."
+  "voice": "Male, early thirties, North American accent. Straightforward, quick, practical machine operator.",
+  "text": "Line four's down again. Third time this week. And every time, somebody tells me it's the machine. It's not the machine."
  },
  "ntm_boss": {
-  "voice": "Male, mid fifties, North American accent. Deep, formal, slow office manager. Accidentally intimidating, very even tone.",
-  "text": "Do you have a minute? Close the door behind you, please. It won't take long."
+  "voice": "Male, mid forties, North American accent. Deep, calm, serious true crime narrator, quiet authority.",
+  "text": "Two pallets. Same white pellets. Same price, almost. One of them was about to shut down the whole line... and the only clue was printed on the bag."
  },
  "ntm_friend": {
-  "voice": "Female, early twenties, North American accent. Playful, teasing, energetic best friend with a slightly raspy voice.",
-  "text": "Oh my god, you are doing it again. You are literally doing it right now!"
+  "voice": "Female, late twenties, North American accent. Quick, expressive, warm best friend, trying not to laugh.",
+  "text": "Wait, wait, hold on. You told her that? To her face? Oh no. No, no, no. Okay... what did she say?"
  },
  "ntm_brain": {
   "voice": "Male, forties, over-the-top breaking news anchor, deep dramatic voice that keeps cracking into panic.",

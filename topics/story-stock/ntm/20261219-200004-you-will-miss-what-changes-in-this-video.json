@@ -1,0 +1,206 @@
+{
+ "title": "You Will Miss What Changes in This Video",
+ "slug": "you-will-miss-what-changes-in-this-video",
+ "hook": "Nothing gets past him",
+ "plot": "While two friends argue about who is more observant, the Brain changes hats in plain sight and the viewer is asked about it.",
+ "description": "Something changes in this video while you watch. See if you catch it before the question comes.",
+ "tags": [
+  "psychology",
+  "notice the mind",
+  "human behavior",
+  "comedy",
+  "change blindness",
+  "attention test"
+ ],
+ "people": {
+  "a": {
+   "name": "Silas",
+   "voice": "ntm_him",
+   "hair": "bald",
+   "hair_color": 0,
+   "skin": 4,
+   "top": "yellow",
+   "outfit": "plain"
+  },
+  "b": {
+   "name": "June",
+   "voice": "ntm_friend",
+   "hair": "long",
+   "hair_color": 3,
+   "skin": 2,
+   "top": "pink",
+   "outfit": "hoodie",
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "I notice everything.",
+   "how": "cocky",
+   "pause": 0.2,
+   "view": "solo",
+   "place": "park",
+   "items": [],
+   "focus": "a",
+   "faces": {
+    "a": "smug"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Correct. We are basically a hawk.",
+   "how": "proud",
+   "pause": 0.2,
+   "view": "brain",
+   "place": "control",
+   "items": [],
+   "hat": "crown",
+   "faces": {
+    "brain": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "So, what do you think of my haircut?",
+   "how": "testing, sweet",
+   "pause": 0.5,
+   "view": "two",
+   "place": "park",
+   "items": [],
+   "faces": {
+    "a": "panic",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Abort! Say it looks nice!",
+   "how": "panicked whisper",
+   "pause": 0.2,
+   "view": "brain",
+   "place": "control",
+   "items": [],
+   "hat": "headset",
+   "faces": {
+    "brain": "panic"
+   }
+  },
+  {
+   "who": "a",
+   "text": "It looks nice?",
+   "how": "weak, guessing",
+   "pause": 0.3,
+   "view": "two",
+   "place": "park",
+   "items": [],
+   "faces": {
+    "a": "embarrassed",
+    "b": "bored"
+   }
+  },
+  {
+   "who": "b",
+   "text": "I did not get a haircut.",
+   "how": "deadpan",
+   "pause": 0.7,
+   "view": "solo",
+   "place": "park",
+   "items": [],
+   "focus": "b",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "She set a trap. Respect.",
+   "how": "impressed",
+   "pause": 0.2,
+   "view": "brain",
+   "place": "control",
+   "items": [],
+   "hat": "party",
+   "faces": {
+    "brain": "shocked"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Now you. How many different hats did the Brain just wear?",
+   "how": "playful, to the viewer",
+   "pause": 1.3,
+   "view": "quiz",
+   "place": "stage",
+   "items": [
+    "One",
+    "Three"
+   ],
+   "big": "How many hats?",
+   "pick": 0,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Three. A crown, a headset, and a party hat.",
+   "how": "delighted reveal",
+   "pause": 0.4,
+   "view": "quiz",
+   "place": "stage",
+   "items": [
+    "One",
+    "Three"
+   ],
+   "big": "How many hats?",
+   "pick": 2,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Change blindness. When we are busy with the story, big changes can slip past.",
+   "how": "warm, curious",
+   "pause": 0.3,
+   "view": "title",
+   "place": "stage",
+   "items": [
+    "Hats changed",
+    "You were busy"
+   ],
+   "big": "Change blindness",
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "And nobody asked me about the cake.",
+   "how": "very casual",
+   "pause": 0.2,
+   "view": "end",
+   "place": "park",
+   "items": [],
+   "prop": "cake",
+   "faces": {}
+  }
+ ],
+ "brand": "ntm",
+ "music": "playful",
+ "theme": 4,
+ "ingredients": {
+  "format": "trick",
+  "lesson": "change-blind",
+  "shape": "the viewer is the one being tested",
+  "opener": "start with a very calm line that is clearly a lie",
+  "cast": "two old friends",
+  "place": "park"
+ },
+ "lesson": {
+  "id": "change-blind",
+  "name": "Change blindness",
+  "fact": "We can miss surprisingly large changes right in front of us when our attention is elsewhere.",
+  "source": "Simons & Levin (1998)"
+ },
+ "summary": "While two friends argue about who is more observant, the Brain changes hats in plain sight and the viewer is asked about it.",
+ "sources": [
+  "Simons & Levin (1998)"
+ ],
+ "writer_tries": 1
+}

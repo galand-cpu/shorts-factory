@@ -1,0 +1,197 @@
+{
+ "title": "Three Suspects. Black Specks in Every White Cap.",
+ "slug": "three-suspects-black-specks-in-every-white-cap",
+ "hook": "Black specks. Who did it?",
+ "plot": "White caps come out with black specks; the resin, the colour and the mould all have an alibi, and the cause was still sitting in the barrel.",
+ "description": "White caps with black specks. Three suspects, all innocent. The real cause was left over from the job before.",
+ "tags": [
+  "plastic resin",
+  "polymer sourcing",
+  "manufacturing",
+  "quality control",
+  "injection molding",
+  "purging"
+ ],
+ "people": {
+  "a": {
+   "name": "Okafor",
+   "voice": "cpf_engineer",
+   "role": "lab",
+   "light": "cool",
+   "hair": "long",
+   "beard": false
+  },
+  "b": {
+   "name": "Brandt",
+   "voice": "cpf_plant",
+   "role": "plant",
+   "light": "amber",
+   "hair": "short",
+   "beard": true
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Monday morning. Every white cap has black specks.",
+   "how": "low, tense",
+   "pause": 0.4,
+   "view": "file",
+   "place": "desk",
+   "items": [
+    "White caps",
+    "Black specks"
+   ],
+   "big": "The black specks",
+   "item": "cap",
+   "tone": "bad",
+   "stamp": "Open",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "It's the resin. Send it back.",
+   "how": "gruff, certain",
+   "pause": 0.3,
+   "view": "two",
+   "place": "factory",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "I melted a clean sample. No specks.",
+   "how": "calm",
+   "pause": 0.2,
+   "view": "doc",
+   "place": "lab",
+   "items": [
+    "Pellets|Clean",
+    "Melted sample|Clean"
+   ],
+   "big": "Suspect 1: resin",
+   "stamp": "Cleared",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Then it's the white colour.",
+   "how": "impatient",
+   "pause": 0.2,
+   "view": "talk",
+   "place": "factory",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "Same bag ran on line two. Perfect parts.",
+   "how": "measured",
+   "pause": 0.2,
+   "view": "doc",
+   "place": "lab",
+   "items": [
+    "Line 2|Perfect",
+    "Same bag|Yes"
+   ],
+   "big": "Suspect 2: colour",
+   "stamp": "Cleared",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "The mould, then.",
+   "how": "losing confidence",
+   "pause": 0.3,
+   "view": "talk",
+   "place": "factory",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "Cleaned on Friday. What did this machine run before that?",
+   "how": "quiet, sharp",
+   "pause": 1.0,
+   "view": "two",
+   "place": "factory",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Black crates.",
+   "how": "slow, realising",
+   "pause": 0.8,
+   "view": "talk",
+   "place": "factory",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Nobody purged the barrel. The last job was still inside it.",
+   "how": "grave, quiet",
+   "pause": 0.4,
+   "view": "line",
+   "place": "factory",
+   "items": [],
+   "item": "cap",
+   "tone": "bad",
+   "big": "Last job: black",
+   "stamp": "Found",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Two questions before every colour change.",
+   "how": "direct",
+   "pause": 0.2,
+   "view": "list",
+   "place": "factory",
+   "items": [
+    "What ran last?|It may still be inside",
+    "Was it purged?|Run until it is clean"
+   ],
+   "big": "Before you start",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Need resin for the next job? Send CanPolymer your grade, volume and city.",
+   "how": "plain, friendly",
+   "pause": 0.1,
+   "view": "end",
+   "place": "office",
+   "items": [],
+   "faces": {}
+  }
+ ],
+ "facts": [
+  "Resin left in the machine from the previous job can contaminate the next one. Purge properly between materials and colours."
+ ],
+ "math": [],
+ "example": false,
+ "brand": "cpf",
+ "music": "tense",
+ "theme": 0,
+ "ingredients": {
+  "format": "lineup",
+  "lesson": "purge",
+  "shape": "suspects cleared one by one",
+  "opener": "start with a part breaking",
+  "cast": "plant manager (a) and lab engineer (b)",
+  "place": "factory"
+ },
+ "lesson": {
+  "id": "purge",
+  "name": "The last job is still in the barrel",
+  "fact": "Resin left in the machine from the previous job can contaminate the next one. Purge properly between materials and colours.",
+  "source": "Processing practice"
+ },
+ "summary": "White caps come out with black specks; the resin, the colour and the mould all have an alibi, and the cause was still sitting in the barrel.",
+ "sources": [
+  "Processing practice"
+ ],
+ "writer_tries": 1
+}

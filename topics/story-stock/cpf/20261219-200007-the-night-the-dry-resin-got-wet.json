@@ -1,0 +1,209 @@
+{
+ "title": "The Night the Dry Resin Got Wet",
+ "slug": "the-night-the-dry-resin-got-wet",
+ "hook": "Dry bags. Wet resin.",
+ "plot": "On a freezing night sealed bags are opened the minute they come inside, and by morning the pellets are wet with no leak anywhere.",
+ "description": "No leak. No rain. The bags were dry and sealed, and the resin still got wet.",
+ "tags": [
+  "plastic resin",
+  "polymer sourcing",
+  "manufacturing",
+  "quality control",
+  "resin handling",
+  "winter storage"
+ ],
+ "people": {
+  "a": {
+   "name": "Sato",
+   "voice": "cpf_buyer",
+   "role": "boss",
+   "light": "cool",
+   "hair": "long",
+   "beard": false
+  },
+  "b": {
+   "name": "Lund",
+   "voice": "cpf_driver",
+   "role": "driver",
+   "light": "green",
+   "hair": "short"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Two in the morning. The yard is frozen.",
+   "how": "hushed, tense",
+   "pause": 0.4,
+   "view": "clock",
+   "place": "yard",
+   "items": [],
+   "value": "02:00",
+   "big": "Night shift",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Bags just came in from the cold. Opening them now.",
+   "how": "tired, practical",
+   "pause": 0.3,
+   "view": "talk",
+   "place": "warehouse",
+   "items": [],
+   "phone": "headset",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Nobody stopped him.",
+   "how": "ominous",
+   "pause": 0.7,
+   "view": "line",
+   "place": "factory",
+   "items": [],
+   "item": "bag",
+   "tone": "bad",
+   "big": "Bags opened",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Six in the morning.",
+   "how": "low",
+   "pause": 0.3,
+   "view": "clock",
+   "place": "factory",
+   "items": [],
+   "value": "06:00",
+   "big": "The line is waiting",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "The pellets are wet. There's no leak.",
+   "how": "uneasy",
+   "pause": 0.4,
+   "view": "two",
+   "place": "warehouse",
+   "items": [],
+   "hud": {
+    "head": "Resin",
+    "value": "WET",
+    "tone": "bad"
+   },
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "Did it rain on them?",
+   "how": "calm, precise",
+   "pause": 0.2,
+   "view": "talk",
+   "place": "warehouse",
+   "items": [],
+   "hud": {
+    "head": "Resin",
+    "value": "WET",
+    "tone": "bad"
+   },
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "They were sealed. Bone dry.",
+   "how": "defensive",
+   "pause": 0.5,
+   "view": "talk",
+   "place": "warehouse",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "How long were they inside before you cut them?",
+   "how": "quiet, already knows",
+   "pause": 0.9,
+   "view": "two",
+   "place": "warehouse",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "I didn't wait.",
+   "how": "small, honest",
+   "pause": 0.5,
+   "view": "talk",
+   "place": "warehouse",
+   "items": [],
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Warm air met cold pellets. The water came out of the air.",
+   "how": "slow, clear",
+   "pause": 0.4,
+   "view": "doc",
+   "place": "lab",
+   "items": [
+    "Leak|None",
+    "Rain|None",
+    "Warm air|Yes"
+   ],
+   "big": "Where the water came from",
+   "stamp": "Condensation",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Let cold bags warm up before anyone opens them.",
+   "how": "firm",
+   "pause": 0.2,
+   "view": "list",
+   "place": "warehouse",
+   "items": [
+    "Still cold?|Leave it closed",
+    "Warm now?|Then cut it open"
+   ],
+   "big": "Winter rule",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Planning a winter delivery? Send CanPolymer your grade, volume and city.",
+   "how": "plain, friendly",
+   "pause": 0.1,
+   "view": "end",
+   "place": "office",
+   "items": [],
+   "faces": {}
+  }
+ ],
+ "facts": [
+  "Bags brought from a freezing yard into a warm plant can collect condensation when opened. Let them warm up closed before use."
+ ],
+ "math": [],
+ "example": false,
+ "brand": "cpf",
+ "music": "tense",
+ "theme": 1,
+ "ingredients": {
+  "format": "nightshift",
+  "lesson": "cold-bags",
+  "shape": "a leak that does not exist",
+  "opener": "start with a clock",
+  "cast": "plant manager (a) and truck driver (b)",
+  "place": "warehouse"
+ },
+ "lesson": {
+  "id": "cold-bags",
+  "name": "Let cold bags warm up first",
+  "fact": "Bags brought from a freezing yard into a warm plant can collect condensation when opened. Let them warm up closed before use.",
+  "source": "Resin handling guides"
+ },
+ "summary": "On a freezing night sealed bags are opened the minute they come inside, and by morning the pellets are wet with no leak anywhere.",
+ "sources": [
+  "Resin handling guides"
+ ],
+ "writer_tries": 1
+}
