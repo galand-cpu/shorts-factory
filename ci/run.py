@@ -621,8 +621,8 @@ def main() -> int:
     elif cmd == "poll":
         poll()
     elif cmd == "test" and os.environ.get("ONLY_BRAND") == "ntm":   # branch-only: voice test
-        from ci import flow_lab
-        return flow_lab.main()
+        from ci import audition_lab
+        return audition_lab.main()
     elif cmd == "test":
         produce_cpf(upload=False)
     return 0 if ok else 1
