@@ -25,8 +25,8 @@ IDEAS = ROOT / "topics" / "ntm-ideas"   # Notice the Mind ideas waiting for MAKE
 HF = "hyperframes@0.9.23"
 NPX = shutil.which("npx.cmd") or shutil.which("npx") or "npx"
 VOICE = os.environ.get("CPF_VOICE", "af_heart")
-BRAND_VOICE = {"cpf": VOICE, "ntm": os.environ.get("NTM_VOICE", "am_michael")}
-MAX_SECONDS = {"cpf": 60.5, "ntm": 90.0}   # Shorts may run to 3 min; NTM scripts are 100-140 words
+BRAND_VOICE = {"cpf": VOICE, "ntm": os.environ.get("NTM_VOICE", "am_michael"), "mot": "bm_george"}
+MAX_SECONDS = {"cpf": 60.5, "ntm": 90.0, "mot": 60.5}   # Shorts may run to 3 min; NTM scripts are 100-140 words
 LEAD_IN, GAP, TAIL = 0.35, 0.30, 1.6
 
 

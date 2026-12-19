@@ -409,12 +409,16 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
 def prepare_mot(s: dict, p: dict) -> None:
     """Turn the writer's plain labels into what the stick man pictures need, and refuse tired slogans."""
     s["people"] = {"a": {"name": "Sam", "voice": "mot_young"}, "b": {"name": "Ruth", "voice": "mot_coach"}}
-    s["hook"] = " ".join(str(s.get("hook") or "").split()[:4]).strip(" .")
+    s["hook"] = " ".join(str(s.get("hook") or "").split()).strip(" .")
+    if not 1 <= len(s["hook"].split()) <= 4:      # never cut a headline in half
+        raise story.StoryError(f"hook must be 2 to 4 words, yours is '{s['hook']}'")
     text, seen = " ".join([s["title"], s["hook"]] + [str(l.get("text", "")) for l in s["lines"]]), False
     if m := re.search(CLICHES, text.lower()):
         raise story.StoryError(f"it uses the tired phrase '{m[0]}'; say it in a fresh, concrete way")
     if m := re.search(r"\b(\d+ ?%|percent|studies|scientists|research(ers)?)\b", text.lower()):
         raise story.StoryError(f"it mentions '{m[0]}'; no statistics or studies")
+    if m := re.search(r"\b(president|administration|obama|trump|biden|clinton|politic\w*|election|church|religio\w*)\b", text.lower()):
+        raise story.StoryError(f"leave out '{m[0]}': no politics, religion or real people")
     if m := re.search(UNSAFE, text.lower()):
         raise story.StoryError(f"leave out '{m[0]}': use something harmless and kind")
     last = s["lines"][-1]
@@ -442,6 +446,12 @@ def prepare_mot(s: dict, p: dict) -> None:
         seen = seen or l.get("who") == "b" or v == "coach"
         words = str(l.get("big") or "").strip(" .!").split()
         l["big"] = " ".join(words[:1 if v in ("push", "chain", "wall", "count") else 2])
+        if v == "coach" and l["big"].lower() not in re.sub(r"[^a-z' ]", "", l["text"].lower()):      # only words she really says, in her order
+            l["big"] = max(re.findall(r"[A-Za-z']+", l["text"]), key=len)
+        if v == "bed":      # the clock agrees with the sentence
+            hour = re.search(r"\b(one|two|three|four|five|six|seven|ten|eleven|[1-9]|1[01]) ?a\.?m", l["text"].lower())
+            names = dict(one=1, two=2, three=3, four=4, five=5, six=6, seven=7, ten=10, eleven=11)
+            l["time"] = f"{names.get(hour[1], hour[1])}:00" if hour else "3:00" if "midnight" in l["text"].lower() else "5:30"
         if v in ("stairs", "alone", "two", "close", "bed", "desk", "getup", "run", "fall", "pop", "summit", "crowd", "lift", "bye"):
             l["big"] = ""
         if v in ("push", "chain", "wall") and not l["big"]:

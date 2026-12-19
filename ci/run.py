@@ -128,9 +128,10 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"]}
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["18:00"]}
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
-              "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"]}
+              "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
+              "mot": ["06:00", "07:00", "12:00", "16:00", "18:00", "20:00", "21:00"]}
 SLOTS_FILE = ROOT / "output" / "_slots.json"
 
 
@@ -161,6 +162,8 @@ def record_views() -> None:
 
 
 def slots_for(brand: str) -> list[str]:
+    if brand == "mot":      # one video a day: a fixed hour until there is enough data to compare
+        return DEFAULT_SLOTS["mot"]
     from datetime import datetime
     from statistics import median
     data = json.loads(SLOTS_FILE.read_text(encoding="utf-8")) if SLOTS_FILE.exists() else {}
@@ -339,6 +342,25 @@ def finish_ntm(r: dict, idea: dict, now: bool = False) -> None:
     log(f"NTM: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
 
 
+# ------------------------------------------------------------------ Unstoppable Steps (stick man motivation)
+def produce_mot() -> None:
+    """brand/story/live.json "mot" = videos a day. 0 = the channel is switched off and nothing is made or posted."""
+    f = ROOT / "brand" / "story" / "live.json"
+    per_day = int(json.loads(f.read_text(encoding="utf-8")).get("mot", 0)) if f.exists() else 0
+    if not per_day:
+        return
+    st = api("GET", "/auto/today", params={"brand": "mot", "max": per_day})
+    if st["done"]:
+        log(f"MOT: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
+        return
+    try:      # don't spend a script on a video that can't be uploaded
+        youtube.check_channel("mot")
+    except Exception as e:  # noqa: BLE001
+        log("MOT: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
+        return
+    produce_story("mot")
+
+
 # ------------------------------------------------------------------ CanPolymer (was CPF 01 + CPF 02)
 def produce_cpf(upload: bool = True) -> None:
     from datetime import date
@@ -475,7 +497,7 @@ def produce_story(brand: str) -> bool:
     return True
 
 
-MOT_TEST, MOT_WRITE_ONLY = "fable days argument edit", False
+MOT_TEST, MOT_WRITE_ONLY = "", False
 
 
 def test_stories() -> int:
@@ -634,7 +656,7 @@ def main() -> int:
     ok = True
     if cmd == "produce":
         only = os.environ.get("ONLY_BRAND", "")
-        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf)):
+        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot)):
             if only and only != name:
                 continue
             try:

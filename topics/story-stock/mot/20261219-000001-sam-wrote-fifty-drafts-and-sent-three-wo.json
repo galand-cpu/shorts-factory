@@ -1,0 +1,256 @@
+{
+ "plan": {
+  "wants": "Text an old friend he hasn't seen in ages",
+  "does_instead": "Drafts and deletes fifty messages over four days",
+  "turn": "Ruth points out he is treating a phone text like a sword fight",
+  "small_step": "Sends three words without checking it twice",
+  "joke": "He needs a safety harness just to dial three digits"
+ },
+ "plot": "A man who cannot send a simple text because his cursor is too terrifying finally sends three words after Ruth steps out of a bush.",
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Sam stared at the blinking cursor like a judge.",
+   "how": "flatly",
+   "pause": 0.4,
+   "view": "wall",
+   "faces": {
+    "a": "worried"
+   },
+   "big": "Cursor",
+   "hits": 1,
+   "with": 0,
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "He tried to leap it with a four page text.",
+   "how": "dryly",
+   "pause": 0.5,
+   "view": "wall",
+   "faces": {
+    "a": "thinking"
+   },
+   "big": "Cursor",
+   "hits": 2,
+   "with": 0,
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Everyone told him to reach out.",
+   "how": "mocking",
+   "pause": 0.4,
+   "view": "crowd",
+   "faces": {
+    "a": "bored"
+   },
+   "items": [
+    "Be bold",
+    "Just dial"
+   ],
+   "with": 0,
+   "big": "",
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "Easy for them. They don't have feelings.",
+   "how": "defensive",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "focus": "a",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "So he sharpened the greetings until two a.m. at his desk.",
+   "how": "quietly",
+   "pause": 0.6,
+   "view": "desk",
+   "faces": {
+    "a": "sad"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Just him, the glow, and a blinking light that weighed tons.",
+   "how": "softly",
+   "pause": 0.7,
+   "view": "alone",
+   "faces": {
+    "a": "worried"
+   },
+   "pose": "sit",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "It is a text message, Sam, not a treaty.",
+   "how": "dry",
+   "pause": 0.5,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   },
+   "from": "bush",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "What if they forgot my voice?",
+   "how": "panicked",
+   "pause": 0.4,
+   "view": "two",
+   "faces": {
+    "a": "panic",
+    "b": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "So he deleted the essay and typed Hey remember me.",
+   "how": "warmly",
+   "pause": 0.5,
+   "view": "getup",
+   "faces": {
+    "a": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Hit send. Hit send. Hit send.",
+   "how": "quickly",
+   "pause": 0.7,
+   "view": "wall",
+   "faces": {
+    "a": "happy"
+   },
+   "big": "Cursor",
+   "hits": 3,
+   "win": 1,
+   "with": 0,
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Behind the cursor was just an old friend texting back k.",
+   "how": "gently",
+   "pause": 0.5,
+   "view": "summit",
+   "faces": {
+    "a": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Send three words today. No speech required.",
+   "how": "smiling",
+   "pause": 0.2,
+   "view": "bye",
+   "faces": {
+    "b": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  }
+ ],
+ "hook": "The Blinking Curse",
+ "title": "Sam Wrote Fifty Drafts and Sent Three Words",
+ "description": "Stop overthinking that message to an old friend. Send three words today.",
+ "tags": [
+  "friend",
+  "message",
+  "overthink",
+  "start",
+  "courage"
+ ],
+ "slug": "sam-wrote-fifty-drafts-and-sent-three-words",
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "dawn": 1,
+ "brand": "mot",
+ "editor": {
+  "hook": 5,
+  "surprise": 6,
+  "fun": 7,
+  "clear": 8,
+  "fix": "Change the opening visual from a wall cursor to a flashing text bubble to immediately ground the scene in modern anxiety. Cut the treaty joke so the emotional landing hits harder.",
+  "retell": "Sam struggles to send a complicated message to an old friend, but after overthinking it, he just sends a simple greeting and gets a normal reply.",
+  "sum": 26
+ },
+ "music": "drive",
+ "theme": 1,
+ "ingredients": {
+  "format": "fable",
+  "lesson": "own-race",
+  "shape": "THE THIEF: something small keeps stealing from him in plain sight.",
+  "opener": "start with the thing he is dragging, named",
+  "cast": "someone who wants to call an old friend",
+  "place": "bush",
+  "outline": "fable0"
+ },
+ "lesson": {
+  "id": "own-race",
+  "name": "Your own staircase",
+  "fact": "Comparing your beginning with someone else's middle hides your own progress. Compare yourself with where you were last month.",
+  "source": ""
+ },
+ "summary": "A man who cannot send a simple text because his cursor is too terrifying finally sends three words after Ruth steps out of a bush.",
+ "sources": [],
+ "writer_tries": 7
+}
