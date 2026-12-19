@@ -1,0 +1,114 @@
+{
+ "ideaId": "idea-2026-12-19-14879",
+ "title": "3 Signs You Process Social Cues 3x Faster",
+ "topic": "Signs you process social environments 3x faster than average",
+ "originality": "ok (max word overlap 17%)",
+ "fact_notes": "Based on sensory processing sensitivity and hyper-vigilance research where individuals process environmental and social stimuli at a deeper neurological level. Needs checking regarding exact speed metrics.",
+ "script": {
+  "slug": "3-signs-you-process-social-cues-3x-faster",
+  "title": "3 Signs You Process Social Cues 3x Faster",
+  "description": "Discover if your hyper-awareness means your brain is processing social environments much faster than average. Learn why high-speed social analysis often feels like exhaustion.",
+  "tags": [
+   "psychology",
+   "social cues",
+   "hyper awareness",
+   "brain facts",
+   "introvert",
+   "mental bandwidth",
+   "social anxiety"
+  ],
+  "summary": "Signs you process social environments 3x faster than average",
+  "sources": [
+   "Based on sensory processing sensitivity and hyper-vigilance research where individuals process environmental and social stimuli at a deeper neurological level. Needs checking regarding exact speed metrics."
+  ],
+  "lines": [
+   {
+    "id": "l1",
+    "say": "If you instantly scan a room for exits and tension the second you walk in, your brain is running a rare background program.",
+    "show": "If you instantly scan a room for exits and tension the second you walk in, your brain is running a rare background program.",
+    "scene": {
+     "type": "big",
+     "kicker": "Sign 1",
+     "headline": "Scanning *Exits* Instantly",
+     "sub": "Your brain runs a rare background program."
+    }
+   },
+   {
+    "id": "l2",
+    "say": "You aren't just observing; you are processing micro-expressions, posture shifts, and tone changes simultaneously.",
+    "show": "You aren't just observing; you are processing micro-expressions, posture shifts, and tone changes simultaneously.",
+    "scene": {
+     "type": "chips",
+     "kicker": "Signal",
+     "headline": "Deep Observation",
+     "chips": [
+      "Micro-expressions",
+      "Posture shifts",
+      "Tone changes"
+     ],
+     "side": "right"
+    }
+   },
+   {
+    "id": "l3",
+    "say": "While others absorb a conversation, you decode the hidden subtext underneath every sentence.",
+    "show": "While others absorb a conversation, you decode the hidden subtext underneath every sentence.",
+    "scene": {
+     "type": "big",
+     "kicker": "Analysis",
+     "headline": "Decoding Hidden *Subtext*",
+     "sub": "You catch what everyone else misses."
+    }
+   },
+   {
+    "id": "l4",
+    "say": "This hyper-awareness often leaves you drained, mistaking your high-speed social analysis for simple social anxiety.",
+    "show": "This hyper-awareness often leaves you drained, mistaking your high-speed social analysis for simple social anxiety.",
+    "scene": {
+     "type": "compare",
+     "title": "Analysis vs Anxiety",
+     "left": {
+      "label": "High-Speed Analysis",
+      "value": "Mental Load"
+     },
+     "right": {
+      "label": "Simple Anxiety",
+      "value": "Worry"
+     },
+     "note": "Exhaustion mimics social anxiety."
+    }
+   },
+   {
+    "id": "l5",
+    "say": "Yet this intense mental bandwidth is actually a built-in psychological radar designed to protect your peace before conflict even starts.",
+    "show": "Yet this intense mental bandwidth is actually a built-in psychological radar designed to protect your peace before conflict even starts.",
+    "scene": {
+     "type": "big",
+     "kicker": "Protection",
+     "headline": "Built-In *Radar*",
+     "sub": "Designed to protect your peace early."
+    }
+   },
+   {
+    "id": "l6",
+    "say": "Which means your exhaustion isn't a weakness, it is simply the heavy cost of seeing everything happening around you.",
+    "show": "Which means your exhaustion isn't a weakness, it is simply the heavy cost of seeing everything happening around you.",
+    "scene": {
+     "type": "big",
+     "kicker": "Truth",
+     "headline": "The Cost of *Vision*",
+     "sub": "Exhaustion is the price of seeing everything."
+    }
+   },
+   {
+    "id": "end",
+    "say": "Follow Notice the Mind, so you see it first.",
+    "show": "Follow Notice the Mind, so you see it first.",
+    "scene": {
+     "type": "end",
+     "line": "See everything around you."
+    }
+   }
+  ]
+ }
+}
