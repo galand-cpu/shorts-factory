@@ -1,6 +1,6 @@
 {
  "cpf_narrator": {
-  "voice": "Male, late fifties, North American accent. Gravelly, seasoned, unhurried, like an old investigator remembering a case.",
+  "voice": "Male, mid thirties, British accent. Crisp, low, controlled documentary narrator with quiet tension.",
   "text": "Two pallets. Same white pellets. Same price, almost. One of them was about to shut down the whole line... and the only clue was printed on the bag."
  },
  "cpf_buyer": {
@@ -12,7 +12,7 @@
   "text": "My friend, for you? Best price in the country. You will not find better, trust me."
  },
  "cpf_plant": {
-  "voice": "Male, mid forties, North American accent. Strong, deep, frustrated but controlled shift supervisor.",
+  "voice": "Male, late fifties, North American accent. Gruff, gravelly, tired factory plant manager, blunt.",
   "text": "Line four's down again. Third time this week. And every time, somebody tells me it's the machine. It's not the machine."
  },
  "ntm_narrator": {
