@@ -1,0 +1,206 @@
+{
+ "slug": "stick-one-chord",
+ "title": "He Practiced Guitar Until the Neighbours Moved",
+ "hook": "Day one",
+ "music": "drive",
+ "brand": "mot",
+ "dawn": 1,
+ "plot": "A bad guitarist loses his streak and the coach in the laundry pile asks him for one chord.",
+ "description": "Missed a day? Pick the smallest version and play that one tonight.",
+ "tags": [
+  "motivation",
+  "discipline",
+  "stickman",
+  "mindset",
+  "habits"
+ ],
+ "sources": [],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Day one. He plays like a falling fridge.",
+   "how": "dry, low",
+   "view": "stairs",
+   "pause": 0.4,
+   "n": 1,
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Day three. The neighbours learn his name.",
+   "how": "deadpan",
+   "view": "crowd",
+   "pause": 0.35,
+   "items": [
+    "Please stop",
+    "It's 9 PM"
+   ],
+   "faces": {
+    "a": "embarrassed"
+   }
+  },
+  {
+   "who": "a",
+   "text": "That was a song.",
+   "how": "hurt, proud",
+   "view": "close",
+   "pause": 0.35,
+   "focus": "a",
+   "faces": {
+    "a": "embarrassed"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Day six. He skips it.",
+   "how": "flat",
+   "view": "bed",
+   "pause": 0.4,
+   "faces": {
+    "a": "bored"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Day seven. He decides the whole month is ruined.",
+   "how": "dry",
+   "view": "fall",
+   "pause": 0.6
+  },
+  {
+   "who": "b",
+   "text": "Ruined? You missed a Tuesday.",
+   "how": "deadpan, sudden",
+   "view": "pop",
+   "pause": 0.4,
+   "from": "laundry",
+   "faces": {
+    "a": "shocked",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "I had a streak.",
+   "how": "wounded",
+   "view": "two",
+   "pause": 0.3,
+   "faces": {
+    "a": "sad",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Can you play one chord?",
+   "how": "calm",
+   "view": "close",
+   "pause": 0.4,
+   "focus": "b",
+   "faces": {
+    "b": "calm"
+   }
+  },
+  {
+   "who": "a",
+   "text": "One chord isn't practice.",
+   "how": "protesting",
+   "view": "two",
+   "pause": 0.25,
+   "faces": {
+    "a": "worried",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "It is on a bad day.",
+   "how": "firm, warm underneath",
+   "view": "coach",
+   "pause": 0.5,
+   "big": "Bad day",
+   "col": 1,
+   "faces": {
+    "b": "angry"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "So on bad days, he played one chord.",
+   "how": "soft, steady",
+   "view": "desk",
+   "pause": 0.4,
+   "faces": {
+    "a": "calm"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Bad days came back. So did he.",
+   "how": "building, proud",
+   "view": "count",
+   "pause": 0.5,
+   "big": "Day",
+   "from": 7,
+   "to": 60,
+   "faces": {
+    "a": "angry"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Day sixty. The neighbours hum along.",
+   "how": "warm, dry",
+   "view": "crowd",
+   "pause": 0.45,
+   "items": [
+    "La la la",
+    "Again!"
+   ],
+   "pose": "cheer",
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Pick your one chord. Play it tonight.",
+   "how": "warm order",
+   "view": "bye",
+   "pause": 0.2,
+   "faces": {
+    "b": "smug"
+   }
+  }
+ ],
+ "ingredients": {
+  "format": "days",
+  "lesson": "plan-b-day",
+  "shape": "",
+  "opener": "",
+  "cast": "",
+  "place": "laundry"
+ },
+ "lesson": {
+  "id": "plan-b-day",
+  "name": "Have a bad-day version",
+  "fact": "Decide in advance what the smallest version of your habit is. On a bad day you do that one.",
+  "source": ""
+ },
+ "summary": "A bad guitarist loses his streak and the coach in the laundry pile asks him for one chord.",
+ "editor": {
+  "by": "hand"
+ }
+}

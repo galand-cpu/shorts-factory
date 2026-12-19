@@ -77,9 +77,11 @@ def _schema_mot() -> dict:
     line = {"who": enum("a", "b", "narr"), "text": STR, "how": STR, "pause": NUM, "view": enum(*sorted(story.VIEWS["mot"] - {"end"})), "big": STR, "items": LIST,
             "faces": {"type": "OBJECT", "properties": {"a": mood, "b": mood}}, "pose": enum("stand", "slump", "hips", "talk", "think", "shrug", "sit", "cheer"), "hide": enum(*HIDES),
             "win": BOOL, "slip": BOOL, "fail": BOOL, "rain": BOOL, "together": BOOL, "hits": INT, "step": INT, "start": INT, "stop": INT}
-    top = {"title": STR, "description": STR, "tags": LIST, "hook": STR, "plot": STR,
-           "lines": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": line, "required": ["who", "text", "how", "pause", "view", "faces"]}}}
-    return {"type": "OBJECT", "properties": top, "required": list(top)}
+    need = ["who", "text", "how", "pause", "view", "faces"]
+    plan = {"type": "OBJECT", "properties": {k: STR for k in ("wants", "does_instead", "turn", "small_step", "joke")}, "required": ["wants", "does_instead", "turn", "small_step", "joke"], "propertyOrdering": ["wants", "does_instead", "turn", "small_step", "joke"]}
+    top = {"plan": plan, "plot": STR, "lines": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": line, "required": need, "propertyOrdering": need + [k for k in line if k not in need]}},
+           "hook": STR, "title": STR, "description": STR, "tags": LIST}
+    return {"type": "OBJECT", "properties": top, "required": list(top), "propertyOrdering": list(top)}      # think first, write second
 
 
 def _schema(brand: str) -> dict:
@@ -164,7 +166,7 @@ GUIDE["mot"] = """SHOTS (view) you can use. Sam is a white stick man (a), Ruth i
 - close: big close-up of whoever speaks.
 - coach: Ruth alone on a bright stage, straight to the viewer. big = the key words (max 2 words).
 - words: 2-3 single words slam onto the screen one by one (items), exactly as they are spoken.
-- count: a number races upward while Sam runs. start, stop, big = what is counted (1 word, e.g. Day).
+- count: a number races upward while Sam runs. start and stop are both required numbers (e.g. start 4, stop 30), big = what is counted (1 word, e.g. Day).
 - summit: Sam on a mountain top with a flag at sunrise. Only near the end.
 - bye: the LAST line only, always Ruth, to the viewer."""
 
@@ -192,8 +194,23 @@ def pick(brand: str, seed: int | None = None) -> dict:
 CLICHES = r"never give up|believe in yourself|no pain,? no gain|dream big|sky is the limit|follow your dreams|hustle|rise and grind|winners|losers|beast mode|unleash|greatness|best version of|comfort zone|trust the process|journey|grind|warrior|champion|you got this|one step at a time|game.?changer"
 
 
+EXAMPLE = {"edit": "stick-the-chain", "coach": "stick-one-more-stair", "fable": "stick-same-rock", "days": "stick-one-chord", "argument": "stick-forty-pages"}
+UNSAFE = r"\b(oven|microwave|stove|knife|gun|cliff|bridge|drunk|alcohol|beer|wine|pills?|drugs?|kill|die|dead|death|bone|bones|diet|calories?|fat|skinny|ugly|stupid|idiot|lazy|pathetic|my ex|your ex)\b"
+
+
+def _example(fmt: str) -> str:
+    """One finished script in this format, as the model to live up to."""
+    s = json.loads((ROOT / "brand" / "story" / "samples-mot" / f"{EXAMPLE[fmt]}.json").read_text(encoding="utf-8"))
+    name = {"from": "hide" , "to": "stop", "with": "together", "n": "step"}
+    rows = []
+    for l in s["lines"]:
+        extra = {("start" if k == "from" and l["view"] == "count" else name.get(k, k)): v for k, v in l.items() if k in ("big", "items", "from", "to", "with", "n", "win", "slip", "hits", "rain", "pose") and v not in ("", None, [], 0)}
+        rows.append(f"{l['who']} | {l['view']} {json.dumps(extra, ensure_ascii=False) if extra else ''} | {l['text']}")
+    return f"title: {s['title']}\nhook: {s['hook']}\nplot: {s['plot']}\n" + "\n".join(rows)
+
+
 def _prompt_mot(p: dict, used: str, problems: str) -> str:
-    fix = f"\n\nYour last version was rejected: {problems}. Write a corrected, complete script." if problems else ""
+    fix = f"\n\nYOUR LAST DRAFT WAS REJECTED. Keep what works, repair exactly this and return the complete script again: {problems}" if problems else ""
     quiet = p["format"]["id"] == "edit"
     return f"""You write 25-40 second stick man videos for the motivation channel Unstoppable Steps. They feel like a friend who is honest with you and a little funny. A stranger should stop scrolling, feel caught, laugh once, and then get up and do one small thing.
 
@@ -209,13 +226,19 @@ Whose life this is about: {p['cast']}. Use one or two concrete details from that
 The story must be different from all of these earlier episodes (different situation, different object, different turn, different last joke):
 {used}
 
+AN EXAMPLE THAT WORKS (who | view | spoken text). Match its level: every line answers the line before it, each line is something a person would really say, the joke comes from the situation, and a stranger can retell the story. Do NOT reuse its situation, objects, jokes or sentences:
+{_example(p['format']['id'])}
+
+HOW TO WORK: fill in "plan" first, in plain words: what he wants (one concrete thing), what he does instead, what Ruth or life points out, what small thing he does at the end. Then write the lines so that they tell exactly that plan and nothing else.
+
 RULES
 - {'9 to 12' if quiet else '11 to 15'} lines, {'60-90' if quiet else '75-110'} words in total. Most lines 3-10 words, never more than 16. Every line is spoken English you would say to a friend.
 - Line 1 makes a stranger stop: at most 8 words, specific, a bit uncomfortable or strange. "hook" is the on-screen headline, max 2 words, and is not the same as line 1.
 - Show, don't preach. Say something true that people have not heard put this way. Concrete things (a guitar, a half-written email, one sock) beat big words. One picture idea runs through the whole video.
 - Exactly one real joke or absurd moment, played completely straight. One turn nobody sees coming. The strongest line comes near the end, in plain words of at most 10 words.
 - Forbidden: {CLICHES.replace('|', ', ').replace(',?', ',').replace('.?', ' ')}; "it's not X, it's Y" sentences; rhyming slogans; three-part lists of big nouns.
-- Kind underneath: never shame anybody for their body, money, illness, tiredness or sadness. Never say pain should be ignored, that rest is weak, or that effort guarantees success. No medical advice. No statistics, studies, quotes or famous people.
+- Kind underneath: never shame anybody for their body, money, illness, tiredness or sadness. Never say pain should be ignored, that rest is weak, or that effort guarantees success. No medical advice. No statistics, studies, quotes or famous people. Nothing a viewer could get hurt by copying.
+- No riddles or poetic metaphors that need thinking ("armor made of cheese"). Say the plain thing.
 - Ruth is dry, short and fond of him. She never shouts and never says her own name. Sam is funny because he is so human. Nobody explains the joke.
 - The viewer must be able to follow it heard once: what he wants, what stops him, what changes, what he does.
 - Use at least 7 different views and never the same view twice in a row, except push, chain or wall when the object changes (slip or win). big and items must match what is being said at that moment. The picture moves from heavy to strong, so summit, win and cheer come late.
@@ -304,11 +327,11 @@ def too_similar(s: dict, brand: str) -> str:
 
 def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "") -> dict:
     """ask(request) -> text of the model's JSON reply. Returns a checked story; raises if none passes."""
-    p, problems = pick(brand, seed), ""
+    p, problems, draft = pick(brand, seed), "", ""
     if fmt:
         p["format"] = next(f for f in FORMATS[brand] if f["id"] == fmt)
     for n in range(tries):
-        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, problems)}]}],
+        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, problems) + draft}]}],
                    "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .7}})
         try:
             s = json.loads(raw)
@@ -326,6 +349,8 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
             problems = f"this format needs these shots: {', '.join(missing)}" if missing else too_similar(s, brand) or critic(s, brand, p, ask)
         except (story.StoryError, KeyError, TypeError, ValueError, AttributeError) as e:
             problems = str(e)[:600]
+        if brand == "mot" and problems and "too close" not in problems:
+            draft = f"\n\nTHE REJECTED DRAFT:\n{raw[:7000]}" if n % 3 != 2 else ""      # every third time a completely fresh start
         if not problems:
             s.update(brand=brand, music=p["format"]["music"], theme=len([x for x in _log() if x["brand"] == brand]) % 5, ingredients={k: (v["id"] if isinstance(v, dict) else v) for k, v in p.items()}, lesson=p["lesson"],
                      summary=s.get("plot", ""), sources=[x for x in [p["lesson"]["source"]] if x], writer_tries=n + 1)
@@ -343,6 +368,8 @@ def prepare_mot(s: dict, p: dict) -> None:
         raise story.StoryError(f"it uses the tired phrase '{m[0]}'; say it in a fresh, concrete way")
     if m := re.search(r"\b(\d+ ?%|percent|study|studies|scientists|research(ers)?)\b", text.lower()):
         raise story.StoryError(f"it mentions '{m[0]}'; no statistics or studies")
+    if m := re.search(UNSAFE, text.lower()):
+        raise story.StoryError(f"leave out '{m[0]}': use something harmless and kind")
     last = s["lines"][-1]
     if last.get("who") != "b":
         raise story.StoryError("the last line must be spoken by Ruth (b) to the viewer, view bye")
@@ -382,8 +409,9 @@ def prepare_mot(s: dict, p: dict) -> None:
         if v == "count":
             a, b = int(l.get("start") or 1), int(l.get("stop") or 0)
             if b <= a:
-                raise story.StoryError(f"line {n + 1}: count needs start and a bigger stop")
-            l.update({"from": a, "to": min(b, 9999), "big": l["big"] or "Day"})
+                l["view"], l["big"] = "run", ""      # no numbers to show: he simply keeps running
+            else:
+                l.update({"from": a, "to": min(b, 9999), "big": l["big"] or "Day"})
         if v == "wall":
             l["hits"] = min(3, max(1, int(l.get("hits") or 2)))
             if l.get("win"):
@@ -404,14 +432,42 @@ def prepare_mot(s: dict, p: dict) -> None:
         raise story.StoryError("in this format only the narrator speaks, except the very last line")
 
 
-MOT_NOTE = " This is a stick man cartoon: a coach climbing out of a box, talking rocks and endless stairs are jokes, never wrong. Also put into wrong: anything that shames people, calls rest weak, tells people to ignore pain or illness, or promises that effort guarantees success. Score fun low if it sounds like a poster slogan."
+def critic_mot(s: dict, p: dict, ask) -> str:
+    score = {"type": "INTEGER"}
+    script = "\n".join(f"{ {'a': 'Sam', 'b': 'Ruth'}.get(l['who'], 'Narrator')}: {l['text']}   [picture: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])}]" for l in s["lines"])
+    raw = ask({"contents": [{"parts": [{"text": f"""You are the toughest editor of a stick man comedy-motivation channel. The audience is a tired person in bed, scrolling, who rolls their eyes at slogans but sends friends a video that feels true. Judge this 30-second script. 5 is average, 8 is something you would send to a friend.
+
+THE IDEA IT SHOULD LEAVE BEHIND: {p['lesson']['name']}. {p['lesson']['fact']}
+HOOK ON SCREEN: {s.get('hook', '')}
+SCRIPT:
+{script}
+
+First "retell": retell the story in one plain sentence (what Sam wants, what goes wrong, what he does in the end). If you cannot, clear is at most 4.
+"nonsense": quote every line that does not follow from the line before it, that nobody would say out loud, or that needs a second thought to understand. Absurd situations (a coach in a box, talking rocks, a wall called Monday) are fine. Empty if none.
+"harm": quote every line that shames people, calls rest weak, tells people to ignore pain or illness, promises that effort guarantees success, or shows something dangerous to copy. Jokes and exaggeration are not harm. Empty if none.
+Scores 1-10: hook (stops a stranger in 2 seconds), surprise (a turn they did not see coming), fun (a real laugh or a real lump in the throat; a poster slogan is at most 4), clear (understood when heard once). "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+               "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["retell", "nonsense", "harm", "hook", "surprise", "fun", "clear", "fix"], "propertyOrdering": ["retell", "nonsense", "harm", "hook", "surprise", "fun", "clear", "fix"],
+                   "properties": {"retell": STR, "nonsense": LIST, "harm": LIST, "hook": score, "surprise": score, "fun": score, "clear": score, "fix": STR}}}})
+    r = json.loads(raw)
+    marks = {k: int(r[k]) for k in ("hook", "surprise", "fun", "clear")}
+    odd, harm = ([str(x) for x in r.get(k) or [] if len(str(x).strip()) > 5] for k in ("nonsense", "harm"))
+    s["editor"] = {**marks, "fix": str(r.get("fix", ""))[:300], "retell": str(r.get("retell", ""))[:300]}
+    if harm:
+        return "unkind or unsafe, remove: " + "; ".join(harm)[:300]
+    if len(odd) > 1:
+        return "these lines make no sense where they stand, replace them with plain lines that answer the line before: " + "; ".join(odd)[:400]
+    if min(marks.values()) < 6 or sum(marks.values()) < 27:
+        return f"the editor scored it {marks}. {s['editor']['fix']}"
+    return ""
 
 
 def critic(s: dict, brand: str, p: dict, ask) -> str:
     """A second, separate AI call reads the script like a bored viewer and a strict expert. Empty text = good enough."""
+    if brand == "mot":
+        return critic_mot(s, p, ask)
     score = {"type": "INTEGER"}
     script = "\n".join(f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]" for l in s["lines"])
-    who = "someone scrolling comedy clips on their phone" if brand == "ntm" else "a tired person in bed scrolling, who rolls their eyes at motivational slogans but shares one that feels true" if brand == "mot" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
+    who = "someone scrolling comedy clips on their phone" if brand == "ntm" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
     raw = ask({"contents": [{"parts": [{"text": f"""You are a hard-to-please short video editor. Audience: {who}. Judge this 30-second script. Be strict: 5 is average, 8 is something you would send to a friend.
 
 THE FACT IT MUST TEACH (checked, correct): {p['lesson']['fact']}
@@ -419,7 +475,7 @@ HOOK ON SCREEN: {s.get('hook', '')}
 SCRIPT:
 {script}
 
-Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed.{MOT_NOTE if brand == "mot" else ""} Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
                "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "wrong", "fix"],
                    "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "wrong": LIST, "fix": STR}}}})
     r = json.loads(raw)
