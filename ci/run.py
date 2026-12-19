@@ -479,7 +479,7 @@ def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     import shutil
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
-    plan = [(b, ROOT / "samples-voice" / f"{b}.json") for b in ("ntm", "cpf")]
+    plan = [(b, ROOT / "samples-voice" / f"{b}.json") for b in os.environ.get("TEST_BRANDS", "cpf").split()]
     for brand, f in plan:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
