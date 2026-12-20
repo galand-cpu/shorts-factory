@@ -1,0 +1,216 @@
+{
+ "slug": "can-everyone-tell-you-are-nervous",
+ "title": "Can Everyone Tell You're Nervous?",
+ "hook": "Can they tell?",
+ "plot": "A nervous speaker is sure the whole room can see the panic, while the room is mostly seeing a person holding a piece of paper.",
+ "description": "We overestimate how visible our feelings, such as nervousness, are to other people.",
+ "summary": "A nervous speaker is sure the whole room can see the panic, while the room is mostly seeing a person holding a piece of paper.",
+ "tags": [
+  "psychology",
+  "publicspeaking",
+  "anxiety",
+  "brain",
+  "stickman"
+ ],
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 0,
+ "lesson": {
+  "id": "transparency",
+  "name": "The illusion of transparency",
+  "fact": "We overestimate how visible our feelings, such as nervousness, are to other people.",
+  "source": "Gilovich, Savitsky & Medvec (1998)"
+ },
+ "sources": [
+  "Gilovich, Savitsky & Medvec (1998)"
+ ],
+ "people": {
+  "a": {
+   "name": "You",
+   "voice": "ntm_him",
+   "hair": "short",
+   "glasses": true
+  },
+  "b": {
+   "name": "Ines",
+   "voice": "ntm_her",
+   "hair": "bun",
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Why does it feel like everyone can see you're nervous?",
+   "how": "warm, dry, close to the microphone, talking to one person, curious",
+   "pause": 0.35,
+   "view": "crowd",
+   "place": "classroom",
+   "faces": {
+    "a": "panic"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "They can hear your heart. I turned it up.",
+   "how": "panicking, but proud of the detail",
+   "pause": 0.35,
+   "view": "brain",
+   "place": "control",
+   "faces": {
+    "brain": "panic"
+   },
+   "items": [],
+   "big": "",
+   "hat": "headset"
+  },
+  {
+   "who": "a",
+   "text": "Hi. I'm. Yes.",
+   "how": "voice cracking, trying to sound normal",
+   "pause": 0.4,
+   "view": "solo",
+   "place": "stage",
+   "faces": {
+    "a": "panic"
+   },
+   "items": [],
+   "big": "",
+   "focus": "a"
+  },
+  {
+   "who": "brain",
+   "text": "They know! The back row knows!",
+   "how": "full alarm",
+   "pause": 0.3,
+   "view": "cards",
+   "place": "control",
+   "faces": {
+    "brain": "panic"
+   },
+   "items": [
+    "Shaky hands",
+    "Dry mouth",
+    "Said 'Yes'"
+   ],
+   "big": "They know"
+  },
+  {
+   "who": "narr",
+   "text": "From the inside, it's deafening.",
+   "how": "warm, dry, close to the microphone, talking to one person, slower",
+   "pause": 0.35,
+   "view": "head",
+   "place": "stage",
+   "faces": {
+    "brain": "panic"
+   },
+   "items": [
+    "boom",
+    "boom",
+    "boom"
+   ],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "From the outside...",
+   "how": "warm, dry, close to the microphone, talking to one person, a small pause, lighter",
+   "pause": 0.6,
+   "view": "crowd",
+   "place": "classroom",
+   "faces": {
+    "a": "calm"
+   },
+   "items": [
+    "nice shirt",
+    "is it lunch?",
+    "hm"
+   ],
+   "big": "ignore"
+  },
+  {
+   "who": "narr",
+   "text": "We overestimate how visible our feelings are to other people.",
+   "how": "warm, dry, close to the microphone, talking to one person, clear",
+   "pause": 0.35,
+   "view": "title",
+   "place": "stage",
+   "faces": {
+    "brain": "embarrassed"
+   },
+   "items": [
+    "They see: a person",
+    "You feel: a siren"
+   ],
+   "big": "Less visible"
+  },
+  {
+   "who": "b",
+   "text": "You looked so calm up there.",
+   "how": "sincere, impressed",
+   "pause": 0.35,
+   "view": "two",
+   "place": "cafe",
+   "faces": {
+    "a": "shocked",
+    "b": "happy"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "a",
+   "text": "I left my body.",
+   "how": "flat, honest",
+   "pause": 0.4,
+   "view": "two",
+   "place": "cafe",
+   "faces": {
+    "a": "embarrassed",
+    "b": "shocked"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "So let your heart be loud. You're the only one in there with it.",
+   "how": "warm, dry, close to the microphone, talking to one person, kind, landing it",
+   "pause": 0.5,
+   "view": "head",
+   "place": "stage",
+   "faces": {
+    "brain": "calm"
+   },
+   "items": [
+    "only you"
+   ],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "Wait. So who have I been screaming at?",
+   "how": "slow horrified realisation",
+   "pause": 0.4,
+   "view": "end",
+   "place": "stage",
+   "faces": {
+    "brain": "shocked"
+   },
+   "items": [],
+   "big": "",
+   "prop": "trophy"
+  }
+ ],
+ "ingredients": {
+  "format": "why",
+  "lesson": "transparency",
+  "shape": "question",
+  "opener": "a question to the viewer",
+  "cast": "you",
+  "place": "classroom"
+ }
+}

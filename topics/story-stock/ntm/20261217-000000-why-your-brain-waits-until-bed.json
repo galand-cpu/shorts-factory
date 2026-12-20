@@ -1,0 +1,226 @@
+{
+ "slug": "why-your-brain-waits-until-bed",
+ "title": "Why Your Brain Opens a Meeting at 2 A.M.",
+ "hook": "Why at 2 a.m.?",
+ "plot": "You lie in bed while your brain reads out every unfinished task, until one written plan lets it close the meeting.",
+ "description": "Unfinished goals keep popping into your head. Writing down a specific plan for them can quiet the thoughts.",
+ "summary": "You lie in bed while your brain reads out every unfinished task, until one written plan lets it close the meeting.",
+ "tags": [
+  "psychology",
+  "overthinking",
+  "sleep",
+  "brain",
+  "stickman"
+ ],
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 0,
+ "lesson": {
+  "id": "unfinished",
+  "name": "Unfinished business",
+  "fact": "Unfinished goals keep popping into your head. Writing down a specific plan for them can quiet the thoughts.",
+  "source": "Masicampo & Baumeister (2011)"
+ },
+ "sources": [
+  "Masicampo & Baumeister (2011)"
+ ],
+ "people": {
+  "a": {
+   "name": "You",
+   "voice": "ntm_him",
+   "hair": "messy"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Why does your brain wait until you're in bed...",
+   "how": "warm, dry, close to the microphone, talking to one person, curious",
+   "pause": 0.12,
+   "view": "bed",
+   "place": "bedroom",
+   "faces": {
+    "a": "bored"
+   },
+   "items": [
+    "that email"
+   ],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "to remember everything?",
+   "how": "warm, dry, close to the microphone, talking to one person",
+   "pause": 0.35,
+   "view": "bed",
+   "place": "bedroom",
+   "faces": {
+    "a": "shocked"
+   },
+   "items": [
+    "that email",
+    "the dentist",
+    "Mom's birthday"
+   ],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "Good evening! Item one of forty-six.",
+   "how": "delighted, opening a meeting far too loudly",
+   "pause": 0.3,
+   "view": "brain",
+   "place": "control",
+   "faces": {
+    "brain": "happy"
+   },
+   "items": [],
+   "big": "",
+   "hat": "headset"
+  },
+  {
+   "who": "a",
+   "text": "It's two in the morning.",
+   "how": "whispering, defeated",
+   "pause": 0.25,
+   "view": "bed",
+   "place": "bedroom",
+   "faces": {
+    "a": "bored"
+   },
+   "items": [
+    "2:00"
+   ],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "Exactly. Nobody can interrupt us.",
+   "how": "smug, cosy",
+   "pause": 0.4,
+   "view": "brain",
+   "place": "control",
+   "faces": {
+    "brain": "smug"
+   },
+   "items": [],
+   "big": "",
+   "hat": "headset"
+  },
+  {
+   "who": "narr",
+   "text": "Unfinished goals keep popping back into your head.",
+   "how": "warm, dry, close to the microphone, talking to one person, now explaining",
+   "pause": 0.25,
+   "view": "head",
+   "place": "bedroom",
+   "faces": {
+    "brain": "worried"
+   },
+   "items": [
+    "not done",
+    "not done",
+    "not done"
+   ],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "You don't have to finish them tonight.",
+   "how": "warm, dry, close to the microphone, talking to one person, reassuring",
+   "pause": 0.3,
+   "view": "solo",
+   "place": "bedroom",
+   "faces": {
+    "a": "thinking"
+   },
+   "items": [],
+   "big": "",
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "You have to tell your brain when.",
+   "how": "warm, dry, close to the microphone, talking to one person, slow, landing it",
+   "pause": 0.5,
+   "view": "title",
+   "place": "bedroom",
+   "faces": {
+    "brain": "shocked"
+   },
+   "items": [
+    "Reply to Sam",
+    "Tomorrow, 9:15"
+   ],
+   "big": "Not done"
+  },
+  {
+   "who": "narr",
+   "text": "Writing down a specific plan can quiet the thought.",
+   "how": "warm, dry, close to the microphone, talking to one person",
+   "pause": 0.3,
+   "view": "check",
+   "place": "bedroom",
+   "faces": {
+    "a": "happy"
+   },
+   "items": [
+    "ok: Email: 9:15",
+    "ok: Dentist: lunch"
+   ],
+   "big": "The plan"
+  },
+  {
+   "who": "brain",
+   "text": "Nine fifteen? Oh. That's... actually fine.",
+   "how": "thrown, calming down, a bit disappointed",
+   "pause": 0.4,
+   "view": "head",
+   "place": "bedroom",
+   "faces": {
+    "brain": "calm"
+   },
+   "items": [
+    "9:15"
+   ],
+   "big": ""
+  },
+  {
+   "who": "a",
+   "text": "Good night.",
+   "how": "relieved, sleepy",
+   "pause": 0.6,
+   "view": "bed",
+   "place": "bedroom",
+   "faces": {
+    "a": "happy"
+   },
+   "items": [
+    "good night"
+   ],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "Good night. Quick question about two thousand and nine.",
+   "how": "whispering sweetly, then sly",
+   "pause": 0.4,
+   "view": "end",
+   "place": "bedroom",
+   "faces": {
+    "brain": "smug"
+   },
+   "items": [],
+   "big": "",
+   "prop": "coffee"
+  }
+ ],
+ "ingredients": {
+  "format": "why",
+  "lesson": "unfinished",
+  "shape": "question",
+  "opener": "a question to the viewer",
+  "cast": "you",
+  "place": "bedroom"
+ }
+}

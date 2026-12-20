@@ -37,6 +37,8 @@ CAST_CPF = ["buyer (a) and salesman (b)", "plant manager (a) and truck driver (b
 
 # How the episode is told. The art style stays; this changes the whole structure. "needs" = shots that must appear.
 FORMATS = {"ntm": [
+    {"id": "why", "music": "warm", "needs": ["head"], "how": "WHY DO YOU DO THAT: the narrator asks the viewer one very specific question about something they secretly do ('Why do you...?') and talks straight to them as 'you', calm, dry and kind. The narrator speaks 6 to 9 of the lines. a acts 'you' out and has one or two short real lines. Look inside the head (head shot) when the reason is given. Then one small thing to do, and the Brain has the last word."},
+    {"id": "caught", "music": "playful", "needs": ["bed"], "how": "CAUGHT: the narrator describes the viewer's evening minute by minute, so exactly that it feels like being watched (bed and walk shots), and the Brain defends itself. The reason arrives late, as a relief. The narrator speaks 5 to 8 lines, to 'you'."},
     {"id": "sitcom", "music": "playful", "needs": [], "how": "SITCOM SCENE: two people and the Brain in one scene that goes wrong, told through dialogue."},
     {"id": "guess", "music": "playful", "needs": ["quiz"], "how": "YOU DECIDE: the viewer must bet on what a person will do. Set up the situation fast, show a quiz shot (two believable answers, no pick) and dare the viewer to choose. Keep playing the scene. Later show the same quiz shot again with pick = the true answer, which should surprise most people, then say why."},
     {"id": "news", "music": "tense", "needs": ["news"], "how": "BRAIN NEWS: the Brain is a dead-serious news anchor reporting a tiny everyday event as a world crisis (news shots, at least 2), with live cuts to the people it happened to, who are much calmer. The truth arrives as an embarrassing correction."},
@@ -129,12 +131,15 @@ def _schema(brand: str) -> dict:
 GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - two: both people together. faces for a and b.
 - solo: close-up of one person (focus a or b).
-- brain: the hero's BRAIN, a small pink cartoon character who overreacts. Pick a hat and place (control = its control room).
+- brain: the hero's BRAIN, a small pink character who overreacts, the only thing on screen that has a colour. Pick a hat and place (control = its control room).
 - cards: evidence board. items = 2-4 very short cards (max 3 words), big = the conclusion in the middle (1-2 words).
 - phone: a chat screen. items like "me: you ok?" / "them: fine." (max 5 messages, max 6 words each). big = contact name. typing true shows typing dots.
 - dream: what the hero imagines. items = 1-3 single words.
 - crowd: everybody stares at the hero (big = "ignore" makes nobody care).
 - clock: time passing. big = e.g. "11 minutes".
+- head: a head seen from the side with the Brain working inside it. items = 1-3 short notes that light up (max 3 words each). Best shot for the reason.
+- bed: the hero lies awake at night. items = 1-3 thoughts above the pillow (max 4 words each).
+- walk: the hero walks while the place slides by. alone false = both walk together.
 - split: old way / new way. items = exactly 2 labels (1-2 words). place and place2.
 - title: names the psychology idea. big = its name, items = exactly 2: what really happened, what the brain added (max 4 words each).
 - check: a checklist. big = heading, items = 2-4 like "ok: She said fine" or "x: She hates me".

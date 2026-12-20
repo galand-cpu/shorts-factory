@@ -1,0 +1,212 @@
+{
+ "slug": "why-you-replay-the-conversation",
+ "title": "Why You Replay Every Conversation",
+ "hook": "Why do you replay it?",
+ "plot": "You walk home replaying a chat with someone new as a disaster, while they walk home telling a friend how much they liked you.",
+ "description": "After a conversation with someone new, people tend to underestimate how much the other person liked them.",
+ "summary": "You walk home replaying a chat with someone new as a disaster, while they walk home telling a friend how much they liked you.",
+ "tags": [
+  "psychology",
+  "socialanxiety",
+  "overthinking",
+  "brain",
+  "stickman"
+ ],
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 0,
+ "lesson": {
+  "id": "liking-gap",
+  "name": "The liking gap",
+  "fact": "After a conversation with someone new, people tend to underestimate how much the other person liked them.",
+  "source": "Boothby et al. (2018)"
+ },
+ "sources": [
+  "Boothby et al. (2018)"
+ ],
+ "people": {
+  "a": {
+   "name": "You",
+   "voice": "ntm_him",
+   "hair": "messy"
+  },
+  "b": {
+   "name": "Ines",
+   "voice": "ntm_her",
+   "hair": "bun",
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You just met someone new.",
+   "how": "warm, dry, close to the microphone, talking to one person",
+   "pause": 0.15,
+   "view": "two",
+   "place": "party",
+   "faces": {
+    "a": "happy",
+    "b": "happy"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "It went fine.",
+   "how": "warm, dry, close to the microphone, talking to one person, plain",
+   "pause": 0.35,
+   "view": "two",
+   "place": "party",
+   "faces": {
+    "a": "happy",
+    "b": "happy"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "So why are you replaying it all the way home?",
+   "how": "warm, dry, close to the microphone, talking to one person, curious",
+   "pause": 0.3,
+   "view": "walk",
+   "place": "street",
+   "faces": {
+    "a": "worried"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "You said, 'You too.' They said, 'Happy birthday.'",
+   "how": "prosecutor reading evidence, appalled",
+   "pause": 0.4,
+   "view": "cards",
+   "place": "control",
+   "faces": {
+    "brain": "shocked"
+   },
+   "items": [
+    "You too",
+    "Long pause",
+    "The laugh"
+   ],
+   "big": "Disaster"
+  },
+  {
+   "who": "a",
+   "text": "I have to move to another city.",
+   "how": "quiet, completely serious",
+   "pause": 0.35,
+   "view": "walk",
+   "place": "street",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "Here's the part you never see.",
+   "how": "warm, dry, close to the microphone, talking to one person, leaning in",
+   "pause": 0.45,
+   "view": "head",
+   "place": "street",
+   "faces": {
+    "brain": "thinking"
+   },
+   "items": [
+    "they hated it?"
+   ],
+   "big": ""
+  },
+  {
+   "who": "b",
+   "text": "I met someone really funny tonight.",
+   "how": "warm, smiling, on the phone to a friend",
+   "pause": 0.4,
+   "view": "solo",
+   "place": "cafe",
+   "faces": {
+    "b": "happy"
+   },
+   "items": [],
+   "big": "",
+   "focus": "b"
+  },
+  {
+   "who": "narr",
+   "text": "It's called the liking gap.",
+   "how": "warm, dry, close to the microphone, talking to one person",
+   "pause": 0.25,
+   "view": "title",
+   "place": "street",
+   "faces": {
+    "brain": "shocked"
+   },
+   "items": [
+    "They liked you",
+    "You guessed less"
+   ],
+   "big": "The liking gap"
+  },
+  {
+   "who": "narr",
+   "text": "After talking to someone new, we tend to underestimate how much they liked us.",
+   "how": "warm, dry, close to the microphone, talking to one person, clear and kind",
+   "pause": 0.35,
+   "view": "split",
+   "place": "party",
+   "faces": {
+    "a": "worried",
+    "b": "happy"
+   },
+   "items": [
+    "Your guess",
+    "Their view"
+   ],
+   "big": "",
+   "place2": "cafe",
+   "same": false
+  },
+  {
+   "who": "narr",
+   "text": "So when the replay starts, remember: you're only hearing one side.",
+   "how": "warm, dry, close to the microphone, talking to one person, reassuring",
+   "pause": 0.45,
+   "view": "walk",
+   "place": "street",
+   "faces": {
+    "a": "calm"
+   },
+   "items": [],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "Fine. But the laugh was weird.",
+   "how": "grudging, gets the last word",
+   "pause": 0.4,
+   "view": "end",
+   "place": "street",
+   "faces": {
+    "brain": "smug"
+   },
+   "items": [],
+   "big": "",
+   "prop": "phone"
+  }
+ ],
+ "ingredients": {
+  "format": "why",
+  "lesson": "liking-gap",
+  "shape": "question",
+  "opener": "a question to the viewer",
+  "cast": "you",
+  "place": "party"
+ }
+}
