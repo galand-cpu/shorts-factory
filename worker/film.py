@@ -24,7 +24,111 @@ def stairs() -> dict:
     return {"scene": "stairs", "up1": up1, "up2": up2, "fall": fall, "pull": round(up2[5][0], 3), "top": t, "others": others, "total": round(t + 3.9, 2)}
 
 
-TIMELINES = {"stairs": stairs}
+def seed() -> dict:
+    return {"scene": "seed", "days": [[0, 1], [2.2, 1], [3.3, 25], [5.3, 110], [7.4, 190], [8.5, 230], [11.2, 340], [12.3, 365]],
+            "slump": 7.6, "dive": 8.5, "up": 11.0, "burst": 12.3, "rise": 12.7, "cheer": 13.5, "walkby": 3.4, "final": 14.4, "total": 17.8,
+            "cam": [[0, 1.3, -60, -170], [7.6, 1.25, -60, -165], [8.5, 1.2, -60, -120], [9.7, .7, -20, 380], [11.0, .7, -20, 380], [12.0, .72, -20, -120], [17.8, .7, -20, -10]],
+            "texts": [{"t": .15, "d": 2.1, "say": "He watered it every day."}, {"t": 3.2, "d": 1.7, "say": "Nothing."}, {"t": 5.3, "d": 1.9, "say": "Still nothing."},
+                      {"t": 8.9, "d": 2.3, "say": "It was growing where nobody could see."}, {"t": 13.4, "d": 4.3, "say": "Keep watering.", "gold": True}]}
+
+
+def candle() -> dict:
+    lit, t, gap = [-9, 3.2], 6.6, .7
+    for _ in range(14):
+        lit.append(round(t, 3))
+        t, gap = t + gap, max(.16, gap * .86)
+    pull = round(lit[-1] + .4, 3)
+    cam = [[0, 1.35, 60, -240], [2.4, 1.35, 110, -240], [4.6, 1.25, 140, -240], [6.3, 1.1, 330, -240]]
+    for i in range(3, len(lit)):
+        cam.append([lit[i], max(.62, 1.05 - i * .03), i * 230 - 40, -260])
+    total = round(pull + 6.4, 2)
+    cam += [[pull + .2, .6, (len(lit) - 1) * 230 - 300, -300], [pull + 2.8, .05, 1700, -2500], [total, .045, 1700, -2600]]
+    return {"scene": "candle", "lit": lit, "pull": pull, "cam": cam, "final": round(pull + 2.6, 2), "total": total,
+            "texts": [{"t": .15, "d": 2.4, "say": "He had one light."}, {"t": 2.9, "d": 2.0, "say": "He shared it."}, {"t": 5.0, "d": 2.0, "say": "It didn't get any smaller."},
+                      {"t": round(pull + 2.0, 2), "d": 4.2, "say": "Look what one light did.", "gold": True}]}
+
+
+def split() -> dict:
+    return {"scene": "split", "days": [[0, 1], [2.4, 1], [4.6, 60], [7.6, 200], [10.0, 330], [11.6, 364], [12.3, 365]], "payoff": 12.3, "merge": 14.3, "stand": 15.0, "final": 15.4, "total": 18.4,
+            "texts": [{"t": .15, "d": 2.2, "say": "Same 24 hours.", "y": 170}, {"t": 5.0, "d": 2.2, "say": "Nobody saw a difference.", "y": 170}, {"t": 8.3, "d": 2.0, "say": "Not for a long time.", "y": 170},
+                      {"t": 12.5, "d": 1.8, "say": "Then everyone did.", "gold": True, "y": 170}, {"t": 14.9, "d": 3.4, "say": "Day 1 is today.", "gold": True, "y": 170}]}
+
+
+def events(f: dict) -> list:
+    """What you hear, as a list: (kind, time, ...). The same timeline drives the picture, so every sound lands on its movement."""
+    E, sc, A = [], f["scene"], 110.0
+    note = lambda k: A * 2 ** (([0, 3, 5, 7, 10][k % 5] + 12 * (k // 5)) / 12)
+    end, tot = None, f["total"]
+    if sc == "seed":
+        E += [("pad", 0, f["burst"] + .2, [55, 82.4], 2, .3, .16)]
+        E += [("bell", .3 + i * .45, 1318.5 if i % 2 else 1760, .05, .25) for i in range(5)]
+        t = 2.3
+        while t < 7.5:
+            E += [("thud", t, 70, .18, .06), ("hit", t, .03, 2500, 7000, .04)]
+            t += .3
+        E += [("thud", f["slump"], 48, .35, .2), ("sweep", f["dive"], 1.0, 200, 3000, .12, False), ("pad", f["dive"] + .3, 2.6, [41.2, 61.7], .8, .8, .16)]
+        E += [("bell", f["dive"] + .6 + i * .23, note(5 + (i * 3) % 8), .07, .6) for i in range(9)]
+        E += [("sweep", f["up"], .9, 300, 5000, .1, True)]
+        end = f["burst"]
+    elif sc == "candle":
+        E += [("pad", 0, f["pull"], [55, 82.4, 110], 2.5, .6, .13), ("sweep", .2, 2.5, 300, 1200, .03, True)]
+        for i, t in enumerate(f["lit"][1:]):
+            E += [("bell", t, note(6 + i), .3 if i < 2 else .2, 1.0 if i < 2 else .5), ("hit", t, .12, 1500, 6000, .08)]
+        E += [("sweep", f["pull"], 2.8, 400, 7000, .14, True)]
+        E += [("bell", f["pull"] + 2.8 + i * .17, note(10 + (i * 7) % 9), .045, .8) for i in range(20)]
+        end = f["pull"] + 2.8
+    elif sc == "split":
+        E += [("pad", 0, f["payoff"], [55, 65.4], 2, .3, .15)]
+        E += [("hit", (k + .02) / 1.7, .05, 800, 5000, .14) for k in range(1, 5)] + [("bell", x, 2093, .03, .08) for x in (.7, 1.4, 2.0)]
+        t, k = 2.4, 0
+        while t < 12.0:
+            E += [("thud", t, 66 + (k % 2) * 30, .15, .05), ("hit", t, .025, 3000, 8000, .03)]
+            t, k = t + .25, k + 1
+        E += [("sweep", 10.0, 2.3, 500, 7000, .12, True), ("thud", f["stand"], 55, .3, .15)]
+        end = f["payoff"]
+    E += [("thud", end, 44, 1.0, .5), ("hit", end, .3, 80, 900, .3), ("pad", end, tot - end, [130.8, 196, 261.6, 329.6], 1.2, 1.6, .24), ("pad", end, tot - end, [65.4, 98], 1.2, 1.6, .26)]
+    E += [("bell", end + j * .05, q, .2, 1.5) for j, q in enumerate((261.6, 392, 523.3, 659.3, 784, 1046.5))]
+    return E
+
+
+def play(f: dict) -> np.ndarray:
+    n = int(f["total"] * SR)
+    dry, wet = np.zeros(n), np.zeros(n)
+
+    def put(t, y, v, send=.5):
+        i = max(0, int(t * SR))
+        m = min(n - i, len(y))
+        if m > 0:
+            dry[i:i + m] += y[:m] * v
+            wet[i:i + m] += y[:m] * v * send
+    for e in events(f):
+        k, t = e[0], e[1]
+        if k == "bell":
+            put(t, bell(e[2], max(1.2, e[4] * 3), e[4]), e[3], .8)
+        elif k == "thud":
+            put(t, thud(e[2], max(.4, e[4] * 4), e[4]), e[3], .3)
+        elif k == "hit":
+            d = max(.05, e[2])
+            put(t, noise(d + .1, e[3], e[4], int(t * 100)) * _env(int((d + .1) * SR), .001, d / 2), e[5], .5)
+        elif k == "sweep":
+            y = noise(e[2], e[3], e[4], int(t * 10)) * np.linspace(0, 1, int(e[2] * SR)) ** 2
+            put(t, y if e[6] else y[::-1], e[5], .5)
+        elif k == "pad":
+            put(t, pad(e[3], e[2], e[4], e[5]), e[6], .4)
+    return _room(dry, wet, n)
+
+
+def _room(dry, wet, n):
+    m = int(2.6 * SR)
+    ir = np.random.default_rng(2).normal(0, 1, m) * np.exp(-np.arange(m) / SR / .55)
+    size = 2 ** int(np.ceil(np.log2(n + m)))
+    q = np.fft.rfftfreq(size, 1 / SR)
+    room = np.fft.irfft(np.fft.rfft(wet, size) * np.fft.rfft(ir, size) / (1 + (q / 4200) ** 2), size)[:n]
+    y = dry + room / max(1e-9, np.abs(room).max()) * .3
+    return (y / np.abs(y).max() * .85).astype("float32")
+
+
+TIMELINES = {"stairs": stairs, "seed": seed, "candle": candle, "split": split}
 
 
 def _env(n, a, r):
@@ -112,7 +216,7 @@ def score(f: dict) -> np.ndarray:
 def prepare(s: dict) -> None:
     f = TIMELINES[s["film"]["scene"]]()
     s["film"] = f
-    s["texts"] = TEXTS[f["scene"]](f)
+    s["texts"] = f.pop("texts", None) or TEXTS[f["scene"]](f)
 
 
 TEXTS = {"stairs": lambda f: [
@@ -135,7 +239,7 @@ def make(s: dict, brand: str, d) -> dict:
     d.mkdir(parents=True, exist_ok=True)
     prepare(s)
     total = s["film"]["total"]
-    sf.write(str(d / "raw.wav"), score(s["film"]), SR, subtype="PCM_16")
+    sf.write(str(d / "raw.wav"), score(s["film"]) if s["film"]["scene"] == "stairs" else play(s["film"]), SR, subtype="PCM_16")
     story._run(["ffmpeg", "-v", "error", "-y", "-i", str(d / "raw.wav"), "-af", "loudnorm=I=-15:TP=-1.5:LRA=14,aresample=48000", "-ac", "2", "-t", f"{total:.3f}", "-c:a", "pcm_s16le", str(d / "narration.wav")])
     timing = {"total": total, "lines": [{"who": "narr", "say": x["say"], "s": x["t"], "d": x["d"]} for x in s["texts"]]}
     (d / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
