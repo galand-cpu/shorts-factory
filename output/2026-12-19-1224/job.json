@@ -8,7 +8,7 @@
   "created": "2026-12-19T12:24:29",
   "given_script": true,
   "ideaId": "story-which-skid-would-you-sign",
-  "updated": "2026-12-19T12:32:51",
+  "updated": "2026-12-20T09:01:48",
   "title": "Which Skid Would You Sign?",
   "summary": "An auditor halts a receiving dock delivery when a single polypropylene bag is discovered stacked on a polyethylene pallet.",
   "sources": [
@@ -28,10 +28,14 @@
   "privacy": "private",
   "publish_at": "2026-12-20T14:00:00Z",
   "ig_due": "2026-12-20T14:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-20T14:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50516848677"
+  "media_run": "50516848677",
+  "ig_media_id": "18119332511521660",
+  "ig_url": "https://www.instagram.com/reel/DhLEYBqNSoJ/",
+  "fb_video_id": "1645637793438595",
+  "fb_url": "https://www.facebook.com/reel/1645637793438595"
 }
