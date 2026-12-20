@@ -1,0 +1,25 @@
+{
+  "job_id": "2026-12-20-0424-ntm",
+  "brand": "ntm",
+  "status": "ready",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "D6C09A",
+  "created": "2026-12-20T04:24:29",
+  "given_script": true,
+  "ideaId": "story-we-had-one-job-leave-by-eight",
+  "updated": "2026-12-20T04:35:58",
+  "title": "We Had One Job: Leave by Eight",
+  "summary": "Two friends plan leaving the house on time like a bank robbery, and their flawless plan forgets every real morning they have ever had.",
+  "sources": [
+    "Kahneman & Tversky (1979); Buehler et al. (1994)"
+  ],
+  "slug": "we-had-one-job-leave-by-eight",
+  "voice_engine": "kokoro",
+  "shots": 11,
+  "shot_change": 82.0,
+  "kind": "story",
+  "plot": "Two friends plan leaving the house on time like a bank robbery, and their flawless plan forgets every real morning they have ever had.",
+  "duration_s": 25.9,
+  "lufs": -14.0
+}
