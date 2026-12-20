@@ -8,7 +8,7 @@
   "created": "2026-12-19T08:25:04",
   "given_script": true,
   "ideaId": "story-the-office-human-filmed-in-the-wild",
-  "updated": "2026-12-19T08:31:41",
+  "updated": "2026-12-20T08:07:05",
   "title": "The Office Human, Filmed in the Wild",
   "summary": "A nature documentary follows an office worker who nods at a word nobody in the room understands, including the boss who said it.",
   "sources": [
@@ -28,10 +28,12 @@
   "privacy": "private",
   "publish_at": "2026-12-20T13:00:00Z",
   "ig_due": "2026-12-20T13:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-20T13:00:00Z",
   "fb_status": "waiting",
-  "fb_tries": 0,
-  "media_run": "50492616291"
+  "fb_tries": 1,
+  "media_run": "50492616291",
+  "ig_media_id": "18113932040260296",
+  "ig_url": "https://www.instagram.com/reel/DhK-LT4y1D9/"
 }
