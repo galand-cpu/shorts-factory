@@ -139,7 +139,7 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["18:00"]}
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"]}
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
               "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
               "mot": ["06:00", "07:00", "12:00", "16:00", "18:00", "20:00", "21:00"]}
@@ -173,7 +173,7 @@ def record_views() -> None:
 
 
 def slots_for(brand: str) -> list[str]:
-    if brand == "mot":      # one video a day: a fixed hour until there is enough data to compare
+    if brand == "mot":      # fixed hours (morning and evening) until there is enough data to compare
         return DEFAULT_SLOTS["mot"]
     from datetime import datetime
     from statistics import median
