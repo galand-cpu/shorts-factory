@@ -97,6 +97,11 @@ def _repair(l: dict, brand: str) -> None:
 
 def validate(s: dict, brand: str) -> dict:
     """Repair small slips, refuse anything that would look broken or claim an unsupported number."""
+    if s.get("film"):      # an almost wordless film: worker/film.py owns the timing, the sound and the few words
+        from . import film
+        if s["film"].get("scene") not in film.TIMELINES:
+            raise StoryError(f"unknown film {s['film'].get('scene')}")
+        return s
     bad = []
     for k in ("slug", "title", "lines", "people"):
         if not s.get(k):
@@ -451,7 +456,8 @@ def footage(s: dict, brand: str) -> None:
 def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> None:
     a = proj / "assets"
     a.mkdir(parents=True, exist_ok=True)
-    for f in ("kit.js", f"{brand}.js"):
+    look = "film" if s.get("film") else brand
+    for f in ("kit.js", f"{look}.js"):
         shutil.copy(KIT / f, a / f)
     shutil.copy(narration, a / "narration.wav")
     total, vid = timing["total"], ""
@@ -480,7 +486,7 @@ def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> Non
 <audio id="narration" class="clip" src="assets/narration.wav" data-start="0" data-duration="{total}" data-track-index="4" data-volume="1" data-audio-group="voiceover"></audio>
 </div>
 <script>const LINES={js(timing["lines"])};const STORY={js(s)};</script>
-<script src="assets/{brand}.js"></script><script src="assets/kit.js"></script>
+<script src="assets/{look}.js"></script><script src="assets/kit.js"></script>
 <script>const tl=gsap.timeline({{paused:true}}),clk={{t:0}};tl.to(clk,{{t:{total},duration:{total},ease:"none",onUpdate:()=>paint(tl.time())}},0);window.__timelines=window.__timelines||{{}};window.__timelines["main"]=tl;</script>
 </body></html>''', encoding="utf-8")
 
@@ -506,6 +512,9 @@ def looks_ok(video: Path, timing: dict) -> dict:
 def make(s: dict, brand: str, d: Path) -> dict:
     """Story -> d/final.mp4 (before the shared QA in pipeline.run_job). Raises if any check fails."""
     from .pipeline import HF, NPX
+    if s.get("film"):
+        from . import film
+        return film.make(s, brand, d)
     (d / "voice").mkdir(parents=True, exist_ok=True)
     engine = make_voices(s, brand, d / "voice")
     timing = mix(s, brand, d / "voice", d / "narration.wav")

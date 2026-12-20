@@ -191,7 +191,7 @@ def make_voice(script: dict, d: Path, voice: str = VOICE) -> tuple[Path, dict]:
 
 
 # ------------------------------------------------------------------ QA + preview
-def qa(final: Path, max_s: float = 60.5) -> dict:
+def qa(final: Path, max_s: float = 60.5, dark: bool = False) -> dict:
     probe = json.loads(_run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height",
                              "-show_entries", "format=duration", "-of", "json", str(final)]))
     v = [s for s in probe["streams"] if s["codec_type"] == "video"]
@@ -211,7 +211,7 @@ def qa(final: Path, max_s: float = 60.5) -> dict:
     if lufs is None or not -18 <= lufs <= -9:
         problems.append(f"loudness {lufs} LUFS is outside -18 to -9")
     # black frames (> 0.5 s) and silent stretches (> 1.5 s) mean a broken render or a missing voice line
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(final), "-vf", "blackdetect=d=0.5:pix_th=0.04",
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(final), "-vf", "blackdetect=d=0.5:pix_th=0.04" + (":pic_th=0.999" if dark else ""),
                         "-af", "silencedetect=n=-45dB:d=1.5", "-f", "null", "-"],
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     blacks = re.findall(r"black_start:([\d.]+)", r.stderr)
@@ -257,7 +257,7 @@ def run_job(job: dict) -> None:
             final = d / "final.mp4"
             job.update(story.make(script, brand, d), kind="story", plot=script.get("plot", ""))
             job["step"] = "qa"; save_job(job)
-            job.update(qa(final, MAX_SECONDS.get(brand, 60.5)))
+            job.update(qa(final, MAX_SECONDS.get(brand, 60.5), bool(script.get("film"))))
             make_preview(final, d)
             job.update(status="ready", step="awaiting approval"); save_job(job)
             return

@@ -533,7 +533,7 @@ def test_stories() -> int:
     plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
     chosen = ROOT / "ci" / "test-plan.txt"      # the scripts to preview, one path per line; when it exists nothing else is rendered
     if chosen.exists():
-        plan, want = [(x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+        plan, want = [(json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
     log("TEST PLAN:", ", ".join(f"{b} {f.stem}" for b, f in plan) or "stockpile")
     keep = ROOT / "output" / "_mot-scripts"
     keep.mkdir(parents=True, exist_ok=True)
