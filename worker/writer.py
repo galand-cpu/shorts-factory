@@ -30,25 +30,22 @@ SHAPES = {
             "NEW HIRE: a senior buyer lets a new buyer make the mistake on paper before it costs money.", "THE AUDIT: an auditor asks one question nobody can answer.",
             "SECOND OPINION: the lab result contradicts the supplier; the engineer explains why both are right.", "THE SWITCH: a cheaper grade is approved on Friday; Monday the line shows the cost.",
             "AT THE DOCK: the driver, the receiver and a pallet that should not be opened yet.", "THE EMAIL: one polite supplier email hides a change; the buyer reads it twice."]}
-OPENERS = {"ntm": ["start in the middle of an argument", "start with a text message", "start with a whispered confession", "start with the brain already panicking", "start with a very calm line that is clearly a lie", "start one second after something embarrassing", "start with a strange question", "start with someone laughing at the wrong moment"],
+OPENERS = {"ntm": ["start with 'Why do you...?' about a secret habit", "start with 'When you...' and a moment everybody knows", "start with a true sentence that sounds wrong", "start with a question the viewer answers in their head", "start with what people believe about this", "start with the strangest part of the study", "start by describing what the viewer is doing right now", "start with the exact thought in the viewer's head, in quotes"],
            "cpf": ["start with a machine stopping", "start with a price said too confidently", "start with a one-line message on a screen", "start with a question nobody answers", "start with a part breaking", "start with a signature about to happen", "start with a clock", "start with a phone call already in progress"]}
 CAST_NTM = ["two coworkers", "two roommates", "a couple on a third date", "a parent and a teenager", "two old friends", "strangers in a queue", "a boss and an employee", "siblings", "cousins", "a student and a teacher", "neighbours", "teammates"]
 CAST_CPF = ["buyer (a) and salesman (b)", "plant manager (a) and truck driver (b)", "lab engineer (a) and buyer (b)", "senior buyer (a) and new buyer (b)", "plant manager (a) and lab engineer (b)", "auditor (a) and plant manager (b)", "buyer (a) and plant manager (b)"]
 
 # How the episode is told. The art style stays; this changes the whole structure. "needs" = shots that must appear.
 FORMATS = {"ntm": [
-    {"id": "why", "music": "warm", "needs": ["head"], "how": "WHY DO YOU DO THAT: the narrator asks the viewer one very specific question about something they secretly do ('Why do you...?') and talks straight to them as 'you', calm, dry and kind. The narrator speaks 6 to 9 of the lines. a acts 'you' out and has one or two short real lines. Look inside the head (head shot) when the reason is given. Then one small thing to do, and the Brain has the last word."},
-    {"id": "caught", "music": "playful", "needs": ["bed"], "how": "CAUGHT: the narrator describes the viewer's evening minute by minute, so exactly that it feels like being watched (bed and walk shots), and the Brain defends itself. The reason arrives late, as a relief. The narrator speaks 5 to 8 lines, to 'you'."},
-    {"id": "sitcom", "music": "playful", "needs": [], "how": "SITCOM SCENE: two people and the Brain in one scene that goes wrong, told through dialogue."},
-    {"id": "guess", "music": "playful", "needs": ["quiz"], "how": "YOU DECIDE: the viewer must bet on what a person will do. Set up the situation fast, show a quiz shot (two believable answers, no pick) and dare the viewer to choose. Keep playing the scene. Later show the same quiz shot again with pick = the true answer, which should surprise most people, then say why."},
-    {"id": "news", "music": "tense", "needs": ["news"], "how": "BRAIN NEWS: the Brain is a dead-serious news anchor reporting a tiny everyday event as a world crisis (news shots, at least 2), with live cuts to the people it happened to, who are much calmer. The truth arrives as an embarrassing correction."},
-    {"id": "wild", "music": "warm", "needs": ["wild"], "how": "NATURE DOCUMENTARY: the narrator whispers about ordinary humans as if they were rare animals in the wild (wild shots, at least 2). The people do not know they are watched; the Brain is annoyed at being observed. Here the narrator may speak up to 6 lines, dry and funny."},
-    {"id": "twist", "music": "warm", "needs": [], "how": "WRONG STORY: the first half makes the viewer believe one thing about a person; one detail flips it completely and the viewer realises they did the mistake themselves. Warm, a little moving, with one laugh."},
-    {"id": "horror", "music": "tense", "needs": ["clock"], "how": "HORROR TRAILER: an ordinary household annoyance is told like a scary film trailer, dead serious, with time cards (clock shots). The monster turns out to be something very human and silly."},
-    {"id": "infomercial", "music": "playful", "needs": ["cards"], "how": "TV SALESMAN: the Brain sells the hero a terrible idea like a late-night shopping channel, with bonus offers (cards shot). The other person asks one plain question and the whole offer collapses."},
-    {"id": "heist", "music": "tense", "needs": ["check"], "how": "THE HEIST: two people plan something totally ordinary like a bank robbery: the crew, the plan (check shot), the clock. It fails for the psychological reason, never because of bad luck."},
-    {"id": "interrogation", "music": "tense", "needs": ["cards"], "how": "INTERROGATION: one person questions the other about something tiny as if it were a crime; evidence on the board (cards shot). The confession reveals that the questioner did the same thing."},
-    {"id": "trick", "music": "playful", "needs": ["quiz"], "how": "THE TRICK IS ON YOU: something is done to the viewer during the scene in plain sight. Near the end the story stops and asks the viewer about it (quiz shot, no pick), then shows the answer (same quiz with pick)."}],
+    {"id": "why", "music": "warm", "needs": ["head"], "how": "WHY DO YOU DO THAT: open with one very specific question about something the viewer secretly does ('Why do you...?'). Name the effect, give the reason (head shot), tell what researchers saw, end with one thing to do."},
+    {"id": "study", "music": "warm", "needs": ["title"], "how": "THE STUDY: walk the viewer through the study in the lesson like a small mystery: the question the researchers had, what people did (crowd, two, solo shots), what everybody expected, what was found (title shot), what it means for the viewer tonight."},
+    {"id": "guess", "music": "playful", "needs": ["quiz"], "how": "GUESS FIRST: describe a situation and let the viewer predict what people do: quiz shot with two believable answers, no pick. Then explain. Show the same quiz shot again with pick = the true answer and say why most of us guess wrong."},
+    {"id": "myth", "music": "warm", "needs": ["split"], "how": "MYTH, THEN TRUTH: say what almost everybody believes about this, kindly take it apart (split shot: belief / reality), then explain what really happens and why the belief feels so true."},
+    {"id": "caught", "music": "playful", "needs": ["bed"], "how": "CAUGHT: describe the viewer's evening so exactly that it feels like being watched (bed and walk shots), then explain step by step why the mind does it, and what helps."},
+    {"id": "signs", "music": "warm", "needs": ["check"], "how": "HOW TO SPOT IT: name the effect early, then two or three everyday moments where it happens to everybody (a different place each time), collected in a check shot, the reason behind all of them, and the question to ask yourself."},
+    {"id": "inside", "music": "tense", "needs": ["head", "title"], "how": "INSIDE YOUR HEAD: slow down one ordinary second and explain in order what the mind does in it (head shots, labels), like a science film. The Brain is the proud machine operator with one or two comments."},
+    {"id": "trick", "music": "playful", "needs": ["quiz"], "how": "TRY IT NOW: the viewer does a tiny harmless test during the video (a quiz shot, no pick). Then the answer (same quiz with pick), what just happened in their head, where it happens in real life."},
+    {"id": "wild", "music": "warm", "needs": ["wild"], "how": "FIELD NOTES: the narrator explains ordinary human behaviour like a nature film (wild shots, at least 2), dry and exact. Every joke carries a piece of the real explanation."}],
  "cpf": [
     {"id": "thriller", "music": "tense", "needs": [], "how": "THRILLER SCENE: two people, one problem, rising pressure."},
     {"id": "choose", "music": "tense", "needs": ["quiz"], "how": "WHICH ONE WOULD YOU SIGN?: the viewer is the buyer. Show two offers, lots or grades with a quiz shot (no pick) and let them choose. Two people argue for each side. A hidden detail appears. Then the same quiz shot again with pick = the right one, and why."},
@@ -208,7 +205,7 @@ def pick(brand: str, seed: int | None = None) -> dict:
         pool = [o for o in options if (o["id"] if isinstance(o, dict) else o) not in recent] or list(options)
         return rng.choice(pool)
     L = LESSONS[brand]
-    return {"format": fresh(FORMATS[brand], "format", 4 if brand == "mot" else 7), "lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
+    return {"format": fresh(FORMATS[brand], "format", {"mot": 4, "ntm": 6}.get(brand, 7)), "lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
             "cast": fresh({"ntm": CAST_NTM, "cpf": CAST_CPF, "mot": CAST_MOT}[brand], "cast", 5), "place": fresh(HIDES if brand == "mot" else sorted(story.PLACES[brand] - {"control", "stage"}), "place", 3 if brand == "mot" else 5)}
 
 
@@ -308,10 +305,10 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
     l = p["lesson"]
     if brand == "mot":
         return _prompt_mot(p, used, problems)
-    head = ("You write 30-40 second animated comedy-dramas for the psychology channel Notice the Mind. Think of a tiny sitcom scene with a twist: real people, real dialogue, a Brain character who makes everything worse, and one true idea the viewer keeps."
+    head = ("You write 35-50 second animated psychology explainers for the channel Notice the Mind. The viewer must LEARN something real: what the effect is called, what it looks like in their own day, why the mind does it, how researchers found out, and what to do about it. A calm, dry, kind narrator explains to 'you' while simple stick people act it out. This is a tiny lesson, not a story: no plot between characters."
             if brand == "ntm" else
             "You write 30-40 second thrillers for CanPolymer, a Canadian plastic resin supplier. The viewers buy resin or run plants. Serious and tense, like a scene from a good film about business: short lines, subtext, a problem that gets worse, then the answer. No jokes, no cartoon talk, no slogans.")
-    rules = """- 10 to 14 lines, 70-115 words in total. Most lines are 2-9 words. Never more than 18 words in a line. People interrupt, hesitate and dodge. Show the problem through dialogue; nobody explains it like a teacher.
+    rules = """- {talk}
 - Line 1 must make a stranger stop: conflict or a strange statement in at most 7 words. "hook" is the on-screen headline for the first seconds, max 5 words, and it must not repeat line 1.
 - Use at least 6 different views and never the same view more than 2 times in a row. Change the place when the story moves.
 - "how" is an acting note for the voice actor (e.g. "quietly, caught out"). "pause" is the silence after the line in seconds: 0.1 for quick replies, 0.6-0.9 right before a twist or after an awkward answer.
@@ -319,11 +316,14 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
 - Write numbers as digits and units normally ($0.58, 230°C, 44,000 lb). The voice reads them correctly.
 - The whole story must make sense to someone who hears it once with no explanation: who wants what, what goes wrong, what changes.
 - Plain spoken English. No hashtags, no emoji, no "did you know", no greeting. Original characters, no real people or brands."""
+    rules = rules.replace("{talk}", "10 to 14 lines, 95-125 words in total. Never more than 20 words in a line. Every picture shows exactly what is being explained at that moment." if brand == "ntm" else "10 to 14 lines, 70-115 words in total. Most lines are 2-9 words. Never more than 18 words in a line. People interrupt, hesitate and dodge. Show the problem through dialogue; nobody explains it like a teacher.")
     rules += ("""
-- The narrator (narr) speaks at most 3 lines: names the idea once, gives one thing to do. The Brain speaks 2-4 lines and is funny because it is so sure.
+- The narrator (narr) speaks 8 to 11 of the lines and at least 70% of all words. Full, plain sentences a 14-year-old understands. Order: the moment everybody knows, the name of the effect, why it happens, how we know (the study, only what is in the lesson), what to do.
+- People (a, b) act it out and say at most 2 very short lines together. No conversation, no plot. The Brain has 1 or 2 short funny lines that illustrate the point and never interrupt the explanation.
+- Be exact and modest: "tend to", "in one study", "can help". Never "always", "proves", "science says".
 - Give "faces" for every two, solo, dream and split shot. Faces react: the listener is never just calm.
 - Do not diagnose anyone and give no medical advice. State the idea exactly as in the lesson; do not add statistics, years or study results that are not in it.
-- The last line is the Brain, proving it learned nothing (view end).""" if brand == "ntm" else """
+- Second to last line: the narrator gives one small useful thing to do or ask yourself. The last line is one short joke by the Brain (view end).""" if brand == "ntm" else """
 - The lesson must be shown by what happens, and be technically exact as written below. Do not add technical claims, standards or numbers that are not in the lesson, except simple example prices and quantities.
 - Put every number anybody says or shows into "facts" (e.g. "quoted price $0.58"). For every sum, add it to "math", e.g. {"left":"0.58+0.05","equals":"0.63"}. Set example true if prices, costs or test results are invented.
 - Never invent how a failure works, test conditions or temperatures; only the lesson's own cause may explain the failure. No extremes like "strength zero" or "every bin failed".
@@ -336,15 +336,14 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
     return f"""{head}
 
 THE ONE IDEA (checked; keep it exact):
-{l['name']}: {l['fact']}
+{l['name']}: {l['fact']}{' HOW WE KNOW: ' + l['study'] if l.get('study') else ''}
 
 THIS EPISODE
 HOW IT IS TOLD (this decides the structure and wins over the general rules): {p['format']['how']}
-Plot idea, use it only where it fits: {p['shape']}
-Opening: {p['opener']}
-People: {p['cast']}
+{'' if brand == 'ntm' else 'Plot idea, use it only where it fits: ' + p['shape'] + chr(10)}Opening: {p['opener']}
+People: {'you, the viewer (a); other people only as a picture' if brand == 'ntm' else p['cast']}
 Main place: {p['place']}
-Combine these into ONE specific, surprising little story about something viewers have not seen in a video before. Something changes or gets worse every 3-4 seconds, and there is one turn nobody sees coming. The plot must be different from all of these earlier episodes (different situation, different object, different twist):
+{"Explain the idea through ONE specific everyday moment viewers will recognise as their own, not a general lecture. A new picture every 3-4 seconds, and one aha moment where the reason clicks." if brand == "ntm" else """Combine these into ONE specific, surprising little story about something viewers have not seen in a video before. Something changes or gets worse every 3-4 seconds, and there is one turn nobody sees coming."""} The plot must be different from all of these earlier episodes (different situation, different object, different twist):
 {used}
 Do not use these first names: {names}
 
@@ -409,7 +408,7 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
                 picks = [l["pick"] for l in s["lines"] if l["view"] == "quiz"]
                 if not (picks and picks[0] == 0 and any(picks[1:])):
                     missing.append("quiz first with pick 0 and later with the answer in pick")
-            problems = f"this format needs these shots: {', '.join(missing)}" if missing else too_similar(s, brand) or (copied(s, p) if brand == "mot" else "") or critic(s, brand, p, ask)
+            problems = f"this format needs these shots: {', '.join(missing)}" if missing else (teaches(s) if brand == "ntm" else "") or too_similar(s, brand) or (copied(s, p) if brand == "mot" else "") or critic(s, brand, p, ask)
             e = s.get("editor") or {}      # a script that is as good as the hand-made ones is kept in reserve
             if brand == "mot" and problems.startswith("the editor scored") and min(e[k] for k in ("hook", "surprise", "fun", "clear")) >= MOT_OK[0] and e["sum"] >= MOT_OK[1] and e["sum"] > (best or {}).get("editor", {}).get("sum", 0):
                 best = s
@@ -571,21 +570,31 @@ Scores 1-10: hook (stops a stranger in 2 seconds), surprise (a turn they did not
     return ""
 
 
+TEACH = 'This is an explainer: the viewer must be able to name the effect, say why it happens and what to do about it afterwards. If one of these is missing, or if it is mostly a story with characters, clear is at most 4. For fun, count interest: the feeling of being caught or an aha moment, plus a smile.\n\n'
+
+
+def teaches(s: dict) -> str:
+    """Notice the Mind explains; it is not a sitcom (owner's rule, 2026-12-20)."""
+    words = {w: sum(len(l['text'].split()) for l in s['lines'] if l['who'] == w) for w in {l['who'] for l in s['lines']}}
+    share = words.get('narr', 0) / max(1, sum(words.values()))
+    return '' if share >= .65 else f'the narrator says only {share:.0%} of the words; this must be an explanation, so at least 70%'
+
+
 def critic(s: dict, brand: str, p: dict, ask) -> str:
     """A second, separate AI call reads the script like a bored viewer and a strict expert. Empty text = good enough."""
     if brand == "mot":
         return critic_mot(s, p, ask)
     score = {"type": "INTEGER"}
     script = "\n".join(f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]" for l in s["lines"])
-    who = "someone scrolling comedy clips on their phone" if brand == "ntm" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
+    who = "someone who scrolls on their phone and loves learning how their own mind works" if brand == "ntm" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
     raw = ask({"contents": [{"parts": [{"text": f"""You are a hard-to-please short video editor. Audience: {who}. Judge this 30-second script. Be strict: 5 is average, 8 is something you would send to a friend.
 
-THE FACT IT MUST TEACH (checked, correct): {p['lesson']['fact']}
+THE FACT IT MUST TEACH (checked, correct): {p['lesson']['fact']} {p['lesson'].get('study', '')}
 HOOK ON SCREEN: {s.get('hook', '')}
 SCRIPT:
 {script}
 
-Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+{TEACH if brand == 'ntm' else ''}Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
                "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "wrong", "fix"],
                    "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "wrong": LIST, "fix": STR}}}})
     r = json.loads(raw)

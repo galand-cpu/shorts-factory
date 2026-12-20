@@ -2,9 +2,9 @@
  "slug": "can-everyone-tell-you-are-nervous",
  "title": "Can Everyone Tell You're Nervous?",
  "hook": "Can they tell?",
- "plot": "A nervous speaker is sure the whole room can see the panic, while the room is mostly seeing a person holding a piece of paper.",
- "description": "We overestimate how visible our feelings, such as nervousness, are to other people.",
- "summary": "A nervous speaker is sure the whole room can see the panic, while the room is mostly seeing a person holding a piece of paper.",
+ "plot": "The illusion of transparency explained: nerves feel far more visible than they are, and knowing that can help you speak.",
+ "description": "It's called the illusion of transparency: we overestimate how visible our feelings, such as nervousness, are to other people.",
+ "summary": "The illusion of transparency explained: nerves feel far more visible than they are, and knowing that can help you speak.",
  "tags": [
   "psychology",
   "publicspeaking",
@@ -19,10 +19,12 @@
   "id": "transparency",
   "name": "The illusion of transparency",
   "fact": "We overestimate how visible our feelings, such as nervousness, are to other people.",
-  "source": "Gilovich, Savitsky & Medvec (1998)"
+  "source": "Gilovich, Savitsky & Medvec (1998); Savitsky & Gilovich (2003)",
+  "study": "In one study people gave short speeches; they thought they looked more nervous than others rated them. In a second one, speakers who were told about the illusion beforehand gave speeches rated better by themselves and by observers."
  },
  "sources": [
-  "Gilovich, Savitsky & Medvec (1998)"
+  "Gilovich, Savitsky & Medvec (1998)",
+  "Savitsky & Gilovich (2003)"
  ],
  "people": {
   "a": {
@@ -41,9 +43,9 @@
  "lines": [
   {
    "who": "narr",
-   "text": "Why does it feel like everyone can see you're nervous?",
-   "how": "warm, dry, close to the microphone, talking to one person, curious",
-   "pause": 0.35,
+   "text": "When you're nervous, can everybody tell?",
+   "how": "calm, dry, kind, talking to one person, clear, curious",
+   "pause": 0.25,
    "view": "crowd",
    "place": "classroom",
    "faces": {
@@ -53,24 +55,10 @@
    "big": ""
   },
   {
-   "who": "brain",
-   "text": "They can hear your heart. I turned it up.",
-   "how": "panicking, but proud of the detail",
-   "pause": 0.35,
-   "view": "brain",
-   "place": "control",
-   "faces": {
-    "brain": "panic"
-   },
-   "items": [],
-   "big": "",
-   "hat": "headset"
-  },
-  {
    "who": "a",
-   "text": "Hi. I'm. Yes.",
-   "how": "voice cracking, trying to sound normal",
-   "pause": 0.4,
+   "text": "They can hear my heart.",
+   "how": "whispering, terrified",
+   "pause": 0.3,
    "view": "solo",
    "place": "stage",
    "faces": {
@@ -81,27 +69,26 @@
    "focus": "a"
   },
   {
-   "who": "brain",
-   "text": "They know! The back row knows!",
-   "how": "full alarm",
-   "pause": 0.3,
-   "view": "cards",
-   "place": "control",
+   "who": "narr",
+   "text": "Less than you think. Psychologists call it the illusion of transparency.",
+   "how": "calm, dry, kind, talking to one person, clear, naming it",
+   "pause": 0.4,
+   "view": "title",
+   "place": "stage",
    "faces": {
-    "brain": "panic"
+    "brain": "shocked"
    },
    "items": [
-    "Shaky hands",
-    "Dry mouth",
-    "Said 'Yes'"
+    "They see: a person",
+    "You feel: a siren"
    ],
-   "big": "They know"
+   "big": "Less visible"
   },
   {
    "who": "narr",
-   "text": "From the inside, it's deafening.",
-   "how": "warm, dry, close to the microphone, talking to one person, slower",
-   "pause": 0.35,
+   "text": "Your own feelings are so loud to you that it seems they must leak out.",
+   "how": "calm, dry, kind, talking to one person, clear, explaining",
+   "pause": 0.25,
    "view": "head",
    "place": "stage",
    "faces": {
@@ -116,84 +103,80 @@
   },
   {
    "who": "narr",
-   "text": "From the outside...",
-   "how": "warm, dry, close to the microphone, talking to one person, a small pause, lighter",
-   "pause": 0.6,
+   "text": "In one study, people gave short speeches, then rated how nervous they had looked.",
+   "how": "calm, dry, kind, talking to one person, clear, telling it like a small mystery",
+   "pause": 0.25,
+   "view": "solo",
+   "place": "stage",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "items": [],
+   "big": "",
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "Their listeners rated them too. And the listeners saw less nervousness than the speakers expected.",
+   "how": "calm, dry, kind, talking to one person, clear, the surprise",
+   "pause": 0.45,
    "view": "crowd",
    "place": "classroom",
    "faces": {
-    "a": "calm"
+    "a": "shocked"
    },
-   "items": [
-    "nice shirt",
-    "is it lunch?",
-    "hm"
-   ],
+   "items": [],
    "big": "ignore"
   },
   {
    "who": "narr",
-   "text": "We overestimate how visible our feelings are to other people.",
-   "how": "warm, dry, close to the microphone, talking to one person, clear",
-   "pause": 0.35,
-   "view": "title",
-   "place": "stage",
-   "faces": {
-    "brain": "embarrassed"
-   },
-   "items": [
-    "They see: a person",
-    "You feel: a siren"
-   ],
-   "big": "Less visible"
-  },
-  {
-   "who": "b",
-   "text": "You looked so calm up there.",
-   "how": "sincere, impressed",
-   "pause": 0.35,
+   "text": "Here's the useful part. Other speakers were told about this before they started.",
+   "how": "calm, dry, kind, talking to one person, clear, leaning in",
+   "pause": 0.25,
    "view": "two",
-   "place": "cafe",
+   "place": "classroom",
    "faces": {
-    "a": "shocked",
+    "a": "thinking",
     "b": "happy"
    },
    "items": [],
    "big": ""
   },
   {
-   "who": "a",
-   "text": "I left my body.",
-   "how": "flat, honest",
+   "who": "narr",
+   "text": "In that study, their speeches were rated better, by themselves and by the audience.",
+   "how": "calm, dry, kind, talking to one person, clear, pleased",
    "pause": 0.4,
-   "view": "two",
-   "place": "cafe",
+   "view": "check",
+   "place": "stage",
    "faces": {
-    "a": "embarrassed",
-    "b": "shocked"
+    "a": "happy"
    },
-   "items": [],
-   "big": ""
+   "items": [
+    "ok: Felt better about it",
+    "ok: Rated better by others"
+   ],
+   "big": "Speakers who knew"
   },
   {
    "who": "narr",
-   "text": "So let your heart be loud. You're the only one in there with it.",
-   "how": "warm, dry, close to the microphone, talking to one person, kind, landing it",
-   "pause": 0.5,
+   "text": "So before you speak, tell yourself: it feels louder than it looks.",
+   "how": "calm, dry, kind, talking to one person, clear, slow, helpful",
+   "pause": 0.45,
    "view": "head",
    "place": "stage",
    "faces": {
     "brain": "calm"
    },
    "items": [
-    "only you"
+    "only you hear it"
    ],
    "big": ""
   },
   {
    "who": "brain",
-   "text": "Wait. So who have I been screaming at?",
-   "how": "slow horrified realisation",
+   "text": "So who have I been screaming at?",
+   "how": "quietly, to itself",
    "pause": 0.4,
    "view": "end",
    "place": "stage",
@@ -202,7 +185,7 @@
    },
    "items": [],
    "big": "",
-   "prop": "trophy"
+   "prop": "coffee"
   }
  ],
  "ingredients": {
