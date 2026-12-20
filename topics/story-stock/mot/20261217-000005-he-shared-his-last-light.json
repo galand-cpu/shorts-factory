@@ -1,0 +1,228 @@
+{
+ "slug": "he-shared-his-last-light",
+ "title": "He gave away half his light",
+ "hook": "His last light",
+ "plot": "A tired man with a nearly empty lamp meets somebody with none, shares the flame, and finds that his own light did not get smaller.",
+ "description": "He was nearly out of light himself. Then he met somebody who had none.",
+ "summary": "A tired man with a nearly empty lamp meets somebody with none, shares the flame, and finds that his own light did not get smaller.",
+ "tags": [
+  "motivation",
+  "kindness",
+  "animation",
+  "stickman",
+  "friendship"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "It had been a long year.",
+   "how": "low, close, unhurried, as if telling it to one person, tired",
+   "pause": 0.5,
+   "view": "lamp",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "dim",
+   "slump": 1
+  },
+  {
+   "who": "narr",
+   "text": "He had a little light left. Just enough for one.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.5,
+   "view": "lamp",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "dim",
+   "slump": 1
+  },
+  {
+   "who": "a",
+   "text": "Please just last until home.",
+   "how": "whispering to the lamp",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "worried"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "Then he met someone who had none.",
+   "how": "quiet",
+   "pause": 0.7,
+   "view": "lamp",
+   "faces": {
+    "a": "worried",
+    "c": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "meet"
+  },
+  {
+   "who": "a",
+   "text": "This is all I've got.",
+   "how": "honest, unsure",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "worried"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "He thought about it for a while.",
+   "how": "low, close, unhurried, as if telling it to one person, letting him think",
+   "pause": 0.8,
+   "view": "lamp",
+   "faces": {
+    "a": "thinking",
+    "c": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "meet"
+  },
+  {
+   "who": "a",
+   "text": "Here.",
+   "how": "soft, decided",
+   "pause": 0.9,
+   "view": "lamp",
+   "faces": {
+    "a": "calm",
+    "c": "shocked"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "share"
+  },
+  {
+   "who": "narr",
+   "text": "He waited for his own to get smaller.",
+   "how": "holding breath",
+   "pause": 0.7,
+   "view": "lamp",
+   "faces": {
+    "a": "worried",
+    "c": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "pair"
+  },
+  {
+   "who": "narr",
+   "text": "It never did.",
+   "how": "slow, warm surprise",
+   "pause": 0.8,
+   "view": "lamp",
+   "faces": {
+    "a": "shocked",
+    "c": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "pair"
+  },
+  {
+   "who": "narr",
+   "text": "Funny thing about a flame. You can give it away and keep it.",
+   "how": "smiling, close",
+   "pause": 0.7,
+   "view": "lamp",
+   "faces": {
+    "a": "happy",
+    "c": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "pair"
+  },
+  {
+   "who": "b",
+   "text": "Text somebody today. Just say hi.",
+   "how": "warm, plain",
+   "pause": 0.6,
+   "view": "bye",
+   "faces": {
+    "b": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  }
+ ],
+ "brand": "mot",
+ "dawn": 1,
+ "music": "warm",
+ "theme": 0,
+ "sources": [],
+ "lesson": {
+  "name": "Helping does not have to empty you",
+  "fact": "Sharing a small kindness can lift both people; it does not have to be big.",
+  "source": ""
+ },
+ "ingredients": {
+  "format": "reveal",
+  "lesson": "Helping does not have to empty you",
+  "shape": "THE SUM THAT DOES NOT ADD UP: half given away, more left",
+  "opener": "one quiet sentence",
+  "cast": "he-shared-his-last-light",
+  "place": "he-shared-his-last-light"
+ }
+}

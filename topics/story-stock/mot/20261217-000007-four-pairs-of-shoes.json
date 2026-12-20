@@ -1,0 +1,252 @@
+{
+ "slug": "four-pairs-of-shoes",
+ "title": "He was almost ready to start",
+ "hook": "Almost ready",
+ "plot": "A man keeps buying better running shoes instead of running, until his coach asks how far he has run, and one ugly lap does what four pairs of shoes could not.",
+ "description": "He had the shoes, the app, and the other shoes. There was one thing he had not tried.",
+ "summary": "A man keeps buying better running shoes instead of running, until his coach asks how far he has run, and one ugly lap does what four pairs of shoes could not.",
+ "tags": [
+  "motivation",
+  "procrastination",
+  "animation",
+  "stickman",
+  "getstarted"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "He wanted to start running.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.35,
+   "view": "desk",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "narr",
+   "text": "So he bought shoes.",
+   "how": "plain",
+   "pause": 0.3,
+   "view": "close",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a",
+   "pose": "hips"
+  },
+  {
+   "who": "narr",
+   "text": "Then he read about better shoes.",
+   "how": "dry",
+   "pause": 0.35,
+   "view": "desk",
+   "faces": {
+    "a": "thinking"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "a",
+   "text": "These have a spoon in them.",
+   "how": "reverent, dead serious",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a",
+   "pose": "talk"
+  },
+  {
+   "who": "b",
+   "text": "How far have you run?",
+   "how": "dry, rising out of nowhere",
+   "pause": 0.35,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "from": "box"
+  },
+  {
+   "who": "a",
+   "text": "In total?",
+   "how": "stalling",
+   "pause": 0.5,
+   "view": "two",
+   "faces": {
+    "a": "embarrassed",
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "b",
+   "text": "In total.",
+   "how": "flat",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "b": "bored"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "b"
+  },
+  {
+   "who": "a",
+   "text": "I walked fast in the shop.",
+   "how": "very small voice",
+   "pause": 0.7,
+   "view": "close",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "That night he ran to the corner and back.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.4,
+   "view": "run",
+   "faces": {
+    "a": "panic"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "narr",
+   "text": "It was ugly. It was four minutes.",
+   "how": "dry, fond",
+   "pause": 0.5,
+   "view": "run",
+   "faces": {
+    "a": "worried"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "rain": 1
+  },
+  {
+   "who": "narr",
+   "text": "It was more running than four pairs of shoes.",
+   "how": "slow, landing it",
+   "pause": 0.7,
+   "view": "run",
+   "faces": {
+    "a": "angry"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "rain": 1
+  },
+  {
+   "who": "a",
+   "text": "They're dirty now.",
+   "how": "out of breath, secretly proud",
+   "pause": 0.5,
+   "view": "two",
+   "faces": {
+    "a": "happy",
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "b",
+   "text": "Get something dirty today.",
+   "how": "dry; then the slightest pause",
+   "pause": 0.6,
+   "view": "bye",
+   "faces": {
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  }
+ ],
+ "brand": "mot",
+ "dawn": 1,
+ "music": "drive",
+ "theme": 0,
+ "sources": [],
+ "lesson": {
+  "name": "Preparing can be hiding",
+  "fact": "Preparing feels like progress, but only doing the thing gets it started.",
+  "source": ""
+ },
+ "ingredients": {
+  "format": "reveal",
+  "lesson": "Preparing can be hiding",
+  "shape": "THE RECEIPTS: he owns everything except one minute of it",
+  "opener": "one quiet sentence",
+  "cast": "four-pairs-of-shoes",
+  "place": "four-pairs-of-shoes"
+ }
+}

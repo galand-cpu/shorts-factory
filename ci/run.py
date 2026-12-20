@@ -26,6 +26,16 @@ SECRETS = ROOT / "config" / "secrets"
 GH = bool(os.environ.get("GITHUB_ACTIONS"))
 
 
+def _extra_logins() -> None:
+    """The Unstoppable Steps YouTube login travels inside worker.env as one base64 line."""
+    import base64
+    env, out = SECRETS / "worker.env", SECRETS / "youtube-token-mot.json"
+    if GH and env.exists() and not out.exists():
+        for ln in env.read_text(encoding="utf-8").splitlines():
+            if ln.startswith("YT_TOKEN_MOT_B64="):
+                out.write_bytes(base64.b64decode(ln.split("=", 1)[1].strip()))
+
+
 def _mask_secrets() -> None:
     vals = []
     env = SECRETS / "worker.env"
@@ -47,6 +57,7 @@ def _mask_secrets() -> None:
                 print(f"::add-mask::{v}", flush=True)
 
 
+_extra_logins()
 _mask_secrets()
 os.environ["WORKER_TOKEN"] = secrets.token_urlsafe(24)   # in-process only
 
@@ -513,6 +524,10 @@ def test_stories() -> int:
         from ci import voice_lab
         return voice_lab.design()
     import shutil
+    try:
+        log("Unstoppable Steps YouTube login works:", bool(youtube.check_channel("mot")))
+    except Exception as e:  # noqa: BLE001
+        log("Unstoppable Steps YouTube login NOT ready:", type(e).__name__, str(e)[:160])
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
     ready = sorted((ROOT / "brand" / "story" / "samples-mot" / "auto").glob("*.json"))
     plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself

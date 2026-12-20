@@ -22,7 +22,7 @@ SFX = ROOT / "brand" / "sfx"
 SR = 48000
 VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end"},
          "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"},
-         "mot": {"stairs", "push", "run", "fall", "getup", "crowd", "alone", "wall", "chain", "lift", "bed", "desk", "pop", "two", "close", "coach", "words", "count", "summit", "bye", "end"}}
+         "mot": {"stairs", "push", "run", "fall", "getup", "crowd", "alone", "wall", "chain", "lift", "bed", "desk", "pop", "two", "close", "coach", "words", "count", "summit", "bye", "end", "lamp", "seed", "hill", "bridge", "door"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
           "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"},
           "mot": {"track", "garage", "street", "hill", "bedroom", "kitchen"}}
@@ -146,7 +146,7 @@ def validate(s: dict, brand: str) -> dict:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
     if lines and lines[-1]["view"] not in ("end", "bye"):
         bad.append("the last line must use the end view")
-    views = [l["view"] + str(l.get("art") or l.get("col") or l.get("from") or "") + ("!" if l.get("win") or l.get("slip") else "") for l in lines]
+    views = [l["view"] + str(l.get("art") or l.get("col") or l.get("from") or l.get("part") or l.get("at") or "") + ("!" if l.get("win") or l.get("slip") or l.get("reveal") else "") for l in lines]
     if len(set(views)) < {"ntm": 5, "mot": 6}.get(brand, 4):
         bad.append(f"only {len(set(views))} kinds of shot")
     if any(views[i] == views[i + 1] == views[i + 2] == views[i + 3] for i in range(len(views) - 3)):
@@ -352,6 +352,10 @@ def mot_hits(l: dict, prev: dict, dur: float = 3.0) -> list:
         return [("whoosh", 0, .45), ("impact", .2, .3)]
     if v == "lift":
         return [("clank", .35, .4)]
+    if v == "bridge":
+        return [("impact", .65, .4)] if l.get("part") == "lay" else [("whoosh", .4, .4)] if l.get("part") == "drop" else [("whoosh", -.08, .25)] if l.get("part") == "cross" else []
+    if v in ("lamp", "hill") and l.get("reveal") or v == "seed" and l.get("part") in ("roots", "tree") or v == "door" and l.get("part") == "reveal":
+        return [("whoosh", .3, .45)]      # the big pull back
     if v == "push" and l.get("slip"):
         return [("whoosh", 0, .4)]
     return [("whoosh", -.08, .28)] if v != prev["view"] and v in ("coach", "words", "summit", "bye", "end", "crowd", "run", "count") else []
@@ -511,7 +515,7 @@ def make(s: dict, brand: str, d: Path) -> dict:
     (d / "script.json").write_text(json.dumps(s, indent=2, ensure_ascii=False), encoding="utf-8")
     build(s, brand, timing, d / "narration.wav", d / "project")
     _run([NPX, "--yes", HF, "check", "--json"], cwd=str(d / "project"), timeout=900)
-    _run([NPX, "--yes", HF, "render", "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)
+    _run([NPX, "--yes", HF, "render", *(["--fps", "60"] if brand == "mot" else []), "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)
     return {"voice_engine": engine, **looks_ok(d / "final.mp4", timing)}
 
 

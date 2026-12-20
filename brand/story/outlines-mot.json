@@ -140,5 +140,49 @@
    "a|two||He admits one thing.",
    "b|bye||Drop the excuse, do the tiny thing. Max 9 words."
   ]
+ ],
+ "reveal": [
+  [
+   "narr|seed|part=water,n=1|Day one: the small thing he starts, said as planting something. Concrete, from his life.",
+   "narr|seed|part=water,n=12|Day twelve: nothing to show for it. Two to four dry words.",
+   "narr|crowd||What people think of it. items = 2-3 things they say, max 2 words each.",
+   "a|close||What he is embarrassed about, deadpan.",
+   "b|pop||Ruth asks one odd, simple question about what he can see.",
+   "a|two||A short, confused answer.",
+   "b|close||Her second question, which quietly breaks his certainty. Not advice.",
+   "narr|seed|part=wait,n=40|Day forty, still nothing that he can see.",
+   "narr|seed|part=roots|Max 5 words. The picture shows what grew where he could not look.",
+   "narr|seed|part=water,n=41|He does the small thing again. Name it.",
+   "narr|seed|part=tree|Much later. One quiet line, max 6 words, about his real life now.",
+   "b|bye||The one small thing for the viewer today, dry. Max 8 words."
+  ],
+  [
+   "narr|hill|at=900|A good first day, in his own life. Max 5 words.",
+   "narr|hill|at=1700|The next day goes wrong. Short and dry, concrete.",
+   "narr|hill||The day after, also down. Short.",
+   "a|close||What he now believes about himself. Quiet, human.",
+   "a|two||He says what he wants to give up, concretely.",
+   "b|two||She agrees far too easily, and mentions one strange detail.",
+   "a|close||He does not understand the detail. A question.",
+   "b|close||Max 4 words. She makes him look back.",
+   "narr|hill|at=6150,reveal=1|Max 8 words. What the bad days were part of. The picture shows the whole climb.",
+   "a|close||Two to four words, amazed.",
+   "narr|desk||The next ordinary day. Something small and a bit silly, from his life.",
+   "b|bye||What to compare yourself with today. Max 9 words."
+  ],
+  [
+   "narr|wall|hits=2|He puts everything into one way of doing it. big = the wall's name, one word.",
+   "narr|door|part=spot|How little it changed. Very dry, max 6 words.",
+   "narr|wall|hits=3|So he does the same thing, harder. Concrete. Same big.",
+   "a|close||Proud and worn out: why he does not change anything.",
+   "b|pop||She asks whether it works.",
+   "a|two||A funny dodge instead of an answer.",
+   "b|close||Max 3 words: where to look.",
+   "narr|door|part=reveal|Max 6 words: the simpler way that was there all along, in his own life.",
+   "a|close||A small horrified question.",
+   "b|two||Her deadpan answer, max 5 words.",
+   "narr|door|part=go|What he does the simpler way, concretely.",
+   "b|bye||Same effort, other way: one thing for the viewer today. Max 9 words."
+  ]
  ]
 }

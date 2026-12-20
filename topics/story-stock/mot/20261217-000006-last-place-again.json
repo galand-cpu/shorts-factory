@@ -1,0 +1,254 @@
+{
+ "slug": "last-place-again",
+ "title": "He came last. Twice.",
+ "hook": "Last place",
+ "plot": "A runner finishes last in an empty stadium, returns a year later and finishes last again, and is the only one who knows why he is smiling.",
+ "description": "He finished last, two years in a row. Only one person knew what had changed.",
+ "summary": "A runner finishes last in an empty stadium, returns a year later and finishes last again, and is the only one who knows why he is smiling.",
+ "tags": [
+  "motivation",
+  "running",
+  "animation",
+  "stickman",
+  "selfimprovement"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "He came last.",
+   "how": "short, plain",
+   "pause": 0.4,
+   "view": "run",
+   "faces": {
+    "a": "worried"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "narr",
+   "text": "So last, they had switched off the lights.",
+   "how": "dry",
+   "pause": 0.5,
+   "view": "alone",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "pose": "stand"
+  },
+  {
+   "who": "a",
+   "text": "Did anyone see me finish?",
+   "how": "small, hoping the answer is no",
+   "pause": 0.35,
+   "view": "alone",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "pose": "stand"
+  },
+  {
+   "who": "b",
+   "text": "I did. I was asleep, but I did.",
+   "how": "deadpan, from out of nowhere",
+   "pause": 0.4,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "from": "bin"
+  },
+  {
+   "who": "a",
+   "text": "I was so slow.",
+   "how": "ashamed, laughing a little",
+   "pause": 0.35,
+   "view": "two",
+   "faces": {
+    "a": "embarrassed",
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "b",
+   "text": "How fast were you last year?",
+   "how": "casual",
+   "pause": 0.35,
+   "view": "close",
+   "faces": {
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "b"
+  },
+  {
+   "who": "a",
+   "text": "Last year I was on the couch.",
+   "how": "realising it as it is said",
+   "pause": 0.7,
+   "view": "close",
+   "faces": {
+    "a": "thinking"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "So he trained. In the rain. Badly.",
+   "how": "dry, building",
+   "pause": 0.5,
+   "view": "run",
+   "faces": {
+    "a": "angry"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "rain": 1
+  },
+  {
+   "who": "narr",
+   "text": "Next year, he came last again.",
+   "how": "plain",
+   "pause": 0.6,
+   "view": "run",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "narr",
+   "text": "Six minutes faster.",
+   "how": "quiet pride",
+   "pause": 0.7,
+   "view": "words",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [
+    "Six",
+    "minutes",
+    "faster"
+   ],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "narr",
+   "text": "Nobody noticed. He did.",
+   "how": "slow, warm",
+   "pause": 0.8,
+   "view": "alone",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "pose": "cheer"
+  },
+  {
+   "who": "narr",
+   "text": "He was the only one he was racing.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.7,
+   "view": "summit",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "pose": "stand"
+  },
+  {
+   "who": "b",
+   "text": "Beat last year. Ignore the rest.",
+   "how": "dry, kind",
+   "pause": 0.6,
+   "view": "bye",
+   "faces": {
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  }
+ ],
+ "brand": "mot",
+ "dawn": 1,
+ "music": "drive",
+ "theme": 0,
+ "sources": [],
+ "lesson": {
+  "name": "Compare with your own past",
+  "fact": "Your own earlier result is a fairer measure than other people's results.",
+  "source": ""
+ },
+ "ingredients": {
+  "format": "reveal",
+  "lesson": "Compare with your own past",
+  "shape": "SAME RESULT, DIFFERENT MAN",
+  "opener": "one quiet sentence",
+  "cast": "last-place-again",
+  "place": "last-place-again"
+ }
+}

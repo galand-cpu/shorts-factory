@@ -71,7 +71,8 @@ FORMATS["mot"] = [
     {"id": "coach", "music": "drive", "needs": ["pop"], "how": "COACH AMBUSH: Sam gives up in a funny, human way. Then coach Ruth pops out of somewhere absurd and takes him apart with short dry questions. He argues. She gives him one small thing to do. He does it. The narrator speaks 2 to 4 lines."},
     {"id": "fable", "music": "drive", "needs": [], "how": "FABLE: the narrator tells a tiny tale about Sam and ONE object (a rock, a wall, a staircase, a chain). It happens again and again, each time a little different, until the reader sees the point before it is said. Dry humour. Ruth may turn up once."},
     {"id": "days", "music": "drive", "needs": ["count"], "how": "DAY COUNT: we jump through the days (Day 1, Day 4, Day 5...). Mostly small, funny, unglamorous moments. One day goes badly. Then a count shot carries us forward. The last day is quietly different from day 1."},
-    {"id": "argument", "music": "drive", "needs": [], "how": "THE ARGUMENT: Sam argues with Ruth from the first line. Every excuse is cleverer than the last and every answer is shorter than the last. He loses by winning the argument and noticing it did not help. The narrator speaks at most 2 lines."}]
+    {"id": "argument", "music": "drive", "needs": [], "how": "THE ARGUMENT: Sam argues with Ruth from the first line. Every excuse is cleverer than the last and every answer is shorter than the last. He loses by winning the argument and noticing it did not help. The narrator speaks at most 2 lines."},
+    {"id": "reveal", "music": "warm", "needs": [], "how": "THE REVEAL: a quiet little tale told mostly by the narrator with ONE object and very few words (most lines 3-8 words). Everything looks like failure from where Sam stands. Then the picture pulls back and shows what he could not see, and the first line suddenly means something else. Never explain the point; the picture does it. Warm, dry, never preachy. Ruth only asks short questions."}]
 
 STR, NUM, INT, BOOL = {"type": "STRING"}, {"type": "NUMBER"}, {"type": "INTEGER"}, {"type": "BOOLEAN"}
 LIST = {"type": "ARRAY", "items": STR}
@@ -178,6 +179,11 @@ GUIDE["mot"] = """SHOTS (view) you can use. Sam is a white stick man (a), Ruth i
 - words: 2-3 single words slam onto the screen one by one (items), exactly as they are spoken.
 - count: a number races upward while Sam runs. start and stop are both required numbers (e.g. start 4, stop 30), big = what is counted (1 word, e.g. Day).
 - summit: Sam on a mountain top with a flag at sunrise. Only near the end.
+- seed: Sam waters a bare patch of ground; part roots shows what grows underneath, part tree shows it above the ground.
+- hill: Sam walks a path that goes up and down; with reveal the picture pulls back to the whole mountain.
+- lamp: Sam walks in the dark with one small lamp; with reveal we see everybody who follows his light.
+- door: the wall Sam kept hitting, seen from the front; part reveal shows the open door beside it.
+- bridge: Sam lays one plank at a time over a huge gap; part cross shows other people using it.
 - bye: the LAST line only, always Ruth, to the viewer."""
 
 CLIP_NOTE = '''
@@ -236,6 +242,8 @@ def _follow_outline(s: dict, p: dict) -> None:
     for l, x in zip(s["lines"], p["outline"]):
         l["who"], l["view"], flags, _ = x.split("|", 3)
         for k in ("win", "slip", "fail", "rain", "together", "hits", "step", "pose"):
+            l.pop(k, None)
+        for k in ("part", "at", "planks", "reveal", "n"):
             l.pop(k, None)
         for f in filter(None, flags.split(",")):
             k, v = f.split("=")
@@ -462,7 +470,7 @@ def prepare_mot(s: dict, p: dict) -> None:
             hour = re.search(r"\b(one|two|three|four|five|six|seven|ten|eleven|[1-9]|1[01]) ?a\.?m", l["text"].lower())
             names = dict(one=1, two=2, three=3, four=4, five=5, six=6, seven=7, ten=10, eleven=11)
             l["time"] = f"{names.get(hour[1], hour[1])}:00" if hour else "3:00" if "midnight" in l["text"].lower() else "5:30"
-        if v in ("stairs", "alone", "two", "close", "bed", "desk", "getup", "run", "fall", "pop", "summit", "crowd", "lift", "bye"):
+        if v in ("stairs", "alone", "two", "close", "bed", "desk", "getup", "run", "fall", "pop", "summit", "crowd", "lift", "bye", "seed", "hill", "lamp", "door", "bridge"):
             l["big"] = ""
         if v in ("push", "chain", "wall") and not l["big"]:
             l["big"] = next((x["big"] for x in reversed(s["lines"][:n]) if x.get("big") and x.get("view") in ("push", "chain", "wall")), "Later")
