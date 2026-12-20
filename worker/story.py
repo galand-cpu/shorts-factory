@@ -362,6 +362,16 @@ def mot_hits(l: dict, prev: dict, dur: float = 3.0) -> list:
     return [("whoosh", -.08, .28)] if v != prev["view"] and v in ("coach", "words", "summit", "bye", "end", "crowd", "run", "count") else []
 
 
+def riser(sec: float = 1.2) -> np.ndarray:
+    """A soft rising swell made here (no file): a sine glide and airy noise that grow, then stop on the cue."""
+    n = int(sec * SR)
+    k = np.linspace(0, 1, n, dtype="float64")
+    tone = np.sin(2 * np.pi * np.cumsum(180 + 520 * k ** 2) / SR)
+    air = np.convolve(np.random.default_rng(11).normal(0, 1, n), np.ones(9) / 9, "same")
+    y = (tone * .5 + air * .35 * k) * k ** 2.2
+    return (y / max(1e-9, float(np.abs(y).max())) * .9).astype("float32")
+
+
 def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
     lines, t, clips, loud = s["lines"], .12, [], []
     for i in range(len(lines)):      # how loud each line was spoken, so a whisper can stay quieter than a shout
@@ -400,6 +410,8 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
             for f, off, v in mot_hits(l, lines[i - 1], (clips[i + 1][0] if i + 1 < len(clips) else total) - at):
                 put(fx, at + off, _load(SFX / f"{f}.wav"), v)
             continue
+        elif s.get("cine"):
+            pass
         elif l["view"] in HITS and l["view"] != lines[i - 1]["view"]:
             f, off, v = HITS[l["view"]]
             put(fx, at + off, _load(SFX / f"{f}.wav"), v if not (f == "truck" and (l.get("count") or {}).get("item", "truck") != "truck") else .12)
@@ -408,6 +420,10 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
         if l["view"] == "clock":
             put(fx, at, _load(SFX / "clock.wav")[: int((len(clips[i][1]) / SR + l["pause"]) * SR)], .5)
         prev = hud or prev
+    if s.get("cine"):      # sound locked to the camera's cuts (whip = whoosh, smash = hit, a riser leads into the payoff light)
+        from .cine import sounds
+        for i, f, off, v in sounds(s["cine"]):
+            put(fx, clips[i][0] + off, riser() if f == "riser" else _load(SFX / f"{f}.wav"), v)
     bed = music(total, s.get("music") or {"ntm": "playful", "mot": "drive"}.get(brand, "tense"), sum(map(ord, s["slug"])))
     room = np.convolve(np.random.default_rng(3).normal(0, 1, n), np.ones(24) / 24, "same")
     bed = bed + (.035 * room / max(1e-9, float(np.abs(room).std()))).astype("float32")      # room sound: pauses are never dead silent
@@ -509,6 +525,10 @@ def make(s: dict, brand: str, d: Path) -> dict:
     """Story -> d/final.mp4 (before the shared QA in pipeline.run_job). Raises if any check fails."""
     from .pipeline import HF, NPX
     (d / "voice").mkdir(parents=True, exist_ok=True)
+    if brand == "ntm" and not s.get("cine"):      # the cinematographer: a camera move, transition and effect per line
+        from . import cine
+        s["cine"] = cine.plan(s, brand)
+        cine.remember(s, brand)
     engine = make_voices(s, brand, d / "voice")
     timing = mix(s, brand, d / "voice", d / "narration.wav")
     (d / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")

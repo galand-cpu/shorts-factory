@@ -160,14 +160,17 @@ const VIEW={two:act,solo:act,dream:act,
  end:(t,k,l)=>cam(t,1.03+.02*out(seg(k,0,3)),540,860,()=>{wash();glow(540,760,760,.10);floor();at(540,G,1.6,0,()=>brain(t,{mood:face(l,'brain','smug'),hat:l.hat,arms:[[-120,-40],[l.prop?150:180,l.prop?-110:-250+Math.sin(t*5)*30]]}));if(l.prop)at(805,G-196,1,Math.sin(t*2)*.04,()=>prop(t,l.prop));const z=pop(k,.15);if(z>0)at(540,330,z,0,()=>{glowT('NOTICE THE MIND',0,0,108,CHALK);lab('@noticethemind',0,92,50,ASH)})})};
 function prop(t,s){if(s=='phone')rr(-34,-60,68,122,14,INK,CHALK,7);else if(s=='cake'){path([[-60,30],[60,30],[60,-30]],W2,CHALK,7);ln([[-44,22],[60,-6]],CHALK,5)}else if(s=='coffee'){rr(-42,-40,76,84,12,W2,CHALK,7);curve([[34,-20],[68,2],[34,24]],CHALK,7);curve([[-8,-56],[6,-80],[-8,-104]],ASH,5)}else if(s=='trophy'){path([[-48,-64],[48,-64],[24,14],[-24,14]],W2,CHALK,7);ln([[0,14],[0,44]],CHALK,9);ln([[-32,46],[32,46]],CHALK,10)}else if(s=='book'){rr(-76,-40,76,84,5,W2,CHALK,7);rr(0,-40,76,84,5,W2,CHALK,7)}else pot(0,50,t)}
 // ---- from picture to picture: people scenes glide inside one room; everything else moves through a soft push
-const draw=(t,i)=>(VIEW[LN[i].view]||act)(t,Math.max(0,t-LINES[i].s+.1),LN[i],i),TR=.4;
+const drawn=(t,i)=>(VIEW[LN[i].view]||act)(t,Math.max(0,t-LINES[i].s+.1),LN[i],i),TR=.4;
 function wrap(s,z,max){c.font=`700 ${z}px Oswald`;if(c.measureText(s).width<=max)return[s];const w=s.split(' ');let best=[s],d=1e9;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),q=Math.max(c.measureText(a).width,c.measureText(b).width);if(q<d){d=q;best=[a,b]}}return best}
-function scene(t){const i=idx(t),u=t-(LINES[i].s-.1),a=LN[i-1],b=LN[i],same=a&&a.view==b.view&&a.place==b.place&&(b.view=='walk'||b.view=='quiz'),IN=/brain|head|dream|bed/;
-  if(i>0&&u<TR&&!joined(i)&&!same){const q=u/TR,e=q<.5?4*q*q*q:1-Math.pow(2-2*q,3)/2,inn=IN.test(b.view);
-    if(inn||IN.test(a.view)){const first=q<.45,k=first?q/.45:(q-.45)/.55,z=first?lerp(1,inn?1.5:.86,k*k):lerp(inn?.84:1.22,1,out(k));hold(()=>{c.translate(540,640);c.scale(z,z);c.translate(-540,-640);draw(t,first?i-1:i)});c.fillStyle=`rgba(10,10,14,${first?k*k:Math.pow(1-k,2)})`;c.fillRect(0,0,W,H)}
+function scene(t){const i=idx(t),u=t-(LINES[i].s-.1),a=LN[i-1],b=LN[i],same=a&&a.view==b.view&&a.place==b.place&&(b.view=='walk'||b.view=='quiz'),IN=/brain|head|dream|bed/,
+    pl=CINE.plan(i),tr=pl?pl.tr:i>0&&!joined(i)&&!same?(IN.test(b.view)||IN.test(a.view)?'zoom':'slide'):'none',L=CINE.len(tr),draw=(t,j)=>CINE.shoot(t,j,()=>drawn(t,j));
+  if(i>0&&L&&u<L){const q=u/L,e=q<.5?4*q*q*q:1-Math.pow(2-2*q,3)/2,inn=IN.test(b.view);
+    if(!/zoom|slide/.test(tr))CINE.mix(tr,q,()=>draw(t,i-1),()=>draw(t,i),i);
+    else if(tr=='zoom'){const first=q<.45,k=first?q/.45:(q-.45)/.55,z=first?lerp(1,inn?1.5:.86,k*k):lerp(inn?.84:1.22,1,out(k));hold(()=>{c.translate(540,640);c.scale(z,z);c.translate(-540,-640);draw(t,first?i-1:i)});c.fillStyle=`rgba(10,10,14,${first?k*k:Math.pow(1-k,2)})`;c.fillRect(0,0,W,H)}
     else{const s=i%2?1:-1,put=(o,f)=>hold(()=>{c.translate(o,0);c.beginPath();c.rect(0,0,W,H);c.clip();f()});put(-s*W*e,()=>draw(t,i-1));put(s*W*(1-e),()=>draw(t,i))}}
   else draw(t,i);
+  CINE.fx(t,i,u);
   let g=c.createLinearGradient(0,1270,0,1560);g.addColorStop(0,'rgba(10,10,14,0)');g.addColorStop(.45,'rgba(10,10,14,.86)');g.addColorStop(1,'rgba(10,10,14,.96)');c.fillStyle=g;c.fillRect(0,1260,W,H);
   g=c.createRadialGradient(540,800,560,540,860,1150);g.addColorStop(0,'rgba(6,6,9,0)');g.addColorStop(1,'rgba(6,6,9,.6)');c.fillStyle=g;c.fillRect(0,0,W,H);
   if(i==0&&STORY.hook&&!/quiz|title|check|clock|wild|news/.test(b.view))wrap(STORY.hook.toUpperCase(),112,940).forEach((r,n)=>{c.globalAlpha=lerp(.5,1,out(seg(t,0,.25)));glowT(r,540,(/bed|head|dream/.test(b.view)?185:190)+n*124,112,CHALK,940);c.globalAlpha=1});
-  says(t)}
+  says(t);CINE.grain(t)}
