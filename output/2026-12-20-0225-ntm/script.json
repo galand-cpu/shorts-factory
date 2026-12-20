@@ -1,0 +1,205 @@
+{
+  "title": "Why Your Teen Hates Dinner",
+  "description": "A parent assumes the worst about their teenager's silent meals. Confirmation bias makes every single sign point to disaster.",
+  "tags": [
+    "psychology",
+    "notice the mind",
+    "confirmation bias",
+    "comedy"
+  ],
+  "hook": "She is plotting your doom.",
+  "plot": "A parent misreads a teenager's silence as pure hatred until one tiny detail flips the entire scene.",
+  "people": {
+    "a": {
+      "name": "Arthur",
+      "voice": "ntm_him",
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Maya",
+      "voice": "ntm_her",
+      "hair": "curly",
+      "hair_color": 4,
+      "outfit": "hoodie",
+      "skin": 2,
+      "top": "green",
+      "beard": false
+    }
+  },
+  "lines": [
+    {
+      "who": "a",
+      "text": "She wants me dead.",
+      "how": "whispering nervously",
+      "pause": 0.1,
+      "view": "solo",
+      "items": [],
+      "focus": "a",
+      "hat": "none",
+      "place": "livingroom",
+      "prop": "coffee",
+      "faces": {
+        "a": "smug"
+      }
+    },
+    {
+      "who": "b",
+      "text": "Pass the salt.",
+      "how": "flatly",
+      "pause": 0.8,
+      "view": "two",
+      "items": [],
+      "faces": {
+        "a": "panic",
+        "b": "bored"
+      },
+      "place": "livingroom",
+      "prop": "coffee"
+    },
+    {
+      "who": "brain",
+      "text": "It's poison! She bought it on dark web 3.",
+      "how": "shouting wildly",
+      "pause": 0.2,
+      "view": "brain",
+      "items": [],
+      "faces": {
+        "brain": "panic"
+      },
+      "hat": "helmet",
+      "place": "control"
+    },
+    {
+      "who": "a",
+      "text": "You never talk to me anymore.",
+      "how": "hurt",
+      "pause": 0.7,
+      "view": "solo",
+      "items": [],
+      "focus": "a",
+      "hat": "none",
+      "place": "livingroom",
+      "prop": "coffee",
+      "faces": {
+        "a": "sad"
+      }
+    },
+    {
+      "who": "b",
+      "text": "I am eating soup, dad.",
+      "how": "sighing deeply",
+      "pause": 0.3,
+      "view": "solo",
+      "items": [],
+      "focus": "b",
+      "hat": "none",
+      "place": "livingroom",
+      "prop": "coffee",
+      "faces": {
+        "b": "calm"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Confirmation bias. Once we believe something, we notice what fits.",
+      "how": "calmly explaining",
+      "pause": 0.2,
+      "view": "title",
+      "items": [
+        "She hates you",
+        "She likes soup"
+      ],
+      "big": "Confirmation Bias",
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Wait. You made this for me?",
+      "how": "realizing",
+      "pause": 0.5,
+      "view": "split",
+      "items": [
+        "Old way: threat",
+        "New way: gift"
+      ],
+      "place": "livingroom",
+      "place2": "kitchen",
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "It took 3 hours, seriously.",
+      "how": "smiling softly",
+      "pause": 0.4,
+      "view": "two",
+      "items": [],
+      "faces": {
+        "a": "shocked",
+        "b": "happy"
+      },
+      "place": "livingroom",
+      "prop": "coffee"
+    },
+    {
+      "who": "narr",
+      "text": "Looking for one thing that would prove you wrong helps.",
+      "how": "guiding",
+      "pause": 0.3,
+      "view": "check",
+      "items": [
+        "ok: She made soup",
+        "x: She is evil"
+      ],
+      "big": "Check the facts",
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "A trap! The croutons are tiny clay bricks!",
+      "how": "panicking",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "hat": "detective",
+      "prop": "plant",
+      "place": "livingroom",
+      "faces": {}
+    }
+  ],
+  "slug": "why-your-teen-hates-dinner",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 7,
+    "fix": "Speed up the pacing between lines so it feels punchier. Make the dad's final punchline land harder by cutting the soup line earlier."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 4,
+  "ingredients": {
+    "format": "twist",
+    "lesson": "confirmation",
+    "shape": "SPLIT: the same moment lived twice, once the old way and once the new way.",
+    "opener": "start with a whispered confession",
+    "cast": "a parent and a teenager",
+    "place": "livingroom"
+  },
+  "lesson": {
+    "id": "confirmation",
+    "name": "Confirmation bias",
+    "fact": "Once we believe something, we notice what fits and skip what doesn't. Looking for one thing that would prove you wrong helps.",
+    "source": "Nickerson (1998) review"
+  },
+  "summary": "A parent misreads a teenager's silence as pure hatred until one tiny detail flips the entire scene.",
+  "sources": [
+    "Nickerson (1998) review"
+  ],
+  "writer_tries": 4
+}

@@ -1,0 +1,25 @@
+{
+  "job_id": "2026-12-20-0225-ntm",
+  "brand": "ntm",
+  "status": "ready",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "3BCF9B",
+  "created": "2026-12-20T02:25:14",
+  "given_script": true,
+  "ideaId": "story-why-your-teen-hates-dinner",
+  "updated": "2026-12-20T02:39:26",
+  "title": "Why Your Teen Hates Dinner",
+  "summary": "A parent misreads a teenager's silence as pure hatred until one tiny detail flips the entire scene.",
+  "sources": [
+    "Nickerson (1998) review"
+  ],
+  "slug": "why-your-teen-hates-dinner",
+  "voice_engine": "qwen",
+  "shots": 10,
+  "shot_change": 73.6,
+  "kind": "story",
+  "plot": "A parent misreads a teenager's silence as pure hatred until one tiny detail flips the entire scene.",
+  "duration_s": 29.3,
+  "lufs": -14.0
+}
