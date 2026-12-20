@@ -1,0 +1,203 @@
+{
+  "title": "It Passed in July. It Shattered in January.",
+  "slug": "it-passed-in-july-it-shattered-in-january",
+  "hook": "It passed every test. In July.",
+  "plot": "A pail shatters on a frozen dock; the story rewinds to the summer meeting where nobody asked how cold it would get.",
+  "description": "A pail that passed every test in summer breaks on a winter dock. The grade was never chosen for the cold.",
+  "tags": [
+    "plastic resin",
+    "polypropylene",
+    "impact copolymer",
+    "cold weather",
+    "packaging"
+  ],
+  "people": {
+    "a": {
+      "name": "Marsh",
+      "voice": "cpf_buyer",
+      "role": "buyer",
+      "light": "warm",
+      "hair": "long",
+      "glasses": false,
+      "beard": false
+    },
+    "b": {
+      "name": "Kowalski",
+      "voice": "cpf_driver",
+      "role": "driver",
+      "light": "cool",
+      "hair": "short",
+      "beard": true
+    }
+  },
+  "lines": [
+    {
+      "who": "b",
+      "text": "I set it down. It just exploded.",
+      "how": "shaken, deep",
+      "view": "test",
+      "pause": 0.4,
+      "items": [],
+      "kind": "drop",
+      "item": "bucket",
+      "tone": "bad",
+      "stamp": "Shattered",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "That pail passed every test we ran.",
+      "how": "tight, defensive",
+      "view": "talk",
+      "pause": 0.2,
+      "items": [],
+      "place": "office",
+      "phone": "hand",
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "Did you test it out here?",
+      "how": "dry, cold",
+      "view": "talk",
+      "pause": 0.9,
+      "items": [],
+      "place": "yard",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Go back six months.",
+      "how": "low",
+      "view": "clock",
+      "pause": 0.4,
+      "items": [],
+      "place": "office",
+      "value": "6 MONTHS",
+      "big": "Earlier",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Homopolymer is stiff, and it is cheaper. Approve it.",
+      "how": "brisk, pleased",
+      "view": "doc",
+      "pause": 0.2,
+      "items": [
+        "Grade|Homopolymer PP",
+        "Drop test|Passed",
+        "Coldest day|blank"
+      ],
+      "place": "meeting",
+      "big": "Grade approval",
+      "stamp": "Approved",
+      "tone": "good",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "One box was empty. Nobody stopped.",
+      "how": "quiet, ominous",
+      "view": "doc",
+      "pause": 0.6,
+      "items": [
+        "Grade|Homopolymer PP",
+        "Coldest day|blank"
+      ],
+      "place": "meeting",
+      "faces": {},
+      "tone": "bad",
+      "big": "Grade approval",
+      "stamp": ""
+    },
+    {
+      "who": "narr",
+      "text": "Homopolymer gets brittle in freezing temperatures.",
+      "how": "clear, grave",
+      "view": "line",
+      "pause": 0.2,
+      "items": [],
+      "item": "bucket",
+      "tone": "bad",
+      "big": "First frost",
+      "stamp": "Cracked",
+      "place": "meeting",
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "So what should have been in my truck?",
+      "how": "blunt",
+      "view": "talk",
+      "pause": 0.2,
+      "items": [],
+      "place": "yard",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Impact copolymer. It keeps its toughness in the cold.",
+      "how": "quiet, owning it",
+      "view": "versus",
+      "pause": 0.5,
+      "items": [
+        "Homopolymer|BRITTLE",
+        "Impact PP|TOUGH"
+      ],
+      "tone": "",
+      "place": "yard",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Ask these before you approve a grade.",
+      "how": "direct",
+      "view": "list",
+      "pause": 0.2,
+      "items": [
+        "How cold will it get?|Yard, truck and customer dock",
+        "Tested at that cold?|Room temperature proves little"
+      ],
+      "big": "Before winter",
+      "place": "yard",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Or send CanPolymer your grade, volume and city.",
+      "how": "calm",
+      "view": "end",
+      "pause": 0.2,
+      "items": [],
+      "place": "yard",
+      "faces": {}
+    }
+  ],
+  "facts": [
+    "Homopolymer PP gets brittle in freezing temperatures. Impact copolymer PP keeps much more of its toughness in the cold, so parts used or shipped in winter usually need it."
+  ],
+  "example": true,
+  "brand": "cpf",
+  "music": "tense",
+  "theme": 4,
+  "ingredients": {
+    "format": "rewind",
+    "lesson": "cold-impact",
+    "shape": "DEADLINE: a truck leaves in minutes and one document is missing.",
+    "opener": "start with a part breaking",
+    "cast": "buyer (a) and salesman (b)",
+    "place": "yard"
+  },
+  "lesson": {
+    "id": "cold-impact",
+    "name": "Homopolymer PP in the cold",
+    "fact": "Homopolymer PP gets brittle in freezing temperatures. Impact copolymer PP keeps much more of its toughness in the cold, so parts used or shipped in winter usually need it.",
+    "source": "Resin data sheets"
+  },
+  "summary": "A pail shatters on a frozen dock; the story rewinds to the summer meeting where nobody asked how cold it would get.",
+  "sources": [
+    "Resin data sheets"
+  ],
+  "writer_tries": 1
+}
