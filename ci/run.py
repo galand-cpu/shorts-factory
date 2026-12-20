@@ -531,6 +531,10 @@ def test_stories() -> int:
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
     ready = sorted((ROOT / "brand" / "story" / "samples-mot" / "auto").glob("*.json"))
     plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
+    chosen = ROOT / "ci" / "test-plan.txt"      # the scripts to preview, one path per line; when it exists nothing else is rendered
+    if chosen.exists():
+        plan, want = [(x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+    log("TEST PLAN:", ", ".join(f"{b} {f.stem}" for b, f in plan) or "stockpile")
     keep = ROOT / "output" / "_mot-scripts"
     keep.mkdir(parents=True, exist_ok=True)
     from worker import writer
@@ -550,9 +554,6 @@ def test_stories() -> int:
         return 0 if plan else 1
     if not plan:
         plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
-        chosen = ROOT / "ci" / "test-plan.txt"      # optional: the scripts to preview, one path per line
-        if chosen.exists():
-            plan = [(x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()]
     for brand, f in plan:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
