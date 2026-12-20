@@ -3201,5 +3201,107 @@
 "wanted",
 "you"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-20",
+"title": "What happens when you pass the spark",
+"slug": "what-happens-when-you-pass-the-spark",
+"plot": "candle film: He held one flame. / He gave it away. / His own light stayed the same. / Thousands of fires started by one.",
+"format": "film",
+"lesson": "share-light",
+"shape": "candle",
+"opener": "dark",
+"cast": "he",
+"place": "candle",
+"words_said": "He held one flame. / He gave it away. / His own light stayed the same. / Thousands of fires started by one.",
+"names": [
+"He"
+],
+"plot_words": [
+"away",
+"candle",
+"film",
+"fires",
+"flame",
+"gave",
+"held",
+"light",
+"one",
+"own",
+"same",
+"started",
+"stayed",
+"thousands"
+],
+"text_words": [
+"away",
+"fires",
+"flame",
+"gave",
+"held",
+"light",
+"one",
+"own",
+"same",
+"started",
+"stayed",
+"thousands"
+]
+},
+{
+"brand": "mot",
+"date": "2026-12-20",
+"title": "What grows before you see it",
+"slug": "what-grows-before-you-see-it",
+"plot": "seed film: He poured a little water. / Just dirt. / Still nothing here. / Deep in the dark something huge grew. / Trust what is hidden.",
+"format": "film",
+"lesson": "roots-first",
+"shape": "seed",
+"opener": "dark",
+"cast": "he",
+"place": "seed",
+"words_said": "He poured a little water. / Just dirt. / Still nothing here. / Deep in the dark something huge grew. / Trust what is hidden.",
+"names": [
+"He"
+],
+"plot_words": [
+"dark",
+"deep",
+"dirt",
+"film",
+"grew",
+"here",
+"hidden",
+"huge",
+"just",
+"little",
+"nothing",
+"poured",
+"seed",
+"something",
+"still",
+"trust",
+"water",
+"what"
+],
+"text_words": [
+"dark",
+"deep",
+"dirt",
+"grew",
+"here",
+"hidden",
+"huge",
+"just",
+"little",
+"nothing",
+"poured",
+"something",
+"still",
+"trust",
+"water",
+"what"
+]
 }
 ]
