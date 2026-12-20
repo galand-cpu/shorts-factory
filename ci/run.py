@@ -452,9 +452,15 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     stock = sorted((STORY_STOCK / brand).glob("*.json"))
     if ready:
         s = ready
-    elif stock:      # written earlier, so an AI outage today doesn't matter
-        s = json.loads(stock[0].read_text(encoding="utf-8"))
-        stock[0].unlink()
+    elif stock:      # written earlier, so an AI outage today doesn't matter; the one least like the last videos goes first
+        recent = []
+        for p in sorted((ROOT / "output").glob("*/script.json"), reverse=True)[:40]:
+            x = json.loads(p.read_text(encoding="utf-8"))
+            if x.get("brand") == brand and x.get("ingredients"):
+                recent.append(x)
+        take = writer.most_different(stock, recent)
+        s = json.loads(take.read_text(encoding="utf-8"))
+        take.unlink()
     else:
         s = write_story(brand, fmt)
         writer.remember(s)
@@ -527,7 +533,12 @@ def test_stories() -> int:
     if MOT_WRITE_ONLY:
         log(f"{len(plan)} of {len(want)} scripts written")
         return 0 if plan else 1
-    for brand, f in plan[:4]:
+    if not plan:
+        plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
+        chosen = ROOT / "ci" / "test-plan.txt"      # optional: the scripts to preview, one path per line
+        if chosen.exists():
+            plan = [(x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()]
+    for brand, f in plan:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
             d = pipeline.job_dir(job["job_id"])

@@ -1,0 +1,197 @@
+{
+ "title": "It Has Been Beeping for Eleven Days",
+ "slug": "it-has-been-beeping-for-eleven-days",
+ "hook": "Do not go upstairs",
+ "plot": "A smoke alarm beeps for eleven days in a shared house because each roommate is certain the other one is handling it.",
+ "description": "A tiny beep. A whole house that heard it. The reason nobody moved is stranger than the noise.",
+ "tags": [
+  "psychology",
+  "notice the mind",
+  "human behavior",
+  "comedy",
+  "bystander effect"
+ ],
+ "people": {
+  "a": {
+   "name": "Dax",
+   "voice": "ntm_him",
+   "hair": "messy",
+   "hair_color": 1,
+   "skin": 2,
+   "top": "green",
+   "outfit": "hoodie"
+  },
+  "b": {
+   "name": "Imani",
+   "voice": "ntm_her",
+   "hair": "curly",
+   "hair_color": 0,
+   "skin": 4,
+   "top": "yellow",
+   "outfit": "plain",
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "In this house, something is beeping.",
+   "how": "low, film trailer voice",
+   "pause": 0.5,
+   "view": "clock",
+   "place": "livingroom",
+   "items": [],
+   "big": "Day 1",
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "Did you hear that?",
+   "how": "whispering, nervous",
+   "pause": 0.2,
+   "view": "two",
+   "place": "livingroom",
+   "items": [],
+   "faces": {
+    "a": "worried",
+    "b": "bored"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Hear what?",
+   "how": "flat, clearly lying",
+   "pause": 0.5,
+   "view": "solo",
+   "place": "livingroom",
+   "items": [],
+   "focus": "b",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "They heard it at breakfast. They heard it in their dreams.",
+   "how": "ominous trailer voice",
+   "pause": 0.2,
+   "view": "clock",
+   "place": "bedroom",
+   "items": [],
+   "big": "Day 11",
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "It's a ghost! A very punctual ghost!",
+   "how": "panicked",
+   "pause": 0.3,
+   "view": "brain",
+   "place": "control",
+   "items": [],
+   "hat": "helmet",
+   "faces": {
+    "brain": "panic"
+   }
+  },
+  {
+   "who": "a",
+   "text": "It is the smoke alarm. It needs a battery.",
+   "how": "tired",
+   "pause": 0.2,
+   "view": "solo",
+   "place": "kitchen",
+   "items": [],
+   "focus": "a",
+   "faces": {
+    "a": "bored"
+   }
+  },
+  {
+   "who": "b",
+   "text": "I know. I thought you were doing it.",
+   "how": "surprised",
+   "pause": 0.2,
+   "view": "two",
+   "place": "kitchen",
+   "items": [],
+   "faces": {
+    "a": "shocked",
+    "b": "shocked"
+   }
+  },
+  {
+   "who": "a",
+   "text": "I thought you were doing it!",
+   "how": "outraged",
+   "pause": 0.6,
+   "view": "two",
+   "place": "kitchen",
+   "items": [],
+   "faces": {
+    "a": "angry",
+    "b": "embarrassed"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "When everyone could act, everyone waits. So ask one person, by name.",
+   "how": "warm, clear",
+   "pause": 0.3,
+   "view": "title",
+   "place": "kitchen",
+   "items": [
+    "Everyone heard it",
+    "Nobody owned it"
+   ],
+   "big": "The bystander effect",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "Dax. Battery. Today.",
+   "how": "dry, pointed",
+   "pause": 0.5,
+   "view": "solo",
+   "place": "kitchen",
+   "items": [],
+   "focus": "b",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Problem solved. Now, who is watering the plant?",
+   "how": "smug, then worried",
+   "pause": 0.2,
+   "view": "end",
+   "place": "livingroom",
+   "items": [],
+   "prop": "plant",
+   "faces": {}
+  }
+ ],
+ "brand": "ntm",
+ "music": "tense",
+ "theme": 0,
+ "ingredients": {
+  "format": "horror",
+  "lesson": "bystander",
+  "shape": "ghost noise in a shared house",
+  "opener": "start with a whispered confession",
+  "cast": "two roommates",
+  "place": "kitchen"
+ },
+ "lesson": {
+  "id": "bystander",
+  "name": "Diffusion of responsibility",
+  "fact": "When many people could help, each one can feel less responsible. Asking one specific person makes help more likely.",
+  "source": "Darley & Latane (1968)"
+ },
+ "summary": "A smoke alarm beeps for eleven days in a shared house because each roommate is certain the other one is handling it.",
+ "sources": [
+  "Darley & Latane (1968)"
+ ],
+ "writer_tries": 1
+}

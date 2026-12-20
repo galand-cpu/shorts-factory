@@ -1,0 +1,207 @@
+{
+ "title": "He Was Four Minutes Late. She Built a Case.",
+ "slug": "he-was-four-minutes-late-she-built-a-case",
+ "hook": "Four minutes. Explain.",
+ "plot": "A friend interrogates another for being four minutes late, until it turns out she only just sat down herself.",
+ "description": "An interrogation over four missing minutes. Then the detective gets asked one question.",
+ "tags": [
+  "psychology",
+  "notice the mind",
+  "human behavior",
+  "comedy",
+  "attribution error"
+ ],
+ "people": {
+  "a": {
+   "name": "Jonah",
+   "voice": "ntm_him",
+   "hair": "cap",
+   "hair_color": 1,
+   "skin": 2,
+   "top": "blue",
+   "outfit": "hoodie"
+  },
+  "b": {
+   "name": "Petra",
+   "voice": "ntm_her",
+   "hair": "short",
+   "hair_color": 4,
+   "skin": 1,
+   "top": "red",
+   "outfit": "suit",
+   "glasses": true,
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "b",
+   "text": "Where were you at seven?",
+   "how": "cold detective",
+   "pause": 0.5,
+   "view": "solo",
+   "place": "cafe",
+   "items": [],
+   "focus": "b",
+   "faces": {
+    "b": "angry"
+   }
+  },
+  {
+   "who": "a",
+   "text": "On the bus. There was traffic.",
+   "how": "nervous",
+   "pause": 0.2,
+   "view": "two",
+   "place": "cafe",
+   "items": [],
+   "faces": {
+    "a": "worried",
+    "b": "angry"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Traffic. How convenient.",
+   "how": "dripping with suspicion",
+   "pause": 0.3,
+   "view": "two",
+   "place": "cafe",
+   "items": [],
+   "faces": {
+    "a": "embarrassed",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Exhibit A! He is a careless person!",
+   "how": "triumphant lawyer",
+   "pause": 0.2,
+   "view": "cards",
+   "place": "control",
+   "items": [
+    "4 minutes late",
+    "No flowers",
+    "Calm face"
+   ],
+   "big": "CARELESS",
+   "faces": {
+    "brain": "angry"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Petra. Your coat is still on.",
+   "how": "quiet, noticing",
+   "pause": 0.8,
+   "view": "two",
+   "place": "cafe",
+   "items": [],
+   "faces": {
+    "a": "thinking",
+    "b": "shocked"
+   }
+  },
+  {
+   "who": "b",
+   "text": "That is unrelated.",
+   "how": "too fast",
+   "pause": 0.3,
+   "view": "solo",
+   "place": "cafe",
+   "items": [],
+   "focus": "b",
+   "faces": {
+    "b": "embarrassed"
+   }
+  },
+  {
+   "who": "a",
+   "text": "When did you get here?",
+   "how": "gentle, closing in",
+   "pause": 0.6,
+   "view": "solo",
+   "place": "cafe",
+   "items": [],
+   "focus": "a",
+   "faces": {
+    "a": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Just before you. But I had traffic!",
+   "how": "cracking, defensive",
+   "pause": 0.4,
+   "view": "two",
+   "place": "cafe",
+   "items": [],
+   "faces": {
+    "a": "happy",
+    "b": "panic"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "When you are late, I blame you. When I am late, I blame the traffic.",
+   "how": "amused, clear",
+   "pause": 0.3,
+   "view": "split",
+   "place": "cafe",
+   "items": [
+    "You",
+    "Me"
+   ],
+   "place2": "street",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "So before you judge someone, look for their traffic.",
+   "how": "warm",
+   "pause": 0.3,
+   "view": "title",
+   "place": "street",
+   "items": [
+    "You: careless",
+    "Me: traffic"
+   ],
+   "big": "Attribution error",
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "Case closed. Anyway, the waiter hates us.",
+   "how": "instantly suspicious",
+   "pause": 0.2,
+   "view": "end",
+   "place": "cafe",
+   "items": [],
+   "prop": "coffee",
+   "faces": {}
+  }
+ ],
+ "brand": "ntm",
+ "music": "tense",
+ "theme": 3,
+ "ingredients": {
+  "format": "interrogation",
+  "lesson": "attribution",
+  "shape": "tiny crime, guilty detective",
+  "opener": "start with a strange question",
+  "cast": "a couple on a third date",
+  "place": "cafe"
+ },
+ "lesson": {
+  "id": "attribution",
+  "name": "The fundamental attribution error",
+  "fact": "When others slip up we blame their character; when we slip up we blame the situation.",
+  "source": "Ross (1977); Jones & Nisbett (1971)"
+ },
+ "summary": "A friend interrogates another for being four minutes late, until it turns out she only just sat down herself.",
+ "sources": [
+  "Ross (1977); Jones & Nisbett (1971)"
+ ],
+ "writer_tries": 1
+}

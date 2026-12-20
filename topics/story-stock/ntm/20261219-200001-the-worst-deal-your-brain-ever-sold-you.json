@@ -1,0 +1,209 @@
+{
+ "title": "The Worst Deal Your Brain Ever Sold You",
+ "slug": "the-worst-deal-your-brain-ever-sold-you",
+ "hook": "Only two hours left!",
+ "plot": "The Brain sells a viewer the rest of a terrible movie like a TV shopping host, until a friend asks one plain question.",
+ "description": "Your brain has a special offer: two more hours of something you hate. Here is the question that ends the sale.",
+ "tags": [
+  "psychology",
+  "notice the mind",
+  "human behavior",
+  "comedy",
+  "sunk cost"
+ ],
+ "people": {
+  "a": {
+   "name": "Felix",
+   "voice": "ntm_him",
+   "hair": "short",
+   "hair_color": 3,
+   "skin": 1,
+   "top": "red",
+   "outfit": "plain",
+   "glasses": true
+  },
+  "b": {
+   "name": "Noor",
+   "voice": "ntm_friend",
+   "hair": "long",
+   "hair_color": 0,
+   "skin": 3,
+   "top": "teal",
+   "outfit": "plain",
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "This movie is terrible.",
+   "how": "quiet despair",
+   "pause": 0.2,
+   "view": "solo",
+   "place": "livingroom",
+   "items": [],
+   "focus": "a",
+   "faces": {
+    "a": "bored"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "But wait! You already watched forty minutes!",
+   "how": "loud shopping channel host",
+   "pause": 0.2,
+   "view": "brain",
+   "place": "stage",
+   "items": [],
+   "hat": "crown",
+   "faces": {
+    "brain": "happy"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Suffer two more hours, and those forty minutes were worth it!",
+   "how": "big sales voice",
+   "pause": 0.2,
+   "view": "cards",
+   "place": "stage",
+   "items": [
+    "40 min gone",
+    "Snacks gone",
+    "Dignity gone"
+   ],
+   "big": "Great deal",
+   "faces": {
+    "brain": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "That does sound like good value.",
+   "how": "hypnotised",
+   "pause": 0.3,
+   "view": "dream",
+   "place": "livingroom",
+   "items": [
+    "Value"
+   ],
+   "focus": "a",
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Would you start this movie now?",
+   "how": "calm, curious",
+   "pause": 0.8,
+   "view": "two",
+   "place": "livingroom",
+   "items": [],
+   "faces": {
+    "a": "thinking",
+    "b": "thinking"
+   }
+  },
+  {
+   "who": "a",
+   "text": "God, no.",
+   "how": "instant, horrified",
+   "pause": 0.3,
+   "view": "solo",
+   "place": "livingroom",
+   "items": [],
+   "focus": "a",
+   "faces": {
+    "a": "shocked"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Sir. Please stay on the line. Sir!",
+   "how": "losing it",
+   "pause": 0.3,
+   "view": "brain",
+   "place": "control",
+   "items": [],
+   "hat": "headset",
+   "faces": {
+    "brain": "panic"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "The sunk cost effect. We keep going because of what we already spent.",
+   "how": "warm, amused",
+   "pause": 0.3,
+   "view": "title",
+   "place": "livingroom",
+   "items": [
+    "Already spent",
+    "Still bad"
+   ],
+   "big": "Sunk cost",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "So ask it fresh. Would I start this today?",
+   "how": "gentle, clear",
+   "pause": 0.4,
+   "view": "check",
+   "place": "livingroom",
+   "items": [
+    "x: I already spent it",
+    "ok: Would I start it?"
+   ],
+   "big": "Ask fresh",
+   "faces": {}
+  },
+  {
+   "who": "b",
+   "text": "So, we turn it off?",
+   "how": "hopeful",
+   "pause": 0.2,
+   "view": "two",
+   "place": "livingroom",
+   "items": [],
+   "faces": {
+    "a": "happy",
+    "b": "happy"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Fine. But have you heard about our gym membership?",
+   "how": "smooth, not giving up",
+   "pause": 0.2,
+   "view": "end",
+   "place": "livingroom",
+   "items": [],
+   "prop": "trophy",
+   "faces": {}
+  }
+ ],
+ "brand": "ntm",
+ "music": "playful",
+ "theme": 1,
+ "ingredients": {
+  "format": "infomercial",
+  "lesson": "sunk-cost",
+  "shape": "shopping channel inside the head",
+  "opener": "start with a very calm line that is clearly a lie",
+  "cast": "two old friends",
+  "place": "livingroom"
+ },
+ "lesson": {
+  "id": "sunk-cost",
+  "name": "The sunk cost effect",
+  "fact": "We keep going with something because of what we already spent, even when stopping would be better. Ask: would I start this today?",
+  "source": "Arkes & Blumer (1985)"
+ },
+ "summary": "The Brain sells a viewer the rest of a terrible movie like a TV shopping host, until a friend asks one plain question.",
+ "sources": [
+  "Arkes & Blumer (1985)"
+ ],
+ "writer_tries": 1
+}

@@ -1,0 +1,236 @@
+{
+  "title": "Why You Secretly Love Ugly Things",
+  "description": "Two friends argue over an unsettling concrete lawn ornament in the park. Psychology explains why exposure tricks your brain into seeing beauty.",
+  "tags": [
+    "psychology",
+    "mere exposure effect",
+    "mindset",
+    "relationships",
+    "comedy"
+  ],
+  "hook": "Why we love ugly things",
+  "plot": "While arguing over a hideous garden gnome at a park sale, two friends realize one only loves it because it sat in his childhood dentist's office for a decade.",
+  "people": {
+    "a": {
+      "name": "Leo",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "curly",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "teal"
+    },
+    "b": {
+      "name": "Tess",
+      "voice": "ntm_friend",
+      "beard": false,
+      "glasses": false,
+      "hair": "bun",
+      "hair_color": 1,
+      "outfit": "hoodie",
+      "skin": 1,
+      "top": "orange"
+    }
+  },
+  "lines": [
+    {
+      "who": "b",
+      "text": "Drop the terrifying concrete gnome, Leo!",
+      "how": "horrified, loud whisper",
+      "pause": 0.2,
+      "view": "two",
+      "place": "park",
+      "prop": "plant",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "a": "worried",
+        "b": "worried"
+      },
+      "items": []
+    },
+    {
+      "who": "a",
+      "text": "Look closer, Tess. He has genuine charm.",
+      "how": "defensive, cradling it",
+      "pause": 0.3,
+      "view": "solo",
+      "focus": "a",
+      "place": "park",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "a": "calm"
+      },
+      "items": []
+    },
+    {
+      "who": "brain",
+      "text": "Code red! Our reputation in this park is ruined!",
+      "how": "screaming into a microphone",
+      "pause": 0.2,
+      "view": "brain",
+      "place": "control",
+      "prop": "trophy",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      },
+      "items": []
+    },
+    {
+      "who": "brain",
+      "text": "Bet right now: does he buy this ugly disaster?",
+      "how": "smug game show challenge",
+      "pause": 1.3,
+      "view": "quiz",
+      "big": "Will he buy it?",
+      "items": [
+        "Walk away",
+        "Buy the gnome"
+      ],
+      "pick": 0,
+      "place": "park",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "The thing is literally snarling at small dogs.",
+      "how": "deadpan disgust",
+      "pause": 0.4,
+      "view": "solo",
+      "focus": "b",
+      "place": "park",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "b": "smug"
+      },
+      "items": []
+    },
+    {
+      "who": "a",
+      "text": "Wait. My childhood dentist had this on his desk!",
+      "how": "sudden breathtaking realization",
+      "pause": 0.3,
+      "view": "solo",
+      "place": "park",
+      "place2": "office",
+      "prop": "plant",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "a": "shocked"
+      },
+      "items": []
+    },
+    {
+      "who": "b",
+      "text": "You stared at it for hours during root canals.",
+      "how": "stunned comprehension",
+      "pause": 0.6,
+      "view": "cards",
+      "big": "Familiar trap",
+      "items": [
+        "Seen 200 times",
+        "Feels like home"
+      ],
+      "place": "park",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "thinking"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "He bought it five seconds later.",
+      "how": "dry, knowing",
+      "pause": 0.3,
+      "view": "quiz",
+      "big": "Will he buy it?",
+      "items": [
+        "Walk away",
+        "Buy the gnome"
+      ],
+      "pick": 2,
+      "place": "park",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Familiar feels good: we tend to like things more simply because we have seen them before.",
+      "how": "warm and clear",
+      "pause": 0.5,
+      "view": "title",
+      "big": "Mere Exposure",
+      "items": [
+        "Familiar sight",
+        "Instant affection"
+      ],
+      "place": "park",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "It is sitting on our porch forever, isn't it?",
+      "how": "exhausted defeat",
+      "pause": 0.3,
+      "view": "two",
+      "place": "park",
+      "prop": "plant",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "a": "shocked",
+        "b": "sad"
+      },
+      "items": []
+    },
+    {
+      "who": "brain",
+      "text": "Give it three days. We will marry this gnome.",
+      "how": "proud, completely deluded",
+      "pause": 0.1,
+      "view": "end",
+      "place": "control",
+      "prop": "trophy",
+      "slow": false,
+      "typing": false,
+      "faces": {},
+      "items": []
+    }
+  ],
+  "slug": "why-you-secretly-love-ugly-things",
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 1,
+  "ingredients": {
+    "format": "guess",
+    "lesson": "mere-exposure",
+    "opener": "start in the middle of an argument",
+    "cast": "two old friends",
+    "place": "park",
+    "shape": "SWAP: the hero sees the same scene through the other person's eyes and learns they were thinking about something else."
+  },
+  "lesson": {
+    "id": "mere-exposure",
+    "name": "Familiar feels good",
+    "fact": "We tend to like things more simply because we have seen them before.",
+    "source": "Zajonc (1968)"
+  },
+  "summary": "While arguing over a hideous garden gnome at a park sale, two friends realize one only loves it because it sat in his childhood dentist's office for a decade.",
+  "sources": [
+    "Zajonc (1968)"
+  ],
+  "writer_tries": 1
+}

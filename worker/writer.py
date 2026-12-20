@@ -32,7 +32,7 @@ SHAPES = {
             "AT THE DOCK: the driver, the receiver and a pallet that should not be opened yet.", "THE EMAIL: one polite supplier email hides a change; the buyer reads it twice."]}
 OPENERS = {"ntm": ["start in the middle of an argument", "start with a text message", "start with a whispered confession", "start with the brain already panicking", "start with a very calm line that is clearly a lie", "start one second after something embarrassing", "start with a strange question", "start with someone laughing at the wrong moment"],
            "cpf": ["start with a machine stopping", "start with a price said too confidently", "start with a one-line message on a screen", "start with a question nobody answers", "start with a part breaking", "start with a signature about to happen", "start with a clock", "start with a phone call already in progress"]}
-CAST_NTM = ["two coworkers", "two roommates", "a couple on a third date", "a parent and a teenager", "two old friends", "strangers in a queue", "a boss and an employee", "siblings", "a grandparent and a grandchild", "a student and a teacher", "neighbours", "teammates"]
+CAST_NTM = ["two coworkers", "two roommates", "a couple on a third date", "a parent and a teenager", "two old friends", "strangers in a queue", "a boss and an employee", "siblings", "cousins", "a student and a teacher", "neighbours", "teammates"]
 CAST_CPF = ["buyer (a) and salesman (b)", "plant manager (a) and truck driver (b)", "lab engineer (a) and buyer (b)", "senior buyer (a) and new buyer (b)", "plant manager (a) and lab engineer (b)", "auditor (a) and plant manager (b)", "buyer (a) and plant manager (b)"]
 
 # How the episode is told. The art style stays; this changes the whole structure. "needs" = shots that must appear.
@@ -41,13 +41,23 @@ FORMATS = {"ntm": [
     {"id": "guess", "music": "playful", "needs": ["quiz"], "how": "YOU DECIDE: the viewer must bet on what a person will do. Set up the situation fast, show a quiz shot (two believable answers, no pick) and dare the viewer to choose. Keep playing the scene. Later show the same quiz shot again with pick = the true answer, which should surprise most people, then say why."},
     {"id": "news", "music": "tense", "needs": ["news"], "how": "BRAIN NEWS: the Brain is a dead-serious news anchor reporting a tiny everyday event as a world crisis (news shots, at least 2), with live cuts to the people it happened to, who are much calmer. The truth arrives as an embarrassing correction."},
     {"id": "wild", "music": "warm", "needs": ["wild"], "how": "NATURE DOCUMENTARY: the narrator whispers about ordinary humans as if they were rare animals in the wild (wild shots, at least 2). The people do not know they are watched; the Brain is annoyed at being observed. Here the narrator may speak up to 6 lines, dry and funny."},
-    {"id": "twist", "music": "warm", "needs": [], "how": "WRONG STORY: the first half makes the viewer believe one thing about a person; one detail flips it completely and the viewer realises they did the mistake themselves. Warm, a little moving, with one laugh."}],
+    {"id": "twist", "music": "warm", "needs": [], "how": "WRONG STORY: the first half makes the viewer believe one thing about a person; one detail flips it completely and the viewer realises they did the mistake themselves. Warm, a little moving, with one laugh."},
+    {"id": "horror", "music": "tense", "needs": ["clock"], "how": "HORROR TRAILER: an ordinary household annoyance is told like a scary film trailer, dead serious, with time cards (clock shots). The monster turns out to be something very human and silly."},
+    {"id": "infomercial", "music": "playful", "needs": ["cards"], "how": "TV SALESMAN: the Brain sells the hero a terrible idea like a late-night shopping channel, with bonus offers (cards shot). The other person asks one plain question and the whole offer collapses."},
+    {"id": "heist", "music": "tense", "needs": ["check"], "how": "THE HEIST: two people plan something totally ordinary like a bank robbery: the crew, the plan (check shot), the clock. It fails for the psychological reason, never because of bad luck."},
+    {"id": "interrogation", "music": "tense", "needs": ["cards"], "how": "INTERROGATION: one person questions the other about something tiny as if it were a crime; evidence on the board (cards shot). The confession reveals that the questioner did the same thing."},
+    {"id": "trick", "music": "playful", "needs": ["quiz"], "how": "THE TRICK IS ON YOU: something is done to the viewer during the scene in plain sight. Near the end the story stops and asks the viewer about it (quiz shot, no pick), then shows the answer (same quiz with pick)."}],
  "cpf": [
     {"id": "thriller", "music": "tense", "needs": [], "how": "THRILLER SCENE: two people, one problem, rising pressure."},
     {"id": "choose", "music": "tense", "needs": ["quiz"], "how": "WHICH ONE WOULD YOU SIGN?: the viewer is the buyer. Show two offers, lots or grades with a quiz shot (no pick) and let them choose. Two people argue for each side. A hidden detail appears. Then the same quiz shot again with pick = the right one, and why."},
     {"id": "casefile", "music": "tense", "needs": ["file"], "how": "CASE FILE: a closed investigation, told like true crime. Open with a file shot (evidence), question one person, follow 2-3 clues in order, name the cause at the end. Here the narrator may speak up to 6 lines."},
     {"id": "rewind", "music": "tense", "needs": ["clock"], "how": "REWIND: start with the damage, then go back step by step (clock shots such as 3 HOURS EARLIER) to the one small decision that caused it."},
-    {"id": "mentor", "music": "warm", "needs": [], "how": "THE TEST: an experienced person hands a newcomer something that looks fine and asks 'what is wrong with it?'. The newcomer guesses wrong twice; the viewer tries too; the answer was in plain sight from the first shot."}]}
+    {"id": "mentor", "music": "warm", "needs": [], "how": "THE TEST: an experienced person hands a newcomer something that looks fine and asks 'what is wrong with it?'. The newcomer guesses wrong twice; the viewer tries too; the answer was in plain sight from the first shot."},
+    {"id": "lineup", "music": "tense", "needs": ["file"], "how": "THREE SUSPECTS: something went wrong and there are three possible causes, shown as suspects (file shot). Two have an alibi, removed one by one with a fact. The last one is the one nobody mentioned."},
+    {"id": "hotline", "music": "tense", "needs": ["msg"], "how": "THE CALL: one urgent phone call between two people in two places (phone hand / headset), with messages arriving on screen (msg shots). The caller is sure of the cause; one question turns the call around."},
+    {"id": "bet", "music": "warm", "needs": ["versus"], "how": "THE BET: two professionals bet on which of two options is cheaper, stronger or faster (versus shot). The loser is the one who looks right at first, and the reason is one number they forgot."},
+    {"id": "nightshift", "music": "tense", "needs": ["clock"], "how": "NIGHT SHIFT: a quiet plant at night, time cards (clock shots), one small detail that does not fit. Slow tension, few words, the cause is found just before the morning truck."},
+    {"id": "confession", "music": "warm", "needs": ["doc"], "how": "THE CONFESSION: an experienced person tells a colleague about the most expensive mistake they ever made, calmly and honestly. One document (doc shot) shows the box they did not read. It ends with the habit they have kept since."}]}
 
 SHAPES["mot"] = ["TUG OF WAR: something pulls back just as hard as he pulls.", "WRONG TOOL: he tries the biggest, loudest solution first; the small one works.", "THE THIEF: something small keeps stealing from him in plain sight.",
                  "THE COPY: he meets another version of himself, from yesterday or next year.", "THE QUEUE: he waits politely for something that was never going to call his number.", "THE GIFT: the annoying thing turns out to be useful.",
@@ -89,7 +99,7 @@ def _schema(brand: str) -> dict:
         return _schema_mot()
     ntm = brand == "ntm"
     views = sorted(story.VIEWS[brand] - (set() if _has_footage() else {"clip"}))
-    person = {"name": STR, "voice": {"type": "STRING", "enum": [v for v in story.VOICES if v.startswith(brand) and v not in ("ntm_brain", "ntm_narrator", "cpf_narrator")]}}
+    person = {"name": STR, "voice": {"type": "STRING", "enum": [v for v in story.VOICES if v.startswith(brand) and v not in ("ntm_brain", "ntm_narrator", "cpf_narrator", "ntm_elder")]}}
     if ntm:
         person |= {"hair": {"type": "STRING", "enum": ["messy", "short", "long", "curly", "bun", "bald", "cap"]}, "hair_color": INT, "skin": INT,
                    "top": {"type": "STRING", "enum": ["purple", "green", "red", "blue", "yellow", "pink", "orange", "teal"]}, "outfit": {"type": "STRING", "enum": ["plain", "hoodie", "suit"]}, "glasses": BOOL, "beard": BOOL}
@@ -187,7 +197,7 @@ def pick(brand: str, seed: int | None = None) -> dict:
         pool = [o for o in options if (o["id"] if isinstance(o, dict) else o) not in recent] or list(options)
         return rng.choice(pool)
     L = LESSONS[brand]
-    return {"format": fresh(FORMATS[brand], "format", 4), "lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
+    return {"format": fresh(FORMATS[brand], "format", 4 if brand == "mot" else 7), "lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
             "cast": fresh({"ntm": CAST_NTM, "cpf": CAST_CPF, "mot": CAST_MOT}[brand], "cast", 5), "place": fresh(HIDES if brand == "mot" else sorted(story.PLACES[brand] - {"control", "stage"}), "place", 3 if brand == "mot" else 5)}
 
 
@@ -574,6 +584,17 @@ Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a
     if min(marks.values()) < 6 or sum(marks.values()) < 27:
         return f"a strict editor found it not good enough ({marks}): {s['editor']['fix']}"
     return ""
+
+
+def most_different(files: list, recent: list[dict]) -> Path:
+    """Of the saved stories, the one least like the last few videos (recent[0] = newest). Ties go to the oldest script."""
+    def same(f: Path) -> float:
+        me, n = json.loads(Path(f).read_text(encoding="utf-8")).get("ingredients", {}), 0.0
+        for age, old in enumerate(recent[:6]):
+            was = old.get("ingredients", {})
+            n += sum(w for k, w in (("format", 5), ("place", 2), ("cast", 1), ("opener", 1), ("lesson", 5)) if me.get(k) and me.get(k) == was.get(k)) / (1 + age)
+        return n
+    return min(files, key=lambda f: (round(same(f), 3), Path(f).name))
 
 
 def remember(s: dict) -> None:
