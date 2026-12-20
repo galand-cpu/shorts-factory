@@ -429,6 +429,11 @@ def write_story(brand: str, fmt: str = "") -> dict:
         r = gateway("story", {"request": request}, timeout=960, tries=2 if gone < 600 else 1)
         log(f"{brand.upper()} story draft by {r.get('via')}")
         return r["text"]
+    if brand == "mot":      # Unstoppable Steps: almost wordless films, new words every day
+        from worker import film
+        s = film.write(ask)
+        log(f"MOT film: {s['film']['scene']} | {s['plot']}")
+        return s
     s = writer.write(brand, ask, fmt=fmt)
     log(f"{brand.upper()} story told as {s['ingredients']['format']}, editor {s.get('editor')}, try {s['writer_tries']}")
     return s
@@ -533,7 +538,19 @@ def test_stories() -> int:
     plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
     chosen = ROOT / "ci" / "test-plan.txt"      # the scripts to preview, one path per line; when it exists nothing else is rendered
     if chosen.exists():
-        plan, want = [(json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+        plan, want = [("mot", ROOT / x) if x == "film-auto" else (json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+    for _ in range(sum(1 for b, f in plan if f.name == "film-auto")):      # "film-auto" in the plan = let the autopilot write a film now
+        plan.remove(next(x for x in plan if x[1].name == "film-auto"))
+        try:
+            s = write_story("mot")
+            writer_mem = __import__("worker.writer", fromlist=["remember"])
+            writer_mem.remember(s)
+            f = ROOT / "output" / f"_film-{s['slug'][:40]}.json"
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+            plan.append(("mot", f))
+        except Exception as e:  # noqa: BLE001
+            log("MOT film not written:", str(e)[:400])
     log("TEST PLAN:", ", ".join(f"{b} {f.stem}" for b, f in plan) or "stockpile")
     keep = ROOT / "output" / "_mot-scripts"
     keep.mkdir(parents=True, exist_ok=True)

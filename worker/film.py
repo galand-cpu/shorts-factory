@@ -28,8 +28,8 @@ def seed() -> dict:
     return {"scene": "seed", "days": [[0, 1], [2.2, 1], [3.3, 25], [5.3, 110], [7.4, 190], [8.5, 230], [11.2, 340], [12.3, 365]],
             "slump": 7.6, "dive": 8.5, "up": 11.0, "burst": 12.3, "rise": 12.7, "cheer": 13.5, "walkby": 3.4, "final": 14.4, "total": 17.8,
             "cam": [[0, 1.3, -60, -170], [7.6, 1.25, -60, -165], [8.5, 1.2, -60, -120], [9.7, .7, -20, 380], [11.0, .7, -20, 380], [12.0, .72, -20, -120], [17.8, .7, -20, -10]],
-            "texts": [{"t": .15, "d": 2.1, "say": "He watered it every day."}, {"t": 3.2, "d": 1.7, "say": "Nothing."}, {"t": 5.3, "d": 1.9, "say": "Still nothing."},
-                      {"t": 8.9, "d": 2.3, "say": "It was growing where nobody could see."}, {"t": 13.4, "d": 4.3, "say": "Keep watering.", "gold": True}]}
+            "texts": [{"k": "open", "t": .15, "d": 2.1, "say": "He watered it every day."}, {"k": "none1", "t": 3.2, "d": 1.7, "say": "Nothing."}, {"k": "none2", "t": 5.3, "d": 1.9, "say": "Still nothing."},
+                      {"k": "under", "t": 8.9, "d": 2.3, "say": "It was growing where nobody could see."}, {"k": "end", "t": 13.4, "d": 4.3, "say": "Keep watering.", "gold": True}]}
 
 
 def candle() -> dict:
@@ -44,14 +44,14 @@ def candle() -> dict:
     total = round(pull + 6.4, 2)
     cam += [[pull + .2, .6, (len(lit) - 1) * 230 - 300, -300], [pull + 2.8, .05, 1700, -2500], [total, .045, 1700, -2600]]
     return {"scene": "candle", "lit": lit, "pull": pull, "cam": cam, "final": round(pull + 2.6, 2), "total": total,
-            "texts": [{"t": .15, "d": 2.4, "say": "He had one light."}, {"t": 2.9, "d": 2.0, "say": "He shared it."}, {"t": 5.0, "d": 2.0, "say": "It didn't get any smaller."},
-                      {"t": round(pull + 2.0, 2), "d": 4.2, "say": "Look what one light did.", "gold": True}]}
+            "texts": [{"k": "open", "t": .15, "d": 2.4, "say": "He had one light."}, {"k": "share", "t": 2.9, "d": 2.0, "say": "He shared it."}, {"k": "smaller", "t": 5.0, "d": 2.0, "say": "It didn't get any smaller."},
+                      {"k": "end", "t": round(pull + 2.0, 2), "d": 4.2, "say": "Look what one light did.", "gold": True}]}
 
 
 def split() -> dict:
     return {"scene": "split", "days": [[0, 1], [2.4, 1], [4.6, 60], [7.6, 200], [10.0, 330], [11.6, 364], [12.3, 365]], "payoff": 12.3, "merge": 14.3, "stand": 15.0, "final": 15.4, "total": 18.4,
-            "texts": [{"t": .15, "d": 2.2, "say": "Same 24 hours.", "y": 170}, {"t": 5.0, "d": 2.2, "say": "Nobody saw a difference.", "y": 170}, {"t": 8.3, "d": 2.0, "say": "Not for a long time.", "y": 170},
-                      {"t": 12.5, "d": 1.8, "say": "Then everyone did.", "gold": True, "y": 170}, {"t": 14.9, "d": 3.4, "say": "Day 1 is today.", "gold": True, "y": 170}]}
+            "texts": [{"k": "open", "t": .15, "d": 2.2, "say": "Same 24 hours.", "y": 170}, {"k": "mid1", "t": 5.0, "d": 2.2, "say": "Nobody saw a difference.", "y": 170}, {"k": "mid2", "t": 8.3, "d": 2.0, "say": "Not for a long time.", "y": 170},
+                      {"k": "pay", "t": 12.5, "d": 1.8, "say": "Then everyone did.", "gold": True, "y": 170}, {"k": "end", "t": 14.9, "d": 3.4, "say": "Day 1 is today.", "gold": True, "y": 170}]}
 
 
 def events(f: dict) -> list:
@@ -217,12 +217,15 @@ def prepare(s: dict) -> None:
     f = TIMELINES[s["film"]["scene"]]()
     s["film"] = f
     s["texts"] = f.pop("texts", None) or TEXTS[f["scene"]](f)
+    for x in s["texts"]:      # words written for this episode replace the film's own
+        if (s.get("words") or {}).get(x.get("k")):
+            x["say"] = s["words"][x["k"]]
 
 
 TEXTS = {"stairs": lambda f: [
-    {"t": .1, "d": 2.1, "say": "No road ahead."}, {"t": 2.95, "d": 2.1, "say": "So he took one step."},
-    {"t": round(f["fall"]["t"] + f["fall"]["d"] + .15, 2), "d": 1.7, "say": "Some steps break."}, {"t": round(f["up2"][1][0] - .1, 2), "d": 1.9, "say": "He kept climbing."},
-    {"t": round(f["top"] + .5, 2), "d": 3.6, "say": "Now there's a road.", "gold": True}]}
+    {"k": "open", "t": .1, "d": 2.1, "say": "No road ahead."}, {"k": "step", "t": 2.95, "d": 2.1, "say": "So he took one step."},
+    {"k": "fall", "t": round(f["fall"]["t"] + f["fall"]["d"] + .15, 2), "d": 1.7, "say": "Some steps break."}, {"k": "again", "t": round(f["up2"][1][0] - .1, 2), "d": 1.9, "say": "He kept climbing."},
+    {"k": "end", "t": round(f["top"] + .5, 2), "d": 3.6, "say": "Now there's a road.", "gold": True}]}
 
 
 def make(s: dict, brand: str, d) -> dict:
@@ -258,3 +261,113 @@ def make(s: dict, brand: str, d) -> dict:
     if np.mean(move) < 1.5:
         raise story.StoryError("nothing moves in the film")
     return {"voice_engine": "none", "shots": len(s["texts"]), "shot_change": round(float(np.mean(move)), 1)}
+
+
+# ------------------------------------------------------------------ the autopilot: a new episode every day without anyone drawing it
+# Each film is a scene that is animated the same way; the AI writes new on-screen words for it from a different lesson each time.
+SCENES = {
+    "stairs": ("A white stick figure stands on one slab in total darkness with no path ahead. He steps into nothing and a golden step appears under his foot. He climbs faster and faster. "
+               "One step breaks and he falls. He gets up and leaps the gap. The camera pulls back on a huge golden zigzag staircase, and other people are now climbing it. A counter counts his steps.",
+               [("open", 5, "before he moves: the problem, plainly"), ("step", 6, "the moment he steps into nothing"), ("fall", 4, "a step breaks and he falls"),
+                ("again", 4, "he gets up and climbs on"), ("end", 6, "the payoff over the whole golden staircase with others on it")]),
+    "seed": ("A white stick figure kneels in the dark and waters a seed. A day counter climbs into the hundreds and nothing grows; two people walk past. He sits down, tired. "
+             "The camera dives under the ground: huge golden roots have grown all along. A golden tree bursts up and he stands with his arms up.",
+             [("open", 6, "he waters it, day 1"), ("none1", 3, "nothing happens"), ("none2", 3, "still nothing, months later"),
+              ("under", 8, "the golden roots revealed under the ground"), ("end", 4, "the payoff beside the tree, a short instruction")]),
+    "candle": ("Total darkness. One white stick figure holds a candle. He lights the candle of the person next to him and his own flame stays the same size. "
+               "The flame passes down a whole line of people, faster and faster. The camera pulls back on thousands of lights. A counter counts the lights.",
+               [("open", 5, "one person, one light"), ("share", 4, "he gives it to someone"), ("smaller", 6, "what giving did not cost him"),
+                ("end", 6, "the payoff over thousands of lights")]),
+    "split": ("Split screen. Top: a white stick figure skips rope every day on a gold block that barely grows for months, then rises into a tall glowing pillar. "
+              "Bottom: a figure on a couch scrolls a phone and slowly slumps. A day counter between them climbs to 365. At the end the gold light reaches the bottom figure, who puts the phone down and stands up.",
+              [("open", 4, "both get the same day"), ("mid1", 5, "months in, no visible difference"), ("mid2", 5, "still nothing to see"),
+               ("pay", 4, "the moment everyone can see it"), ("end", 5, "kind, to the viewer: start")])}
+
+
+def _l(i, fact):
+    return {"id": i, "name": i, "fact": fact, "source": ""}
+
+
+FITS = {      # themes each picture shows honestly, on top of the channel's general lessons
+    "stairs": [_l("no-map", "You rarely see the whole way before you start. The next step usually appears after you take the one in front of you."),
+               _l("fall-back", "Falling back a few steps is not starting over. Everything you already climbed is still under you."),
+               _l("make-the-road", "The road you build by going first becomes easier for the people behind you."),
+               _l("courage-first", "Courage usually comes after the step, not before it.")],
+    "seed": [_l("roots-first", "Real progress often grows out of sight first. Not seeing results yet is not the same as nothing happening."),
+             _l("water-daily", "Small care repeated every day adds up to things one big effort never could."),
+             _l("doubt-season", "The time when you most want to stop is often right before it starts to show."),
+             _l("others-doubt", "People who only see the surface will tell you it is not working. Look at what is growing underneath.")],
+    "candle": [_l("share-light", "Helping someone does not make your own light smaller. Kindness spreads further than you can see."),
+               _l("one-person", "One person can start something much bigger than themselves."),
+               _l("pass-it-on", "What someone gave you, you can give to the next person. That is how small things reach thousands."),
+               _l("first-light", "Someone has to go first, even in the dark.")],
+    "split": [_l("same-day", "Everyone gets the same 24 hours. What you repeat inside them decides where you are in a year."),
+              _l("invisible-gains", "Daily progress is too small to see for a long time, then suddenly everyone can see it."),
+              _l("start-today", "It is never too late to begin. The best day to start was a year ago; the second best is today."),
+              _l("trade-scroll", "Trading a little scrolling time for a little practice, every day, changes a whole year.")]}
+
+
+def write(ask, tries: int = 5) -> dict:
+    """ask(request) -> the model's JSON text. Returns a checked film episode with new words, a different scene than yesterday."""
+    import json
+    import random
+    import re
+    from . import writer
+    old = [x for x in writer._log() if x["brand"] == "mot" and x.get("format") == "film"]
+    last = {sc: max((i for i, x in enumerate(old) if x.get("shape") == sc), default=-1) for sc in SCENES}
+    scene = min(SCENES, key=lambda k: (last[k], k))      # the scene shown longest ago
+    used = [x.get("lesson") for x in old[-30:]]
+    lessons = [l for l in writer.LESSONS["mot"] if l["id"] not in used] or list(writer.LESSONS["mot"])
+    own = [l for l in FITS[scene] if l["id"] not in used] or FITS[scene]
+    pick = random.Random(len(old)).sample(own, min(3, len(own))) + random.Random(len(old) + 1).sample(lessons, min(3, len(lessons)))
+    said = {x.get("words_said", "") for x in old}
+    pic, slots = SCENES[scene]
+    STR = {"type": "STRING"}
+    schema = {"type": "OBJECT", "required": ["lesson", "title", "description", "tags", "words"], "propertyOrdering": ["lesson", "words", "title", "description", "tags"],
+              "properties": {"lesson": {"type": "STRING", "enum": [l["id"] for l in pick]}, "title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR},
+                             "words": {"type": "OBJECT", "required": [k for k, _, _ in slots], "propertyOrdering": [k for k, _, _ in slots], "properties": {k: STR for k, _, _ in slots}}}}
+    problems = ""
+    for n in range(tries):
+        text = f"""You write the few on-screen words for an almost wordless motivational animation on the channel Unstoppable Steps. Black screen, one white stick figure, gold light at the payoff, no voice.
+The picture does the work; the words only point at it. Think of words people screenshot and send to a friend.
+
+THE PICTURE (fixed, it cannot change):
+{pic}
+
+PICK ONE LESSON that this picture can honestly show, then write for it:
+""" + "\n".join(f"- {l['id']}: {l['fact']}" for l in pick) + """
+
+WORDS (each appears alone on screen at that moment):
+""" + "\n".join(f"- {k}: at most {m} words. {why}." for k, m, why in slots) + """
+
+RULES
+- Short plain sentences, like spoken English. Past tense for what he does, present tense for the last line. Each slot must match what is on screen at that moment.
+- The words together tell one small story with a turn; the last one lands the lesson in fresh words.
+- No slogans or cliches (never: never give up, believe in yourself, dream big, grind, hustle, one step at a time, comfort zone, journey, champion, you got this). No exclamation marks, emoji, hashtags or quotes from famous people.
+- Kind: never shame anyone. No promises that effort guarantees success.
+- "title": max 55 characters, curious and true, not the same as any line. "description": 1-2 plain sentences. "tags": 5 single words.""" + (f"\n\nYour last version was rejected: {problems}. Write a corrected version." if problems else "")
+        try:
+            r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .95 if not problems else .7}}))
+            w = {k: re.sub(r"\s+", " ", str(r["words"].get(k, ""))).strip() for k, _, _ in slots}
+            bad = [f"{k} has {len(w[k].split())} words (max {m})" for k, m, _ in slots if not 1 <= len(w[k].split()) <= m]
+            bad += [f"{k} uses a cliche" for k in w if re.search(writer.CLICHES, w[k], re.I)]
+            bad += [f"{k} has an exclamation mark or emoji" for k in w if re.search(r"[!#\U0001F300-\U0001FAFF]", w[k])]
+            if " / ".join(w.values()) in said:
+                bad.append("these exact words were used before")
+            if len(str(r.get("title", ""))) > 60 or not r.get("title"):
+                bad.append("title too long or missing")
+            if bad:
+                problems = "; ".join(bad)
+                print(f"mot film try {n + 1}: {problems}", flush=True)
+                continue
+        except (ValueError, KeyError, TypeError) as e:
+            problems = str(e)[:300]
+            continue
+        lesson = next((l for l in pick if l["id"] == r["lesson"]), pick[0])
+        words = " / ".join(w.values())
+        slug = re.sub(r"[^a-z0-9]+", "-", r["title"].lower()).strip("-")[:60]
+        return {"slug": slug, "title": r["title"].strip(), "plot": f"{scene} film: {words}", "summary": lesson["fact"], "description": r["description"].strip() + "\n\nSave this for the day you need it.",
+                "tags": [str(x).strip("#").lower() for x in r.get("tags", [])][:5] or ["motivation"], "brand": "mot", "hook": "", "people": {"a": {"name": "He"}},
+                "lines": [{"who": "narr", "text": words, "view": "film", "items": []}], "film": {"scene": scene}, "words": w, "sources": [], "words_said": words,
+                "ingredients": {"format": "film", "lesson": lesson["id"], "shape": scene, "opener": "dark", "cast": "he", "place": scene, "words_said": words}}
+    raise RuntimeError(f"no film words after {tries} tries: {problems}")

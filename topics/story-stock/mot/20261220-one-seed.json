@@ -1,0 +1,41 @@
+{
+ "slug": "one-seed",
+ "title": "Nothing Grew for 230 Days",
+ "plot": "Someone waters a seed for months while nothing shows above ground, until the camera dives underground and shows how far the roots have grown.",
+ "summary": "Some progress happens where nobody can see it. Keep watering.",
+ "description": "Some progress happens where nobody can see it. Keep watering.\n\nSave this for the day you need it.",
+ "tags": [
+  "motivation",
+  "patience",
+  "growth",
+  "keepgoing",
+  "animation"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "film",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "sources": [],
+ "ingredients": {
+  "format": "film",
+  "lesson": "one-seed",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "he",
+  "place": "seed"
+ }
+}
