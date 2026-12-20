@@ -1,9 +1,9 @@
 {
- "title": "Three Suspects. Black Specks in Every White Cap.",
- "slug": "three-suspects-black-specks-in-every-white-cap",
+ "title": "Three Suspects. Black Specks in Every Cap.",
+ "slug": "three-suspects-black-specks-in-every-cap",
  "hook": "Black specks. Who did it?",
- "plot": "White caps come out with black specks; the resin, the colour and the mould all have an alibi, and the cause was still sitting in the barrel.",
- "description": "White caps with black specks. Three suspects, all innocent. The real cause was left over from the job before.",
+ "plot": "Caps come out with black specks; the resin, the colour and the mould all have an alibi, and the cause was still sitting in the barrel.",
+ "description": "Caps with black specks. Three suspects, all innocent. The real cause was left over from the job before.",
  "tags": [
   "plastic resin",
   "polymer sourcing",
@@ -33,13 +33,13 @@
  "lines": [
   {
    "who": "narr",
-   "text": "Monday morning. Every white cap has black specks.",
+   "text": "Monday morning. Every cap has black specks.",
    "how": "low, tense",
    "pause": 0.4,
    "view": "file",
    "place": "desk",
    "items": [
-    "White caps",
+    "New caps",
     "Black specks"
    ],
    "big": "The black specks",
@@ -75,7 +75,7 @@
   },
   {
    "who": "b",
-   "text": "Then it's the white colour.",
+   "text": "Then it's the colour.",
    "how": "impatient",
    "pause": 0.2,
    "view": "talk",
@@ -189,7 +189,7 @@
   "fact": "Resin left in the machine from the previous job can contaminate the next one. Purge properly between materials and colours.",
   "source": "Processing practice"
  },
- "summary": "White caps come out with black specks; the resin, the colour and the mould all have an alibi, and the cause was still sitting in the barrel.",
+ "summary": "Caps come out with black specks; the resin, the colour and the mould all have an alibi, and the cause was still sitting in the barrel.",
  "sources": [
   "Processing practice"
  ],
