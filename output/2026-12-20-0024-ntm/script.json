@@ -1,0 +1,178 @@
+{
+  "title": "Why This Bus Ride Ruined Your Life",
+  "description": "Two coworkers debate the worst bus ride in history. Their Brain puts them on trial.",
+  "tags": [
+    "psychology",
+    "notice the mind",
+    "peak end rule",
+    "sitcom",
+    "comedy"
+  ],
+  "hook": "Bus vibrations in Morse code",
+  "plot": "Two coworkers on a bus are put on trial by the Brain over a disastrous commute involving a dropped donut and the peak-end rule.",
+  "people": {
+    "a": {
+      "name": "Miles",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "suit",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Clara",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "bun",
+      "hair_color": 4,
+      "outfit": "plain",
+      "skin": 3,
+      "top": "green"
+    }
+  },
+  "lines": [
+    {
+      "who": "a",
+      "text": "This bus is vibrating in Morse code.",
+      "how": "suspicious, whispering",
+      "pause": 0.1,
+      "view": "two",
+      "items": [],
+      "faces": {
+        "a": "shocked",
+        "b": "bored"
+      },
+      "place": "bus"
+    },
+    {
+      "who": "b",
+      "text": "It says send help.",
+      "how": "deadpan",
+      "pause": 0.3,
+      "view": "solo",
+      "items": [],
+      "focus": "b",
+      "pick": 0,
+      "place": "bus",
+      "prop": "coffee",
+      "faces": {
+        "b": "smug"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "Court is now in session.",
+      "how": "loud, dramatic",
+      "pause": 0.2,
+      "view": "brain",
+      "items": [],
+      "faces": {
+        "brain": "smug"
+      },
+      "hat": "judge",
+      "place": "control"
+    },
+    {
+      "who": "a",
+      "text": "For dropping my jelly donut?",
+      "how": "defensive",
+      "pause": 0.2,
+      "view": "cards",
+      "items": [
+        "Floor donut",
+        "Tear stain",
+        "Bad vibes"
+      ],
+      "big": "GUILTY",
+      "place": "control",
+      "faces": {
+        "brain": "bored"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "Thirty seconds of horror ruined forty minutes of bliss.",
+      "how": "stern",
+      "pause": 0.4,
+      "view": "brain",
+      "items": [],
+      "faces": {
+        "brain": "angry"
+      },
+      "hat": "judge",
+      "place": "control"
+    },
+    {
+      "who": "narr",
+      "text": "The peak-end rule: We judge an experience mostly by its strongest moment and its ending, not by its total length.",
+      "how": "clear, warm",
+      "pause": 0.5,
+      "view": "title",
+      "items": [
+        "Strongest moment",
+        "The ending"
+      ],
+      "big": "Peak-End Rule",
+      "place": "control",
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "So the whole ride is trash because of one squished pastry?",
+      "how": "annoyed",
+      "pause": 0.3,
+      "view": "two",
+      "items": [],
+      "faces": {
+        "a": "sad",
+        "b": "shocked"
+      },
+      "place": "bus"
+    },
+    {
+      "who": "brain",
+      "text": "Exactly. Case closed.",
+      "how": "proud",
+      "pause": 0.8,
+      "view": "end",
+      "items": [],
+      "prop": "trophy",
+      "place": "bus",
+      "faces": {}
+    }
+  ],
+  "slug": "why-this-bus-ride-ruined-your-life",
+  "editor": {
+    "hook": 7,
+    "surprise": 6,
+    "fun": 7,
+    "clear": 8,
+    "fix": "Start directly with the brain putting the jelly donut on trial to speed up the pacing. Tighten the dialogue so the punchline about the peak-end rule lands faster."
+  },
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 3,
+  "ingredients": {
+    "format": "sitcom",
+    "lesson": "peak-end",
+    "shape": "TRIAL: the brain puts the hero on trial for something small; evidence, verdict, appeal.",
+    "opener": "start with a strange question",
+    "cast": "two coworkers",
+    "place": "bus"
+  },
+  "lesson": {
+    "id": "peak-end",
+    "name": "The peak-end rule",
+    "fact": "We judge an experience mostly by its strongest moment and its ending, not by its total length.",
+    "source": "Kahneman et al. (1993)"
+  },
+  "summary": "Two coworkers on a bus are put on trial by the Brain over a disastrous commute involving a dropped donut and the peak-end rule.",
+  "sources": [
+    "Kahneman et al. (1993)"
+  ],
+  "writer_tries": 2
+}

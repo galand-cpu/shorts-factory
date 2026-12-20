@@ -1,0 +1,25 @@
+{
+  "job_id": "2026-12-20-0024-ntm",
+  "brand": "ntm",
+  "status": "ready",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "290DB1",
+  "created": "2026-12-20T00:24:27",
+  "given_script": true,
+  "ideaId": "story-why-this-bus-ride-ruined-your-life",
+  "updated": "2026-12-20T00:34:36",
+  "title": "Why This Bus Ride Ruined Your Life",
+  "summary": "Two coworkers on a bus are put on trial by the Brain over a disastrous commute involving a dropped donut and the peak-end rule.",
+  "sources": [
+    "Kahneman et al. (1993)"
+  ],
+  "slug": "why-this-bus-ride-ruined-your-life",
+  "voice_engine": "qwen",
+  "shots": 8,
+  "shot_change": 86.0,
+  "kind": "story",
+  "plot": "Two coworkers on a bus are put on trial by the Brain over a disastrous commute involving a dropped donut and the peak-end rule.",
+  "duration_s": 25.5,
+  "lufs": -14.1
+}
