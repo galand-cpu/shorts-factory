@@ -349,6 +349,7 @@ RULES
         try:
             r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .95 if not problems else .7}}))
             w = {k: re.sub(r"\s+", " ", str(r["words"].get(k, ""))).strip() for k, _, _ in slots}
+            w = {k: (v[:1].upper() + v[1:] + ("" if v[-1:] in ".?," else ".")) if v else v for k, v in w.items()}      # a capital and a full stop, like the hand-made films
             bad = [f"{k} has {len(w[k].split())} words (max {m})" for k, m, _ in slots if not 1 <= len(w[k].split()) <= m]
             bad += [f"{k} uses a cliche" for k in w if re.search(writer.CLICHES, w[k], re.I)]
             bad += [f"{k} has an exclamation mark or emoji" for k in w if re.search(r"[!#\U0001F300-\U0001FAFF]", w[k])]
