@@ -39,9 +39,11 @@ app = FastAPI(title="CanPolymer factory worker")
 
 # Captions and footers per brand (YouTube description footer / Instagram + Facebook caption tail).
 FOOTER = {"cpf": "CanPolymer - PP & PE resin supply, Canada. canpolymer.com\n#Shorts",
-          "ntm": "Notice the Mind - the psychology behind what people do, so you see it first.\n#Shorts #psychology"}
+          "ntm": "Notice the Mind - the psychology behind what people do, so you see it first.\n#Shorts #psychology",
+          "mot": "Unstoppable Steps - small steps, a little tough love.\n#Shorts #motivation"}
 SOCIAL_TAIL = {"cpf": "CanPolymer - bulk PP and PE resin sourcing for manufacturers worldwide. Quotes: canpolymer.com\n#plastics #polypropylene #polyethylene #manufacturing",
-               "ntm": "Follow Notice the Mind so you see it first.\n#psychology #mindset #selfawareness"}
+               "ntm": "Follow Notice the Mind so you see it first.\n#psychology #mindset #selfawareness",
+               "mot": "Follow Unstoppable Steps for one small push a day.\n#motivation #discipline #stickman"}
 
 
 def _queue_social(job: dict, due: str) -> None:

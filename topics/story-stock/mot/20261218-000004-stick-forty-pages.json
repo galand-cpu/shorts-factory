@@ -1,0 +1,202 @@
+{
+ "slug": "stick-forty-pages",
+ "title": "His Plan Had Forty Pages and an Index",
+ "hook": "Not ready",
+ "music": "drive",
+ "brand": "mot",
+ "dawn": 1,
+ "plot": "A man with a forty page plan argues with the coach in the box about starting a walk.",
+ "description": "A simple plan you use beats a perfect one you don't. Walk to the corner.",
+ "tags": [
+  "motivation",
+  "discipline",
+  "stickman",
+  "mindset",
+  "habits"
+ ],
+ "sources": [],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "I can't start yet. The plan isn't finished.",
+   "how": "busy, important",
+   "view": "desk",
+   "pause": 0.3,
+   "faces": {
+    "a": "thinking"
+   }
+  },
+  {
+   "who": "b",
+   "text": "How long is the plan?",
+   "how": "deadpan, sudden",
+   "view": "pop",
+   "pause": 0.35,
+   "from": "box",
+   "faces": {
+    "a": "shocked",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Forty pages. There's an index.",
+   "how": "proud",
+   "view": "two",
+   "pause": 0.35,
+   "faces": {
+    "a": "smug",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "And what is it for?",
+   "how": "quiet, curious",
+   "view": "close",
+   "pause": 0.6,
+   "focus": "b",
+   "faces": {
+    "b": "thinking"
+   }
+  },
+  {
+   "who": "a",
+   "text": "A walk.",
+   "how": "very small voice",
+   "view": "close",
+   "pause": 0.7,
+   "focus": "a",
+   "faces": {
+    "a": "embarrassed"
+   }
+  },
+  {
+   "who": "a",
+   "text": "There could be weather.",
+   "how": "defensive",
+   "view": "alone",
+   "pause": 0.3,
+   "pose": "stand",
+   "rain": 1,
+   "faces": {
+    "a": "worried"
+   }
+  },
+  {
+   "who": "b",
+   "text": "There is always weather.",
+   "how": "flat, firm",
+   "view": "coach",
+   "pause": 0.35,
+   "big": "Always weather",
+   "col": 3,
+   "faces": {
+    "b": "angry"
+   }
+  },
+  {
+   "who": "a",
+   "text": "What if I wear the wrong shoes?",
+   "how": "desperate",
+   "view": "two",
+   "pause": 0.35,
+   "faces": {
+    "a": "panic",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Then you'll have walked in the wrong shoes.",
+   "how": "gentle, dry",
+   "view": "close",
+   "pause": 0.6,
+   "focus": "b",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "He checked the index. That wasn't in it.",
+   "how": "dry",
+   "view": "desk",
+   "pause": 0.4,
+   "faces": {
+    "a": "thinking"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Fine. But only to the corner.",
+   "how": "grumbling",
+   "view": "getup",
+   "pause": 0.35,
+   "faces": {
+    "a": "angry"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "He came back two hours later.",
+   "how": "warm, amused",
+   "view": "run",
+   "pause": 0.4,
+   "with": 1,
+   "faces": {
+    "a": "happy",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Page one was wrong.",
+   "how": "out of breath, happy",
+   "view": "two",
+   "pause": 0.35,
+   "faces": {
+    "a": "happy",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Close the plan. Walk to the corner.",
+   "how": "warm order",
+   "view": "bye",
+   "pause": 0.2,
+   "faces": {
+    "b": "smug"
+   }
+  }
+ ],
+ "ingredients": {
+  "format": "argument",
+  "lesson": "perfect-trap",
+  "shape": "",
+  "opener": "",
+  "cast": "",
+  "place": "box"
+ },
+ "lesson": {
+  "id": "perfect-trap",
+  "name": "Perfect is a locked door",
+  "fact": "Waiting for the perfect plan can be a way of hiding. A simple plan you use beats a perfect one you don't.",
+  "source": ""
+ },
+ "summary": "A man with a forty page plan argues with the coach in the box about starting a walk.",
+ "editor": {
+  "by": "hand"
+ }
+}

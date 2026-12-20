@@ -1,0 +1,265 @@
+{
+ "slug": "he-brought-one-plank",
+ "title": "He brought one plank",
+ "hook": "One plank",
+ "plot": "A man brings a single plank to a huge gap and gets laughed at, keeps bringing one a day, and ends with a bridge nobody remembers being impossible.",
+ "description": "Everybody agreed the gap was too wide. He agreed too. Then he went to get a plank.",
+ "summary": "A man brings a single plank to a huge gap and gets laughed at, keeps bringing one a day, and ends with a bridge nobody remembers being impossible.",
+ "tags": [
+  "motivation",
+  "consistency",
+  "animation",
+  "stickman",
+  "smallsteps"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Everybody said the gap was too wide.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.4,
+   "view": "bridge",
+   "faces": {
+    "a": "worried"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "look",
+   "planks": 0
+  },
+  {
+   "who": "narr",
+   "text": "He looked at it. They were right.",
+   "how": "dry",
+   "pause": 0.4,
+   "view": "bridge",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "look",
+   "planks": 0
+  },
+  {
+   "who": "narr",
+   "text": "So he brought one plank.",
+   "how": "calm, matter of fact",
+   "pause": 0.6,
+   "view": "bridge",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "lay",
+   "planks": 0
+  },
+  {
+   "who": "narr",
+   "text": "That got a laugh.",
+   "how": "dry",
+   "pause": 0.35,
+   "view": "crowd",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "place": "hill",
+   "items": [
+    "One?",
+    "Ha ha",
+    "Good luck"
+   ],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "a",
+   "text": "I have another one at home.",
+   "how": "completely sincere",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "He did. He brought it on Tuesday.",
+   "how": "fond, dry",
+   "pause": 0.55,
+   "view": "bridge",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "lay",
+   "planks": 1
+  },
+  {
+   "who": "narr",
+   "text": "Some days it rained.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.5,
+   "view": "bridge",
+   "faces": {
+    "a": "worried"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "lay",
+   "planks": 3,
+   "rain": 1
+  },
+  {
+   "who": "narr",
+   "text": "Some days he dropped it.",
+   "how": "dry, wincing",
+   "pause": 0.8,
+   "view": "bridge",
+   "faces": {
+    "a": "panic"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "drop",
+   "planks": 4
+  },
+  {
+   "who": "a",
+   "text": "That was Thursday.",
+   "how": "flat, staring after it",
+   "pause": 0.6,
+   "view": "close",
+   "faces": {
+    "a": "bored"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "He stopped looking at the gap. He looked at the plank.",
+   "how": "slower, meaning it",
+   "pause": 0.6,
+   "view": "bridge",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "lay",
+   "planks": 7
+  },
+  {
+   "who": "narr",
+   "text": "Nobody remembers the day he finished.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.5,
+   "view": "bridge",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "walk",
+   "planks": 12
+  },
+  {
+   "who": "narr",
+   "text": "They were too busy crossing.",
+   "how": "warm, quietly proud",
+   "pause": 1.0,
+   "view": "bridge",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "cross",
+   "planks": 12
+  },
+  {
+   "who": "b",
+   "text": "Bring one plank today.",
+   "how": "dry, kind",
+   "pause": 0.6,
+   "view": "bye",
+   "faces": {
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  }
+ ],
+ "brand": "mot",
+ "dawn": 1,
+ "music": "drive",
+ "theme": 0,
+ "sources": [],
+ "lesson": {
+  "name": "Small pieces add up",
+  "fact": "A task too big for one day can be done in small pieces over many days.",
+  "source": ""
+ },
+ "ingredients": {
+  "format": "reveal",
+  "lesson": "Small pieces add up",
+  "shape": "THE PUNCHLINE THEY WALK ON: the laughing crowd ends up using it",
+  "opener": "one quiet sentence",
+  "cast": "he-brought-one-plank",
+  "place": "he-brought-one-plank"
+ }
+}

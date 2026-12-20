@@ -1,0 +1,203 @@
+{
+ "slug": "coach-five-more-minutes",
+ "title": "She Was Hiding Behind the Bed. Then She Said This.",
+ "hook": "Still in bed?",
+ "music": "playful",
+ "brand": "mot",
+ "theme": 0,
+ "plot": "Sam hits snooze again, and the coach rises from behind the bed to explain why waiting for motivation never works.",
+ "description": "Waiting to feel motivated? Coach Ruth has been behind the bed for twenty minutes, and she has one tiny job for you.",
+ "tags": [
+  "motivation",
+  "tough love",
+  "morning routine",
+  "discipline",
+  "funny"
+ ],
+ "sources": [],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young",
+   "skin": 1,
+   "hair": "messy",
+   "hair_color": 3,
+   "top": "plum",
+   "bottom": "plum"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach",
+   "skin": 3,
+   "hair": "short",
+   "hair_color": 4,
+   "glasses": true,
+   "top": "teal",
+   "bottom": "grey",
+   "whistle": true
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "Five more minutes.",
+   "how": "half asleep, mumbling",
+   "view": "bed",
+   "pause": 0.45,
+   "place": "bedroom",
+   "faces": {
+    "a": "bored"
+   }
+  },
+  {
+   "who": "b",
+   "text": "You said that twenty minutes ago.",
+   "how": "deadpan, very close",
+   "view": "bed",
+   "pause": 0.35,
+   "place": "bedroom",
+   "out": 1,
+   "faces": {
+    "a": "shocked",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Who let you in?",
+   "how": "panicked, wide awake",
+   "view": "close",
+   "pause": 0.3,
+   "place": "bedroom",
+   "faces": {
+    "a": "panic",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "You did. When you set that alarm.",
+   "how": "dry, unbothered",
+   "view": "bed",
+   "pause": 0.5,
+   "place": "bedroom",
+   "out": 0,
+   "quiet": true,
+   "faces": {
+    "a": "embarrassed",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "a",
+   "text": "I just don't feel motivated.",
+   "how": "whiny, tired",
+   "view": "wide",
+   "pause": 0.45,
+   "place": "bedroom",
+   "pose": "slump",
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Did you hear that? Waiting to feel motivated.",
+   "how": "turning to the viewer, amused",
+   "view": "coach",
+   "pause": 0.35,
+   "col": 0,
+   "pose": "hips",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Motivation is a flaky friend. It shows up late, and leaves early.",
+   "how": "blunt, gravelly",
+   "view": "coach",
+   "pause": 0.45,
+   "col": 1,
+   "pose": "jab",
+   "big": "Flaky friend",
+   "faces": {
+    "b": "angry"
+   }
+  },
+  {
+   "who": "b",
+   "text": "So don't wait for it. Put one foot on the floor.",
+   "how": "firm, calm order",
+   "view": "foot",
+   "pause": 0.5,
+   "place": "bedroom",
+   "big": "One foot"
+  },
+  {
+   "who": "a",
+   "text": "Just one?",
+   "how": "suspicious",
+   "view": "bed",
+   "pause": 0.3,
+   "place": "bedroom",
+   "out": 0,
+   "quiet": true,
+   "faces": {
+    "a": "thinking",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Just one.",
+   "how": "soft, certain",
+   "view": "coach",
+   "pause": 0.7,
+   "col": 2,
+   "pose": "hips",
+   "faces": {
+    "b": "calm"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Huh. Now I'm standing.",
+   "how": "surprised at himself",
+   "view": "wide",
+   "pause": 0.35,
+   "place": "bedroom",
+   "pose": "hips",
+   "faces": {
+    "a": "shocked"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Funny how that works.",
+   "how": "dry little smile",
+   "view": "two",
+   "pause": 0.45,
+   "place": "bedroom",
+   "poses": [
+    "stand",
+    "hips"
+   ],
+   "faces": {
+    "a": "happy",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "You too. One foot. Go.",
+   "how": "straight to the viewer, warm but firm",
+   "view": "bye",
+   "pause": 0.2,
+   "col": 0,
+   "faces": {
+    "b": "smug"
+   }
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "slug": "stick-one-more-stair",
+ "title": "Nobody Claps for Step One",
+ "hook": "Step one",
+ "music": "drive",
+ "brand": "mot",
+ "dawn": 1,
+ "plot": "A stick man falls off an endless staircase, and the coach climbs out of a cardboard box to ask about one stair.",
+ "description": "No crowd. No music. Just the next stair.",
+ "tags": [
+  "motivation",
+  "discipline",
+  "stickman",
+  "mindset",
+  "keep going"
+ ],
+ "sources": [],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Nobody claps for step one.",
+   "how": "low, serious",
+   "view": "stairs",
+   "pause": 0.4,
+   "n": 1,
+   "speed": 0.9,
+   "faces": {
+    "a": "worried"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "There's no crowd. Just you, and a very long staircase.",
+   "how": "quiet, cinematic",
+   "view": "alone",
+   "pause": 0.4,
+   "pose": "stand",
+   "zoom": 0.8,
+   "faces": {
+    "a": "worried"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "So he goes fast.",
+   "how": "quickening",
+   "view": "run",
+   "pause": 0.2,
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "And falls. Also fast.",
+   "how": "flat, dry",
+   "view": "fall",
+   "pause": 0.6
+  },
+  {
+   "who": "narr",
+   "text": "Now people are watching.",
+   "how": "dry",
+   "view": "crowd",
+   "pause": 0.4,
+   "items": [
+    "Told you",
+    "Ha ha",
+    "Sit down"
+   ],
+   "faces": {
+    "a": "embarrassed"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Maybe I'm not built for this.",
+   "how": "defeated, quiet",
+   "view": "alone",
+   "pause": 0.4,
+   "pose": "sit",
+   "rain": 1,
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Built for what? It's a stair.",
+   "how": "deadpan, sudden",
+   "view": "pop",
+   "pause": 0.45,
+   "from": "box",
+   "faces": {
+    "a": "shocked",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "How long were you in that box?",
+   "how": "confused",
+   "view": "two",
+   "pause": 0.25,
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Long enough. Can you do one stair?",
+   "how": "calm, direct",
+   "view": "close",
+   "pause": 0.35,
+   "focus": "b",
+   "faces": {
+    "b": "calm"
+   }
+  },
+  {
+   "who": "a",
+   "text": "One? Yeah.",
+   "how": "small, getting up",
+   "view": "getup",
+   "pause": 0.4
+  },
+  {
+   "who": "b",
+   "text": "Good. Forget the top. Do one.",
+   "how": "firm, straight to the viewer",
+   "view": "coach",
+   "pause": 0.45,
+   "big": "Do one",
+   "col": 1,
+   "faces": {
+    "b": "angry"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "So he did one. Then a boring one. Then another.",
+   "how": "steady, building",
+   "view": "stairs",
+   "pause": 0.4,
+   "n": 2,
+   "speed": 2,
+   "faces": {
+    "a": "calm"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Still nobody clapped. But look where he's standing.",
+   "how": "warm, proud",
+   "view": "summit",
+   "pause": 0.5,
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "b",
+   "text": "One stair today. I'll check your shoes.",
+   "how": "dry, affectionate",
+   "view": "bye",
+   "pause": 0.2,
+   "faces": {
+    "b": "smug"
+   }
+  }
+ ]
+}

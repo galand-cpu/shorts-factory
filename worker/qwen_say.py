@@ -62,7 +62,7 @@ def say(folder):
         if v not in prompts:
             prompts[v] = m.create_voice_clone_prompt(ref_audio=str(VOICES / f"{v}.wav"), ref_text=CAST[v]["text"], x_vector_only_mode=False)
         best, n = None, len(j["say"].split())
-        for attempt in range(4):
+        for attempt in range(4 if n > 3 else 8):      # very short lines are the hardest to say clearly
             torch.manual_seed(1000 * attempt + sum(map(ord, j["say"])))
             t = time.time()
             w, sr = m.generate_voice_clone(text=j["say"], language="English", voice_clone_prompt=prompts[v], max_new_tokens=int(12.5 * (3 + n * .9)))

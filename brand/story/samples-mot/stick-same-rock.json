@@ -1,0 +1,192 @@
+{
+ "slug": "stick-same-rock",
+ "title": "The Rock Never Got Lighter",
+ "hook": "Same rock",
+ "music": "drive",
+ "brand": "mot",
+ "dawn": 1,
+ "plot": "Every night the rock rolls back down, until the coach in the bush asks to borrow it.",
+ "description": "Day one it moved an inch. Keep pushing.",
+ "tags": [
+  "motivation",
+  "discipline",
+  "stickman",
+  "mindset",
+  "keep going"
+ ],
+ "sources": [],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Every day, he pushed the same rock.",
+   "how": "low, serious",
+   "view": "push",
+   "pause": 0.35,
+   "big": "Life",
+   "faces": {
+    "a": "angry"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "And every night, it rolled right back.",
+   "how": "dry, heavy",
+   "view": "push",
+   "pause": 0.4,
+   "big": "Life",
+   "slip": 1,
+   "faces": {
+    "a": "panic"
+   }
+  },
+  {
+   "who": "a",
+   "text": "What is the point of this?",
+   "how": "frustrated, out of breath",
+   "view": "close",
+   "pause": 0.3,
+   "focus": "a",
+   "faces": {
+    "a": "angry"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Everyone had advice. Nobody had a free hand.",
+   "how": "dry, amused",
+   "view": "crowd",
+   "pause": 0.4,
+   "items": [
+    "Try harder",
+    "Try yoga",
+    "Just quit"
+   ],
+   "pose": "hips",
+   "faces": {
+    "a": "bored"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Fine. The rock wins.",
+   "how": "giving up",
+   "view": "alone",
+   "pause": 0.4,
+   "pose": "sit",
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Great. Can I have it?",
+   "how": "bright, sudden",
+   "view": "pop",
+   "pause": 0.4,
+   "from": "bush",
+   "faces": {
+    "a": "shocked",
+    "b": "happy"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Why would you want my rock?",
+   "how": "baffled",
+   "view": "two",
+   "pause": 0.3,
+   "faces": {
+    "a": "shocked",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Because look what it did to your arms.",
+   "how": "dry, pleased",
+   "view": "lift",
+   "pause": 0.5,
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Day one, it moved an inch. Day ninety, it moved a hill.",
+   "how": "building, powerful",
+   "view": "count",
+   "pause": 0.45,
+   "from": 1,
+   "to": 90,
+   "big": "Day",
+   "faces": {
+    "a": "angry"
+   }
+  },
+  {
+   "who": "b",
+   "text": "The rock never got lighter. You got stronger.",
+   "how": "firm, proud, straight to the viewer",
+   "view": "coach",
+   "pause": 0.5,
+   "big": "Stronger",
+   "col": 0,
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "So, one more push?",
+   "how": "hopeful",
+   "view": "two",
+   "pause": 0.25,
+   "faces": {
+    "a": "happy",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "One more push. Then lunch.",
+   "how": "dry, warm",
+   "view": "push",
+   "pause": 0.4,
+   "big": "Life",
+   "top": "One more",
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Somewhere up here, the view starts paying you back.",
+   "how": "warm, cinematic",
+   "view": "summit",
+   "pause": 0.45,
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Go push something heavy today.",
+   "how": "warm order",
+   "view": "bye",
+   "pause": 0.2,
+   "faces": {
+    "b": "smug"
+   }
+  }
+ ]
+}

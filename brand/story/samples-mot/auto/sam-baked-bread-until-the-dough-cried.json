@@ -1,0 +1,293 @@
+{
+ "plan": {
+  "wants": "learn how to bake bread",
+  "does_instead": "cries into the unrisen dough at midnight",
+  "turn": "Ruth reminds him problems look worse when tired",
+  "small_step": "bake one small roll in the morning",
+  "joke": "his loaf came out shaped like a sad foot"
+ },
+ "plot": "A man trying to learn how to bake bread despairs over a ruined loaf until Ruth pops out of the laundry to tell him to sleep first.",
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Day one: his bread looked like a dead shoe.",
+   "how": "deadpan",
+   "pause": 0.3,
+   "view": "stairs",
+   "faces": {
+    "a": "sad"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": 1,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Day three: the locals had notes.",
+   "how": "dry",
+   "pause": 0.4,
+   "view": "crowd",
+   "faces": {
+    "a": "worried"
+   },
+   "items": [
+    "Too hard",
+    "A brick"
+   ],
+   "with": 0,
+   "big": "",
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "Yeast is a delicate emotional creature.",
+   "how": "defensive",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "focus": "a",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "Day five: he stared at flour until two am.",
+   "how": "flat",
+   "pause": 0.4,
+   "view": "bed",
+   "faces": {
+    "a": "bored"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill",
+   "time": "2:00"
+  },
+  {
+   "who": "narr",
+   "text": "Day six: humanity is fundamentally unsuited for baking.",
+   "how": "dramatic",
+   "pause": 0.6,
+   "view": "fall",
+   "faces": {
+    "a": "panic"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Are you crying into the dough again?",
+   "how": "calm",
+   "pause": 0.3,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   },
+   "from": "laundry",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "This is a midnight crisis of craft.",
+   "how": "serious",
+   "pause": 0.4,
+   "view": "two",
+   "faces": {
+    "a": "thinking",
+    "b": "bored"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "What can you do before sunrise?",
+   "how": "warm",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "thinking",
+    "b": "calm"
+   },
+   "focus": "b",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "Go to bed.",
+   "how": "quiet",
+   "pause": 0.4,
+   "view": "two",
+   "faces": {
+    "a": "embarrassed",
+    "b": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Problems look worse at night. Sleep first.",
+   "how": "steady",
+   "pause": 0.5,
+   "view": "coach",
+   "faces": {
+    "a": "calm",
+    "b": "happy"
+   },
+   "big": "Sleep first",
+   "col": 1,
+   "with": 0,
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "He made a new rule about midnight dough.",
+   "how": "light",
+   "pause": 0.4,
+   "view": "desk",
+   "faces": {
+    "a": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "The days passed quietly.",
+   "how": "fast",
+   "pause": 0.5,
+   "view": "count",
+   "faces": {
+    "a": "happy"
+   },
+   "big": "Day",
+   "with": 0,
+   "items": [],
+   "from": 7,
+   "to": 14,
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "The same people tried a slice.",
+   "how": "cheerful",
+   "pause": 0.4,
+   "view": "crowd",
+   "faces": {
+    "a": "smug"
+   },
+   "items": [
+    "Not bad",
+    "More butter"
+   ],
+   "pose": "cheer",
+   "with": 0,
+   "big": "",
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Stop baking at midnight. Sleep solves most loaves.",
+   "how": "smiling",
+   "pause": 0.2,
+   "view": "bye",
+   "faces": {
+    "b": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  }
+ ],
+ "hook": "Midnight dough",
+ "title": "Sam Baked Bread Until the Dough Cried",
+ "description": "Learning to bake is hard enough without doing it at three in the morning. Sometimes you just need to sleep.",
+ "tags": [
+  "baking",
+  "habits",
+  "humor",
+  "sleep",
+  "motivation"
+ ],
+ "slug": "sam-baked-bread-until-the-dough-cried",
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "dawn": 1,
+ "brand": "mot",
+ "editor": {
+  "hook": 7,
+  "surprise": 5,
+  "fun": 6,
+  "clear": 8,
+  "fix": "Cut the dead shoe line for a sharper hook about late-night dread. Make Ruth's final punchline land harder by dropping the extra exposition at the end.",
+  "retell": "Sam tries to bake at night and spirals into despair, but after Ruth tells him to sleep, he learns to leave the dough until morning.",
+  "sum": 26
+ },
+ "music": "drive",
+ "theme": 2,
+ "ingredients": {
+  "format": "days",
+  "lesson": "night-brain",
+  "shape": "THE BET: somebody bets against him, and he is tempted to agree.",
+  "opener": "start one second before he gives up",
+  "cast": "someone learning to cook",
+  "place": "laundry",
+  "outline": "days0"
+ },
+ "lesson": {
+  "id": "night-brain",
+  "name": "Problems look bigger at night",
+  "fact": "Tired, everything looks worse. Sleep first, then decide.",
+  "source": ""
+ },
+ "summary": "A man trying to learn how to bake bread despairs over a ruined loaf until Ruth pops out of the laundry to tell him to sleep first.",
+ "sources": [],
+ "writer_tries": 7
+}

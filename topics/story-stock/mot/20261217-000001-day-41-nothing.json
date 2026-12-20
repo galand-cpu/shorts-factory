@@ -1,0 +1,256 @@
+{
+ "slug": "day-41-nothing",
+ "title": "Day 41. Still nothing.",
+ "hook": "Day 41: nothing",
+ "plot": "A man waters a pot of dirt for weeks while nothing shows, and only the viewer gets to see the roots growing under him.",
+ "description": "For forty-one days he watered what looked like dirt. The good part was happening where he could not see it.",
+ "summary": "A man waters a pot of dirt for weeks while nothing shows, and only the viewer gets to see the roots growing under him.",
+ "tags": [
+  "motivation",
+  "consistency",
+  "animation",
+  "stickman",
+  "patience"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Day one. He planted a seed.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.35,
+   "view": "seed",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": 1,
+   "with": 0,
+   "part": "water"
+  },
+  {
+   "who": "narr",
+   "text": "Day nine. Dirt.",
+   "how": "very dry",
+   "pause": 0.4,
+   "view": "seed",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": 9,
+   "with": 0,
+   "part": "water"
+  },
+  {
+   "who": "narr",
+   "text": "Day twenty. People had opinions.",
+   "how": "dry, amused",
+   "pause": 0.35,
+   "view": "crowd",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "place": "hill",
+   "items": [
+    "It's dead",
+    "Buy a fake",
+    "Still?"
+   ],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "a",
+   "text": "I'm a grown man watering dirt.",
+   "how": "deadpan, tired of himself",
+   "pause": 0.4,
+   "view": "close",
+   "faces": {
+    "a": "embarrassed"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "b",
+   "text": "Can you see through dirt?",
+   "how": "dry, appearing out of nowhere",
+   "pause": 0.3,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "from": "laundry"
+  },
+  {
+   "who": "a",
+   "text": "No?",
+   "how": "confused",
+   "pause": 0.25,
+   "view": "two",
+   "faces": {
+    "a": "thinking",
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "b",
+   "text": "Then how do you know it's nothing?",
+   "how": "gently, letting it land",
+   "pause": 0.6,
+   "view": "close",
+   "faces": {
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "b"
+  },
+  {
+   "who": "narr",
+   "text": "Day forty-one. Still nothing.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.6,
+   "view": "seed",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": 41,
+   "with": 0,
+   "part": "wait"
+  },
+  {
+   "who": "narr",
+   "text": "Nothing he could see.",
+   "how": "almost a whisper, slow",
+   "pause": 1.0,
+   "view": "seed",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "roots"
+  },
+  {
+   "who": "narr",
+   "text": "He watered it anyway.",
+   "how": "quiet, proud of him",
+   "pause": 0.45,
+   "view": "seed",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": 42,
+   "with": 0,
+   "part": "water"
+  },
+  {
+   "who": "narr",
+   "text": "Day ninety.",
+   "how": "soft, smiling",
+   "pause": 1.0,
+   "view": "seed",
+   "faces": {
+    "a": "shocked"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "tree"
+  },
+  {
+   "who": "a",
+   "text": "Oh.",
+   "how": "barely a breath, amazed",
+   "pause": 0.6,
+   "view": "seed",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "tree"
+  },
+  {
+   "who": "b",
+   "text": "Go water your dirt.",
+   "how": "dry, fond",
+   "pause": 0.6,
+   "view": "bye",
+   "faces": {
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  }
+ ],
+ "brand": "mot",
+ "dawn": 1,
+ "music": "warm",
+ "theme": 0,
+ "sources": [],
+ "lesson": {
+  "name": "Progress can be hidden",
+  "fact": "Early progress is often invisible from where you stand, so a lack of visible results is not proof that nothing is happening.",
+  "source": ""
+ },
+ "ingredients": {
+  "format": "reveal",
+  "lesson": "Progress can be hidden",
+  "shape": "UNDERGROUND: the viewer sees what he cannot",
+  "opener": "one quiet sentence",
+  "cast": "day-41-nothing",
+  "place": "day-41-nothing"
+ }
+}

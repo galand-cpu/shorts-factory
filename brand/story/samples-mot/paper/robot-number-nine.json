@@ -1,0 +1,218 @@
+{
+ "slug": "robot-number-nine",
+ "title": "Nine Failures. Then His Dad Asked One Question.",
+ "hook": "Failed again?",
+ "music": "warm",
+ "brand": "mot",
+ "theme": 0,
+ "robot": "10",
+ "plot": "A young maker bins a ninth broken robot, until their dad and the story of 5,127 prototypes change the next step.",
+ "description": "Nine robots, nine disasters. Then one question from his dad, and the true story of James Dyson: 5,127 prototypes before he got it right.",
+ "tags": [
+  "motivation",
+  "failure",
+  "James Dyson",
+  "true story",
+  "inventor"
+ ],
+ "sources": [
+  "James Dyson, interview with Fast Company, May 2007",
+  "Wikipedia, James Dyson"
+ ],
+ "people": {
+  "a": {
+   "name": "Eli",
+   "voice": "mot_young",
+   "skin": 4,
+   "hair": "curly",
+   "hair_color": 0,
+   "top": "mustard",
+   "bottom": "navy"
+  },
+  "b": {
+   "name": "Dad",
+   "voice": "mot_dad",
+   "skin": 4,
+   "hair": "short",
+   "hair_color": 5,
+   "beard": true,
+   "top": "sage",
+   "bottom": "grey"
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "That's nine. Nine robots, nine disasters.",
+   "how": "frustrated, fed up",
+   "view": "robot",
+   "pause": 0.3,
+   "ok": false,
+   "place": "garage",
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "a",
+   "text": "I'm done. It's going in the bin.",
+   "how": "angry, giving up",
+   "view": "bin",
+   "pause": 0.5,
+   "place": "garage",
+   "faces": {
+    "a": "angry"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Fair enough. What killed number nine?",
+   "how": "calm, curious",
+   "view": "two",
+   "pause": 0.35,
+   "place": "garage",
+   "poses": [
+    "hips",
+    "hold"
+   ],
+   "faces": {
+    "a": "angry",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "a",
+   "text": "The knee. It was too thin.",
+   "how": "grumpy, thinking",
+   "view": "close",
+   "pause": 0.35,
+   "place": "garage",
+   "faces": {
+    "a": "thinking"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Did you know that yesterday?",
+   "how": "gentle, a little smile",
+   "view": "close",
+   "pause": 0.7,
+   "place": "garage",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "No.",
+   "how": "quiet realization",
+   "view": "wide",
+   "pause": 0.5,
+   "place": "garage",
+   "pose": "stand",
+   "faces": {
+    "a": "thinking"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "In the late seventies, a man set out to build a better vacuum cleaner.",
+   "how": "warm storyteller",
+   "view": "true",
+   "pause": 0.35,
+   "art": "workshop",
+   "big": "Late 1970s"
+  },
+  {
+   "who": "narr",
+   "text": "He built one. It wasn't right. So he built another.",
+   "how": "steady, rhythmic",
+   "view": "true",
+   "pause": 0.3,
+   "art": "wall",
+   "from": 1,
+   "to": 60,
+   "big": "Not right yet"
+  },
+  {
+   "who": "narr",
+   "text": "He kept going like that for about five years.",
+   "how": "patient, building",
+   "view": "true",
+   "pause": 0.5,
+   "art": "wall",
+   "from": 60,
+   "to": 5126,
+   "big": "About five years"
+  },
+  {
+   "who": "narr",
+   "text": "It took him 5,127 prototypes.",
+   "how": "quiet amazement",
+   "view": "true",
+   "pause": 0.6,
+   "art": "works",
+   "big": "Number 5,127"
+  },
+  {
+   "who": "narr",
+   "text": "James Dyson said he learned from each one.",
+   "how": "warm, clear",
+   "view": "notes",
+   "pause": 0.5,
+   "place": "hill",
+   "items": [
+    "Try it",
+    "Break it",
+    "Learn one thing",
+    "Go again"
+   ]
+  },
+  {
+   "who": "a",
+   "text": "So nine is nothing.",
+   "how": "hopeful, half laughing",
+   "view": "close",
+   "pause": 0.3,
+   "place": "garage",
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Nine is nine things you know. Thicker knee?",
+   "how": "warm, encouraging",
+   "view": "two",
+   "pause": 0.35,
+   "place": "garage",
+   "poses": [
+    "hips",
+    "hold"
+   ],
+   "faces": {
+    "a": "happy",
+    "b": "happy"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Thicker knee!",
+   "how": "excited, determined",
+   "view": "robot",
+   "pause": 0.6,
+   "ok": true,
+   "place": "garage",
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Don't throw it away yet. Write down what it taught you. Then build the next one.",
+   "how": "sincere, hopeful",
+   "view": "end",
+   "pause": 0.2
+  }
+ ]
+}

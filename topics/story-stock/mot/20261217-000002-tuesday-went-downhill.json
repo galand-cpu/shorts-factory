@@ -1,0 +1,252 @@
+{
+ "slug": "tuesday-went-downhill",
+ "title": "You're not going backwards",
+ "hook": "Going backwards?",
+ "plot": "A man climbing a path sees only that today goes down and wants to quit, until the view pulls back and the dip turns out to be part of a climb.",
+ "description": "On Tuesday the path went down, so he decided he was failing. Then he turned around.",
+ "summary": "A man climbing a path sees only that today goes down and wants to quit, until the view pulls back and the dip turns out to be part of a climb.",
+ "tags": [
+  "motivation",
+  "setbacks",
+  "animation",
+  "stickman",
+  "mindset"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Monday went well.",
+   "how": "low, close, unhurried, as if telling it to one person",
+   "pause": 0.35,
+   "view": "hill",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "at": 900
+  },
+  {
+   "who": "narr",
+   "text": "Tuesday went down.",
+   "how": "dry, short",
+   "pause": 0.4,
+   "view": "hill",
+   "faces": {
+    "a": "worried"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "at": 1700
+  },
+  {
+   "who": "narr",
+   "text": "Wednesday, also down.",
+   "how": "dry, sorry for him",
+   "pause": 0.4,
+   "view": "hill",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "a",
+   "text": "I'm actually getting worse at this.",
+   "how": "quiet, hurt, half laughing",
+   "pause": 0.4,
+   "view": "close",
+   "faces": {
+    "a": "sad"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "a",
+   "text": "I should go back to the start.",
+   "how": "giving up, low",
+   "pause": 0.4,
+   "view": "two",
+   "faces": {
+    "a": "sad",
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "b",
+   "text": "Sure. It's a long way.",
+   "how": "casual, dry",
+   "pause": 0.45,
+   "view": "two",
+   "faces": {
+    "a": "sad",
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "a",
+   "text": "What do you mean, a long way?",
+   "how": "confused",
+   "pause": 0.3,
+   "view": "close",
+   "faces": {
+    "a": "thinking"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "b",
+   "text": "Turn around.",
+   "how": "quiet, certain",
+   "pause": 0.8,
+   "view": "close",
+   "faces": {
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "b"
+  },
+  {
+   "who": "narr",
+   "text": "Some of the way up goes down.",
+   "how": "slow, warm, full of meaning",
+   "pause": 1.0,
+   "view": "hill",
+   "faces": {
+    "a": "shocked"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "at": 6150,
+   "reveal": 1
+  },
+  {
+   "who": "a",
+   "text": "I did that?",
+   "how": "small, amazed",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "shocked"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "b",
+   "text": "On your bad days, too.",
+   "how": "soft, fond",
+   "pause": 0.6,
+   "view": "two",
+   "faces": {
+    "a": "happy",
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "narr",
+   "text": "He kept walking. Thursday was mostly mud.",
+   "how": "dry, smiling",
+   "pause": 0.5,
+   "view": "hill",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "at": 6400
+  },
+  {
+   "who": "b",
+   "text": "Compare yourself to the start. Not to Tuesday.",
+   "how": "dry, kind",
+   "pause": 0.6,
+   "view": "bye",
+   "faces": {
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  }
+ ],
+ "brand": "mot",
+ "dawn": 1,
+ "music": "drive",
+ "theme": 0,
+ "sources": [],
+ "lesson": {
+  "name": "A dip is not the direction",
+  "fact": "A bad stretch does not erase progress; compare with where you started, not with yesterday.",
+  "source": ""
+ },
+ "ingredients": {
+  "format": "reveal",
+  "lesson": "A dip is not the direction",
+  "shape": "ZOOM OUT: the dip belongs to the climb",
+  "opener": "one quiet sentence",
+  "cast": "tuesday-went-downhill",
+  "place": "tuesday-went-downhill"
+ }
+}

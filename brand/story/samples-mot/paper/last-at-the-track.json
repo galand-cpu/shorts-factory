@@ -1,0 +1,201 @@
+{
+ "slug": "last-at-the-track",
+ "title": "She Came Last Every Week. Then She Heard This.",
+ "hook": "About to quit?",
+ "music": "warm",
+ "brand": "mot",
+ "theme": 0,
+ "plot": "A beginner runner wants to quit after coming last again, until an old coach tells them about Wilma Rudolph.",
+ "description": "A beginner is ready to quit. An old coach tells a true story: Wilma Rudolph, who wore a leg brace as a child and won three Olympic golds in 1960.",
+ "tags": [
+  "motivation",
+  "never give up",
+  "Wilma Rudolph",
+  "true story",
+  "running"
+ ],
+ "sources": [
+  "National Women's History Museum, Wilma Rudolph biography",
+  "Wikipedia, Wilma Rudolph"
+ ],
+ "people": {
+  "a": {
+   "name": "Maya",
+   "voice": "mot_woman",
+   "skin": 1,
+   "hair": "tail",
+   "hair_color": 1,
+   "top": "coral",
+   "bottom": "navy",
+   "number": "27"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach",
+   "skin": 3,
+   "hair": "short",
+   "hair_color": 4,
+   "glasses": true,
+   "top": "teal",
+   "bottom": "grey",
+   "whistle": true
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "I came last. Again.",
+   "how": "out of breath, defeated",
+   "view": "close",
+   "pause": 0.35,
+   "place": "track",
+   "pant": true,
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "b",
+   "text": "I know. I was holding the stopwatch.",
+   "how": "dry, deadpan",
+   "view": "two",
+   "pause": 0.45,
+   "place": "track",
+   "poses": [
+    "stand",
+    "hold"
+   ],
+   "item": "watch",
+   "faces": {
+    "a": "sad",
+    "b": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "I'm done. I'm just not built for this.",
+   "how": "quiet, giving up",
+   "view": "wide",
+   "pause": 0.5,
+   "place": "track",
+   "pose": "slump",
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Let me tell you about a girl.",
+   "how": "soft, kind",
+   "view": "close",
+   "pause": 0.4,
+   "place": "track",
+   "faces": {
+    "b": "calm"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Polio left her with a weak leg. She wore a brace for years.",
+   "how": "gentle, serious",
+   "view": "true",
+   "pause": 0.3,
+   "art": "brace",
+   "big": "Tennessee, 1940s"
+  },
+  {
+   "who": "narr",
+   "text": "A doctor told her she would never walk again.",
+   "how": "low, heavy",
+   "view": "true",
+   "pause": 0.6,
+   "art": "doctor",
+   "big": "Never walk again"
+  },
+  {
+   "who": "narr",
+   "text": "But every day, her family massaged that leg. And every week, they took the bus to treatment.",
+   "how": "warm, building",
+   "view": "true",
+   "pause": 0.5,
+   "art": "family",
+   "big": "Every day. For years."
+  },
+  {
+   "who": "narr",
+   "text": "Rome, 1960. The Olympics.",
+   "how": "quiet excitement",
+   "view": "true",
+   "pause": 0.6,
+   "art": "race",
+   "big": "Rome 1960"
+  },
+  {
+   "who": "narr",
+   "text": "Her name was Wilma Rudolph. She won three gold medals.",
+   "how": "proud, slow",
+   "view": "true",
+   "pause": 0.6,
+   "art": "medals",
+   "big": "Wilma Rudolph"
+  },
+  {
+   "who": "a",
+   "text": "Three gold medals?",
+   "how": "stunned whisper",
+   "view": "close",
+   "pause": 0.35,
+   "place": "track",
+   "faces": {
+    "a": "shocked"
+   }
+  },
+  {
+   "who": "b",
+   "text": "And not one of them on day one.",
+   "how": "warm, knowing",
+   "view": "two",
+   "pause": 0.6,
+   "place": "track",
+   "poses": [
+    "sit",
+    "hips"
+   ],
+   "faces": {
+    "a": "thinking",
+    "b": "happy"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Same time tomorrow?",
+   "how": "small hopeful smile",
+   "view": "wide",
+   "pause": 0.3,
+   "place": "track",
+   "pose": "hips",
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "b",
+   "text": "I'll bring the stopwatch.",
+   "how": "dry, pleased",
+   "view": "close",
+   "pause": 0.4,
+   "place": "track",
+   "pose": "hold",
+   "faces": {
+    "b": "smug"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "You don't have to win today. You just have to come back tomorrow.",
+   "how": "sincere, hopeful",
+   "view": "end",
+   "pause": 0.2
+  }
+ ]
+}

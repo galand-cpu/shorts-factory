@@ -21,14 +21,17 @@ KIT = ROOT / "brand" / "story"
 SFX = ROOT / "brand" / "sfx"
 SR = 48000
 VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end"},
-         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"}}
+         "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"},
+         "mot": {"stairs", "push", "run", "fall", "getup", "crowd", "alone", "wall", "chain", "lift", "bed", "desk", "pop", "two", "close", "coach", "words", "count", "summit", "bye", "end", "lamp", "seed", "hill", "bridge", "door"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
-          "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"}}
+          "cpf": {"office", "desk", "meeting", "warehouse", "factory", "yard", "lab", "port"},
+          "mot": {"track", "garage", "street", "hill", "bedroom", "kitchen"}}
 MOODS = {"calm", "happy", "smug", "worried", "panic", "angry", "sad", "shocked", "bored", "thinking", "embarrassed"}
 # character voice -> (Kokoro voice, speed). Qwen uses brand/voices/<name>.wav when it exists.
 VOICES = {"cpf_narrator": ("bm_george", 1.04), "cpf_buyer": ("af_heart", 1.05), "cpf_rep": ("am_puck", 1.1), "cpf_plant": ("am_onyx", 1.05),
           "cpf_engineer": ("af_bella", 1.05), "cpf_driver": ("am_fenrir", 1.05), "ntm_narrator": ("bm_george", 1.04), "ntm_him": ("am_liam", 1.1),
-          "ntm_her": ("af_nova", 1.1), "ntm_elder": ("bm_fable", 1.0), "ntm_boss": ("bm_george", 1.05), "ntm_friend": ("af_sky", 1.1), "ntm_brain": ("am_adam", 1.2)}
+          "ntm_her": ("af_nova", 1.1), "ntm_elder": ("bm_fable", 1.0), "ntm_boss": ("bm_george", 1.05), "ntm_friend": ("af_sky", 1.1), "ntm_brain": ("am_adam", 1.2),
+          "mot_narrator": ("bm_george", .98), "mot_woman": ("af_heart", 1.0), "mot_coach": ("bf_emma", .98), "mot_young": ("am_liam", 1.05), "mot_dad": ("am_michael", .98)}
 
 
 class StoryError(Exception):
@@ -114,9 +117,9 @@ def validate(s: dict, brand: str) -> dict:
         if l.get("who") not in people and l.get("who") not in ("narr", "brain"):
             l["who"] = "narr"
         if l.get("view") not in VIEWS[brand]:
-            l["view"] = "solo" if brand == "ntm" else "talk"
+            l["view"] = {"ntm": "solo", "mot": "close"}.get(brand, "talk")
         if l.get("place") not in PLACES[brand]:
-            l["place"] = next((x.get("place") for x in reversed(lines[:n]) if x.get("place") in PLACES[brand]), "livingroom" if brand == "ntm" else "office")
+            l["place"] = next((x.get("place") for x in reversed(lines[:n]) if x.get("place") in PLACES[brand]), {"ntm": "livingroom", "mot": "hill"}.get(brand, "office"))
         _repair(l, brand)
         l["faces"] = {k: (v if v in MOODS else "calm") for k, v in (l.get("faces") or {}).items()}
         for k in {"two": ("a", "b"), "solo": (l.get("focus") or l["who"],), "dream": (l.get("focus") or "a",), "brain": ("brain",), "cards": ("brain",)}.get(l["view"], ()) if brand == "ntm" else ():
@@ -141,10 +144,10 @@ def validate(s: dict, brand: str) -> dict:
         need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1, "quiz": 2, "file": 2}.get(l["view"], 0)
         if len(l["items"]) < need:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
-    if lines and lines[-1]["view"] != "end":
+    if lines and lines[-1]["view"] not in ("end", "bye"):
         bad.append("the last line must use the end view")
-    views = [l["view"] for l in lines]
-    if len(set(views)) < (5 if brand == "ntm" else 4):
+    views = [l["view"] + str(l.get("art") or l.get("col") or l.get("from") or l.get("part") or l.get("at") or "") + ("!" if l.get("win") or l.get("slip") or l.get("reveal") else "") for l in lines]
+    if len(set(views)) < {"ntm": 5, "mot": 6}.get(brand, 4):
         bad.append(f"only {len(set(views))} kinds of shot")
     if any(views[i] == views[i + 1] == views[i + 2] == views[i + 3] for i in range(len(views) - 3)):
         bad.append("four shots in a row look the same")
@@ -224,7 +227,7 @@ def cast(s: dict, brand: str, who: str) -> str:
     v = (s["people"].get(who) or {}).get("voice", "")
     if v in VOICES and v.startswith(brand):
         return v
-    return {"cpf": {"a": "cpf_buyer", "b": "cpf_rep"}, "ntm": {"a": "ntm_him", "b": "ntm_her"}}[brand].get(who, f"{brand}_narrator")
+    return {"cpf": {"a": "cpf_buyer", "b": "cpf_rep"}, "ntm": {"a": "ntm_him", "b": "ntm_her"}, "mot": {"a": "mot_young", "b": "mot_coach"}}[brand].get(who, f"{brand}_narrator")
 
 
 def _kokoro(jobs: list[dict], d: Path) -> None:
@@ -255,7 +258,7 @@ def make_voices(s: dict, brand: str, d: Path) -> str:
             _qwen(jobs, d)
             return "qwen"
         except Exception as e:  # noqa: BLE001 - never miss a video because the better voice is unavailable
-            print("Qwen voices unavailable, using Kokoro:", str(e)[:300], flush=True)
+            print("Qwen voices unavailable, using Kokoro:", " ".join(str(e).split())[-300:], flush=True)
     _kokoro(jobs, d)
     return "kokoro"
 
@@ -290,6 +293,30 @@ def music(total: float, mood: str, seed: int) -> np.ndarray:
                 note(k * beat, semis(scale[(pat[k % 8] + (k // 16) % 2) % 8] + 12), .42, .16)
             if k % 4 == 0:
                 note(k * beat, semis([0, 9, 5, 7][(k // 8) % 4]), .7, .30)
+    elif mood == "drive":      # a pulse that grows: low notes first, then drums, then the lift near the end
+        beat = float(rng.choice([.5, .52, .545]))
+        prog = [[0, 8, 3, 10], [0, 3, 8, 10], [0, 10, 8, 3]][int(rng.integers(3))]
+        for k in range(int(total / (beat / 2))):
+            at, pos = k * beat / 2, k * beat / 2 / total
+            ch = prog[int(at / (beat * 4)) % 4]
+            note(at, semis(ch), .24, .20 + .10 * pos)
+            if pos > .12:
+                note(at, semis(ch + [24, 31, 27, 36][k % 4]), .5, .05 + .06 * pos)
+            if k % 8 == 0:
+                for q in (12, 19, 24):
+                    note(at, semis(ch + q), beat * 4, .03 + .05 * pos)
+            if pos > .25 and k % 2 == 0:
+                m = int(.22 * SR)
+                i = int(at * SR)
+                j = min(len(y) - i, m)
+                if j > 0:
+                    q = np.arange(j) / SR
+                    y[i:i + j] += (np.sin(2 * np.pi * (48 * q + 9 * (1 - np.exp(-q * 30)))) * np.exp(-q * 16) * (.30 + .35 * pos)).astype("float32")
+            if pos > .45 and k % 4 == 2:
+                i = int(at * SR)
+                j = min(len(y) - i, int(.12 * SR))
+                if j > 0:
+                    y[i:i + j] += (rng.standard_normal(j) * np.exp(-np.arange(j) / SR * 38) * .10).astype("float32")
     elif mood == "warm":
         for k in range(int(total / 2.6) + 1):
             for iv in ([0, 7, 12, 16], [9, 12, 16, 21], [5, 12, 17, 21], [7, 14, 19, 23])[k % 4]:
@@ -308,6 +335,30 @@ def music(total: float, mood: str, seed: int) -> np.ndarray:
 
 HITS = {"quiz": ("whoosh", -.05, .35), "news": ("impact", 0, .25), "file": ("whoosh", -.1, .3), "title": ("impact", 0, .32), "doc": ("whoosh", -.1, .3), "versus": ("flaps", .95, .6), "cards": ("whoosh", -.05, .35), "count": ("truck", 0, .4), "end": ("whoosh", -.1, .3),
         "line": ("clank", 1.1, .4), "test": ("impact", 1.0, .4), "dream": ("whoosh", -.1, .35), "split": ("whoosh", -.05, .35), "list": ("whoosh", -.1, .25), "msg": ("whoosh", -.05, .25), "crowd": ("impact", 0, .25)}
+
+
+def mot_hits(l: dict, prev: dict, dur: float = 3.0) -> list:
+    """Sounds for the stick man, timed to what the picture does (see VIEW in brand/story/mot.js)."""
+    v = l["view"]
+    if v == "fall":
+        return [("impact", .77, .6)]
+    if v == "wall":
+        n = int(l.get("hits") or 2)
+        beat = min(1.2, max(.35, (dur - 1.1) / n)) if l.get("win") else .62      # same sum as wallBeat in mot.js
+        return [("impact", beat * (i + .6) - .1, .4) for i in range(n)] + ([("impact", beat * n - .1, .7)] if l.get("win") else [])
+    if v == "chain":
+        return [("clank", .4, .55)] if l.get("win") else [("clank", .1, .18)]
+    if v == "pop" and l.get("out") != 0:
+        return [("whoosh", 0, .45), ("impact", .2, .3)]
+    if v == "lift":
+        return [("clank", .35, .4)]
+    if v == "bridge":
+        return [("impact", .65, .4)] if l.get("part") == "lay" else [("whoosh", .4, .4)] if l.get("part") == "drop" else [("whoosh", -.08, .25)] if l.get("part") == "cross" else []
+    if v in ("lamp", "hill") and l.get("reveal") or v == "seed" and l.get("part") in ("roots", "tree") or v == "door" and l.get("part") == "reveal":
+        return [("whoosh", .3, .45)]      # the big pull back
+    if v == "push" and l.get("slip"):
+        return [("whoosh", 0, .4)]
+    return [("whoosh", -.08, .28)] if v != prev["view"] and v in ("coach", "words", "summit", "bye", "end", "crowd", "run", "count") else []
 
 
 def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
@@ -344,6 +395,10 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
         at, hud = clips[i][0], (l.get("hud") or {}).get("value")
         if i == 0:
             put(fx, 0, _load(SFX / "impact.wav"), .35)
+        elif brand == "mot":
+            for f, off, v in mot_hits(l, lines[i - 1], (clips[i + 1][0] if i + 1 < len(clips) else total) - at):
+                put(fx, at + off, _load(SFX / f"{f}.wav"), v)
+            continue
         elif l["view"] in HITS and l["view"] != lines[i - 1]["view"]:
             f, off, v = HITS[l["view"]]
             put(fx, at + off, _load(SFX / f"{f}.wav"), v if not (f == "truck" and (l.get("count") or {}).get("item", "truck") != "truck") else .12)
@@ -352,7 +407,7 @@ def mix(s: dict, brand: str, vdir: Path, out: Path) -> dict:
         if l["view"] == "clock":
             put(fx, at, _load(SFX / "clock.wav")[: int((len(clips[i][1]) / SR + l["pause"]) * SR)], .5)
         prev = hud or prev
-    bed = music(total, s.get("music") or ("playful" if brand == "ntm" else "tense"), sum(map(ord, s["slug"])))
+    bed = music(total, s.get("music") or {"ntm": "playful", "mot": "drive"}.get(brand, "tense"), sum(map(ord, s["slug"])))
     room = np.convolve(np.random.default_rng(3).normal(0, 1, n), np.ones(24) / 24, "same")
     bed = bed + (.035 * room / max(1e-9, float(np.abs(room).std()))).astype("float32")      # room sound: pauses are never dead silent
     win = int(.12 * SR)
@@ -460,7 +515,7 @@ def make(s: dict, brand: str, d: Path) -> dict:
     (d / "script.json").write_text(json.dumps(s, indent=2, ensure_ascii=False), encoding="utf-8")
     build(s, brand, timing, d / "narration.wav", d / "project")
     _run([NPX, "--yes", HF, "check", "--json"], cwd=str(d / "project"), timeout=900)
-    _run([NPX, "--yes", HF, "render", "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)
+    _run([NPX, "--yes", HF, "render", *(["--fps", "60"] if brand == "mot" else []), "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)
     return {"voice_engine": engine, **looks_ok(d / "final.mp4", timing)}
 
 

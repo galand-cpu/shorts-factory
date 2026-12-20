@@ -1,0 +1,188 @@
+{
+ "edit": [
+  [
+   "narr|chain||Tell the viewer ('you') what they have been dragging around. big = its name, one word from this life.",
+   "narr|chain||What that thing does on an ordinary evening. Concrete, a little painful.",
+   "narr|bed||The excuse, in the viewer's own words, starting with 'Tomorrow' or 'When'.",
+   "narr|alone|rain=1,pose=sit|A second excuse, weaker than the first. Very short.",
+   "narr|wall|hits=1|The plain truth about it, said kindly. big = what the wall is called, one word.",
+   "narr|wall|hits=3,win=1|Three tiny commands of 2-4 words each that get you through it. Same big.",
+   "narr|chain|win=1|What quietly changes after that.",
+   "narr|run||Three or four words.",
+   "narr|stairs|step=1|The small step for tonight, concrete, with the object from this life.",
+   "b|bye||A dry question or order to the viewer. Max 8 words."
+  ],
+  [
+   "narr|desk||Describe, to 'you', the exact thing lying unfinished. Concrete.",
+   "narr|push||What you tell people about it. big = its name, one word.",
+   "narr|push|slip=1|What really happens every time. Same big.",
+   "narr|crowd||What other people say. items = 2 things they say, max 2 words each.",
+   "narr|alone|pose=stand|What you say to yourself when nobody hears it.",
+   "narr|getup||The turn: one thing you can still do, small.",
+   "narr|push||How it feels to do only that. Same big.",
+   "narr|count||How small things add up, with the two numbers spoken. start, stop, big = Day.",
+   "narr|summit||The strongest line: quiet, plain, at most 10 words.",
+   "b|bye||A dry order with the object from this life. Max 8 words."
+  ]
+ ],
+ "coach": [
+  [
+   "a|close||Sam states a ridiculous excuse as if it were a fact. Max 8 words.",
+   "narr|desk||The truth about how his evening went, dry, with the object.",
+   "narr|crowd||What everybody else seems to be doing. items = 2 short things they say.",
+   "a|alone|pose=sit|He gives up, small and honest.",
+   "b|pop||Ruth appears and asks one short question that takes his sentence literally.",
+   "a|two||He answers, confused that she is there.",
+   "b|close||A second short question, closer to the point.",
+   "a|two||The weakest excuse yet.",
+   "b|coach||Her one real line: the idea in everyday words, at most 10 words. big = the two most important words of it.",
+   "a|close||He admits something small and true.",
+   "narr|getup||He does the tiny step. Say exactly what he does with the object.",
+   "narr|stairs|step=2|What happened the next days, plain, slightly funny.",
+   "b|two||Ruth notices, in max 5 words.",
+   "b|bye||The same tiny step, for the viewer tonight. Max 9 words."
+  ],
+  [
+   "narr|run||He starts far too big. Say exactly what he tries on day one.",
+   "narr|fall||How that went. Max 6 words, flat.",
+   "a|close||He blames an object. Serious.",
+   "narr|crowd||People have opinions. items = 2 short ones.",
+   "a|alone|pose=sit,rain=1|The conclusion he draws about himself. Wrong, and sad.",
+   "b|pop||Ruth disagrees by asking something very practical.",
+   "a|two||Where did she come from?",
+   "b|close||She ignores that and asks for a ridiculously small version of the task.",
+   "a|two||He says that can't count.",
+   "b|coach||Why it counts: the idea in at most 10 plain words. big = two of those words.",
+   "narr|getup||He does it. Say exactly what.",
+   "narr|count||He keeps doing it, with the two numbers spoken. start, stop, big = Day.",
+   "narr|summit||What is different now. Honest, modest, warm.",
+   "b|bye||The tiny version, for the viewer, today. Max 9 words."
+  ]
+ ],
+ "fable": [
+  [
+   "narr|wall|hits=1|Introduce the wall that keeps him away from one concrete thing he wants. big = the wall's name, one word.",
+   "narr|wall|hits=2|What he tries first. It is far too big. Same big.",
+   "narr|crowd||Quote or describe the useless advice people give him. items = 2-3 things they say, max 2 words each.",
+   "a|close||What he says about it, stubborn.",
+   "narr|desk||How he prepares and prepares instead of doing it. Concrete.",
+   "narr|alone|pose=sit|A quiet low moment, one concrete detail.",
+   "b|pop||Ruth asks why he only ever does it the hard way.",
+   "a|two||His answer, honest and a bit silly.",
+   "narr|getup||So he tries something small. Say exactly what.",
+   "narr|wall|hits=3,win=1|The small thing, again and again, until the wall gives. Same big.",
+   "narr|summit||What is behind the wall. Something small and real.",
+   "b|bye||One small hit for the viewer today. Max 9 words."
+  ],
+  [
+   "narr|stairs|step=1|Sam starts climbing toward one concrete thing. Dry, like a fairy tale.",
+   "narr|stairs|step=9|Somebody passes him. Quickly.",
+   "a|close||He compares himself, out loud.",
+   "narr|run||So he hurries. What he leaves out to be faster.",
+   "narr|fall||The result. Max 6 words.",
+   "narr|alone|pose=sit|He sits and looks up at what is left.",
+   "b|pop||Ruth asks which way he has been looking.",
+   "a|two||He says up, of course.",
+   "b|two||She tells him to look down the stairs, in very few words.",
+   "narr|words||Two or three short words for what he sees. items = those words.",
+   "narr|stairs|step=10|He carries on, at his own speed.",
+   "narr|summit||The strongest line: quiet, plain, at most 10 words.",
+   "b|bye||Something to look back at tonight. Max 9 words."
+  ]
+ ],
+ "days": [
+  [
+   "narr|stairs|step=1|Day one: how bad he is at it. One funny comparison.",
+   "narr|crowd||Day three: who notices, and how. items = 2 things they say, max 2 words each.",
+   "a|close||He defends himself, wounded.",
+   "narr|bed||Day five: how he skips it. Concrete.",
+   "narr|fall||Day six: the far too dramatic conclusion he draws.",
+   "b|pop||Ruth shrinks the drama with one dry question.",
+   "a|two||He insists it is serious.",
+   "b|close||What is the smallest version he can still do?",
+   "a|two||He names it, embarrassed.",
+   "b|coach||Her answer, at most 8 words. big = two of those words.",
+   "narr|desk||The new rule he makes for bad days, with the object.",
+   "narr|count||The days go by, with the two numbers spoken. start, stop, big = Day.",
+   "narr|crowd|pose=cheer|The same people, later. items = 2 new things they say.",
+   "b|bye||The smallest version, for the viewer tonight. Max 9 words."
+  ],
+  [
+   "narr|desk||Day one: the enthusiasm, with one thing he bought for it.",
+   "narr|run||Day two: too much of it.",
+   "narr|bed||Day three: the price.",
+   "a|close||What he tells everybody.",
+   "narr|alone|pose=sit|Day four: the thing he bought looks at him.",
+   "b|pop||Ruth asks about the thing he bought.",
+   "a|two||He explains, badly.",
+   "b|coach||One plain sentence with the idea. big = two of its words.",
+   "narr|getup||Day five: something almost too small to mention. Say what.",
+   "narr|stairs|step=6|Day six: the same thing again. That is the whole news.",
+   "narr|count||And so on, with the two numbers spoken. start, stop, big = Day.",
+   "narr|summit||What nobody filmed, but happened.",
+   "b|bye||Today's almost-too-small thing for the viewer. Max 9 words."
+  ]
+ ],
+ "argument": [
+  [
+   "a|desk||Why he can't start yet. Sounds reasonable.",
+   "b|pop||A short practical question about exactly that.",
+   "a|two||His answer makes it worse.",
+   "b|close||She asks what the whole thing is for.",
+   "a|close||The thing itself, and it turns out to be tiny. Max 4 words.",
+   "a|alone|pose=stand|A new excuse about something outside his control.",
+   "b|coach||Flat answer, max 6 words. big = two of those words.",
+   "a|two||His last, most desperate what-if.",
+   "b|close||What will really happen in that case: harmless, a little funny.",
+   "narr|desk||He looks for a reason to say no and finds none.",
+   "a|getup||He gives in, with one condition.",
+   "narr|run|together=1|He does more than the condition. Say how much.",
+   "a|two||He admits one thing.",
+   "b|bye||Drop the excuse, do the tiny thing. Max 9 words."
+  ]
+ ],
+ "reveal": [
+  [
+   "narr|seed|part=water,n=1|Day one: the small thing he starts, said as planting something. Concrete, from his life.",
+   "narr|seed|part=water,n=12|Day twelve: nothing to show for it. Two to four dry words.",
+   "narr|crowd||What people think of it. items = 2-3 things they say, max 2 words each.",
+   "a|close||What he is embarrassed about, deadpan.",
+   "b|pop||Ruth asks one odd, simple question about what he can see.",
+   "a|two||A short, confused answer.",
+   "b|close||Her second question, which quietly breaks his certainty. Not advice.",
+   "narr|seed|part=wait,n=40|Day forty, still nothing that he can see.",
+   "narr|seed|part=roots|Max 5 words. The picture shows what grew where he could not look.",
+   "narr|seed|part=water,n=41|He does the small thing again. Name it.",
+   "narr|seed|part=tree|Much later. One quiet line, max 6 words, about his real life now.",
+   "b|bye||The one small thing for the viewer today, dry. Max 8 words."
+  ],
+  [
+   "narr|hill|at=900|A good first day, in his own life. Max 5 words.",
+   "narr|hill|at=1700|The next day goes wrong. Short and dry, concrete.",
+   "narr|hill||The day after, also down. Short.",
+   "a|close||What he now believes about himself. Quiet, human.",
+   "a|two||He says what he wants to give up, concretely.",
+   "b|two||She agrees far too easily, and mentions one strange detail.",
+   "a|close||He does not understand the detail. A question.",
+   "b|close||Max 4 words. She makes him look back.",
+   "narr|hill|at=6150,reveal=1|Max 8 words. What the bad days were part of. The picture shows the whole climb.",
+   "a|close||Two to four words, amazed.",
+   "narr|desk||The next ordinary day. Something small and a bit silly, from his life.",
+   "b|bye||What to compare yourself with today. Max 9 words."
+  ],
+  [
+   "narr|wall|hits=2|He puts everything into one way of doing it. big = the wall's name, one word.",
+   "narr|door|part=spot|How little it changed. Very dry, max 6 words.",
+   "narr|wall|hits=3|So he does the same thing, harder. Concrete. Same big.",
+   "a|close||Proud and worn out: why he does not change anything.",
+   "b|pop||She asks whether it works.",
+   "a|two||A funny dodge instead of an answer.",
+   "b|close||Max 3 words: where to look.",
+   "narr|door|part=reveal|Max 6 words: the simpler way that was there all along, in his own life.",
+   "a|close||A small horrified question.",
+   "b|two||Her deadpan answer, max 5 words.",
+   "narr|door|part=go|What he does the simpler way, concretely.",
+   "b|bye||Same effort, other way: one thing for the viewer today. Max 9 words."
+  ]
+ ]
+}

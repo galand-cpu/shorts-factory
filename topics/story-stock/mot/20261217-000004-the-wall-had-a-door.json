@@ -1,0 +1,255 @@
+{
+ "slug": "the-wall-had-a-door",
+ "title": "Strong in the wrong place",
+ "hook": "Try harder?",
+ "plot": "A man runs at the same spot of a wall until an old coach makes him look to the side, where a door has been open the whole time.",
+ "description": "He gave that wall everything he had. Nobody had told him to look to the left.",
+ "summary": "A man runs at the same spot of a wall until an old coach makes him look to the side, where a door has been open the whole time.",
+ "tags": [
+  "motivation",
+  "mindset",
+  "animation",
+  "stickman",
+  "worksmarter"
+ ],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "He gave the wall everything he had.",
+   "how": "low, close, unhurried, as if telling it to one person, strong",
+   "pause": 0.5,
+   "view": "wall",
+   "faces": {
+    "a": "angry"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "Wall",
+   "n": null,
+   "with": 0,
+   "hits": 2
+  },
+  {
+   "who": "narr",
+   "text": "The wall did not notice.",
+   "how": "very dry",
+   "pause": 0.4,
+   "view": "door",
+   "faces": {
+    "a": "bored"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "spot"
+  },
+  {
+   "who": "narr",
+   "text": "So he tried harder.",
+   "how": "dry, building",
+   "pause": 0.5,
+   "view": "wall",
+   "faces": {
+    "a": "angry"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "Wall",
+   "n": null,
+   "with": 0,
+   "hits": 3,
+   "cracks": 3
+  },
+  {
+   "who": "a",
+   "text": "I don't quit.",
+   "how": "out of breath, stubborn",
+   "pause": 0.35,
+   "view": "close",
+   "faces": {
+    "a": "angry"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a",
+   "pant": 1
+  },
+  {
+   "who": "b",
+   "text": "I can see that. Is it working?",
+   "how": "dry, appearing suddenly",
+   "pause": 0.35,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "from": "bin"
+  },
+  {
+   "who": "a",
+   "text": "It's... character building.",
+   "how": "defensive, knows it is nonsense",
+   "pause": 0.35,
+   "view": "two",
+   "faces": {
+    "a": "embarrassed",
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "b",
+   "text": "Look left.",
+   "how": "flat, simple",
+   "pause": 0.8,
+   "view": "close",
+   "faces": {
+    "b": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "b"
+  },
+  {
+   "who": "narr",
+   "text": "There was a door.",
+   "how": "quiet, perfectly timed",
+   "pause": 0.9,
+   "view": "door",
+   "faces": {
+    "a": "shocked"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "reveal"
+  },
+  {
+   "who": "a",
+   "text": "How long has that been there?",
+   "how": "tiny, horrified",
+   "pause": 0.35,
+   "view": "close",
+   "faces": {
+    "a": "shocked"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "focus": "a"
+  },
+  {
+   "who": "b",
+   "text": "Since the wall.",
+   "how": "deadpan",
+   "pause": 0.6,
+   "view": "two",
+   "faces": {
+    "a": "embarrassed",
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  },
+  {
+   "who": "narr",
+   "text": "He was strong enough the whole time.",
+   "how": "low, close, unhurried, as if telling it to one person, kind",
+   "pause": 0.5,
+   "view": "door",
+   "faces": {
+    "a": "calm"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "go"
+  },
+  {
+   "who": "narr",
+   "text": "He was just strong in the wrong place.",
+   "how": "slow, warm",
+   "pause": 0.8,
+   "view": "door",
+   "faces": {
+    "a": "happy"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0,
+   "part": "go"
+  },
+  {
+   "who": "b",
+   "text": "Same effort. Try the door.",
+   "how": "dry, kind",
+   "pause": 0.6,
+   "view": "bye",
+   "faces": {
+    "b": "smug"
+   },
+   "place": "hill",
+   "items": [],
+   "big": "",
+   "n": null,
+   "with": 0
+  }
+ ],
+ "brand": "mot",
+ "dawn": 1,
+ "music": "drive",
+ "theme": 0,
+ "sources": [],
+ "lesson": {
+  "name": "Change the approach, not only the effort",
+  "fact": "When the same attempt keeps failing, changing the approach can help more than adding effort.",
+  "source": ""
+ },
+ "ingredients": {
+  "format": "reveal",
+  "lesson": "Change the approach, not only the effort",
+  "shape": "WRONG SPOT: the strength was fine, the place was not",
+  "opener": "one quiet sentence",
+  "cast": "the-wall-had-a-door",
+  "place": "the-wall-had-a-door"
+ }
+}

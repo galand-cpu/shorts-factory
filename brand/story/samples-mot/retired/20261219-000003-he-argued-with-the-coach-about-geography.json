@@ -1,0 +1,288 @@
+{
+ "plan": {
+  "wants": "take a night class in geography",
+  "does_instead": "argues about the syllabus",
+  "turn": "realizes the first class is in twenty minutes",
+  "small_step": "packs one pen",
+  "joke": "arguing with a coach in a cardboard box about parking rules"
+ },
+ "plot": "A man going back to school argues with the coach in his box about whether he is too late, until he just packs one pen.",
+ "lines": [
+  {
+   "who": "a",
+   "text": "My history credits expired before phones had cameras.",
+   "how": "defensively",
+   "pause": 0.2,
+   "view": "desk",
+   "faces": {
+    "a": "worried"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Did the map change shape?",
+   "how": "dryly",
+   "pause": 0.2,
+   "view": "pop",
+   "faces": {
+    "a": "shocked",
+    "b": "calm"
+   },
+   "from": "box",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "The lecture hall is uphill in the rain.",
+   "how": "stubbornly",
+   "pause": 0.5,
+   "view": "two",
+   "faces": {
+    "a": "worried",
+    "b": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "What are you actually trying to learn?",
+   "how": "quietly",
+   "pause": 0.2,
+   "view": "close",
+   "faces": {
+    "a": "thinking",
+    "b": "calm"
+   },
+   "focus": "b",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "Where Europe is.",
+   "how": "quietly",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "embarrassed",
+    "b": "happy"
+   },
+   "focus": "a",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "The bus only runs on Tuesdays.",
+   "how": "defensively",
+   "pause": 0.2,
+   "view": "alone",
+   "faces": {
+    "a": "worried"
+   },
+   "pose": "stand",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Today is Tuesday.",
+   "how": "flatly",
+   "pause": 0.5,
+   "view": "coach",
+   "faces": {
+    "a": "panic",
+    "b": "calm"
+   },
+   "big": "Tuesday",
+   "col": 2,
+   "with": 0,
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "What if my desk chair has wheels and rolls away?",
+   "how": "panicking",
+   "pause": 0.5,
+   "view": "two",
+   "faces": {
+    "a": "panic",
+    "b": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "You will sit very still and look at a globe.",
+   "how": "reassuringly",
+   "pause": 0.5,
+   "view": "close",
+   "faces": {
+    "a": "calm",
+    "b": "happy"
+   },
+   "focus": "b",
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "He checks the schedule for another flaw and finds none.",
+   "how": "plainly",
+   "pause": 0.2,
+   "view": "desk",
+   "faces": {
+    "a": "thinking"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "Fine, but I am keeping my coat on.",
+   "how": "reluctantly",
+   "pause": 0.2,
+   "view": "getup",
+   "faces": {
+    "a": "calm"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "narr",
+   "text": "He puts his coat on and jogs two blocks to the door.",
+   "how": "steadily",
+   "pause": 0.5,
+   "view": "run",
+   "faces": {
+    "a": "calm"
+   },
+   "with": 1,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "a",
+   "text": "The room smelled like old paper.",
+   "how": "softly",
+   "pause": 0.2,
+   "view": "two",
+   "faces": {
+    "a": "happy",
+    "b": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  },
+  {
+   "who": "b",
+   "text": "Put one pen in your pocket. Go.",
+   "how": "warmly",
+   "pause": 0.2,
+   "view": "bye",
+   "faces": {
+    "b": "happy"
+   },
+   "with": 0,
+   "big": "",
+   "items": [],
+   "n": null,
+   "place": "hill"
+  }
+ ],
+ "hook": "Maps versus Sam",
+ "title": "He Argued With the Coach About Geography",
+ "description": "A man puts off going back to school until he just packs one pen. A short stick man video about finally starting.",
+ "tags": [
+  "school",
+  "geography",
+  "habits",
+  "motivation",
+  "start"
+ ],
+ "slug": "he-argued-with-the-coach-about-geography",
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "dawn": 1,
+ "brand": "mot",
+ "editor": {
+  "hook": 7,
+  "surprise": 6,
+  "fun": 7,
+  "clear": 8,
+  "fix": "Cut the history credits line to make the opening punchier. Make the realization about Tuesday land with a sharper comedic beat.",
+  "retell": "Sam comes up with endless excuses to avoid studying history, but after Ruth calls out his stalling, he finally puts on his coat and goes.",
+  "sum": 28
+ },
+ "music": "drive",
+ "theme": 3,
+ "ingredients": {
+  "format": "argument",
+  "lesson": "same-hour",
+  "shape": "TUG OF WAR: something pulls back just as hard as he pulls.",
+  "opener": "start with what everybody does wrong at night",
+  "cast": "someone going back to school later in life",
+  "place": "box",
+  "outline": "argument0"
+ },
+ "lesson": {
+  "id": "same-hour",
+  "name": "Give it a place in the day",
+  "fact": "A goal without a time stays a wish. Deciding when and where you will do it makes it easier to begin.",
+  "source": ""
+ },
+ "summary": "A man going back to school argues with the coach in his box about whether he is too late, until he just packs one pen.",
+ "sources": [],
+ "writer_tries": 1
+}

@@ -26,6 +26,16 @@ SECRETS = ROOT / "config" / "secrets"
 GH = bool(os.environ.get("GITHUB_ACTIONS"))
 
 
+def _extra_logins() -> None:
+    """The Unstoppable Steps YouTube login travels inside worker.env as one base64 line."""
+    import base64
+    env, out = SECRETS / "worker.env", SECRETS / "youtube-token-mot.json"
+    if GH and env.exists() and not out.exists():
+        for ln in env.read_text(encoding="utf-8").splitlines():
+            if ln.startswith("YT_TOKEN_MOT_B64="):
+                out.write_bytes(base64.b64decode(ln.split("=", 1)[1].strip()))
+
+
 def _mask_secrets() -> None:
     vals = []
     env = SECRETS / "worker.env"
@@ -47,6 +57,7 @@ def _mask_secrets() -> None:
                 print(f"::add-mask::{v}", flush=True)
 
 
+_extra_logins()
 _mask_secrets()
 os.environ["WORKER_TOKEN"] = secrets.token_urlsafe(24)   # in-process only
 
@@ -128,9 +139,10 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"]}
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["18:00"]}
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
-              "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"]}
+              "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
+              "mot": ["06:00", "07:00", "12:00", "16:00", "18:00", "20:00", "21:00"]}
 SLOTS_FILE = ROOT / "output" / "_slots.json"
 
 
@@ -161,6 +173,8 @@ def record_views() -> None:
 
 
 def slots_for(brand: str) -> list[str]:
+    if brand == "mot":      # one video a day: a fixed hour until there is enough data to compare
+        return DEFAULT_SLOTS["mot"]
     from datetime import datetime
     from statistics import median
     data = json.loads(SLOTS_FILE.read_text(encoding="utf-8")) if SLOTS_FILE.exists() else {}
@@ -339,6 +353,25 @@ def finish_ntm(r: dict, idea: dict, now: bool = False) -> None:
     log(f"NTM: scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
 
 
+# ------------------------------------------------------------------ Unstoppable Steps (stick man motivation)
+def produce_mot() -> None:
+    """brand/story/live.json "mot" = videos a day. 0 = the channel is switched off and nothing is made or posted."""
+    f = ROOT / "brand" / "story" / "live.json"
+    per_day = int(json.loads(f.read_text(encoding="utf-8")).get("mot", 0)) if f.exists() else 0
+    if not per_day:
+        return
+    st = api("GET", "/auto/today", params={"brand": "mot", "max": per_day})
+    if st["done"]:
+        log(f"MOT: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
+        return
+    try:      # don't spend a script on a video that can't be uploaded
+        youtube.check_channel("mot")
+    except Exception as e:  # noqa: BLE001
+        log("MOT: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
+        return
+    produce_story("mot")
+
+
 # ------------------------------------------------------------------ CanPolymer (was CPF 01 + CPF 02)
 def produce_cpf(upload: bool = True) -> None:
     from datetime import date
@@ -481,14 +514,46 @@ def produce_story(brand: str) -> bool:
     return True
 
 
+MOT_TEST, MOT_WRITE_ONLY = "", False
+
+
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
+    cast = json.loads((ROOT / "brand" / "voices" / "cast.json").read_text(encoding="utf-8"))
+    if any(not (ROOT / "brand" / "voices" / f"{k}.wav").exists() for k in cast):      # new characters need a voice first
+        from ci import voice_lab
+        return voice_lab.design()
     import shutil
+    try:
+        log("Unstoppable Steps YouTube login works:", bool(youtube.check_channel("mot")))
+    except Exception as e:  # noqa: BLE001
+        log("Unstoppable Steps YouTube login NOT ready:", type(e).__name__, str(e)[:160])
     done = 0      # the scripts waiting in the stockpile, exactly as they will go out (all but the first one per channel)
-    plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
-    chosen = ROOT / "ci" / "test-plan.txt"      # optional: the scripts to preview, one path per line
+    ready = sorted((ROOT / "brand" / "story" / "samples-mot" / "auto").glob("*.json"))
+    plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
+    chosen = ROOT / "ci" / "test-plan.txt"      # the scripts to preview, one path per line; when it exists nothing else is rendered
     if chosen.exists():
-        plan = [(x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()]
+        plan, want = [(x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+    log("TEST PLAN:", ", ".join(f"{b} {f.stem}" for b, f in plan) or "stockpile")
+    keep = ROOT / "output" / "_mot-scripts"
+    keep.mkdir(parents=True, exist_ok=True)
+    from worker import writer
+    for fmt in want:
+        try:
+            s = write_story("mot", fmt)
+            writer.remember(s)
+        except Exception as e:  # noqa: BLE001
+            log(f"MOT {fmt} not written:", str(e)[:500])
+            continue
+        f = keep / f"{fmt}-{s['slug'][:40]}.json"
+        f.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+        log("MOT SCRIPT " + json.dumps(s, ensure_ascii=True))
+        plan.append(("mot", f))
+    if MOT_WRITE_ONLY:
+        log(f"{len(plan)} of {len(want)} scripts written")
+        return 0 if plan else 1
+    if not plan:
+        plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
     for brand, f in plan:
         try:
             job = make_story(brand, "", json.loads(f.read_text(encoding="utf-8")))
@@ -618,7 +683,7 @@ def main() -> int:
     ok = True
     if cmd == "produce":
         only = os.environ.get("ONLY_BRAND", "")
-        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf)):
+        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot)):
             if only and only != name:
                 continue
             try:

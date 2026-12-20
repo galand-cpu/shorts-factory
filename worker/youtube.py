@@ -23,11 +23,12 @@ def token_path(brand: str = "cpf") -> Path:
     return TOKEN if brand == "cpf" else SECRETS / f"youtube-token-{brand}.json"
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 # Autopilot brands also need to edit their own videos (cancel a scheduled publish).
-BRAND_SCOPES = {"cpf": SCOPES + ["https://www.googleapis.com/auth/youtube"], "ntm": SCOPES + ["https://www.googleapis.com/auth/youtube"]}
+BRAND_SCOPES = {"cpf": SCOPES + ["https://www.googleapis.com/auth/youtube"], "ntm": SCOPES + ["https://www.googleapis.com/auth/youtube"],
+                "mot": SCOPES + ["https://www.googleapis.com/auth/youtube"]}
 
 
 # Uploads for these brands are refused unless the token belongs to this exact channel.
-EXPECTED_CHANNEL = {"ntm": "UC434X68q4v_NdAbisom1WjA", "cpf": "UCvPkiR4ZlZWGGJVk3qN5eBw"}   # @canpolymer brand channel since 2026-12-18 (before: personal channel UCvXLAcE27tCBbN7VuhTH4mQ)
+EXPECTED_CHANNEL = {"mot": "UCKDi11InZ1pPW_7Y6Zg3DrA", "ntm": "UC434X68q4v_NdAbisom1WjA", "cpf": "UCvPkiR4ZlZWGGJVk3qN5eBw"}   # @canpolymer brand channel since 2026-12-18 (before: personal channel UCvXLAcE27tCBbN7VuhTH4mQ)
 
 
 def check_channel(brand: str) -> str:

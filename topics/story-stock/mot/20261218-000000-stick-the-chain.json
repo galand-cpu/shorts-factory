@@ -1,0 +1,164 @@
+{
+ "slug": "stick-the-chain",
+ "title": "The Heaviest Thing You Carry Is One Word",
+ "hook": "Drop it",
+ "music": "drive",
+ "brand": "mot",
+ "dawn": 1,
+ "plot": "A stick man drags a weight called Later until he hits the wall enough times to break it.",
+ "description": "It gets heavier every time you say it. Drop it and take one step today.",
+ "tags": [
+  "motivation",
+  "discipline",
+  "stickman",
+  "mindset",
+  "keep going"
+ ],
+ "sources": [],
+ "people": {
+  "a": {
+   "name": "Sam",
+   "voice": "mot_young"
+  },
+  "b": {
+   "name": "Ruth",
+   "voice": "mot_coach"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You have been dragging this for years.",
+   "how": "low, serious, slow",
+   "view": "chain",
+   "pause": 0.4,
+   "big": "Later",
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "It's called later. And it gets heavier every time you say it.",
+   "how": "quiet, intense",
+   "view": "chain",
+   "pause": 0.45,
+   "big": "Later",
+   "size": 225,
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Later, when you're ready.",
+   "how": "dry, a little tired",
+   "view": "bed",
+   "pause": 0.25,
+   "time": "5:30",
+   "faces": {
+    "a": "bored"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Later, when it's easy.",
+   "how": "quiet",
+   "view": "alone",
+   "pause": 0.5,
+   "pose": "sit",
+   "rain": 1,
+   "faces": {
+    "a": "sad"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "It was never going to be easy.",
+   "how": "firm, rising",
+   "view": "wall",
+   "pause": 0.4,
+   "big": "Hard",
+   "hits": 1,
+   "faces": {
+    "a": "worried"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "So hit it tired. Hit it scared. Hit it again.",
+   "how": "building, powerful",
+   "view": "wall",
+   "pause": 0.8,
+   "big": "Hard",
+   "hits": 3,
+   "cracks": 2,
+   "win": 1,
+   "top": "Again",
+   "faces": {
+    "a": "angry"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "And one day, the chain just opens.",
+   "how": "soft, amazed",
+   "view": "chain",
+   "pause": 0.5,
+   "big": "Later",
+   "win": 1,
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Then you run.",
+   "how": "strong, proud",
+   "view": "run",
+   "pause": 0.4,
+   "faces": {
+    "a": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "You don't need a new life by Friday. You need one step by tonight.",
+   "how": "warm, certain",
+   "view": "stairs",
+   "pause": 0.45,
+   "n": 1,
+   "faces": {
+    "a": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Why are you still watching? Go.",
+   "how": "dry order, affectionate",
+   "view": "bye",
+   "pause": 0.2,
+   "faces": {
+    "b": "smug"
+   }
+  }
+ ],
+ "ingredients": {
+  "format": "edit",
+  "lesson": "later-weight",
+  "shape": "",
+  "opener": "",
+  "cast": "",
+  "place": ""
+ },
+ "lesson": {
+  "id": "later-weight",
+  "name": "Later gets heavier",
+  "fact": "A task you keep putting off takes up space in your head every day. Doing a small piece of it today is often lighter than carrying it.",
+  "source": ""
+ },
+ "summary": "A stick man drags a weight called Later until he hits the wall enough times to break it.",
+ "editor": {
+  "by": "hand"
+ }
+}
