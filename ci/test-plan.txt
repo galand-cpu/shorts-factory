@@ -1,3 +1,2 @@
 topics/story-stock/mot/20261217-000000-six-feet-of-light.json
-topics/story-stock/mot/20261217-000001-day-41-nothing.json
 topics/story-stock/mot/20261217-000003-he-brought-one-plank.json
