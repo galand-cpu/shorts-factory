@@ -1,0 +1,271 @@
+{
+  "slug": "six-feet-of-light",
+  "title": "You only need to see six feet",
+  "hook": "Six feet of light",
+  "plot": "A man refuses to walk because his lamp shows only six feet of road, until he learns the light moves when he does, and turns out to be lighting the way for others.",
+  "description": "His lamp only showed him six feet of the road. It turned out to be enough, and not only for him.",
+  "summary": "A man refuses to walk because his lamp shows only six feet of road, until he learns the light moves when he does, and turns out to be lighting the way for others.",
+  "tags": [
+    "motivation",
+    "animation",
+    "stickman",
+    "discipline",
+    "mindset"
+  ],
+  "people": {
+    "a": {
+      "name": "Sam",
+      "voice": "mot_young"
+    },
+    "b": {
+      "name": "Ruth",
+      "voice": "mot_coach"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "He wanted to see the whole road.",
+      "how": "low, close, unhurried, as if telling it to one person",
+      "pause": 0.45,
+      "view": "lamp",
+      "faces": {
+        "a": "worried"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "part": "still"
+    },
+    {
+      "who": "narr",
+      "text": "His lamp showed him six feet.",
+      "how": "low, close, unhurried, as if telling it to one person",
+      "pause": 0.35,
+      "view": "lamp",
+      "faces": {
+        "a": "bored"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "part": "still"
+    },
+    {
+      "who": "a",
+      "text": "Six feet? That's it?",
+      "how": "flat, disappointed, half laughing",
+      "pause": 0.4,
+      "view": "lamp",
+      "faces": {
+        "a": "sad"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "part": "still",
+      "slump": 1
+    },
+    {
+      "who": "narr",
+      "text": "So he sat down, and waited for more light.",
+      "how": "low, close, unhurried, as if telling it to one person",
+      "pause": 0.6,
+      "view": "alone",
+      "faces": {
+        "a": "bored"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "pose": "sit"
+    },
+    {
+      "who": "b",
+      "text": "How's the waiting going?",
+      "how": "dry, amused, popping up out of nowhere",
+      "pause": 0.35,
+      "view": "pop",
+      "faces": {
+        "a": "shocked",
+        "b": "smug"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "from": "bush"
+    },
+    {
+      "who": "a",
+      "text": "I can't see where this goes.",
+      "how": "honest, a little embarrassed",
+      "pause": 0.3,
+      "view": "two",
+      "faces": {
+        "a": "worried",
+        "b": "calm"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0
+    },
+    {
+      "who": "b",
+      "text": "Can you see six feet?",
+      "how": "quiet and simple",
+      "pause": 0.3,
+      "view": "close",
+      "faces": {
+        "b": "calm"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "focus": "b"
+    },
+    {
+      "who": "a",
+      "text": "Yeah.",
+      "how": "reluctant",
+      "pause": 0.25,
+      "view": "close",
+      "faces": {
+        "a": "thinking"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "focus": "a"
+    },
+    {
+      "who": "b",
+      "text": "Then walk six feet.",
+      "how": "plain, kind, as if it were obvious",
+      "pause": 0.5,
+      "view": "close",
+      "faces": {
+        "b": "smug"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "focus": "b"
+    },
+    {
+      "who": "narr",
+      "text": "So he did. And the light came with him.",
+      "how": "low, close, unhurried, as if telling it to one person, quietly surprised",
+      "pause": 0.45,
+      "view": "lamp",
+      "faces": {
+        "a": "shocked"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "part": "walk"
+    },
+    {
+      "who": "narr",
+      "text": "Six more. Then six more.",
+      "how": "steady, like footsteps",
+      "pause": 0.5,
+      "view": "lamp",
+      "faces": {
+        "a": "calm"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "part": "walk"
+    },
+    {
+      "who": "narr",
+      "text": "He never did see the whole road.",
+      "how": "low, close, unhurried, as if telling it to one person",
+      "pause": 0.6,
+      "view": "lamp",
+      "faces": {
+        "a": "calm"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "part": "walk"
+    },
+    {
+      "who": "narr",
+      "text": "But everyone behind him could.",
+      "how": "slow, warm, almost a whisper",
+      "pause": 1.0,
+      "view": "lamp",
+      "faces": {
+        "a": "happy"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0,
+      "part": "walk",
+      "reveal": 1
+    },
+    {
+      "who": "b",
+      "text": "What's your next six feet?",
+      "how": "warm and dry, to one person",
+      "pause": 0.6,
+      "view": "bye",
+      "faces": {
+        "b": "smug"
+      },
+      "place": "hill",
+      "items": [],
+      "big": "",
+      "n": null,
+      "with": 0
+    }
+  ],
+  "brand": "mot",
+  "dawn": 1,
+  "music": "warm",
+  "theme": 0,
+  "sources": [],
+  "lesson": {
+    "name": "Start with what you can see",
+    "fact": "You do not need to see the whole way to take the next small step; the next part becomes visible as you move.",
+    "source": ""
+  },
+  "ingredients": {
+    "format": "reveal",
+    "lesson": "Start with what you can see",
+    "shape": "LATE LIGHT: the thing that looked too small was the right size",
+    "opener": "one quiet sentence",
+    "cast": "six-feet-of-light",
+    "place": "six-feet-of-light"
+  }
+}
