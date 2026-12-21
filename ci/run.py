@@ -29,12 +29,15 @@ GH = bool(os.environ.get("GITHUB_ACTIONS"))
 
 
 def _extra_logins() -> None:
-    """The Unstoppable Steps YouTube login travels inside worker.env as one base64 line."""
+    """The newer channels' YouTube logins travel inside worker.env as one base64 line each (YT_TOKEN_<BRAND>_B64)."""
     import base64
-    env, out = SECRETS / "worker.env", SECRETS / "youtube-token-mot.json"
-    if GH and env.exists() and not out.exists():
-        for ln in env.read_text(encoding="utf-8").splitlines():
-            if ln.startswith("YT_TOKEN_MOT_B64="):
+    env = SECRETS / "worker.env"
+    if not (GH and env.exists()):
+        return
+    for ln in env.read_text(encoding="utf-8").splitlines():
+        for brand in ("mot", "lab", "tmrw"):
+            out = SECRETS / f"youtube-token-{brand}.json"
+            if ln.startswith(f"YT_TOKEN_{brand.upper()}_B64=") and not out.exists():
                 out.write_bytes(base64.b64decode(ln.split("=", 1)[1].strip()))
 
 

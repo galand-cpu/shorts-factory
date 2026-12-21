@@ -30,7 +30,7 @@ CATEGORY = {"lab": "27", "tmrw": "28"}      # Education; Science & Technology
 
 
 # Uploads for these brands are refused unless the token belongs to this exact channel.
-EXPECTED_CHANNEL = {"mot": "UCKDi11InZ1pPW_7Y6Zg3DrA", "ntm": "UC434X68q4v_NdAbisom1WjA", "cpf": "UCvPkiR4ZlZWGGJVk3qN5eBw"}   # @canpolymer brand channel since 2026-12-18 (before: personal channel UCvXLAcE27tCBbN7VuhTH4mQ)
+EXPECTED_CHANNEL = {"lab": "UCUYLlzp_m2931g0ix86luZg", "tmrw": "UCUXXPRIujnpr0UBOVZAkkPA", "mot": "UCKDi11InZ1pPW_7Y6Zg3DrA", "ntm": "UC434X68q4v_NdAbisom1WjA", "cpf": "UCvPkiR4ZlZWGGJVk3qN5eBw"}   # @canpolymer brand channel since 2026-12-18 (before: personal channel UCvXLAcE27tCBbN7VuhTH4mQ)
 
 
 def check_channel(brand: str) -> str:
