@@ -8,7 +8,7 @@
   "created": "2026-12-21T00:38:45",
   "given_script": true,
   "ideaId": "story-the-ghost-in-the-melt-flow",
-  "updated": "2026-12-21T00:53:12",
+  "updated": "2026-12-21T09:01:32",
   "title": "The Ghost in the Melt Flow",
   "summary": "A buyer discovers that trusting a single average melt flow value for recycled resin leads to catastrophic part failure.",
   "sources": [
@@ -28,10 +28,14 @@
   "privacy": "private",
   "publish_at": "2026-12-21T14:00:00Z",
   "ig_due": "2026-12-21T14:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-21T14:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50734787840"
+  "media_run": "50734787840",
+  "ig_media_id": "18122732303097367",
+  "ig_url": "https://www.instagram.com/reel/DhNpKkJNzEL/",
+  "fb_video_id": "1141685942038537",
+  "fb_url": "https://www.facebook.com/reel/1141685942038537"
 }
