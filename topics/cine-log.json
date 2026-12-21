@@ -29,5 +29,36 @@
 "zoom",
 "iris"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-the-first-number-you-hear-changes-everything",
+"cam": [
+"crane_down",
+"crane_up",
+"push_detail",
+"zoom_in",
+"push_detail",
+"crane_up",
+"truck",
+"dolly_in",
+"truck",
+"push_detail",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"iris",
+"whip",
+"zoom",
+"whip",
+"zoom",
+"whip",
+"zoom",
+"slide",
+"whip",
+"iris",
+"dissolve"
+]
 }
 ]
