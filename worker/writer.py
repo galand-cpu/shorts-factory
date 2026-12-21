@@ -566,6 +566,9 @@ Scores 1-10: hook (stops a stranger in 2 seconds), surprise (a turn they did not
     return ""
 
 
+A_MIN, A_SUM = 7, 37      # A+: every mark 7 or more and 37 of 50 (5 marks); the stockpile covers a day when no draft gets there
+
+
 def critic(s: dict, brand: str, p: dict, ask) -> str:
     """A second, separate AI call reads the script like a bored viewer and a strict expert. Empty text = good enough."""
     if brand == "mot":
@@ -580,16 +583,16 @@ HOOK ON SCREEN: {s.get('hook', '')}
 SCRIPT:
 {script}
 
-Score 1-10: hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
-               "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "wrong", "fix"],
-                   "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "wrong": LIST, "fix": STR}}}})
+Score 1-10 for an A+ standard (8 = as good as the best channels of this kind): hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?), pictures (does what is [on screen] on every line show what that line says, never a vague or unrelated picture?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+               "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "pictures", "wrong", "fix"],
+                   "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "pictures": score, "wrong": LIST, "fix": STR}}}})
     r = json.loads(raw)
-    marks = {k: int(r[k]) for k in ("hook", "surprise", "fun", "clear")}
+    marks = {k: int(r[k]) for k in ("hook", "surprise", "fun", "clear", "pictures")}
     s["editor"] = {**marks, "fix": str(r.get("fix", ""))[:300]}
     wrong = [str(x) for x in r.get("wrong") or [] if str(x).strip()]
     if wrong:
         return "not accurate: " + "; ".join(wrong)[:400]
-    if min(marks.values()) < 6 or sum(marks.values()) < 27:
+    if min(marks.values()) < A_MIN or sum(marks.values()) < A_SUM:      # A+ standard (was 6 / 27 of 40 before 2026-12-20)
         return f"a strict editor found it not good enough ({marks}): {s['editor']['fix']}"
     return ""
 

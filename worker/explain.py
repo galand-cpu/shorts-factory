@@ -36,7 +36,7 @@ BRANDS = {
             "patterns": ["Why do we ...? / Why do you ...?", "What happens in your brain when ...", "N signs that ... (only for Shorts lists)",
                          "The psychology of ...", "Why ... is actually ...", "Myth vs fact: ...", "The hidden reason you ..."],
             "pillars": ["habits", "emotions", "attraction", "confidence", "relationships", "decisions", "social life", "memory and the brain"]},
-    "tmrw": {"name": "Tomorrow Explained", "views": BASE_VIEWS | {"city", "robot", "network", "globe"}, "music": "tense", "category": "28",
+    "tmrw": {"name": "Tomorrow Explained", "views": BASE_VIEWS | {"city", "robot", "network", "globe", "dna", "cell", "lab", "hospital", "space", "road"}, "music": "tense", "category": "28",
              "kokoro": ("am_michael", 1.0), "fonts": ["700 80px Oswald", "800 80px Montserrat", '700 40px "Space Mono"'],
              "who": "a future-technology channel for teens and adults: AI, robots, future cities, inventions, space and how technology changes daily life",
              "tone": "cinematic, exciting and clear, with a sense of wonder; honest about what is real today and what is still a guess",
@@ -48,6 +48,13 @@ ICONS = ("brain heart phone clock coin chat bulb magnet shield scale chart eye l
          "hourglass mask fire cloud dumbbell calendar mail question arrow gift robot chip city car drone rocket globe gear battery dna wifi plane satellite "
          "solar atom vr arm search warning leaf water hand server money").split()
 MOODS = {"calm", "happy", "sad", "worried", "angry", "shocked", "thinking", "embarrassed", "confident", "love"}
+# A+ rule: a scene that is not about the subject is a wrong picture (a robot in a medicine video). These scenes are only
+# used for these pillars; every other view (title, icon, person, chart, steps ...) works for any subject.
+FIT = {"robot": {"robots", "AI", "future cities", "everyday gadgets", "transport"}, "city": {"future cities", "transport", "energy"},
+       "network": {"AI", "everyday gadgets"}, "dna": {"medicine and the body"}, "cell": {"medicine and the body"},
+       "hospital": {"medicine and the body", "AI"}, "space": {"space"}, "road": {"transport", "AI", "future cities"},
+       "globe": {"space", "energy", "future cities", "AI", "transport"}}
+A_PLUS, B_FLOOR = 8, 7      # every editor mark must reach A_PLUS; after all tries the best script >= B_FLOOR is used and logged as below A+
 NEED = {"versus": 2, "list": 2, "chart": 2, "steps": 2, "timeline": 2, "scale": 2, "two": 2}
 CLICHE = r"\b(delve|tapestry|in today's (world|video)|buckle up|let's dive|game.?changer|unlock|unleash|revolutioni[sz]e|mind.?blowing|smash that|without further ado)\b"
 
@@ -72,6 +79,12 @@ def _views(brand: str) -> str:
         "robot": 'a robot doing something. items: ["wave|think|work|walk|talk", "speech bubble, max 7 words (optional)"]',
         "network": 'an AI neural network lighting up. items: ["caption, max 6 words"]',
         "globe": 'the turning Earth with glowing routes. items: ["caption, max 6 words"]',
+        "dna": 'a turning DNA double helix. items: ["spin|cut|fix", "caption, max 6 words"] (cut = an editing tool cuts it; fix = cut, then repaired)',
+        "cell": 'inside a living cell, slowly zooming to the nucleus. items: ["caption, max 6 words"]',
+        "lab": 'a science lab: bubbling flasks, a microscope, a screen of genetic code, a researcher. items: ["caption, max 6 words"]',
+        "hospital": 'a patient in a hospital bed, heart monitor, drip, a doctor. items: ["caption, max 6 words"]',
+        "space": 'a planet with a rocket in orbit and a satellite. items: ["moon|mars|earth", "caption, max 6 words"]',
+        "road": 'a road seen from behind a car; with self, the car scans the cars ahead with lidar. items: ["self|traffic", "caption, max 6 words"]',
     }
     return "\n".join(f"- {k}: {v[k]}" for k in sorted(BRANDS[brand]["views"]))
 
@@ -170,12 +183,23 @@ WHAT WORKS (learned from successful channels; use the techniques, never their sc
 - The first line must hit in 2 seconds: the viewer's own experience, or a big question the title promises. No greeting, no channel name, no "in this video".
 - Deliver on the title quickly, then go deeper: explain why it happens with one concrete study, example or real project, then a turn ("But here's the catch..."), then a takeaway the viewer can use or think about.
 - Short spoken sentences, max 20 words per line. Talk to "you". Concrete images beat abstract words.
-- Every line has its own picture (view). Never the same view twice in a row; use many different views. Put words on screen only when they help.
+- Every line has its own picture (view) that SHOWS what the sentence says: if you hear "a cell", you see a cell; a patient, a hospital; a rocket, space.
+  A picture from another subject is a mistake. Never the same view twice in a row; use many different views. Put words on screen only when they help.
+- Scenes only for their subjects: {"; ".join(f"{v}: {', '.join(sorted(p))}" for v, p in FIT.items() if v in BRANDS[brand]['views'])}.
 - Numbers only from the FACTS given. Predictions must sound like predictions ("could", "experts expect"). Never invent studies, names or numbers.
 - Allowed icons: {', '.join(ICONS)}. Allowed moods: {', '.join(sorted(MOODS))}.
 VIEWS:
 {_views(brand)}
 """ + ("SHORT: 11-15 lines, 110-150 words in total. The last line uses the end view and invites the viewer to follow for more.\n" if form == "short" else "")
+
+
+def _fit_views(s: dict, topic: dict) -> int:
+    """A scene that does not belong to the topic's subject becomes a headline of the spoken words. Returns how many were changed."""
+    pil, n = topic.get("pillar", ""), 0
+    for l in s.get("lines") or []:
+        if l.get("view") in FIT and pil and pil not in FIT[l["view"]]:
+            l["view"], l["items"], n = "title", [" ".join(str(l.get("text", "")).rstrip(".!?").split()[:6])[:44]], n + 1
+    return n
 
 
 def _validate(s: dict, brand: str, form: str) -> list[str]:
@@ -247,19 +271,29 @@ def _true_numbers(s: dict, topic: dict) -> None:
 def critic(s: dict, brand: str, topic: dict, ask) -> tuple[int, list[str]]:
     """A second read: facts, the hook and the payoff. Returns (score 1-10, problems)."""
     STR = {"type": "STRING"}
-    schema = {"type": "OBJECT", "required": ["hook", "clear", "true", "problems"], "properties": {"hook": {"type": "INTEGER"}, "clear": {"type": "INTEGER"},
-              "true": {"type": "INTEGER"}, "problems": {"type": "ARRAY", "items": STR}}}
+    I = {"type": "INTEGER"}
+    schema = {"type": "OBJECT", "required": ["hook", "clear", "true", "pictures", "payoff", "wrong_pictures", "problems"], "properties": {"hook": I, "clear": I,
+              "true": I, "pictures": I, "payoff": I, "wrong_pictures": {"type": "ARRAY", "items": I}, "problems": {"type": "ARRAY", "items": STR}}}
     script = "\n".join(f"{n + 1}. [{l['view']}: {' / '.join(l['items'])}] {l['text']}" for n, l in enumerate(s["lines"]))
-    text = f"""You are the editor of {BRANDS[brand]['name']}. Score this {s['explain']} video script 1-10 on:
-hook: would a scrolling teenager stop in the first 2 seconds and stay? clear: does the viewer understand why, and get a takeaway?
-true: is every claim accurate and fairly stated (no invented studies or numbers, predictions marked as predictions)? Use these facts as ground truth:
+    text = f"""You are the toughest editor of {BRANDS[brand]['name']}, grading for an A+ standard: 8 = as good as the best videos of the
+biggest channels in this niche, 5 = average YouTube. Score this {s['explain']} video script 1-10 on:
+hook: would a scrolling teenager stop in the first 2 seconds and keep watching? clear: does the viewer understand WHY, heard once?
+true: is every claim accurate and fairly stated (no invented studies or numbers, predictions marked as predictions)?
+pictures: does the picture in [brackets] on every line show what that line says? A picture from another subject (a robot in a medicine
+video) or a vague one counts against it. List the line numbers of wrong or vague pictures in wrong_pictures.
+payoff: is there a real twist or surprise in the middle, and does the last spoken line land a memorable takeaway?
+Use these facts as ground truth:
 {json.dumps(topic.get('facts', []))}
 List concrete problems (line number + what to change), most important first. Empty list if none.
 
 TITLE: {s['title']}
 {script}"""
     r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .2}}))
-    return min(int(r.get("hook", 0)), int(r.get("clear", 0)), int(r.get("true", 0))), [str(x) for x in r.get("problems", [])][:8]
+    marks = {k: int(r.get(k, 0)) for k in ("hook", "clear", "true", "pictures", "payoff")}
+    s["marks"] = marks
+    bad = [int(x) for x in r.get("wrong_pictures") or [] if str(x).lstrip("-").isdigit()]
+    probs = ([f"lines {bad[:12]} need pictures that show what is said"] if bad else []) + [str(x) for x in r.get("problems", [])][:8]
+    return min(marks.values()), probs
 
 
 def _meta(brand: str) -> dict:
@@ -273,7 +307,7 @@ def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
     facts = "\n".join(f"- {f}" for f in topic.get("facts", []))
     head = f"TOPIC: {topic['title']}\nANGLE: {topic['angle']}\nFACTS (the only numbers you may use):\n{facts}\n"
     problems, best = "", None
-    tries = tries or (4 if form == "short" else 2)
+    tries = tries or (4 if form == "short" else 3)
     for n in range(tries):
         if form == "short":
             schema = {"type": "OBJECT", "required": ["title", "description", "tags", "lines"], "propertyOrdering": ["title", "lines", "description", "tags"],
@@ -286,11 +320,14 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
             s = _write_long(brand, ask, topic, head, problems)
         s.update(brand=brand, explain=form, topic=topic["id"], pillar=topic.get("pillar", ""), slug=re.sub(r"[^a-z0-9]+", "-", str(s.get("title", "")).lower()).strip("-")[:60])
         _true_numbers(s, topic)
+        _fit_views(s, topic)
         bad = _validate(s, brand, form)
         if not bad:
             score, notes = critic(s, brand, topic, ask)
             s["editor"] = score
-            if score >= (7 if form == "short" else 6):
+            if score >= B_FLOOR and score > (best or {}).get("editor", 0):
+                best = json.loads(json.dumps(s))
+            if score >= A_PLUS:
                 s["tags"] = [str(x).strip("#").lower() for x in s.get("tags", [])][:8] or BRANDS[brand]["pillars"][:3]
                 s["description"] = str(s.get("description", "")).strip()
                 s["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": s["lines"][0]["view"], "cast": brand}
@@ -299,7 +336,14 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
             bad = [f"editor score {score}/10"] + notes
         problems = "; ".join(bad)[:1800]
         print(f"{brand} {form} try {n + 1}: {problems[:300]}", flush=True)
-        best = s
+    if best:      # nothing reached A+: the best checked script still goes out (a channel never goes dark), marked so it shows in the log
+        print(f"{brand} {form}: below A+ after {tries} tries, using the best (editor {best['editor']}, {best.get('marks')})", flush=True)
+        best["below_a_plus"] = True
+        best["tags"] = [str(x).strip("#").lower() for x in best.get("tags", [])][:8] or BRANDS[brand]["pillars"][:3]
+        best["description"] = str(best.get("description", "")).strip()
+        best["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": best["lines"][0]["view"], "cast": brand}
+        best["people"] = {}
+        return best
     raise ExplainError(f"no usable {form} script after {tries} tries: {problems[:400]}")
 
 
