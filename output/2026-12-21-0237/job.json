@@ -8,7 +8,7 @@
   "created": "2026-12-21T02:37:22",
   "given_script": true,
   "ideaId": "story-the-film-that-tore",
-  "updated": "2026-12-21T12:08:09",
+  "updated": "2026-12-21T12:12:20",
   "title": "The Film That Tore",
   "summary": "A new buyer switches to a cheaper LDPE-heavy film blend, but the line tears repeatedly until they restore the LLDPE ratio.",
   "sources": [
@@ -28,10 +28,14 @@
   "privacy": "private",
   "publish_at": "2026-12-21T17:00:00Z",
   "ig_due": "2026-12-21T17:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 1,
   "fb_due": "2026-12-21T17:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50750725074"
+  "media_run": "50750725074",
+  "ig_media_id": "18202658230401700",
+  "ig_url": "https://www.instagram.com/reel/DhN-_h9NEX0/",
+  "fb_video_id": "1070863269367794",
+  "fb_url": "https://www.facebook.com/reel/1070863269367794"
 }
