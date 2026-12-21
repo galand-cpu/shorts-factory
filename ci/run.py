@@ -139,7 +139,7 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["11:00", "20:00"], "tmrw": ["10:00", "21:00"]}
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["19:00"], "tmrw": ["20:00"]}
 LONG_SLOT = {"lab": ["13:00"], "tmrw": ["14:00"]}
 LONG_HOUR = {"lab": 2, "tmrw": 4}      # long videos are made in different runs so one run never has to render two
 EXPLAIN = ("lab", "tmrw")
