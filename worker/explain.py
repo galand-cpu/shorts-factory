@@ -232,6 +232,18 @@ def _validate(s: dict, brand: str, form: str) -> list[str]:
     return bad
 
 
+def _true_numbers(s: dict, topic: dict) -> None:
+    """A chart or big number may only show numbers from the researched facts; otherwise the line becomes a headline."""
+    known = {re.sub(r"[^\d.]", "", x).strip(".") for x in re.findall(r"\d[\d,.]*", " ".join(topic.get("facts", [])) + " " + topic.get("title", ""))}
+    for l in s.get("lines") or []:
+        if l.get("view") not in ("stat", "chart"):
+            continue
+        nums = {re.sub(r"[^\d.]", "", x).strip(".") for x in re.findall(r"\d[\d,.]*", " ".join(map(str, l.get("items") or [])))}
+        if not nums or not nums <= known:
+            words = [str(x).split("|")[0] for x in (l.get("items") or [])][-1:] or [" ".join(str(l.get("text", "")).split()[:5])]
+            l["view"], l["items"] = "title", [re.sub(r"\d[\d,.%]*\s*", "", words[0]).strip()[:40] or " ".join(str(l.get("text", "")).split()[:5])]
+
+
 def critic(s: dict, brand: str, topic: dict, ask) -> tuple[int, list[str]]:
     """A second read: facts, the hook and the payoff. Returns (score 1-10, problems)."""
     STR = {"type": "STRING"}
@@ -273,6 +285,7 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
         else:
             s = _write_long(brand, ask, topic, head, problems)
         s.update(brand=brand, explain=form, topic=topic["id"], pillar=topic.get("pillar", ""), slug=re.sub(r"[^a-z0-9]+", "-", str(s.get("title", "")).lower()).strip("-")[:60])
+        _true_numbers(s, topic)
         bad = _validate(s, brand, form)
         if not bad:
             score, notes = critic(s, brand, topic, ask)
