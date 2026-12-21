@@ -213,8 +213,10 @@ def _validate(s: dict, brand: str, form: str) -> list[str]:
             digits = re.findall(r"\d[\d,.]*", " ".join(it))
             if not digits:
                 bad.append(f"line {n + 1} ({v}) has no number")
-        if n and v == lines[n - 1]["view"] and v != "end":
-            bad.append(f"lines {n} and {n + 1} use the same view")
+        if n and v == lines[n - 1]["view"] and v != "end":      # repair instead of rejecting a whole long script
+            alt = next(x for x in ("title", "icon", *sorted(views - BASE_VIEWS)) if x != v and (n + 1 >= len(lines) or x != lines[n + 1].get("view")))
+            words = (it[-1].split("|")[-1] if it else " ".join(l["text"].split()[:5]))[:40]
+            l["view"], l["items"] = alt, {"title": [words], "icon": ["star", words]}.get(alt, ["flying" if alt == "city" else "think" if alt == "robot" else "whole" if alt == "brain" else words, words])
     if lines and lines[-1]["view"] != "end":
         bad.append("the last line must use the end view")
     if lines and any(l["view"] == "end" for l in lines[:-1]):
