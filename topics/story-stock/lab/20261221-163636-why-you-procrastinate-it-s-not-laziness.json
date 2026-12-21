@@ -1,0 +1,143 @@
+{
+ "title": "Why You Procrastinate (It's Not Laziness)",
+ "lines": [
+  {
+   "text": "You put off that task and feel instantly guilty.",
+   "view": "person",
+   "items": [
+    "sad",
+    "Why am I like this?",
+    "question"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You tell yourself you are just being lazy.",
+   "view": "brain",
+   "items": [
+    "front",
+    "Lazy again"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But researchers found the real reason is completely different.",
+   "view": "question",
+   "items": [
+    "What is procrastination really?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Procrastination is actually a way of managing bad moods right now.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Mood protection"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You escape the stress by scrolling your phone instead.",
+   "view": "title",
+   "items": [
+    "Escape route"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your brain wants instant relief from that heavy feeling.",
+   "view": "brain",
+   "items": [
+    "reward",
+    "Quick comfort"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch. The stress comes back worse.",
+   "view": "scale",
+   "items": [
+    "Short relief",
+    "More stress later",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So how do you break this painful loop?",
+   "view": "question",
+   "items": [
+    "How to stop?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Forgiving yourself for procrastinating actually leads to less delay later.",
+   "view": "icon",
+   "items": [
+    "heart",
+    "Self forgiveness works"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Cut yourself some slack the next time you slip up.",
+   "view": "person",
+   "items": [
+    "happy",
+    "It is okay",
+    "check"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology tricks to understand your mind.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover why procrastination is actually about managing bad moods instead of laziness. Learn how self forgiveness can help you break the cycle.",
+ "tags": [
+  "psychology",
+  "procrastination",
+  "mind",
+  "habits",
+  "emotions",
+  "brain"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "procrastination-feelings",
+ "pillar": "habits",
+ "slug": "why-you-procrastinate-it-s-not-laziness",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "procrastination-feelings",
+  "place": "habits",
+  "opener": "person",
+  "cast": "lab"
+ },
+ "people": {}
+}
