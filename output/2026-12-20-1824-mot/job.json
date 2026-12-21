@@ -8,7 +8,7 @@
   "created": "2026-12-20T18:24:56",
   "given_script": true,
   "ideaId": "story-one-light",
-  "updated": "2026-12-20T18:27:11",
+  "updated": "2026-12-21T07:01:43",
   "title": "He Shared His Only Light",
   "summary": "Sharing your light doesn't make it smaller.",
   "sources": [],
@@ -26,10 +26,14 @@
   "privacy": "private",
   "publish_at": "2026-12-21T12:00:00Z",
   "ig_due": "2026-12-21T12:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-21T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50694269351"
+  "media_run": "50694269351",
+  "ig_media_id": "17999676516067416",
+  "ig_url": "https://www.instagram.com/reel/DhNbcMAAi6X/",
+  "fb_video_id": "1721205689657574",
+  "fb_url": "https://www.facebook.com/reel/1721205689657574"
 }
