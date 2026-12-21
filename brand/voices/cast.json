@@ -70,5 +70,29 @@
  "mot_dad": {
   "voice": "Male, mid fifties, North American accent. Calm, patient father with a low, soft voice. Gentle humour, speaks slowly.",
   "text": "Well, the good news is the house is still standing. Come on, show me."
+ },
+ "lab_narr_a": {
+  "voice": "Female, late twenties, North American accent. Warm, friendly and intimate, like a smart friend explaining why you do what you do. Smiling, curious, lightly playful emphasis on key words, natural pauses, relaxed conversational pace, never sounds like an announcer.",
+  "text": "Ever notice how you can forget a name in two seconds, but replay one awkward moment for ten years? That's not you being weird. That's your brain doing exactly what it was built to do. And once you see why, you'll catch it happening everywhere."
+ },
+ "lab_narr_b": {
+  "voice": "Male, early thirties, North American accent. Calm, warm, gently amused storyteller. Relaxed conversational pace, soft emphasis, genuinely interested and a little surprised by what he is saying, like a favourite teacher talking to one person.",
+  "text": "Ever notice how you can forget a name in two seconds, but replay one awkward moment for ten years? That's not you being weird. That's your brain doing exactly what it was built to do. And once you see why, you'll catch it happening everywhere."
+ },
+ "lab_narr_c": {
+  "voice": "Female, mid thirties, soft British accent. Thoughtful, reassuring and quietly witty. Clear diction, warm low register, unhurried pace with knowing little pauses, speaks directly to the listener.",
+  "text": "Ever notice how you can forget a name in two seconds, but replay one awkward moment for ten years? That's not you being weird. That's your brain doing exactly what it was built to do. And once you see why, you'll catch it happening everywhere."
+ },
+ "tmrw_narr_a": {
+  "voice": "Male, mid thirties, North American accent. Curious, optimistic science storyteller with a real sense of wonder. Energetic but controlled, clear and confident, lively varied pitch, conversational, not an announcer.",
+  "text": "Right now, in a hospital in London, a patient is being treated with a tool that didn't exist fifteen years ago. It edits the instructions inside her cells. Sounds like science fiction, right? Here's the wild part. It's already working."
+ },
+ "tmrw_narr_b": {
+  "voice": "Female, early thirties, North American accent. Bright, enthusiastic, sharp science and technology journalist. Genuinely excited, crisp diction, quick but clear, natural warmth and a little humour.",
+  "text": "Right now, in a hospital in London, a patient is being treated with a tool that didn't exist fifteen years ago. It edits the instructions inside her cells. Sounds like science fiction, right? Here's the wild part. It's already working."
+ },
+ "tmrw_narr_c": {
+  "voice": "Male, forties, calm British accent. Deep, smooth, measured documentary narrator. Quietly intense and cinematic, steady pace, gentle gravitas, leans in on the surprising words.",
+  "text": "Right now, in a hospital in London, a patient is being treated with a tool that didn't exist fifteen years ago. It edits the instructions inside her cells. Sounds like science fiction, right? Here's the wild part. It's already working."
  }
 }

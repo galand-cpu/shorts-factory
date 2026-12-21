@@ -22,13 +22,15 @@
    "id": "liking-gap",
    "name": "The liking gap",
    "fact": "After a conversation with someone new, people tend to underestimate how much the other person liked them.",
-   "source": "Boothby et al. (2018)"
+   "source": "Boothby et al. (2018)",
+   "study": "Researchers let strangers talk, then asked how much they liked the other person and how much they thought the other person liked them. On average people guessed too low. It showed up after short and long conversations and lasted for months among college dorm mates."
   },
   {
    "id": "transparency",
    "name": "The illusion of transparency",
    "fact": "We overestimate how visible our feelings, such as nervousness, are to other people.",
-   "source": "Gilovich, Savitsky & Medvec (1998)"
+   "source": "Gilovich, Savitsky & Medvec (1998); Savitsky & Gilovich (2003)",
+   "study": "In one study people gave short speeches; they thought they looked more nervous than others rated them. In a second one, speakers who were told about the illusion beforehand gave speeches rated better by themselves and by observers."
   },
   {
    "id": "confirmation",
@@ -58,7 +60,8 @@
    "id": "unfinished",
    "name": "Unfinished business",
    "fact": "Unfinished goals keep popping into your head. Writing down a specific plan for them can quiet the thoughts.",
-   "source": "Masicampo & Baumeister (2011)"
+   "source": "Masicampo & Baumeister (2011); Scullin et al. (2018)",
+   "study": "In experiments, unfinished goals caused intrusive thoughts during an unrelated reading task; letting people make a specific plan for the goal removed that interference. In a sleep lab, 57 young adults who spent five minutes on a to-do list before bed fell asleep about nine minutes sooner than those who listed finished tasks."
   },
   {
    "id": "peak-end",

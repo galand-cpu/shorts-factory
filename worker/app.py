@@ -40,7 +40,9 @@ app = FastAPI(title="CanPolymer factory worker")
 # Captions and footers per brand (YouTube description footer / Instagram + Facebook caption tail).
 FOOTER = {"cpf": "CanPolymer - PP & PE resin supply, Canada. canpolymer.com\n#Shorts",
           "ntm": "Notice the Mind - the psychology behind what people do, so you see it first.\n#Shorts #psychology",
-          "mot": "Unstoppable Steps - small steps, a little tough love.\n#Shorts #motivation"}
+          "mot": "Unstoppable Steps - small steps, a little tough love.\n#Shorts #motivation",
+          "lab": "The Mind Lab - the psychology of everyday life, explained.\n#psychology #mindlab",
+          "tmrw": "Tomorrow Explained - AI, robots and the future, explained.\n#futuretech #technology"}
 SOCIAL_TAIL = {"cpf": "CanPolymer - bulk PP and PE resin sourcing for manufacturers worldwide. Quotes: canpolymer.com\n#plastics #polypropylene #polyethylene #manufacturing",
                "ntm": "Follow Notice the Mind so you see it first.\n#psychology #mindset #selfawareness",
                "mot": "Follow Unstoppable Steps for one small push a day.\n#motivation #discipline #stickman"}
@@ -213,7 +215,7 @@ def approve(code: str):
     brand = job.get("brand", "cpf")
     desc = (s.get("description") or s.get("summary", "")) + "\n\n" + FOOTER[brand]
     try:
-        res = youtube.upload(pipeline.job_dir(job["job_id"]) / "final.mp4", s["title"][:90] + " #Shorts", desc,
+        res = youtube.upload(pipeline.job_dir(job["job_id"]) / "final.mp4", s["title"][:90] + ("" if s.get("explain") == "long" else " #Shorts"), desc,
                              s.get("tags", []), PRIVACY, brand=brand)
     except youtube.NotConnected as e:
         raise HTTPException(503, str(e))
@@ -292,7 +294,7 @@ def auto_schedule(job_id: str, body: Schedule):
     else:
         when = (datetime.now(timezone.utc) + timedelta(hours=body.hours)).replace(microsecond=0)
     try:
-        res = youtube.upload(pipeline.job_dir(job_id) / "final.mp4", s["title"][:90] + " #Shorts",
+        res = youtube.upload(pipeline.job_dir(job_id) / "final.mp4", s["title"][:90] + ("" if s.get("explain") == "long" else " #Shorts"),
                              (s.get("description") or s.get("summary", "")) + "\n\n" + footer,
                              s.get("tags", []), "private", brand=brand, publish_at=when.isoformat().replace("+00:00", "Z"))
     except youtube.NotConnected as e:

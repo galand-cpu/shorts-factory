@@ -1,6 +1,8 @@
 """Almost wordless films for Unstoppable Steps: the timeline and the sound come from here, the picture from brand/story/film.js.
 No voice. Every sound is made in this file, so it is free to use and lands exactly on the movement."""
 from __future__ import annotations
+import json
+import re
 import numpy as np
 
 SR = 48000
@@ -326,7 +328,7 @@ def write(ask, tries: int = 5) -> dict:
     schema = {"type": "OBJECT", "required": ["lesson", "title", "description", "tags", "words"], "propertyOrdering": ["lesson", "words", "title", "description", "tags"],
               "properties": {"lesson": {"type": "STRING", "enum": [l["id"] for l in pick]}, "title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR},
                              "words": {"type": "OBJECT", "required": [k for k, _, _ in slots], "propertyOrdering": [k for k, _, _ in slots], "properties": {k: STR for k, _, _ in slots}}}}
-    problems = ""
+    problems, best = "", None
     for n in range(tries):
         text = f"""You write the few on-screen words for an almost wordless motivational animation on the channel Unstoppable Steps. Black screen, one white stick figure, gold light at the payoff, no voice.
 The picture does the work; the words only point at it. Think of words people screenshot and send to a friend.
@@ -361,14 +363,45 @@ RULES
                 problems = "; ".join(bad)
                 print(f"mot film try {n + 1}: {problems}", flush=True)
                 continue
+            marks, fix = _editor(pic, slots, w, ask)
+            if min(marks.values()) >= 7 and (not best or min(marks.values()) > min(best[2].values())):
+                best = (r, w, marks)
+            if min(marks.values()) < 8:      # A+ standard: every mark 8 or more
+                problems = f"the editor scored it {marks}: {fix}"
+                print(f"mot film try {n + 1}: {problems[:300]}", flush=True)
+                continue
         except (ValueError, KeyError, TypeError) as e:
             problems = str(e)[:300]
             continue
+        return _episode(r, w, pick, scene, marks)
+    if best:      # no draft reached A+; the best one 7+ still goes out (the channel never goes dark), marked in the log
+        print(f"mot film: below A+ after {tries} tries, using the best {best[2]}", flush=True)
+        return {**_episode(best[0], best[1], pick, scene, best[2]), "below_a_plus": True}
+    raise RuntimeError(f"no film words after {tries} tries: {problems}")
+
+
+def _editor(pic: str, slots: list, w: dict, ask) -> tuple[dict, str]:
+    """A separate, strict read of the words against the fixed picture. 8 = as good as the best wordless motivation films."""
+    I = {"type": "INTEGER"}
+    shown = "\n".join(f"- {k} ({why}): {w[k]}" for k, _, why in slots)
+    raw = ask({"contents": [{"parts": [{"text": f"""You are the toughest editor of an almost wordless motivational animation channel. Grade for an A+ standard:
+8 = as good as the best wordless motivation films that people screenshot; 5 = average. THE PICTURE: {pic}
+THE WORDS, each alone on screen at its moment:
+{shown}
+Score 1-10: send (would a tired viewer screenshot this and send it to a friend?), fits (does every line match what is on screen at that moment?),
+fresh (said in a way they have not heard a hundred times?), turn (is there a real turn, and does the last line land?).
+"fix": the most useful concrete change, max 30 words."""}]}],
+               "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["send", "fits", "fresh", "turn", "fix"],
+                   "properties": {"send": I, "fits": I, "fresh": I, "turn": I, "fix": {"type": "STRING"}}}}})
+    r = json.loads(raw)
+    return {k: int(r[k]) for k in ("send", "fits", "fresh", "turn")}, str(r.get("fix", ""))[:300]
+
+
+def _episode(r: dict, w: dict, pick: list, scene: str, marks: dict) -> dict:
         lesson = next((l for l in pick if l["id"] == r["lesson"]), pick[0])
         words = " / ".join(w.values())
         slug = re.sub(r"[^a-z0-9]+", "-", r["title"].lower()).strip("-")[:60]
         return {"slug": slug, "title": r["title"].strip(), "plot": f"{scene} film: {words}", "summary": lesson["fact"], "description": r["description"].strip() + "\n\nSave this for the day you need it.",
                 "tags": [str(x).strip("#").lower() for x in r.get("tags", [])][:5] or ["motivation"], "brand": "mot", "hook": "", "people": {"a": {"name": "He"}},
                 "lines": [{"who": "narr", "text": words, "view": "film", "items": []}], "film": {"scene": scene}, "words": w, "sources": [], "words_said": words,
-                "ingredients": {"format": "film", "lesson": lesson["id"], "shape": scene, "opener": "dark", "cast": "he", "place": scene, "words_said": words}}
-    raise RuntimeError(f"no film words after {tries} tries: {problems}")
+                "ingredients": {"format": "film", "lesson": lesson["id"], "shape": scene, "opener": "dark", "cast": "he", "place": scene, "words_said": words}, "editor": marks}

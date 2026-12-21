@@ -14,6 +14,8 @@ import io
 import json
 import os
 import secrets
+import shutil
+import subprocess
 import sys
 import time
 import urllib.error
@@ -27,12 +29,15 @@ GH = bool(os.environ.get("GITHUB_ACTIONS"))
 
 
 def _extra_logins() -> None:
-    """The Unstoppable Steps YouTube login travels inside worker.env as one base64 line."""
+    """The newer channels' YouTube logins travel inside worker.env as one base64 line each (YT_TOKEN_<BRAND>_B64)."""
     import base64
-    env, out = SECRETS / "worker.env", SECRETS / "youtube-token-mot.json"
-    if GH and env.exists() and not out.exists():
-        for ln in env.read_text(encoding="utf-8").splitlines():
-            if ln.startswith("YT_TOKEN_MOT_B64="):
+    env = SECRETS / "worker.env"
+    if not (GH and env.exists()):
+        return
+    for ln in env.read_text(encoding="utf-8").splitlines():
+        for brand in ("mot", "lab", "tmrw"):
+            out = SECRETS / f"youtube-token-{brand}.json"
+            if ln.startswith(f"YT_TOKEN_{brand.upper()}_B64=") and not out.exists():
                 out.write_bytes(base64.b64decode(ln.split("=", 1)[1].strip()))
 
 
@@ -139,7 +144,10 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"]}
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["19:00"], "tmrw": ["20:00"]}
+LONG_SLOT = {"lab": ["13:00"], "tmrw": ["14:00"]}
+LONG_HOUR = {"lab": 2, "tmrw": 4}      # long videos are made in different runs so one run never has to render two
+EXPLAIN = ("lab", "tmrw")
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
               "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
               "mot": ["06:00", "07:00", "12:00", "16:00", "18:00", "20:00", "21:00"]}
@@ -173,8 +181,8 @@ def record_views() -> None:
 
 
 def slots_for(brand: str) -> list[str]:
-    if brand == "mot":      # fixed hours (morning and evening) until there is enough data to compare
-        return DEFAULT_SLOTS["mot"]
+    if brand in ("mot", "lab", "tmrw"):      # fixed hours until there is enough data to compare
+        return DEFAULT_SLOTS[brand]
     from datetime import datetime
     from statistics import median
     data = json.loads(SLOTS_FILE.read_text(encoding="utf-8")) if SLOTS_FILE.exists() else {}
@@ -429,6 +437,15 @@ def write_story(brand: str, fmt: str = "") -> dict:
         r = gateway("story", {"request": request}, timeout=960, tries=2 if gone < 600 else 1)
         log(f"{brand.upper()} story draft by {r.get('via')}")
         return r["text"]
+    if brand in EXPLAIN:      # The Mind Lab / Tomorrow Explained: researched topics, Shorts or long videos
+        from worker import explain
+        try:
+            explain.research(brand, ask)
+        except Exception as e:  # noqa: BLE001 - the bank still has topics
+            log(f"{brand.upper()} topic research skipped:", str(e)[:200])
+        s = explain.write(brand, ask, fmt or "short")
+        log(f"{brand.upper()} {s['explain']} written: {s['title']} ({sum(len(l['text'].split()) for l in s['lines'])} words, editor {s.get('editor')})")
+        return s
     if brand == "mot":      # Unstoppable Steps: almost wordless films, new words every day
         from worker import film
         s = film.write(ask)
@@ -454,7 +471,7 @@ def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()} story stock: writer unavailable now:", str(e)[:200])
             break
-        writer.remember(s)
+        (__import__("worker.explain", fromlist=["remember"]).remember(s, brand) if brand in EXPLAIN else writer.remember(s))
         (d / f"{time.strftime('%Y%m%d-%H%M%S')}-{s['slug'][:40]}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
         have += 1
         log(f"{brand.upper()} story stock: + {s['title']} ({have}/{target})")
@@ -479,7 +496,7 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
         take.unlink()
     else:
         s = write_story(brand, fmt)
-        writer.remember(s)
+        __import__("worker.explain", fromlist=["remember"]).remember(s, brand) if brand in EXPLAIN else writer.remember(s)
     log(f"{brand.upper()} story: {s['title']} | {s.get('plot', '')}")
     try:
         voice_lab.setup()
@@ -491,6 +508,7 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     if job["status"] != "ready":
         raise RuntimeError(f"{brand} story failed at {job.get('step')}: {str(job.get('error'))[:500]}")
     log(f"{brand.upper()} story ready: {job.get('duration_s')} s, voices {job.get('voice_engine')}, shots {job.get('shots')}, change {job.get('shot_change')}")
+    hear(pipeline.job_dir(job["job_id"]) / "final.mp4", ROOT / "output" / job["job_id"] / "earshot.json", brand)
     return job
 
 
@@ -502,8 +520,76 @@ def story_turn(brand: str) -> bool:
     made = 0
     for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"):
         j = json.loads(p.read_text(encoding="utf-8"))
-        made += j.get("brand") == brand and j.get("kind") == "story" and j.get("status") in ("ready", "published")
+        made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published")
     return made < want
+
+
+def hear(video: Path, out: Path, label: str = "") -> None:
+    """earshot listens to the finished video (cloud only; reports, never blocks)."""
+    try:
+        from worker import ears
+        if not video.exists() or not ears.ensure():
+            return
+        t0 = time.time()
+        out.parent.mkdir(parents=True, exist_ok=True)
+        r = ears.listen(video, out)
+        v = r.get("voice")
+        log(f"EARSHOT {label} ({time.time() - t0:.0f} s): {r.get('summary', '')[:900]}")
+        log(f"EARSHOT {label} voice: " + (v.get("summary", "")[:700] if isinstance(v, dict) else str(v)[:300]))
+    except Exception as e:  # noqa: BLE001 - listening is a report, never a reason to lose a video
+        log(f"EARSHOT {label} skipped:", type(e).__name__, str(e)[:200])
+
+
+def listen_run(run_id: str) -> int:
+    """task=listen: earshot listens to every video kept by an earlier run (its preview or social files)."""
+    d = ROOT / "output" / "_listen"
+    shutil.rmtree(d, ignore_errors=True)
+    env = {**os.environ, "GH_TOKEN": os.environ.get("GITHUB_TOKEN", "")}
+    subprocess.run(["gh", "run", "download", run_id, "--repo", os.environ.get("GITHUB_REPOSITORY", "galand-cpu/shorts-factory"), "--dir", str(d)], check=True, env=env)
+    vids = sorted(d.rglob("*.mp4"))
+    log(f"{len(vids)} video(s) to listen to from run {run_id}")
+    for v in vids:
+        hear(v, v.with_suffix(".earshot.json"), v.parent.name)
+        txt = json.loads(v.with_suffix(".earshot.json").read_text(encoding="utf-8")).get("text", "") if v.with_suffix(".earshot.json").exists() else ""
+        for line in txt.splitlines()[:160]:
+            log("  |", line[:220])
+    return 0 if vids else 1
+
+
+def produce_explain(brand: str) -> None:
+    """The Mind Lab / Tomorrow Explained: Shorts per brand/story/live.json; long videos per brand/story/longform.json
+    ({"lab": "daily"} or {"lab": "sat"}), made in the LONG_HOUR run."""
+    from datetime import datetime
+    try:
+        youtube.check_channel(brand)
+    except Exception as e:  # noqa: BLE001
+        log(f"{brand.upper()}: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
+        return
+    from worker import explain
+    if explain.QWEN_VOICE.get(brand):      # acted narrator chosen: set up its engine once per run (Kokoro if this fails)
+        try:
+            from ci import voice_lab
+            voice_lab.setup()
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()}: acted voice could not be set up:", str(e)[:200])
+    if story_turn(brand):
+        produce_story(brand)
+    f = ROOT / "brand" / "story" / "longform.json"
+    day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
+    now = datetime.now()
+    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]) or now.hour != LONG_HOUR[brand]:
+        return
+    for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        if j.get("brand") == brand and j.get("form") == "long":
+            return
+    try:
+        job = make_story(brand, "long")
+        res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": LONG_SLOT[brand], "min_hours": 3})
+        keep_media(job["job_id"])
+        log(f"{brand.upper()}: long video scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
+    except Exception as e:  # noqa: BLE001
+        log(f"{brand.upper()} long video not made:", str(e)[:500])
 
 
 def produce_story(brand: str) -> bool:
@@ -537,8 +623,22 @@ def test_stories() -> int:
     ready = sorted((ROOT / "brand" / "story" / "samples-mot" / "auto").glob("*.json"))
     plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
     chosen = ROOT / "ci" / "test-plan.txt"      # the scripts to preview, one path per line; when it exists nothing else is rendered
+    if chosen.exists() and chosen.read_text(encoding="utf-8").split()[:1] and chosen.read_text(encoding="utf-8").split()[0].startswith("listen:"):
+        return listen_run(chosen.read_text(encoding="utf-8").split()[0].split(":", 1)[1])      # "listen:<run id>" = earshot hears that run's videos
     if chosen.exists():
-        plan, want = [("mot", ROOT / x) if x == "film-auto" else (json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+        plan, want = [("mot", ROOT / x) if x == "film-auto" else (x.split(":")[1], ROOT / x) if x.startswith("write:") else (json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+    for b, f in [x for x in plan if x[1].name.startswith("write:")]:      # "write:lab:short" = let the autopilot research and write one now
+        plan.remove((b, f))
+        _, wb, form = f.name.split(":")
+        try:
+            s = write_story(wb, form)
+            out = ROOT / "output" / f"_explain-{wb}-{form}-{s['slug'][:40]}.json"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+            log(f"{wb.upper()} SCRIPT " + json.dumps(s, ensure_ascii=True)[:6000])
+            plan.append((wb, out))
+        except Exception as e:  # noqa: BLE001
+            log(f"{wb.upper()} {form} not written:", str(e)[:600])
     for _ in range(sum(1 for b, f in plan if f.name == "film-auto")):      # "film-auto" in the plan = let the autopilot write a film now
         plan.remove(next(x for x in plan if x[1].name == "film-auto"))
         try:
@@ -569,6 +669,9 @@ def test_stories() -> int:
     if MOT_WRITE_ONLY:
         log(f"{len(plan)} of {len(want)} scripts written")
         return 0 if plan else 1
+    if not plan and chosen.exists():      # the test asked for particular videos and none could be written: stop, do not render others
+        log("nothing from the test plan could be written")
+        return 1
     if not plan:
         plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
     for brand, f in plan:
@@ -700,7 +803,7 @@ def main() -> int:
     ok = True
     if cmd == "produce":
         only = os.environ.get("ONLY_BRAND", "")
-        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot)):
+        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot), ("lab", lambda: produce_explain("lab")), ("tmrw", lambda: produce_explain("tmrw"))):
             if only and only != name:
                 continue
             try:
@@ -711,6 +814,8 @@ def main() -> int:
         refill_stock(only)
     elif cmd == "poll":
         poll()
+    elif cmd == "listen":
+        return listen_run(os.environ.get("FROM_RUN", ""))
     elif cmd == "test" and os.environ.get("ONLY_BRAND") == "ntm":   # branch-only: voice test
         return test_stories()
     elif cmd == "test":
