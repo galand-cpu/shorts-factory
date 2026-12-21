@@ -1,0 +1,207 @@
+{
+  "title": "She Wants Four Hundred Dollars for This Chair",
+  "slug": "she-wants-four-hundred-dollars-for-this-chair",
+  "hook": "One careful owner",
+  "plot": "A neighbour asks four hundred dollars for a broken chair because it is hers, then calls the same chair next door junk at ten dollars.",
+  "description": "Same chair. Same wobble. Two very different prices, and only one thing changed.",
+  "tags": [
+    "psychology",
+    "notice the mind",
+    "human behavior",
+    "comedy",
+    "endowment effect"
+  ],
+  "people": {
+    "a": {
+      "name": "Marek",
+      "voice": "ntm_him",
+      "hair": "short",
+      "hair_color": 4,
+      "skin": 1,
+      "top": "teal",
+      "outfit": "plain",
+      "beard": true
+    },
+    "b": {
+      "name": "Odile",
+      "voice": "ntm_her",
+      "hair": "curly",
+      "hair_color": 3,
+      "skin": 3,
+      "top": "purple",
+      "outfit": "plain",
+      "beard": false
+    }
+  },
+  "lines": [
+    {
+      "who": "b",
+      "text": "Four hundred dollars. Final offer.",
+      "how": "grand, unblinking",
+      "pause": 0.4,
+      "view": "two",
+      "place": "street",
+      "items": [],
+      "faces": {
+        "a": "shocked",
+        "b": "smug"
+      }
+    },
+    {
+      "who": "a",
+      "text": "It has three legs.",
+      "how": "careful",
+      "pause": 0.6,
+      "view": "solo",
+      "place": "street",
+      "items": [],
+      "focus": "a",
+      "faces": {
+        "a": "worried"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "Three legendary legs! It knew us in college!",
+      "how": "passionate TV salesman",
+      "pause": 0.2,
+      "view": "cards",
+      "place": "stage",
+      "items": [
+        "3 legs",
+        "1 stain",
+        "Our memories"
+      ],
+      "big": "PRICELESS",
+      "faces": {
+        "brain": "happy"
+      }
+    },
+    {
+      "who": "b",
+      "text": "I could never let it go for less.",
+      "how": "tender, stroking the chair",
+      "pause": 0.3,
+      "view": "solo",
+      "place": "street",
+      "items": [],
+      "focus": "b",
+      "faces": {
+        "b": "sad"
+      }
+    },
+    {
+      "who": "a",
+      "text": "Your neighbour is selling the same chair. Ten dollars.",
+      "how": "innocent",
+      "pause": 0.7,
+      "view": "two",
+      "place": "street",
+      "items": [],
+      "faces": {
+        "a": "thinking",
+        "b": "shocked"
+      }
+    },
+    {
+      "who": "b",
+      "text": "Ten? For that junk?",
+      "how": "outraged, instant",
+      "pause": 0.8,
+      "view": "solo",
+      "place": "street",
+      "items": [],
+      "focus": "b",
+      "faces": {
+        "b": "angry"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "Oh no. I heard it too.",
+      "how": "small, ashamed",
+      "pause": 0.4,
+      "view": "brain",
+      "place": "control",
+      "items": [],
+      "hat": "none",
+      "faces": {
+        "brain": "embarrassed"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Same chair. Owning it added the rest of the price.",
+      "how": "dry, warm",
+      "pause": 0.3,
+      "view": "split",
+      "place": "street",
+      "items": [
+        "Mine: $400",
+        "Theirs: $10"
+      ],
+      "place2": "park",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "The endowment effect. Ask what you would pay for it today.",
+      "how": "clear, kind",
+      "pause": 0.3,
+      "view": "title",
+      "place": "street",
+      "items": [
+        "Same chair",
+        "One owner"
+      ],
+      "big": "Endowment effect",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "So, ten dollars?",
+      "how": "hopeful",
+      "pause": 0.4,
+      "view": "two",
+      "place": "street",
+      "items": [],
+      "faces": {
+        "a": "happy",
+        "b": "angry"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "Eleven. For the memories.",
+      "how": "dead serious",
+      "pause": 0.2,
+      "view": "end",
+      "place": "street",
+      "items": [],
+      "prop": "trophy",
+      "faces": {}
+    }
+  ],
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 0,
+  "ingredients": {
+    "format": "infomercial",
+    "lesson": "endowment",
+    "shape": "garage sale as a shopping channel",
+    "opener": "start in the middle of an argument",
+    "cast": "neighbours",
+    "place": "street"
+  },
+  "lesson": {
+    "id": "endowment",
+    "name": "Mine is worth more",
+    "fact": "People often ask more to give up something they own than they would pay to get the same thing.",
+    "source": "Kahneman, Knetsch & Thaler (1990)"
+  },
+  "summary": "A neighbour asks four hundred dollars for a broken chair because it is hers, then calls the same chair next door junk at ten dollars.",
+  "sources": [
+    "Kahneman, Knetsch & Thaler (1990)"
+  ],
+  "writer_tries": 1
+}
