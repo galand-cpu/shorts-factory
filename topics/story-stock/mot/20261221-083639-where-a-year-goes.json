@@ -1,0 +1,50 @@
+{
+ "slug": "where-a-year-goes",
+ "title": "Where a year goes",
+ "plot": "split film: Same twenty four hours. / Months of the same choice. / Still nothing to see. / Then it builds. / Put the phone down today.",
+ "summary": "Trading a little scrolling time for a little practice, every day, changes a whole year.",
+ "description": "Two people spend the same year in two different ways, and the results speak for themselves.\n\nSave this for the day you need it.",
+ "tags": [
+  "time",
+  "habits",
+  "focus",
+  "phone",
+  "year"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Same twenty four hours. / Months of the same choice. / Still nothing to see. / Then it builds. / Put the phone down today.",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "split"
+ },
+ "words": {
+  "open": "Same twenty four hours.",
+  "mid1": "Months of the same choice.",
+  "mid2": "Still nothing to see.",
+  "pay": "Then it builds.",
+  "end": "Put the phone down today."
+ },
+ "sources": [],
+ "words_said": "Same twenty four hours. / Months of the same choice. / Still nothing to see. / Then it builds. / Put the phone down today.",
+ "ingredients": {
+  "format": "film",
+  "lesson": "trade-scroll",
+  "shape": "split",
+  "opener": "dark",
+  "cast": "he",
+  "place": "split",
+  "words_said": "Same twenty four hours. / Months of the same choice. / Still nothing to see. / Then it builds. / Put the phone down today."
+ }
+}

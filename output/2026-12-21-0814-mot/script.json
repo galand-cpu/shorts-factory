@@ -1,0 +1,170 @@
+{
+  "slug": "what-grows-before-you-see-it",
+  "title": "What grows before you see it",
+  "plot": "seed film: He poured a little water. / Just dirt. / Still nothing here. / Deep in the dark something huge grew. / Trust what is hidden.",
+  "summary": "Real progress often grows out of sight first. Not seeing results yet is not the same as nothing happening.",
+  "description": "A simple reminder that quiet effort builds a foundation long before anything shows on the surface.\n\nSave this for the day you need it.",
+  "tags": [
+    "growth",
+    "patience",
+    "roots",
+    "effort",
+    "time"
+  ],
+  "brand": "mot",
+  "hook": "",
+  "people": {
+    "a": {
+      "name": "He"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "He poured a little water. / Just dirt. / Still nothing here. / Deep in the dark something huge grew. / Trust what is hidden.",
+      "view": "film",
+      "items": []
+    }
+  ],
+  "film": {
+    "scene": "seed",
+    "days": [
+      [
+        0,
+        1
+      ],
+      [
+        2.2,
+        1
+      ],
+      [
+        3.3,
+        25
+      ],
+      [
+        5.3,
+        110
+      ],
+      [
+        7.4,
+        190
+      ],
+      [
+        8.5,
+        230
+      ],
+      [
+        11.2,
+        340
+      ],
+      [
+        12.3,
+        365
+      ]
+    ],
+    "slump": 7.6,
+    "dive": 8.5,
+    "up": 11.0,
+    "burst": 12.3,
+    "rise": 12.7,
+    "cheer": 13.5,
+    "walkby": 3.4,
+    "final": 14.4,
+    "total": 17.8,
+    "cam": [
+      [
+        0,
+        1.3,
+        -60,
+        -170
+      ],
+      [
+        7.6,
+        1.25,
+        -60,
+        -165
+      ],
+      [
+        8.5,
+        1.2,
+        -60,
+        -120
+      ],
+      [
+        9.7,
+        0.7,
+        -20,
+        380
+      ],
+      [
+        11.0,
+        0.7,
+        -20,
+        380
+      ],
+      [
+        12.0,
+        0.72,
+        -20,
+        -120
+      ],
+      [
+        17.8,
+        0.7,
+        -20,
+        -10
+      ]
+    ]
+  },
+  "words": {
+    "open": "He poured a little water.",
+    "none1": "Just dirt.",
+    "none2": "Still nothing here.",
+    "under": "Deep in the dark something huge grew.",
+    "end": "Trust what is hidden."
+  },
+  "sources": [],
+  "words_said": "He poured a little water. / Just dirt. / Still nothing here. / Deep in the dark something huge grew. / Trust what is hidden.",
+  "ingredients": {
+    "format": "film",
+    "lesson": "roots-first",
+    "shape": "seed",
+    "opener": "dark",
+    "cast": "he",
+    "place": "seed",
+    "words_said": "He poured a little water. / Just dirt. / Still nothing here. / Deep in the dark something huge grew. / Trust what is hidden."
+  },
+  "texts": [
+    {
+      "k": "open",
+      "t": 0.15,
+      "d": 2.1,
+      "say": "He poured a little water."
+    },
+    {
+      "k": "none1",
+      "t": 3.2,
+      "d": 1.7,
+      "say": "Just dirt."
+    },
+    {
+      "k": "none2",
+      "t": 5.3,
+      "d": 1.9,
+      "say": "Still nothing here."
+    },
+    {
+      "k": "under",
+      "t": 8.9,
+      "d": 2.3,
+      "say": "Deep in the dark something huge grew."
+    },
+    {
+      "k": "end",
+      "t": 13.4,
+      "d": 4.3,
+      "say": "Trust what is hidden.",
+      "gold": true
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+ "title": "Why You Think Everyone Agrees With You",
+ "description": "We assume our personal peeves are universal truths until one moment proves us wrong. Here is how the false consensus effect tricks our brain.",
+ "tags": [
+  "psychology",
+  "false consensus effect",
+  "office life",
+  "mindset",
+  "animation"
+ ],
+ "hook": "Everyone Hates Birthdays",
+ "plot": "A coworker laughs off an office birthday display assuming everyone hates forced cheer, until the celebrant reveals it is her first birthday party ever.",
+ "people": {
+  "a": {
+   "name": "Leo",
+   "voice": "ntm_him",
+   "beard": false,
+   "glasses": true,
+   "hair": "short",
+   "hair_color": 1,
+   "outfit": "hoodie",
+   "skin": 2,
+   "top": "blue"
+  },
+  "b": {
+   "name": "Chloe",
+   "voice": "ntm_her",
+   "beard": false,
+   "glasses": false,
+   "hair": "bun",
+   "hair_color": 3,
+   "outfit": "plain",
+   "skin": 1,
+   "top": "yellow"
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "text": "Who left the torture balloons?",
+   "how": "snorting with laughter, sarcastic",
+   "pause": 0.2,
+   "view": "two",
+   "items": [
+    "balloons",
+    "desk"
+   ],
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "a": "smug",
+    "b": "worried"
+   }
+  },
+  {
+   "who": "b",
+   "text": "They are for me, Leo.",
+   "how": "quietly, caught off guard",
+   "pause": 0.3,
+   "view": "solo",
+   "items": [
+    "desk"
+   ],
+   "focus": "b",
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "b": "embarrassed"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Act now! Sell her freedom from office cringe!",
+   "how": "fast, booming TV salesman voice",
+   "pause": 0.1,
+   "view": "brain",
+   "items": [
+    "Free trial",
+    "Office cringe"
+   ],
+   "hat": "headset",
+   "place": "control",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "brain": "shocked"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Come on, literally everyone despises office birthdays.",
+   "how": "chuckling, fully confident",
+   "pause": 0.2,
+   "view": "two",
+   "items": [
+    "everyone"
+   ],
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "a": "smug",
+    "b": "bored"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Guaranteed consensus! Nobody wants cake! Pure peer pressure!",
+   "how": "fast pitchman, slapping desk",
+   "pause": 0.4,
+   "view": "cards",
+   "items": [
+    "No cake",
+    "No singing",
+    "Pure scam"
+   ],
+   "big": "100%",
+   "place": "control",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "brain": "shocked"
+   }
+  },
+  {
+   "who": "b",
+   "text": "I grew up in group homes.",
+   "how": "softly, looking down",
+   "pause": 0.3,
+   "view": "solo",
+   "items": [
+    "group homes"
+   ],
+   "focus": "b",
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "b": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Nobody has ever thrown me a party before.",
+   "how": "gentle, genuine and small",
+   "pause": 0.8,
+   "view": "two",
+   "items": [
+    "first party"
+   ],
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "a": "thinking",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Oh. Wow. I am an idiot.",
+   "how": "stunned whisper, shrinking back",
+   "pause": 0.5,
+   "view": "solo",
+   "items": [
+    "regret"
+   ],
+   "focus": "a",
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "a": "shocked"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "The false consensus effect.",
+   "how": "clear, grounded",
+   "pause": 0.2,
+   "view": "title",
+   "items": [
+    "You hate it",
+    "You assume all do"
+   ],
+   "big": "False Consensus",
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "We overestimate how many people share our opinions and habits.",
+   "how": "warm, instructive",
+   "pause": 0.4,
+   "view": "split",
+   "items": [
+    "Your head",
+    "Real world"
+   ],
+   "place": "office",
+   "place2": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "The balloons look really great, Chloe.",
+   "how": "sincere, gentle",
+   "pause": 0.2,
+   "view": "solo",
+   "items": [
+    "balloons"
+   ],
+   "focus": "a",
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "a": "calm"
+   }
+  },
+  {
+   "who": "b",
+   "text": "Thank you, Leo.",
+   "how": "smiling, genuinely touched",
+   "pause": 0.4,
+   "view": "two",
+   "items": [
+    "birthday"
+   ],
+   "place": "office",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "a": "bored",
+    "b": "calm"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "Pitch time! What if she secretly despises cake?!",
+   "how": "frantic TV salesman, leaning in",
+   "pause": 0.1,
+   "view": "end",
+   "items": [
+    "Cake pitch"
+   ],
+   "prop": "cake",
+   "slow": false,
+   "typing": false,
+   "place": "office",
+   "faces": {}
+  }
+ ],
+ "slug": "why-you-think-everyone-agrees-with-you",
+ "editor": {
+  "hook": 7,
+  "surprise": 8,
+  "fun": 7,
+  "clear": 8,
+  "fix": "Cut the slow brain dialogue at the start to plunge us straight into the balloon confrontation. Punch up the emotional pivot so the ending lands harder."
+ },
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 2,
+ "ingredients": {
+  "format": "twist",
+  "lesson": "false-consensus",
+  "shape": "SALES PITCH: the brain sells the hero a bad idea like a TV salesman.",
+  "opener": "start with someone laughing at the wrong moment",
+  "cast": "two coworkers",
+  "place": "office"
+ },
+ "lesson": {
+  "id": "false-consensus",
+  "name": "The false consensus effect",
+  "fact": "We overestimate how many people share our opinions and habits.",
+  "source": "Ross, Greene & House (1977)"
+ },
+ "summary": "A coworker laughs off an office birthday display assuming everyone hates forced cheer, until the celebrant reveals it is her first birthday party ever.",
+ "sources": [
+  "Ross, Greene & House (1977)"
+ ],
+ "writer_tries": 1
+}
