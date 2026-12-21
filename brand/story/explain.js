@@ -124,7 +124,7 @@ const VIEW={
     it.forEach(([ic,txt],j)=>{const kk=cl((k-.15-j*step)/.5),y=y0+j*gap;if(kk<=0)return;SK.bullet(BOX.x+BOX.w*.1,y,gap*.36,kk,j);if(ic)icon(ic,BOX.x+BOX.w*.1,y,gap*.5,kk,{seed:j});
       label(txt,BOX.x+BOX.w*.22,y,PORT?50:54,BOX.w*.74,{k:kk,align:'left'})})},
   stat(k,l,i,D){const it=items(l),raw=it[0]||'',v=num(raw),kk=io(cl(k/1.4)),pre=raw.match(/^[^\d-]*/)[0],suf=raw.replace(/^[^\d-]*-?[\d,.]+/,''),dec=(String(raw).split('.')[1]||'').replace(/\D/g,'').length;
-    const shown=isNaN(v)?raw:pre+(v*kk).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf,ring=/%/.test(raw)&&v<=100&&(SEED+i)%2;
+    const year=/^\D*(1[5-9]|20|21)\d\d(s)?\b/.test(raw)&&v>=1500&&v<=2199,shown=isNaN(v)||year?raw:pre+(v*kk).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf,ring=/%/.test(raw)&&v<=100&&(SEED+i)%2;
     if(ring){SK.ring(BX,BY-BS*.08,BS*.3,v/100*kk,k)}else SK.halo&&SK.halo(BX,BY-BS*.08,BS*.34,k);
     SK.big(shown,BX,BY-BS*.08,ring?(PORT?150:150):(PORT?230:230),cl(k/.3));if(it[1])para(it[1],BX,BY+BS*(ring?.32:.26),PORT?56:58,SK.inkC,cl((k-.8)/.5),{max:BOX.w*.86,w:SK.bw,f:SK.body,nocaps:!SK.caps})},
   chart(k,l,i,D){const it=items(l).slice(0,4).map(s=>{const[a,b]=String(s).split('|');return[a.trim(),num(b),String(b||'').trim()]}),n=it.length,mx=Math.max(...it.map(x=>x[1]||0),1),bw=BOX.w*.7/n,base=BY+BS*.32,hmax=BS*.6;

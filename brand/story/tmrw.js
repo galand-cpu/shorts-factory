@@ -15,7 +15,7 @@ const SK={
     const v=c.createRadialGradient(W/2,H*.45,Math.min(W,H)*.35,W/2,H*.45,Math.max(W,H)*.75);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,8,.55)');c.fillStyle=v;c.fillRect(-80,-80,W+160,H+160)},
   write(s,x,y,size,col,k,o={}){if(k<=0||!s)return;c.font=o.font||`${SK.hw} ${size}px ${SK.head}`;let tw=c.measureText(s).width;const max=o.max||W*.9;
     if(tw>max){const f=max/tw;c.font=c.font.replace(/(\d+(\.\d+)?)px/,(m,a)=>(parseFloat(a)*f).toFixed(1)+'px');tw=max}
-    const n=s.length,shown=Math.floor(n*cl(k*1.25)),str=s.split('').map((ch,j)=>j<shown||ch==' '?ch:GLY[Math.floor(rnd(j*7+Math.floor(k*24))*GLY.length)]).join('');
+    const n=s.length,shown=Math.floor(n*cl(k*4)),str=s.split('').map((ch,j)=>j<shown||ch==' '?ch:GLY[Math.floor(rnd(j*7+Math.floor(k*24))*GLY.length)]).join('');
     hold(()=>{c.fillStyle=col;c.textAlign=o.align||'center';c.textBaseline='middle';c.globalAlpha*=cl(k*3);glowT(str,x,y,col==TMC.ink?'rgba(62,232,255,.55)':col,14)})},
   big(s,x,y,size,k){SK.write(s,x,y,size,TMC.b,k,{font:`700 ${size}px Oswald`})},
   halo(x,y,r,k){hold(()=>{c.translate(x,y);[[1,.4,1],[.82,-.6,.6],[1.12,.25,.35]].forEach(([f,sp,a],n)=>{c.rotate(k*sp);c.globalAlpha=a*cl(k/.8);c.strokeStyle=n==1?TMC.r:TMC.b;c.lineWidth=n?3:5;

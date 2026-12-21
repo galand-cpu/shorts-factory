@@ -202,6 +202,39 @@ def _fit_views(s: dict, topic: dict) -> int:
     return n
 
 
+SCENE_ITEMS = {"dna": lambda t: ["spin", t], "space": lambda t: ["moon", t], "road": lambda t: ["self", t], "city": lambda t: ["night", t],
+               "robot": lambda t: ["think", t], "brain": lambda t: ["whole", t]}
+
+
+def _balance(s: dict, topic: dict, brand: str) -> int:
+    """A+ variety: no scene more than its share, and plain headlines at most ~1 line in 5 (the rest become topic scenes captioned
+    with the same words). Returns how many lines changed."""
+    lines, pil = s.get("lines") or [], topic.get("pillar", "")
+    scenes = [v for v in sorted(BRANDS[brand]["views"]) if (v in FIT and pil in FIT[v]) or v in ("lab", "brain")]
+    if not lines or not scenes:
+        return 0
+    cap, used, n = max(3, len(lines) // 10), {}, 0
+    for l in lines:
+        used[l["view"]] = used.get(l["view"], 0) + 1
+    def swap(l):
+        free = [v for v in scenes if used.get(v, 0) < cap]
+        if not free:
+            return False
+        v = min(free, key=lambda x: used.get(x, 0))
+        cap_txt = (l.get("items") or [""])[-1].split("|")[-1] or " ".join(l["text"].split()[:6])
+        used[l["view"]] -= 1
+        l["view"], l["items"] = v, SCENE_ITEMS.get(v, lambda t: [t])(cap_txt[:44])
+        used[v] = used.get(v, 0) + 1
+        return True
+    for l in lines:      # over-used scenes first
+        if l["view"] in scenes and used[l["view"]] > cap:
+            n += swap(l)
+    titles = [l for j, l in enumerate(lines) if l["view"] == "title" and j and not l.get("chapter")]
+    for l in (titles[::2] + titles[1::2])[: max(0, used.get("title", 0) - len(lines) // 5)]:
+        n += swap(l)
+    return n
+
+
 def _validate(s: dict, brand: str, form: str) -> list[str]:
     bad, views = [], BRANDS[brand]["views"]
     lines = s.get("lines") or []
@@ -324,6 +357,7 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
         s.update(brand=brand, explain=form, topic=topic["id"], pillar=topic.get("pillar", ""), slug=re.sub(r"[^a-z0-9]+", "-", str(s.get("title", "")).lower()).strip("-")[:60])
         _true_numbers(s, topic)
         _fit_views(s, topic)
+        _balance(s, topic, brand)
         bad = _validate(s, brand, form)
         if not bad:
             score, notes = critic(s, brand, topic, ask)
