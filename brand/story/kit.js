@@ -90,7 +90,7 @@ const CINE=(()=>{const P=(typeof STORY!='undefined'&&STORY.cine)||null;
     if((p.fx||[]).includes('pulse')&&u<.24){c.fillStyle=`rgba(255,255,255,${.55*Math.pow(1-u/.24,2)})`;c.fillRect(0,0,W,H)}
     if((p.fx||[]).includes('leak')){const a=.17*io(seg(u,0,.9)),x=lerp(180,900,io(cl(u/Math.max(1,len)))),g=c.createRadialGradient(x,420,40,x,420,900);
       g.addColorStop(0,`rgba(255,140,190,${a})`);g.addColorStop(.5,`rgba(255,190,150,${a*.45})`);g.addColorStop(1,'rgba(255,190,150,0)');hold(()=>{c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(0,0,W,H)})}
-    if((p.fx||[]).includes('bars')){const h=96*io(seg(u,0,.45))*(1-io(seg(u,len-.35,.35)));c.fillStyle='#000';c.fillRect(0,0,W,h);c.fillRect(0,H-h,W,h)}}
+    if((p.fx||[]).includes('bars')&&!(typeof SK!=='undefined'&&SK.bars===false)){const h=96*io(seg(u,0,.45))*(1-io(seg(u,len-.35,.35)));c.fillStyle='#000';c.fillRect(0,0,W,h);c.fillRect(0,H-h,W,h)}}
   function grain(t){if(!P||(typeof SK!='undefined'&&SK.grain===false))return;if(!G){const g=document.createElement('canvas');g.width=g.height=256;const x=g.getContext('2d'),im=x.createImageData(256,256);
       for(let n=0;n<256*256;n++){const v=rnd(n*.731+5)*255;im.data[n*4]=im.data[n*4+1]=im.data[n*4+2]=v;im.data[n*4+3]=255}x.putImageData(im,0,0);G=g}
     const f=Math.floor(t*24);hold(()=>{c.globalAlpha=.055;c.globalCompositeOperation='overlay';c.translate(-rnd(f)*256,-rnd(f+.5)*256);c.fillStyle=c.createPattern(G,'repeat');c.fillRect(0,0,W+256,H+256)})}

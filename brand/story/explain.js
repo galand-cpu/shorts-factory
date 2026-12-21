@@ -141,7 +141,7 @@ const VIEW={
     const ex=Math.cos(tilt)*arm,ey=Math.sin(tilt)*arm;SK.ink([[cx-ex,cy-ey],[cx+ex,cy+ey]],cl((k-.2)/.4),SK.inkC,7);
     [[-1,it[0]],[1,it[1]]].forEach(([d,lab])=>{const px=cx+d*ex,py=cy+d*ey,kk=cl((k-.4)/.5);SK.ink([[px,py],[px-80,py+150]],kk,SK.inkC,4);SK.ink([[px,py],[px+80,py+150]],kk,SK.inkC,4);
       SK.pan(px,py+150,kk,d);para(lab||'',px,py+240,PORT?44:48,SK.inkC,cl((k-.6)/.5),{max:PORT?380:520,w:SK.bw,f:SK.body,nocaps:!SK.caps})})},
-  timeline(k,l,i,D){const it=items(l).slice(0,4).map(s=>{const[a,b]=String(s).split('|');return[a.trim(),(b||'').trim()]}),n=it.length,vert=PORT,step=Math.max(.45,D*.55/n);
+  timeline(k,l,i,D){const it=items(l).slice(0,4).map(s=>{let[a,b]=String(s).split('|');a=a.trim();b=(b||'').trim();if(!b||a.length>9){b=b?a+' '+b:a;a=''}return[a,b]}),n=it.length,vert=PORT,step=Math.max(.45,D*.55/n);
     const A=vert?[BX-BOX.w*.25,BOX.y+BOX.h*.06]:[BOX.x+BOX.w*.06,BY],B=vert?[BX-BOX.w*.25,BOX.y+BOX.h*.94]:[BOX.x+BOX.w*.94,BY];SK.ink([A,B],cl(k/.6),SK.inkC,6);
     it.forEach(([yr,lab],j)=>{const f=(j+.5)/n,x=lerp(A[0],B[0],f),y=lerp(A[1],B[1],f),kk=cl((k-.3-j*step)/.5);SK.dot(x,y,kk,j);
       SK.write(yr,vert?x-40:x,vert?y:y-80,PORT?56:60,SK.accC,kk,{font:`${SK.hw} ${PORT?56:60}px ${SK.head}`,align:vert?'right':'center'});

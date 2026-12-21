@@ -2,7 +2,7 @@
 // expressive illustrated people (not the Notice the Mind stick figures). Loaded before explain.js and kit.js.
 const LABC={k:'#ffb8c8',ink:'#22222e',b:'#5b8def',r:'#ff6b6b',y:'#ffd166',t:'#2ec4b6',p:'#b392f0',g:'#c9c9d1',w:'#ffffff',s:'#f4cba8',d:'#22222e'};
 const SK={
-  bgC:'#faf8f3',inkC:LABC.ink,accC:'#e8505b',head:'Nunito',hw:900,body:'Nunito',bw:800,caps:false,lw:7,fillA:.92,grain:false,
+  bgC:'#faf8f3',inkC:LABC.ink,accC:'#e8505b',head:'Nunito',hw:900,body:'Nunito',bw:800,caps:false,lw:7,fillA:.92,grain:false,bars:false,
   col:k=>LABC[k]||LABC.g,
   wob(p,j){return p.map((q,n)=>[q[0]+(rnd(n*1.7+j*13.1+5)-.5)*1.3,q[1]+(rnd(n*2.3+j*7.7+9)-.5)*1.3])},
   ink(p,k,col,w){if(!ptrace(p,k))return;c.strokeStyle=col;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.stroke()},
