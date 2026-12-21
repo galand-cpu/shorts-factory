@@ -1,0 +1,285 @@
+{
+  "title": "Exoskeletons: The Robot Suits You Can Wear",
+  "lines": [
+    {
+      "text": "What if you could suddenly lift heavy steel with ease?",
+      "view": "title",
+      "items": [
+        "Robot Suits",
+        "robot"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are looking at an exoskeleton, a wearable frame that powers human movement.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Powering your steps"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Factories use these suits right now to reduce physical strain when lifting heavy boxes.",
+      "view": "lab",
+      "items": [
+        "Factories use these suits right now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Workers can carry heavy loads overhead without hurting their backs or arms.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Feeling super strong today"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But it gets even better when we look at hospitals and healing.",
+      "view": "title",
+      "items": [
+        "But it gets even better when"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Powered exoskeletons have been used in rehabilitation to help people stand.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Powered exoskeletons have been used in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Patients with spinal cord injuries use them to actually walk again.",
+      "view": "person",
+      "items": [
+        "confident",
+        "One step at a time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. These heavy suits are still quite expensive to buy.",
+      "view": "scale",
+      "items": [
+        "High Cost",
+        "Amazing Tech",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Battery life also limits how long workers can wear them each day.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Limited battery life"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect lighter and cheaper suits will arrive in the near future.",
+      "view": "lab",
+      "items": [
+        "Experts expect lighter and cheaper suits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soon you might wear a robot suit just to do chores around the house.",
+      "view": "icon",
+      "items": [
+        "house",
+        "Future housework"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more future technology.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover how wearable robot suits and exoskeletons are changing factory work and helping patients walk again. Explore the future of human enhancement.",
+  "tags": [
+    "robots",
+    "exoskeleton",
+    "future",
+    "technology",
+    "health",
+    "innovation"
+  ],
+  "brand": "tmrw",
+  "explain": "short",
+  "topic": "exoskeletons",
+  "pillar": "robots",
+  "slug": "exoskeletons-the-robot-suits-you-can-wear",
+  "marks": {
+    "hook": 7,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "exoskeletons",
+    "place": "robots",
+    "opener": "title",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "dolly_in",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "whip",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}

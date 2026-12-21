@@ -1,0 +1,152 @@
+{
+ "title": "Why the First Number You Hear Changes Everything",
+ "lines": [
+  {
+   "text": "Have you ever wondered why a random price tag on a shelf changes what you are willing to spend?",
+   "view": "question",
+   "items": [
+    "Why does a first number trick you?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your brain latches onto the very first digit it sees.",
+   "view": "brain",
+   "items": [
+    "front",
+    "The first number sticks"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Psychologists Amos Tversky and Daniel Kahneman tested this in 1974 with a simple wheel.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "A rigged wheel test"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "People watched a wheel spin and stop on a completely random number.",
+   "view": "icon",
+   "items": [
+    "target",
+    "Random number shown"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Then they were asked to guess a completely unrelated percentage.",
+   "view": "question",
+   "items": [
+    "Guessing an unrelated percentage"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Even though the wheel had zero to do with the question, it pulled their guesses right toward it.",
+   "view": "versus",
+   "items": [
+    "target|Wheel result",
+    "question|Final guess"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This mental trap is called anchoring.",
+   "view": "icon",
+   "items": [
+    "lock",
+    "Anchoring effect"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The first number you hear sets an invisible anchor in your mind.",
+   "view": "scale",
+   "items": [
+    "First number",
+    "Your real guess",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Stores use this trick when they put a high original price right next to a sale price.",
+   "view": "icon",
+   "items": [
+    "money",
+    "High original price tag"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That huge first number makes the new price feel like an incredible bargain.",
+   "view": "brain",
+   "items": [
+    "reward",
+    "Feels like a bargain"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Next time you shop, spot the anchor before it traps your wallet.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Spot the anchor"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Notice the first number you hear and follow for more smart psychology.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how the first number you hear silently controls your guesses and spending habits. Learn the powerful psychology behind anchoring.",
+ "tags": [
+  "psychology",
+  "anchoring",
+  "habits",
+  "mind",
+  "decisions",
+  "brain"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "anchoring",
+ "pillar": "decisions",
+ "slug": "why-the-first-number-you-hear-changes-everything",
+ "marks": {
+  "hook": 8,
+  "clear": 9,
+  "true": 10,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "anchoring",
+  "place": "decisions",
+  "opener": "question",
+  "cast": "lab"
+ },
+ "people": {}
+}

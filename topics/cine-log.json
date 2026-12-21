@@ -1,0 +1,33 @@
+[
+{
+"brand": "tmrw",
+"slug": "exoskeletons-the-robot-suits-you-can-wear",
+"cam": [
+"dolly_in",
+"crane_up",
+"zoom_in",
+"truck",
+"crash",
+"truck",
+"zoom_in",
+"handheld",
+"zoom_in",
+"crane_up",
+"dolly_out",
+"pull_reveal"
+],
+"tr": [
+"wipe",
+"whip",
+"iris",
+"whip",
+"wipe",
+"zoom",
+"flash",
+"zoom",
+"iris",
+"zoom",
+"iris"
+]
+}
+]
