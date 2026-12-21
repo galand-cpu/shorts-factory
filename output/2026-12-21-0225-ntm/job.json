@@ -1,0 +1,25 @@
+{
+  "job_id": "2026-12-21-0225-ntm",
+  "brand": "ntm",
+  "status": "ready",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "1576D3",
+  "created": "2026-12-21T02:25:21",
+  "given_script": true,
+  "ideaId": "story-you-will-miss-what-changes-in-this-video",
+  "updated": "2026-12-21T02:37:17",
+  "title": "You Will Miss What Changes in This Video",
+  "summary": "While two friends argue about who is more observant, the Brain changes hats in plain sight and the viewer is asked about it.",
+  "sources": [
+    "Simons & Levin (1998)"
+  ],
+  "slug": "you-will-miss-what-changes-in-this-video",
+  "voice_engine": "qwen",
+  "shots": 11,
+  "shot_change": 85.6,
+  "kind": "story",
+  "plot": "While two friends argue about who is more observant, the Brain changes hats in plain sight and the viewer is asked about it.",
+  "duration_s": 34.7,
+  "lufs": -14.0
+}
