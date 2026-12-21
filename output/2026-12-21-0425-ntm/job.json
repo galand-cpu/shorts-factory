@@ -1,0 +1,25 @@
+{
+  "job_id": "2026-12-21-0425-ntm",
+  "brand": "ntm",
+  "status": "ready",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "9EFC63",
+  "created": "2026-12-21T04:25:18",
+  "given_script": true,
+  "ideaId": "story-why-your-gym-partner-hates-you",
+  "updated": "2026-12-21T04:37:22",
+  "title": "Why Your Gym Partner Hates You",
+  "summary": "While timing planks at the gym, a man convinces himself his partner despises him over a silent stare.",
+  "sources": [
+    "Beck's cognitive therapy, common thinking errors"
+  ],
+  "slug": "why-your-gym-partner-hates-you",
+  "voice_engine": "qwen",
+  "shots": 9,
+  "shot_change": 82.1,
+  "kind": "story",
+  "plot": "While timing planks at the gym, a man convinces himself his partner despises him over a silent stare.",
+  "duration_s": 26.0,
+  "lufs": -14.1
+}
