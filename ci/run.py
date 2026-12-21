@@ -278,7 +278,7 @@ def refill_stock(only: str = "") -> None:
         if n and (not only or only == brand):
             refill_stories(brand)
     low = []
-    for brand, fn, label in (("ntm", refill_ntm, "Notice the Mind"), ("cpf", refill_cpf, "CanPolymer")):
+    for brand, fn, label in (("cpf", refill_cpf, "CanPolymer"),):      # NTM's old-style stockpile is retired
         if only and only != brand:
             continue
         try:
@@ -303,6 +303,8 @@ def produce_ntm() -> None:
         return
     if story_turn("ntm") and produce_story("ntm"):
         return
+    log("NTM: slot skipped - only the new teaching style posts now (owner, 2026-12-21); the old style never takes over")
+    return
     # a saved idea marked "retry" (e.g. its render failed) is made first, without asking the cloud
     for f in sorted((ROOT / "topics" / "ntm-ideas").glob("*.json")):
         idea = json.loads(f.read_text(encoding="utf-8"))
