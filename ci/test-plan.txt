@@ -1,1 +1,1 @@
-write:tmrw:long
+write:lab:long
