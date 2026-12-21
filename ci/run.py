@@ -659,6 +659,9 @@ def test_stories() -> int:
     if MOT_WRITE_ONLY:
         log(f"{len(plan)} of {len(want)} scripts written")
         return 0 if plan else 1
+    if not plan and chosen.exists():      # the test asked for particular videos and none could be written: stop, do not render others
+        log("nothing from the test plan could be written")
+        return 1
     if not plan:
         plan = sorted(((b, f) for b in ("ntm", "cpf") for f in sorted((STORY_STOCK / b).glob("*.json"))[1:3]), key=lambda x: x[1].name)
     for brand, f in plan:

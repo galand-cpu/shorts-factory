@@ -218,6 +218,9 @@ def _validate(s: dict, brand: str, form: str) -> list[str]:
         if re.search(CLICHE, l["text"], re.I):
             bad.append(f"line {n + 1} uses a cliche")
         v, it = l["view"], l["items"]
+        if len(it) < NEED.get(v, 0) and form == "long":      # in a 100-line script, repair one thin picture instead of rejecting everything
+            l["view"], l["items"] = "title", [" ".join(l["text"].rstrip(".!?").split()[:6])[:44]]
+            v, it = l["view"], l["items"]
         if len(it) < NEED.get(v, 0):
             bad.append(f"line {n + 1} ({v}) needs {NEED[v]} items")
         if v in ("icon",) and it and it[0].lower() not in ICONS:
@@ -370,9 +373,17 @@ VIDEO: {o.get('title')}
 OUTLINE: {json.dumps([c.get('name') for c in chapters])}
 Write chapter {ci + 1} of {len(chapters)}: "{ch.get('name')}". Points: {json.dumps(ch.get('points', []))}
 {'Start the video: the very first line is the hook.' if ci == 0 else f'Continue naturally from: "{prev}"'}
-Write 12-20 lines, 150-230 words. {'End with a one-line recap of the takeaway, then a final line with the end view thanking the viewer and inviting them to subscribe.' if last else 'End on a line that makes the viewer want the next chapter. Do not use the end view.'}"""
-        r = json.loads(ask({"contents": [{"parts": [{"text": t2}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": cschema, "temperature": .85}}))
-        cl = [l for l in r.get("lines", []) if l.get("view") != "end" or last]
+Write 15-20 lines, 170-240 words (this matters: the whole video must be 6-9 minutes). {'End with a one-line recap of the takeaway, then a final line with the end view thanking the viewer and inviting them to subscribe.' if last else 'End on a line that makes the viewer want the next chapter. Do not use the end view.'}"""
+        cl = []
+        for go in range(2):      # a chapter that comes back thin is sent back once to be written fuller
+            r = json.loads(ask({"contents": [{"parts": [{"text": t2 + ("" if not go else f"\n\nYour chapter had only {words} words. Write it again with 16-20 lines and at least 180 words: add a concrete example, a vivid comparison or what it means for the viewer.")}]}],
+                                "generationConfig": {"responseMimeType": "application/json", "responseSchema": cschema, "temperature": .85}}))
+            got = [l for l in r.get("lines", []) if l.get("view") != "end" or last]
+            words = sum(len(str(l.get("text", "")).split()) for l in got)
+            if words > sum(len(str(l.get("text", "")).split()) for l in cl):
+                cl = got
+            if words >= 150:
+                break
         if cl:
             cl[0]["chapter"] = str(ch.get("name", ""))[:40]
             if lines and cl[0].get("view") == lines[-1].get("view"):
