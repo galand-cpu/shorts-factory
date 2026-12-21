@@ -1,350 +1,410 @@
 [
  {
-  "id": "00_zoomi",
-  "say": "Little Orbit!",
-  "voice": "orbit_zoomi",
-  "how": "shouting together, super excited, big cheer"
- },
- {
-  "id": "00_kiko",
-  "say": "Little Orbit!",
-  "voice": "orbit_kiko",
-  "how": "shouting together, super excited, big cheer"
- },
- {
-  "id": "00_tumble",
-  "say": "Little Orbit!",
-  "voice": "orbit_tumble",
-  "how": "shouting together, super excited, big cheer"
- },
- {
-  "id": "00_pip",
-  "say": "Little Orbit!",
-  "voice": "orbit_pip",
-  "how": "shouting together, super excited, big cheer"
- },
- {
-  "id": "00_dot",
-  "say": "Little Orbit!",
-  "voice": "orbit_dot",
-  "how": "shouting together, super excited, big cheer"
- },
- {
-  "id": "01_narr",
-  "say": "One night, in a quiet meadow, a little firefly named Dot looked up at the sky.",
+  "id": "narr_7a9df7d1",
+  "say": "But deep in the tall flowers, two tiny fireflies were still hiding.",
   "voice": "orbit_narr",
-  "how": "gentle bedtime storyteller, warm and slow"
+  "how": "gentle storyteller, curious and soft"
  },
  {
-  "id": "02_dot",
-  "say": "Goodnight, Moon! You're my favourite night light.",
+  "id": "glim_b1946cee",
+  "say": "Dot? Is the Moon really broken? It's so dark tonight...",
+  "voice": "orbit_glim",
+  "how": "shy and whispering, a little scared"
+ },
+ {
+  "id": "flick_17e0c3dd",
+  "say": "We're too scared to fly!",
+  "voice": "orbit_flick",
+  "how": "worried and squeaky, trembling"
+ },
+ {
+  "id": "dot_35dcce27",
+  "say": "Don't worry, Glim! Don't worry, Flick! The Moon isn't broken. It's just hiding part of its face!",
   "voice": "orbit_dot",
-  "how": "dreamy and sweet, a happy little sigh"
+  "how": "kind and proud, like a big sister"
  },
  {
-  "id": "03_narr",
-  "say": "But every night, the Moon looked a little bit smaller.",
+  "id": "pip_1f0f68d7",
+  "say": "And I can help! Watch my lights. Blink, blink, blink! Follow me!",
+  "voice": "orbit_pip",
+  "how": "playful and giggly, full of energy"
+ },
+ {
+  "id": "tumble_0dad5b2c",
+  "say": "I'll make a path! Tumble's got it! Whoa...",
+  "voice": "orbit_tumble",
+  "how": "proud, then stumbling forward"
+ },
+ {
+  "id": "tumble_724853c4",
+  "say": "I'm okay! The flowers are soft!",
+  "voice": "orbit_tumble",
+  "how": "laughing from inside a bush"
+ },
+ {
+  "id": "flick_b03f27ea",
+  "say": "Hee-hee! Tumble is funny!",
+  "voice": "orbit_flick",
+  "how": "giggling happily"
+ },
+ {
+  "id": "glim_af43f5be",
+  "say": "I'm not scared anymore. Look, we're glowing too!",
+  "voice": "orbit_glim",
+  "how": "brave and amazed"
+ },
+ {
+  "id": "kiko_aa4bb359",
+  "say": "Now the whole meadow has night lights!",
+  "voice": "orbit_kiko",
+  "how": "amazed and delighted"
+ },
+ {
+  "id": "bolt_f498b745",
+  "say": "Beep boop! Let's play a game. It's called... Moon Shapes!",
+  "voice": "orbit_bolt",
+  "how": "excited game show host robot"
+ },
+ {
+  "id": "bolt_b348166e",
+  "say": "When the Moon pops up, shout its shape! Ready?",
+  "voice": "orbit_bolt",
+  "how": "bouncy and cheerful"
+ },
+ {
+  "id": "bolt_e8e5dbb2",
+  "say": "Shape number one! What shape is this?",
+  "voice": "orbit_bolt",
+  "how": "playful quiz voice, curious"
+ },
+ {
+  "id": "zoomi_e7a72876",
+  "say": "Full Moon!",
+  "voice": "orbit_zoomi",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "kiko_e7a72876",
+  "say": "Full Moon!",
+  "voice": "orbit_kiko",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "tumble_e7a72876",
+  "say": "Full Moon!",
+  "voice": "orbit_tumble",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "pip_e7a72876",
+  "say": "Full Moon!",
+  "voice": "orbit_pip",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "dot_e7a72876",
+  "say": "Full Moon!",
+  "voice": "orbit_dot",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "bolt_9627acca",
+  "say": "Correct! Big and round! Shape number two. What shape is this?",
+  "voice": "orbit_bolt",
+  "how": "cheering, then curious quiz voice"
+ },
+ {
+  "id": "zoomi_180e360f",
+  "say": "Half Moon!",
+  "voice": "orbit_zoomi",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "kiko_180e360f",
+  "say": "Half Moon!",
+  "voice": "orbit_kiko",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "tumble_180e360f",
+  "say": "Half Moon!",
+  "voice": "orbit_tumble",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "pip_180e360f",
+  "say": "Half Moon!",
+  "voice": "orbit_pip",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "dot_180e360f",
+  "say": "Half Moon!",
+  "voice": "orbit_dot",
+  "how": "everyone shouting the answer together, excited"
+ },
+ {
+  "id": "zoomi_7d79c71c",
+  "say": "Yes! Like a cookie cut in half!",
+  "voice": "orbit_zoomi",
+  "how": "laughing"
+ },
+ {
+  "id": "bolt_79b729c0",
+  "say": "Last one! This one is tricky. What shape is this?",
+  "voice": "orbit_bolt",
+  "how": "dramatic, almost whispering"
+ },
+ {
+  "id": "zoomi_47ba1300",
+  "say": "Crescent Moon!",
+  "voice": "orbit_zoomi",
+  "how": "everyone shouting the answer together, very proud"
+ },
+ {
+  "id": "kiko_47ba1300",
+  "say": "Crescent Moon!",
+  "voice": "orbit_kiko",
+  "how": "everyone shouting the answer together, very proud"
+ },
+ {
+  "id": "tumble_47ba1300",
+  "say": "Crescent Moon!",
+  "voice": "orbit_tumble",
+  "how": "everyone shouting the answer together, very proud"
+ },
+ {
+  "id": "pip_47ba1300",
+  "say": "Crescent Moon!",
+  "voice": "orbit_pip",
+  "how": "everyone shouting the answer together, very proud"
+ },
+ {
+  "id": "dot_47ba1300",
+  "say": "Crescent Moon!",
+  "voice": "orbit_dot",
+  "how": "everyone shouting the answer together, very proud"
+ },
+ {
+  "id": "pip_14567171",
+  "say": "Like a big banana smile!",
+  "voice": "orbit_pip",
+  "how": "giggling"
+ },
+ {
+  "id": "bolt_547186e7",
+  "say": "Three out of three! You are Moon experts! Beep beep hooray!",
+  "voice": "orbit_bolt",
+  "how": "overjoyed robot cheering"
+ },
+ {
+  "id": "zoomi_7649b9f5",
+  "say": "Let's sing the Moon song! Everybody clap along!",
+  "voice": "orbit_zoomi",
+  "how": "energetic and inviting"
+ },
+ {
+  "id": "zoomi_52b14635",
+  "say": "Full Moon, round Moon, shining big and bright!",
+  "voice": "orbit_zoomi",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "kiko_52b14635",
+  "say": "Full Moon, round Moon, shining big and bright!",
+  "voice": "orbit_kiko",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "tumble_52b14635",
+  "say": "Full Moon, round Moon, shining big and bright!",
+  "voice": "orbit_tumble",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "pip_52b14635",
+  "say": "Full Moon, round Moon, shining big and bright!",
+  "voice": "orbit_pip",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "dot_52b14635",
+  "say": "Full Moon, round Moon, shining big and bright!",
+  "voice": "orbit_dot",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "zoomi_674c5491",
+  "say": "Half Moon, half Moon, half is in the light!",
+  "voice": "orbit_zoomi",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "kiko_674c5491",
+  "say": "Half Moon, half Moon, half is in the light!",
+  "voice": "orbit_kiko",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "tumble_674c5491",
+  "say": "Half Moon, half Moon, half is in the light!",
+  "voice": "orbit_tumble",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "pip_674c5491",
+  "say": "Half Moon, half Moon, half is in the light!",
+  "voice": "orbit_pip",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "dot_674c5491",
+  "say": "Half Moon, half Moon, half is in the light!",
+  "voice": "orbit_dot",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "zoomi_2f5e0390",
+  "say": "Thin Moon, slice Moon, smiling in the sky!",
+  "voice": "orbit_zoomi",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "kiko_2f5e0390",
+  "say": "Thin Moon, slice Moon, smiling in the sky!",
+  "voice": "orbit_kiko",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "tumble_2f5e0390",
+  "say": "Thin Moon, slice Moon, smiling in the sky!",
+  "voice": "orbit_tumble",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "pip_2f5e0390",
+  "say": "Thin Moon, slice Moon, smiling in the sky!",
+  "voice": "orbit_pip",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "dot_2f5e0390",
+  "say": "Thin Moon, slice Moon, smiling in the sky!",
+  "voice": "orbit_dot",
+  "how": "chanting together in rhythm, like a happy song"
+ },
+ {
+  "id": "zoomi_bbcc57e5",
+  "say": "The Moon is never broken. Wave the Moon goodbye!",
+  "voice": "orbit_zoomi",
+  "how": "chanting together, big happy finish"
+ },
+ {
+  "id": "kiko_bbcc57e5",
+  "say": "The Moon is never broken. Wave the Moon goodbye!",
+  "voice": "orbit_kiko",
+  "how": "chanting together, big happy finish"
+ },
+ {
+  "id": "tumble_bbcc57e5",
+  "say": "The Moon is never broken. Wave the Moon goodbye!",
+  "voice": "orbit_tumble",
+  "how": "chanting together, big happy finish"
+ },
+ {
+  "id": "pip_bbcc57e5",
+  "say": "The Moon is never broken. Wave the Moon goodbye!",
+  "voice": "orbit_pip",
+  "how": "chanting together, big happy finish"
+ },
+ {
+  "id": "dot_bbcc57e5",
+  "say": "The Moon is never broken. Wave the Moon goodbye!",
+  "voice": "orbit_dot",
+  "how": "chanting together, big happy finish"
+ },
+ {
+  "id": "dot_70cc5ce4",
+  "say": "Thank you, Orbit Crew! Come back soon!",
+  "voice": "orbit_dot",
+  "how": "grateful and waving"
+ },
+ {
+  "id": "flick_f4698e22",
+  "say": "Bye-bye, Orbit Crew!",
+  "voice": "orbit_flick",
+  "how": "bouncy and waving"
+ },
+ {
+  "id": "narr_d1c13812",
+  "say": "On the way home, the Star Hopper flew right past the Moon.",
   "voice": "orbit_narr",
-  "how": "soft, a tiny bit mysterious"
+  "how": "adventurous, full of wonder"
  },
  {
-  "id": "04_dot",
-  "say": "Oh no! Last week the Moon was big and round. Now it's just a thin little slice!",
-  "voice": "orbit_dot",
-  "how": "gasping, worried and upset"
+  "id": "kiko_829f4391",
+  "say": "Whoa! Look how big it is up close!",
+  "voice": "orbit_kiko",
+  "how": "amazed, face pressed to the window"
  },
  {
-  "id": "05_dot",
-  "say": "The Moon is breaking! Orbit Crew, please help!",
-  "voice": "orbit_dot",
-  "how": "panicked, calling out loudly for help"
+  "id": "zoomi_2895eaa0",
+  "say": "See? The Moon is round like a ball. The Sun lights up one side.",
+  "voice": "orbit_zoomi",
+  "how": "gentle, explaining"
  },
  {
-  "id": "06_hoot",
-  "say": "Hoo-hoo! A call for help from planet Earth!",
+  "id": "bolt_d65bfdf0",
+  "say": "And the other side is in shadow. Night-night, other side!",
+  "voice": "orbit_bolt",
+  "how": "cheeky robot"
+ },
+ {
+  "id": "tumble_bc7f5a88",
+  "say": "All this flying makes my tummy rumble. Is it snack time?",
+  "voice": "orbit_tumble",
+  "how": "sheepish, chuckling"
+ },
+ {
+  "id": "pip_063f5ef3",
+  "say": "It's always snack time for Tumble! Hee-hee!",
+  "voice": "orbit_pip",
+  "how": "giggling"
+ },
+ {
+  "id": "zoomi_fe060a4b",
+  "say": "Orbit Crew, let's go home!",
+  "voice": "orbit_zoomi",
+  "how": "warm team leader"
+ },
+ {
+  "id": "hoot_fd793656",
+  "say": "Hoo-hoo! Welcome home, crew! What did we learn today?",
   "voice": "orbit_hoot",
-  "how": "excited and alert, like an alarm"
+  "how": "warm, proud professor"
  },
  {
-  "id": "07_zoomi",
-  "say": "A firefly thinks the Moon is breaking?",
-  "voice": "orbit_zoomi",
-  "how": "surprised and curious"
- },
- {
-  "id": "08_kiko",
-  "say": "The whole Moon? That's a big job!",
+  "id": "kiko_6b9cba7a",
+  "say": "The Moon has shapes!",
   "voice": "orbit_kiko",
-  "how": "amazed, eyes wide"
+  "how": "eager"
  },
  {
-  "id": "09_zoomi",
-  "say": "Then it's a job for the Orbit Crew! Orbit Crew, let's launch!",
-  "voice": "orbit_zoomi",
-  "how": "brave team leader, rallying everyone, big energy"
- },
- {
-  "id": "10_bolt",
-  "say": "Bolt ready! Beep boop!",
-  "voice": "orbit_bolt",
-  "how": "chirpy and bouncy"
- },
- {
-  "id": "11_tumble",
-  "say": "Tumble's got it! Whoa, whoa, whoa!",
-  "voice": "orbit_tumble",
-  "how": "proud, then wobbling and losing balance"
- },
- {
-  "id": "12_tumble",
-  "say": "I'm okay!",
-  "voice": "orbit_tumble",
-  "how": "sitting on the floor, laughing at himself"
- },
- {
-  "id": "13_pip",
-  "say": "Pip-pip hooray!",
+  "id": "pip_9193a060",
+  "say": "And moonlight is really sunlight!",
   "voice": "orbit_pip",
-  "how": "giggly and squeaky, bouncing"
+  "how": "proud"
  },
  {
-  "id": "14_kiko",
-  "say": "Star Hopper is ready to fly!",
-  "voice": "orbit_kiko",
-  "how": "excited, thumbs up"
- },
- {
-  "id": "15_zoomi",
-  "say": "Three, two, one... blast off!",
-  "voice": "orbit_zoomi",
-  "how": "counting down, then shouting with joy"
- },
- {
-  "id": "16_zoomi",
-  "say": "Wheeeee!",
-  "voice": "orbit_zoomi",
-  "how": "everyone squealing with delight on a bumpy ride"
- },
- {
-  "id": "16_kiko",
-  "say": "Wheeeee!",
-  "voice": "orbit_kiko",
-  "how": "everyone squealing with delight on a bumpy ride"
- },
- {
-  "id": "16_tumble",
-  "say": "Wheeeee!",
+  "id": "tumble_d4ccbcad",
+  "say": "And bushes are very soft!",
   "voice": "orbit_tumble",
-  "how": "everyone squealing with delight on a bumpy ride"
+  "how": "laughing"
  },
  {
-  "id": "16_pip",
-  "say": "Wheeeee!",
-  "voice": "orbit_pip",
-  "how": "everyone squealing with delight on a bumpy ride"
- },
- {
-  "id": "16_dot",
-  "say": "Wheeeee!",
-  "voice": "orbit_dot",
-  "how": "everyone squealing with delight on a bumpy ride"
- },
- {
-  "id": "17_pip",
-  "say": "My antennae are all wiggly!",
-  "voice": "orbit_pip",
-  "how": "giggling while being shaken"
- },
- {
-  "id": "18_tumble",
-  "say": "My tummy is wiggly too!",
-  "voice": "orbit_tumble",
-  "how": "nervous chuckle, holding his tummy"
- },
- {
-  "id": "19_bolt",
-  "say": "Course set for planet Earth. Arriving in three... two... now!",
-  "voice": "orbit_bolt",
-  "how": "precise robot, proud"
- },
- {
-  "id": "20_narr",
-  "say": "The Star Hopper zoomed all the way down to planet Earth.",
-  "voice": "orbit_narr",
-  "how": "bright and adventurous"
- },
- {
-  "id": "21_dot",
-  "say": "You came! Look up there. Oh no... now the Moon is gone!",
-  "voice": "orbit_dot",
-  "how": "relieved, then shocked and sad"
- },
- {
-  "id": "22_kiko",
-  "say": "Gone? Where did it go?",
-  "voice": "orbit_kiko",
-  "how": "puzzled"
- },
- {
-  "id": "23_bolt",
-  "say": "Scanning... found it! The Moon is still there. Clouds are hiding it.",
-  "voice": "orbit_bolt",
-  "how": "thinking, then a happy discovery"
- },
- {
-  "id": "24_pip",
-  "say": "Clouds are made of tiny drops of water, floating in the sky. Like a big fluffy blanket!",
-  "voice": "orbit_pip",
-  "how": "cheeky and playful, explaining"
- },
- {
-  "id": "25_tumble",
-  "say": "I'll blow the clouds away! Hhhh... phooo!",
-  "voice": "orbit_tumble",
-  "how": "determined, taking a giant breath and blowing hard"
- },
- {
-  "id": "26_tumble",
-  "say": "Whoa! I'm okay!",
-  "voice": "orbit_tumble",
-  "how": "toppling over, then laughing"
- },
- {
-  "id": "27_bolt",
-  "say": "Wind detected! The wind is pushing the clouds away.",
-  "voice": "orbit_bolt",
-  "how": "excited robot"
- },
- {
-  "id": "28_dot",
-  "say": "There it is! But it's still just a slice.",
-  "voice": "orbit_dot",
-  "how": "happy, then a little sad"
- },
- {
-  "id": "29_bolt",
-  "say": "The Moon is not breaking. It is still round, like a ball.",
-  "voice": "orbit_bolt",
-  "how": "kind and reassuring"
- },
- {
-  "id": "30_dot",
-  "say": "Then why does it look like a slice?",
-  "voice": "orbit_dot",
-  "how": "curious and confused"
- },
- {
-  "id": "31_kiko",
-  "say": "Let me build it! I can show you with a lamp and a ball.",
-  "voice": "orbit_kiko",
-  "how": "bursting with an idea"
- },
- {
-  "id": "32_kiko",
-  "say": "This lamp is the Sun. This ball is the Moon. And we are the Earth!",
-  "voice": "orbit_kiko",
-  "how": "proud presenter"
- },
- {
-  "id": "33_tumble",
-  "say": "And I'll carry the Moon around us. Nice and slow!",
-  "voice": "orbit_tumble",
-  "how": "gentle and careful"
- },
- {
-  "id": "34_pip",
-  "say": "I'll dim my lights, so we can see. Ooh, look! A bunny! Hee-hee!",
-  "voice": "orbit_pip",
-  "how": "quiet, then delighted giggling"
- },
- {
-  "id": "35_zoomi",
-  "say": "Hee-hee! Okay everyone, watch the ball.",
+  "id": "zoomi_28fa9247",
+  "say": "Every mission is better with friends. Orbit Crew...",
   "voice": "orbit_zoomi",
-  "how": "laughing, then calm and focused"
- },
- {
-  "id": "36_zoomi",
-  "say": "See? The Sun always lights up half of the Moon.",
-  "voice": "orbit_zoomi",
-  "how": "clear and patient, teaching"
- },
- {
-  "id": "37_zoomi",
-  "say": "As the Moon goes around, we see more, or less, of its bright side.",
-  "voice": "orbit_zoomi",
-  "how": "clear and patient, teaching"
- },
- {
-  "id": "38_dot",
-  "say": "Big and round... half... and a thin slice! Wow!",
-  "voice": "orbit_dot",
-  "how": "amazed, getting more excited with each word"
- },
- {
-  "id": "39_kiko",
-  "say": "And then it grows back, a little more every night!",
-  "voice": "orbit_kiko",
-  "how": "cheerful"
- },
- {
-  "id": "40_hoot",
-  "say": "Hoo-hoo! Here's an Orbit Fact!",
-  "voice": "orbit_hoot",
-  "how": "delighted, theatrical announcement"
- },
- {
-  "id": "41_hoot",
-  "say": "The Moon doesn't make its own light. It shines because sunlight bounces off it. And it takes about one month to show all of its shapes!",
-  "voice": "orbit_hoot",
-  "how": "wise, warm and clear, slowly"
- },
- {
-  "id": "42_dot",
-  "say": "The Moon isn't broken! It's just playing peekaboo!",
-  "voice": "orbit_dot",
-  "how": "overjoyed, giggling"
- },
- {
-  "id": "43_tumble",
-  "say": "Peekaboo! Whoa... I'm okay!",
-  "voice": "orbit_tumble",
-  "how": "playful, wobbling, then laughing"
- },
- {
-  "id": "44_zoomi",
-  "say": "Mission complete! Great job, crew!",
-  "voice": "orbit_zoomi",
-  "how": "proud leader, cheering"
- },
- {
-  "id": "45_zoomi",
-  "say": "See you next orbit!",
-  "voice": "orbit_zoomi",
-  "how": "everyone together, waving goodbye happily"
- },
- {
-  "id": "45_kiko",
-  "say": "See you next orbit!",
-  "voice": "orbit_kiko",
-  "how": "everyone together, waving goodbye happily"
- },
- {
-  "id": "45_tumble",
-  "say": "See you next orbit!",
-  "voice": "orbit_tumble",
-  "how": "everyone together, waving goodbye happily"
- },
- {
-  "id": "45_pip",
-  "say": "See you next orbit!",
-  "voice": "orbit_pip",
-  "how": "everyone together, waving goodbye happily"
- },
- {
-  "id": "45_dot",
-  "say": "See you next orbit!",
-  "voice": "orbit_dot",
-  "how": "everyone together, waving goodbye happily"
+  "how": "warm leader"
  }
 ]

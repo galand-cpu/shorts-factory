@@ -126,5 +126,13 @@
  "orbit_dot": {
   "voice": "Little girl, about five years old, North American accent. Tiny, soft and sweet voice, very expressive, easily amazed.",
   "text": "Ooh, look! The flowers are glowing! Can I touch one? It's so pretty, and so tiny, just like me!"
+ },
+ "orbit_glim": {
+  "voice": "Tiny shy little girl firefly, about four years old, very soft gentle high voice, a little timid, sweet.",
+  "text": "Um... hello. I like the little stars. They twinkle, just like me. Can I stay close to you?"
+ },
+ "orbit_flick": {
+  "voice": "Tiny bouncy little boy firefly, about five years old, quick excited high voice, giggly and cheeky.",
+  "text": "Zoom zoom! Look how fast I can fly! Bet you can't catch me! Hee-hee, too slow!"
  }
 }

@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def refs(out):
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     m = q.load("Qwen3-TTS-12Hz-1.7B-VoiceDesign")
-    for k in [k for k in q.CAST if k.startswith("orbit_")]:
+    for k in [k for k in q.CAST if k.startswith("orbit_") and not (q.VOICES / f"{k}.wav").exists()]:     # approved voices are kept forever
         best = None
         for take in range(3):
             torch.manual_seed(11 + take)
