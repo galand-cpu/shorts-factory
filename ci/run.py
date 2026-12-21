@@ -14,6 +14,8 @@ import io
 import json
 import os
 import secrets
+import shutil
+import subprocess
 import sys
 import time
 import urllib.error
@@ -503,6 +505,7 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     if job["status"] != "ready":
         raise RuntimeError(f"{brand} story failed at {job.get('step')}: {str(job.get('error'))[:500]}")
     log(f"{brand.upper()} story ready: {job.get('duration_s')} s, voices {job.get('voice_engine')}, shots {job.get('shots')}, change {job.get('shot_change')}")
+    hear(pipeline.job_dir(job["job_id"]) / "final.mp4", ROOT / "output" / job["job_id"] / "earshot.json", brand)
     return job
 
 
@@ -516,6 +519,38 @@ def story_turn(brand: str) -> bool:
         j = json.loads(p.read_text(encoding="utf-8"))
         made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published")
     return made < want
+
+
+def hear(video: Path, out: Path, label: str = "") -> None:
+    """earshot listens to the finished video (cloud only; reports, never blocks)."""
+    try:
+        from worker import ears
+        if not video.exists() or not ears.ensure():
+            return
+        t0 = time.time()
+        out.parent.mkdir(parents=True, exist_ok=True)
+        r = ears.listen(video, out)
+        v = r.get("voice")
+        log(f"EARSHOT {label} ({time.time() - t0:.0f} s): {r.get('summary', '')[:900]}")
+        log(f"EARSHOT {label} voice: " + (v.get("summary", "")[:700] if isinstance(v, dict) else str(v)[:300]))
+    except Exception as e:  # noqa: BLE001 - listening is a report, never a reason to lose a video
+        log(f"EARSHOT {label} skipped:", type(e).__name__, str(e)[:200])
+
+
+def listen_run(run_id: str) -> int:
+    """task=listen: earshot listens to every video kept by an earlier run (its preview or social files)."""
+    d = ROOT / "output" / "_listen"
+    shutil.rmtree(d, ignore_errors=True)
+    env = {**os.environ, "GH_TOKEN": os.environ.get("GITHUB_TOKEN", "")}
+    subprocess.run(["gh", "run", "download", run_id, "--repo", os.environ.get("GITHUB_REPOSITORY", "galand-cpu/shorts-factory"), "--dir", str(d)], check=True, env=env)
+    vids = sorted(d.rglob("*.mp4"))
+    log(f"{len(vids)} video(s) to listen to from run {run_id}")
+    for v in vids:
+        hear(v, v.with_suffix(".earshot.json"), v.parent.name)
+        txt = json.loads(v.with_suffix(".earshot.json").read_text(encoding="utf-8")).get("text", "") if v.with_suffix(".earshot.json").exists() else ""
+        for line in txt.splitlines()[:160]:
+            log("  |", line[:220])
+    return 0 if vids else 1
 
 
 def produce_explain(brand: str) -> None:
@@ -578,6 +613,8 @@ def test_stories() -> int:
     ready = sorted((ROOT / "brand" / "story" / "samples-mot" / "auto").glob("*.json"))
     plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
     chosen = ROOT / "ci" / "test-plan.txt"      # the scripts to preview, one path per line; when it exists nothing else is rendered
+    if chosen.exists() and chosen.read_text(encoding="utf-8").split()[:1] and chosen.read_text(encoding="utf-8").split()[0].startswith("listen:"):
+        return listen_run(chosen.read_text(encoding="utf-8").split()[0].split(":", 1)[1])      # "listen:<run id>" = earshot hears that run's videos
     if chosen.exists():
         plan, want = [("mot", ROOT / x) if x == "film-auto" else (x.split(":")[1], ROOT / x) if x.startswith("write:") else (json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
     for b, f in [x for x in plan if x[1].name.startswith("write:")]:      # "write:lab:short" = let the autopilot research and write one now
@@ -764,6 +801,8 @@ def main() -> int:
         refill_stock(only)
     elif cmd == "poll":
         poll()
+    elif cmd == "listen":
+        return listen_run(os.environ.get("FROM_RUN", ""))
     elif cmd == "test" and os.environ.get("ONLY_BRAND") == "ntm":   # branch-only: voice test
         return test_stories()
     elif cmd == "test":
