@@ -357,7 +357,6 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
         s.update(brand=brand, explain=form, topic=topic["id"], pillar=topic.get("pillar", ""), slug=re.sub(r"[^a-z0-9]+", "-", str(s.get("title", "")).lower()).strip("-")[:60])
         _true_numbers(s, topic)
         _fit_views(s, topic)
-        _balance(s, topic, brand)
         bad = _validate(s, brand, form)
         if not bad:
             score, notes = critic(s, brand, topic, ask)
@@ -369,6 +368,7 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
                 s["description"] = str(s.get("description", "")).strip()
                 s["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": s["lines"][0]["view"], "cast": brand}
                 s["people"] = {}
+                _balance(s, topic, brand)      # after the editor's approval: plain cards -> topic scenes, captioned with the same words
                 return s
             bad = [f"editor score {score}/10"] + notes
         problems = "; ".join(bad)[:1800]
@@ -380,6 +380,7 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
         best["description"] = str(best.get("description", "")).strip()
         best["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": best["lines"][0]["view"], "cast": brand}
         best["people"] = {}
+        _balance(best, topic, brand)
         return best
     raise ExplainError(f"no usable {form} script after {tries} tries: {problems[:400]}")
 
