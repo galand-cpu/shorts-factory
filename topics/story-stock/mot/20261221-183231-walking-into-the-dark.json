@@ -1,0 +1,56 @@
+{
+ "slug": "walking-into-the-dark",
+ "title": "Walking into the Dark",
+ "plot": "stairs film: There was no path. / He stepped into nothing. / A step broke. / He leaped the gap. / Others now use your path.",
+ "summary": "The road you build by going first becomes easier for the people behind you.",
+ "description": "A stick figure creates a golden staircase. Others follow the path he made.\n\nSave this for the day you need it.",
+ "tags": [
+  "courage",
+  "leadership",
+  "growth",
+  "persistence",
+  "path"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "There was no path. / He stepped into nothing. / A step broke. / He leaped the gap. / Others now use your path.",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "stairs"
+ },
+ "words": {
+  "open": "There was no path.",
+  "step": "He stepped into nothing.",
+  "fall": "A step broke.",
+  "again": "He leaped the gap.",
+  "end": "Others now use your path."
+ },
+ "sources": [],
+ "words_said": "There was no path. / He stepped into nothing. / A step broke. / He leaped the gap. / Others now use your path.",
+ "ingredients": {
+  "format": "film",
+  "lesson": "make-the-road",
+  "shape": "stairs",
+  "opener": "dark",
+  "cast": "he",
+  "place": "stairs",
+  "words_said": "There was no path. / He stepped into nothing. / A step broke. / He leaped the gap. / Others now use your path."
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9
+ }
+}

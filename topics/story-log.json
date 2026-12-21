@@ -3448,5 +3448,54 @@
 "today",
 "twenty"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-21",
+"title": "Walking into the Dark",
+"slug": "walking-into-the-dark",
+"plot": "stairs film: There was no path. / He stepped into nothing. / A step broke. / He leaped the gap. / Others now use your path.",
+"format": "film",
+"lesson": "make-the-road",
+"shape": "stairs",
+"opener": "dark",
+"cast": "he",
+"place": "stairs",
+"words_said": "There was no path. / He stepped into nothing. / A step broke. / He leaped the gap. / Others now use your path.",
+"names": [
+"He"
+],
+"plot_words": [
+"broke",
+"film",
+"gap",
+"into",
+"leaped",
+"nothing",
+"now",
+"others",
+"path",
+"stairs",
+"step",
+"stepped",
+"there",
+"use",
+"your"
+],
+"text_words": [
+"broke",
+"gap",
+"into",
+"leaped",
+"nothing",
+"now",
+"others",
+"path",
+"step",
+"stepped",
+"there",
+"use",
+"your"
+]
 }
 ]
