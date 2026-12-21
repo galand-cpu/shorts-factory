@@ -1,0 +1,211 @@
+{
+ "slug": "why-your-brain-waits-until-bed",
+ "title": "Why Your Brain Saves Every Thought for Bedtime",
+ "hook": "Why at 2 a.m.?",
+ "plot": "Why unfinished tasks keep interrupting you at night, and the five-minute list that helped people fall asleep sooner.",
+ "description": "Unfinished goals can keep interrupting your thoughts. In experiments, making a specific plan quieted them, and in a small sleep lab study, people who wrote a to-do list before bed fell asleep about nine minutes sooner.",
+ "summary": "Why unfinished tasks keep interrupting you at night, and the five-minute list that helped people fall asleep sooner.",
+ "tags": [
+  "psychology",
+  "overthinking",
+  "sleep",
+  "brain",
+  "stickman"
+ ],
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 0,
+ "lesson": {
+  "id": "unfinished",
+  "name": "Unfinished business",
+  "fact": "Unfinished goals keep popping into your head. Writing down a specific plan for them can quiet the thoughts.",
+  "source": "Masicampo & Baumeister (2011); Scullin et al. (2018)",
+  "study": "In experiments, unfinished goals caused intrusive thoughts during an unrelated reading task; letting people make a specific plan for the goal removed that interference. In a sleep lab, 57 young adults who spent five minutes on a to-do list before bed fell asleep about nine minutes sooner than those who listed finished tasks."
+ },
+ "sources": [
+  "Masicampo & Baumeister (2011)",
+  "Scullin et al. (2018)"
+ ],
+ "people": {
+  "a": {
+   "name": "You",
+   "voice": "ntm_him",
+   "hair": "messy"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Why does your brain save every thought for bedtime?",
+   "how": "calm, dry, kind, talking to one person, clear, curious",
+   "pause": 0.25,
+   "view": "bed",
+   "place": "bedroom",
+   "faces": {
+    "a": "shocked"
+   },
+   "items": [
+    "that email",
+    "the dentist",
+    "Mom's birthday"
+   ],
+   "big": ""
+  },
+  {
+   "who": "brain",
+   "text": "Good evening! Item one of forty-six.",
+   "how": "delighted, opening a meeting far too loudly",
+   "pause": 0.3,
+   "view": "brain",
+   "place": "control",
+   "faces": {
+    "brain": "happy"
+   },
+   "items": [],
+   "big": "",
+   "hat": "headset"
+  },
+  {
+   "who": "narr",
+   "text": "Here's what's happening. An unfinished task doesn't just wait quietly.",
+   "how": "calm, dry, kind, talking to one person, clear, explaining",
+   "pause": 0.25,
+   "view": "head",
+   "place": "bedroom",
+   "faces": {
+    "brain": "worried"
+   },
+   "items": [
+    "not done"
+   ],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "It keeps popping back into your mind, even while you do something else.",
+   "how": "calm, dry, kind, talking to one person, clear",
+   "pause": 0.25,
+   "view": "head",
+   "place": "bedroom",
+   "faces": {
+    "brain": "panic"
+   },
+   "items": [
+    "not done",
+    "that email",
+    "call back"
+   ],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "In experiments, unfinished goals interrupted people while they were trying to read.",
+   "how": "calm, dry, kind, talking to one person, clear",
+   "pause": 0.25,
+   "view": "solo",
+   "place": "office",
+   "faces": {
+    "a": "thinking"
+   },
+   "items": [],
+   "big": "",
+   "focus": "a"
+  },
+  {
+   "who": "narr",
+   "text": "Then some of them made a specific plan. And the interruptions went away.",
+   "how": "calm, dry, kind, talking to one person, clear, slow, landing it",
+   "pause": 0.45,
+   "view": "title",
+   "place": "office",
+   "faces": {
+    "brain": "shocked"
+   },
+   "items": [
+    "Task: still not done",
+    "Mind: quiet again"
+   ],
+   "big": "Make a plan"
+  },
+  {
+   "who": "narr",
+   "text": "The task wasn't finished. The brain just knew when it would be.",
+   "how": "calm, dry, kind, talking to one person, clear, quiet, the key point",
+   "pause": 0.45,
+   "view": "head",
+   "place": "bedroom",
+   "faces": {
+    "brain": "calm"
+   },
+   "items": [
+    "Tuesday, 9:15"
+   ],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "Another team tried it at bedtime, in a sleep lab.",
+   "how": "calm, dry, kind, talking to one person, clear",
+   "pause": 0.25,
+   "view": "bed",
+   "place": "bedroom",
+   "faces": {
+    "a": "thinking"
+   },
+   "items": [
+    "5 minutes",
+    "to-do list"
+   ],
+   "big": ""
+  },
+  {
+   "who": "narr",
+   "text": "People who wrote a to-do list fell asleep about nine minutes sooner than people who listed what they'd finished.",
+   "how": "calm, dry, kind, talking to one person, clear, impressed",
+   "pause": 0.4,
+   "view": "clock",
+   "place": "bedroom",
+   "faces": {},
+   "items": [],
+   "big": "9 minutes sooner"
+  },
+  {
+   "who": "narr",
+   "text": "So tonight, write each task down, and write down when you'll do it.",
+   "how": "calm, dry, kind, talking to one person, clear, helpful",
+   "pause": 0.35,
+   "view": "check",
+   "place": "bedroom",
+   "faces": {
+    "a": "happy"
+   },
+   "items": [
+    "ok: Email: 9:15",
+    "ok: Dentist: lunch"
+   ],
+   "big": "Tonight"
+  },
+  {
+   "who": "brain",
+   "text": "Meeting closed. Any questions about two thousand and nine?",
+   "how": "professional, then sly",
+   "pause": 0.4,
+   "view": "end",
+   "place": "bedroom",
+   "faces": {
+    "brain": "smug"
+   },
+   "items": [],
+   "big": "",
+   "prop": "coffee"
+  }
+ ],
+ "ingredients": {
+  "format": "why",
+  "lesson": "unfinished",
+  "shape": "question",
+  "opener": "a question to the viewer",
+  "cast": "you",
+  "place": "bedroom"
+ }
+}

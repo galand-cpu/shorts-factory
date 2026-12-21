@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 KIT = ROOT / "brand" / "story"
 SFX = ROOT / "brand" / "sfx"
 SR = 48000
-VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end"},
+VIEWS = {"ntm": {"two", "solo", "brain", "cards", "phone", "dream", "title", "check", "crowd", "clock", "split", "quiz", "news", "wild", "end", "head", "bed", "walk"},
          "cpf": {"talk", "two", "doc", "versus", "count", "list", "clock", "line", "test", "map", "msg", "clip", "quiz", "file", "end"},
          "mot": {"stairs", "push", "run", "fall", "getup", "crowd", "alone", "wall", "chain", "lift", "bed", "desk", "pop", "two", "close", "coach", "words", "count", "summit", "bye", "end", "lamp", "seed", "hill", "bridge", "door"}}
 PLACES = {"ntm": {"office", "bedroom", "cafe", "kitchen", "livingroom", "street", "party", "gym", "classroom", "park", "elevator", "restaurant", "shop", "bus", "stage", "control"},
@@ -83,12 +83,12 @@ def face(how: str, text: str, speaking: bool, n: int) -> str:
     return ("worried", "shocked", "thinking", "bored")[n % 4]      # the listener reacts too
 
 
-INSTEAD = {"split": "solo", "cards": "brain", "phone": "solo", "file": "two", "doc": "talk", "versus": "talk", "map": "line", "msg": "talk"}
+INSTEAD = {"head": "brain", "bed": "solo", "split": "solo", "cards": "brain", "phone": "solo", "file": "two", "doc": "talk", "versus": "talk", "map": "line", "msg": "talk"}
 
 
 def _repair(l: dict, brand: str) -> None:
     """A shot without its labels becomes a simpler shot: a good line is not thrown away for that."""
-    need = {"cards": 2, "phone": 1, "split": 2, "file": 2, "doc": 2, "versus": 2, "map": 2, "msg": 1}.get(l["view"], 0)
+    need = {"head": 1, "bed": 1, "cards": 2, "phone": 1, "split": 2, "file": 2, "doc": 2, "versus": 2, "map": 2, "msg": 1}.get(l["view"], 0)
     if len([x for x in (l.get("items") or []) if str(x).strip()]) < need:
         l["view"] = INSTEAD[l["view"]]
     if brand == "cpf" and l.get("who") == "narr" and l["view"] in ("talk", "two"):      # the narrator is never seen
@@ -146,7 +146,7 @@ def validate(s: dict, brand: str) -> dict:
             l["pick"] = l.get("pick") if l.get("pick") in (1, 2) else 0
             if not l["pick"]:
                 l["pause"] = 1.3      # time for the viewer to choose
-        need = {"cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1, "quiz": 2, "file": 2}.get(l["view"], 0)
+        need = {"head": 1, "bed": 1, "cards": 2, "phone": 1, "title": 2, "check": 2, "split": 2, "doc": 2, "versus": 2, "list": 2, "map": 2, "msg": 1, "quiz": 2, "file": 2}.get(l["view"], 0)
         if len(l["items"]) < need:
             bad.append(f"line {n + 1} ({l['view']}) needs {need} items")
     if lines and lines[-1]["view"] not in ("end", "bye"):
@@ -339,7 +339,8 @@ def music(total: float, mood: str, seed: int) -> np.ndarray:
 
 
 HITS = {"quiz": ("whoosh", -.05, .35), "news": ("impact", 0, .25), "file": ("whoosh", -.1, .3), "title": ("impact", 0, .32), "doc": ("whoosh", -.1, .3), "versus": ("flaps", .95, .6), "cards": ("whoosh", -.05, .35), "count": ("truck", 0, .4), "end": ("whoosh", -.1, .3),
-        "line": ("clank", 1.1, .4), "test": ("impact", 1.0, .4), "dream": ("whoosh", -.1, .35), "split": ("whoosh", -.05, .35), "list": ("whoosh", -.1, .25), "msg": ("whoosh", -.05, .25), "crowd": ("impact", 0, .25)}
+        "line": ("clank", 1.1, .4), "test": ("impact", 1.0, .4), "dream": ("whoosh", -.1, .35), "split": ("whoosh", -.05, .35), "list": ("whoosh", -.1, .25), "msg": ("whoosh", -.05, .25), "crowd": ("impact", 0, .25),
+        "head": ("whoosh", -.1, .3), "bed": ("whoosh", -.1, .2), "brain": ("whoosh", -.1, .2)}
 
 
 def mot_hits(l: dict, prev: dict, dur: float = 3.0) -> list:
@@ -516,11 +517,12 @@ def looks_ok(video: Path, timing: dict) -> dict:
         at = l["s"] + min(1.6, l["d"] * .7)
         r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{at:.2f}", "-i", str(video), "-frames:v", "1", "-vf", "scale=90:160", "-f", "image2pipe", "-c:v", "png", "-"], capture_output=True)
         pics.append(np.asarray(Image.open(io.BytesIO(r.stdout)).convert("RGB"), dtype="float32"))
+    dark = float(np.mean([p.mean() for p in pics])) < 60      # the black line style changes fewer pixels per shot
     flat = [i + 1 for i, p in enumerate(pics) if p[:105].std() < 9]
     if flat:
         raise StoryError(f"shot {flat} is almost empty")
     diff = [float(np.abs(a - b).mean()) for a, b in zip(pics, pics[1:])]
-    if sum(d > 12 for d in diff) < len(diff) * .5:
+    if sum(d > (5 if dark else 12) for d in diff) < len(diff) * .5:
         raise StoryError("too many shots look the same")
     return {"shots": len(pics), "shot_change": round(float(np.mean(diff)), 1)}
 
@@ -532,6 +534,10 @@ def make(s: dict, brand: str, d: Path) -> dict:
         from . import film
         return film.make(s, brand, d)
     (d / "voice").mkdir(parents=True, exist_ok=True)
+    if brand == "ntm" and not s.get("cine"):      # the cinematographer: a camera move, transition and effect per line
+        from . import cine
+        s["cine"] = cine.plan(s, brand)
+        cine.remember(s, brand)
     engine = make_voices(s, brand, d / "voice")
     timing = mix(s, brand, d / "voice", d / "narration.wav")
     (d / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
@@ -540,7 +546,7 @@ def make(s: dict, brand: str, d: Path) -> dict:
     (d / "script.json").write_text(json.dumps(s, indent=2, ensure_ascii=False), encoding="utf-8")
     build(s, brand, timing, d / "narration.wav", d / "project")
     _run([NPX, "--yes", HF, "check", "--json"], cwd=str(d / "project"), timeout=900)
-    _run([NPX, "--yes", HF, "render", *(["--fps", "60"] if brand == "mot" else []), "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)
+    _run([NPX, "--yes", HF, "render", *(["--fps", "60"] if brand in ("mot", "ntm") else []), "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=3600)
     return {"voice_engine": engine, **looks_ok(d / "final.mp4", timing)}
 
 
