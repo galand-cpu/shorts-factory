@@ -565,6 +565,13 @@ def produce_explain(brand: str) -> None:
     except Exception as e:  # noqa: BLE001
         log(f"{brand.upper()}: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
         return
+    from worker import explain
+    if explain.QWEN_VOICE.get(brand):      # acted narrator chosen: set up its engine once per run (Kokoro if this fails)
+        try:
+            from ci import voice_lab
+            voice_lab.setup()
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()}: acted voice could not be set up:", str(e)[:200])
     if story_turn(brand):
         produce_story(brand)
     f = ROOT / "brand" / "story" / "longform.json"

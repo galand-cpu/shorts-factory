@@ -10,6 +10,7 @@ study or example, a "here's the catch" turn, a takeaway, a visual change every l
 from __future__ import annotations
 
 import json
+import os
 import random
 import re
 import shutil
@@ -483,6 +484,28 @@ def looks_ok(video: Path, timing: dict, size: list) -> dict:
     return {"shots": len(pics), "shot_change": round(float(np.mean(diff)), 1)}
 
 
+QWEN_VOICE = {"lab": "", "tmrw": ""}      # chosen narrator from brand/voices/cast.json (owner's pick); empty = Kokoro
+
+
+def _narrate(s: dict, brand: str, vd: Path) -> str:
+    """Acted Qwen narrator when one is chosen and set up (every line re-heard and retried), else Kokoro. Never misses a video."""
+    from . import story
+    v, py = QWEN_VOICE.get(brand, ""), os.environ.get("QWEN_PY", "")
+    lines = [story.spoken(l["text"]) for l in s["lines"]]
+    if v and py and Path(py).exists() and (ROOT / "brand" / "voices" / f"{v}.wav").exists():
+        try:
+            (vd / "jobs.json").write_text(json.dumps([{"id": f"{i:02d}", "say": t, "voice": v} for i, t in enumerate(lines)]), encoding="utf-8")
+            env = {k: x for k, x in os.environ.items() if not any(w in k for w in ("TOKEN", "GATEWAY", "SECRET"))}
+            subprocess.run([py, str(ROOT / "worker" / "qwen_say.py"), str(vd)], env=env, check=True, timeout=7200)
+            if all((vd / f"{i:02d}.wav").exists() for i in range(len(lines))):
+                return "qwen:" + v
+        except Exception as e:  # noqa: BLE001 - Kokoro takes over
+            print(f"{brand}: acted voice failed, using Kokoro: {str(e)[-200:]}", flush=True)
+    story.VOICES[f"{brand}_narrator"] = BRANDS[brand]["kokoro"]
+    story._kokoro([{"id": f"{i:02d}", "say": t, "voice": f"{brand}_narrator"} for i, t in enumerate(lines)], vd)
+    return "kokoro"
+
+
 def make(s: dict, brand: str, d: Path) -> dict:
     """Script -> d/final.mp4. Kokoro narration (fast enough for 10 minutes on the free cloud machines)."""
     from . import cine, story
@@ -497,8 +520,7 @@ def make(s: dict, brand: str, d: Path) -> dict:
     cine.remember(s, brand)
     vd = d / "voice"
     vd.mkdir(parents=True, exist_ok=True)
-    story.VOICES[f"{brand}_narrator"] = BRANDS[brand]["kokoro"]
-    story._kokoro([{"id": f"{i:02d}", "say": story.spoken(l["text"]), "voice": f"{brand}_narrator"} for i, l in enumerate(s["lines"])], vd)
+    engine = _narrate(s, brand, vd)
     timing = story.mix(s, brand, vd, d / "narration.wav")
     (d / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
     (d / "script.json").write_text(json.dumps(s, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -506,4 +528,4 @@ def make(s: dict, brand: str, d: Path) -> dict:
     build(s, brand, timing, d / "narration.wav", d / "project")
     story._run([NPX, "--yes", HF, "check", "--json"], cwd=str(d / "project"), timeout=900)
     story._run([NPX, "--yes", HF, "render", "--fps", "30" if long else "60", "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=7200)
-    return {"voice_engine": "kokoro", **looks_ok(d / "final.mp4", timing, s["size"])}
+    return {"voice_engine": engine, **looks_ok(d / "final.mp4", timing, s["size"])}
