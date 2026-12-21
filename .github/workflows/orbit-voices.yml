@@ -1,0 +1,44 @@
+name: orbit-voices
+# Little Orbit character voices. Runs only on the orbit-voices branch; never posts anything, needs no logins.
+on:
+  push:
+    branches: [orbit-voices]
+    paths: [ci/orbit/**, worker/orbit_say.py, .github/workflows/orbit-voices.yml]
+permissions:
+  contents: read
+jobs:
+  refs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1 faster-whisper num2words==0.5.14 soundfile
+          sudo apt-get install -y -qq sox > /dev/null
+      - run: python worker/orbit_say.py refs out/refs
+      - uses: actions/upload-artifact@v4
+        with: { name: orbit-refs, path: out/refs/*.wav, retention-days: 7 }
+  lines:
+    needs: refs
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1 faster-whisper num2words==0.5.14 soundfile
+          sudo apt-get install -y -qq sox > /dev/null
+      - uses: actions/download-artifact@v4
+        with: { name: orbit-refs, path: refs }
+      - run: cp refs/orbit_*.wav brand/voices/ && python worker/orbit_say.py lines ${{ matrix.shard }} 10 out/lines
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "orbit-lines-${{ matrix.shard }}", path: out/lines/*, retention-days: 7 }

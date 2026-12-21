@@ -94,5 +94,37 @@
  "tmrw_narr_c": {
   "voice": "Male, forties, calm British accent. Deep, smooth, measured documentary narrator. Quietly intense and cinematic, steady pace, gentle gravitas, leans in on the surprising words.",
   "text": "Right now, in a hospital in London, a patient is being treated with a tool that didn't exist fifteen years ago. It edits the instructions inside her cells. Sounds like science fiction, right? Here's the wild part. It's already working."
+ },
+ "orbit_narr": {
+  "voice": "Female, late twenties, North American accent. Warm, gentle storyteller for young children, soft smiling voice, clear and unhurried.",
+  "text": "One sunny morning, three little friends set off on a brand new adventure, and the whole forest came out to watch."
+ },
+ "orbit_zoomi": {
+  "voice": "Young girl, about seven years old, North American accent. Bright, brave, cheerful team leader, energetic clear child's voice, full of confidence.",
+  "text": "Okay team, listen up! Our friend needs help, and we never leave a friend behind. Are you ready? Let's go!"
+ },
+ "orbit_kiko": {
+  "voice": "Young boy, about eight years old, North American accent. Curious, quick and excited little inventor, clear child's voice that bubbles with ideas.",
+  "text": "Wait, wait, I have an idea! If I put this gear here, and this spring there... it works! It really works!"
+ },
+ "orbit_bolt": {
+  "voice": "Small friendly robot, light high-pitched male voice, cheerful, precise and bouncy, slightly clipped playful delivery.",
+  "text": "Beep boop! Scanning complete. I found three shiny rocks, one sleepy snail, and zero problems. Hooray!"
+ },
+ "orbit_tumble": {
+  "voice": "Big gentle teddy bear, deep warm soft male voice, slow and goofy, kind, chuckles easily.",
+  "text": "Ho ho, don't worry, little one. I'm big and strong, and I'll carry it all the way home. Nice and slow."
+ },
+ "orbit_pip": {
+  "voice": "Tiny cute alien, very high squeaky giggly voice, fast and playful, sounds like a small child.",
+  "text": "Hee hee! Look at my antennae glow! Blink, blink, blink! Pip-pip hooray!"
+ },
+ "orbit_hoot": {
+  "voice": "Wise elderly male owl professor, warm British accent, gentle, delighted and a little theatrical.",
+  "text": "Hoo hoo! Now here is something truly marvellous. Every star you see at night is really a faraway sun."
+ },
+ "orbit_dot": {
+  "voice": "Little girl, about five years old, North American accent. Tiny, soft and sweet voice, very expressive, easily amazed.",
+  "text": "Ooh, look! The flowers are glowing! Can I touch one? It's so pretty, and so tiny, just like me!"
  }
 }
