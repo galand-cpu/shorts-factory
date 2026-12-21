@@ -240,8 +240,8 @@ def _true_numbers(s: dict, topic: dict) -> None:
             continue
         nums = {re.sub(r"[^\d.]", "", x).strip(".") for x in re.findall(r"\d[\d,.]*", " ".join(map(str, l.get("items") or [])))}
         if not nums or not nums <= known:
-            words = [str(x).split("|")[0] for x in (l.get("items") or [])][-1:] or [" ".join(str(l.get("text", "")).split()[:5])]
-            l["view"], l["items"] = "title", [re.sub(r"\d[\d,.%]*\s*", "", words[0]).strip()[:40] or " ".join(str(l.get("text", "")).split()[:5])]
+            head = re.sub(r"\d[\d,.%]*\s*", "", " ".join(str(l.get("text", "")).rstrip(".!?").split()[:6])).strip()
+            l["view"], l["items"] = "title", [head[:44]]
 
 
 def critic(s: dict, brand: str, topic: dict, ask) -> tuple[int, list[str]]:
