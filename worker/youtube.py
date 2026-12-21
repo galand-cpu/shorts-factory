@@ -24,7 +24,9 @@ def token_path(brand: str = "cpf") -> Path:
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 # Autopilot brands also need to edit their own videos (cancel a scheduled publish).
 BRAND_SCOPES = {"cpf": SCOPES + ["https://www.googleapis.com/auth/youtube"], "ntm": SCOPES + ["https://www.googleapis.com/auth/youtube"],
-                "mot": SCOPES + ["https://www.googleapis.com/auth/youtube"]}
+                "mot": SCOPES + ["https://www.googleapis.com/auth/youtube"], "lab": SCOPES + ["https://www.googleapis.com/auth/youtube"],
+                "tmrw": SCOPES + ["https://www.googleapis.com/auth/youtube"]}
+CATEGORY = {"lab": "27", "tmrw": "28"}      # Education; Science & Technology
 
 
 # Uploads for these brands are refused unless the token belongs to this exact channel.
@@ -73,7 +75,7 @@ def upload(video: Path, title: str, description: str, tags: list[str], privacy: 
     from googleapiclient.http import MediaFileUpload
     yt = build("youtube", "v3", credentials=_creds(brand), cache_discovery=False)
     body = {
-        "snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:15], "categoryId": "27"},
+        "snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:15], "categoryId": CATEGORY.get(brand, "27")},
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False},
     }
     if publish_at:

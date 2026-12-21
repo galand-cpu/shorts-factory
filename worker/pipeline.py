@@ -26,7 +26,7 @@ HF = "hyperframes@0.9.23"
 NPX = shutil.which("npx.cmd") or shutil.which("npx") or "npx"
 VOICE = os.environ.get("CPF_VOICE", "af_heart")
 BRAND_VOICE = {"cpf": VOICE, "ntm": os.environ.get("NTM_VOICE", "am_michael"), "mot": "bm_george"}
-MAX_SECONDS = {"cpf": 60.5, "ntm": 90.0, "mot": 60.5}   # Shorts may run to 3 min; NTM scripts are 100-140 words
+MAX_SECONDS = {"cpf": 60.5, "ntm": 90.0, "mot": 60.5, "lab": 90.0, "tmrw": 90.0}   # Shorts may run to 3 min; NTM scripts are 100-140 words
 LEAD_IN, GAP, TAIL = 0.35, 0.30, 1.6
 
 
@@ -146,6 +146,10 @@ def next_script() -> tuple[dict, Path | None]:
 def validate_script(s: dict) -> None:
     if not s.get("slug") or not s.get("title") or not s.get("lines"):
         raise JobError("Script is missing slug, title or lines.")
+    if s.get("explain"):      # The Mind Lab / Tomorrow Explained: checked by worker.explain
+        from . import explain
+        explain.validate(s, s.get("brand", "lab"))
+        return
     if s.get("people"):      # a story episode: checked by worker.story
         from . import story
         story.validate(s, s.get("brand", "ntm"))
@@ -191,15 +195,15 @@ def make_voice(script: dict, d: Path, voice: str = VOICE) -> tuple[Path, dict]:
 
 
 # ------------------------------------------------------------------ QA + preview
-def qa(final: Path, max_s: float = 60.5, dark: bool = False) -> dict:
+def qa(final: Path, max_s: float = 60.5, dark: bool = False, size: tuple = (1080, 1920)) -> dict:
     probe = json.loads(_run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height",
                              "-show_entries", "format=duration", "-of", "json", str(final)]))
     v = [s for s in probe["streams"] if s["codec_type"] == "video"]
     a = [s for s in probe["streams"] if s["codec_type"] == "audio"]
     dur = float(probe["format"]["duration"])
     problems = []
-    if not v or (v[0]["width"], v[0]["height"]) != (1080, 1920):
-        problems.append("video is not 1080x1920")
+    if not v or (v[0]["width"], v[0]["height"]) != tuple(size):
+        problems.append(f"video is not {size[0]}x{size[1]}")
     if not a:
         problems.append("no audio track")
     if not 15 <= dur <= max_s:
@@ -251,6 +255,16 @@ def run_job(job: dict) -> None:
         job.update(title=script["title"], summary=script.get("summary", ""), sources=script.get("sources", []),
                    slug=script["slug"])
 
+        if script.get("explain"):      # The Mind Lab / Tomorrow Explained: Shorts or 5-10 minute videos
+            from . import explain
+            job["step"] = "explain"; save_job(job)
+            final = d / "final.mp4"
+            job.update(explain.make(script, brand, d), kind="explain", form=script["explain"], plot=script.get("topic", ""))
+            job["step"] = "qa"; save_job(job)
+            job.update(qa(final, 660.0 if script["explain"] == "long" else MAX_SECONDS.get(brand, 90.0), brand == "tmrw", tuple(script["size"])))
+            make_preview(final, d)
+            job.update(status="ready", step="awaiting approval"); save_job(job)
+            return
         if script.get("people"):
             from . import story
             job["step"] = "story"; save_job(job)

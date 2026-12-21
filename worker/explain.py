@@ -1,0 +1,404 @@
+"""Explainer videos for The Mind Lab ("lab", whiteboard psychology) and Tomorrow Explained ("tmrw", cinematic future tech).
+
+Shorts (9:16, ~45-60 s) and long videos (16:9, ~5-9 min) come from the same pieces:
+  topic bank (brand/explain/<brand>-topics.json, refilled by research()) -> writer (free AI through the gateway; long videos are
+  outlined, then written chapter by chapter) -> checks + a fact and hook critic -> Kokoro narration -> story.mix (music, effects on
+  the camera's cuts, -14 LUFS) -> brand/story/<brand>.js + explain.js + kit.js (CINE camera) -> HyperFrames render -> picture check.
+Patterns are learned from successful channels (question titles, the viewer's own experience in the first seconds, one concrete
+study or example, a "here's the catch" turn, a takeaway, a visual change every line); nothing is copied.
+"""
+from __future__ import annotations
+
+import json
+import random
+import re
+import shutil
+import subprocess
+from datetime import date, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BANK = ROOT / "brand" / "explain"
+LOG = ROOT / "topics" / "explain-log.json"
+KIT = ROOT / "brand" / "story"
+
+
+class ExplainError(Exception):
+    pass
+
+
+BASE_VIEWS = {"title", "icon", "question", "person", "two", "versus", "list", "stat", "chart", "steps", "scale", "timeline", "end"}
+BRANDS = {
+    "lab": {"name": "The Mind Lab", "views": BASE_VIEWS | {"brain"}, "music": "playful", "category": "27", "kokoro": ("af_heart", 1.02),
+            "fonts": ["900 80px Nunito", "800 80px Nunito"],
+            "who": "a psychology channel for teens and adults: habits, emotions, attraction, confidence, relationships and decisions",
+            "tone": "curious, warm, relatable and a little funny; talks to 'you'; explains like a smart friend, never like a textbook",
+            "patterns": ["Why do we ...? / Why do you ...?", "What happens in your brain when ...", "N signs that ... (only for Shorts lists)",
+                         "The psychology of ...", "Why ... is actually ...", "Myth vs fact: ...", "The hidden reason you ..."],
+            "pillars": ["habits", "emotions", "attraction", "confidence", "relationships", "decisions", "social life", "memory and the brain"]},
+    "tmrw": {"name": "Tomorrow Explained", "views": BASE_VIEWS | {"city", "robot", "network", "globe"}, "music": "tense", "category": "28",
+             "kokoro": ("am_michael", 1.0), "fonts": ["700 80px Oswald", "800 80px Montserrat", '700 40px "Space Mono"'],
+             "who": "a future-technology channel for teens and adults: AI, robots, future cities, inventions, space and how technology changes daily life",
+             "tone": "cinematic, exciting and clear, with a sense of wonder; honest about what is real today and what is still a guess",
+             "patterns": ["What if ...?", "How ... will change ... by 20XX", "Inside the race to build ...", "Why ... is harder than it looks",
+                          "The real reason ...", "What happens when ...", "... explained"],
+             "pillars": ["AI", "robots", "future cities", "transport", "space", "energy", "medicine and the body", "everyday gadgets"]},
+}
+ICONS = ("brain heart phone clock coin chat bulb magnet shield scale chart eye lock house person people star check cross bolt moon sun cup book target "
+         "hourglass mask fire cloud dumbbell calendar mail question arrow gift robot chip city car drone rocket globe gear battery dna wifi plane satellite "
+         "solar atom vr arm search warning leaf water hand server money").split()
+MOODS = {"calm", "happy", "sad", "worried", "angry", "shocked", "thinking", "embarrassed", "confident", "love"}
+NEED = {"versus": 2, "list": 2, "chart": 2, "steps": 2, "timeline": 2, "scale": 2, "two": 2}
+CLICHE = r"\b(delve|tapestry|in today's (world|video)|buckle up|let's dive|game.?changer|unlock|unleash|revolutioni[sz]e|mind.?blowing|smash that|without further ado)\b"
+
+
+def _views(brand: str) -> str:
+    v = {
+        "title": 'a headline. items: ["Up to 5 words", "icon (optional)"]',
+        "question": 'a big question card. items: ["The question, max 8 words"]',
+        "icon": 'one big drawn icon. items: ["icon", "label, max 5 words"]',
+        "person": 'one person with a feeling. items: ["mood", "thought bubble, max 8 words (optional)", "icon in the bubble instead of words (optional)"]',
+        "two": 'two people. items: ["mood left", "mood right", "left says (max 7 words)", "right says (max 7 words)"]',
+        "versus": 'two sides compared. items: ["icon|label", "icon|label"]',
+        "list": 'up to 4 rows. items: ["icon|short text", ...]',
+        "stat": 'one big number counting up. items: ["the number exactly as in the facts, e.g. 25% or 66 days", "label, max 6 words"]',
+        "chart": 'up to 4 bars. items: ["label|number", ...] (numbers only from the facts)',
+        "steps": 'a 2-4 step flow with arrows. items: ["icon|label", ...]',
+        "scale": 'a balance tipping. items: ["left label", "right label", "left or right (the heavier side)"]',
+        "timeline": 'points in time. items: ["year or time|label", ...] (2-4 points)',
+        "end": "the last line only. items: []",
+        "brain": 'a drawn brain with one part lit. items: ["front|amygdala|reward|memory|back|whole", "label, max 6 words"]',
+        "city": 'a living future city. items: ["night|day|green|flying", "caption, max 6 words"]',
+        "robot": 'a robot doing something. items: ["wave|think|work|walk|talk", "speech bubble, max 7 words (optional)"]',
+        "network": 'an AI neural network lighting up. items: ["caption, max 6 words"]',
+        "globe": 'the turning Earth with glowing routes. items: ["caption, max 6 words"]',
+    }
+    return "\n".join(f"- {k}: {v[k]}" for k in sorted(BRANDS[brand]["views"]))
+
+
+# ------------------------------------------------------------------ topics
+def _log() -> list:
+    try:
+        return json.loads(LOG.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+
+
+def topics(brand: str) -> list[dict]:
+    try:
+        return json.loads((BANK / f"{brand}-topics.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+
+
+def pick_topic(brand: str, form: str) -> dict:
+    """The topic not used for the longest time (never used first), from the pillar used least lately."""
+    log = [x for x in _log() if x.get("brand") == brand]
+    last = {x["topic"]: n for n, x in enumerate(log)}
+    pil = [x.get("pillar") for x in log[-6:]]
+    bank = [t for t in topics(brand) if form in t.get("form", "short long")]
+    if not bank:
+        raise ExplainError(f"no {brand} topics")
+    rng = random.Random(len(log) * 7 + len(form))
+    return min(bank, key=lambda t: (last.get(t["id"], -1), pil.count(t.get("pillar")), rng.random()))
+
+
+def remember(s: dict, brand: str) -> None:
+    log = _log()
+    log.append({"brand": brand, "date": date.today().isoformat(), "topic": s.get("topic", ""), "pillar": s.get("pillar", ""), "form": s.get("explain"), "title": s["title"]})
+    LOG.write_text(json.dumps(log[-500:], indent=0), encoding="utf-8")
+
+
+def trending(brand: str, n: int = 12) -> list[str]:
+    """Titles of popular recent videos in the niche (public data via the YouTube API), used only to learn what people click on."""
+    try:
+        from googleapiclient.discovery import build
+        from . import youtube
+        tok = next((b for b in (brand, "ntm", "mot") if youtube.token_path(b).exists()), None)
+        if not tok:
+            return []
+        yt = build("youtube", "v3", credentials=youtube._creds(tok), cache_discovery=False)
+        q = {"lab": "psychology explained animation", "tmrw": "future technology explained animation"}[brand]
+        r = yt.search().list(part="snippet", q=q, type="video", order="viewCount", maxResults=n, relevanceLanguage="en",
+                             publishedAfter=(date.today() - timedelta(days=90)).isoformat() + "T00:00:00Z").execute()
+        return [x["snippet"]["title"] for x in r.get("items", [])]
+    except Exception as e:  # noqa: BLE001 - research is a bonus; the bank still works without it
+        print("trend research skipped:", str(e)[:160], flush=True)
+        return []
+
+
+def research(brand: str, ask, want: int = 10) -> int:
+    """Add new topic ideas to the bank when it runs low. Popular titles only teach patterns; every idea must be new and true."""
+    have = topics(brand)
+    used = {x["topic"] for x in _log() if x.get("brand") == brand}
+    if len([t for t in have if t["id"] not in used]) >= 12:
+        return 0
+    b = BRANDS[brand]
+    hot = trending(brand)
+    STR = {"type": "STRING"}
+    schema = {"type": "OBJECT", "required": ["topics"], "properties": {"topics": {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["id", "title", "angle", "facts", "pillar"],
+              "properties": {"id": STR, "title": STR, "angle": STR, "pillar": {"type": "STRING", "enum": b["pillars"]}, "facts": {"type": "ARRAY", "items": STR}}}}}}
+    text = f"""You plan videos for {b['name']}, {b['who']}.
+Suggest {want} NEW video topics. Each needs: a short id (kebab-case), a working title in one of these proven patterns: {'; '.join(b['patterns'])};
+the angle (what the viewer will understand afterwards, one sentence); the pillar; and 2-4 facts that are well established and widely documented,
+each with the study, organisation or year in brackets. If you are not sure a fact is true, leave it out. For predictions, say who predicts it.
+Do not repeat any of these existing topics: {', '.join(t['title'] for t in have)[:3000]}
+""" + (f"\nThese recent titles are popular in the niche. Learn what makes people curious, but do not copy their topics or wording:\n- " + "\n- ".join(hot) if hot else "")
+    r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .9}}))
+    ids = {t["id"] for t in have}
+    new = []
+    for t in r.get("topics", []):
+        t["id"] = re.sub(r"[^a-z0-9]+", "-", str(t.get("id", "")).lower()).strip("-")[:50]
+        if t["id"] and t["id"] not in ids and len(t.get("facts", [])) >= 2:
+            new.append({**t, "form": "short long", "source": "ai research " + date.today().isoformat()})
+            ids.add(t["id"])
+    (BANK / f"{brand}-topics.json").write_text(json.dumps(have + new, indent=1, ensure_ascii=False), encoding="utf-8")
+    return len(new)
+
+
+# ------------------------------------------------------------------ writing
+def _line_schema(brand: str) -> dict:
+    STR = {"type": "STRING"}
+    return {"type": "OBJECT", "required": ["text", "view", "items"], "propertyOrdering": ["text", "view", "items"],
+            "properties": {"text": STR, "view": {"type": "STRING", "enum": sorted(BRANDS[brand]["views"])}, "items": {"type": "ARRAY", "items": STR}}}
+
+
+def _rules(brand: str, form: str) -> str:
+    b = BRANDS[brand]
+    return f"""CHANNEL: {b['name']}, {b['who']}. Tone: {b['tone']}.
+WHAT WORKS (learned from successful channels; use the techniques, never their scripts or characters):
+- The first line must hit in 2 seconds: the viewer's own experience, or a big question the title promises. No greeting, no channel name, no "in this video".
+- Deliver on the title quickly, then go deeper: explain why it happens with one concrete study, example or real project, then a turn ("But here's the catch..."), then a takeaway the viewer can use or think about.
+- Short spoken sentences, max 20 words per line. Talk to "you". Concrete images beat abstract words.
+- Every line has its own picture (view). Never the same view twice in a row; use many different views. Put words on screen only when they help.
+- Numbers only from the FACTS given. Predictions must sound like predictions ("could", "experts expect"). Never invent studies, names or numbers.
+- Allowed icons: {', '.join(ICONS)}. Allowed moods: {', '.join(sorted(MOODS))}.
+VIEWS:
+{_views(brand)}
+""" + ("SHORT: 11-15 lines, 110-150 words in total. The last line uses the end view and invites the viewer to follow for more.\n" if form == "short" else "")
+
+
+def _validate(s: dict, brand: str, form: str) -> list[str]:
+    bad, views = [], BRANDS[brand]["views"]
+    lines = s.get("lines") or []
+    for n, l in enumerate(lines):
+        l["text"] = re.sub(r"\s+", " ", str(l.get("text", ""))).replace("*", "").strip()
+        l["who"], l["pause"] = "narr", float(l.get("pause") or .22)
+        l["items"] = [re.sub(r"\s+", " ", str(x)).strip()[:70] for x in (l.get("items") or []) if str(x).strip() != ""]
+        if l.get("view") not in views:
+            l["view"] = "title"
+        if not l["text"]:
+            bad.append(f"line {n + 1} is empty")
+        if len(l["text"].split()) > 24:
+            bad.append(f"line {n + 1} is too long ({len(l['text'].split())} words)")
+        if re.search(CLICHE, l["text"], re.I):
+            bad.append(f"line {n + 1} uses a cliche")
+        v, it = l["view"], l["items"]
+        if len(it) < NEED.get(v, 0):
+            bad.append(f"line {n + 1} ({v}) needs {NEED[v]} items")
+        if v in ("icon",) and it and it[0].lower() not in ICONS:
+            it[0] = "star"
+        if v in ("versus", "list", "steps"):
+            l["items"] = [(x if "|" in x else "|" + x) for x in it]
+            l["items"] = ["|".join([p.split("|")[0].strip().lower() if p.split("|")[0].strip().lower() in ICONS else "", p.split("|", 1)[1].strip()]) for p in l["items"]]
+        if v == "title" and len(it) > 1 and it[1].lower() not in ICONS:
+            it[1] = ""
+        if v in ("person", "two"):
+            for j in (0, 1) if v == "two" else (0,):
+                if j < len(it) and it[j].lower() not in MOODS:
+                    it[j] = "calm"
+            if v == "person" and len(it) > 2 and it[2].lower() not in ICONS:
+                it[2] = ""
+        if v in ("stat", "chart"):
+            digits = re.findall(r"\d[\d,.]*", " ".join(it))
+            if not digits:
+                bad.append(f"line {n + 1} ({v}) has no number")
+        if n and v == lines[n - 1]["view"] and v != "end":
+            bad.append(f"lines {n} and {n + 1} use the same view")
+    if lines and lines[-1]["view"] != "end":
+        bad.append("the last line must use the end view")
+    if lines and any(l["view"] == "end" for l in lines[:-1]):
+        bad.append("only the last line may use the end view")
+    words = sum(len(l["text"].split()) for l in lines)
+    lo, hi = (100, 160) if form == "short" else (850, 1500)
+    if not lo <= words <= hi:
+        bad.append(f"{words} words (needs {lo}-{hi})")
+    if len({l["view"] for l in lines}) < (6 if form == "short" else 10):
+        bad.append("too few kinds of view")
+    if not s.get("title"):
+        bad.append("no title")
+    return bad
+
+
+def critic(s: dict, brand: str, topic: dict, ask) -> tuple[int, list[str]]:
+    """A second read: facts, the hook and the payoff. Returns (score 1-10, problems)."""
+    STR = {"type": "STRING"}
+    schema = {"type": "OBJECT", "required": ["hook", "clear", "true", "problems"], "properties": {"hook": {"type": "INTEGER"}, "clear": {"type": "INTEGER"},
+              "true": {"type": "INTEGER"}, "problems": {"type": "ARRAY", "items": STR}}}
+    script = "\n".join(f"{n + 1}. [{l['view']}: {' / '.join(l['items'])}] {l['text']}" for n, l in enumerate(s["lines"]))
+    text = f"""You are the editor of {BRANDS[brand]['name']}. Score this {s['explain']} video script 1-10 on:
+hook: would a scrolling teenager stop in the first 2 seconds and stay? clear: does the viewer understand why, and get a takeaway?
+true: is every claim accurate and fairly stated (no invented studies or numbers, predictions marked as predictions)? Use these facts as ground truth:
+{json.dumps(topic.get('facts', []))}
+List concrete problems (line number + what to change), most important first. Empty list if none.
+
+TITLE: {s['title']}
+{script}"""
+    r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .2}}))
+    return min(int(r.get("hook", 0)), int(r.get("clear", 0)), int(r.get("true", 0))), [str(x) for x in r.get("problems", [])][:8]
+
+
+def _meta(brand: str) -> dict:
+    STR = {"type": "STRING"}
+    return {"title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR}}
+
+
+def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
+    """A checked script. ask(request) -> the model's text (the gateway to the free model)."""
+    topic = pick_topic(brand, form)
+    facts = "\n".join(f"- {f}" for f in topic.get("facts", []))
+    head = f"TOPIC: {topic['title']}\nANGLE: {topic['angle']}\nFACTS (the only numbers you may use):\n{facts}\n"
+    problems, best = "", None
+    tries = tries or (4 if form == "short" else 2)
+    for n in range(tries):
+        if form == "short":
+            schema = {"type": "OBJECT", "required": ["title", "description", "tags", "lines"], "propertyOrdering": ["title", "lines", "description", "tags"],
+                      "properties": {**_meta(brand), "lines": {"type": "ARRAY", "items": _line_schema(brand)}}}
+            text = _rules(brand, form) + "\n" + head + """
+Write a YouTube Short. "title": max 60 characters, a curiosity title in one of the proven patterns. "description": 2 sentences, no hashtags. "tags": 6 single words.""" + (
+                f"\n\nYour last draft was rejected. Fix: {problems}" if problems else "")
+            s = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .9 if not problems else .7}}))
+        else:
+            s = _write_long(brand, ask, topic, head, problems)
+        s.update(brand=brand, explain=form, topic=topic["id"], pillar=topic.get("pillar", ""), slug=re.sub(r"[^a-z0-9]+", "-", str(s.get("title", "")).lower()).strip("-")[:60])
+        bad = _validate(s, brand, form)
+        if not bad:
+            score, notes = critic(s, brand, topic, ask)
+            s["editor"] = score
+            if score >= (7 if form == "short" else 6):
+                s["tags"] = [str(x).strip("#").lower() for x in s.get("tags", [])][:8] or BRANDS[brand]["pillars"][:3]
+                s["description"] = str(s.get("description", "")).strip()
+                s["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": s["lines"][0]["view"], "cast": brand}
+                s["people"] = {}
+                return s
+            bad = [f"editor score {score}/10"] + notes
+        problems = "; ".join(bad)[:1800]
+        print(f"{brand} {form} try {n + 1}: {problems[:300]}", flush=True)
+        best = s
+    raise ExplainError(f"no usable {form} script after {tries} tries: {problems[:400]}")
+
+
+def _write_long(brand: str, ask, topic: dict, head: str, problems: str) -> dict:
+    """Outline first (5-7 chapters), then each chapter on its own so a 6-9 minute script stays focused."""
+    STR = {"type": "STRING"}
+    oschema = {"type": "OBJECT", "required": ["title", "description", "tags", "chapters"], "properties": {**_meta(brand), "chapters": {"type": "ARRAY", "items": {
+        "type": "OBJECT", "required": ["name", "points"], "properties": {"name": STR, "points": {"type": "ARRAY", "items": STR}}}}}}
+    text = _rules(brand, "long") + "\n" + head + """
+Plan a 6-9 minute YouTube video (about 1000-1300 spoken words). "title": max 70 characters, a curiosity title in one of the proven patterns.
+"chapters": 5-7 chapters, each with a short name (max 5 words) and 3-5 points in story order. Chapter 1 is the hook: prove the title in the
+first 10 seconds, say why it matters to the viewer, then what the video will reveal. Build curiosity from chapter to chapter (each chapter
+ends on a question the next one answers). Keep the best surprise for the second half. The last chapter lands the takeaway.
+"description": 3 sentences, no hashtags. "tags": 8 single words.""" + (f"\n\nThe last version was rejected. Fix: {problems}" if problems else "")
+    o = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": oschema, "temperature": .85}}))
+    chapters = o.get("chapters", [])[:7]
+    lines: list[dict] = []
+    for ci, ch in enumerate(chapters):
+        last = ci == len(chapters) - 1
+        cschema = {"type": "OBJECT", "required": ["lines"], "properties": {"lines": {"type": "ARRAY", "items": _line_schema(brand)}}}
+        prev = " ".join(l["text"] for l in lines[-4:])
+        t2 = _rules(brand, "long") + "\n" + head + f"""
+VIDEO: {o.get('title')}
+OUTLINE: {json.dumps([c.get('name') for c in chapters])}
+Write chapter {ci + 1} of {len(chapters)}: "{ch.get('name')}". Points: {json.dumps(ch.get('points', []))}
+{'Start the video: the very first line is the hook.' if ci == 0 else f'Continue naturally from: "{prev}"'}
+Write 12-20 lines, 150-230 words. {'End with a one-line recap of the takeaway, then a final line with the end view thanking the viewer and inviting them to subscribe.' if last else 'End on a line that makes the viewer want the next chapter. Do not use the end view.'}"""
+        r = json.loads(ask({"contents": [{"parts": [{"text": t2}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": cschema, "temperature": .85}}))
+        cl = [l for l in r.get("lines", []) if l.get("view") != "end" or last]
+        if cl:
+            cl[0]["chapter"] = str(ch.get("name", ""))[:40]
+            if lines and cl[0].get("view") == lines[-1].get("view"):
+                cl[0]["view"] = "title" if lines[-1].get("view") != "title" else "question"
+        lines += cl
+    return {"title": o.get("title", ""), "description": o.get("description", ""), "tags": o.get("tags", []), "lines": lines}
+
+
+# ------------------------------------------------------------------ making
+def validate(s: dict, brand: str) -> dict:
+    bad = _validate(s, brand, s.get("explain", "short"))
+    hard = [b for b in bad if "words (needs" not in b and "kinds of view" not in b]
+    if hard:
+        raise ExplainError("; ".join(hard)[:500])
+    return s
+
+
+def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> None:
+    a = proj / "assets"
+    a.mkdir(parents=True, exist_ok=True)
+    for f in (f"{brand}.js", "explain.js", "kit.js"):
+        shutil.copy(KIT / f, a / f)
+    shutil.copy(narration, a / "narration.wav")
+    total, (w, h) = timing["total"], s["size"]
+    js = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
+    fams = {"lab": ["Nunito"], "tmrw": ["Oswald", "Montserrat", "Space Mono"]}[brand]
+    spans = "".join(f'<span class="f" style="font-family:\'{f}\';font-weight:{wt}" data-layout-ignore>a</span>' for f in fams for wt in ((800, 900) if f == "Nunito" else (700, 800)))
+    (proj / "hyperframes.json").write_text('{"paths":{"blocks":"compositions","assets":"assets"}}', encoding="utf-8")
+    (proj / "index.html").write_text(f'''<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={w}, height={h}"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>*{{margin:0;padding:0;box-sizing:border-box}}html,body{{width:{w}px;height:{h}px;overflow:hidden;background:#000}}#root{{position:relative;width:{w}px;height:{h}px;overflow:hidden}}#cv{{position:absolute;left:0;top:0;z-index:9}}
+.f{{position:absolute;left:0;top:0;opacity:0.001;font-size:8px}}</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="{w}" data-height="{h}">
+<canvas id="cv" width="{w}" height="{h}"></canvas>{spans}
+<audio id="narration" class="clip" src="assets/narration.wav" data-start="0" data-duration="{total}" data-track-index="4" data-volume="1" data-audio-group="voiceover"></audio>
+</div>
+<script>const LINES={js(timing["lines"])};const STORY={js(s)};</script>
+<script src="assets/{brand}.js"></script><script src="assets/explain.js"></script><script src="assets/kit.js"></script>
+<script>const tl=gsap.timeline({{paused:true}}),clk={{t:0}};tl.to(clk,{{t:{total},duration:{total},ease:"none",onUpdate:()=>paint(tl.time())}},0);window.__timelines=window.__timelines||{{}};window.__timelines["main"]=tl;</script>
+</body></html>''', encoding="utf-8")
+
+
+def looks_ok(video: Path, timing: dict, size: list) -> dict:
+    """Every line's picture shows something, and most neighbours differ (works for white paper and dark space)."""
+    import io
+    import numpy as np
+    from PIL import Image
+    w, h = (90, 160) if size[1] > size[0] else (160, 90)
+    pics = []
+    for l in timing["lines"]:
+        at = l["s"] + min(1.8, l["d"] * .75)
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{at:.2f}", "-i", str(video), "-frames:v", "1", "-vf", f"scale={w}:{h}", "-f", "image2pipe", "-c:v", "png", "-"], capture_output=True)
+        pics.append(np.asarray(Image.open(io.BytesIO(r.stdout)).convert("L"), dtype="float32"))
+    edge = [float(np.abs(np.diff(p, axis=1)).mean() + np.abs(np.diff(p, axis=0)).mean()) for p in pics]
+    flat = [i + 1 for i, e in enumerate(edge) if e < 1.2]
+    if flat:
+        raise ExplainError(f"shot {flat} is almost empty")
+    diff = [float(np.abs(a - b).mean()) for a, b in zip(pics, pics[1:])]
+    if sum(d > 5 for d in diff) < len(diff) * .5:
+        raise ExplainError("too many shots look the same")
+    return {"shots": len(pics), "shot_change": round(float(np.mean(diff)), 1)}
+
+
+def make(s: dict, brand: str, d: Path) -> dict:
+    """Script -> d/final.mp4. Kokoro narration (fast enough for 10 minutes on the free cloud machines)."""
+    from . import cine, story
+    from .pipeline import HF, NPX
+    long = s.get("explain") == "long"
+    s["size"] = [1920, 1080] if long else [1080, 1920]
+    s["fonts"], s["music"] = BRANDS[brand]["fonts"], BRANDS[brand]["music"]
+    for l in s["lines"]:
+        l.setdefault("who", "narr")
+        l.setdefault("pause", .22)
+    s["cine"] = cine.plan(s, brand)
+    cine.remember(s, brand)
+    vd = d / "voice"
+    vd.mkdir(parents=True, exist_ok=True)
+    story.VOICES[f"{brand}_narrator"] = BRANDS[brand]["kokoro"]
+    story._kokoro([{"id": f"{i:02d}", "say": story.spoken(l["text"]), "voice": f"{brand}_narrator"} for i, l in enumerate(s["lines"])], vd)
+    timing = story.mix(s, brand, vd, d / "narration.wav")
+    (d / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
+    (d / "script.json").write_text(json.dumps(s, indent=2, ensure_ascii=False), encoding="utf-8")
+    shutil.rmtree(d / "project", ignore_errors=True)
+    build(s, brand, timing, d / "narration.wav", d / "project")
+    story._run([NPX, "--yes", HF, "check", "--json"], cwd=str(d / "project"), timeout=900)
+    story._run([NPX, "--yes", HF, "render", "--fps", "30" if long else "60", "--output", str(d / "final.mp4")], cwd=str(d / "project"), timeout=7200)
+    return {"voice_engine": "kokoro", **looks_ok(d / "final.mp4", timing, s["size"])}

@@ -139,7 +139,9 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"]}
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["11:00", "20:00"], "tmrw": ["10:00", "21:00"]}
+LONG_SLOT = {"lab": ["13:00"], "tmrw": ["14:00"]}
+EXPLAIN = ("lab", "tmrw")
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
               "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
               "mot": ["06:00", "07:00", "12:00", "16:00", "18:00", "20:00", "21:00"]}
@@ -173,8 +175,8 @@ def record_views() -> None:
 
 
 def slots_for(brand: str) -> list[str]:
-    if brand == "mot":      # fixed hours (morning and evening) until there is enough data to compare
-        return DEFAULT_SLOTS["mot"]
+    if brand in ("mot", "lab", "tmrw"):      # fixed hours until there is enough data to compare
+        return DEFAULT_SLOTS[brand]
     from datetime import datetime
     from statistics import median
     data = json.loads(SLOTS_FILE.read_text(encoding="utf-8")) if SLOTS_FILE.exists() else {}
@@ -429,6 +431,15 @@ def write_story(brand: str, fmt: str = "") -> dict:
         r = gateway("story", {"request": request}, timeout=960, tries=2 if gone < 600 else 1)
         log(f"{brand.upper()} story draft by {r.get('via')}")
         return r["text"]
+    if brand in EXPLAIN:      # The Mind Lab / Tomorrow Explained: researched topics, Shorts or long videos
+        from worker import explain
+        try:
+            explain.research(brand, ask)
+        except Exception as e:  # noqa: BLE001 - the bank still has topics
+            log(f"{brand.upper()} topic research skipped:", str(e)[:200])
+        s = explain.write(brand, ask, fmt or "short")
+        log(f"{brand.upper()} {s['explain']} written: {s['title']} ({sum(len(l['text'].split()) for l in s['lines'])} words, editor {s.get('editor')})")
+        return s
     if brand == "mot":      # Unstoppable Steps: almost wordless films, new words every day
         from worker import film
         s = film.write(ask)
@@ -454,7 +465,7 @@ def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()} story stock: writer unavailable now:", str(e)[:200])
             break
-        writer.remember(s)
+        (__import__("worker.explain", fromlist=["remember"]).remember(s, brand) if brand in EXPLAIN else writer.remember(s))
         (d / f"{time.strftime('%Y%m%d-%H%M%S')}-{s['slug'][:40]}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
         have += 1
         log(f"{brand.upper()} story stock: + {s['title']} ({have}/{target})")
@@ -479,7 +490,7 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
         take.unlink()
     else:
         s = write_story(brand, fmt)
-        writer.remember(s)
+        __import__("worker.explain", fromlist=["remember"]).remember(s, brand) if brand in EXPLAIN else writer.remember(s)
     log(f"{brand.upper()} story: {s['title']} | {s.get('plot', '')}")
     try:
         voice_lab.setup()
@@ -502,8 +513,37 @@ def story_turn(brand: str) -> bool:
     made = 0
     for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"):
         j = json.loads(p.read_text(encoding="utf-8"))
-        made += j.get("brand") == brand and j.get("kind") == "story" and j.get("status") in ("ready", "published")
+        made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published")
     return made < want
+
+
+def produce_explain(brand: str) -> None:
+    """The Mind Lab / Tomorrow Explained: Shorts per brand/story/live.json; one long video a week per brand/story/longform.json
+    ({"lab": "sat"} = Saturdays), made in the 02:23 run."""
+    from datetime import datetime
+    if story_turn(brand):
+        try:
+            youtube.check_channel(brand)
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()}: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
+            return
+        produce_story(brand)
+    f = ROOT / "brand" / "story" / "longform.json"
+    day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
+    now = datetime.now()
+    if not day or now.strftime("%a").lower()[:3] != day[:3] or now.hour != 2:
+        return
+    for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        if j.get("brand") == brand and j.get("form") == "long":
+            return
+    try:
+        job = make_story(brand, "long")
+        res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": LONG_SLOT[brand], "min_hours": 3})
+        keep_media(job["job_id"])
+        log(f"{brand.upper()}: long video scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
+    except Exception as e:  # noqa: BLE001
+        log(f"{brand.upper()} long video not made:", str(e)[:500])
 
 
 def produce_story(brand: str) -> bool:
@@ -538,7 +578,19 @@ def test_stories() -> int:
     plan, want = [("mot", f) for f in ready], os.environ.get("MOT_FORMATS", MOT_TEST).split()      # the autopilot writes these itself
     chosen = ROOT / "ci" / "test-plan.txt"      # the scripts to preview, one path per line; when it exists nothing else is rendered
     if chosen.exists():
-        plan, want = [("mot", ROOT / x) if x == "film-auto" else (json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+        plan, want = [("mot", ROOT / x) if x == "film-auto" else (x.split(":")[1], ROOT / x) if x.startswith("write:") else (json.loads((ROOT / x).read_text(encoding="utf-8")).get("brand") or x.split("/")[2], ROOT / x) for x in chosen.read_text(encoding="utf-8").split()], []
+    for b, f in [x for x in plan if x[1].name.startswith("write:")]:      # "write:lab:short" = let the autopilot research and write one now
+        plan.remove((b, f))
+        _, wb, form = f.name.split(":")
+        try:
+            s = write_story(wb, form)
+            out = ROOT / "output" / f"_explain-{wb}-{form}-{s['slug'][:40]}.json"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+            log(f"{wb.upper()} SCRIPT " + json.dumps(s, ensure_ascii=True)[:6000])
+            plan.append((wb, out))
+        except Exception as e:  # noqa: BLE001
+            log(f"{wb.upper()} {form} not written:", str(e)[:600])
     for _ in range(sum(1 for b, f in plan if f.name == "film-auto")):      # "film-auto" in the plan = let the autopilot write a film now
         plan.remove(next(x for x in plan if x[1].name == "film-auto"))
         try:
@@ -700,7 +752,7 @@ def main() -> int:
     ok = True
     if cmd == "produce":
         only = os.environ.get("ONLY_BRAND", "")
-        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot)):
+        for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot), ("lab", lambda: produce_explain("lab")), ("tmrw", lambda: produce_explain("tmrw"))):
             if only and only != name:
                 continue
             try:
