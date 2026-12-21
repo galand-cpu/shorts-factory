@@ -141,6 +141,7 @@ def keep_media(job_id: str) -> None:
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
 DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["11:00", "20:00"], "tmrw": ["10:00", "21:00"]}
 LONG_SLOT = {"lab": ["13:00"], "tmrw": ["14:00"]}
+LONG_HOUR = {"lab": 2, "tmrw": 4}      # long videos are made in different runs so one run never has to render two
 EXPLAIN = ("lab", "tmrw")
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
               "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
@@ -518,20 +519,20 @@ def story_turn(brand: str) -> bool:
 
 
 def produce_explain(brand: str) -> None:
-    """The Mind Lab / Tomorrow Explained: Shorts per brand/story/live.json; one long video a week per brand/story/longform.json
-    ({"lab": "sat"} = Saturdays), made in the 02:23 run."""
+    """The Mind Lab / Tomorrow Explained: Shorts per brand/story/live.json; long videos per brand/story/longform.json
+    ({"lab": "daily"} or {"lab": "sat"}), made in the LONG_HOUR run."""
     from datetime import datetime
+    try:
+        youtube.check_channel(brand)
+    except Exception as e:  # noqa: BLE001
+        log(f"{brand.upper()}: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
+        return
     if story_turn(brand):
-        try:
-            youtube.check_channel(brand)
-        except Exception as e:  # noqa: BLE001
-            log(f"{brand.upper()}: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
-            return
         produce_story(brand)
     f = ROOT / "brand" / "story" / "longform.json"
     day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
     now = datetime.now()
-    if not day or now.strftime("%a").lower()[:3] != day[:3] or now.hour != 2:
+    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]) or now.hour != LONG_HOUR[brand]:
         return
     for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json"):
         j = json.loads(p.read_text(encoding="utf-8"))
