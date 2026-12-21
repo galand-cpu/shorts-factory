@@ -8,7 +8,7 @@
   "created": "2026-12-20T14:24:58",
   "given_script": true,
   "ideaId": "story-six-feet-of-light",
-  "updated": "2026-12-20T14:40:33",
+  "updated": "2026-12-21T18:01:53",
   "title": "You only need to see six feet",
   "summary": "A man refuses to walk because his lamp shows only six feet of road, until he learns the light moves when he does, and turns out to be lighting the way for others.",
   "sources": [],
@@ -26,10 +26,14 @@
   "privacy": "private",
   "publish_at": "2026-12-21T23:00:00Z",
   "ig_due": "2026-12-21T23:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-21T23:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50669114582"
+  "media_run": "50669114582",
+  "ig_media_id": "17960034492338628",
+  "ig_url": "https://www.instagram.com/reel/DhOm__sADmC/",
+  "fb_video_id": "3562454200593379",
+  "fb_url": "https://www.facebook.com/reel/3562454200593379"
 }
