@@ -1,0 +1,115 @@
+{
+  "slug": "same-24-hours",
+  "title": "Same 24 Hours. Different Year.",
+  "plot": "Split screen: one person trains a little every day, the other scrolls; for months nobody sees a difference, then everyone does.",
+  "summary": "Small days add up. Day 1 is today.",
+  "description": "Small days add up. Day 1 is today.\n\nSave this for the day you need it.",
+  "tags": [
+    "discipline",
+    "motivation",
+    "habits",
+    "selfimprovement",
+    "animation"
+  ],
+  "brand": "mot",
+  "hook": "",
+  "people": {
+    "a": {
+      "name": "He"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "film",
+      "view": "film",
+      "items": []
+    }
+  ],
+  "film": {
+    "scene": "split",
+    "days": [
+      [
+        0,
+        1
+      ],
+      [
+        2.4,
+        1
+      ],
+      [
+        4.6,
+        60
+      ],
+      [
+        7.6,
+        200
+      ],
+      [
+        10.0,
+        330
+      ],
+      [
+        11.6,
+        364
+      ],
+      [
+        12.3,
+        365
+      ]
+    ],
+    "payoff": 12.3,
+    "merge": 14.3,
+    "stand": 15.0,
+    "final": 15.4,
+    "total": 18.4
+  },
+  "sources": [],
+  "ingredients": {
+    "format": "film",
+    "lesson": "same-24-hours",
+    "shape": "split",
+    "opener": "dark",
+    "cast": "he",
+    "place": "split"
+  },
+  "texts": [
+    {
+      "k": "open",
+      "t": 0.15,
+      "d": 2.2,
+      "say": "Same 24 hours.",
+      "y": 170
+    },
+    {
+      "k": "mid1",
+      "t": 5.0,
+      "d": 2.2,
+      "say": "Nobody saw a difference.",
+      "y": 170
+    },
+    {
+      "k": "mid2",
+      "t": 8.3,
+      "d": 2.0,
+      "say": "Not for a long time.",
+      "y": 170
+    },
+    {
+      "k": "pay",
+      "t": 12.5,
+      "d": 1.8,
+      "say": "Then everyone did.",
+      "gold": true,
+      "y": 170
+    },
+    {
+      "k": "end",
+      "t": 14.9,
+      "d": 3.4,
+      "say": "Day 1 is today.",
+      "gold": true,
+      "y": 170
+    }
+  ]
+}

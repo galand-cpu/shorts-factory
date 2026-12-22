@@ -1,0 +1,55 @@
+{
+ "slug": "what-one-tiny-flame-can-do",
+ "title": "What one tiny flame can do",
+ "plot": "candle film: One spark in the dark. / He passed it on. / His light stayed whole. / Thousands woke up.",
+ "summary": "What someone gave you, you can give to the next person. That is how small things reach thousands.",
+ "description": "A quiet look at how simple acts travel further than we expect.\n\nSave this for the day you need it.",
+ "tags": [
+  "light",
+  "spark",
+  "people",
+  "share",
+  "quiet"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "One spark in the dark. / He passed it on. / His light stayed whole. / Thousands woke up.",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "candle"
+ },
+ "words": {
+  "open": "One spark in the dark.",
+  "share": "He passed it on.",
+  "smaller": "His light stayed whole.",
+  "end": "Thousands woke up."
+ },
+ "sources": [],
+ "words_said": "One spark in the dark. / He passed it on. / His light stayed whole. / Thousands woke up.",
+ "ingredients": {
+  "format": "film",
+  "lesson": "pass-it-on",
+  "shape": "candle",
+  "opener": "dark",
+  "cast": "he",
+  "place": "candle",
+  "words_said": "One spark in the dark. / He passed it on. / His light stayed whole. / Thousands woke up."
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 8
+ }
+}

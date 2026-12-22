@@ -3497,5 +3497,46 @@
 "use",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-22",
+"title": "What one tiny flame can do",
+"slug": "what-one-tiny-flame-can-do",
+"plot": "candle film: One spark in the dark. / He passed it on. / His light stayed whole. / Thousands woke up.",
+"format": "film",
+"lesson": "pass-it-on",
+"shape": "candle",
+"opener": "dark",
+"cast": "he",
+"place": "candle",
+"words_said": "One spark in the dark. / He passed it on. / His light stayed whole. / Thousands woke up.",
+"names": [
+"He"
+],
+"plot_words": [
+"candle",
+"dark",
+"film",
+"light",
+"one",
+"passed",
+"spark",
+"stayed",
+"thousands",
+"whole",
+"woke"
+],
+"text_words": [
+"dark",
+"light",
+"one",
+"passed",
+"spark",
+"stayed",
+"thousands",
+"whole",
+"woke"
+]
 }
 ]
