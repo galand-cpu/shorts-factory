@@ -125,6 +125,22 @@ def _schema(brand: str) -> dict:
     return {"type": "OBJECT", "properties": top, "required": [k for k in top if k != "math"]}
 
 
+NTM_EXAMPLE = """A SCRIPT THAT REACHES THE BAR (a different topic: never reuse its idea, jokes or words; copy only the quality: a dare as hook, a turn, a real Brain joke, a picture that IS every line):
+narr: Think the word spoon. Now say it in your head twenty times. Go.   [clock: big "20 times"]
+brain: Spoon spoon spoon spoon spoon spoon.   [brain: hat headset, place control]
+narr: Somewhere around time fifteen, spoon stops sounding like a word at all.   [head: items "spoon", "sp-oon", "???"]
+a: Wait. Is spoon even real?   [solo: focus a, faces a shocked]
+narr: That is called semantic satiation. Repeat a word enough, and its meaning briefly fades.   [title: big "Semantic satiation", items "you said spoon", "meaning faded"]
+narr: Each time you hear a word, your brain lights up its meaning. Fire it too fast, too often, and that response gets tired.   [head: items "meaning on", "on", "tired"]
+narr: In a 1960 study, people repeated words out loud, then rated the words as less meaningful.   [cards: items "say it again", "rate meaning", big "weaker"]
+brain: Breaking news. Spoon has been downgraded.   [news: big "SPOON DOWNGRADED", items "forks nervous"]
+narr: So when a word looks strange on the page, you did not forget English.   [check: big "Not broken", items "ok: word looks odd", "ok: brain tired", "x: forgot English"]
+narr: Stop for ten seconds, and the meaning comes right back.   [clock: big "10 seconds"]
+narr: Try it on the next word that stares at you a little too long.   [split: items "repeat", "rest"]
+brain: Spoon. Still weird. I need a lie-down.   [end: prop coffee]
+"""
+
+
 GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - two: both people together. faces for a and b.
 - solo: close-up of one person (focus a or b).
@@ -351,7 +367,7 @@ Do not use these first names: {names}
 RULES
 {rules}
 
-{GUIDE[brand]}{CLIP_NOTE if brand == "cpf" and _has_footage() else ""}
+{GUIDE[brand]}{CLIP_NOTE if brand == "cpf" and _has_footage() else ""}{chr(10) + chr(10) + NTM_EXAMPLE if brand == "ntm" else ""}
 
 "title": max 60 characters, makes people curious, true. "plot": the story in one sentence. "description": 2 plain sentences for YouTube.{fix}"""
 
@@ -389,9 +405,13 @@ def _repair_note(base: dict, problems: str, brand: str, p: dict) -> str:
     if e and e.get("pictures", 10) < A_MIN:
         weak = [f"line {i + 1}" for i, l in enumerate(base.get("lines", [])) if l.get("view") in ("two", "solo", "walk", "crowd") and not (l.get("items") or l.get("big"))]
         todo.append("PICTURES scored " + str(e["pictures"]) + "/10: go through every line and apply the PICTURE TEST; change view, big and items so the picture shows that exact line" + (f" (start with {', '.join(weak[:6])}, which show nothing specific)" if weak else ""))
+    how = {"hook": "line 1 must be a strange true statement or a dare the viewer can try right now, at most 8 words",
+           "surprise": "add one turn: let the viewer predict something (or show what everybody believes), then reveal the opposite, from the lesson's own finding",
+           "fun": "give the Brain one line that is a real joke about this exact moment (it overreacts, takes it literally, or gets caught), and one moment where the viewer feels caught",
+           "clear": "one idea per line in plain words; the order is: moment, name, why, how we know, what to do"}
     for k in ("hook", "surprise", "fun", "clear"):
         if e and e.get(k, 10) < A_MIN:
-            todo.append(f"{k.upper()} scored {e[k]}/10: raise it to 8 or more")
+            todo.append(f"{k.upper()} scored {e[k]}/10: {how[k]}")
     if e.get("fix"):
         todo.append("the editor's advice: " + e["fix"])
     if "needs these shots" in problems:
@@ -608,7 +628,7 @@ Scores 1-10: hook (stops a stranger in 2 seconds), surprise (a turn they did not
     return ""
 
 
-A_MIN, A_SUM = 7, 37      # A+: every mark 7 or more and 37 of 50 (5 marks); the stockpile covers a day when no draft gets there
+A_MIN, A_SUM = 7, 35      # A+ = 7/10 or more on every mark (owner, 2026-12-22); the deck covers a day when no draft gets there
 
 
 TEACH = 'This is an explainer: the viewer must be able to name the effect, say why it happens and what to do about it afterwards. If one of these is missing, or if it is mostly a story with characters, clear is at most 4. For fun, count interest: the feeling of being caught or an aha moment, plus a smile.\n\n'
@@ -635,7 +655,7 @@ HOOK ON SCREEN: {s.get('hook', '')}
 SCRIPT:
 {script}
 
-{TEACH if brand == 'ntm' else ''}Score 1-10 for an A+ standard (8 = as good as the best channels of this kind): hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?), pictures (does what is [on screen] on every line show what that line says, never a vague or unrelated picture?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+{TEACH if brand == 'ntm' else ''}Score 1-10 for an A+ standard (8 = as good as the best channels of this kind): hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?), pictures (does what is [on screen] on every line show what that line says, never a vague or unrelated picture?). "wrong" = only statements an expert would call FALSE: they contradict the fact, or invent a cause, number, test condition or study result that is not in it, or give an effect a made-up name. NOT wrong: the fact said in other words, a hedged summary ("in one study", "tend to", "can help"), a question to the viewer, an everyday example scene, the viewer being addressed as "you", jokes and obvious exaggeration by the cartoon Brain, invented example prices and quantities. When unsure, it is not wrong. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
                "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "pictures", "wrong", "fix"],
                    "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "pictures": score, "wrong": LIST, "fix": STR}}}})
     r = json.loads(raw)
