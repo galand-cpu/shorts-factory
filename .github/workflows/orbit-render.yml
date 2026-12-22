@@ -1,0 +1,45 @@
+name: orbit-render
+# Little Orbit: render an episode's picture in parallel pieces on free runners (sound is added afterwards)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: "episode folder, e.g. orbit/ep01"
+        required: true
+      starts:
+        description: 'JSON list of piece start seconds, e.g. [100,150]'
+        required: true
+      length:
+        description: "episode length in seconds"
+        required: true
+      piece:
+        description: "seconds per piece"
+        default: "50"
+
+jobs:
+  piece:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        start: ${{ fromJSON(inputs.starts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Render piece
+        working-directory: ${{ inputs.dir }}
+        run: |
+          ffmpeg -v error -f lavfi -i anullsrc=r=48000:cl=stereo -t 1 assets/mix.wav
+          END=$(awk "BEGIN{x=${{ matrix.start }}+${{ inputs.piece }}; print (x>${{ inputs.length }})?${{ inputs.length }}:x}")
+          npx --yes hyperframes@0.10.62 render --fps 30 --workers 2 --start ${{ matrix.start }} --end $END --output piece-${{ matrix.start }}.mp4
+          ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 piece-${{ matrix.start }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piece-${{ matrix.start }}
+          path: ${{ inputs.dir }}/piece-${{ matrix.start }}.mp4
+          retention-days: 7

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script type="importmap">{"imports":{"three":"./assets/lib/three/three.module.min.js","three/addons/":"./assets/lib/three/examples/jsm/"}}</script>
+<style>@font-face{font-family:'Orbit';src:url('assets/fonts/orbit.ttf')}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:#0b1040}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden}#gl,#hud{position:absolute;left:0;top:0}#hud{z-index:9}
+.f{position:absolute;left:0;top:0;opacity:0.001;font-size:8px}</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="411.64" data-width="1920" data-height="1080">
+<canvas id="gl" width="1920" height="1080" data-layout-allow-overflow></canvas><canvas id="hud" width="1920" height="1080"></canvas>
+<span class="f" style="font-family:'Orbit'" data-layout-ignore>a</span>
+<audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="411.64" data-track-index="4" data-volume="1"></audio>
+</div>
+<script>
+window.__hf=window.__hf||{};window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady.three=new Promise(r=>{window.__threeReady=r});
+</script>
+<script type="module">
+await document.fonts.load('80px Orbit');
+import('./assets/episode.js').then(({init})=>{
+const W=1920,H=1080,{renderAt}=init(document.getElementById('gl'),W,H);
+const c=document.getElementById('hud').getContext('2d');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),pop=k=>k<=0?0:k>=1?1:1+Math.sin(k*Math.PI)*.18*(1-k)+(k<.5?-(1-k*2)*.6:0);
+function txt(s,x,y,size,fill,stroke='#16205a',a=1,sc=1,align='center'){if(a<=0)return;c.save();c.globalAlpha=a;c.translate(x,y);c.scale(sc,sc);c.font=size+'px Orbit';c.textAlign=align;c.textBaseline='middle';c.lineJoin='round';
+ c.shadowColor='rgba(10,15,60,.45)';c.shadowOffsetY=size*.08;c.shadowBlur=size*.1;c.lineWidth=size*.2;c.strokeStyle=stroke;c.strokeText(s,0,0);c.shadowColor='transparent';c.fillStyle=fill;c.fillText(s,0,0);c.restore();}
+function pill(x,y,w,h,col,a){c.save();c.globalAlpha=a;c.fillStyle=col;c.beginPath();c.roundRect(x-w/2,y-h/2,w,h,h/2);c.fill();c.lineWidth=6;c.strokeStyle='#ffffff';c.stroke();c.restore();}
+function moonIcon(x,y,r,kind,a,lab,col){if(a<=0)return;c.save();c.globalAlpha=a;c.translate(x,y);c.scale(a,a);c.fillStyle='rgba(16,24,80,.85)';c.beginPath();c.roundRect(-r*1.5,-r*1.5,r*3,r*3.7,30);c.fill();c.lineWidth=6;c.strokeStyle=col;c.stroke();
+ c.fillStyle='#2a3266';c.beginPath();c.arc(0,-r*.1,r,0,7);c.fill();c.fillStyle='#fff3c4';c.beginPath();
+ if(kind==0)c.arc(0,-r*.1,r,0,7);else if(kind==1){c.arc(0,-r*.1,r,-Math.PI/2,Math.PI/2);}else{c.arc(0,-r*.1,r,-Math.PI/2,Math.PI/2);c.ellipse(0,-r*.1,r*.55,r,0,Math.PI/2,-Math.PI/2,false);}c.fill();
+ c.restore();txt(lab,x,y+r*1.55*a,34,'#ffffff','#16205a',a);}
+function hud(t,P){c.clearRect(0,0,W,H);
+ // theme card: the show logo pops on the crew's shout, then the episode title
+ if(P.id==='theme'&&P.themeK>0){const k=P.themeK,o=1-cl((P.lt-(P.T-.45))/.45);c.save();c.globalAlpha=.3*k*o;c.fillStyle='#0b1040';c.fillRect(0,0,W,H);c.restore();
+  txt('LITTLE ORBIT',W/2,H/2-150,200,'#ffd23f','#16205a',k*o,pop(k));
+  ['#ff8a2a','#19c3b4','#9b5cff','#4cd964','#ffd23f','#ff6b5a','#eaf4ff'].forEach((col,i)=>{const a=t*1.6+i*.8976;c.save();c.globalAlpha=k*o;c.fillStyle=col;c.beginPath();c.arc(W/2+Math.cos(a)*680,H/2-150+Math.sin(a)*130,24,0,7);c.fill();c.restore();});
+  txt(P.title,W/2,H/2+5,92,'#ffffff','#ff8a2a',P.titleK*o,pop(P.titleK));}
+ if(P.nightK>0){const lab=['','NIGHT 1','NIGHT 2','NIGHT 3'][P.night];pill(W/2,140,330,96,'#9b5cff',P.nightK);txt(lab,W/2,142,62,'#ffffff','#4a238a',P.nightK);}
+ if(P.id==='demo'&&P.demoLabels>0){if(P.lamp&&P.lamp[2]){pill(P.lamp[0],P.lamp[1]-150,230,80,'#ff8a2a',P.demoLabels);txt('SUN',P.lamp[0],P.lamp[1]-148,54,'#ffffff','#b8520a',P.demoLabels);}
+  if(P.ball&&P.ball[2]){pill(P.ball[0],P.ball[1]-130,260,80,'#9b5cff',P.demoLabels);txt('MOON',P.ball[0],P.ball[1]-128,54,'#ffffff','#4a238a',P.demoLabels);}}
+ if(P.dot5>=0||P.grow>=0){const q=P.dot5>=0?P.dot5:1,fade=P.grow>=0?1-cl((P.grow-.75)/.25):1;c.save();c.globalAlpha=fade;const at=[.12,.45,.8];const labs=['FULL','HALF','CRESCENT'],cols=['#ffd23f','#19c3b4','#ff8a2a'];
+  for(let i=0;i<3;i++){const a=pop(cl((q-at[i])/.12));moonIcon(W/2-330+i*330,H-230,62,i,a*fade,labs[i],cols[i]);}c.restore();}
+ if(P.quiz){const k=P.quiz.k,n=Math.max(1,Math.ceil(P.quiz.left));txt('What shape is this?',W/2,130,84,'#ffffff','#16205a',k,pop(k));
+  c.save();c.globalAlpha=k;c.fillStyle='#ffd23f';c.beginPath();c.arc(W-230,H-230,110,0,7);c.fill();c.lineWidth=10;c.strokeStyle='#ffffff';c.stroke();c.restore();
+  txt(String(Math.min(3,n)),W-230,H-226,150,'#16205a','#ffffff',k,1+.15*(P.quiz.left%1));txt('Say it out loud!',W/2,H-110,64,'#ffd23f','#16205a',k);}
+ if(P.answer&&P.answer.k>0){pill(W/2,140,760,130,'#19c3b4',P.answer.k);txt(P.answer.txt,W/2,143,96,'#ffffff','#0c5a54',P.answer.k,pop(P.answer.k));}
+ if(P.lyric&&P.lyA>0){const words=P.lyric.split(' '),sz=76;c.font=sz+'px Orbit';const ws=words.map(w=>c.measureText(w+' ').width),tot=ws.reduce((a,b)=>a+b,0);let x=W/2-tot/2;const on=Math.floor(P.lyK*words.length*1.05);
+  c.save();c.globalAlpha=.8*P.lyA;c.fillStyle='rgba(16,24,80,.85)';c.beginPath();c.roundRect(W/2-tot/2-50,H-200,tot+100,130,65);c.fill();c.restore();
+  words.forEach((w,i)=>{const lit=i<=on;txt(w,x+ws[i]/2-sz*.12,H-135,sz,lit?'#ffd23f':'#ffffff','#16205a',P.lyA,lit&&i===on?1.12:1);if(i===on){c.save();c.globalAlpha=P.lyA;c.fillStyle='#ff8a2a';c.beginPath();c.arc(x+ws[i]/2-sz*.12,H-215-Math.abs(Math.sin(P.lyK*words.length*Math.PI))*28,16,0,7);c.fill();c.restore();}x+=ws[i];});}
+ if(P.isFact){const k=P.factK;c.save();c.globalAlpha=k;c.translate(W/2+330,150);c.scale(pop(k),pop(k));c.fillStyle='#ffd23f';c.beginPath();c.roundRect(-300,-70,600,140,70);c.fill();c.lineWidth=8;c.strokeStyle='#ffffff';c.stroke();c.restore();
+  txt('★ ORBIT FACT ★',W/2+330,150,74,'#16205a','#ffffff',k,pop(k));
+  for(const [i,s,a] of [[0,'Moonlight is sunlight',P.factA],[1,'All its shapes: about 1 month',P.factB]]){if(a<=0)continue;const y=H-250+i*120;c.save();c.globalAlpha=a*.9;c.fillStyle='rgba(16,24,80,.82)';c.beginPath();c.roundRect(W/2-20,y-50,880,100,50);c.fill();c.restore();txt(s,W/2+420,y,60,'#ffffff','#16205a',a,pop(a));}}
+ if(P.id==='finale'&&P.lt>P.T-3.4){const k=cl((P.lt-(P.T-3.4))/.5);c.save();c.globalAlpha=.55*k;c.fillStyle='#0b1040';c.fillRect(0,0,W,H);c.restore();txt('See you next orbit!',W/2,H/2-40,150,'#ffffff','#9b5cff',k,pop(k));txt('LITTLE ORBIT',W/2,H/2+110,90,'#ffd23f','#16205a',cl((P.lt-(P.T-2.8))/.4),pop(cl((P.lt-(P.T-2.8))/.5)));}
+ const fo=cl((P.T-P.lt)/.5);if(P.id==='finale'&&fo<1){c.save();c.globalAlpha=1-fo;c.fillStyle='#000';c.fillRect(0,0,W,H);c.restore();}
+}
+window.paint=t=>{const P=renderAt(t);hud(t,P)};
+window.paint(0); {const qt=new URLSearchParams(location.search).get("t"); if(qt) window.paint(+qt);} window.__threeReady();});
+</script>
+<script>
+const tl=gsap.timeline({paused:true}),clk={t:0};
+tl.to(clk,{t:411.64,duration:411.64,ease:"none",onUpdate:()=>window.paint&&window.paint(tl.time())},0);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script>
+</body></html>
