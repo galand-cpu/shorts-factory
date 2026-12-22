@@ -75,16 +75,15 @@ RULES = """WRITING RULES:
 
 STR, BOOL = {"type": "STRING"}, {"type": "BOOLEAN"}
 LINE = {"type": "OBJECT", "required": ["who", "text", "how"], "properties": {
-    "who": STR, "text": STR, "how": STR, "emo": {"type": "STRING", "enum": EMOS}, "act": {"type": "STRING", "enum": ACTS}, "cam": {"type": "STRING", "enum": ["close", "two", "wide"]},
-    "ask": BOOL, "pic": STR, "question": STR, "answer": STR, "sing": BOOL}}
-SHOT = {"type": "OBJECT", "required": ["kind", "lines"], "properties": {
-    "kind": {"type": "STRING", "enum": [k for k in KINDS]}, "set": {"type": "STRING", "enum": SETS + ['station']}, "cast": {"type": "ARRAY", "items": STR},
-    "enter": {"type": "ARRAY", "items": STR}, "landing": BOOL, "screen2": STR, "facts": {"type": "ARRAY", "items": STR}, "lines": {"type": "ARRAY", "items": LINE}}}
-SCHEMA = {"type": "OBJECT", "required": ["title", "logline", "place", "guest", "fact", "shots"], "properties": {
-    "title": STR, "logline": STR, "place": {"type": "STRING", "enum": SETS}, "fact": STR, "gag": STR,
-    "guest": {"type": "OBJECT", "required": ["name", "kind", "color", "voice", "about"], "properties": {
-        "name": STR, "kind": {"type": "STRING", "enum": GUEST_KINDS}, "color": STR, "voice": STR, "about": STR}},
-    "shots": {"type": "ARRAY", "items": SHOT}}}
+    "who": STR, "text": STR, "how": STR, "emo": STR, "act": STR, "cam": STR, "ask": BOOL, "pic": STR, "question": STR, "answer": STR, "sing": BOOL}}
+SCENE = {"type": "OBJECT", "required": ["n", "lines"], "properties": {"n": {"type": "INTEGER"}, "enter": {"type": "ARRAY", "items": STR}, "landing": BOOL,
+    "screen2": STR, "facts": {"type": "ARRAY", "items": STR}, "lines": {"type": "ARRAY", "items": LINE}}}
+BATCH = {"type": "OBJECT", "required": ["scenes"], "properties": {"scenes": {"type": "ARRAY", "items": SCENE}}}
+PLAN = {"type": "OBJECT", "required": ["title", "logline", "place", "guest", "fact", "gag", "scenes"], "properties": {
+    "title": STR, "logline": STR, "place": STR, "fact": STR, "gag": STR,
+    "guest": {"type": "OBJECT", "required": ["name", "kind", "color", "voice", "about"], "properties": {"name": STR, "kind": STR, "color": STR, "voice": STR, "about": STR}},
+    "scenes": {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["kind", "set", "cast", "what"], "properties": {"kind": STR, "set": STR, "cast": {"type": "ARRAY", "items": STR}, "what": STR}}}}}
+BATCHES = [(0, 3), (3, 5), (5, 7), (7, 11)]      # scenes written per call, so every reply stays small
 
 
 class Bad(Exception):
@@ -123,25 +122,71 @@ def pick(seed=None) -> dict:
     return {'idea': idea, 'place': place, 'lead': lead, 'recent': [f"{e['title']} ({e['place']}, guest {e['guest']}, lead {'+'.join(e['lead'])})" for e in h[-12:]]}
 
 
-def prompt(p: dict) -> str:
+def brief(p: dict) -> str:
     lead = ' and '.join(x.title() for x in p['lead'])
     solo = "the WHOLE crew goes, but " if p['lead'] == ['zoomi'] else "a SPECIAL mission: "
-    return f"""Write one episode of LITTLE ORBIT, an original 3D cartoon for kids aged 3-10 (Made for Kids YouTube channel).
+    return f"""LITTLE ORBIT, an original 3D cartoon for kids aged 3-10 (Made for Kids YouTube channel).
 
 {BIBLE}
 
-THIS EPISODE: {solo}{lead} lead{'s' if len(p['lead']) == 1 else ''} the mission (they get the most lines and solve the problem; others can stay at the station and cheer by radio, or come along and help).
+THIS EPISODE: {solo}{lead} lead{'s' if len(p['lead']) == 1 else ''} the mission (they get the most lines and solve the problem; others come along and help).
 The idea kids learn: {p['idea']}. Place: set "{p['place']}".
 Recent episodes (do something clearly DIFFERENT: new problem, new guest, new jokes): {'; '.join(p['recent']) or 'none yet'}
 
 {FORMAT}
-{RULES}
-Length: 75-95 lines in total (about 700-950 words of dialogue) so the episode runs 6-10 minutes. "cast" of each scene = everyone in it (crew names in lower case, plus the guest's name in lower case). Return JSON only."""
+{RULES}"""
+
+
+def plan_prompt(p: dict, note: str = "") -> str:
+    return brief(p) + f"""
+STEP 1 OF 2: PLAN the episode. Return the title (short, fun, for kids), a one-line logline, "place" = {p['place']}, the TRUE fact (one simple sentence), the gag (the episode's own visual joke besides Tumble's falls), the guest, and exactly 11 "scenes" in the order of the EPISODE SHAPE: each with "kind" (talk, launch, fly, game, song, fact, home, finale), "set" ({', '.join(SETS)} or station; launch/fly/fact/home use "space"), "cast" (lower-case names in the scene, max 7) and "what" (2-3 sentences: what happens, the jokes, how it moves the story).{note}
+Return JSON only."""
+
+
+def batch_prompt(p: dict, plan: dict, a: int, b: int, done: list, note: str = "") -> str:
+    plan_txt = "\n".join(f"Scene {i + 1} [{sc['kind']}, {sc['set']}, cast {', '.join(sc['cast'])}]: {sc['what']}" for i, sc in enumerate(plan['scenes']))
+    so_far = "\n".join(f"Scene {i + 1}:\n" + "\n".join(f"  {l['who']}: {l['text']}" for l in sc['lines']) for i, sc in enumerate(done)) or "(nothing yet)"
+    return brief(p) + f"""
+STEP 2 OF 2: WRITE THE LINES. The plan:
+TITLE: {plan['title']} - {plan['logline']}
+GUEST: {plan['guest']['name']} ({plan['guest']['kind']}): {plan['guest']['about']}
+FACT: {plan['fact']}   GAG: {plan['gag']}
+{plan_txt}
+
+WRITTEN SO FAR:
+{so_far}
+
+Now write ONLY scenes {a + 1} to {b} ("n" = the scene number), following the plan and continuing naturally from what is written. Use the line counts of the EPISODE SHAPE; the whole episode must reach 75-95 lines.{note}
+Return JSON only."""
+
+
+def draft(p: dict, plan: dict | None, notes: str = "", old: dict | None = None) -> tuple[dict, dict]:
+    """One full draft: a plan (or the given one) and the scenes in small batches."""
+    if plan is None:
+        plan = json.loads(gateway({"contents": [{"parts": [{"text": plan_prompt(p)}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": PLAN, "temperature": .95, "maxOutputTokens": 8000}}))
+        if len(plan.get('scenes') or []) != 11:
+            raise Bad(f"the plan needs exactly 11 scenes, it has {len(plan.get('scenes') or [])}")
+    done = []
+    for a, b in BATCHES:
+        note = ""
+        if notes and old:
+            prev = "\n".join(f"Scene {i + 1}:\n" + "\n".join(f"  {l['who']}: {l['text']}" for l in sc['lines']) for i, sc in enumerate(old['shots'][a:b]))
+            note = f"\n\nTHE EDITOR'S NOTES ON THE LAST DRAFT (fix them, keep what works):\n{notes}\n\nTHE LAST DRAFT OF THESE SCENES:\n{prev}"
+        got = json.loads(gateway({"contents": [{"parts": [{"text": batch_prompt(p, plan, a, b, done, note)}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": BATCH, "temperature": .5 if notes else .9, "maxOutputTokens": 8000}}))
+        scs = sorted(got.get('scenes') or [], key=lambda x: x.get('n', 0))
+        if len(scs) < b - a:
+            raise Bad(f"scenes {a + 1}-{b} came back incomplete ({len(scs)} of {b - a})")
+        for i, sc in zip(range(a, b), scs[:b - a]):
+            ps = plan['scenes'][i]
+            done.append({**{k: sc[k] for k in ('enter', 'landing', 'screen2', 'facts') if k in sc}, "kind": str(ps['kind']).lower(), "set": str(ps['set']).lower(), "cast": ps['cast'], "lines": sc['lines']})
+    s = {k: plan[k] for k in ('title', 'logline', 'place', 'fact', 'gag', 'guest')}
+    s['shots'] = done
+    return s, plan
 
 
 def _clean(s: dict, p: dict) -> dict:
     """Fill what the engine needs, fix small slips, and raise Bad for anything the director cannot film."""
-    g = s['guest']; g['name'] = re.sub(r'[^a-z]', '', g['name'].lower())[:10] or 'friend'
+    g = s['guest']; g['kind'] = g.get('kind', '').lower() if g.get('kind', '').lower() in GUEST_KINDS else 'bear'; s['place'] = s['place'] if s.get('place') in SETS else p['place']; g['name'] = re.sub(r'[^a-z]', '', g['name'].lower())[:10] or 'friend'
     if g['name'] in CREW + ['crew', 'narr']:
         raise Bad(f"the guest needs a new name, not {g['name']}")
     if not re.fullmatch(r'#[0-9a-fA-F]{6}', g.get('color', '')):
@@ -157,6 +202,8 @@ def _clean(s: dict, p: dict) -> dict:
     for i, sh in enumerate(shots):
         sh['id'] = sh.get('id') or f"s{i:02d}"
         k = sh['kind']
+        if k not in KINDS + ['theme']:
+            raise Bad(f"scene {i} has an unknown kind {k!r}")
         if k in ('talk', 'game', 'song', 'finale'):
             sh['set'] = sh.get('set') if sh.get('set') in SETS + ['station'] else ('station' if k == 'finale' else s['place'])
         cast = [c.lower() for c in sh.get('cast') or [] if c.lower() in names]
@@ -168,8 +215,11 @@ def _clean(s: dict, p: dict) -> dict:
                 cast.append(l['who'])
             if len(l['text'].split()) > 18:
                 raise Bad(f"line too long for little kids ({len(l['text'].split())} words): {l['text'][:60]}")
-            for f in ('emo', 'act', 'cam'):
-                if l.get(f) in ('', None):
+            for f, ok in (('emo', EMOS), ('act', ACTS), ('cam', ['close', 'two', 'wide'])):
+                v = str(l.get(f) or '').lower().strip()
+                if v in ok:
+                    l[f] = v
+                else:
                     l.pop(f, None)
         if k in ('launch', 'home'):
             cast = list(CORE)          # the whole crew always rides the Star Hopper
@@ -251,37 +301,31 @@ Score 1-10: story (a clear problem, tries, a satisfying fix, kids want to know w
     return "", ed
 
 
-def write(seed=None, tries: int = 8) -> dict:
+def write(seed=None, tries: int = 6) -> dict:
     p = pick(seed)
     print(f"Little Orbit: {p['idea']} at {p['place']}, lead {p['lead']}", flush=True)
-    base, base_bad, best, fixes, problems = None, "", None, 0, ""
+    plan, last, notes, best, fixes, problems = None, None, "", None, 0, ""
     for n in range(tries):
-        ask = prompt(p)
-        if base is not None:
-            ask += f"\n\nREPAIR THIS DRAFT. Keep what works, fix exactly these problems:\n{base_bad}\n\nTHE DRAFT:\n{json.dumps(base, ensure_ascii=False)[:30000]}"
-        raw = gateway({"contents": [{"parts": [{"text": ask}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": SCHEMA, "temperature": .5 if base else .95, "maxOutputTokens": 32000}})
         ed = None
         try:
-            s = json.loads(raw)
+            s, plan = draft(p, plan, notes, last)
+            last = s
             ep = _clean(s, p)
             problems, ed = critic(ep)
             ep['editor'] = ed
         except Bad as e:
             problems = str(e)
         except (ValueError, KeyError, TypeError, AttributeError) as e:
-            problems, s = f"the reply was not a complete episode ({type(e).__name__}: {str(e)[:120]})", None
+            problems = f"the reply was not complete ({type(e).__name__}: {str(e)[:120]})"
         print(f"  try {n + 1}: {problems or 'A+'} {ed or ''}", flush=True)
         if not problems:
             return ep
         sc = sum(v for k, v in (ed or {}).items() if k != 'fix')
         if ed and (best is None or sc > best[0]):
             best = (sc, ep)
-        if isinstance(s, dict) and s.get('shots'):
-            if base is None or (ed and sc >= best[0]):
-                base, base_bad = s, problems
-            fixes += 1
-        if fixes >= 4:
-            base, fixes = None, 0
+        notes, fixes = problems, fixes + 1
+        if last is None or fixes >= 3 or "plan" in problems:      # start over with a new plan
+            plan, last, notes, fixes = None, None, "", 0
     raise Bad(f"no A+ Little Orbit script after {tries} tries: {problems}" + (f" (best scored {best[0]}/50)" if best else ""))
 
 
