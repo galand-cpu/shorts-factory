@@ -629,7 +629,7 @@ MOT_TEST, MOT_WRITE_ONLY = "", False
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     cast = json.loads((ROOT / "brand" / "voices" / "cast.json").read_text(encoding="utf-8"))
-    if any(not (ROOT / "brand" / "voices" / f"{k}.wav").exists() for k in cast):      # new characters need a voice first
+    if False and any(not (ROOT / "brand" / "voices" / f"{k}.wav").exists() for k in cast):      # TEST BRANCH ONLY: skip voice design
         from ci import voice_lab
         return voice_lab.design()
     import shutil
