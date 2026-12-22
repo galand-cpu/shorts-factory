@@ -184,6 +184,22 @@ def draft(p: dict, plan: dict | None, notes: str = "", old: dict | None = None) 
     return s, plan
 
 
+ALIAS = {'narrator': 'narr', 'storyteller': 'narr', 'everyone': 'crew', 'all': 'crew', 'the crew': 'crew', 'orbit crew': 'crew', 'together': 'crew'}
+
+
+def who_is(name: str, guest: str) -> str:
+    """'Professor Hoot', 'Captain Zoomi', 'Narrator', 'Everyone', 'Sunny the Crab' -> the engine's names."""
+    n = re.sub(r'[^a-z ]', '', str(name).lower()).strip()
+    if n in ALIAS:
+        return ALIAS[n]
+    for w in n.split():
+        if w in CREW or w == guest or w in ('narr', 'crew'):
+            return w
+        if w in ALIAS:
+            return ALIAS[w]
+    return n.replace(' ', '')
+
+
 def _clean(s: dict, p: dict) -> dict:
     """Fill what the engine needs, fix small slips, and raise Bad for anything the director cannot film."""
     g = s['guest']; g['kind'] = g.get('kind', '').lower() if g.get('kind', '').lower() in GUEST_KINDS else 'bear'; s['place'] = s['place'] if s.get('place') in SETS else p['place']; g['name'] = re.sub(r'[^a-z]', '', g['name'].lower())[:10] or 'friend'
@@ -206,9 +222,9 @@ def _clean(s: dict, p: dict) -> dict:
             raise Bad(f"scene {i} has an unknown kind {k!r}")
         if k in ('talk', 'game', 'song', 'finale'):
             sh['set'] = sh.get('set') if sh.get('set') in SETS + ['station'] else ('station' if k == 'finale' else s['place'])
-        cast = [c.lower() for c in sh.get('cast') or [] if c.lower() in names]
+        cast = [w for w in (who_is(c, g['name']) for c in sh.get('cast') or []) if w in names]
         for l in sh['lines']:
-            l['who'] = l['who'].lower().strip()
+            l['who'] = who_is(l['who'], g['name'])
             if l['who'] not in names | {'crew', 'narr'}:
                 raise Bad(f"unknown speaker {l['who']!r} in scene {i + 1}")
             if l['who'] in names and l['who'] not in cast:
@@ -233,7 +249,7 @@ def _clean(s: dict, p: dict) -> dict:
         if len(cast) > 7:
             raise Bad(f"scene {i + 1} has {len(cast)} characters; keep it to 7 or fewer so all are seen")
         sh['cast'] = cast
-        sh['enter'] = [e.lower() for e in sh.get('enter') or [] if e.lower() in cast]
+        sh['enter'] = [w for w in (who_is(e, g['name']) for e in sh.get('enter') or []) if w in cast]
         if k == 'launch' and len(sh['lines']) < 2:
             raise Bad("the launch needs a countdown line and a cheer line")
         if k == 'home' and len(sh['lines']) < 3:
