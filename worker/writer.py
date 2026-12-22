@@ -313,6 +313,7 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
 - Use at least 6 different views and never the same view more than 2 times in a row. Change the place when the story moves.
 - "how" is an acting note for the voice actor (e.g. "quietly, caught out"). "pause" is the silence after the line in seconds: 0.1 for quick replies, 0.6-0.9 right before a twist or after an awkward answer.
 - Words and numbers on screen (big, items, hud, stamp) must agree with what is being said at that moment.
+- PICTURE TEST for every line: with the sound off, would the picture alone show what this line says? Choose the shot whose picture IS the line, and put the line's own key words in big/items. A person just standing there, or a picture about the line before or after, fails.
 - Write numbers as digits and units normally ($0.58, 230°C, 44,000 lb). The voice reads them correctly.
 - The whole story must make sense to someone who hears it once with no explanation: who wants what, what goes wrong, what changes.
 - Plain spoken English. No hashtags, no emoji, no "did you know", no greeting. Original characters, no real people or brands."""
@@ -340,7 +341,7 @@ THE ONE IDEA (checked; keep it exact):
 
 THIS EPISODE
 HOW IT IS TOLD (this decides the structure and wins over the general rules): {p['format']['how']}
-{'' if brand == 'ntm' else 'Plot idea, use it only where it fits: ' + p['shape'] + chr(10)}Opening: {p['opener']}
+{('REQUIRED SHOTS (the video is rejected without them): ' + ', '.join(f'at least one line with view "{v}"' for v in p['format']['needs']) + chr(10)) if p['format'].get('needs') else ''}{'' if brand == 'ntm' else 'Plot idea, use it only where it fits: ' + p['shape'] + chr(10)}Opening: {p['opener']}
 People: {'you, the viewer (a); other people only as a picture' if brand == 'ntm' else p['cast']}
 Main place: {p['place']}
 {"Explain the idea through ONE specific everyday moment viewers will recognise as their own, not a general lecture. A new picture every 3-4 seconds, and one aha moment where the reason clicks." if brand == "ntm" else """Combine these into ONE specific, surprising little story about something viewers have not seen in a video before. Something changes or gets worse every 3-4 seconds, and there is one turn nobody sees coming."""} The plot must be different from all of these earlier episodes (different situation, different object, different twist):
@@ -380,10 +381,38 @@ def _finish(s: dict, brand: str, p: dict, tries: int) -> dict:
     return s
 
 
+def _repair_note(base: dict, problems: str, brand: str, p: dict) -> str:
+    """The rejected draft plus a numbered list of exactly what to change; everything else stays (owner, 2026-12-22: make every draft hit its mark)."""
+    todo, e = [], base.get("editor") or {}
+    for part in [x.strip() for x in re.split(r";\s*(?=line \d|only \d|\d+ words|the last|four shots|this format)", problems) if x.strip()]:
+        todo.append(part)
+    if e and e.get("pictures", 10) < A_MIN:
+        weak = [f"line {i + 1}" for i, l in enumerate(base.get("lines", [])) if l.get("view") in ("two", "solo", "walk", "crowd") and not (l.get("items") or l.get("big"))]
+        todo.append("PICTURES scored " + str(e["pictures"]) + "/10: go through every line and apply the PICTURE TEST; change view, big and items so the picture shows that exact line" + (f" (start with {', '.join(weak[:6])}, which show nothing specific)" if weak else ""))
+    for k in ("hook", "surprise", "fun", "clear"):
+        if e and e.get(k, 10) < A_MIN:
+            todo.append(f"{k.upper()} scored {e[k]}/10: raise it to 8 or more")
+    if e.get("fix"):
+        todo.append("the editor's advice: " + e["fix"])
+    if "needs these shots" in problems:
+        todo.append("add the missing shot as a NEW line where it fits the explanation; do not remove other lines")
+    if problems.startswith("not accurate"):
+        todo.append("rewrite only the sentences listed as not accurate so they say exactly what THE ONE IDEA says, nothing more")
+    keep = {k: base[k] for k in ("title", "hook", "plot", "description", "tags", "people", "lines") if k in base}
+    return ("\n\nTHE DRAFT TO FIX (it is close; keep its idea, title and every line that already works):\n" + json.dumps(keep, ensure_ascii=False)[:9000]
+            + "\n\nCHANGE EXACTLY THESE THINGS, then return the complete corrected script:\n" + "\n".join(f"{i + 1}. {t}" for i, t in enumerate(dict.fromkeys(todo))))
+
+
+def _marks(s: dict) -> int:
+    e = s.get("editor") or {}
+    return sum(e.get(k, 0) for k in ("hook", "surprise", "fun", "clear", "pictures"))
+
+
 def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "") -> dict:
     """ask(request) -> text of the model's JSON reply. Returns a checked story; raises if none passes."""
     p, problems, draft, best = pick(brand, seed), "", "", None
-    tries = 7 if brand == "mot" else tries
+    tries = 7 if brand == "mot" else 9 if brand == "ntm" else 7      # a draft is repaired up to 3 times before a fresh start
+    base, fixes = None, 0
     if fmt:
         p["format"] = next(f for f in FORMATS[brand] if f["id"] == fmt)
     if brand == "mot":      # the outline of this format that was used longest ago
@@ -392,8 +421,10 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
         p["outline_id"] = min(names, key=lambda n: max((i for i, u in enumerate(used) if u == n), default=-1))
         p["outline"] = OUTLINES[p["format"]["id"]][int(p["outline_id"][-1])]
     for n in range(tries):
-        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, problems) + draft}]}],
-                   "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .7}})
+        if brand != "mot":
+            draft = _repair_note(base, problems, brand, p) if base and problems else ""
+        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, "" if draft and brand != "mot" else problems) + draft}]}],
+                   "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .5 if draft else .7}})
         try:
             s = json.loads(raw)
             s["slug"] = s.get("slug") or s["title"]
@@ -416,6 +447,13 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
                 s, problems = best, ""
         except (story.StoryError, KeyError, TypeError, ValueError, AttributeError) as e:
             problems = str(e)[:600]
+            s = _maybe(raw)
+        if brand != "mot" and problems:      # repair the best draft so far; start fresh only when it is a copy, unreadable, or 3 repairs did not get there
+            got = s if isinstance(s, dict) and isinstance(s.get("lines"), list) else None
+            base = got or base      # the newest readable draft: the problems listed are about this one
+            fixes = fixes + 1 if draft else 0
+            if "too close" in problems or base is None or fixes >= 3:
+                base, fixes = None, 0
         if brand == "mot" and problems and "too close" not in problems:
             draft = f"\n\nTHE REJECTED DRAFT:\n{raw[:7000]}" if n % 3 != 2 else ""      # every third time a completely fresh start
         if not problems:
