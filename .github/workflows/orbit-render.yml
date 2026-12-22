@@ -4,6 +4,7 @@ name: orbit-render
 
 on:
   push:
+    branches: [orbit-render]
     paths: ["orbit/render.json"]
   workflow_dispatch:
 

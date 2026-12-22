@@ -1,0 +1,153 @@
+name: orbit-episode
+# Little Orbit, fully automatic: write (A+ editor) -> guest voice -> all voices in parallel -> lip sync, timing, score
+# -> picture in parallel pieces -> join, sound, QA. Free GitHub runners only; the free Gemini goes through the cloud n8n.
+# Nothing is uploaded to YouTube by this workflow: the finished episode is kept as the "episode" artifact.
+# Started by pushing orbit/episode.json (e.g. {"run": 1}) or by hand.
+
+on:
+  push:
+    branches: [little-orbit-auto]
+    paths: ["orbit/episode.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  HF: hyperframes@0.10.62
+  QWEN_PIP: qwen-tts==0.1.1 faster-whisper num2words==0.5.14 soundfile
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Cloud gateway login (masked)
+        env: { WORKER_ENV: "${{ secrets.WORKER_ENV }}" }
+        run: |
+          printf '%s\n' "$WORKER_ENV" | grep -E '^(GATEWAY_URL|GATEWAY_TOKEN)=' > gw.env
+          while IFS='=' read -r k v; do v="${v%\"}"; v="${v#\"}"; echo "::add-mask::$v"; echo "$k=$v" >> $GITHUB_ENV; done < gw.env
+          rm gw.env
+      - run: python -m orbit.pipeline.write ep
+      - uses: actions/upload-artifact@v4
+        with: { name: ep-script, path: ep, retention-days: 14 }
+
+  guest-voice:
+    needs: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: ep-script, path: ep }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q $QWEN_PIP
+          sudo apt-get install -y -qq sox > /dev/null
+      - run: ORBIT_GUESTS=ep/guests.json python worker/orbit_say.py refs out/refs
+      - uses: actions/upload-artifact@v4
+        with: { name: guest-refs, path: out/refs/*.wav, retention-days: 14 }
+
+  lines:
+    needs: guest-voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: ep-script, path: ep }
+      - uses: actions/download-artifact@v4
+        with: { name: guest-refs, path: refs }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q $QWEN_PIP
+          sudo apt-get install -y -qq sox > /dev/null
+      - run: |
+          for f in refs/orbit_*.wav; do case "$f" in *-[0-9].wav) ;; *) cp "$f" brand/voices/ ;; esac; done
+          ORBIT_JOBS=ep/jobs.json ORBIT_GUESTS=ep/guests.json python worker/orbit_say.py lines ${{ matrix.shard }} 20 out/lines
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "lines-${{ matrix.shard }}", path: out/lines/*, retention-days: 14 }
+
+  build:
+    needs: lines
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      starts: ${{ steps.plan.outputs.starts }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: ep-script, path: ep }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "lines-*", path: voices }
+      - name: Tools (FFmpeg, FluidSynth + a free General MIDI sound font, Rhubarb lip sync)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm > /dev/null
+          pip install -q numpy
+          curl -sSL -o rh.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q rh.zip -d rh && echo "RHUBARB=$(find $PWD/rh -name rhubarb -type f | head -1)" >> $GITHUB_ENV
+      - name: How the voices came out
+        run: python -c "import json,glob;r=[x for f in glob.glob('voices/**/heard-*.json',recursive=True) for x in json.load(open(f))];print(len(r),'lines; worst word miss',max(x['off'] for x in r),'; least like the character',min(x['same_person'] for x in r))"
+      - run: FS=$(which fluidsynth) SF2=/usr/share/sounds/sf2/FluidR3_GM.sf2 python -m orbit.pipeline.build ep voices "$RHUBARB"
+      - run: cd ep && npx --yes $HF check
+      - id: plan
+        run: echo "starts=$(jq -c .starts ep/render.json)" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: ep-built, path: ep, retention-days: 14 }
+
+  piece:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        start: ${{ fromJSON(needs.build.outputs.starts) }}
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: ep-built, path: ep }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Render piece
+        working-directory: ep
+        run: |
+          ffmpeg -v error -y -f lavfi -i anullsrc=r=48000:cl=stereo -t 1 assets/mix.wav
+          L=$(jq -r .length render.json); P=$(jq -r .piece render.json)
+          END=$(awk "BEGIN{x=${{ matrix.start }}+$P; print (x>$L)?$L:x}")
+          npx --yes $HF render --fps 30 --workers 2 --start ${{ matrix.start }} --end $END --output piece-${{ matrix.start }}.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "piece-${{ matrix.start }}", path: "ep/piece-${{ matrix.start }}.mp4", retention-days: 14 }
+
+  finish:
+    needs: piece
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: ep-built, path: ep }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "piece-*", path: pieces }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: python -m orbit.pipeline.finish ep pieces
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: episode, path: "ep/final.mp4\nep/qa.json\nep/script.json", retention-days: 30 }
