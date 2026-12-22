@@ -1,0 +1,188 @@
+{
+  "title": "Same Price per Pound. One Part Costs Less.",
+  "slug": "same-price-per-pound-one-part-costs-less",
+  "hook": "Same price. Cheaper part.",
+  "plot": "Two buyers bet that two resins at the same price per pound cost the same per part; the lighter resin quietly fills more parts.",
+  "description": "One dollar a pound against one dollar a pound looked like a tie. Then somebody weighed the part.",
+  "tags": [
+    "plastic resin",
+    "polymer sourcing",
+    "manufacturing",
+    "quality control",
+    "resin cost",
+    "polypropylene",
+    "ABS"
+  ],
+  "people": {
+    "a": {
+      "name": "Haddad",
+      "voice": "cpf_buyer",
+      "role": "buyer",
+      "light": "cool",
+      "hair": "long",
+      "beard": false
+    },
+    "b": {
+      "name": "Cole",
+      "voice": "cpf_rep",
+      "role": "rep",
+      "light": "warm",
+      "hair": "short"
+    }
+  },
+  "lines": [
+    {
+      "who": "b",
+      "text": "Same price per pound. So it's a tie.",
+      "how": "relaxed, sure",
+      "pause": 0.3,
+      "view": "two",
+      "place": "meeting",
+      "items": [],
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Lunch says it isn't.",
+      "how": "dry, amused",
+      "pause": 0.4,
+      "view": "talk",
+      "place": "meeting",
+      "items": [],
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "$1.00 a pound. Both of them. I'll take that bet.",
+      "how": "confident",
+      "pause": 0.3,
+      "view": "versus",
+      "place": "meeting",
+      "items": [
+        "ABS|$1.00",
+        "PP|$1.00"
+      ],
+      "stamp": "Tie?",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "What do you sell? Pounds, or parts?",
+      "how": "soft, loaded",
+      "pause": 1.0,
+      "view": "two",
+      "place": "meeting",
+      "items": [],
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "Parts.",
+      "how": "slower",
+      "pause": 0.4,
+      "view": "talk",
+      "place": "meeting",
+      "items": [],
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Then weigh one. Same shape, same size.",
+      "how": "calm",
+      "pause": 0.3,
+      "view": "line",
+      "place": "factory",
+      "items": [],
+      "item": "bucket",
+      "tone": "",
+      "big": "Same shape",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "The PP part is lighter. PP is simply less dense.",
+      "how": "low, clear",
+      "pause": 0.3,
+      "view": "doc",
+      "place": "lab",
+      "items": [
+        "ABS|about 1.05",
+        "PP|about 0.90"
+      ],
+      "big": "Density, g/cm3",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "So one pound of PP fills more parts.",
+      "how": "quiet, closing in",
+      "pause": 0.5,
+      "view": "talk",
+      "place": "lab",
+      "items": [],
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "And I was paying for the weight.",
+      "how": "beaten, half smiling",
+      "pause": 0.5,
+      "view": "two",
+      "place": "meeting",
+      "items": [],
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "The resin must still suit the part. Then compare cost per part.",
+      "how": "steady, exact",
+      "pause": 0.2,
+      "view": "list",
+      "place": "meeting",
+      "items": [
+        "Does it suit the part?|Strength, heat and size",
+        "What does a part weigh?|Price that, not the pound"
+      ],
+      "big": "Before you compare",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Or send CanPolymer your part, volume and city.",
+      "how": "plain, friendly",
+      "pause": 0.1,
+      "view": "end",
+      "place": "office",
+      "items": [],
+      "faces": {}
+    }
+  ],
+  "facts": [
+    "example price $1.00",
+    "PP has a lower density than ABS, about 0.90 against 1.05 g/cm3, so one pound fills more parts. Compare the cost per part, not only the cost per pound."
+  ],
+  "example": true,
+  "math": [],
+  "brand": "cpf",
+  "music": "warm",
+  "theme": 2,
+  "ingredients": {
+    "format": "bet",
+    "lesson": "density-cost",
+    "shape": "a friendly bet over lunch",
+    "opener": "start with a price said too confidently",
+    "cast": "buyer (a) and salesman (b)",
+    "place": "meeting"
+  },
+  "lesson": {
+    "id": "density-cost",
+    "name": "Price per pound is not price per part",
+    "fact": "PP has a lower density than ABS, about 0.90 against 1.05 g/cm3, so one pound fills more parts. Compare the cost per part, not only the cost per pound.",
+    "source": "Resin data sheets"
+  },
+  "summary": "Two buyers bet that two resins at the same price per pound cost the same per part; the lighter resin quietly fills more parts.",
+  "sources": [
+    "Resin data sheets"
+  ],
+  "writer_tries": 1
+}

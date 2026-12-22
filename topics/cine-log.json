@@ -120,5 +120,38 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-spilling-coffee-makes-people-like-you-more",
+"cam": [
+"crash",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"truck",
+"push_detail",
+"zoom_in",
+"truck",
+"zoom_in",
+"push_detail",
+"zoom_in",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"slide",
+"zoom",
+"smash",
+"zoom",
+"slide",
+"iris",
+"slide",
+"flash",
+"slide",
+"zoom",
+"dissolve",
+"iris"
+]
 }
 ]
