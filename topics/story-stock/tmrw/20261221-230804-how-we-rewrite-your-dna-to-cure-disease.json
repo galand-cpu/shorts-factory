@@ -1,0 +1,148 @@
+{
+ "title": "How We Rewrite Your DNA to Cure Disease",
+ "lines": [
+  {
+   "text": "What if you could rewrite your own genetic code to heal a deadly illness?",
+   "view": "question",
+   "items": [
+    "Rewrite your DNA to heal?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Scientists can now cut DNA precisely at a chosen spot using a tool called CRISPR.",
+   "view": "dna",
+   "items": [
+    "cut",
+    "Precision gene cutting is real"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The incredible discovery won the 2020 Nobel Prize in Chemistry for two brilliant pioneers.",
+   "view": "stat",
+   "items": [
+    "2020",
+    "Nobel Prize in Chemistry"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This is not science fiction anymore.",
+   "view": "lab",
+   "items": [
+    "Real treatments exist today"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Casgevy became the first approved CRISPR therapy in late 2023 for sickle cell disease.",
+   "view": "hospital",
+   "items": [
+    "Approved for sickle cell"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Patients suffering from painful blood crises finally see real hope.",
+   "view": "person",
+   "items": [
+    "calm",
+    "Feeling healthy again"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch: modifying human genes permanently carries huge risks.",
+   "view": "scale",
+   "items": [
+    "Healing power",
+    "Unknown risks",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A tiny off target cut could accidentally damage healthy genetic instructions.",
+   "view": "cell",
+   "items": [
+    "Protecting healthy genetic code"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Researchers are working tirelessly to make every single edit completely safe.",
+   "view": "title",
+   "items": [
+    "Researchers are working tirelessly to make"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Medicine is entering an entirely new era of precision healing.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Medicine is entering an entirely new"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "What disease do you think we will cure next?",
+   "view": "question",
+   "items": [
+    "What disease is next?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more stories about the future of technology.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how scientists are using CRISPR gene editing to cure sickle cell disease. Learn the real facts behind this groundbreaking medical revolution.",
+ "tags": [
+  "dna",
+  "crispr",
+  "science",
+  "medicine",
+  "future",
+  "health"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "crispr-medicine",
+ "pillar": "medicine and the body",
+ "slug": "how-we-rewrite-your-dna-to-cure-disease",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "crispr-medicine",
+  "place": "medicine and the body",
+  "opener": "question",
+  "cast": "tmrw"
+ },
+ "people": {}
+}
