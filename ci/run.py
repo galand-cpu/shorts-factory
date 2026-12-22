@@ -144,9 +144,9 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["19:00"], "tmrw": ["20:00"]}
-LONG_SLOT = {"lab": ["13:00"], "tmrw": ["14:00"]}
-LONG_HOUR = {"lab": 2, "tmrw": 4}      # long videos are made in different runs so one run never has to render two
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["12:00", "19:00"], "tmrw": ["11:00", "20:00"]}      # 2 Shorts a day (owner, 2026-12-22)
+LONG_SLOT = {"lab": ["10:00", "16:00"], "tmrw": ["09:00", "15:00"]}      # 2 long videos a day (owner, 2026-12-22)
+LONG_HOUR = {"lab": [2, 10], "tmrw": [4, 12]}      # the n-th long video of the day is made in the first run at or after its hour; never two in one run
 EXPLAIN = ("lab", "tmrw")
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
               "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
@@ -595,12 +595,13 @@ def produce_explain(brand: str) -> None:
     f = ROOT / "brand" / "story" / "longform.json"
     day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
     now = datetime.now()
-    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]) or now.hour < LONG_HOUR[brand]:      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
+    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]):
         return
-    for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json"):
-        j = json.loads(p.read_text(encoding="utf-8"))
-        if j.get("brand") == brand and j.get("form") == "long":
-            return
+    done = sum(1 for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json")
+               if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long")
+    hours = LONG_HOUR[brand]
+    if done >= len(hours) or now.hour < hours[done]:      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
+        return
     try:
         job = make_story(brand, "long")
         res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": LONG_SLOT[brand], "min_hours": 3})
