@@ -60,5 +60,65 @@
 "iris",
 "dissolve"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-you-copy-strangers-without-knowing-it",
+"cam": [
+"dolly_in",
+"tilt_up",
+"truck",
+"zoom_in",
+"dolly_in",
+"crash",
+"dolly_in",
+"crane_up",
+"dolly_in",
+"dolly_out",
+"pull_reveal"
+],
+"tr": [
+"cut",
+"wipe",
+"cut",
+"wipe",
+"flash",
+"wipe",
+"cut",
+"cut",
+"dissolve",
+"iris"
+]
+},
+{
+"brand": "tmrw",
+"slug": "how-we-rewrite-your-dna-to-cure-disease",
+"cam": [
+"pull_reveal",
+"orbit",
+"push_detail",
+"orbit",
+"push_detail",
+"dolly_in",
+"handheld",
+"orbit",
+"push_detail",
+"orbit",
+"dolly_out",
+"crane_up"
+],
+"tr": [
+"wipe",
+"whip",
+"cut",
+"wipe",
+"cut",
+"flash",
+"cut",
+"whip",
+"cut",
+"dissolve",
+"zoom"
+]
 }
 ]

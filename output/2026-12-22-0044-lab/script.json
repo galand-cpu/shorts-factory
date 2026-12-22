@@ -1,0 +1,265 @@
+{
+  "title": "Why You Copy Strangers Without Knowing It",
+  "lines": [
+    {
+      "text": "You stop and stare just because someone else is looking up.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Why are they looking?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ever wonder why you do this?",
+      "view": "question",
+      "items": [
+        "Why do you copy strangers?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Back in 1969, researchers tested this exact urge on a busy New York street.",
+      "view": "timeline",
+      "items": [
+        "1969",
+        "Milgram study on street"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They had confederates stand and stare at a building.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Staring at the sky"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When just one person looked up, a few people stopped.",
+      "view": "title",
+      "items": [
+        "When just one person looked up,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But when fifteen people looked up, almost everyone joined in.",
+      "view": "icon",
+      "items": [
+        "star",
+        "But when fifteen people looked up,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This quick mental shortcut is called social proof.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Social proof shortcut"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you are unsure, your brain treats other people as your guide.",
+      "view": "icon",
+      "items": [
+        "magnet",
+        "Following the crowd"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels safer to follow the group than to think alone.",
+      "view": "scale",
+      "items": [
+        "Safety in group",
+        "Thinking alone",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time you automatically copy someone, notice it and pause.",
+      "view": "steps",
+      "items": [
+        "eye|Notice the urge",
+        "brain|Pause to think"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more psychology secrets that explain your daily habits.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover why your brain automatically copies what strangers do around you. Learn the fascinating psychology behind social proof.",
+  "tags": [
+    "psychology",
+    "behavior",
+    "habits",
+    "mind",
+    "social",
+    "science"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "social-proof",
+  "pillar": "social life",
+  "slug": "why-you-copy-strangers-without-knowing-it",
+  "marks": {
+    "hook": 8,
+    "clear": 9,
+    "true": 10,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "social-proof",
+    "place": "social life",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "dolly_in",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
