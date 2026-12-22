@@ -62,5 +62,37 @@
 "pillar": "medicine and the body",
 "form": "short",
 "title": "How We Rewrite Your DNA to Cure Disease"
+},
+{
+"brand": "lab",
+"date": "2026-12-22",
+"topic": "eye-contact",
+"pillar": "attraction",
+"form": "short",
+"title": "Why Eye Contact Feels So Intense"
+},
+{
+"brand": "lab",
+"date": "2026-12-22",
+"topic": "proximity-friends",
+"pillar": "relationships",
+"form": "short",
+"title": "Why You Are Friends With That One Random Person"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-22",
+"topic": "direct-air-capture",
+"pillar": "energy",
+"form": "short",
+"title": "Can Machines Suck Carbon Out of the Sky?"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-22",
+"topic": "lab-grown-meat",
+"pillar": "everyday gadgets",
+"form": "short",
+"title": "Real Meat Grown Without Animals?"
 }
 ]
