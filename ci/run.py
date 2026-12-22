@@ -271,11 +271,27 @@ def refill_cpf() -> int:
     return have
 
 
+DECK_DONE = set()      # channels whose deck was already topped up in this run
+
+
+def fill_ntm_deck() -> None:
+    """Notice the Mind writes FIRST in every run, before the other channels use up the main AI model's free daily
+    allowance (it resets at 3 AM Toronto). The first run after the reset writes up to 3 scripts, later runs 1.
+    Only scripts that passed the A+ editor go on the deck; each slot posts the one least like recent videos (owner, 2026-12-22)."""
+    h = int(time.strftime("%H"))
+    try:
+        n = refill_stories("ntm", target=STOCK_TARGET, per_run=3 if 3 <= h < 6 else 1)
+        log(f"NTM deck: {n}/{STOCK_TARGET} A+ scripts ready")
+    except Exception as e:  # noqa: BLE001 - the slot itself still tries to write
+        log("NTM deck not topped up:", str(e)[:300])
+    DECK_DONE.add("ntm")
+
+
 def refill_stock(only: str = "") -> None:
     from datetime import date
     live = ROOT / "brand" / "story" / "live.json"
     for brand, n in (json.loads(live.read_text(encoding="utf-8")) if live.exists() else {}).items():
-        if n and (not only or only == brand):
+        if n and (not only or only == brand) and brand not in DECK_DONE:
             refill_stories(brand)
     low = []
     for brand, fn, label in (("cpf", refill_cpf, "CanPolymer"),):      # NTM's old-style stockpile is retired
@@ -805,6 +821,8 @@ def main() -> int:
     ok = True
     if cmd == "produce":
         only = os.environ.get("ONLY_BRAND", "")
+        if only in ("", "ntm"):
+            fill_ntm_deck()
         for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot), ("lab", lambda: produce_explain("lab")), ("tmrw", lambda: produce_explain("tmrw"))):
             if only and only != name:
                 continue
