@@ -503,7 +503,7 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     stock = sorted((STORY_STOCK / brand).glob("*.json"))
     if ready:
         s = ready
-    elif stock:      # written earlier, so an AI outage today doesn't matter; the one least like the last videos goes first
+    elif stock and fmt != "long":      # the pile holds Shorts only; a long video is always written fresh (bug 2026-12-22: a 33 s Short went out as the long video), so an AI outage today doesn't matter; the one least like the last videos goes first
         recent = []
         for p in sorted((ROOT / "output").glob("*/script.json"), reverse=True)[:40]:
             x = json.loads(p.read_text(encoding="utf-8"))
@@ -595,7 +595,7 @@ def produce_explain(brand: str) -> None:
     f = ROOT / "brand" / "story" / "longform.json"
     day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
     now = datetime.now()
-    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]) or now.hour != LONG_HOUR[brand]:
+    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]) or now.hour < LONG_HOUR[brand]:      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
         return
     for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json"):
         j = json.loads(p.read_text(encoding="utf-8"))
