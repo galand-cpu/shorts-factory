@@ -246,7 +246,7 @@ export function init(canvas, W, H) {
   const headOf = c => V(c.root.position.x, c.root.position.y + c.height * (c.kind === 'bug' ? .55 : .74) * c.root.scale.x, c.root.position.z);
   const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
   const lookAt = (c, p) => cl(wrap(Math.atan2(p.x - c.root.position.x, p.z - c.root.position.z) - c.root.rotation.y), -1.1, 1.1);
-  let focusD = 3, closeUp = false; const setCam = (p, l, fov = 38) => { camera.position.copy(p); camera.lookAt(l); focusD = p.distanceTo(l); closeUp = focusD < 4.2; if (camera.fov !== fov) { camera.fov = fov; camera.updateProjectionMatrix(); } };
+  let focusD = 3, closeUp = false; const TALL = H > W; const setCam = (p, l, fov = 38) => { if (TALL) { fov = Math.min(78, fov * 1.75); p = l.clone().add(p.clone().sub(l).multiplyScalar(1.12)); } camera.position.copy(p); camera.lookAt(l); focusD = p.distanceTo(l); closeUp = focusD < 4.2; if (camera.fov !== fov) { camera.fov = fov; camera.updateProjectionMatrix(); } };
   function med(c, side = .45, k = 1.0, u = 0, up = .12) { const h = headOf(c), f = c.root.rotation.y + side, d = Math.max(1.05, c.height * c.root.scale.x * 1.55) * k * (1 - .06 * u); return [V(h.x + Math.sin(f) * d, h.y + up * d, h.z + Math.cos(f) * d), V(h.x, h.y - c.height * c.root.scale.x * .12, h.z)]; }
   const show = names => { for (const [n, c] of Object.entries(crew)) c.root.visible = names.includes(n); };
   const lerpV = (a, b, k) => a.clone().lerp(b, k);
