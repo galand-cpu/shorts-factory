@@ -1,30 +1,36 @@
 name: orbit-render
-# Little Orbit: render an episode's picture in parallel pieces on free runners (sound is added afterwards)
+# Little Orbit: render an episode's picture in parallel pieces on free runners (sound is added afterwards).
+# Started by pushing orbit/render.json: {"dir": "orbit/ep01", "starts": [0, 50], "length": 411.64, "piece": 50}
 
 on:
+  push:
+    paths: ["orbit/render.json"]
   workflow_dispatch:
-    inputs:
-      dir:
-        description: "episode folder, e.g. orbit/ep01"
-        required: true
-      starts:
-        description: 'JSON list of piece start seconds, e.g. [100,150]'
-        required: true
-      length:
-        description: "episode length in seconds"
-        required: true
-      piece:
-        description: "seconds per piece"
-        default: "50"
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      dir: ${{ steps.p.outputs.dir }}
+      starts: ${{ steps.p.outputs.starts }}
+      length: ${{ steps.p.outputs.length }}
+      piece: ${{ steps.p.outputs.piece }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "dir=$(jq -r .dir orbit/render.json)" >> $GITHUB_OUTPUT
+          echo "starts=$(jq -c .starts orbit/render.json)" >> $GITHUB_OUTPUT
+          echo "length=$(jq -r .length orbit/render.json)" >> $GITHUB_OUTPUT
+          echo "piece=$(jq -r '.piece // 50' orbit/render.json)" >> $GITHUB_OUTPUT
   piece:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        start: ${{ fromJSON(inputs.starts) }}
+        start: ${{ fromJSON(needs.plan.outputs.starts) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,14 +38,14 @@ jobs:
           node-version: 22
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Render piece
-        working-directory: ${{ inputs.dir }}
+        working-directory: ${{ needs.plan.outputs.dir }}
         run: |
           ffmpeg -v error -f lavfi -i anullsrc=r=48000:cl=stereo -t 1 assets/mix.wav
-          END=$(awk "BEGIN{x=${{ matrix.start }}+${{ inputs.piece }}; print (x>${{ inputs.length }})?${{ inputs.length }}:x}")
+          END=$(awk "BEGIN{x=${{ matrix.start }}+${{ needs.plan.outputs.piece }}; print (x>${{ needs.plan.outputs.length }})?${{ needs.plan.outputs.length }}:x}")
           npx --yes hyperframes@0.10.62 render --fps 30 --workers 2 --start ${{ matrix.start }} --end $END --output piece-${{ matrix.start }}.mp4
           ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 piece-${{ matrix.start }}.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: piece-${{ matrix.start }}
-          path: ${{ inputs.dir }}/piece-${{ matrix.start }}.mp4
+          path: ${{ needs.plan.outputs.dir }}/piece-${{ matrix.start }}.mp4
           retention-days: 7
