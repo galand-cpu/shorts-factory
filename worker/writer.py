@@ -432,7 +432,7 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
     """ask(request) -> text of the model's JSON reply. Returns a checked story; raises if none passes."""
     p, problems, draft, best = pick(brand, seed), "", "", None
     tries = 7 if brand == "mot" else 9 if brand == "ntm" else 7      # a draft is repaired up to 3 times before a fresh start
-    base, fixes = None, 0
+    base, fixes, base_problems = None, 0, ""
     if fmt:
         p["format"] = next(f for f in FORMATS[brand] if f["id"] == fmt)
     if brand == "mot":      # the outline of this format that was used longest ago
@@ -442,7 +442,7 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
         p["outline"] = OUTLINES[p["format"]["id"]][int(p["outline_id"][-1])]
     for n in range(tries):
         if brand != "mot":
-            draft = _repair_note(base, problems, brand, p) if base and problems else ""
+            draft = _repair_note(base, base_problems, brand, p) if base and problems else ""
         raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, "" if draft and brand != "mot" else problems) + draft}]}],
                    "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .5 if draft else .7}})
         try:
@@ -470,9 +470,10 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
             s = _maybe(raw)
         if brand != "mot" and problems:      # repair the best draft so far; start fresh only when it is a copy, unreadable, or 3 repairs did not get there
             got = s if isinstance(s, dict) and isinstance(s.get("lines"), list) else None
-            base = got or base      # the newest readable draft: the problems listed are about this one
+            if got and (base is None or not got.get("editor") and not base.get("editor") or _marks(got) >= _marks(base)):
+                base, base_problems = got, problems      # the best-scoring draft so far, with its own problems
             fixes = fixes + 1 if draft else 0
-            if "too close" in problems or base is None or fixes >= 3:
+            if "too close" in problems or base is None or fixes >= 4:
                 base, fixes = None, 0
         if brand == "mot" and problems and "too close" not in problems:
             draft = f"\n\nTHE REJECTED DRAFT:\n{raw[:7000]}" if n % 3 != 2 else ""      # every third time a completely fresh start
@@ -641,12 +642,33 @@ def teaches(s: dict) -> str:
     return '' if share >= .65 else f'the narrator says only {share:.0%} of the words; this must be an explanation, so at least 70%'
 
 
+def shown(l: dict, s: dict) -> str:
+    """What the viewer actually SEES on a line, in words, so the editor judges the real picture (it only saw 'solo' before)."""
+    if l.get("view") not in ("two", "solo", "brain", "walk", "crowd", "bed", "dream", "wild", "end", "head"):
+        return f"{l['view']} {l.get('big') or ''} {' / '.join(l.get('items') or [])}".strip()
+    f = l.get("faces") or {}
+    who = l.get("focus") or "a"
+    place = (l.get("place") or "").replace("_", " ")
+    x = {"two": f"both people together in the {place}, a looks {f.get('a', 'calm')}, b looks {f.get('b', 'calm')}",
+         "solo": f"close-up of {who} in the {place}, looking {f.get(who, 'calm')}",
+         "brain": f"the pink cartoon Brain in its {place or 'control room'}{', wearing a ' + l['hat'] + ' hat' if l.get('hat') not in (None, 'none') else ''}, looking {f.get('brain', 'excited')}",
+         "walk": f"{'both people walk' if l.get('alone') is False else 'the hero walks'} through the {place}",
+         "crowd": "a crowd of people all staring at the hero" + (" (then nobody cares)" if l.get("big") == "ignore" else ""),
+         "bed": "the hero lies awake in bed at night, thoughts above the pillow",
+         "dream": "a thought bubble: what the hero imagines",
+         "wild": "the hero seen through leaves like a nature documentary, with a species name card",
+         "end": f"the Brain's last joke{', holding a ' + l['prop'] if l.get('prop') else ''}",
+         "head": "a head seen from the side with the Brain working inside it, notes lighting up"}[l["view"]]
+    words = f"{l.get('big') or ''} {' / '.join(l.get('items') or [])}".strip()
+    return x + (f"; on screen: {words}" if words else "")
+
+
 def critic(s: dict, brand: str, p: dict, ask) -> str:
     """A second, separate AI call reads the script like a bored viewer and a strict expert. Empty text = good enough."""
     if brand == "mot":
         return critic_mot(s, p, ask)
     score = {"type": "INTEGER"}
-    script = "\n".join(f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]" for l in s["lines"])
+    script = "\n".join((f"{l['who']}: {l['text']}   [picture: {shown(l, s)}]" if brand == "ntm" else f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]") for l in s["lines"])
     who = "someone who scrolls on their phone and loves learning how their own mind works" if brand == "ntm" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
     raw = ask({"contents": [{"parts": [{"text": f"""You are a hard-to-please short video editor. Audience: {who}. Judge this 30-second script. Be strict: 5 is average, 8 is something you would send to a friend.
 
