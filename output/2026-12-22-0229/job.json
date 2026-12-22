@@ -8,7 +8,7 @@
   "created": "2026-12-22T02:29:38",
   "given_script": true,
   "ideaId": "story-same-price-per-pound-one-part-costs-less",
-  "updated": "2026-12-22T02:51:30",
+  "updated": "2026-12-22T12:05:41",
   "title": "Same Price per Pound. One Part Costs Less.",
   "summary": "Two buyers bet that two resins at the same price per pound cost the same per part; the lighter resin quietly fills more parts.",
   "sources": [
@@ -28,10 +28,14 @@
   "privacy": "private",
   "publish_at": "2026-12-22T17:00:00Z",
   "ig_due": "2026-12-22T17:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-22T17:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "50999562368"
+  "media_run": "50999562368",
+  "ig_media_id": "18113423243576801",
+  "ig_url": "https://www.instagram.com/reel/DhQjAGBB99d/",
+  "fb_video_id": "1166360902664984",
+  "fb_url": "https://www.facebook.com/reel/1166360902664984"
 }
