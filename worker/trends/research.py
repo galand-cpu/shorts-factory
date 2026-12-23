@@ -363,6 +363,9 @@ def lessons_of(page: str) -> list[dict]:
     return (_load(f, {}) or {}).get(page, [])
 
 
+COUNCIL_LOG: list[str] = []
+
+
 def rate(page: str, prof: dict, ide: list[dict], ask) -> list[dict]:
     """The idea editor: scores each idea 1-10 and ties it to one of the page's CHECKED facts (brand/story/lessons.json).
     Approved = every mark >= IDEA_MIN and a checked fact fits. The writers only ever teach checked facts, so an idea
@@ -379,7 +382,8 @@ def rate(page: str, prof: dict, ide: list[dict], ask) -> list[dict]:
     lines = "\n".join(f"{n}. {i['title']} | angle: {i['angle']} | why: {i['why']} | hooks: {' / '.join(i.get('hooks', []))} | story: {i['story']} | "
                       f"evidence: {i['signal']['verified_views_in_cited_videos']:,} verified views, sources {', '.join(i['signal']['cited_sources'])}" for n, i in enumerate(ide, 1))
     facts = "\n".join(f"- {l['id']}: {l['name']}: {l['fact']}" for l in L)
-    raw = ask({"contents": [{"parts": [{"text": f"""You are the strict content editor of the Instagram page "{prof['name']}" ({prof['niche']}). Rate these researched ideas.
+    from worker import council
+    text = f"""You are the strict content editor of the Instagram page "{prof['name']}" ({prof['niche']}). Rate these researched ideas.
 The page makes: {FIT.get(page, 'short vertical videos')}.
 
 IDEAS
@@ -392,7 +396,8 @@ For each idea give 1-10 marks (be strict, 7 = good enough to publish, 9-10 = rar
 relevance (the page's audience cares now), hook (the first 2 seconds stop the scroll), original (a fresh angle, not a copy of a creator),
 evidence (real demand shown by the cited sources; 0 verified views and only a headline = at most 6), fit (this page's format can make it well).
 "lesson": the id of the ONE checked fact that the idea would teach truthfully, or "none" if no fact above fits closely. Never stretch a fact.
-"why": one short sentence. Return JSON."""}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": schema}})
+"why": one short sentence. Return JSON."""
+    raw = council.judge(text, schema, ask, COUNCIL_LOG)      # several free models judge, a chairman decides (worker/council.py)
     got = {r["n"]: r for r in json.loads(raw).get("ratings", [])}
     ids = {l["id"]: l for l in L}
     for n, i in enumerate(ide, 1):
@@ -448,7 +453,9 @@ def run(page: str, prof: dict, ask=None, yt=None) -> dict:
     log.append(f"ideas: {len(ide)} kept after evidence and repeat checks" + (" (fewer than 5: not padded)" if 0 < len(ide) < 5 else ""))
     if ide:
         try:
+            COUNCIL_LOG.clear()
             rate(page, prof, ide, ask)
+            log.extend(COUNCIL_LOG)
             ok = [i for i in ide if i.get("status") == "auto_approved"]
             q = queue(page, ok)
             log.append(f"idea editor: {len(ok)} of {len(ide)} scored 7+/10 with a checked fact -> sent to the writer automatically ({len(q)} waiting)")
