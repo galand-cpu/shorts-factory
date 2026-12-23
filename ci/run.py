@@ -217,7 +217,7 @@ def slots_for(brand: str) -> list[str]:
 
 # ------------------------------------------------------------------ stockpile (5 ready ideas/scripts per channel)
 NTM_STOCK = ROOT / "topics" / "ntm-stock"
-STOCK_TARGET = 5
+STOCK_TARGET = 8      # NTM keeps up to 8 approved scripts so 3 posts a day never run dry
 REFILL_PER_RUN = 2          # each costs one AI call (1-3 min); runs every 2 h refill the pile within a day
 ALERT_FILE = ROOT / "output" / "_stock_alert.json"
 
@@ -280,7 +280,7 @@ def fill_ntm_deck() -> None:
     Only scripts that passed the A+ editor go on the deck; each slot posts the one least like recent videos (owner, 2026-12-22)."""
     h = int(time.strftime("%H"))
     try:
-        n = refill_stories("ntm", target=STOCK_TARGET, per_run=3 if 3 <= h < 6 else 1)
+        n = refill_stories("ntm", target=STOCK_TARGET, per_run=4 if 3 <= h < 6 else 2)      # every run writes, all day (owner, 2026-12-23: post 3 a day)
         log(f"NTM deck: {n}/{STOCK_TARGET} A+ scripts ready")
     except Exception as e:  # noqa: BLE001 - the slot itself still tries to write
         log("NTM deck not topped up:", str(e)[:300])
@@ -454,6 +454,7 @@ def write_story(brand: str, fmt: str = "") -> dict:
             raise RuntimeError("the AI is too slow right now")
         r = gateway("story", {"request": request}, timeout=960, tries=2 if gone < 600 else 1)
         log(f"{brand.upper()} story draft by {r.get('via')}")
+        LAST_VIA[brand] = str(r.get("via") or "")
         return r["text"]
     if brand in EXPLAIN:      # The Mind Lab / Tomorrow Explained: researched topics, Shorts or long videos
         from worker import explain
@@ -477,22 +478,34 @@ def write_story(brand: str, fmt: str = "") -> dict:
 STORY_STOCK = ROOT / "topics" / "story-stock"
 
 
+LAST_VIA: dict = {}
+
+
 def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
     """Keep five finished, checked scripts per channel; each is remembered at once so the next one differs from it."""
     from worker import writer
     d = STORY_STOCK / brand
     d.mkdir(parents=True, exist_ok=True)
     have = len(list(d.glob("*.json")))
+    t0, cap = time.time(), (3600 if 3 <= int(time.strftime("%H")) < 6 else 2400)      # never hold up the other channels' videos for long
     for _ in range(min(per_run, target - have)):
+        if time.time() - t0 > cap:
+            log(f"{brand.upper()} story stock: writing time for this run used up; more next run")
+            break
         try:
             s = write_story(brand)
         except Exception as e:  # noqa: BLE001
-            log(f"{brand.upper()} story stock: writer unavailable now:", str(e)[:200])
+            log(f"{brand.upper()} story stock: no script this time:", str(e)[:200])
+            if "no good" in str(e) and "gemma" not in LAST_VIA.get(brand, ""):
+                continue      # the editor turned this one down; the AI is answering well, so try a fresh idea
             break
         (__import__("worker.explain", fromlist=["remember"]).remember(s, brand) if brand in EXPLAIN else writer.remember(s))
         (d / f"{time.strftime('%Y%m%d-%H%M%S')}-{s['slug'][:40]}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
         have += 1
         log(f"{brand.upper()} story stock: + {s['title']} ({have}/{target})")
+        if "gemma" in LAST_VIA.get(brand, ""):      # only the slow backup model is answering: stop, the next run tries again
+            log(f"{brand.upper()} story stock: only the slow backup model is answering; topping up again next run")
+            break
     return have
 
 
