@@ -7,163 +7,166 @@
   "mood": "emotional, rising, hopeful",
   "has_voice": false
  },
- "competitors": [
-  "moonshotmotion"
- ],
+ "competitors": [],
  "log": [
-  "apify sounds skipped: no APIFY_TOKEN (Apify not connected)"
+  "licensed music: 59 tracks known",
+  "competitors: business discovery needs the page key re-issued with instagram_manage_insights (docs/TRENDS.md setup step 1)",
+  "manual inbox: 0 new sightings"
  ],
- "apify_spent_this_month": 0.0,
  "top_audio": [
   {
    "audio_id": "4650417888346814",
+   "key": "4650417888346814",
    "score": 2.0,
    "title": "Blue Danube",
    "artist": "Mike Block",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/4650417888346814/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano"
-   ]
+   "competitor_reels": 0,
+   "seconds": 213
   },
   {
    "audio_id": "1372666635060078",
+   "key": "1372666635060078",
    "score": 2.0,
    "title": "Breathtaker",
    "artist": "Giulio Cercato",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/1372666635060078/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano",
-    "emotional piano"
-   ]
+   "competitor_reels": 0,
+   "seconds": 60
   },
   {
    "audio_id": "1013491503978128",
+   "key": "1013491503978128",
    "score": 2.0,
    "title": "Movie Magic",
    "artist": "Global Genius",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/1013491503978128/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano"
-   ]
+   "competitor_reels": 0,
+   "seconds": 179
   },
   {
    "audio_id": "497518643975940",
+   "key": "497518643975940",
    "score": 2.0,
    "title": "We Fly High",
    "artist": "Giulio Cercato",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/497518643975940/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano"
-   ]
+   "competitor_reels": 0,
+   "seconds": 161
   },
   {
    "audio_id": "1866485437031985",
+   "key": "1866485437031985",
    "score": 2.0,
    "title": "Understory",
    "artist": "Ross Lara",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/1866485437031985/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano"
-   ]
+   "competitor_reels": 0,
+   "seconds": 318
   },
   {
    "audio_id": "1540755600953104",
+   "key": "1540755600953104",
    "score": 2.0,
    "title": "Stardust (Instrumental)",
    "artist": "Giulio Cercato",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/1540755600953104/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano",
-    "epic cinematic"
-   ]
+   "competitor_reels": 0,
+   "seconds": 142
   },
   {
    "audio_id": "9513789255356881",
+   "key": "9513789255356881",
    "score": 2.0,
    "title": "Power On (Instrumental)",
    "artist": "Giulio Cercato",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/9513789255356881/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano",
-    "epic cinematic"
-   ]
+   "competitor_reels": 0,
+   "seconds": 117
   },
   {
    "audio_id": "2569981020089689",
+   "key": "2569981020089689",
    "score": 2.0,
    "title": "Momentum Rising",
    "artist": "Auralux",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/2569981020089689/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano",
-    "epic cinematic",
-    "inspirational"
-   ]
+   "competitor_reels": 0,
+   "seconds": 62
   },
   {
    "audio_id": "1140588937751449",
+   "key": "1140588937751449",
    "score": 2.0,
    "title": "New Horizons",
    "artist": "Giulio Cercato",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/1140588937751449/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano"
-   ]
+   "competitor_reels": 0,
+   "seconds": 145
   },
   {
    "audio_id": "473815599863496",
+   "key": "473815599863496",
    "score": 2.0,
    "title": "Glass Piano",
    "artist": "Ella Joy Meir",
    "licensed": true,
-   "url": "",
-   "competitors_using": 0,
+   "url": "https://www.instagram.com/reels/audio/473815599863496/",
+   "sources": [
+    "instagram_audio_api"
+   ],
    "emerging": false,
-   "saturated": false,
-   "moods": [
-    "cinematic piano",
-    "emotional piano"
-   ]
+   "competitor_reels": 0,
+   "seconds": 165
   }
  ],
  "emerging": [],
- "competitor_sounds": [],
+ "recurring": [],
  "avoid": [],
  "best_reels": [],
  "formats": []

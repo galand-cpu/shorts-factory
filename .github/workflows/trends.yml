@@ -1,5 +1,4 @@
 # Instagram Trend Intelligence Engine (docs/TRENDS.md): daily research for every connected Instagram page.
-# Free: Instagram's official Audio API. Apify only when the APIFY_TOKEN secret exists, capped by brand/trends/pages.json budget.
 # Publishes nothing: it writes data/trends/<page>/ (reports, audio database) that the factory reads before posting.
 name: trends
 
@@ -39,7 +38,6 @@ jobs:
         env:
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python -m ci.trends ${{ inputs.pages }}
       - name: Save the trend data
         if: always()
