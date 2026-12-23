@@ -93,7 +93,8 @@ class Bad(Exception):
 
 
 def gateway(body: dict, timeout: int = 960) -> str:
-    for i in range(3):
+    waits = (90, 180, 300, 420)
+    for i in range(len(waits) + 1):
         try:
             req = urllib.request.Request(os.environ["GATEWAY_URL"].rstrip("/") + "/story", method="POST", data=json.dumps({"request": body}).encode(),
                                          headers={"Content-Type": "application/json", "X-GH-Gateway": os.environ["GATEWAY_TOKEN"]})
@@ -103,10 +104,10 @@ def gateway(body: dict, timeout: int = 960) -> str:
             print("  draft by", d.get("via"), flush=True)
             return d["text"]
         except urllib.error.HTTPError as e:
-            if e.code < 500 or i == 2:
+            if e.code < 500 or i == len(waits):
                 raise
-            print(f"  cloud busy ({e.code}), retrying in 90 s", flush=True)
-            time.sleep(90)
+            print(f"  cloud busy ({e.code}), retrying in {waits[i]} s", flush=True)
+            time.sleep(waits[i])
 
 
 def history() -> list:
@@ -341,6 +342,10 @@ def write(seed=None, tries: int = 6) -> dict:
             problems = str(e)
         except (ValueError, KeyError, TypeError, AttributeError) as e:
             problems = f"the reply was not complete ({type(e).__name__}: {str(e)[:120]})"
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:     # the free AI stayed busy: lose this try, not the episode
+            print(f"  try {n + 1}: the free AI route stayed busy ({str(e)[:80]}); waiting 5 min", flush=True)
+            time.sleep(300)
+            continue
         print(f"  try {n + 1}: {problems or 'A+'} {ed or ''}", flush=True)
         if not problems:
             return ep
