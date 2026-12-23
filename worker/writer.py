@@ -212,6 +212,33 @@ def _log() -> list:
     return json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else []
 
 
+RESEARCH = ROOT / "data" / "research"
+
+
+def researched(brand: str, old: list[dict]) -> dict | None:
+    """The oldest idea from the daily research (worker/trends/research.py) that scored 7+/10, is tied to one of this
+    brand's checked facts, was not used yet, and whose fact was not taught in the last 3 videos."""
+    f = RESEARCH / brand / "queue.json"
+    if not f.exists():
+        return None
+    used = {x.get("brief") for x in old}
+    recent = [x.get("lesson") for x in old[-3:]]
+    ids = {l["id"] for l in LESSONS.get(brand, [])}
+    for q in json.loads(f.read_text(encoding="utf-8")):
+        if q["id"] not in used and q["lesson"] in ids and q["lesson"] not in recent:
+            return q
+    return None
+
+
+def brief_text(p: dict) -> str:
+    b = p.get("brief")
+    if not b:
+        return ""
+    return (f"\n\nTODAY'S RESEARCHED IDEA (scored 7+/10 by the idea editor; build the video on it, in your own words): {b['title']}\n"
+            f"Angle: {b['angle']}\nStory approach: {b['story']}\nOpening hooks to use or beat: {' | '.join(b.get('hooks', []))}\n"
+            f"Who it is for: {b.get('audience', '')}\nIt must still teach ONLY the checked fact above; never add facts, numbers or studies from the idea.")
+
+
 def pick(brand: str, seed: int | None = None) -> dict:
     """Draw ingredients that were not used lately: lesson, shape, opening, cast and place each have their own memory."""
     rng, old = random.Random(seed), [x for x in _log() if x["brand"] == brand]
@@ -221,7 +248,9 @@ def pick(brand: str, seed: int | None = None) -> dict:
         pool = [o for o in options if (o["id"] if isinstance(o, dict) else o) not in recent] or list(options)
         return rng.choice(pool)
     L = LESSONS[brand]
-    return {"format": fresh(FORMATS[brand], "format", {"mot": 4, "ntm": 6}.get(brand, 7)), "lesson": fresh(L, "lesson", max(1, len(L) - 4)), "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
+    br = researched(brand, old)
+    lesson = next(l for l in L if l["id"] == br["lesson"]) if br else fresh(L, "lesson", max(1, len(L) - 4))
+    return {**({"brief": br} if br else {}), "format": fresh(FORMATS[brand], "format", {"mot": 4, "ntm": 6}.get(brand, 7)), "lesson": lesson, "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
             "cast": fresh({"ntm": CAST_NTM, "cpf": CAST_CPF, "mot": CAST_MOT}[brand], "cast", 5), "place": fresh(HIDES if brand == "mot" else sorted(story.PLACES[brand] - {"control", "stage"}), "place", 3 if brand == "mot" else 5)}
 
 
@@ -443,7 +472,7 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
     for n in range(tries):
         if brand != "mot":
             draft = _repair_note(base, base_problems, brand, p) if base and problems else ""
-        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, "" if draft and brand != "mot" else problems) + draft}]}],
+        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, "" if draft and brand != "mot" else problems) + brief_text(p) + draft}]}],
                    "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .5 if draft else .7}})
         try:
             s = json.loads(raw)
@@ -576,7 +605,7 @@ def _maybe(raw: str):
 
 
 # The same editor gives the five hand-made scripts 24 to 27 points (measured 2026-12-18), so that is what good looks like.
-MOT_GOOD, MOT_OK = (6, 26), (4, 23)      # stop at once / good enough when nothing better comes in all the tries
+MOT_GOOD, MOT_OK = (7, 28), (7, 28)      # owner 2026-12-23: never below 7/10 on any mark (was 6 / 4)
 
 
 def copied(s: dict, p: dict) -> str:

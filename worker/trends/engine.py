@@ -357,10 +357,11 @@ def research_section(L: dict) -> list[str]:
     R = L.get("research")
     if not R:
         return []
-    out = ["", "## Content ideas for your approval (nothing is published)",
+    out = ["", "## Content ideas (ideas scoring 7+/10 with a checked fact go to the writer automatically)",
            "Each idea cites real evidence. VERIFIED = numbers published by the source; relevance and audience are the AI's ESTIMATE."]
     for n, i in enumerate(R.get("ideas", []), 1):
-        out += [f"### {n}. {i['title']}", f"- angle: {i['angle']}", f"- why now: {i['why']}", f"- who it helps: {i['audience']}",
+        st = {"auto_approved": f"✅ SENT TO THE WRITER (teaches the checked fact: {i.get('lesson_name', '')})"}.get(i.get("status"), f"✖ not used: {i.get('reason', 'not rated')}")
+        out += [f"### {n}. {i['title']}", f"- {st}" + (f" · marks {i['marks']}" if i.get("marks") else ""), f"- angle: {i['angle']}", f"- why now: {i['why']}", f"- who it helps: {i['audience']}",
                 f"- hooks: " + " | ".join(i.get("hooks", [])), f"- story: {i['story']} · format: {i['format']}",
                 f"- verified signal: {i['signal']['verified_views_in_cited_videos']:,} views in the cited videos ({', '.join(i['signal']['cited_sources'])})"] + [
                 f"  - {e['id']} {e['source']} {e['date']}: {e['title']} · {e['url']}" + (f" · {', '.join(f'{k} {v:,}' for k, v in e['metrics_verified'].items())}" if e["metrics_verified"] else "")

@@ -1,8 +1,8 @@
 # Niche Content Intelligence + Trend Audio ($0)
 
-Every day, one researcher per Instagram page. It researches the page's niche (topics, questions, successful creators and formats) and proposes **5–10 content ideas for the owner's approval**. Each idea cites real sources with links and dates. It also researches audio separately for each page.
+Every day, one researcher per Instagram page. It researches the page's niche (topics, questions, successful creators and formats) and proposes **5–10 content ideas**; the ones that score **7+/10** go to the page's writer **automatically** (owner, 2026-12-23: no manual approval). Each idea cites real sources with links and dates. It also researches audio separately for each page.
 
-**Nothing is published by this module.** Ideas have the status `proposed`. An idea is only used once the owner approves it.
+**How an idea becomes a video (automatic):** a strict idea editor (free Gemini) marks every idea 1-10 on relevance, hook, originality, evidence and fit. **Every mark must be 7+**, and the idea must match one of the page's **checked facts** (`brand/story/lessons.json`), because the writers never teach a fact that isn't checked. Passing ideas join `data/research/<page>/queue.json` (kept for 10 days). The writer uses the oldest one, each only once, building the script on its angle, hooks and story. The script then still has to pass the writer's own 7/10 editor before it can post. Ideas that fail say why in the report.
 
 ## Every feature, labelled
 
@@ -10,7 +10,8 @@ Every day, one researcher per Instagram page. It researches the page's niche (to
 |---|---|---|
 | Separate research profile per page (ntm, mot, cpf; new pages automatic) | FULLY AUTOMATED | `pages.json` → `research` per page |
 | Niche topic research every day | FULLY AUTOMATED | YouTube Data API, Stack Exchange API, Wikipedia pageviews, Google News RSS, GDELT and Google Trends RSS, all free and official |
-| 5–10 content ideas per page, with why, audience, hooks, story and format | FULLY AUTOMATED (owner approves) | Free Gemini writes them **only from the day's evidence**. An idea that cites no real evidence item is dropped. If fewer than 5 survive, the list is not padded |
+| 5–10 content ideas per page, with why, audience, hooks, story and format | FULLY AUTOMATED |
+| 7/10 idea editor → straight to the writer (no manual approval) | FULLY AUTOMATED | Free Gemini writes them **only from the day's evidence**. An idea that cites no real evidence item is dropped. If fewer than 5 survive, the list is not padded |
 | Avoid repeating published ideas | FULLY AUTOMATED | Compared with every published title (story/explain logs, scripts) and the last 30 days of ideas; similar ones are dropped |
 | Source links and research dates | FULLY AUTOMATED | Every evidence item keeps its link, published date and fetch date (`data/research/<page>/evidence/<date>.json`) |
 | Verified vs estimate | FULLY AUTOMATED | VERIFIED = a number the source published (views, likes, comments, pageviews, score). COMPUTED = our arithmetic on verified numbers. ESTIMATE = the AI's judgement (relevance, audience) |

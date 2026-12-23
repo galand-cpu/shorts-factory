@@ -1,7 +1,7 @@
 """Niche research: every day, for every page, collect evidence from free official sources and turn it into 5-10 content
-ideas for the owner to approve. Nothing is invented: every idea must cite evidence items (link + date + the numbers the
+ideas; ideas scoring 7+/10 that match a checked fact go to the writer automatically (owner, 2026-12-23). Nothing is invented: every idea must cite evidence items (link + date + the numbers the
 source itself published); ideas without valid evidence are dropped. Numbers are VERIFIED only when a source returned them;
-anything computed here is labelled ESTIMATE/COMPUTED. Nothing is published.
+anything computed here is labelled ESTIMATE/COMPUTED. Scripts still pass the writer's own 7/10 editor before posting.
 
 Sources (all free, all through net.py's allow-list):
   YouTube Data API   successful videos + their channels in the niche (views/likes/comments = verified), viewer questions
@@ -351,6 +351,83 @@ Return JSON."""}]}], "generationConfig": {"responseMimeType": "application/json"
     return out[:10]
 
 
+IDEA_MIN = 7          # every mark must be at least 7/10 (the same bar as the scripts)
+QUEUE_DAYS = 10       # an approved idea waits at most this long for the writer
+FIT = {"ntm": "a 35-50 s narrated stick-figure explainer that teaches ONE real psychology effect (name, everyday moment, why, how we know, what to do)",
+       "mot": "an almost wordless 15-30 s stick-figure film: one person, one object, one quiet turn; the lesson is shown, not said",
+       "cpf": "a 35-50 s factory explainer that teaches ONE true fact about plastics, FIBC bags or packaging, shown with simple people and machines"}
+
+
+def lessons_of(page: str) -> list[dict]:
+    f = TRENDS.parents[1] / "brand" / "story" / "lessons.json"
+    return (_load(f, {}) or {}).get(page, [])
+
+
+def rate(page: str, prof: dict, ide: list[dict], ask) -> list[dict]:
+    """The idea editor: scores each idea 1-10 and ties it to one of the page's CHECKED facts (brand/story/lessons.json).
+    Approved = every mark >= IDEA_MIN and a checked fact fits. The writers only ever teach checked facts, so an idea
+    with no matching fact is never used (nothing is made up)."""
+    L = lessons_of(page)
+    if not ide or not L:
+        for i in ide:
+            i.update(status="rejected", reason="no checked facts for this page" if not L else "")
+        return ide
+    STR, INT = {"type": "STRING"}, {"type": "INTEGER"}
+    schema = {"type": "OBJECT", "required": ["ratings"], "properties": {"ratings": {"type": "ARRAY", "items": {"type": "OBJECT",
+              "required": ["n", "relevance", "hook", "original", "evidence", "fit", "lesson", "why"],
+              "properties": {"n": INT, "relevance": INT, "hook": INT, "original": INT, "evidence": INT, "fit": INT, "lesson": STR, "why": STR}}}}}
+    lines = "\n".join(f"{n}. {i['title']} | angle: {i['angle']} | why: {i['why']} | hooks: {' / '.join(i.get('hooks', []))} | story: {i['story']} | "
+                      f"evidence: {i['signal']['verified_views_in_cited_videos']:,} verified views, sources {', '.join(i['signal']['cited_sources'])}" for n, i in enumerate(ide, 1))
+    facts = "\n".join(f"- {l['id']}: {l['name']}: {l['fact']}" for l in L)
+    raw = ask({"contents": [{"parts": [{"text": f"""You are the strict content editor of the Instagram page "{prof['name']}" ({prof['niche']}). Rate these researched ideas.
+The page makes: {FIT.get(page, 'short vertical videos')}.
+
+IDEAS
+{lines}
+
+CHECKED FACTS THE PAGE MAY TEACH (id: name: fact)
+{facts}
+
+For each idea give 1-10 marks (be strict, 7 = good enough to publish, 9-10 = rare):
+relevance (the page's audience cares now), hook (the first 2 seconds stop the scroll), original (a fresh angle, not a copy of a creator),
+evidence (real demand shown by the cited sources; 0 verified views and only a headline = at most 6), fit (this page's format can make it well).
+"lesson": the id of the ONE checked fact that the idea would teach truthfully, or "none" if no fact above fits closely. Never stretch a fact.
+"why": one short sentence. Return JSON."""}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": schema}})
+    got = {r["n"]: r for r in json.loads(raw).get("ratings", [])}
+    ids = {l["id"]: l for l in L}
+    for n, i in enumerate(ide, 1):
+        r = got.get(n)
+        if not r:
+            i.update(status="rejected", reason="the editor gave no rating")
+            continue
+        marks = {k: int(r[k]) for k in ("relevance", "hook", "original", "evidence", "fit")}
+        i["marks"], i["editor_note"] = marks, r.get("why", "")
+        low = [k for k, v in marks.items() if v < IDEA_MIN]
+        if low:
+            i.update(status="rejected", reason="below 7: " + ", ".join(f"{k} {marks[k]}" for k in low))
+        elif r.get("lesson") not in ids:
+            i.update(status="rejected", reason="no checked fact fits it (the writers never make facts up)")
+        else:
+            i.update(status="auto_approved", lesson=r["lesson"], lesson_name=ids[r["lesson"]]["name"])
+    return ide
+
+
+def queue(page: str, approved: list[dict]) -> list[dict]:
+    """Approved ideas wait here for the page's writer (worker/writer.py pick). Oldest first; dropped after QUEUE_DAYS."""
+    import hashlib
+    f = DATA / page / "queue.json"
+    q = [x for x in _load(f, []) if (date.today() - date.fromisoformat(x["date"])).days <= QUEUE_DAYS]
+    have = {x["title"].lower() for x in q}
+    for i in approved:
+        if i["title"].lower() in have:
+            continue
+        q.append({"id": "R" + hashlib.sha1(i["title"].encode()).hexdigest()[:8], "date": i["date"], "title": i["title"], "angle": i["angle"],
+                  "hooks": i.get("hooks", []), "story": i["story"], "format": i["format"], "audience": i["audience"], "lesson": i["lesson"],
+                  "marks": i["marks"], "sources": [e["url"] for e in i["evidence"]]})
+    _save(f, q)
+    return q
+
+
 def run(page: str, prof: dict, ask=None, yt=None) -> dict:
     ev, log = collect(page, prof, yt)
     _save(DATA / page / "evidence" / f"{today()}.json", ev)
@@ -368,8 +445,16 @@ def run(page: str, prof: dict, ask=None, yt=None) -> dict:
                     time.sleep(120)
     else:
         log.append("ideas: skipped (no AI route)")
-    _save(DATA / page / "ideas" / f"{today()}.json", ide)
     log.append(f"ideas: {len(ide)} kept after evidence and repeat checks" + (" (fewer than 5: not padded)" if 0 < len(ide) < 5 else ""))
+    if ide:
+        try:
+            rate(page, prof, ide, ask)
+            ok = [i for i in ide if i.get("status") == "auto_approved"]
+            q = queue(page, ok)
+            log.append(f"idea editor: {len(ok)} of {len(ide)} scored 7+/10 with a checked fact -> sent to the writer automatically ({len(q)} waiting)")
+        except Exception as e:  # noqa: BLE001 - unrated ideas are simply not used
+            log.append(f"idea editor: failed ({type(e).__name__}: {str(e)[:100]}); no idea sent today")
+    _save(DATA / page / "ideas" / f"{today()}.json", ide)
     return {"evidence": len(ev), "ideas": ide, "topics": hist, "formats": formats(ev), "log": log,
             "top_videos": sorted((e for e in ev if e["source"] == "youtube"), key=lambda e: -e["metrics"].get("viewCount", 0))[:5],
             "questions": [q for e in ev if e.get("questions") for q in e["questions"]][:8] + [e["title"] for e in ev if e["kind"] == "question"][:5],
