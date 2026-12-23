@@ -8,7 +8,7 @@
   "created": "2026-12-23T01:01:37",
   "given_script": true,
   "ideaId": "story-same-crate-half-survived-the-summer",
-  "updated": "2026-12-23T01:22:11",
+  "updated": "2026-12-23T09:03:28",
   "title": "Same Crate. Only Half Survived the Summer.",
   "summary": "Cracked crates come back from a farm; the investigator finds that the only difference from the good ones is where they were stored.",
   "sources": [
@@ -28,10 +28,14 @@
   "privacy": "private",
   "publish_at": "2026-12-23T14:00:00Z",
   "ig_due": "2026-12-23T14:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-23T14:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "51255976687"
+  "media_run": "51255976687",
+  "ig_media_id": "18140315794707251",
+  "ig_url": "https://www.instagram.com/reel/DhSy-L8SMUL/",
+  "fb_video_id": "4299734440156444",
+  "fb_url": "https://www.facebook.com/reel/4299734440156444"
 }
