@@ -3,7 +3,7 @@
  "date": "2026-12-23",
  "profile": {
   "niche": "motivation",
-  "sub_niche": "almost wordless motivational stick-figure animation: discipline, patience, small steps",
+  "sub_niche": "motivation, discipline, confidence, consistency, resilience, self-improvement and personal development (almost wordless stick-figure films)",
   "mood": "emotional, rising, hopeful",
   "has_voice": false
  },
@@ -27,7 +27,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 213
+   "seconds": 213,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1372666635060078",
@@ -42,7 +44,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 60
+   "seconds": 60,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1013491503978128",
@@ -57,7 +61,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 179
+   "seconds": 179,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "497518643975940",
@@ -72,7 +78,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 161
+   "seconds": 161,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1866485437031985",
@@ -87,7 +95,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 318
+   "seconds": 318,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1540755600953104",
@@ -102,7 +112,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 142
+   "seconds": 142,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "9513789255356881",
@@ -117,7 +129,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 117
+   "seconds": 117,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "2569981020089689",
@@ -132,7 +146,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 62
+   "seconds": 62,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1140588937751449",
@@ -147,7 +163,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 145
+   "seconds": 145,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "473815599863496",
@@ -162,12 +180,16 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 165
+   "seconds": 165,
+   "ads_eligible": null,
+   "movement": ""
   }
  ],
  "emerging": [],
  "recurring": [],
  "avoid": [],
  "best_reels": [],
- "formats": []
+ "formats": [],
+ "rising": [],
+ "declining": []
 }

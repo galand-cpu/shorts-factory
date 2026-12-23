@@ -23,7 +23,6 @@ import re
 import time
 import urllib.error
 import urllib.parse
-import urllib.request
 
 from .pages import DATA
 
@@ -39,8 +38,8 @@ class Skip(Exception):
 
 
 def _get(url: str, timeout: int = 40) -> dict:
-    with urllib.request.urlopen(url, timeout=timeout) as r:
-        return json.loads(r.read() or b"null")
+    from . import net
+    return net.get(url, timeout)      # refuses any host that is not free and official
 
 
 def _cached(kind: str, payload: dict, hours: float):
@@ -81,14 +80,16 @@ def _graph(path: str, brand: str, what: str, **q) -> dict:
 
 
 def licensed(brand: str, query: str = "", audio_type: str = "music", hours: float = 6) -> list[dict]:
-    """Instagram Audio API: tracks authorised for third-party use. Empty query = what is trending now."""
+    """Instagram Audio API: the tracks it returns to OUR account for this search - Meta says these are "authorized for
+    third party use" and the selection differs from the app; it is not the whole library. Empty query = trending.
+    Order of the trending list is kept (position = rank). is_ads_eligible is kept for commercial pages."""
     _, uid = _keys(brand)
     f, hit = _cached(f"igaudio-{brand}", {"q": query, "t": audio_type}, hours)
     if hit is not None:
         return hit
     r = _graph("ig_audio", brand, "licensed music", audio_type=audio_type, user_id=uid, **({"search_query": query} if query else {}))
     return _store(f, [{"audio_id": str(x.get("audio_id", "")), "title": x.get("title", ""), "artist": x.get("display_artist") or x.get("ig_username") or "",
-                       "seconds": round((x.get("duration_in_ms") or 0) / 1000), "type": audio_type, "query": query,
+                       "seconds": round((x.get("duration_in_ms") or 0) / 1000), "type": audio_type, "query": query, "ads_eligible": x.get("is_ads_eligible"),
                        "link": x.get("on_platform_audio_preview_link") or f"https://www.instagram.com/reels/audio/{x.get('audio_id')}/"}
                       for x in (r.get("audio") or r.get("data") or []) if x.get("audio_id")])
 

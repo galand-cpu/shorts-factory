@@ -1,11 +1,11 @@
 {
-  "_about": "Instagram Trend Intelligence Engine ($0 budget): one profile per Instagram page. A page is researched when its Instagram keys exist (IG_USER_ID / IG_USER_ID_<BRAND>); a new page gets a profile written automatically (worker/trends/pages.py). seed_competitors = accounts the owner names; more are suggested weekly and verified by Business Discovery. attach_music: false = recommendations only; true = the licensed track is attached when the page's Reels post (owner's approval).",
+  "_about": "Instagram Trend Intelligence Engine ($0 budget): one profile per Instagram page. A page is researched when its Instagram keys exist (IG_USER_ID / IG_USER_ID_<BRAND>); a new page gets a profile written automatically (worker/trends/pages.py). seed_competitors = accounts the owner names; more are suggested weekly and verified by Business Discovery. attach_music: false = recommendations only; true = the licensed track is attached when the page's Reels post (owner's approval). research = the free sources each page's daily topic research uses (worker/trends/research.py). commercial: true = business page; only ads-eligible tracks may be attached.",
   "pages": {
     "ntm": {
       "name": "Notice the Mind",
       "handle": "noticethemind",
       "niche": "psychology",
-      "sub_niche": "everyday psychology facts and cognitive biases explained with simple stick-figure animation",
+      "sub_niche": "psychology, human behaviour, relationships, emotional intelligence, manipulation awareness and personal psychology",
       "keywords": [
         "psychology facts",
         "cognitive bias",
@@ -25,7 +25,17 @@
         "habit",
         "emotion",
         "neuroscience",
-        "mental"
+        "mental",
+        "relationship",
+        "manipulation",
+        "gaslighting",
+        "narcissist",
+        "attachment",
+        "emotional intelligence",
+        "toxic",
+        "trauma",
+        "personality",
+        "social"
       ],
       "music_queries": [
         "lofi",
@@ -36,13 +46,43 @@
       "mood": "curious, calm, a little playful",
       "has_voice": true,
       "seed_competitors": [],
-      "attach_music": false
+      "attach_music": false,
+      "research": {
+        "youtube": [
+          "psychology facts",
+          "manipulation tactics psychology",
+          "emotional intelligence",
+          "relationship psychology",
+          "human behavior psychology",
+          "dark psychology awareness"
+        ],
+        "stackexchange": [
+          "psychology"
+        ],
+        "wikipedia": [
+          "Gaslighting",
+          "Emotional intelligence",
+          "Attachment theory",
+          "Narcissistic personality disorder",
+          "Cognitive bias",
+          "Dark triad",
+          "Impostor syndrome",
+          "Manipulation (psychology)"
+        ],
+        "news": [
+          "psychology study behavior",
+          "relationships psychology research",
+          "emotional intelligence",
+          "manipulation tactics"
+        ],
+        "gdelt": []
+      }
     },
     "mot": {
       "name": "Unstoppable Steps",
       "handle": "theunstoppablesteps",
       "niche": "motivation",
-      "sub_niche": "almost wordless motivational stick-figure animation: discipline, patience, small steps",
+      "sub_niche": "motivation, discipline, confidence, consistency, resilience, self-improvement and personal development (almost wordless stick-figure films)",
       "keywords": [
         "motivation animation",
         "discipline motivation",
@@ -61,7 +101,12 @@
         "habits",
         "focus",
         "stickman",
-        "animation"
+        "animation",
+        "confidence",
+        "resilience",
+        "comeback",
+        "personal development",
+        "self-improvement"
       ],
       "music_queries": [
         "cinematic piano",
@@ -74,19 +119,45 @@
       "seed_competitors": [
         "moonshotmotion"
       ],
-      "attach_music": false
+      "attach_music": false,
+      "research": {
+        "youtube": [
+          "discipline motivation",
+          "self improvement",
+          "consistency motivation",
+          "resilience story",
+          "confidence motivation",
+          "comeback story motivation"
+        ],
+        "stackexchange": [],
+        "wikipedia": [
+          "Self-discipline",
+          "Psychological resilience",
+          "Habit",
+          "Growth mindset",
+          "Procrastination",
+          "Stoicism",
+          "Self-confidence"
+        ],
+        "news": [
+          "comeback story athlete",
+          "self improvement habits study",
+          "resilience story"
+        ],
+        "gdelt": []
+      }
     },
     "cpf": {
       "name": "CanPolymer",
       "handle": "canpolymer",
       "niche": "manufacturing",
-      "sub_niche": "plastics and resin sourcing for manufacturers: PP and PE, factory life, purchasing and negotiation stories",
+      "sub_niche": "polypropylene (PP), polyethylene (PE), FIBC bulk bags, industrial packaging, plastics manufacturing, procurement and commodity markets",
       "keywords": [
-        "plastic manufacturing",
+        "FIBC bulk bags",
+        "polypropylene manufacturing",
+        "plastic packaging industry",
         "injection molding",
-        "factory process",
-        "plastic recycling",
-        "how it's made factory"
+        "resin procurement"
       ],
       "relevance": [
         "plastic",
@@ -100,7 +171,17 @@
         "extrusion",
         "machine",
         "industrial",
-        "production"
+        "production",
+        "polypropylene",
+        "polyethylene",
+        "fibc",
+        "bulk bag",
+        "packaging",
+        "procurement",
+        "resin",
+        "commodity",
+        "supply chain",
+        "woven"
       ],
       "music_queries": [
         "corporate",
@@ -111,7 +192,39 @@
       "mood": "focused, documentary, quiet tension",
       "has_voice": true,
       "seed_competitors": [],
-      "attach_music": false
+      "attach_music": false,
+      "commercial": true,
+      "research": {
+        "youtube": [
+          "FIBC bulk bag",
+          "polypropylene production",
+          "plastic manufacturing process",
+          "industrial packaging",
+          "resin prices market",
+          "injection molding"
+        ],
+        "stackexchange": [
+          "engineering"
+        ],
+        "wikipedia": [
+          "Polypropylene",
+          "Polyethylene",
+          "Flexible intermediate bulk container",
+          "High-density polyethylene",
+          "Injection moulding"
+        ],
+        "news": [
+          "polypropylene prices",
+          "polyethylene market",
+          "FIBC bulk bags",
+          "plastic resin procurement",
+          "packaging industry plastics",
+          "plastics tariffs"
+        ],
+        "gdelt": [
+          "polypropylene"
+        ]
+      }
     }
   }
 }

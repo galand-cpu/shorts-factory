@@ -1,10 +1,13 @@
-# Instagram Trend Intelligence Engine (docs/TRENDS.md): daily research for every connected Instagram page.
-# Publishes nothing: it writes data/trends/<page>/ (reports, audio database) that the factory reads before posting.
+# Niche + audio research for every connected Instagram page (docs/TRENDS.md). $0: free official sources only.
+# Publishes nothing: it writes data/trends/ and data/research/ (reports, ideas for approval, audio database).
 name: trends
 
 on:
   schedule:
     - cron: "40 11 * * *"      # 6:40 AM Toronto, before the day's posts
+  push:                          # test runs from the feature branch (this branch disappears after merge)
+    branches: [ig-trends]
+    paths: ["worker/trends/**", "brand/trends/**", ".github/workflows/trends.yml"]
   workflow_dispatch:
     inputs:
       pages:
@@ -38,14 +41,14 @@ jobs:
         env:
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
-        run: python -m ci.trends ${{ inputs.pages }}
+        run: python -m ci.trends ${{ inputs.pages || '' }}
       - name: Save the trend data
         if: always()
         run: |
           rm -rf config/secrets
           git config user.name "factory-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/trends brand/trends
+          git add -A data/trends data/research brand/trends
           git diff --cached --quiet && exit 0
           git commit -q -m "trends: daily research ${{ github.run_id }}"
           for i in 1 2 3 4 5; do

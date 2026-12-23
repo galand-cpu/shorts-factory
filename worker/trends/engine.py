@@ -194,7 +194,10 @@ def research(brand: str, prof: dict, ask=None, week_day: int | None = None) -> d
     # 1. licensed + trending music (automatic)
     for q in [""] + prof.get("music_queries", []):
         try:
-            for t in sources.licensed(brand, q):
+            got_l = sources.licensed(brand, q)
+            if q == "":
+                trend_positions(brand, [t["audio_id"] for t in got_l])
+            for t in got_l:
                 old = lic.get(t["audio_id"], {})
                 lic[t["audio_id"]] = {**t, "first_seen": old.get("first_seen", today()), "last_seen": today(),
                                       "queries": sorted(set(old.get("queries", [])) | {q or "trending"}),
@@ -254,6 +257,7 @@ def research(brand: str, prof: dict, ask=None, week_day: int | None = None) -> d
     match_licensed(brand, sounds, lic)
 
     # 5. analyse
+    _BRAND["current"] = brand
     cut = (date.today() - timedelta(days=KEEP_DAYS)).isoformat()
     reels = sorted((r for r in reels if (r.get("posted") or r["seen"])[:10] >= cut), key=lambda r: -r["plays"])[:3000]
     stats = sound_stats(sounds)
@@ -265,12 +269,43 @@ def research(brand: str, prof: dict, ask=None, week_day: int | None = None) -> d
               "emerging": [dict(key=k, **s) for k, s in stats.items() if s["emerging"]][:10],
               "recurring": sorted((dict(key=k, **s) for k, s in stats.items() if s["recurring"]), key=lambda s: (-s["competitor_reels"], -len(s["sources"])))[:10],
               "avoid": [dict(key=k, **s) for k, s in stats.items() if s["saturated"]][:10],
-              "best_reels": best, "formats": formats(best, ask)}
+              "best_reels": best, "formats": formats(best, ask),
+              "rising": [dict(audio_id=a, title=t["title"], artist=t["artist"], url=t.get("link", ""), licensed=True) for a, t in lic.items() if movement(brand, a) == "rising"][:10],
+              "declining": [dict(audio_id=a, title=t["title"], artist=t["artist"], url=t.get("link", ""), licensed=True) for a, t in lic.items() if movement(brand, a) in ("declining", "dropped")][:10]}
     for f, x in (("reels", reels), ("creators", creators), ("candidates", cands), ("sounds", sounds), ("licensed", lic), ("latest", latest)):
         _save(d / f"{f}.json", x)
     (d / "reports").mkdir(parents=True, exist_ok=True)
     (d / "reports" / f"{today()}.md").write_text(report(brand, prof, latest), encoding="utf-8")
     return latest
+
+
+_BRAND = {"current": ""}
+
+
+def brand_of(_lic) -> str:
+    return _BRAND["current"]
+
+
+def trend_positions(brand: str, ids: list[str]) -> None:
+    """Keep each day's order of Instagram's trending list for this page: the history behind rising / declining."""
+    f = DATA / brand / "trending_history.json"
+    h = _load(f, {})
+    h[today()] = ids[:50]
+    _save(f, {k: h[k] for k in sorted(h)[-60:]})
+
+
+def movement(brand: str, aid: str) -> str:
+    """rising / declining / steady / new, comparing today's trending position with 3+ days ago (COMPUTED from the API's order)."""
+    h = _load(DATA / brand / "trending_history.json", {})
+    days = sorted(h)
+    if not days or aid not in h[days[-1]]:
+        return "dropped" if any(aid in h[d] for d in days[-4:-1]) else ""
+    now = h[days[-1]].index(aid)
+    older = [h[d].index(aid) for d in days[:-1][-7:-2] if aid in h[d]]
+    if not older:
+        return "new" if len(days) > 1 else ""
+    then = sum(older) / len(older)
+    return "rising" if now < then - 2 else "declining" if now > then + 2 else "steady"
 
 
 def top_audio(stats: dict, lic: dict, prof: dict) -> list[dict]:
@@ -288,14 +323,18 @@ def top_audio(stats: dict, lic: dict, prof: dict) -> list[dict]:
             continue
         mood = bool(set(t.get("queries", [])) & set(prof.get("music_queries", [])))
         sc = 1 + min(t.get("trending_days", 0), 5) * .6 + (1 if mood else 0)
+        mv = movement(brand_of(lic), aid)
+        sc += {"rising": 1.5, "declining": -1.5}.get(mv, 0)
         rows.append({"audio_id": aid, "key": aid, "score": round(sc, 1), "title": t["title"], "artist": t["artist"], "licensed": True, "url": t.get("link", ""),
-                     "sources": ["instagram_audio_api"], "emerging": False, "competitor_reels": 0, "seconds": t.get("seconds")})
+                     "sources": ["instagram_audio_api"], "emerging": False, "competitor_reels": 0, "seconds": t.get("seconds"),
+                     "ads_eligible": t.get("ads_eligible"), "movement": mv})
     return sorted(rows, key=lambda r: -r["score"])
 
 
 def report(brand: str, prof: dict, L: dict) -> str:
     def line(s):
-        tag = "licensed - can be attached automatically" if s.get("licensed") or s.get("licensed_id") else "add by hand in the app"
+        tag = (f"returned by Instagram's Audio API as authorized for third-party use{'' if s.get('ads_eligible') is None else (', ads-eligible' if s.get('ads_eligible') else ', NOT ads-eligible')}"
+               if s.get("licensed") or s.get("licensed_id") else "not found in what the Audio API returns to us - add by hand in the app if the app allows it")
         return f"- **{s.get('title')}** — {s.get('artist') or '?'} · {tag} · sources: {', '.join(s.get('sources') or []) or '-'} · {s.get('url') or s.get('link') or ''}"
     need = [r for r in L["best_reels"] if not r.get("audio")][:5]
     out = [f"# {prof['name']} — Instagram trend report {L['date']}", f"Niche: {prof['niche']} — {prof['sub_niche']}. Mood: {prof.get('mood')}.", "",
@@ -311,7 +350,39 @@ def report(brand: str, prof: dict, L: dict) -> str:
            f"Add what you see to data/trends/inbox.csv (or tell Claude and it adds them). Page = {brand} or all."] + [f"- {k}: {v}" for k, v in MANUAL_LINKS.items()] + (
            ["- Which sound do these top competitor Reels use? (source competitor_reel)"] + [f"  - {r['url']}" for r in need] if need else []) + [
            "", "## Run log"] + [f"- {x}" for x in L["log"]] + ["- cost: $0 (free official APIs and manual notes only)"]
-    return "\n".join(out) + "\n"
+    return "\n".join(out[:2] + research_section(L) + out[2:] + health_section(L)) + "\n"
+
+
+def research_section(L: dict) -> list[str]:
+    R = L.get("research")
+    if not R:
+        return []
+    out = ["", "## Content ideas for your approval (nothing is published)",
+           "Each idea cites real evidence. VERIFIED = numbers published by the source; relevance and audience are the AI's ESTIMATE."]
+    for n, i in enumerate(R.get("ideas", []), 1):
+        out += [f"### {n}. {i['title']}", f"- angle: {i['angle']}", f"- why now: {i['why']}", f"- who it helps: {i['audience']}",
+                f"- hooks: " + " | ".join(i.get("hooks", [])), f"- story: {i['story']} · format: {i['format']}",
+                f"- verified signal: {i['signal']['verified_views_in_cited_videos']:,} views in the cited videos ({', '.join(i['signal']['cited_sources'])})"] + [
+                f"  - {e['id']} {e['source']} {e['date']}: {e['title']} · {e['url']}" + (f" · {', '.join(f'{k} {v:,}' for k, v in e['metrics_verified'].items())}" if e["metrics_verified"] else "")
+                for e in i["evidence"]]
+    if not R.get("ideas"):
+        out.append("- no ideas today (no evidence, or the AI route was unavailable) - nothing is made up to fill the gap")
+    out += ["", "## Most-viewed niche videos (YouTube, verified)"] + ([f"- {v['creator']}: {v['metrics'].get('viewCount', 0):,} views, {v['date']} · {v['title'][:90]} · {v['url']}" for v in R.get("top_videos", [])] or ["- none today"])
+    out += ["", "## Questions people ask (verified quotes / titles)"] + ([f"- {q[:160]}" for q in R.get("questions", [])] or ["- none today"])
+    out += ["", "## Interest (Wikipedia pageviews: verified counts, computed trend)"] + ([f"- {e['title']}: {e['metrics']['views_last_7_days']:,} views in 7 days, trend x{e['computed']['trend_ratio']} vs the 3 weeks before" for e in R.get("interest", [])] or ["- none"])
+    out += ["", "## News and trending searches (headlines with dates and links; no metrics)"] + ([f"- {e.get('date') or '?'} {e['source']}: {e['title'][:120]} · {e['url']}" for e in R.get("news", [])] or ["- none today"])
+    t = R.get("topics", {})
+    out += ["", f"## Emerging terms (computed from {t.get('days_of_history', 0)} day(s) of evidence history)"] + ([f"- {x['term']}: {x['recent_per_day']}/day lately vs {x['before_per_day']}/day before" for x in t.get("emerging_terms", [])] or ["- needs more days of history"])
+    out += ["", "## Formats of the most-viewed niche videos (computed from verified numbers)"] + [f"- {x}" for x in R.get("formats", []) or ["- none"]]
+    out += ["", "## Research log"] + [f"- {x}" for x in R.get("log", [])]
+    return out
+
+
+def health_section(L: dict) -> list[str]:
+    H = L.get("health") or {}
+    if not H:
+        return []
+    return ["", "## Keys and permissions (checked today)"] + ([f"- ⚠ {x}" for x in H.get("problems", [])] or ["- all keys answer; nothing expires within 14 days"])
 
 
 # ------------------------------------------------------------------ before a video posts
@@ -343,8 +414,11 @@ def recommend(brand: str, topic: str = "", mood: str = "", seconds: float = 30, 
         if secs and secs < seconds * .8:      # too short to cover the video
             continue
         vol = {"audio_volume": 18, "video_volume": 100} if voice else {"audio_volume": 45, "video_volume": 85}
-        opts.append({**{k: p.get(k) for k in ("audio_id", "title", "artist", "url", "score", "emerging", "sources")}, "role": "background" if voice else "primary",
-                     "attach": bool(p.get("licensed") and p.get("audio_id")), **vol,
+        commercial_ok = not prof.get("commercial") or p.get("ads_eligible") is True      # a business page needs tracks cleared for commercial (ads) use
+        opts.append({**{k: p.get(k) for k in ("audio_id", "title", "artist", "url", "score", "emerging", "sources", "ads_eligible")}, "role": "background" if voice else "primary",
+                     "attach": bool(p.get("licensed") and p.get("audio_id") and commercial_ok), **vol,
+                     "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance"
+                               + ("" if commercial_ok else "; NOT marked ads-eligible, so not attached on this business page"),
                      "how": "attached automatically when this page's attach_music is on" if p.get("licensed") else
                             f"add by hand in the Instagram app: search '{p.get('title')}' by {p.get('artist') or 'unknown'} ({p.get('url')})",
                      "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"})
@@ -359,11 +433,24 @@ def remember_used(brand: str, audio_id: str) -> None:
     _save(f, (_load(f, []) + [audio_id])[-50:])
 
 
-def run_all(ask=None) -> dict:
+def run_all(ask=None, with_research: bool = True, only: list[str] | None = None) -> dict:
+    import os
+    from . import health, research as R
     out = {}
-    for brand, prof in pages(ask=ask).items():
+    allp = pages(ask=ask)
+    if only:
+        allp = {k: v for k, v in allp.items() if k in only}
+    try:
+        H = health.check(list(allp), notify=bool(os.environ.get("GITHUB_ACTIONS")))
+    except Exception as e:  # noqa: BLE001
+        H = {"problems": [f"key check failed: {type(e).__name__}"]}
+    for brand, prof in allp.items():
         try:
             out[brand] = research(brand, prof, ask)
+            if with_research and prof.get("research"):
+                out[brand]["research"] = R.run(brand, prof, ask)
+            out[brand]["health"] = {"problems": [x for x in H.get("problems", []) if x.startswith(brand + ":") or x.startswith("YouTube")]}
+            (DATA / brand / "reports" / f"{today()}.md").write_text(report(brand, prof, out[brand]), encoding="utf-8")
             print(f"trends {brand}: {len(out[brand]['top_audio'])} audio options; " + " | ".join(out[brand]["log"]), flush=True)
         except Exception as e:  # noqa: BLE001 - one page failing never stops the others
             print(f"trends {brand} failed: {type(e).__name__}: {str(e)[:300]}", flush=True)

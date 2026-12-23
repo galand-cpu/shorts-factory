@@ -1,4 +1,4 @@
-"""Daily Instagram trend research ($0): python -m ci.trends [page ...]
+"""Daily niche + audio research for every Instagram page ($0; nothing is published): python -m ci.trends [page ...]
 Add a sound you saw by hand: python -m ci.trends add <page|all> <source> "<sound>" ["<artist>"] ["<link>"] [rank] [uses]
   sources: edits, instagram_app, tiktok_cc, snaplytics, competitor_reel, other"""
 import sys
@@ -24,11 +24,5 @@ def ask(request: dict) -> str:
 
 if __name__ == "__main__":
     t = time.time()
-    only = sys.argv[1:]
-    if only:
-        allp = engine.pages(ask=ask)
-        for b in only:
-            engine.research(b, allp[b], ask)
-    else:
-        engine.run_all(ask=ask)
+    engine.run_all(ask=ask, only=sys.argv[1:] or None)
     print(f"trend research done in {time.time() - t:.0f} s (cost $0)")
