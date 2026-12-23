@@ -6,6 +6,7 @@ Refuses unless: the episode passed QA (qa.json pass), the script passed the A+ e
 in script.json), and the YouTube login belongs to the Little Orbit channel. Owner 2026-12-23: post automatically.
 Times (Toronto): Short 1 at 12:00, the episode at 17:00, Short 2 at 19:00, on the next day those times are free."""
 import json
+import os
 import subprocess
 import sys
 from datetime import datetime, timedelta
@@ -26,6 +27,9 @@ def creds():
     if not c.valid:
         c.refresh(Request())
     return c
+
+
+EPISODE_HOUR = {"first": 17, "second": 10}      # 2 long episodes a day: 5 PM (with the 2 Shorts at noon and 7 PM) and 10 AM
 
 
 def when(hour: int) -> str:
@@ -97,7 +101,7 @@ if __name__ == '__main__':
     if not items or items[0]["id"] != CHANNEL:
         raise SystemExit("not uploaded: the YouTube login is not the Little Orbit channel")
     tags = ["Little Orbit", "kids cartoon", "cartoons for kids", "learning for kids", "preschool", sc.get('place', ''), "3D animation", "kids songs", "science for kids"]
-    out = {"episode": put(yt, ep / 'final.mp4', f"{sc['title']} | Little Orbit", description(sc), tags, when(17), thumbnail(ep, sc['title']))}
+    out = {"episode": put(yt, ep / 'final.mp4', f"{sc['title']} | Little Orbit", description(sc), tags, when(EPISODE_HOUR[os.environ.get("ORBIT_SLOT", "first")]), thumbnail(ep, sc['title']))}
     meta = {x['kind']: x for x in json.loads((ep / 'shorts.json').read_text()) } if (ep / 'shorts.json').exists() else {}
     for kind, hour in (('game', 12), ('song', 19)):
         f = next(shorts_dir.rglob(f"short-{kind}.mp4"), None)

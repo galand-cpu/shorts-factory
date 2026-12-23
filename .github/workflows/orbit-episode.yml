@@ -11,7 +11,8 @@ on:
     paths: ["orbit/episode.json"]
   workflow_dispatch:
   schedule:
-    - cron: "5 8 * * *"      # 3:05 AM Toronto, right after the free Gemini allowance resets (runs from main only)
+    - cron: "5 8 * * *"      # 3:05 AM Toronto, right after the free Gemini allowance resets: episode (5 PM) + 2 Shorts
+    - cron: "5 16 * * *"     # 11:05 AM Toronto: a second long episode only (goes up 10 AM next day), no Shorts
 
 permissions:
   contents: read
@@ -154,6 +155,7 @@ jobs:
 
   shorts:
     needs: build
+    if: ${{ github.event.schedule != '5 16 * * *' }}      # the second daily run makes a long episode only
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
@@ -204,6 +206,7 @@ jobs:
         env: { YT_TOKEN_ORBIT: "${{ secrets.YT_TOKEN_ORBIT }}" }
         run: mkdir -p config/secrets && printf '%s' "$YT_TOKEN_ORBIT" > config/secrets/youtube-token-orbit.json
       - run: python -m orbit.pipeline.upload ep shorts
+        env: { ORBIT_SLOT: "${{ github.event.schedule == '5 16 * * *' && 'second' || 'first' }}" }
       - name: Remember this episode so the next ones are different
         run: |
           python - <<'PY'
