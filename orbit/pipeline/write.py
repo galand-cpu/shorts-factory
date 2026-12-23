@@ -40,21 +40,22 @@ LEADS = [['zoomi'], ['kiko', 'pip'], ['tumble'], ['bolt'], ['pip'], ['kiko'], ['
 BIBLE = """THE CREW (never change them):
 - Captain Zoomi: brave 7-year-old girl, the leader, orange suit. Catchphrase "Orbit Crew, let's launch!"
 - Kiko: curious 8-year-old boy inventor, yellow, goggles. "Let me build it!"
-- Tumble: big gentle goofy purple bear, slow and kind, loves snacks. "Tumble's got it!" RUNNING GAG every episode 2-3 times: he wobbles and falls on his back, laughs "I'm okay!" and the crew giggles.
+- Tumble: big gentle goofy purple bear, slow and kind, loves snacks. "Tumble's got it!" RUNNING GAG exactly 2 times per episode, and the two falls must be DIFFERENT and caused by the place (slips on ice, bounces off a giant mushroom, sinks in soft sand, a wave splashes him...): he falls on his back, laughs "I'm okay!" and the crew giggles.
 - Pip: tiny squeaky giggly green alien. "Pip-pip hooray!"
 - Bolt: small cheerful teal robot with a screen, scans things. "Beep boop! Scanning... found it!" He runs the viewer games.
 - Professor Hoot: wise British owl with glasses, lives at Orbit Station, gives the Orbit Fact. "Hoo-hoo! Here's an Orbit Fact!"
 - Dot: sweet 5-year-old firefly girl, easily amazed, glows.
 - Narrator (who "narr"): warm storyteller, a few short lines only.
 - who "crew" = everyone in the scene says it together.
-Orbit Station is their home in space; the Star Hopper is their rocket."""
+Orbit Station is their home in space; the Star Hopper is their rocket.
+CATCHPHRASES: each one at most ONCE per episode (Zoomi's at the launch). Never repeat the same phrase or plan-talk; every line should move the story or get a laugh."""
 FORMAT = """EPISODE SHAPE (6-10 minutes, kids watch to the end). Write the scenes in this order:
 1. kind "talk", set "station": Hoot (or the lead) gets a call for help on the big screen; catchphrases; a Tumble gag. 6-10 lines. Give "screen2" = the place's name (max 14 letters).
 2. kind "launch": 3-5 lines, line 1 is the countdown "Three, two, one, blast off!" (or similar), then the crew cheering in the bumpy ride, then Bolt says they are arriving.
 3. kind "fly": 1-2 narrator lines about the journey.
 4. kind "talk" at the mission place (set = the place), "landing": true, the guest in "enter": meet the guest and the problem. 10-16 lines.
 5. kind "talk" at the place: the first try goes wrong (funny, never scary), Tumble falls, the crew thinks. 8-14 lines.
-6. kind "game" at the place: Bolt asks the viewer 3 questions (shapes, counting, colours, letters or Moon shapes), each answered by the crew after the pause. 7-10 lines.
+6. kind "game" at the place: the crew needs the viewer's help for the MISSION: Bolt asks the viewer 3 questions that are part of solving the problem and about the episode's idea (e.g. "How many shells does Shelly need?" with count:4, "Which shape is a snowflake's middle?" with shape:..., "What colour glows in the dark cave?" with color:...). His screen can only show shapes, a number of dots, colours, a letter, a number or a Moon shape: pick the ones that fit the idea. Each is answered by the crew after the pause. 7-10 lines.
 7. kind "talk" at the place: the crew solves the problem with each member's skill; the guest is happy; show the idea so kids can SEE it. 10-16 lines.
 8. kind "song" at the place: 1 lead-in line, then 4 sing-along lines (sing: true, who "crew", max 7 words each, rhyming, on the theme of the episode).
 9. kind "fact": Hoot gives ONE true, simple fact about the idea in 2-3 lines; "facts" = 1-2 short on-screen versions (max 34 letters each).
@@ -164,7 +165,8 @@ Return JSON only."""
 def draft(p: dict, plan: dict | None, notes: str = "", old: dict | None = None) -> tuple[dict, dict]:
     """One full draft: a plan (or the given one) and the scenes in small batches."""
     if plan is None:
-        plan = json.loads(gateway({"contents": [{"parts": [{"text": plan_prompt(p)}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": PLAN, "temperature": .95, "maxOutputTokens": 8000}}))
+        lessons = f"\n\nLESSONS FROM THE EDITOR ON EARLIER DRAFTS (avoid these problems in the new plan):\n{notes}" if notes else ""
+        plan = json.loads(gateway({"contents": [{"parts": [{"text": plan_prompt(p, lessons)}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": PLAN, "temperature": .95, "maxOutputTokens": 8000}}))
         if len(plan.get('scenes') or []) != 11:
             raise Bad(f"the plan needs exactly 11 scenes, it has {len(plan.get('scenes') or [])}")
     done = []
@@ -173,7 +175,7 @@ def draft(p: dict, plan: dict | None, notes: str = "", old: dict | None = None) 
         if notes and old:
             prev = "\n".join(f"Scene {i + 1}:\n" + "\n".join(f"  {l['who']}: {l['text']}" for l in sc['lines']) for i, sc in enumerate(old['shots'][a:b]))
             note = f"\n\nTHE EDITOR'S NOTES ON THE LAST DRAFT (fix them, keep what works):\n{notes}\n\nTHE LAST DRAFT OF THESE SCENES:\n{prev}"
-        got = json.loads(gateway({"contents": [{"parts": [{"text": batch_prompt(p, plan, a, b, done, note)}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": BATCH, "temperature": .5 if notes else .9, "maxOutputTokens": 8000}}))
+        got = json.loads(gateway({"contents": [{"parts": [{"text": batch_prompt(p, plan, a, b, done, note)}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": BATCH, "temperature": .5 if notes and old else .9, "maxOutputTokens": 8000}}))
         scs = sorted(got.get('scenes') or [], key=lambda x: x.get('n', 0))
         if len(scs) < b - a:
             raise Bad(f"scenes {a + 1}-{b} came back incomplete ({len(scs)} of {b - a})")
@@ -306,6 +308,8 @@ THE IDEA IT TEACHES: {ep['idea']}. THE FACT: {ep['fact']}
 SCRIPT:
 {script}
 
+FORMAT LIMITS (do not mark down for these, they are the show's design): the viewer game's screen can only show shapes, a number of dots, colours, a letter, a number or a Moon shape, so judge whether the questions are part of the mission and fit the idea; Tumble's two falls are the show's signature gag, so judge whether they are fresh and different, not that they exist.
+
 Score 1-10: story (a clear problem, tries, a satisfying fix, kids want to know what happens next), fun (real jokes, gags, surprises a child laughs at), kids (simple words, short lines, understood when heard once, kind and safe), learn (the true idea is shown so a child can SEE and remember it, the viewer games are easy and fun), characters (each crew member acts like themselves, the leaders drive the story, the guest is lovable).
 "wrong" = statements a science teacher would call FALSE (not jokes or pretend play). "unsafe" = anything a child could copy and get hurt, or anything scary. Leave them empty when there is none.
 "fix" = the three most useful changes, concrete, max 60 words."""}]}],
@@ -344,8 +348,8 @@ def write(seed=None, tries: int = 6) -> dict:
         if ed and (best is None or sc > best[0]):
             best = (sc, ep)
         notes, fixes = problems, fixes + 1
-        if last is None or fixes >= 3 or "plan" in problems:      # start over with a new plan
-            plan, last, notes, fixes = None, None, "", 0
+        if last is None or fixes >= 3:      # start over with a new plan, keeping the editor's lessons
+            plan, last, fixes = None, None, 0
     raise Bad(f"no A+ Little Orbit script after {tries} tries: {problems}" + (f" (best scored {best[0]}/50)" if best else ""))
 
 
