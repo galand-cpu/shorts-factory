@@ -60,7 +60,7 @@ BRANDS = {
 SKIN = {"cpf": "cpfx"}      # brand/story/cpf.js is CanPolymer's thriller world; its explainer look lives in cpfx.js
 ICONS = ("brain heart phone clock coin chat bulb magnet shield scale chart eye lock house person people star check cross bolt moon sun cup book target "
          "hourglass mask fire cloud dumbbell calendar mail question arrow gift robot chip city car drone rocket globe gear battery dna wifi plane satellite "
-         "solar atom vr arm search warning leaf water hand server money").split()
+         "solar atom vr arm search warning leaf water hand server money pellets bag molder bottle cap film pipe truck thermo certificate").split()
 MOODS = {"calm", "happy", "sad", "worried", "angry", "shocked", "thinking", "embarrassed", "confident", "love"}
 # A+ rule: a scene that is not about the subject is a wrong picture (a robot in a medicine video). These scenes are only
 # used for these pillars; every other view (title, icon, person, chart, steps ...) works for any subject.
@@ -370,6 +370,18 @@ def _meta(brand: str) -> dict:
     return {"title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR}}
 
 
+def _draft(brand: str, ask, form: str, topic: dict, head: str, problems: str) -> dict:
+    """One draft from the model (Short in one call; long video outline + chapters)."""
+    if form != "short":
+        return _write_long(brand, ask, topic, head, problems)
+    schema = {"type": "OBJECT", "required": ["title", "description", "tags", "lines"], "propertyOrdering": ["title", "lines", "description", "tags"],
+              "properties": {**_meta(brand), "lines": {"type": "ARRAY", "items": _line_schema(brand)}}}
+    text = _rules(brand, form) + "\n" + head + """
+Write a YouTube Short. "title": max 60 characters, a curiosity title in one of the proven patterns. "description": 2 sentences, no hashtags. "tags": 6 single words.""" + (
+        f"\n\nYour last draft was rejected. Fix: {problems}" if problems else "")
+    return json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .9 if not problems else .7}}))
+
+
 def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
     """A checked script. ask(request) -> the model's text (the gateway to the free model)."""
     topic = pick_topic(brand, form)
@@ -378,21 +390,25 @@ def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
     problems, best = "", None
     tries = tries or (4 if form == "short" else 3)
     for n in range(tries):
-        if form == "short":
-            schema = {"type": "OBJECT", "required": ["title", "description", "tags", "lines"], "propertyOrdering": ["title", "lines", "description", "tags"],
-                      "properties": {**_meta(brand), "lines": {"type": "ARRAY", "items": _line_schema(brand)}}}
-            text = _rules(brand, form) + "\n" + head + """
-Write a YouTube Short. "title": max 60 characters, a curiosity title in one of the proven patterns. "description": 2 sentences, no hashtags. "tags": 6 single words.""" + (
-                f"\n\nYour last draft was rejected. Fix: {problems}" if problems else "")
-            s = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .9 if not problems else .7}}))
-        else:
-            s = _write_long(brand, ask, topic, head, problems)
+        try:
+            s = _draft(brand, ask, form, topic, head, problems)
+        except Exception as e:  # noqa: BLE001 - a slow or failing AI on a later try must not throw away a checked 7/10 draft
+            if not best:
+                raise
+            print(f"{brand} {form} try {n + 1}: the AI stopped answering ({str(e)[:120]}); using the best checked draft", flush=True)
+            break
         s.update(brand=brand, explain=form, topic=topic["id"], pillar=topic.get("pillar", ""), slug=re.sub(r"[^a-z0-9]+", "-", str(s.get("title", "")).lower()).strip("-")[:60])
         _true_numbers(s, topic)
         _fit_views(s, topic)
         bad = _validate(s, brand, form)
         if not bad:
-            score, notes = critic(s, brand, topic, ask)
+            try:
+                score, notes = critic(s, brand, topic, ask)
+            except Exception as e:  # noqa: BLE001 - same rule: keep the best checked draft
+                if not best:
+                    raise
+                print(f"{brand} {form} try {n + 1}: the editor could not answer ({str(e)[:120]}); using the best checked draft", flush=True)
+                break
             s["editor"] = score
             if score >= B_FLOOR and score > (best or {}).get("editor", 0):
                 best = json.loads(json.dumps(s))

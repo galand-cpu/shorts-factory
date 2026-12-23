@@ -55,3 +55,41 @@ assert j["ig_status"] == "waiting"
 j = {"brand": "ntm", "form": "long"}; app._queue_social(j, "now")
 assert j["ig_status"] == "waiting"      # other channels unchanged
 print("CanPolymer search mode: all checks passed")
+
+# plastics icons exist in both the drawing code and the allowed list
+ejs = (ROOT / "brand/story/explain.js").read_text(encoding="utf-8")
+for name in ("pellets", "bag", "molder", "bottle", "cap", "film", "pipe", "truck", "thermo", "certificate"):
+    assert name in explain.ICONS and f"  {name}:()=>" in ejs, name
+
+
+# a 7/10 draft survives when the AI stops answering on a later try (bug seen 2026-12-23: 4, 7, 5, then "too slow" lost the 7)
+def good_lines():
+    views = ["title", "icon", "list", "stat", "steps", "versus", "question", "icon", "chart", "title", "end"]
+    items = {"title": ["Black specks explained", "pellets"], "icon": ["molder", "the barrel"], "list": ["thermo|too hot", "clock|too long"],
+             "stat": ["10 minutes", "the MFI test time"], "steps": ["pellets|feed", "molder|melt", "cap|part"], "versus": ["check|clean", "cross|burnt"],
+             "question": ["Where do specks come from?"], "chart": ["a|1", "b|2"], "end": []}
+    return [{"text": f"Line {i} about black specks in molded caps and what a buyer should check first.", "view": v, "items": items[v]} for i, v in enumerate(views)]
+
+
+calls = {"n": 0}
+def flaky_ask(req):
+    calls["n"] += 1
+    text = req["contents"][0]["parts"][0]["text"]
+    if "toughest editor" in text:
+        return json.dumps({"hook": 7, "clear": 7, "true": 8, "pictures": 7, "payoff": 7, "wrong_pictures": [], "problems": ["could be sharper"]})
+    if calls["n"] > 2:
+        raise RuntimeError("the AI is too slow right now")
+    return json.dumps({"title": "Black specks in molded parts: the causes", "description": "Why black specks appear.", "tags": ["molding"], "lines": good_lines()})
+
+
+explain._validate = lambda s, brand, form: []
+out = explain.write("cpf", flaky_ask, "short")
+assert out["editor"] == 7 and out.get("below_a_plus") and out["description"].endswith(b["quote"]), out.get("editor")
+# with no checked draft yet, the error still reaches the caller (the factory then falls back)
+def dead_ask(req):
+    raise RuntimeError("the AI is too slow right now")
+try:
+    explain.write("cpf", dead_ask, "short"); raise SystemExit("should have raised")
+except RuntimeError:
+    pass
+print("CanPolymer icons + keep-best-draft: all checks passed")
