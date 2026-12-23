@@ -3,13 +3,14 @@
  "date": "2026-12-23",
  "profile": {
   "niche": "manufacturing",
-  "sub_niche": "plastics and resin sourcing for manufacturers: PP and PE, factory life, purchasing and negotiation stories",
+  "sub_niche": "polypropylene (PP), polyethylene (PE), FIBC bulk bags, industrial packaging, plastics manufacturing, procurement and commodity markets",
   "mood": "focused, documentary, quiet tension",
   "has_voice": true
  },
  "competitors": [],
  "log": [
   "licensed music: 67 tracks known",
+  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
@@ -26,7 +27,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 223
+   "seconds": 223,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1579921342191993",
@@ -41,7 +44,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 189
+   "seconds": 189,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "7922415871205451",
@@ -56,7 +61,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 129
+   "seconds": 129,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1090923063181541",
@@ -71,7 +78,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 133
+   "seconds": 133,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1606763111170419",
@@ -86,7 +95,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 63
+   "seconds": 63,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "932486288340954",
@@ -101,7 +112,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 199
+   "seconds": 199,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1379743266787702",
@@ -116,7 +129,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 136
+   "seconds": 136,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "660029496086919",
@@ -131,7 +146,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 215
+   "seconds": 215,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1852688158814799",
@@ -146,7 +163,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 173
+   "seconds": 173,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1510426590204744",
@@ -161,12 +180,16 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 113
+   "seconds": 113,
+   "ads_eligible": null,
+   "movement": ""
   }
  ],
  "emerging": [],
  "recurring": [],
  "avoid": [],
  "best_reels": [],
- "formats": []
+ "formats": [],
+ "rising": [],
+ "declining": []
 }

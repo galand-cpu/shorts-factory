@@ -3,13 +3,14 @@
  "date": "2026-12-23",
  "profile": {
   "niche": "psychology",
-  "sub_niche": "everyday psychology facts and cognitive biases explained with simple stick-figure animation",
+  "sub_niche": "psychology, human behaviour, relationships, emotional intelligence, manipulation awareness and personal psychology",
   "mood": "curious, calm, a little playful",
   "has_voice": true
  },
  "competitors": [],
  "log": [
   "licensed music: 87 tracks known",
+  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
@@ -26,7 +27,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 182
+   "seconds": 182,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "6649404295148094",
@@ -41,7 +44,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 191
+   "seconds": 191,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "2477944699150252",
@@ -56,7 +61,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 176
+   "seconds": 176,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "5513486825393122",
@@ -71,7 +78,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 220
+   "seconds": 220,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "523966117385305",
@@ -86,7 +95,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 128
+   "seconds": 128,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1945352069623138",
@@ -101,7 +112,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 193
+   "seconds": 193,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1033455569449469",
@@ -116,7 +129,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 66
+   "seconds": 66,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "2263439694405407",
@@ -131,7 +146,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 65
+   "seconds": 65,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "1969553887185917",
@@ -146,7 +163,9 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 138
+   "seconds": 138,
+   "ads_eligible": null,
+   "movement": ""
   },
   {
    "audio_id": "388232958426545",
@@ -161,12 +180,16 @@
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 238
+   "seconds": 238,
+   "ads_eligible": null,
+   "movement": ""
   }
  ],
  "emerging": [],
  "recurring": [],
  "avoid": [],
  "best_reels": [],
- "formats": []
+ "formats": [],
+ "rising": [],
+ "declining": []
 }
