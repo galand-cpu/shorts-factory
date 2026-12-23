@@ -22,7 +22,7 @@ concurrency: { group: trends, cancel-in-progress: false }
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150      # the free AI gateway can be busy for a while; GitHub minutes are free on this public repo
     env:
       TZ: America/Toronto
     steps:
