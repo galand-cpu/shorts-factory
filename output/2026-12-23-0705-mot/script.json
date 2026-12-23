@@ -1,0 +1,219 @@
+{
+  "slug": "what-happens-when-you-pass-the-spark",
+  "title": "What happens when you pass the spark",
+  "plot": "candle film: He held one flame. / He gave it away. / His own light stayed the same. / Thousands of fires started by one.",
+  "summary": "Helping someone does not make your own light smaller. Kindness spreads further than you can see.",
+  "description": "A single candle lights a chain of strangers until thousands glow in the dark.\n\nSave this for the day you need it.",
+  "tags": [
+    "spark",
+    "kindness",
+    "chain",
+    "glow",
+    "together"
+  ],
+  "brand": "mot",
+  "hook": "",
+  "people": {
+    "a": {
+      "name": "He"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "He held one flame. / He gave it away. / His own light stayed the same. / Thousands of fires started by one.",
+      "view": "film",
+      "items": []
+    }
+  ],
+  "film": {
+    "scene": "candle",
+    "lit": [
+      -9,
+      3.2,
+      6.6,
+      7.3,
+      7.902,
+      8.42,
+      8.865,
+      9.248,
+      9.577,
+      9.86,
+      10.104,
+      10.313,
+      10.493,
+      10.653,
+      10.813,
+      10.973
+    ],
+    "pull": 11.373,
+    "cam": [
+      [
+        0,
+        1.35,
+        60,
+        -240
+      ],
+      [
+        2.4,
+        1.35,
+        110,
+        -240
+      ],
+      [
+        4.6,
+        1.25,
+        140,
+        -240
+      ],
+      [
+        6.3,
+        1.1,
+        330,
+        -240
+      ],
+      [
+        7.3,
+        0.9600000000000001,
+        650,
+        -260
+      ],
+      [
+        7.902,
+        0.93,
+        880,
+        -260
+      ],
+      [
+        8.42,
+        0.9,
+        1110,
+        -260
+      ],
+      [
+        8.865,
+        0.8700000000000001,
+        1340,
+        -260
+      ],
+      [
+        9.248,
+        0.8400000000000001,
+        1570,
+        -260
+      ],
+      [
+        9.577,
+        0.81,
+        1800,
+        -260
+      ],
+      [
+        9.86,
+        0.78,
+        2030,
+        -260
+      ],
+      [
+        10.104,
+        0.75,
+        2260,
+        -260
+      ],
+      [
+        10.313,
+        0.7200000000000001,
+        2490,
+        -260
+      ],
+      [
+        10.493,
+        0.6900000000000001,
+        2720,
+        -260
+      ],
+      [
+        10.653,
+        0.66,
+        2950,
+        -260
+      ],
+      [
+        10.813,
+        0.6300000000000001,
+        3180,
+        -260
+      ],
+      [
+        10.973,
+        0.62,
+        3410,
+        -260
+      ],
+      [
+        11.572999999999999,
+        0.6,
+        3150,
+        -300
+      ],
+      [
+        14.172999999999998,
+        0.05,
+        1700,
+        -2500
+      ],
+      [
+        17.77,
+        0.045,
+        1700,
+        -2600
+      ]
+    ],
+    "final": 13.97,
+    "total": 17.77
+  },
+  "words": {
+    "open": "He held one flame.",
+    "share": "He gave it away.",
+    "smaller": "His own light stayed the same.",
+    "end": "Thousands of fires started by one."
+  },
+  "sources": [],
+  "words_said": "He held one flame. / He gave it away. / His own light stayed the same. / Thousands of fires started by one.",
+  "ingredients": {
+    "format": "film",
+    "lesson": "share-light",
+    "shape": "candle",
+    "opener": "dark",
+    "cast": "he",
+    "place": "candle",
+    "words_said": "He held one flame. / He gave it away. / His own light stayed the same. / Thousands of fires started by one."
+  },
+  "texts": [
+    {
+      "k": "open",
+      "t": 0.15,
+      "d": 2.4,
+      "say": "He held one flame."
+    },
+    {
+      "k": "share",
+      "t": 2.9,
+      "d": 2.0,
+      "say": "He gave it away."
+    },
+    {
+      "k": "smaller",
+      "t": 5.0,
+      "d": 2.0,
+      "say": "His own light stayed the same."
+    },
+    {
+      "k": "end",
+      "t": 13.37,
+      "d": 4.2,
+      "say": "Thousands of fires started by one.",
+      "gold": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "acetal-vs-polypropylene-stiffness",
+  "title": "Acetal vs Polypropylene: Flexural Modulus Compared",
+  "summary": "Comparing the stiffness of acetal and polypropylene using flexural modulus data.",
+  "description": "Engineers often choose between acetal and polypropylene for structural plastic parts. This video compares their flexural modulus values to help you select the right polymer for your application. Specific values vary by exact grade and testing conditions.",
+  "tags": [
+    "acetal",
+    "polypropylene",
+    "stiffness",
+    "flexural modulus",
+    "engineering plastics"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ISO 178 testing standards"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Need a stiff plastic part? Let us compare acetal and polypropylene flexural modulus.",
+      "show": "Need a stiff plastic part? Let us compare acetal and polypropylene flexural modulus.",
+      "scene": {
+        "type": "hook",
+        "left": "POM",
+        "right": "PP",
+        "sub": "Stiffness showdown",
+        "unit": "GPa",
+        "value": "2.8"
+      }
+    },
+    {
+      "id": "body1",
+      "say": "Acetal typically offers high rigidity with a flexural modulus near two point eight gigapascals.",
+      "show": "Acetal typically offers high rigidity with a flexural modulus near 2.8 GPa.",
+      "scene": {
+        "type": "stat",
+        "headline": "High Rigidity",
+        "kicker": "Acetal POM",
+        "note": "Values vary by grade",
+        "value": "2.8 GPa"
+      }
+    },
+    {
+      "id": "body2",
+      "say": "Polypropylene provides lower stiffness, with homopolymer grades averaging about one point five gigapascals.",
+      "show": "Polypropylene provides lower stiffness, with homopolymer grades averaging about 1.5 GPa.",
+      "scene": {
+        "type": "stat",
+        "headline": "Moderate Stiffness",
+        "kicker": "Homo PP",
+        "note": "Depends on molecular weight",
+        "value": "1.5 GPa"
+      }
+    },
+    {
+      "id": "body3",
+      "say": "Choose acetal for load bearing components or polypropylene when high flexibility and lower cost are required.",
+      "show": "Choose acetal for load bearing components or polypropylene when high flexibility and lower cost are required.",
+      "scene": {
+        "type": "compare",
+        "side": "left",
+        "title": "Material Choice",
+        "unit": "Selection",
+        "left": {
+          "label": "Acetal",
+          "value": "Stiff"
+        },
+        "right": {
+          "label": "Polypropylene",
+          "value": "Flexible"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Contact CanPolymer today for expert resin selection.",
+      "show": "Contact CanPolymer today for expert resin selection.",
+      "scene": {
+        "type": "end",
+        "line": "Call CanPolymer for resin support"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-23"
+}

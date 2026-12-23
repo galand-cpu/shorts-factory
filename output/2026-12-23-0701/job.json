@@ -1,0 +1,32 @@
+{
+  "job_id": "2026-12-23-0701",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "ABAAF4",
+  "created": "2026-12-23T07:01:58",
+  "given_script": false,
+  "updated": "2026-12-23T07:04:20",
+  "title": "HDPE Melt Flow for Blow Molding",
+  "summary": "High-density polyethylene blow molding requires a low melt flow index to prevent parison sag.",
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D1238"
+  ],
+  "slug": "hdpe-mfi-blow-molding",
+  "duration_s": 29.3,
+  "lufs": -11.8,
+  "scheduled": true,
+  "youtube_id": "S59oCc3aAbg",
+  "youtube_url": "https://youtube.com/shorts/S59oCc3aAbg",
+  "privacy": "private",
+  "publish_at": "2026-12-23T22:00:00Z",
+  "ig_due": "2026-12-23T22:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-23T22:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "51297017862"
+}

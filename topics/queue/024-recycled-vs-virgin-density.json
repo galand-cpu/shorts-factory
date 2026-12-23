@@ -1,0 +1,86 @@
+{
+  "slug": "recycled-vs-virgin-density",
+  "title": "Virgin vs Recycled HDPE Density",
+  "summary": "Comparing density variations between virgin and recycled HDPE resin grades.",
+  "description": "Learn how density shifts between virgin and recycled HDPE resin grades and what that means for your parts. Ranges vary by grade and recycling stream.",
+  "tags": [
+    "HDPE",
+    "recycled resin",
+    "polymer density",
+    "resin selection"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D792"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Does recycled H D P E match the density of virgin resin?",
+      "show": "Does recycled HDPE match the density of virgin resin?",
+      "scene": {
+        "type": "hook",
+        "left": "VIRGIN",
+        "right": "RECYCLED",
+        "sub": "Density differences in H D P E"
+      }
+    },
+    {
+      "id": "b1",
+      "say": "Virgin H D P E typically ranges from zero point nine four to zero point nine six grams per cubic centimetre.",
+      "show": "Virgin HDPE typically ranges from 0.94 to 0.96 g/cm3.",
+      "scene": {
+        "type": "stat",
+        "headline": "Virgin Density",
+        "kicker": "Stiffness base",
+        "note": "Ranges vary by grade",
+        "side": "left",
+        "value": "0.95 g"
+      }
+    },
+    {
+      "id": "b2",
+      "say": "Recycled streams can introduce fillers or lower molecular weight fractions changing that baseline.",
+      "show": "Recycled streams can introduce fillers or lower molecular weight fractions changing that baseline.",
+      "scene": {
+        "type": "chips",
+        "chips": [
+          "Mixed batches",
+          "Melt flow shift",
+          "Filler presence"
+        ],
+        "headline": "Recycled Shifts",
+        "kicker": "Process impact"
+      }
+    },
+    {
+      "id": "b3",
+      "say": "Always check batch sheets as exact density affects shrinkage and cycle times.",
+      "show": "Always check batch sheets as exact density affects shrinkage and cycle times.",
+      "scene": {
+        "type": "compare",
+        "note": "Verify melt flow too",
+        "title": "Batch Control",
+        "unit": "grams per cubic centimetre",
+        "left": {
+          "label": "",
+          "value": ""
+        },
+        "right": {
+          "label": "",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Source consistent recycled resins with CanPolymer today.",
+      "show": "Source consistent recycled resins with CanPolymer today.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer for resin specs"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-23"
+}

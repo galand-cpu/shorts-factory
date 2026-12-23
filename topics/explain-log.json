@@ -94,5 +94,21 @@
 "pillar": "everyday gadgets",
 "form": "short",
 "title": "Real Meat Grown Without Animals?"
+},
+{
+"brand": "lab",
+"date": "2026-12-23",
+"topic": "imposter-feelings",
+"pillar": "confidence",
+"form": "long",
+"title": "Why Smart People Feel Like Frauds"
+},
+{
+"brand": "lab",
+"date": "2026-12-23",
+"topic": "bystander-effect",
+"pillar": "social life",
+"form": "short",
+"title": "Why Nobody Helps In A Crowd"
 }
 ]

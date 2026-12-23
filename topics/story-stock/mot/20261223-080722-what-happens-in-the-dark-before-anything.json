@@ -1,0 +1,56 @@
+{
+ "slug": "what-happens-in-the-dark-before-anything-shows",
+ "title": "What happens in the dark before anything shows",
+ "plot": "seed film: He waters it, day 1. / Dust settles. / Months pass quietly. / Roots remember what the surface forgets. / Stay close now.",
+ "summary": "The time when you most want to stop is often right before it starts to show.",
+ "description": "A quiet look at how real progress hides underground long before it ever reaches the light.\n\nSave this for the day you need it.",
+ "tags": [
+  "patience",
+  "growth",
+  "roots",
+  "time",
+  "quiet"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "He waters it, day 1. / Dust settles. / Months pass quietly. / Roots remember what the surface forgets. / Stay close now.",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "words": {
+  "open": "He waters it, day 1.",
+  "none1": "Dust settles.",
+  "none2": "Months pass quietly.",
+  "under": "Roots remember what the surface forgets.",
+  "end": "Stay close now."
+ },
+ "sources": [],
+ "words_said": "He waters it, day 1. / Dust settles. / Months pass quietly. / Roots remember what the surface forgets. / Stay close now.",
+ "ingredients": {
+  "format": "film",
+  "lesson": "doubt-season",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "he",
+  "place": "seed",
+  "words_said": "He waters it, day 1. / Dust settles. / Months pass quietly. / Roots remember what the surface forgets. / Stay close now."
+ },
+ "editor": {
+  "send": 9,
+  "fits": 10,
+  "fresh": 9,
+  "turn": 9
+ }
+}
