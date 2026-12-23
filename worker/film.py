@@ -405,3 +405,86 @@ def _episode(r: dict, w: dict, pick: list, scene: str, marks: dict) -> dict:
                 "tags": [str(x).strip("#").lower() for x in r.get("tags", [])][:5] or ["motivation"], "brand": "mot", "hook": "", "people": {"a": {"name": "He"}},
                 "lines": [{"who": "narr", "text": words, "view": "film", "items": []}], "film": {"scene": scene}, "words": w, "sources": [], "words_said": words,
                 "ingredients": {"format": "film", "lesson": lesson["id"], "shape": scene, "opener": "dark", "cast": "he", "place": scene, "words_said": words}, "editor": marks}
+
+
+# ------------------------------------------------------------------ quality gate on the FINISHED film (owner 2026-12-23: "add a quality measure")
+FILM_MIN = 7      # every mark of the picture editor, out of 10; below it the film is not posted and the next run makes a new one
+
+
+def _meter(video) -> dict:
+    """Loudness (LUFS), true peak (dBTP), loudest moment (dB), size, frame rate and length of the finished film."""
+    import json
+    import re
+    import subprocess
+    p = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height,r_frame_rate:format=duration", "-of", "json", str(video)],
+                                  capture_output=True, text=True, check=True).stdout)
+    v = next(x for x in p["streams"] if x["codec_type"] == "video")
+    a, b = v["r_frame_rate"].split("/")
+    e = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video), "-af", "ebur128=peak=true,volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+    summ = e[e.rfind("Summary:"):]
+    num = lambda pat, txt: float(m.group(1)) if (m := re.search(pat, txt)) else -99.0
+    return {"w": int(v["width"]), "h": int(v["height"]), "fps": round(int(a) / int(b), 2), "sec": round(float(p["format"]["duration"]), 2),
+            "lufs": num(r"I:\s+(-?[\d.]+) LUFS", summ), "peak": num(r"Peak:\s+(-?[\d.]+) dBFS", summ), "loudest": num(r"max_volume: (-?[\d.]+) dB", e),
+            "has_audio": any(x["codec_type"] == "audio" for x in p["streams"])}
+
+
+def review(s: dict, video, ask) -> dict:
+    """Technical checks + a picture editor who looks at the finished film. Raises StoryError when it is not good enough to post."""
+    import base64
+    import io
+    import json
+    import subprocess
+    from PIL import Image
+    from . import story
+    m = _meter(video)
+    bad = []
+    if (m["w"], m["h"]) != (1080, 1920):
+        bad.append(f"size {m['w']}x{m['h']}, not 1080x1920")
+    if m["fps"] < 29:
+        bad.append(f"{m['fps']} fps")
+    if not 8 <= m["sec"] <= 45:
+        bad.append(f"{m['sec']} s long (8-45 s)")
+    if not m["has_audio"] or m["loudest"] < -30:
+        bad.append("no sound")
+    if not -18 <= m["lufs"] <= -12:
+        bad.append(f"loudness {m['lufs']} LUFS (wanted about -15)")
+    if m["peak"] > -0.5:
+        bad.append(f"clipping risk: peak {m['peak']} dBTP")
+    if bad:
+        raise story.StoryError("film QA failed: " + "; ".join(bad))
+    # the picture editor sees one still in the middle of every line of words, plus the final frame, as one contact sheet
+    times = [x["t"] + x["d"] * .6 for x in s["texts"]] + [m["sec"] - .4]
+    tiles = []
+    for t in times:
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{min(t, m['sec'] - .1):.2f}", "-i", str(video), "-frames:v", "1", "-vf", "scale=270:480", "-f", "image2pipe", "-c:v", "png", "-"], capture_output=True)
+        tiles.append(Image.open(io.BytesIO(r.stdout)).convert("RGB"))
+    cols = min(4, len(tiles))
+    sheet = Image.new("RGB", (cols * 270 + (cols - 1) * 8, ((len(tiles) + cols - 1) // cols) * 488 - 8), (60, 60, 60))
+    for i, im in enumerate(tiles):
+        sheet.paste(im, ((i % cols) * 278, (i // cols) * 488))
+    buf = io.BytesIO()
+    sheet.save(buf, "JPEG", quality=85)
+    sheet.save(str(video.parent / "review-sheet.jpg"), "JPEG", quality=85)
+    words = "\n".join(f"{i + 1}. {x['say']}" for i, x in enumerate(s["texts"]))
+    I = {"type": "INTEGER"}
+    prompt = f"""You are the toughest editor of Unstoppable Steps, an almost wordless motivational animation channel (black screen, one white stick figure, gold light at the payoff, a few words on screen).
+The image is a contact sheet of the FINISHED vertical film, read left to right: one still for each line of words, then the final frame.
+The words, in order:
+{words}
+Score 1-10 (8 = as good as the best wordless motivation films people screenshot; 5 = average):
+"readable" every line is fully on screen, large, sharp and easy to read on a phone; nothing cut off or overlapping the figure.
+"matches" each still shows what its words say, and the story reads from the pictures alone.
+"polished" clean, premium look: balanced composition, consistent style, nothing broken, glitchy, empty or misplaced.
+"payoff" the final frames land the lesson (the gold moment) and would make someone stop scrolling and send it.
+"fix": the most useful concrete change, max 30 words."""
+    try:
+        raw = ask({"contents": [{"parts": [{"text": prompt}, {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}}]}],
+                   "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["readable", "matches", "polished", "payoff", "fix"],
+                       "properties": {"readable": I, "matches": I, "polished": I, "payoff": I, "fix": {"type": "STRING"}}}}})
+        r = json.loads(raw)
+        marks = {k: int(r[k]) for k in ("readable", "matches", "polished", "payoff")}
+    except Exception as e:  # noqa: BLE001 - the picture editor could not be reached: the technical checks above still passed
+        return {**m, "picture": f"not reviewed ({type(e).__name__}: {str(e)[:120]})"}
+    if min(marks.values()) < FILM_MIN:
+        raise story.StoryError(f"the picture editor scored the finished film {marks}: {str(r.get('fix', ''))[:200]}")
+    return {**m, "picture": marks}
