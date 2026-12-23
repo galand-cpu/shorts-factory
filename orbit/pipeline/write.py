@@ -83,7 +83,8 @@ PLAN = {"type": "OBJECT", "required": ["title", "logline", "place", "guest", "fa
     "title": STR, "logline": STR, "place": STR, "fact": STR, "gag": STR,
     "guest": {"type": "OBJECT", "required": ["name", "kind", "color", "voice", "about"], "properties": {"name": STR, "kind": STR, "color": STR, "voice": STR, "about": STR}},
     "scenes": {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["kind", "set", "cast", "what"], "properties": {"kind": STR, "set": STR, "cast": {"type": "ARRAY", "items": STR}, "what": STR}}}}}
-BATCHES = [(0, 3), (3, 5), (5, 7), (7, 11)]      # scenes written per call, so every reply stays small
+BATCHES = [(0, 3), (3, 5), (5, 7), (7, 11)]
+TARGET = {(0, 3): (17, 160), (3, 5): (28, 290), (5, 7): (24, 230), (7, 11): (17, 150)}      # lines, words per batch -> ~86 lines, ~830 words      # scenes written per call, so every reply stays small
 
 
 class Bad(Exception):
@@ -156,7 +157,7 @@ FACT: {plan['fact']}   GAG: {plan['gag']}
 WRITTEN SO FAR:
 {so_far}
 
-Now write ONLY scenes {a + 1} to {b} ("n" = the scene number), following the plan and continuing naturally from what is written. Use the line counts of the EPISODE SHAPE; the whole episode must reach 75-95 lines.{note}
+Now write ONLY scenes {a + 1} to {b} ("n" = the scene number), following the plan and continuing naturally from what is written. LENGTH FOR THESE SCENES: at least {TARGET[(a, b)][0]} lines and about {TARGET[(a, b)][1]} words in total (most lines 8-14 words, a few short shouts). Count them before you answer: too short means the episode is under 6 minutes and is thrown away.{note}
 Return JSON only."""
 
 
@@ -246,8 +247,11 @@ def _clean(s: dict, p: dict) -> dict:
         if k == 'fact':
             cast = ['hoot']
             sh['facts'] = [f[:40] for f in (sh.get('facts') or [s['fact']])][:2]
-        if len(cast) > 7:
-            raise Bad(f"scene {i + 1} has {len(cast)} characters; keep it to 7 or fewer so all are seen")
+        if len(cast) > 8:      # keep everyone who speaks; drop silent extras
+            talks = {l['who'] for l in sh['lines']}
+            cast = [c for c in cast if c in talks] + [c for c in cast if c not in talks][:max(0, 8 - len(talks))]
+        if len(cast) > 8:
+            raise Bad(f"scene {i + 1} has {len(cast)} speaking characters; keep it to 8 or fewer so all are seen")
         sh['cast'] = cast
         sh['enter'] = [w for w in (who_is(e, g['name']) for e in sh.get('enter') or []) if w in cast]
         if k == 'launch' and len(sh['lines']) < 2:
