@@ -428,6 +428,80 @@ def caption_rules(w: dict, slots: list) -> list[str]:
     return bad
 
 
+class NotGoodEnough(Exception):
+    """An old film's captions could not be upgraded to 7/10 on every mark."""
+
+
+def words_of(s: dict) -> dict:
+    """The captions a stocked film would show: its own words, else the scene's hand-made ones."""
+    if s.get("words"):
+        return dict(s["words"])
+    f = TIMELINES[s["film"]["scene"]]()
+    return {x["k"]: x["say"] for x in (f.get("texts") or TEXTS[f["scene"]](f))}
+
+
+def _problems(w: dict, slots: list) -> list[str]:
+    from . import writer
+    bad = [f"{k} has {len(w.get(k, '').split())} words (max {m})" for k, m, _ in slots if not 1 <= len(w.get(k, "").split()) <= m]
+    bad += [f"{k} uses a cliche" for k in w if re.search(writer.CLICHES, w[k], re.I)]
+    bad += [f"{k} has an exclamation mark or emoji" for k in w if re.search(r"[!#\U0001F300-\U0001FAFF]", w[k])]
+    return bad + caption_rules(w, slots)
+
+
+def upgrade(s: dict, ask, tries: int = 4) -> dict:
+    """Owner 2026-12-23: films written before the 3 caption rules are upgraded, not thrown away. Same picture, same
+    lesson, same story; only the captions are rewritten to the rules and scored again. Kept only if every mark is 7+."""
+    from . import writer
+    scene = s["film"]["scene"]
+    pic, slots = SCENES[scene]
+    keys = [k for k, _, _ in slots]
+    w0 = words_of(s)
+    if not _problems(w0, slots) and set(MARKS) <= set(s.get("editor") or {}) and min(s["editor"][k] for k in MARKS) >= 7:
+        return s      # already follows the rules
+    lid = (s.get("ingredients") or {}).get("lesson", "")
+    lesson = next((l for l in [x for v in FITS.values() for x in v] + writer.LESSONS["mot"] if l["id"] == lid), None)
+    STR = {"type": "STRING"}
+    schema = {"type": "OBJECT", "required": ["words"], "properties": {"words": {"type": "OBJECT", "required": keys, "propertyOrdering": keys, "properties": {k: STR for k in keys}}}}
+    problems, best = "", None
+    for n in range(tries):
+        text = f"""Upgrade the on-screen captions of an almost wordless motivational film on Unstoppable Steps. The picture and the lesson stay exactly the same.
+THE PICTURE (fixed): {pic}
+THE LESSON (keep it): {lesson['fact'] if lesson else s.get('summary', '')}
+THE OLD CAPTIONS (keep the story and what works, fix what breaks the rules):
+""" + "\n".join(f"- {k}: {w0.get(k, '')}" for k in keys) + """
+
+NEW CAPTIONS, one per slot (each appears alone on screen at that moment):
+""" + "\n".join(f"- {k}: at most {m} words. {why}." for k, m, why in slots) + f"""
+
+CAPTION RULES (the owner's three rules)
+1. HOOK: the first caption ("{keys[0]}") stops the scroll in half a second and speaks to the viewer ("you"/"your").
+2. TENSION: the middle captions add what the picture cannot show - the doubt, the cost, what most people do. Never just describe what we see.
+3. REPLY: the last caption ("{keys[-1]}") is a short question to the viewer or a direct "you" line they want to answer, and still lands the lesson.
+Plain spoken English. No slogans or cliches, no exclamation marks, emoji, hashtags or famous quotes. Kind; no promise that effort guarantees success.""" + (f"\n\nYour last version was rejected: {problems}. Fix exactly that." if problems else "")
+        r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .8 if not problems else .6}}))
+        w = {k: re.sub(r"\s+", " ", str(r["words"].get(k, ""))).strip() for k in keys}
+        w = {k: (v[:1].upper() + v[1:] + ("" if v[-1:] in ".?," else ".")) if v else v for k, v in w.items()}
+        bad = _problems(w, slots)
+        if bad:
+            problems = "; ".join(bad)
+            print(f"mot upgrade try {n + 1}: {problems[:300]}", flush=True)
+            continue
+        marks, fix = _editor(pic, slots, w, ask)
+        if min(marks.values()) >= 7 and (not best or min(marks.values()) > min(best[1].values())):
+            best = (w, marks)
+        if min(marks.values()) >= 8:
+            break
+        problems = f"the editor scored it {marks}: {fix}"
+        print(f"mot upgrade try {n + 1}: {problems[:300]}", flush=True)
+    if not best:
+        raise NotGoodEnough(f"captions could not reach 7/10 on every mark: {problems[:300]}")
+    w, marks = best
+    words = " / ".join(w.values())
+    s = {**s, "words": w, "words_said": words, "plot": f"{scene} film: {words}", "editor": marks, "upgraded": {"from": w0, "date": __import__("datetime").date.today().isoformat()}}
+    s["ingredients"] = {**s.get("ingredients", {}), "words_said": words}
+    return s
+
+
 def _brief(ep: dict, br: dict | None) -> dict:
     if br and ep["ingredients"]["lesson"] == br["lesson"]:
         ep["ingredients"]["brief"] = br["id"]          # this researched idea is used up

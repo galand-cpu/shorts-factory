@@ -47,7 +47,38 @@ def run():
     assert min(ep["editor"].values()) >= 8 and set(ep["editor"]) == set(film.MARKS)     # the second draft had reply 5 -> rewritten
     assert ep["ingredients"]["brief"] == "Rabc" and ep["research"]["idea"] == "The Quietest Season"
     assert writer.MOT_GOOD[0] >= 7 and writer.MOT_OK[0] >= 7 and film.FILM_MIN >= 7
-    print("Unstoppable Steps: 3 caption rules + 7/10 editors + researched idea: all checks passed")
+    # 4. the old films waiting in stock are upgraded, not thrown away
+    oldfilm = {"title": "What one tiny flame can do", "brand": "mot", "film": {"scene": "candle"}, "summary": "x",
+               "words": {"open": "One spark in the dark.", "share": "He passed it on.", "smaller": "His light stayed whole.", "end": "Thousands woke up."},
+               "ingredients": {"format": "film", "lesson": "share-light", "shape": "candle"}, "editor": {"send": 8, "fits": 8, "fresh": 8, "turn": 8}}
+    assert film.caption_rules(oldfilm["words"], film.SCENES["candle"][1])          # breaks the rules
+    seen = []
+
+    def up_ask(req):
+        t = req["contents"][0]["parts"][0]["text"]
+        seen.append(t)
+        if "toughest editor" in t:
+            return json.dumps({**{k: 8 for k in film.MARKS}, "fix": ""})
+        return json.dumps({"words": {"open": "You hold one light.", "share": "Most would keep it.", "smaller": "Giving cost him nothing.", "end": "Who gave you yours?"}})
+    up = film.upgrade(oldfilm, up_ask)
+    assert up["words"]["end"] == "Who gave you yours?" and up["film"] == {"scene": "candle"} and up["ingredients"]["lesson"] == "share-light"
+    assert up["upgraded"]["from"]["end"] == "Thousands woke up." and min(up["editor"].values()) >= 7
+    assert "He passed it on." in seen[0] and "Helping someone does not make your own light smaller" in seen[0]     # same lesson and story kept
+    assert film.upgrade(up, lambda r: (_ for _ in ()).throw(AssertionError("no AI call needed"))) is up              # already follows the rules
+
+    def weak_ask(req):
+        t = req["contents"][0]["parts"][0]["text"]
+        if "toughest editor" in t:
+            return json.dumps({**{k: 8 for k in film.MARKS}, "reply": 6, "fix": "weak ending"})
+        return json.dumps({"words": {"open": "You hold one light.", "share": "Most would keep it.", "smaller": "Giving cost him nothing.", "end": "Who gave you yours?"}})
+    try:
+        film.upgrade(oldfilm, weak_ask)
+        raise AssertionError("a 6 must not pass")
+    except film.NotGoodEnough:
+        pass
+    seed = {"title": "Nothing Grew", "film": {"scene": "seed"}, "ingredients": {"format": "film", "lesson": "one-seed"}}
+    assert film.words_of(seed)["end"] == "Keep watering."                                    # films without own words use the scene's
+    print("Unstoppable Steps: 3 caption rules + 7/10 editors + researched idea + stock upgrade: all checks passed")
 
 
 def test_mot_captions():

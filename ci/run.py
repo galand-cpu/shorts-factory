@@ -516,6 +516,29 @@ def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
     return have
 
 
+def upgrade_stocked(s: dict, path: Path) -> dict:
+    """A film written before the caption rules gets new captions (7/10 on every mark) before it is made.
+    It cannot reach 7 -> set aside in topics/retired (kept) and a fresh film is written. The AI is unreachable -> it goes
+    back to the stock untouched, and this slot falls back as usual."""
+    from worker import film
+    try:
+        new = film.upgrade(s, film_ask)
+    except film.NotGoodEnough as e:
+        keep = ROOT / "topics" / "retired" / "mot-stock"
+        keep.mkdir(parents=True, exist_ok=True)
+        (keep / path.name).write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+        log(f"MOT film '{s['title']}' set aside (kept in topics/retired/mot-stock): {e}")
+        new = write_story("mot")
+        __import__("worker.writer", fromlist=["remember"]).remember(new)
+        return new
+    except Exception:
+        path.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")      # untouched, back in the stock
+        raise
+    if new is not s:
+        log(f"MOT film '{s['title']}' upgraded to the caption rules: {' / '.join(new['words'].values())} (editor {new['editor']})")
+    return new
+
+
 def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
     from ci import voice_lab
@@ -532,6 +555,8 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
         take = writer.most_different(stock, recent)
         s = json.loads(take.read_text(encoding="utf-8"))
         take.unlink()
+        if brand == "mot" and (s.get("ingredients") or {}).get("format") == "film":
+            s = upgrade_stocked(s, take)
     else:
         s = write_story(brand, fmt)
         __import__("worker.explain", fromlist=["remember"]).remember(s, brand) if brand in EXPLAIN else writer.remember(s)
