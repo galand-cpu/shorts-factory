@@ -1,0 +1,195 @@
+{
+ "page": "ntm",
+ "date": "2026-12-23",
+ "profile": {
+  "niche": "psychology",
+  "sub_niche": "psychology, human behaviour, relationships, emotional intelligence, manipulation awareness and personal psychology",
+  "mood": "curious, calm, a little playful",
+  "has_voice": true
+ },
+ "competitors": [],
+ "log": [
+  "licensed music: 87 tracks known",
+  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
+  "manual inbox: 0 new sightings"
+ ],
+ "top_audio": [
+  {
+   "audio_id": "544713431841568",
+   "key": "544713431841568",
+   "score": 2.0,
+   "title": "Lofi Street",
+   "artist": "bbox",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/544713431841568/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 182,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "6649404295148094",
+   "key": "6649404295148094",
+   "score": 2.0,
+   "title": "Lofi Sunset",
+   "artist": "Neko Fuzz",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/6649404295148094/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 191,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "2477944699150252",
+   "key": "2477944699150252",
+   "score": 2.0,
+   "title": "Peaceful Piano",
+   "artist": "Dr. Pheel",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/2477944699150252/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 176,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "5513486825393122",
+   "key": "5513486825393122",
+   "score": 2.0,
+   "title": "Hidden Beneath",
+   "artist": "Sam Marshall",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/5513486825393122/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 220,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "523966117385305",
+   "key": "523966117385305",
+   "score": 2.0,
+   "title": "Big Leagues (Instrumental)",
+   "artist": "Mike Floss",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/523966117385305/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 128,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1945352069623138",
+   "key": "1945352069623138",
+   "score": 2.0,
+   "title": "Drift Away",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1945352069623138/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 193,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1033455569449469",
+   "key": "1033455569449469",
+   "score": 2.0,
+   "title": "Peace",
+   "artist": "LAVLO",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1033455569449469/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 66,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "2263439694405407",
+   "key": "2263439694405407",
+   "score": 2.0,
+   "title": "Golden Ascent",
+   "artist": "Afterlight",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/2263439694405407/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 65,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1969553887185917",
+   "key": "1969553887185917",
+   "score": 2.0,
+   "title": "Sheesh (Instrumental)",
+   "artist": "Sugartapes",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1969553887185917/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 138,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "388232958426545",
+   "key": "388232958426545",
+   "score": 2.0,
+   "title": "Cherry Blossom",
+   "artist": "Ella Joy Meir",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/388232958426545/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 238,
+   "ads_eligible": null,
+   "movement": ""
+  }
+ ],
+ "emerging": [],
+ "recurring": [],
+ "avoid": [],
+ "best_reels": [],
+ "formats": [],
+ "rising": [],
+ "declining": []
+}

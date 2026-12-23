@@ -1,0 +1,195 @@
+{
+ "page": "cpf",
+ "date": "2026-12-23",
+ "profile": {
+  "niche": "manufacturing",
+  "sub_niche": "polypropylene (PP), polyethylene (PE), FIBC bulk bags, industrial packaging, plastics manufacturing, procurement and commodity markets",
+  "mood": "focused, documentary, quiet tension",
+  "has_voice": true
+ },
+ "competitors": [],
+ "log": [
+  "licensed music: 67 tracks known",
+  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
+  "manual inbox: 0 new sightings"
+ ],
+ "top_audio": [
+  {
+   "audio_id": "326419273084628",
+   "key": "326419273084628",
+   "score": 2.0,
+   "title": "Revival",
+   "artist": "Austin Cannon",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/326419273084628/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 223,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1579921342191993",
+   "key": "1579921342191993",
+   "score": 2.0,
+   "title": "Motive (Instrumental)",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1579921342191993/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 189,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "7922415871205451",
+   "key": "7922415871205451",
+   "score": 2.0,
+   "title": "Island Time (feat. DSD)",
+   "artist": "The K Club",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/7922415871205451/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 129,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1090923063181541",
+   "key": "1090923063181541",
+   "score": 2.0,
+   "title": "Invincible",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1090923063181541/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 133,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1606763111170419",
+   "key": "1606763111170419",
+   "score": 2.0,
+   "title": "Clear Signal",
+   "artist": "Neon Avenue",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1606763111170419/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 63,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "932486288340954",
+   "key": "932486288340954",
+   "score": 2.0,
+   "title": "Moment",
+   "artist": "Global Genius",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/932486288340954/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 199,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1379743266787702",
+   "key": "1379743266787702",
+   "score": 2.0,
+   "title": "Imagination",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1379743266787702/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 136,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "660029496086919",
+   "key": "660029496086919",
+   "score": 2.0,
+   "title": "Project Power",
+   "artist": "Trout Recording",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/660029496086919/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 215,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1852688158814799",
+   "key": "1852688158814799",
+   "score": 2.0,
+   "title": "Hypnotized (Instrumental)",
+   "artist": "Company Money",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1852688158814799/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 173,
+   "ads_eligible": null,
+   "movement": ""
+  },
+  {
+   "audio_id": "1510426590204744",
+   "key": "1510426590204744",
+   "score": 2.0,
+   "title": "Affection (Instrumental)",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1510426590204744/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 113,
+   "ads_eligible": null,
+   "movement": ""
+  }
+ ],
+ "emerging": [],
+ "recurring": [],
+ "avoid": [],
+ "best_reels": [],
+ "formats": [],
+ "rising": [],
+ "declining": []
+}

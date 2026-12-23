@@ -1,0 +1,199 @@
+[
+ {
+  "title": "The Machiavellian Playbook: How Power Actually Moves",
+  "angle": "Breaking down the cold, calculated mechanics of Machiavellianism in everyday professional and social hierarchies without the dramatic villainy clichés.",
+  "why": "E3 covers the decoding of Machiavellianism step-by-step, tapping into a strong modern curiosity around tactical power dynamics.",
+  "audience": "Professionals navigating toxic office politics and individuals fascinated by the dark psychology of power.",
+  "hooks": [
+   "Some people never lose arguments because they aren't playing the same game as you.",
+   "The most dangerous person in the room is usually the one taking notes while everyone else is venting."
+  ],
+  "story": "Explain how Machiavellian individuals view relationships as transactional assets and how to spot their subtle long-term positioning before you get played.",
+  "format": "Talking head with kinetic text and minimalist dark aesthetics.",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "\"What exactly is Machiavellianism? (The Dark Psychology of Power 🗿, Decoded Step-by-Step)\"",
+    "url": "https://www.youtube.com/watch?v=UwpmceIUeO0",
+    "date": "2026-12-11",
+    "metrics_verified": {
+     "viewCount": 66400,
+     "likeCount": 1891,
+     "commentCount": 471
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 66400,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ },
+ {
+  "title": "Why Romantic Partners Only Offer a Modest Boost to Your Happiness",
+  "angle": "Debunking the myth that a romantic relationship is the ultimate cure-all for human fulfillment based on recent sociological findings.",
+  "why": "E33 shows a recent trend and study highlighting that romantic partners offer only a modest boost to life satisfaction, challenging Hollywood myths.",
+  "audience": "Singles feeling pressured by society and couples struggling with unrealistic expectations of eternal euphoria.",
+  "hooks": [
+   "Science just proved that waiting for a relationship to fix your life is a trap.",
+   "Why your relationship status matters way less to your overall happiness than you think."
+  ],
+  "story": "Deconstruct the data showing that romance provides only a modest life-satisfaction boost, shifting the focus back to intrinsic well-being and community.",
+  "format": "Green screen breakdown showing the study's core takeaway with relatable text overlays.",
+  "evidence": [
+   {
+    "id": "E33",
+    "source": "google_news",
+    "title": "Romantic partners offer only modest boost to life satisfaction, study finds | Happiness - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2ZhakRnRzVYcGVzWm4xRlV3V001Q0RDX3Y5OXowV09lbUhDNUY1amt3Qm5KTURRa181eE1lV1dNSU45QkpEMm02U3lyalVVcGhaYWNoTE02aXNhb2RnYklya0Z5REFNdjlqUkJ4SUFCWkV6SVA5eG1kVW50UUZsQkJiUXh0S21Cb3pUZzZLVDB5MUxfLUtGUEtB?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ },
+ {
+  "title": "Why Narcissism Explodes Online: The Search for Supply",
+  "angle": "Examining why public interest in Narcissistic Personality Disorder is at an all-time high and how digital environments act as a playground for toxic validation.",
+  "why": "E27 shows massive search volume spike on Wikipedia with over 18,000 views in a week, indicating a surging public need to understand narcissistic behavior.",
+  "audience": "People healing from narcissistic abuse, social media users, and psychology enthusiasts.",
+  "hooks": [
+   "Why everyone is suddenly talking about narcissism, and why your feed is engineered to attract them.",
+   "The exact moment a healthy connection turns into an endless search for narcissistic supply."
+  ],
+  "story": "Trace the mechanics of how modern digital loops feed narcissistic tendencies and why spotting the cycle early protects your mental health.",
+  "format": "Split screen cinematic commentary with dark background styling.",
+  "evidence": [
+   {
+    "id": "E27",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Narcissistic personality disorder",
+    "url": "https://en.wikipedia.org/wiki/Narcissistic_personality_disorder",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 18022,
+     "daily_avg_before": 1355
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ },
+ {
+  "title": "The Dark Triad in History: Old Traits, Modern Victims",
+  "angle": "Proving that narcissism, Machiavellianism, and psychopathy are not new internet buzzwords, but historical survival strategies that still infiltrate modern institutions.",
+  "why": "E16 and E29 highlight active public and academic discussion surrounding the historical consistency of the Dark Triad.",
+  "audience": "History buffs, corporate workers, and deep-dive psychology lovers.",
+  "hooks": [
+   "The Dark Triad isn't a modern internet invention—history's most successful survivors used these exact three traits.",
+   "How ancient power structures perfected the manipulation tactics you see in boardrooms today."
+  ],
+  "story": "Explore how the core traits of the Dark Triad have persisted across centuries and how modern systems accidentally reward them.",
+  "format": "Documentary-style voiceover with archival or moody historical imagery.",
+  "evidence": [
+   {
+    "id": "E16",
+    "source": "stackexchange:psychology",
+    "title": "Historical Dark Triad",
+    "url": "https://psychology.stackexchange.com/questions/31302/historical-dark-triad",
+    "date": "2026-10-25",
+    "metrics_verified": {
+     "views": 50,
+     "score": 3,
+     "answers": 0
+    }
+   },
+   {
+    "id": "E29",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Dark triad",
+    "url": "https://en.wikipedia.org/wiki/Dark_triad",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 5154,
+     "daily_avg_before": 924
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "stackexchange:psychology",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ },
+ {
+  "title": "Why Emotional Intelligence is the Ultimate Shield Against Manipulation",
+  "angle": "Demonstrating how high emotional intelligence functions less like a tool for making friends and more like an impenetrable firewall against dark psychology.",
+  "why": "E25 shows surging Wikipedia interest in emotional intelligence alongside widespread content on manipulation techniques like E1 and E2.",
+  "audience": "Individuals wanting to protect their boundaries from emotional predators and master their own reactions.",
+  "hooks": [
+   "Emotional intelligence isn't about being nice; it's your only defense against psychological manipulation.",
+   "Why manipulators instantly back away the moment you stop reacting with emotion."
+  ],
+  "story": "Break down how high EQ allows you to recognize emotional traps in real-time, cutting off a manipulator's supply before they can sink their teeth in.",
+  "format": "Direct-to-camera psychological breakdown with clean infographic pop-ups.",
+  "evidence": [
+   {
+    "id": "E25",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Emotional intelligence",
+    "url": "https://en.wikipedia.org/wiki/Emotional_intelligence",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 2621,
+     "daily_avg_before": 425
+    }
+   },
+   {
+    "id": "E31",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Manipulation (psychology)",
+    "url": "https://en.wikipedia.org/wiki/Manipulation_(psychology)",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 2740,
+     "daily_avg_before": 401
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ }
+]

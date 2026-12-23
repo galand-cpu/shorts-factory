@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-23",
+ "meta": {
+  "cpf": {
+   "page_key": "valid",
+   "problems": [
+    "missing permission instagram_manage_insights (competitor research (Business Discovery))"
+   ],
+   "expires_in_days": "never",
+   "data_access_expires_in_days": 87,
+   "scopes": [
+    "pages_show_list",
+    "business_management",
+    "instagram_basic",
+    "instagram_content_publish",
+    "pages_read_engagement",
+    "pages_manage_posts",
+    "public_profile"
+   ],
+   "posting_key": "answers"
+  },
+  "mot": {
+   "page_key": "valid",
+   "problems": [
+    "missing permission instagram_manage_insights (competitor research (Business Discovery))"
+   ],
+   "expires_in_days": "never",
+   "data_access_expires_in_days": 87,
+   "scopes": [
+    "pages_show_list",
+    "business_management",
+    "instagram_basic",
+    "instagram_content_publish",
+    "pages_read_engagement",
+    "pages_manage_posts",
+    "public_profile"
+   ],
+   "posting_key": "answers"
+  },
+  "ntm": {
+   "page_key": "valid",
+   "problems": [
+    "missing permission instagram_manage_insights (competitor research (Business Discovery))"
+   ],
+   "expires_in_days": "never",
+   "data_access_expires_in_days": 87,
+   "scopes": [
+    "pages_show_list",
+    "business_management",
+    "instagram_basic",
+    "instagram_content_publish",
+    "pages_read_engagement",
+    "pages_manage_posts",
+    "public_profile"
+   ],
+   "posting_key": "answers"
+  }
+ },
+ "youtube_logins": {
+  "ntm": "error: NotConnected",
+  "cpf": "error: NotConnected",
+  "mot": "ok",
+  "lab": "ok",
+  "tmrw": "ok"
+ },
+ "problems": [
+  "cpf: missing permission instagram_manage_insights (competitor research (Business Discovery))",
+  "mot: missing permission instagram_manage_insights (competitor research (Business Discovery))",
+  "ntm: missing permission instagram_manage_insights (competitor research (Business Discovery))"
+ ]
+}
