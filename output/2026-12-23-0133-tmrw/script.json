@@ -1,0 +1,268 @@
+{
+  "title": "Can Machines Suck Carbon Out of the Sky?",
+  "lines": [
+    {
+      "text": "Can massive machines really clean our sky?",
+      "view": "question",
+      "items": [
+        "Can machines clean our sky?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Direct air capture plants use giant fans and filters to pull carbon dioxide right out of the atmosphere.",
+      "view": "city",
+      "items": [
+        "green",
+        "Giant fans pull carbon from air"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Take the Orca plant in Iceland, which began operating in 2021 to test this bold technology.",
+      "view": "globe",
+      "items": [
+        "Orca plant started in 2021"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It proves the engineering works.",
+      "view": "icon",
+      "items": [
+        "check",
+        "The engineering works"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "What is the catch?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Current plants remove a very small fraction of global emissions.",
+      "view": "title",
+      "items": [
+        "Current plants remove a very small"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The cost to build and run them is still remarkably high.",
+      "view": "scale",
+      "items": [
+        "High cost",
+        "Low output",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These machines give us a fighting chance.",
+      "view": "title",
+      "items": [
+        "These machines give us a fighting"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet they cannot replace the urgent need to stop emissions at the source.",
+      "view": "cell",
+      "items": [
+        "Yet they cannot replace the urgent",
+        "Yet they cannot replace the urgent"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Technology buys us time, but not a free pass.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Technology buys us time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more daily tech insights.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Direct air capture machines pull carbon dioxide out of the sky. Discover how well this new technology works today.",
+  "tags": [
+    "technology",
+    "carbon",
+    "climate",
+    "future",
+    "science",
+    "environment"
+  ],
+  "brand": "tmrw",
+  "explain": "short",
+  "topic": "direct-air-capture",
+  "pillar": "energy",
+  "slug": "can-machines-suck-carbon-out-of-the-sky",
+  "marks": {
+    "hook": 7,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "direct-air-capture",
+    "place": "energy",
+    "opener": "question",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}

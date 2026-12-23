@@ -1,0 +1,90 @@
+{
+  "slug": "slip-agent-ldpe-film",
+  "title": "Slip Additives in LDPE Film Explained",
+  "summary": "Learn how slip additives reduce friction in LDPE blown film grades.",
+  "description": "Discover how slip additives modify coefficient of friction in LDPE film grades for packaging lines. Exact property ranges vary by grade and additive loading levels.",
+  "tags": [
+    "LDPE",
+    "slip agent",
+    "film extrusion",
+    "polymer additives",
+    "CanPolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "polymer additive technical guides"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Why does L D P E film sometimes stick to processing equipment instead of smooth winding?",
+      "show": "Why does LDPE film sometimes stick to processing equipment instead of smooth winding?",
+      "scene": {
+        "type": "hook",
+        "left": "STICK",
+        "right": "SLIP",
+        "sub": "Friction control in L D P E film",
+        "title": "Film Friction",
+        "unit": "CoF"
+      }
+    },
+    {
+      "id": "bodyone",
+      "say": "Processors blend slip agents like erucamide into L D P E grades to migrate to the surface and lower the coefficient of friction.",
+      "show": "Processors blend slip agents like erucamide into LDPE grades to migrate to the surface and lower the coefficient of friction.",
+      "scene": {
+        "type": "chips",
+        "chips": [
+          "Erucamide additive",
+          "Surface migration",
+          "Lower friction"
+        ],
+        "headline": "Slip Action",
+        "kicker": "Additive"
+      }
+    },
+    {
+      "id": "bodytwo",
+      "say": "Target coefficient of friction values typically range from zero point two to zero point five depending on the specific blown film grade and additive concentration.",
+      "show": "Target coefficient of friction values typically range from 0.2 to 0.5 depending on the specific blown film grade and additive concentration.",
+      "scene": {
+        "type": "stat",
+        "headline": "Friction Target",
+        "kicker": "CoF Range",
+        "note": "Values vary by grade",
+        "value": "0.2-0.5"
+      }
+    },
+    {
+      "id": "bodythree",
+      "say": "Too much slip causes poor reel stability and printing issues, while too little causes high friction on packaging lines.",
+      "show": "Too much slip causes poor reel stability and printing issues, while too little causes high friction on packaging lines.",
+      "scene": {
+        "type": "compare",
+        "headline": "Balance Level",
+        "kicker": "Optimization",
+        "note": "Balance is critical",
+        "title": "Slip Balance",
+        "unit": "CoF Control",
+        "left": {
+          "label": "High Slip",
+          "value": "Reel Slip"
+        },
+        "right": {
+          "label": "Low Slip",
+          "value": "High Drag"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need the right L D P E slip grade? Contact CanPolymer today.",
+      "show": "Need the right LDPE slip grade? Contact CanPolymer today.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer for LDPE resin."
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-23"
+}

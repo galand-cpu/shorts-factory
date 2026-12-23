@@ -153,5 +153,63 @@
 "dissolve",
 "iris"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-you-procrastinate-it-s-not-laziness",
+"cam": [
+"crane_down",
+"dolly_in",
+"crash",
+"crane_up",
+"dolly_in",
+"push_detail",
+"zoom_in",
+"tilt_up",
+"crane_up",
+"dolly_out",
+"pull_reveal"
+],
+"tr": [
+"wipe",
+"smash",
+"whip",
+"wipe",
+"whip",
+"flash",
+"cut",
+"whip",
+"dissolve",
+"iris"
+]
+},
+{
+"brand": "tmrw",
+"slug": "can-machines-suck-carbon-out-of-the-sky",
+"cam": [
+"crane_down",
+"truck",
+"push_detail",
+"dolly_in",
+"crash",
+"dolly_in",
+"truck",
+"dolly_in",
+"handheld",
+"dolly_out",
+"pull_reveal"
+],
+"tr": [
+"iris",
+"zoom",
+"iris",
+"smash",
+"iris",
+"wipe",
+"iris",
+"flash",
+"dissolve",
+"iris"
+]
 }
 ]

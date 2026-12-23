@@ -1,0 +1,82 @@
+{
+  "slug": "ldpe-vs-hdpe-film-density",
+  "title": "LDPE vs HDPE Film Density and Stiffness",
+  "summary": "Comparing LDPE and HDPE film densities to select the right resin for packaging applications.",
+  "description": "Discover the key differences between low-density and high-density polyethylene films for packaging and manufacturing. Learn how density impacts stiffness, clarity, and processing parameters. Note that specific performance ranges vary by resin grade.",
+  "tags": [
+    "LDPE",
+    "HDPE",
+    "plastic film",
+    "resin selection",
+    "CanPolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D1505"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "L D P E and H D P E films look similar on the roll, but their density changes everything in your extrusion line.",
+      "show": "LDPE and HDPE films look similar on the roll, but their density changes everything in your extrusion line.",
+      "scene": {
+        "type": "hook",
+        "left": "LDPE",
+        "right": "HDPE",
+        "sub": "Film resin density split",
+        "title": "Density check",
+        "unit": "g/cm3"
+      }
+    },
+    {
+      "id": "line2",
+      "say": "Low density polyethylene sits around zero point nine two grams per cubic centimeter, giving you high clarity and great stretch.",
+      "show": "Low density polyethylene sits around 0.92 g/cm3, giving you high clarity and great stretch.",
+      "scene": {
+        "type": "stat",
+        "headline": "LDPE Density",
+        "kicker": "Clarity & Stretch",
+        "note": "Ranges vary by grade",
+        "value": "0.92"
+      }
+    },
+    {
+      "id": "line3",
+      "say": "High density polyethylene pushes past zero point nine four, offering superior stiffness, tensile strength, and moisture barrier properties.",
+      "show": "High density polyethylene pushes past 0.94, offering superior stiffness, tensile strength, and moisture barrier properties.",
+      "scene": {
+        "type": "stat",
+        "headline": "HDPE Density",
+        "kicker": "Stiffness & Barrier",
+        "note": "Ranges vary by grade",
+        "value": "0.94"
+      }
+    },
+    {
+      "id": "line4",
+      "say": "Choosing the right density prevents bubble instability and ensures your final blown film meets target mechanical specs.",
+      "show": "Choosing the right density prevents bubble instability and ensures your final blown film meets target mechanical specs.",
+      "scene": {
+        "type": "chips",
+        "chips": [
+          "Bubble stability",
+          "Tensile strength",
+          "Film gauge"
+        ],
+        "headline": "Extrusion control",
+        "kicker": "Process tips",
+        "note": "Match resin to application"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need film grade recommendations? Contact CanPolymer today.",
+      "show": "Need film grade recommendations? Contact CanPolymer today.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer for resin supply"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-23"
+}
