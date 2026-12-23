@@ -1,0 +1,164 @@
+{
+ "page": "ntm",
+ "date": "2026-12-23",
+ "profile": {
+  "niche": "psychology",
+  "sub_niche": "everyday psychology facts and cognitive biases explained with simple stick-figure animation",
+  "mood": "curious, calm, a little playful",
+  "has_voice": true
+ },
+ "competitors": [],
+ "log": [
+  "apify sounds skipped: no APIFY_TOKEN (Apify not connected)"
+ ],
+ "apify_spent_this_month": 0.0,
+ "top_audio": [
+  {
+   "audio_id": "544713431841568",
+   "score": 2.0,
+   "title": "Lofi Street",
+   "artist": "bbox",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "6649404295148094",
+   "score": 2.0,
+   "title": "Lofi Sunset",
+   "artist": "Neko Fuzz",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "2477944699150252",
+   "score": 2.0,
+   "title": "Peaceful Piano",
+   "artist": "Dr. Pheel",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "chill piano",
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "5513486825393122",
+   "score": 2.0,
+   "title": "Hidden Beneath",
+   "artist": "Sam Marshall",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "chill piano",
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "523966117385305",
+   "score": 2.0,
+   "title": "Big Leagues (Instrumental)",
+   "artist": "Mike Floss",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "1945352069623138",
+   "score": 2.0,
+   "title": "Drift Away",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "1033455569449469",
+   "score": 2.0,
+   "title": "Peace",
+   "artist": "LAVLO",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "2263439694405407",
+   "score": 2.0,
+   "title": "Golden Ascent",
+   "artist": "Afterlight",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "1969553887185917",
+   "score": 2.0,
+   "title": "Sheesh (Instrumental)",
+   "artist": "Sugartapes",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  },
+  {
+   "audio_id": "388232958426545",
+   "score": 2.0,
+   "title": "Cherry Blossom",
+   "artist": "Ella Joy Meir",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "lofi"
+   ]
+  }
+ ],
+ "emerging": [],
+ "competitor_sounds": [],
+ "avoid": [],
+ "best_reels": [],
+ "formats": []
+}

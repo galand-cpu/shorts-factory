@@ -1,0 +1,170 @@
+{
+ "page": "mot",
+ "date": "2026-12-23",
+ "profile": {
+  "niche": "motivation",
+  "sub_niche": "almost wordless motivational stick-figure animation: discipline, patience, small steps",
+  "mood": "emotional, rising, hopeful",
+  "has_voice": false
+ },
+ "competitors": [
+  "moonshotmotion"
+ ],
+ "log": [
+  "apify sounds skipped: no APIFY_TOKEN (Apify not connected)"
+ ],
+ "apify_spent_this_month": 0.0,
+ "top_audio": [
+  {
+   "audio_id": "4650417888346814",
+   "score": 2.0,
+   "title": "Blue Danube",
+   "artist": "Mike Block",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano"
+   ]
+  },
+  {
+   "audio_id": "1372666635060078",
+   "score": 2.0,
+   "title": "Breathtaker",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano",
+    "emotional piano"
+   ]
+  },
+  {
+   "audio_id": "1013491503978128",
+   "score": 2.0,
+   "title": "Movie Magic",
+   "artist": "Global Genius",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano"
+   ]
+  },
+  {
+   "audio_id": "497518643975940",
+   "score": 2.0,
+   "title": "We Fly High",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano"
+   ]
+  },
+  {
+   "audio_id": "1866485437031985",
+   "score": 2.0,
+   "title": "Understory",
+   "artist": "Ross Lara",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano"
+   ]
+  },
+  {
+   "audio_id": "1540755600953104",
+   "score": 2.0,
+   "title": "Stardust (Instrumental)",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano",
+    "epic cinematic"
+   ]
+  },
+  {
+   "audio_id": "9513789255356881",
+   "score": 2.0,
+   "title": "Power On (Instrumental)",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano",
+    "epic cinematic"
+   ]
+  },
+  {
+   "audio_id": "2569981020089689",
+   "score": 2.0,
+   "title": "Momentum Rising",
+   "artist": "Auralux",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano",
+    "epic cinematic",
+    "inspirational"
+   ]
+  },
+  {
+   "audio_id": "1140588937751449",
+   "score": 2.0,
+   "title": "New Horizons",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano"
+   ]
+  },
+  {
+   "audio_id": "473815599863496",
+   "score": 2.0,
+   "title": "Glass Piano",
+   "artist": "Ella Joy Meir",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "cinematic piano",
+    "emotional piano"
+   ]
+  }
+ ],
+ "emerging": [],
+ "competitor_sounds": [],
+ "avoid": [],
+ "best_reels": [],
+ "formats": []
+}

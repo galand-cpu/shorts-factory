@@ -31,7 +31,7 @@ def _load_env() -> None:
 
 
 _load_env()
-from . import facebook, instagram, notify, pipeline, youtube  # noqa: E402  (after env is loaded)
+from . import facebook, instagram, notify, pipeline, trends, youtube  # noqa: E402  (after env is loaded)
 
 TOKEN = os.environ["WORKER_TOKEN"]
 PRIVACY = os.environ.get("YOUTUBE_PRIVACY", "private")
@@ -333,6 +333,19 @@ def poll_cancels(brand: str = "ntm"):
     return {"cancelled": done, "instagram": ig}
 
 
+def _trend_audio(j: dict, s: dict, brand: str) -> dict | None:
+    """Recommendation saved on the job (shown in reports); returns the track to attach, or None."""
+    try:
+        cfg = trends.engine.config()["pages"].get(brand) or {}
+        rec = trends.recommend(brand, topic=s.get("title", ""), seconds=float(j.get("duration_s") or 30))
+        j["ig_audio_rec"] = rec
+        best = next((o for o in rec.get("options", []) if o.get("attach")), None)
+        return best if (best and cfg.get("attach_music")) else None
+    except Exception as e:  # noqa: BLE001 - music is a bonus; the Reel posts with its own sound
+        j["ig_audio_rec"] = {"options": [], "why": f"trend engine error: {str(e)[:150]}"}
+        return None
+
+
 def _post_due_reels() -> list[dict]:
     """Instagram has no scheduled publishing: post each waiting Reel once its YouTube twin has gone public."""
     from datetime import datetime, timezone
@@ -356,7 +369,12 @@ def _post_due_reels() -> list[dict]:
             s = _json.loads((pipeline.job_dir(j["job_id"]) / "script.json").read_text(encoding="utf-8"))
             caption = (s.get("description") or s.get("title", "")) + "\n\n" + SOCIAL_TAIL.get(brand, "")
             try:
-                j.update(mod.post_reel(pipeline.social_copy(j["job_id"]), caption, brand=brand))
+                audio = None
+                if key == "ig":      # Trend Intelligence: a fitting licensed track; attached only when the page's attach_music is on
+                    audio = _trend_audio(j, s, brand)
+                j.update(mod.post_reel(pipeline.social_copy(j["job_id"]), caption, brand=brand, **({"audio": audio} if key == "ig" else {})))
+                if audio:
+                    trends.remember_used(brand, audio["audio_id"])
                 j[f"{key}_status"] = "posted"
                 out.append({"job_id": j["job_id"], key + "_url": j.get(f"{key}_url", "")})
             except Exception as e:  # noqa: BLE001

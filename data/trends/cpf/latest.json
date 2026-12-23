@@ -1,0 +1,163 @@
+{
+ "page": "cpf",
+ "date": "2026-12-23",
+ "profile": {
+  "niche": "manufacturing",
+  "sub_niche": "plastics and resin sourcing for manufacturers: PP and PE, factory life, purchasing and negotiation stories",
+  "mood": "focused, documentary, quiet tension",
+  "has_voice": true
+ },
+ "competitors": [],
+ "log": [
+  "apify sounds skipped: no APIFY_TOKEN (Apify not connected)"
+ ],
+ "apify_spent_this_month": 0.0,
+ "top_audio": [
+  {
+   "audio_id": "326419273084628",
+   "score": 2.0,
+   "title": "Revival",
+   "artist": "Austin Cannon",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "1579921342191993",
+   "score": 2.0,
+   "title": "Motive (Instrumental)",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "7922415871205451",
+   "score": 2.0,
+   "title": "Island Time (feat. DSD)",
+   "artist": "The K Club",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "1090923063181541",
+   "score": 2.0,
+   "title": "Invincible",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate",
+    "tension"
+   ]
+  },
+  {
+   "audio_id": "1606763111170419",
+   "score": 2.0,
+   "title": "Clear Signal",
+   "artist": "Neon Avenue",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "932486288340954",
+   "score": 2.0,
+   "title": "Moment",
+   "artist": "Global Genius",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "1379743266787702",
+   "score": 2.0,
+   "title": "Imagination",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "660029496086919",
+   "score": 2.0,
+   "title": "Project Power",
+   "artist": "Trout Recording",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "1852688158814799",
+   "score": 2.0,
+   "title": "Hypnotized (Instrumental)",
+   "artist": "Company Money",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  },
+  {
+   "audio_id": "1510426590204744",
+   "score": 2.0,
+   "title": "Affection (Instrumental)",
+   "artist": "Giulio Cercato",
+   "licensed": true,
+   "url": "",
+   "competitors_using": 0,
+   "emerging": false,
+   "saturated": false,
+   "moods": [
+    "corporate"
+   ]
+  }
+ ],
+ "emerging": [],
+ "competitor_sounds": [],
+ "avoid": [],
+ "best_reels": [],
+ "formats": []
+}

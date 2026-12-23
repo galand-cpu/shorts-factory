@@ -52,14 +52,16 @@ def _call(method: str, url: str, tok: str, data: dict | None = None, headers: di
         raise RuntimeError(f"Instagram API {e.code}: {detail}") from None
 
 
-def post_reel(video: Path, caption: str, brand: str = "ntm") -> dict:
+def post_reel(video: Path, caption: str, brand: str = "ntm", audio: dict | None = None) -> dict:
+    """audio = {"audio_id", "audio_volume", "video_volume"}: a track from Instagram's licensed library (worker/trends), or None."""
     tok, uid, api = _cfg(brand)
+    extra = {"audio_configuration": json.dumps({k: audio[k] for k in ("audio_id", "audio_volume", "video_volume") if audio.get(k)})} if audio and audio.get("audio_id") else {}
     data = video.read_bytes()
     # 1+2. create a resumable Reel container and upload the bytes. Instagram's upload host fails at random
     # ("ProcessingFailedError" for a file that works a minute later), so retry with a fresh container.
     for attempt in range(1, 7):
         c = _call("POST", f"{api}/{uid}/media", tok, data={"media_type": "REELS", "upload_type": "resumable",
-                                                           "caption": caption[:2200], "share_to_feed": "true"})
+                                                           "caption": caption[:2200], "share_to_feed": "true", **extra})
         cid, upload_uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{api.rsplit('/', 1)[-1]}/{c['id']}"
         try:
             _call("POST", upload_uri, tok, headers={"offset": "0", "file_size": str(len(data)),
