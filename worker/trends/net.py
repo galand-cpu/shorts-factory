@@ -20,6 +20,7 @@ FREE_HOSTS = {
     "wikimedia.org": "Wikimedia pageviews REST API (open data, asks for a descriptive User-Agent) - free",
     "api.stackexchange.com": "Stack Exchange API (300 requests/day without a key) - free",
     "api.gdeltproject.org": "GDELT DOC 2.0 news API (open data, 1 request per 5 s) - free",
+    "openrouter.ai": "OpenRouter, ':free' models only (worker/council.py refuses others; free account, no credits) - free",
 }
 UA = "shorts-factory-trend-research/1.0 (+https://github.com/galand-cpu/shorts-factory)"
 _last: dict[str, float] = {}
