@@ -357,10 +357,15 @@ def run(page: str, prof: dict, ask=None, yt=None) -> dict:
     hist = topic_history(page, ev)
     ide = []
     if ask:
-        try:
-            ide = ideas(page, prof, ev, ask)
-        except Exception as e:  # noqa: BLE001
-            log.append(f"ideas: failed ({type(e).__name__}: {str(e)[:100]})")
+        import time
+        for attempt in (1, 2):          # the free AI route is sometimes busy: one more try after a pause
+            try:
+                ide = ideas(page, prof, ev, ask)
+                break
+            except Exception as e:  # noqa: BLE001
+                log.append(f"ideas: try {attempt} failed ({type(e).__name__}: {str(e)[:100]})")
+                if attempt == 1:
+                    time.sleep(120)
     else:
         log.append("ideas: skipped (no AI route)")
     _save(DATA / page / "ideas" / f"{today()}.json", ide)

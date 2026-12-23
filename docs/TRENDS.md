@@ -1,6 +1,32 @@
-# Instagram Trend Intelligence Engine ($0)
+# Niche Content Intelligence + Trend Audio ($0)
 
-One trend researcher per Instagram page. It studies successful creators **in that page's niche only**, keeps a database of their Reels and of the sounds seen around the niche, and gives the factory a ranked track for each Reel before it posts.
+Every day, one researcher per Instagram page. It researches the page's niche (topics, questions, successful creators and formats) and proposes **5–10 content ideas for the owner's approval**. Each idea cites real sources with links and dates. It also researches audio separately for each page.
+
+**Nothing is published by this module.** Ideas have the status `proposed`. An idea is only used once the owner approves it.
+
+## Every feature, labelled
+
+| Feature | Label | How it actually works |
+|---|---|---|
+| Separate research profile per page (ntm, mot, cpf; new pages automatic) | FULLY AUTOMATED | `pages.json` → `research` per page |
+| Niche topic research every day | FULLY AUTOMATED | YouTube Data API, Stack Exchange API, Wikipedia pageviews, Google News RSS, GDELT and Google Trends RSS, all free and official |
+| 5–10 content ideas per page, with why, audience, hooks, story and format | FULLY AUTOMATED (owner approves) | Free Gemini writes them **only from the day's evidence**. An idea that cites no real evidence item is dropped. If fewer than 5 survive, the list is not padded |
+| Avoid repeating published ideas | FULLY AUTOMATED | Compared with every published title (story/explain logs, scripts) and the last 30 days of ideas; similar ones are dropped |
+| Source links and research dates | FULLY AUTOMATED | Every evidence item keeps its link, published date and fetch date (`data/research/<page>/evidence/<date>.json`) |
+| Verified vs estimate | FULLY AUTOMATED | VERIFIED = a number the source published (views, likes, comments, pageviews, score). COMPUTED = our arithmetic on verified numbers. ESTIMATE = the AI's judgement (relevance, audience) |
+| Creators and competitors on YouTube (niche top videos, channel stats over time) | FULLY AUTOMATED | YouTube Data API: public numbers only, capped at 1,200 of the project's free 10,000 daily units |
+| Competitors on Instagram (Reels, views, likes, comments) | PARTIALLY AUTOMATED | Business Discovery, after the one-time key update below. It never shows which sound a Reel uses |
+| Engagement metrics | FULLY AUTOMATED where a source publishes them | YouTube and Business Discovery give real numbers. News and trend feeds give none, and none are invented |
+| Viewer questions | FULLY AUTOMATED | Question sentences in the top comments of the day's most-viewed niche video (YouTube API) and Stack Exchange questions |
+| Emerging topics | FULLY AUTOMATED (COMPUTED) | Daily term counts across the evidence; a term is shown once there are 4+ days of history |
+| Recurring successful formats | FULLY AUTOMATED (COMPUTED) | Median length and title patterns of the top niche videos |
+| Trending audio per page | PARTIALLY AUTOMATED | The Audio API returns a selection of tracks for our accounts (**not the whole library**). App-only sounds come from you through the inbox |
+| Manual audio submissions (Instagram app, Edits, TikTok, Snaplytics, competitor Reels) | MANUAL | `data/trends/inbox.csv`, `python -m ci.trends add …`, or tell Claude |
+| Rising and declining sounds | FULLY AUTOMATED for API tracks; from your notes for app sounds | Today's trending position vs earlier days (`trending_history.json`), plus inbox rank and history |
+| Rights check before attaching music | PARTIALLY AUTOMATED | We only attach tracks the API returned to that account as "authorized for third-party use". On the business page (cpf) a track must also be marked ads-eligible. This is **not** a legal clearance, and attaching stays off until you turn it on |
+| Key expiry and permissions | FULLY AUTOMATED check; MANUAL renewal | Every day each Meta key is checked (valid, expiry, data-access expiry, missing permissions), plus the YouTube logins. Problems appear in the report and on your phone. You renew; nothing is assumed to last forever |
+| $0 enforcement | FULLY AUTOMATED | `worker/trends/net.py` refuses any host that is not on the free official list before sending. There is no paid fallback. YouTube use is capped |
+
 
 **Budget: $0.** There are no paid APIs, subscriptions, trials, credits or scraping platforms. Apify was removed on 2026-12-23 at the owner's request.
 
@@ -10,7 +36,7 @@ Code: `worker/trends/` · daily job: `.github/workflows/trends.yml` (6:40 AM Tor
 
 | Source | Retrieved automatically | Needs a person | Permanently free? |
 |---|---|---|---|
-| **Instagram Audio API** (Meta Graph API) | Yes, working now: music licensed for third-party use, searched by each page's moods; what's trending; attaching a track to our Reel | Nothing | Yes |
+| **Instagram Audio API** (Meta Graph API) | Yes, working now: the selection of tracks Meta returns to our accounts as "authorized for third-party use" (not the whole library; differs from the app), searched by each page's moods; trending order; attaching a track to our Reel | Nothing | Yes |
 | **Business Discovery** (Meta Graph API) | Yes, after one key update: any public business/creator account's recent posts, with views, likes, comments, caption, date and link | One-time: re-issue the page keys with `instagram_manage_insights` (setup step 1). **It never says which sound a Reel uses.** | Yes |
 | **Hashtag Search** (Meta Graph API) | **Not used.** It needs Meta's app review, and Meta only allows it for your own hashtag campaigns, brand sentiment or contests, not competitor research | – | Free, but not approved for this use |
 | **Instagram Edits / the Instagram app** (trending audio) | No: there is no API | Look at Audio → Trending on the phone and note sounds in the inbox | Yes |
@@ -35,10 +61,10 @@ A page is researched when its Instagram keys exist: `IG_USER_ID` (Notice the Min
 
 ## What runs every day, per page
 
-1. **Licensed music** (automatic): trending tracks plus each mood search, saved in `licensed.json`.
+1. **API music** (automatic): trending tracks plus each mood search, saved in `licensed.json`.
 2. **Competitors** (automatic once Business Discovery works): up to 8 accounts. These are the page's `seed_competitors`, plus accounts verified as **in niche, successful and consistent**: 5 or more Reels, median views of 10,000 or more, and not carried by one viral video. Their Reels go into `reels.json` (90 days) and their stats into `creators.json`.
 3. **New candidates** (automatic, weekly on Mondays): free Gemini suggests accounts, and each one is checked by Business Discovery before use. Accounts that don't exist, are off-niche or are one-hit are rejected and logged in `candidates.json`.
-4. **Manual inbox** (`data/trends/inbox.csv`): sounds you noted. Each one is looked up in Instagram's licensed library by title and artist. If found it becomes **attachable**; otherwise it stays "add by hand".
+4. **Manual inbox** (`data/trends/inbox.csv`): sounds you noted. Each one is searched in what the Audio API returns to that page, by title and artist. If found it becomes **attachable**; otherwise it stays "add by hand".
 5. **Analysis:**
    - *recurring*: seen in 2 or more sources, on 2 or more days, or in 2 or more competitor Reels;
    - *emerging*: first seen within 7 days, and rising in rank or in 2 or more sources;
@@ -52,6 +78,19 @@ A page is researched when its Instagram keys exist: `IG_USER_ID` (Notice the Min
    - hooks and formats (patterns only, never their words);
    - the 5-minute manual checklist with links;
    - the run log.
+
+## Free research sources (topics)
+
+| Source | What it gives | Verified numbers | Limits |
+|---|---|---|---|
+| YouTube Data API v3 | most-viewed niche videos (30 days), creators, top comments | views, likes, comments, subscribers | our project's free 10,000 units/day; research uses at most 1,200 |
+| Stack Exchange API | popular questions (psychology, engineering) | views, score, answers | 300 requests/day without a key |
+| Wikipedia pageviews | interest in niche subjects | daily views | open data |
+| Google News RSS | recent headlines with dates and links | none | public feed |
+| GDELT | news articles (CanPolymer) | none | often busy; optional |
+| Google Trends RSS | today's trending searches, kept only when in niche | none (usually no match) | public feed |
+
+Reddit is **not** used, because its free API needs an approved app and its terms limit commercial use.
 
 ## The manual inbox
 
@@ -73,10 +112,12 @@ date,page,source,sound,artist,link,rank,uses,note
 - It sets the role: background for voice videos, main track for wordless films.
 - It returns up to 3 options, or **none if nothing fits**. Music is never forced.
 - The recommendation is saved on the job (`ig_audio_rec`).
-- A licensed track is attached **only if that page's `attach_music` is `true`**. All pages start at `false`, and turning one on is the owner's decision.
-- Sounds that aren't licensed come back as a name and link to add by hand in the app.
+- A track the API returned is attached **only if that page's `attach_music` is `true`**. All pages start at `false`, and turning one on is the owner's decision.
+- Sounds the API doesn't return come back as a name and link to add by hand in the app.
 
-The track always starts at its beginning, because the API has no start offset. YouTube and Facebook keep our own soundtrack, because Instagram's library is licensed for Instagram only.
+The track always starts at its beginning, because the API has no start offset. YouTube and Facebook keep our own soundtrack, because Instagram's music rights cover Instagram only.
+
+**Rights, honestly:** "authorized for third-party use" is Meta's label for what the API offers our account. It is not a legal clearance. Account eligibility (business vs creator, region) and commercial use (ads-eligible on CanPolymer) are checked where the API reports them. Anything else is your call before you switch attaching on.
 
 ## Setup
 
