@@ -1,0 +1,285 @@
+{
+  "title": "Why Your Brain Remembers Only The Worst And Best Bits",
+  "lines": [
+    {
+      "text": "Why do you remember only the peak and the end of a trip?",
+      "view": "question",
+      "items": [
+        "Why do you remember the peak?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your memory does not care about the average time.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Average time ignored"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists call this odd trick the peak end rule.",
+      "view": "title",
+      "items": [
+        "The Peak End Rule",
+        "brain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In a classic study by Kahneman in 1993, this was tested.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "1993 study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People put their hands in freezing cold water.",
+      "view": "icon",
+      "items": [
+        "water",
+        "Freezing cold water"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They had to pick between two painful trials.",
+      "view": "scale",
+      "items": [
+        "Trial one",
+        "Trial two",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "One trial was short, the other was much longer.",
+      "view": "timeline",
+      "items": [
+        "Short|Quick pain",
+        "Long|Extended pain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Astonishingly, people preferred the longer cold water trial.",
+      "view": "stat",
+      "items": [
+        "1993",
+        "Longer trial chosen"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why did they choose the worse option?",
+      "view": "question",
+      "items": [
+        "Why choose the worse option?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because it ended slightly less cold at the finish.",
+      "view": "title",
+      "items": [
+        "Because it ended slightly less cold"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain judges every event by its final moments.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Final moments matter most"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more psychology facts you will actually use.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover why your brain only remembers the peak and the end of experiences. Learn the surprising psychology behind your memory tricks.",
+  "tags": [
+    "psychology",
+    "memory",
+    "brain",
+    "science",
+    "learning",
+    "mind"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "peak-end-rule",
+  "pillar": "memory and the brain",
+  "slug": "why-your-brain-remembers-only-the-worst-and-best-bits",
+  "marks": {
+    "hook": 7,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "peak-end-rule",
+    "place": "memory and the brain",
+    "opener": "question",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

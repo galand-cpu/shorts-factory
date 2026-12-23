@@ -1,0 +1,244 @@
+{
+  "title": "Real Meat Grown Without Animals?",
+  "lines": [
+    {
+      "text": "Can you eat real meat without raising a single animal?",
+      "view": "question",
+      "items": [
+        "Real meat without animals?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists grow real animal cells in giant steel tanks.",
+      "view": "lab",
+      "items": [
+        "Cells growing in giant tanks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You get real chicken and beef, just made differently.",
+      "view": "title",
+      "items": [
+        "You get real chicken and beef,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Singapore approved cultivated meat for sale first, back in 2020.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Singapore approved cultivated meat for s"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then the US approved cultivated chicken from two companies in 2023.",
+      "view": "title",
+      "items": [
+        "Then the US approved cultivated chicken"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch: making it cheap is still a massive challenge.",
+      "view": "scale",
+      "items": [
+        "High cost",
+        "Low price",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Producing it at large scale takes huge amounts of energy and expensive nutrients.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Too expensive to scale"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect it will take years to reach every grocery store shelf.",
+      "view": "timeline",
+      "items": [
+        "2020|First approval",
+        "2023|US approval",
+        "Future|Low cost"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Would you try lab-grown meat for dinner tonight?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Would you eat this?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more stories about the future.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover how scientists grow real meat inside steel tanks without raising animals. Learn about current approvals and the big cost challenges ahead.",
+  "tags": [
+    "food",
+    "science",
+    "future",
+    "technology",
+    "meat",
+    "innovation"
+  ],
+  "brand": "tmrw",
+  "explain": "short",
+  "topic": "lab-grown-meat",
+  "pillar": "everyday gadgets",
+  "slug": "real-meat-grown-without-animals",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 8,
+    "pictures": 7,
+    "payoff": 7
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "lab-grown-meat",
+    "place": "everyday gadgets",
+    "opener": "question",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}

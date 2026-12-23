@@ -1,0 +1,330 @@
+{
+  "title": "Why That Unfinished Task Stays In Your Head",
+  "description": "Learn why unfinished goals pop into your head at night and how a simple to-do list helps you sleep.",
+  "tags": [
+    "psychology",
+    "unfinished business",
+    "productivity",
+    "sleep",
+    "mind"
+  ],
+  "hook": "Why 2 AM bills haunt you",
+  "plot": "You lie awake at night thinking about unfinished goals until a simple plan quiets your mind.",
+  "people": {
+    "a": {
+      "name": "You",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "hoodie",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Friend",
+      "voice": "ntm_friend",
+      "beard": false,
+      "glasses": false,
+      "hair": "messy",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "green"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Why do unfinished tasks wake you at 2 AM?",
+      "how": "curiously",
+      "pause": 0.5,
+      "view": "bed",
+      "items": [
+        "Unpaid bill",
+        "Broken shelf",
+        "Send email"
+      ],
+      "faces": {
+        "a": "worried"
+      },
+      "place": "bedroom"
+    },
+    {
+      "who": "narr",
+      "text": "You might assume working harder on them is the only fix.",
+      "how": "calmly",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "Work harder",
+        "Give up"
+      ],
+      "big": "How to stop thinking?",
+      "pick": 0,
+      "place": "bedroom",
+      "prop": "phone",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Actually, that is the Zeigarnik effect at work.",
+      "how": "calmly",
+      "pause": 0.4,
+      "view": "title",
+      "items": [
+        "Unfinished goals",
+        "Active brain loops"
+      ],
+      "big": "Zeigarnik effect",
+      "place": "bedroom",
+      "prop": "phone",
+      "slow": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "We cannot rest until it is done!",
+      "how": "panicking",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [
+        "panic"
+      ],
+      "hat": "headset",
+      "place": "control",
+      "prop": "phone",
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Unfinished goals keep popping up because the mind tracks open loops.",
+      "how": "dryly",
+      "pause": 0.5,
+      "view": "head",
+      "items": [
+        "Open loop",
+        "Alert"
+      ],
+      "place": "bedroom",
+      "prop": "phone",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In studies, unfinished tasks caused intrusive thoughts during reading tests.",
+      "how": "calmly",
+      "pause": 0.4,
+      "view": "cards",
+      "items": [
+        "Reading task",
+        "Task interrupted"
+      ],
+      "big": "Intrusive thoughts",
+      "place": "bedroom",
+      "prop": "phone",
+      "faces": {
+        "brain": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Making a specific plan for the goal removed that interference.",
+      "how": "kindly",
+      "pause": 0.5,
+      "view": "check",
+      "items": [
+        "Write plan",
+        "Brain relaxes"
+      ],
+      "big": "Plan removes loop",
+      "place": "bedroom",
+      "prop": "phone",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In sleep labs, adults with a to-do list fell asleep 9 minutes sooner.",
+      "how": "calmly",
+      "pause": 0.5,
+      "view": "clock",
+      "items": [
+        "9 minutes faster",
+        "To-do list written"
+      ],
+      "big": "9 minutes",
+      "place": "bedroom",
+      "prop": "phone",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Write down a specific plan before bed to quiet those thoughts.",
+      "how": "warmly",
+      "pause": 0.5,
+      "view": "split",
+      "items": [
+        "Worry in head",
+        "Plan on paper"
+      ],
+      "place": "bedroom",
+      "place2": "bedroom",
+      "prop": "phone",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Goodnight. I am going to stress-test every pigeon in our zip code now.",
+      "how": "sleepily",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "prop": "book",
+      "slow": false,
+      "place": "bedroom",
+      "faces": {}
+    }
+  ],
+  "slug": "why-that-unfinished-task-stays-in-your-head",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 9,
+    "fix": "Cut the confusing quiz frame and make the Zeigarnik effect punchline hit faster before the brain quote."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 3,
+  "ingredients": {
+    "format": "why",
+    "lesson": "unfinished",
+    "shape": "TRIAL: the brain puts the hero on trial for something small; evidence, verdict, appeal.",
+    "opener": "start with what people believe about this",
+    "cast": "teammates",
+    "place": "bedroom"
+  },
+  "lesson": {
+    "id": "unfinished",
+    "name": "Unfinished business",
+    "fact": "Unfinished goals keep popping into your head. Writing down a specific plan for them can quiet the thoughts.",
+    "source": "Masicampo & Baumeister (2011); Scullin et al. (2018)",
+    "study": "In experiments, unfinished goals caused intrusive thoughts during an unrelated reading task; letting people make a specific plan for the goal removed that interference. In a sleep lab, 57 young adults who spent five minutes on a to-do list before bed fell asleep about nine minutes sooner than those who listed finished tasks."
+  },
+  "summary": "You lie awake at night thinking about unfinished goals until a simple plan quiets your mind.",
+  "sources": [
+    "Masicampo & Baumeister (2011); Scullin et al. (2018)"
+  ],
+  "writer_tries": 7,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    }
+  ]
+}

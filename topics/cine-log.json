@@ -211,5 +211,90 @@
 "dissolve",
 "iris"
 ]
+},
+{
+"brand": "ntm",
+"slug": "why-that-unfinished-task-stays-in-your-head",
+"cam": [
+"crash",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"crane_up",
+"orbit",
+"zoom_in",
+"dolly_in",
+"pull_reveal",
+"drift"
+],
+"tr": [
+"iris",
+"flash",
+"zoom",
+"iris",
+"zoom",
+"slide",
+"iris",
+"dissolve",
+"slide"
+]
+},
+{
+"brand": "lab",
+"slug": "why-your-brain-remembers-only-the-worst-and-best-bits",
+"cam": [
+"crane_down",
+"truck",
+"push_detail",
+"truck",
+"push_detail",
+"truck",
+"push_detail",
+"truck",
+"tilt_up",
+"truck",
+"dolly_out",
+"pull_reveal"
+],
+"tr": [
+"wipe",
+"zoom",
+"iris",
+"slide",
+"zoom",
+"cut",
+"slide",
+"zoom",
+"slide",
+"dissolve",
+"zoom"
+]
+},
+{
+"brand": "tmrw",
+"slug": "real-meat-grown-without-animals",
+"cam": [
+"crane_down",
+"orbit",
+"crane_up",
+"push_detail",
+"truck",
+"crash",
+"zoom_in",
+"crane_up",
+"dolly_out",
+"crane_up"
+],
+"tr": [
+"whip",
+"cut",
+"whip",
+"zoom",
+"smash",
+"cut",
+"whip",
+"dissolve",
+"zoom"
+]
 }
 ]
