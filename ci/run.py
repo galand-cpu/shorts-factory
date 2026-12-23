@@ -481,6 +481,13 @@ STORY_STOCK = ROOT / "topics" / "story-stock"
 LAST_VIA: dict = {}
 
 
+def film_ask(request: dict) -> str:
+    """One question to the free Gemini route (used by the finished-film review)."""
+    r = gateway("story", {"request": request}, timeout=600, tries=2)
+    log(f"MOT film review by {r.get('via')}")
+    return r["text"]
+
+
 def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
     """Keep five finished, checked scripts per channel; each is remembered at once so the next one differs from it."""
     from worker import writer
@@ -539,6 +546,17 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     if job["status"] != "ready":
         raise RuntimeError(f"{brand} story failed at {job.get('step')}: {str(job.get('error'))[:500]}")
     log(f"{brand.upper()} story ready: {job.get('duration_s')} s, voices {job.get('voice_engine')}, shots {job.get('shots')}, change {job.get('shot_change')}")
+    if brand == "mot":      # Unstoppable Steps: the finished film must pass QA + the picture editor (7/10+) or it is not posted
+        from worker import film
+        d = pipeline.job_dir(job["job_id"])
+        try:
+            qa = film.review(json.loads((d / "script.json").read_text(encoding="utf-8")), d / "final.mp4", film_ask)
+        except Exception as e:  # noqa: BLE001 - a rejected film never goes out; the next run makes a new one
+            job = pipeline.load_job(job["job_id"]) or job
+            job.update(status="rejected", step="film quality check", reject_reason=str(e)[:400])
+            pipeline.save_job(job)
+            raise RuntimeError(f"MOT film rejected by the quality check: {str(e)[:400]}")
+        log(f"MOT film passed the quality check: {qa}")
     hear(pipeline.job_dir(job["job_id"]) / "final.mp4", ROOT / "output" / job["job_id"] / "earshot.json", brand)
     return job
 
