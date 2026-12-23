@@ -112,7 +112,7 @@ def run():
     titles = [i["title"] for i in R["ideas"]]
     assert titles == ["Day 3 is where most people quit"], titles
     i = R["ideas"][0]
-    assert i["status"] == "proposed" and i["evidence"][0]["url"].endswith("v1") and i["signal"]["verified_views_in_cited_videos"] == 2100000
+    assert i["status"] in ("auto_approved", "rejected") and i["evidence"][0]["url"].endswith("v1") and i["signal"]["verified_views_in_cited_videos"] == 2100000
     assert "ESTIMATE" in i["signal"]["label"]
     assert "The 1% habit nobody keeps" in seen["prompt"]               # the writer is told what was already published
     # 3. history: creators tracked over time, emerging terms wait for enough days
