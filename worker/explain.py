@@ -44,7 +44,20 @@ BRANDS = {
              "patterns": ["What if ...?", "How ... will change ... by 20XX", "Inside the race to build ...", "Why ... is harder than it looks",
                           "The real reason ...", "What happens when ...", "... explained"],
              "pillars": ["AI", "robots", "future cities", "transport", "space", "energy", "medicine and the body", "everyday gadgets"]},
+    # CanPolymer search mode (owner, 2026-12-23): buyers search for answers, so every video answers one real buyer question,
+    # titled the way people type it into YouTube/Google, and ends with where to get a quote.
+    "cpf": {"name": "CanPolymer", "views": BASE_VIEWS, "music": "tense", "category": "28", "kokoro": ("am_onyx", 0.98),
+            "fonts": ["800 80px Montserrat", "700 80px Montserrat"], "search": True,
+            "who": "a practical channel for plastics buyers, purchasing managers and plant engineers who buy polypropylene (PP) and polyethylene (PE) resin",
+            "tone": "plain, expert and practical, like an experienced resin trader explaining it over coffee; open with a real plant problem in one line, then answer the question clearly; never hype, never sell in the middle",
+            "patterns": ["What is ...? (explained)", "... vs ...: which resin for ...?", "How to ...", "Why ... happens (and how to fix it)",
+                         "... explained for buyers", "N questions to ask before ...", "How to read a ...", "Does ... need ...?"],
+            "pillars": ["melt flow and grades", "PP vs PE", "quality paperwork", "defects and troubleshooting", "buying and pricing",
+                        "storage and handling", "processing basics", "recycled and off-grade resin"],
+            "trend_q": "plastic resin injection molding explained",
+            "quote": "Need PP or PE resin? Request a quote: canpolymer.com"},
 }
+SKIN = {"cpf": "cpfx"}      # brand/story/cpf.js is CanPolymer's thriller world; its explainer look lives in cpfx.js
 ICONS = ("brain heart phone clock coin chat bulb magnet shield scale chart eye lock house person people star check cross bolt moon sun cup book target "
          "hourglass mask fire cloud dumbbell calendar mail question arrow gift robot chip city car drone rocket globe gear battery dna wifi plane satellite "
          "solar atom vr arm search warning leaf water hand server money").split()
@@ -58,6 +71,20 @@ FIT = {"robot": {"robots", "AI", "future cities", "everyday gadgets", "transport
 A_PLUS, B_FLOOR = 8, 7      # every editor mark must reach A_PLUS; after all tries the best script >= B_FLOOR is used and logged as below A+
 NEED = {"versus": 2, "list": 2, "chart": 2, "steps": 2, "timeline": 2, "scale": 2, "two": 2}
 CLICHE = r"\b(delve|tapestry|in today's (world|video)|buckle up|let's dive|game.?changer|unlock|unleash|revolutioni[sz]e|mind.?blowing|smash that|without further ado)\b"
+
+
+SEARCH_TOPICS = """
+SEARCH MODE: the viewers are buyers and engineers looking for an answer. Every title must be a question or phrase they would really type
+into YouTube or Google search (plain words, the key term first, e.g. "What is melt flow index?", "PP vs HDPE for food containers").
+No clickbait, no puzzles in the title. Facts must be technically correct and standard in the plastics industry (name the test method,
+standard or typical range); never quote prices, never name a competitor, never promise a property for a specific grade."""
+SEARCH_RULES = """SEARCH MODE (buyers and engineers):
+- The title answers a real search: plain words, the key term in the first 40 characters, no clickbait. It may keep curiosity ("... and why it matters").
+- First line: one real plant or buying problem in under 2 seconds (a rejected lot, a cracked part, a quote that hides freight), then answer the title's question.
+- Teach the answer clearly: what it is, why it happens, what to check or ask the supplier. A buyer should be able to act on it today.
+- Never quote prices, never name or criticise a competitor, never promise a property for a specific grade, never call any material "safe" or "food-safe" without the certification behind it.
+- "description": first sentence repeats the question and gives the short answer in plain words (it shows in search results).
+"""
 
 
 def _views(brand: str) -> str:
@@ -132,7 +159,7 @@ def trending(brand: str, n: int = 12) -> list[str]:
         if not tok:
             return []
         yt = build("youtube", "v3", credentials=youtube._creds(tok), cache_discovery=False)
-        q = {"lab": "psychology explained animation", "tmrw": "future technology explained animation"}[brand]
+        q = BRANDS[brand].get("trend_q") or {"lab": "psychology explained animation", "tmrw": "future technology explained animation"}[brand]
         r = yt.search().list(part="snippet", q=q, type="video", order="viewCount", maxResults=n, relevanceLanguage="en",
                              publishedAfter=(date.today() - timedelta(days=90)).isoformat() + "T00:00:00Z").execute()
         return [x["snippet"]["title"] for x in r.get("items", [])]
@@ -157,7 +184,7 @@ Suggest {want} NEW video topics. Each needs: a short id (kebab-case), a working 
 the angle (what the viewer will understand afterwards, one sentence); the pillar; and 2-4 facts that are well established and widely documented,
 each with the study, organisation or year in brackets. If you are not sure a fact is true, leave it out. For predictions, say who predicts it.
 Do not repeat any of these existing topics: {', '.join(t['title'] for t in have)[:3000]}
-""" + (f"\nThese recent titles are popular in the niche. Learn what makes people curious, but do not copy their topics or wording:\n- " + "\n- ".join(hot) if hot else "")
+""" + (SEARCH_TOPICS if b.get("search") else "") + (f"\nThese recent titles are popular in the niche. Learn what makes people curious, but do not copy their topics or wording:\n- " + "\n- ".join(hot) if hot else "")
     r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .9}}))
     ids = {t["id"] for t in have}
     new = []
@@ -191,7 +218,7 @@ WHAT WORKS (learned from successful channels; use the techniques, never their sc
 - Allowed icons: {', '.join(ICONS)}. Allowed moods: {', '.join(sorted(MOODS))}.
 VIEWS:
 {_views(brand)}
-""" + ("SHORT: 11-15 lines, 110-150 words in total. The last line uses the end view and invites the viewer to follow for more.\n" if form == "short" else "")
+""" + (SEARCH_RULES if b.get("search") else "") + ("SHORT: 11-15 lines, 110-150 words in total. The last line uses the end view and invites the viewer to follow for more.\n" if form == "short" else "")
 
 
 def _fit_views(s: dict, topic: dict) -> int:
@@ -333,6 +360,11 @@ TITLE: {s['title']}
     return min(marks.values()), probs
 
 
+def _with_quote(desc: str, brand: str) -> str:
+    q = BRANDS[brand].get("quote")
+    return f"{desc}\n\n{q}" if q and q not in desc else desc
+
+
 def _meta(brand: str) -> dict:
     STR = {"type": "STRING"}
     return {"title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR}}
@@ -366,7 +398,7 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
                 best = json.loads(json.dumps(s))
             if score >= A_PLUS:
                 s["tags"] = [str(x).strip("#").lower() for x in s.get("tags", [])][:8] or BRANDS[brand]["pillars"][:3]
-                s["description"] = str(s.get("description", "")).strip()
+                s["description"] = _with_quote(str(s.get("description", "")).strip(), brand)
                 s["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": s["lines"][0]["view"], "cast": brand}
                 s["people"] = {}
                 _balance(s, topic, brand)      # after the editor's approval: plain cards -> topic scenes, captioned with the same words
@@ -378,7 +410,7 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
         print(f"{brand} {form}: below A+ after {tries} tries, using the best (editor {best['editor']}, {best.get('marks')})", flush=True)
         best["below_a_plus"] = True
         best["tags"] = [str(x).strip("#").lower() for x in best.get("tags", [])][:8] or BRANDS[brand]["pillars"][:3]
-        best["description"] = str(best.get("description", "")).strip()
+        best["description"] = _with_quote(str(best.get("description", "")).strip(), brand)
         best["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": best["lines"][0]["view"], "cast": brand}
         best["people"] = {}
         _balance(best, topic, brand)
@@ -440,12 +472,13 @@ def validate(s: dict, brand: str) -> dict:
 def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> None:
     a = proj / "assets"
     a.mkdir(parents=True, exist_ok=True)
-    for f in (f"{brand}.js", "explain.js", "kit.js"):
+    skin = SKIN.get(brand, brand)
+    for f in (f"{skin}.js", "explain.js", "kit.js"):
         shutil.copy(KIT / f, a / f)
     shutil.copy(narration, a / "narration.wav")
     total, (w, h) = timing["total"], s["size"]
     js = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
-    fams = {"lab": ["Nunito"], "tmrw": ["Oswald", "Montserrat", "Space Mono"]}[brand]
+    fams = {"lab": ["Nunito"], "tmrw": ["Oswald", "Montserrat", "Space Mono"], "cpf": ["Montserrat"]}[brand]
     spans = "".join(f'<span class="f" style="font-family:\'{f}\';font-weight:{wt}" data-layout-ignore>a</span>' for f in fams for wt in ((800, 900) if f == "Nunito" else (700, 800)))
     (proj / "hyperframes.json").write_text('{"paths":{"blocks":"compositions","assets":"assets"}}', encoding="utf-8")
     (proj / "index.html").write_text(f'''<!doctype html>
@@ -458,7 +491,7 @@ def build(s: dict, brand: str, timing: dict, narration: Path, proj: Path) -> Non
 <audio id="narration" class="clip" src="assets/narration.wav" data-start="0" data-duration="{total}" data-track-index="4" data-volume="1" data-audio-group="voiceover"></audio>
 </div>
 <script>const LINES={js(timing["lines"])};const STORY={js(s)};</script>
-<script src="assets/{brand}.js"></script><script src="assets/explain.js"></script><script src="assets/kit.js"></script>
+<script src="assets/{skin}.js"></script><script src="assets/explain.js"></script><script src="assets/kit.js"></script>
 <script>const tl=gsap.timeline({{paused:true}}),clk={{t:0}};tl.to(clk,{{t:{total},duration:{total},ease:"none",onUpdate:()=>paint(tl.time())}},0);window.__timelines=window.__timelines||{{}};window.__timelines["main"]=tl;</script>
 </body></html>''', encoding="utf-8")
 

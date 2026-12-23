@@ -26,7 +26,7 @@ HF = "hyperframes@0.9.23"
 NPX = shutil.which("npx.cmd") or shutil.which("npx") or "npx"
 VOICE = os.environ.get("CPF_VOICE", "af_heart")
 BRAND_VOICE = {"cpf": VOICE, "ntm": os.environ.get("NTM_VOICE", "am_michael"), "mot": "bm_george"}
-MAX_SECONDS = {"cpf": 60.5, "ntm": 90.0, "mot": 60.5, "lab": 90.0, "tmrw": 90.0}   # Shorts may run to 3 min; NTM scripts are 100-140 words
+MAX_SECONDS = {"cpf": 90.0, "ntm": 90.0, "mot": 60.5, "lab": 90.0, "tmrw": 90.0}   # Shorts may run to 3 min; NTM scripts are 100-140 words
 LEAD_IN, GAP, TAIL = 0.35, 0.30, 1.6
 
 
@@ -261,7 +261,7 @@ def run_job(job: dict) -> None:
             final = d / "final.mp4"
             job.update(explain.make(script, brand, d), kind="explain", form=script["explain"], plot=script.get("topic", ""))
             job["step"] = "qa"; save_job(job)
-            job.update(qa(final, 660.0 if script["explain"] == "long" else MAX_SECONDS.get(brand, 90.0), brand == "tmrw", tuple(script["size"])))
+            job.update(qa(final, 660.0 if script["explain"] == "long" else MAX_SECONDS.get(brand, 90.0), brand in ("tmrw", "cpf"), tuple(script["size"])))
             make_preview(final, d)
             job.update(status="ready", step="awaiting approval"); save_job(job)
             return
