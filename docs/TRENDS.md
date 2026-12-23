@@ -112,7 +112,7 @@ date,page,source,sound,artist,link,rank,uses,note
 - It sets the role: background for voice videos, main track for wordless films.
 - It returns up to 3 options, or **none if nothing fits**. Music is never forced.
 - The recommendation is saved on the job (`ig_audio_rec`).
-- A track the API returned is attached **only if that page's `attach_music` is `true`**. All pages start at `false`, and turning one on is the owner's decision.
+- A track the API returned is attached **only if that page's `attach_music` is `true`**. Owner turned it on for ntm and mot on 2026-12-23; cpf stays off (business page). If Instagram refuses a track, the Reel posts with its own sound.
 - Sounds the API doesn't return come back as a name and link to add by hand in the app.
 
 The track always starts at its beginning, because the API has no start offset. YouTube and Facebook keep our own soundtrack, because Instagram's music rights cover Instagram only.

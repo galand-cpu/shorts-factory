@@ -46,7 +46,7 @@
       "mood": "curious, calm, a little playful",
       "has_voice": true,
       "seed_competitors": [],
-      "attach_music": false,
+      "attach_music": true,
       "research": {
         "youtube": [
           "psychology facts",
@@ -119,7 +119,7 @@
       "seed_competitors": [
         "moonshotmotion"
       ],
-      "attach_music": false,
+      "attach_music": true,
       "research": {
         "youtube": [
           "discipline motivation",

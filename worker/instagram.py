@@ -60,8 +60,16 @@ def post_reel(video: Path, caption: str, brand: str = "ntm", audio: dict | None 
     # 1+2. create a resumable Reel container and upload the bytes. Instagram's upload host fails at random
     # ("ProcessingFailedError" for a file that works a minute later), so retry with a fresh container.
     for attempt in range(1, 7):
-        c = _call("POST", f"{api}/{uid}/media", tok, data={"media_type": "REELS", "upload_type": "resumable",
-                                                           "caption": caption[:2200], "share_to_feed": "true", **extra})
+        try:
+            c = _call("POST", f"{api}/{uid}/media", tok, data={"media_type": "REELS", "upload_type": "resumable",
+                                                               "caption": caption[:2200], "share_to_feed": "true", **extra})
+        except RuntimeError as e:
+            if not extra:
+                raise
+            print(f"Instagram refused the trend track ({str(e)[:120]}); posting with the video's own sound", flush=True)
+            extra = {}          # music is a bonus: never lose the post over it
+            c = _call("POST", f"{api}/{uid}/media", tok, data={"media_type": "REELS", "upload_type": "resumable",
+                                                               "caption": caption[:2200], "share_to_feed": "true"})
         cid, upload_uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{api.rsplit('/', 1)[-1]}/{c['id']}"
         try:
             _call("POST", upload_uri, tok, headers={"offset": "0", "file_size": str(len(data)),
