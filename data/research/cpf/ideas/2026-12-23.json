@@ -1,81 +1,22 @@
 [
  {
-  "title": "From Gods to Gardens",
-  "angle": "Contrast the extreme versatility of injection molding by showing its use in both high-art statues and rugged industrial tools.",
-  "why": "E1 has over 1M views and E15 shows statues, while E10 focuses on agricultural shovels, demonstrating a huge range of application.",
-  "audience": "Product designers and plastic manufacturers.",
+  "title": "The Data Center Plastic Boom",
+  "angle": "Connecting the surge in AI and data center construction to the unexpected demand for injection molding machinery.",
+  "why": "E29 reports that data centers are specifically lifting the injection molding machinery market.",
+  "audience": "Industrial investors, procurement specialists, tech infrastructure analysts.",
   "hooks": [
-   "One machine, two completely different worlds.",
-   "From iconic deities to agricultural shovels."
+   "AI isn't just about chips.",
+   "Why data centers are suddenly buying injection molding machines."
   ],
-  "story": "A fast-paced montage contrasting the delicacy of precision-molded deities with the durability of industrial shovels.",
-  "format": "Split-screen comparison",
+  "story": "Trace the industrial chain from the need for data center components to the increased demand for precision plastic molding equipment.",
+  "format": "News-style breakdown with B-roll of machinery and server racks.",
   "evidence": [
    {
-    "id": "E1",
-    "source": "youtube",
-    "title": "⚙️ Precision Molding of Iconic Deities",
-    "url": "https://www.youtube.com/watch?v=WmdIWdIq-xw",
-    "date": "2026-12-12",
-    "metrics_verified": {
-     "viewCount": 1090568,
-     "likeCount": 12695,
-     "commentCount": 10
-    }
-   },
-   {
-    "id": "E10",
-    "source": "youtube",
-    "title": "Agricultural Plastic Shovel Injection Molding",
-    "url": "https://www.youtube.com/watch?v=RErdpa3Mjrw",
-    "date": "2026-12-14",
-    "metrics_verified": {
-     "viewCount": 49557,
-     "likeCount": 317,
-     "commentCount": 3
-    }
-   },
-   {
-    "id": "E15",
-    "source": "youtube",
-    "title": "⚙️ How Industrial Injection Molding Creates Statues",
-    "url": "https://www.youtube.com/watch?v=m1ilFKzJryY",
-    "date": "2026-11-27",
-    "metrics_verified": {
-     "viewCount": 36165,
-     "commentCount": 1
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 1176290,
-   "cited_sources": [
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-23",
-  "page": "cpf"
- },
- {
-  "title": "The Toy Price Trap",
-  "angle": "Exposing the link between global plastics commodity markets and the rising retail price of holiday toys.",
-  "why": "E33 specifically connects 'Santa's Workshop' and rising toy prices to the plastics markets.",
-  "audience": "Procurement managers and retail business owners.",
-  "hooks": [
-   "Why are toys getting more expensive this year?",
-   "It's not just inflation—it's the plastics market."
-  ],
-  "story": "Breaking down the chain from resin procurement volatility to the final price tag on a toy shelf.",
-  "format": "Talking head with news overlay",
-  "evidence": [
-   {
-    "id": "E33",
+    "id": "E29",
     "source": "google_news",
-    "title": "Santa’s Workshop Under Pressure: The Plastics Markets Behind Rising Toy Prices - ResourceWise",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal9xY0ZqbGJyaDBTRFM2ckhBbEVzaDdkMWo5Sm5ZXzJTUFkzelRqSGlqaG9Ba0M5UDlSNWN2NVhVT0tmMjBTbmtnY1kzRUV5aFE4VFdqLWpod084SXJYU2x3QXM5b1BJbk9fNUVJNWdwMXNUSnJqTDRDTnZwWjRnNDI3VGNmMFBhV3Y3T3BjOEU0Rk0wSUtlUHVBSXk2ZmozdEJiU3BmRTNJNzFBMzc00gG_AUFVX3lxTE5iX0lMeVFiTXB4UmN3ZVpnX1lVeEVlTEw4aEhNX0ZZUVRuRUVZNUl5RWZpeXZQTVZ4SmtCQ2lwNHBXOXZiOUZqTy1IQUktbi1ZQjI5eFVDYWF6QXRISGU3bU9ZRkVnN0VpdkRvUGxBUXBfREdYaGt6T1BKSmFRMTl4bGNMQnd5SWZIZ0wtSnNDcFBrVVFrUDd6UFhqUzFiMmxOWFEwTGRWakNKc2lZVTZSa3BGdDNHWGFFMVQxT1g4?oc=5",
-    "date": "2026-12-21",
+    "title": "Reshoring, data centers lift injection molding machinery market - Plastics News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON3ZFRkF0U3U5V1F2emtBM0tlcjR5S3pXN2ZJZE91Tng0M1BGcXF5NjZNanBha0JzZldmRmxsOHNiNm1JcDR3S04xazQwSVhJYURNb1loT1kzWG9PRGVfc2VsZGlwdzFCZ0hicFJoNzdOZ1ZaVGF1Y2FMVGRnR2MtSnJvczR5LURySTZtbjM1cjROR3NvSjVkZXRjeWVqOW44NDBYb2dxOEVIUE02?oc=5",
+    "date": "2026-12-22",
     "metrics_verified": {}
    }
   ],
@@ -91,19 +32,76 @@
   "page": "cpf"
  },
  {
-  "title": "The Profit in the Scrap",
-  "angle": "Shifting the narrative of recycled plastics from a 'green obligation' to a compelling business case for profitability.",
-  "why": "E34 explicitly states that the business case for recycled plastic is becoming too compelling to ignore.",
-  "audience": "CEOs and sustainability officers in manufacturing.",
+  "title": "The Resin Search Surge",
+  "angle": "Analyzing the massive spike in global curiosity regarding Polypropylene and Polyethylene properties.",
+  "why": "E24 and E25 show a huge jump in Wikipedia pageviews for PP and PE (e.g., PP went from 578 to 3,468 avg views).",
+  "audience": "Commodity traders, materials science students, procurement officers.",
   "hooks": [
-   "Stop treating recycled plastic as a charity project.",
-   "The business case for recycled plastic just became undeniable."
+   "Something is happening in the resin market.",
+   "Why is everyone suddenly searching for Polypropylene?"
   ],
-  "story": "A data-driven explanation of why moving to recycled resins is now a strategic financial move rather than just a CSR goal.",
-  "format": "Motion graphics/Data visualization",
+  "story": "Use the data spike to discuss the growing industry interest in these core polymers and what it signals for the market.",
+  "format": "Data-driven commentary with screen recordings of search trends.",
   "evidence": [
    {
-    "id": "E34",
+    "id": "E24",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polypropylene",
+    "url": "https://en.wikipedia.org/wiki/Polypropylene",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 3468,
+     "daily_avg_before": 578
+    }
+   },
+   {
+    "id": "E25",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polyethylene",
+    "url": "https://en.wikipedia.org/wiki/Polyethylene",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 2636,
+     "daily_avg_before": 425
+    }
+   },
+   {
+    "id": "E27",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: High-density polyethylene",
+    "url": "https://en.wikipedia.org/wiki/High-density_polyethylene",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 1237,
+     "daily_avg_before": 193
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "cpf"
+ },
+ {
+  "title": "Beyond the Green Label",
+  "angle": "Shifting the narrative of recycled plastics from a 'corporate social responsibility' goal to a 'compelling business case'.",
+  "why": "E33 explicitly states that the business case for recycled plastic is becoming too compelling to ignore.",
+  "audience": "CFOs of manufacturing firms, sustainability leads, factory owners.",
+  "hooks": [
+   "Recycled plastic isn't just for the planet anymore.",
+   "The business case for recycled resin just changed."
+  ],
+  "story": "Contrast the old 'eco-friendly' marketing narrative with the new economic reality of recycled material procurement.",
+  "format": "Split-screen comparison (Old Mindset vs. New Financial Reality).",
+  "evidence": [
+   {
+    "id": "E33",
     "source": "google_news",
     "title": "SMX: The Business Case for Recycled Plastic Is Becoming Too Compelling to Ignore - TradingView",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaUFzODZWblAtaGRINk1CQTBWN3R5SGI0Qy1QdVl0T2VpZEg3bjVjb0twaEh3RUNlRWNjUFJmZVdQUUdtalQ2dE5DOW9YeXIxbHlYOVhlbkx6RjN5MHBFZDd6aE9UZzdIYzlWblNHN1Q2djJZYmp5dldEZjdmUTl3OGtZSHdLdE9kVkViQWpOVmVibmNmWmxYYjNPaEc2aUdvcDN0NkNENlZsRnhsOXh2QXlRRFlqNTdkeHljaXU3ZjdYYWR1alFHX1htcFB0NEZxaEpqeWNR?oc=5",
@@ -123,39 +121,59 @@
   "page": "cpf"
  },
  {
-  "title": "The LLDPE Trade War",
-  "angle": "Analyzing how anti-dumping duties and shifting tariffs between the US, UK, and Colombia are disrupting resin supply chains.",
-  "why": "E29 reports 48% duties on US LLDPE in the UK, while E32 and E35 discuss shifting tariffs with Colombia.",
-  "audience": "Commodity traders and procurement specialists.",
+  "title": "The Tricolor Challenge",
+  "angle": "The extreme technical precision required to mold three different colors into a single plastic part.",
+  "why": "E9 showcases the specific process of precision tricolor injection molding.",
+  "audience": "Tooling engineers, product designers, manufacturing enthusiasts.",
   "hooks": [
-   "48% duties. That is the new reality for US LLDPE in the UK.",
-   "Trade wars aren't just for news—they're in your resin shipments."
+   "One part, three colors, zero mistakes.",
+   "This is where precision molding gets difficult."
   ],
-  "story": "A map-based walkthrough of how geopolitical tensions are forcing buyers to find new resin sources.",
-  "format": "Map animation explainer",
+  "story": "Showcase the complexity of the tricolor molding process and the high stakes of mold alignment.",
+  "format": "Satisfying process montage with technical voiceover explaining the precision.",
   "evidence": [
    {
-    "id": "E29",
-    "source": "google_news",
-    "title": "UK imposes provisional anti-dumping duties of up to 48% on US LLDPE - Plastics News",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeDdnbVNuc2UzV1FaZFVYX09jS2Y3X3ZGaUdvdmhPLUtZYXdNd0tESFg5ZGRwdzI5b0dTTWtqVUM1X3dFZG10QnZZeXczakFqdHhiM2JJYU9xNkpndFVvek84bk9FTzNickJRbmJLUWlFb1p6UG1ldmVhWExVUkxDLWc1MA?oc=5",
-    "date": "2026-12-16",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E32",
-    "source": "google_news",
-    "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen - Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFQxNTM4ZUJyRUZad29zc08wVHFob080VGJOcXFUYm9sTmJqR0wyZ0dxWkJfNTV1OXFobnFWakJkUF9sN2NtZmtTbkp0TWo0cTY3bmRDdlBRS3VJakVmajdaODZaQjlrcUFmZW9uc2JjVTNCVkNxMERtTi1FVlczTjdMQ09iSnpuQWJpNVIyc3J5SmN4ZkthWTdhVzVJYjYzRmtmRGphOFYwV2tuN3E4STVR?oc=5",
-    "date": "2026-12-16",
-    "metrics_verified": {}
-   },
+    "id": "E9",
+    "source": "youtube",
+    "title": "⚙️ Precision Injection Molding: Tricolor Plastic Prods",
+    "url": "https://www.youtube.com/watch?v=G6_T9xqPqpo",
+    "date": "2026-12-17",
+    "metrics_verified": {
+     "viewCount": 53872,
+     "likeCount": 308,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 53872,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "cpf"
+ },
+ {
+  "title": "The Plastic Tree Tariff",
+  "angle": "How geopolitical trade tariffs on plastic goods are inadvertently benefiting the natural Christmas tree market.",
+  "why": "E35 discusses how looming tariffs on plastic trees are keeping real tree prices competitive.",
+  "audience": "Retail buyers, trade analysts, commodity importers.",
+  "hooks": [
+   "Your Christmas tree is a trade war victim.",
+   "Why plastic trees are getting more expensive this year."
+  ],
+  "story": "Explain the link between import tariffs on plastic manufactured goods and the shift in consumer behavior toward natural products.",
+  "format": "Economist-style explanatory video with news clippings.",
+  "evidence": [
    {
     "id": "E35",
     "source": "google_news",
-    "title": "Colombia Expands Trade Deal With El Salvador, Giving 16 Products Zero-Tariff Access - International Business Times",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JTTU3MTJUQ1JuSkthRmVKZWdwVWJCaG9qOEh4ZUNwVWhtdW9Dc0xLU1poNkdoQ2llZGpLRDhsVDF2akdyTC1hQ1VYNzd6X2lNLTlDWmcwdDFBQy16b1BtSFZXc1NVYWdJSS11S1Q2WEQzdw?oc=5",
-    "date": "2026-12-23",
+    "title": "Real Christmas Trees Hold Their Price as New Tariffs Loom for Plastic - Wood Central",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tbmRKcmtMY2tsTnpHNGc3YTRKV3FPODdIam1tV3B3RnJuTVNURW1XUW4tZWdISXRqMmZ1c090Xy1WR3FtYjJEQUlzTDJhc0p6M0RteHZ0d3NodUZUZHN4NWZDYWg?oc=5",
+    "date": "2026-12-18",
     "metrics_verified": {}
    }
   ],
@@ -171,51 +189,16 @@
   "page": "cpf"
  },
  {
-  "title": "The Big Bag Boom",
-  "angle": "Exploring the sudden surge in interest in Flexible Intermediate Bulk Containers (FIBCs) as a logistics solution.",
-  "why": "E26 shows a massive spike in Wikipedia pageviews for FIBCs, jumping from a daily average of 16 to 145 views.",
-  "audience": "Logistics managers and industrial packaging buyers.",
+  "title": "Engineering the Unbreakable",
+  "angle": "The hidden engineering complexity behind 'boring' high-stress industrial items like agricultural shovels.",
+  "why": "E10 and E3 show high viewer interest in the molding of heavy-duty items like shovels and buckets.",
+  "audience": "Industrial designers, manufacturing students, tool buyers.",
   "hooks": [
-   "Why is everyone suddenly searching for FIBCs?",
-   "The most underrated tool in industrial packaging."
+   "It's just a plastic shovel, right?",
+   "Why some plastic buckets never crack under pressure."
   ],
-  "story": "Explaining what FIBCs are and why they are becoming a trending topic in industrial logistics.",
-  "format": "Educational 'Did You Know?' style",
-  "evidence": [
-   {
-    "id": "E26",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Flexible intermediate bulk container",
-    "url": "https://en.wikipedia.org/wiki/Flexible_intermediate_bulk_container",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "views_last_7_days": 145,
-     "daily_avg_before": 16
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 0,
-   "cited_sources": [
-    "wikipedia_pageviews"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-23",
-  "page": "cpf"
- },
- {
-  "title": "The Art of the Die",
-  "angle": "A satisfying, high-precision look at the automated mechanics of high-volume plastic production.",
-  "why": "High view counts on E3, E6, and E8 show a strong audience appetite for 'satisfying' factory molding processes.",
-  "audience": "Engineering students and factory owners.",
-  "hooks": [
-   "This is where precision meets production.",
-   "Watch a bucket be born in seconds."
-  ],
-  "story": "A rhythmic, ASMR-style edit focusing on the mechanical perfection of the factory die and automated cup/bucket creation.",
-  "format": "B-roll montage with rhythmic sound",
+  "story": "Break down the specific design requirements and molding pressures needed to create tools that survive agricultural abuse.",
+  "format": "Engineering deep-dive with close-ups of mold details and stress-test footage.",
   "evidence": [
    {
     "id": "E3",
@@ -224,23 +207,47 @@
     "url": "https://www.youtube.com/watch?v=UgYPrQEGdi0",
     "date": "2026-12-16",
     "metrics_verified": {
-     "viewCount": 479971,
+     "viewCount": 480150,
      "likeCount": 1402,
      "commentCount": 3
     }
    },
    {
-    "id": "E6",
+    "id": "E10",
     "source": "youtube",
-    "title": "Amazing plastic bucket molding inside a factory die!",
-    "url": "https://www.youtube.com/watch?v=NrzpP_YeRTU",
-    "date": "2026-12-20",
+    "title": "Agricultural Plastic Shovel Injection Molding",
+    "url": "https://www.youtube.com/watch?v=RErdpa3Mjrw",
+    "date": "2026-12-14",
     "metrics_verified": {
-     "viewCount": 76599,
-     "likeCount": 567,
-     "commentCount": 0
+     "viewCount": 49550,
+     "likeCount": 316,
+     "commentCount": 3
     }
-   },
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 529700,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "cpf"
+ },
+ {
+  "title": "The Speed of Automation",
+  "angle": "The sheer efficiency and speed of high-tech automated cup manufacturing.",
+  "why": "E8 highlights the high-tech automated nature of plastic cup production.",
+  "audience": "Process engineers, automation fans, factory managers.",
+  "hooks": [
+   "Humans can't keep up with this machine.",
+   "This is the peak of high-speed plastic automation."
+  ],
+  "story": "Focus on the cycle time and synchronization of automated molding to demonstrate the scale of modern production.",
+  "format": "Fast-paced 'ASMR' style edit of the machinery in action.",
+  "evidence": [
    {
     "id": "E8",
     "source": "youtube",
@@ -248,26 +255,14 @@
     "url": "https://www.youtube.com/watch?v=q9stfIOMV4g",
     "date": "2026-12-16",
     "metrics_verified": {
-     "viewCount": 74836,
+     "viewCount": 75579,
      "likeCount": 245,
      "commentCount": 4
-    }
-   },
-   {
-    "id": "E14",
-    "source": "youtube",
-    "title": "⚙️ The Precision of Modern Injection Molding #shorts #bharat",
-    "url": "https://www.youtube.com/watch?v=mOJcxpqVzbY",
-    "date": "2026-12-04",
-    "metrics_verified": {
-     "viewCount": 37211,
-     "likeCount": 287,
-     "commentCount": 0
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 668617,
+   "verified_views_in_cited_videos": 75579,
    "cited_sources": [
     "youtube"
    ],

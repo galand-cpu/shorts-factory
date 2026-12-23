@@ -1,32 +1,73 @@
 [
  {
-  "title": "The Machiavellian Playbook: How Power Actually Moves",
-  "angle": "Breaking down the cold, calculated mechanics of Machiavellianism in everyday professional and social hierarchies without the dramatic villainy clichés.",
-  "why": "E3 covers the decoding of Machiavellianism step-by-step, tapping into a strong modern curiosity around tactical power dynamics.",
-  "audience": "Professionals navigating toxic office politics and individuals fascinated by the dark psychology of power.",
+  "title": "The Psychology of 'The Ick'",
+  "angle": "Explaining the sudden, inexplicable feeling of repulsion toward a partner as a psychological phenomenon rather than just a random phase.",
+  "why": "E36 is a recent exploration of this specific relationship trend from The Conversation.",
+  "audience": "People in the dating scene or those experiencing sudden shifts in attraction.",
   "hooks": [
-   "Some people never lose arguments because they aren't playing the same game as you.",
-   "The most dangerous person in the room is usually the one taking notes while everyone else is venting."
+   "Ever suddenly felt disgusted by someone you actually liked?",
+   "It's called 'The Ick,' and there's a psychological reason for it."
   ],
-  "story": "Explain how Machiavellian individuals view relationships as transactional assets and how to spot their subtle long-term positioning before you get played.",
-  "format": "Talking head with kinetic text and minimalist dark aesthetics.",
+  "story": "Breaking down the transition from attraction to sudden repulsion and whether it's a fatal flaw or a temporary phase.",
+  "format": "Talking head with overlay clips of common 'ick' scenarios.",
   "evidence": [
    {
-    "id": "E3",
-    "source": "youtube",
-    "title": "\"What exactly is Machiavellianism? (The Dark Psychology of Power 🗿, Decoded Step-by-Step)\"",
-    "url": "https://www.youtube.com/watch?v=UwpmceIUeO0",
-    "date": "2026-12-11",
-    "metrics_verified": {
-     "viewCount": 66400,
-     "likeCount": 1891,
-     "commentCount": 471
-    }
+    "id": "E36",
+    "source": "google_news",
+    "title": "Is ‘the ick’ a fatal flaw or just a phase? What psychology says about sudden repulsion in relationships - The Conversati",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkdldFVZRk9XTUlaMG5rOElVbHE5cEdTaURKOHZyLTJlajVIZTg0TTN2djE0YlJwd2ttQTRkYjdfYnI5UlFaSThMTlh0QnhydFdLRlBLanVybUhtcEcxOGZrSnVNc2MwN3NDbURqc0Y0N1E3eUR0VnUzMTVaZWtXeVJ3Y1ZLOXNtUlR0Z3RPT0w5ZHFOdGI1MVNRbHJRXzFmRWJZTkdxTjRjbEw2RGI5bUJNbktOZXB3dHVNT0p4OFUtb1NfYmhZSlJ3NTdhc0xq?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 66400,
+   "verified_views_in_cited_videos": 0,
    "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ },
+ {
+  "title": "The Illusion of Reading People",
+  "angle": "Debunking the myth that most people are good at reading others by highlighting the gap between perception and reality.",
+  "why": "E42 mentions a Harvard 7-minute test that proves most people are wrong about their ability to read others.",
+  "audience": "People interested in body language, social intuition, and self-improvement.",
+  "hooks": [
+   "Think you can read people like an open book?",
+   "Harvard just proved you're probably wrong about your social intuition."
+  ],
+  "story": "Contrasting the 'Patrick Jane' style of reading people with the scientific reality that we often misinterpret signals.",
+  "format": "Split screen: 'What you think you see' vs. 'What is actually happening.'",
+  "evidence": [
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "How To Read Anyone Like Patrick Jane 💀 | 5 Dark Psychology Tricks (Hindi)",
+    "url": "https://www.youtube.com/watch?v=xolAZh7VnVA",
+    "date": "2026-12-16",
+    "metrics_verified": {
+     "viewCount": 47348,
+     "likeCount": 1007,
+     "commentCount": 21
+    }
+   },
+   {
+    "id": "E42",
+    "source": "google_news",
+    "title": "Think You’re Good at Reading People? Harvard’s 7-Minute Test Says You’re Probably Wrong - Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQlJ2aFliT2dYc0RaM2FJNFNLVWRxdFRTR1JmUnRTY2tBZHFiODNQQ2tsUnJKSU1BQ0hhaWFia3phLWNsOHdJRGRQd1g2dUhNTlZFQXAwMDQ5bmR3bjhPVGhWMVZNQkdzR1lSVHZ6ZkQtMkNpS3VZdWhxZXBjMlN2TThMMUFEUHhlY1RNal8tbDJOWUhMNExfMHFVWU1WelUycVRRZW94VTRSQXp4WTBJOGpnOGNrN1NKYU5jcXNNd2pySS1qLWRIc3kzd21ySTNtRmlN?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 47348,
+   "cited_sources": [
+    "google_news",
     "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
@@ -36,22 +77,38 @@
   "page": "ntm"
  },
  {
-  "title": "Why Romantic Partners Only Offer a Modest Boost to Your Happiness",
-  "angle": "Debunking the myth that a romantic relationship is the ultimate cure-all for human fulfillment based on recent sociological findings.",
-  "why": "E33 shows a recent trend and study highlighting that romantic partners offer only a modest boost to life satisfaction, challenging Hollywood myths.",
-  "audience": "Singles feeling pressured by society and couples struggling with unrealistic expectations of eternal euphoria.",
+  "title": "The AI Relationship Delusion",
+  "angle": "Analyzing why emotional bonds with AI are fundamentally different from human relationships due to the lack of true emotional intelligence.",
+  "why": "E34 and E41 explicitly state that interacting with AI is not a relationship and that personal agents struggle with EQ.",
+  "audience": "Gen Z, tech enthusiasts, and people using AI companions.",
   "hooks": [
-   "Science just proved that waiting for a relationship to fix your life is a trap.",
-   "Why your relationship status matters way less to your overall happiness than you think."
+   "Is your AI companion actually your partner?",
+   "Here is why an AI can simulate love, but it can never actually love you."
   ],
-  "story": "Deconstruct the data showing that romance provides only a modest life-satisfaction boost, shifting the focus back to intrinsic well-being and community.",
-  "format": "Green screen breakdown showing the study's core takeaway with relatable text overlays.",
+  "story": "Explaining the difference between programmed emotional responses and genuine human emotional intelligence.",
+  "format": "Cinematic B-roll of AI interfaces contrasted with raw human interaction.",
   "evidence": [
    {
-    "id": "E33",
+    "id": "E34",
     "source": "google_news",
-    "title": "Romantic partners offer only modest boost to life satisfaction, study finds | Happiness - The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2ZhakRnRzVYcGVzWm4xRlV3V001Q0RDX3Y5OXowV09lbUhDNUY1amt3Qm5KTURRa181eE1lV1dNSU45QkpEMm02U3lyalVVcGhaYWNoTE02aXNhb2RnYklya0Z5REFNdjlqUkJ4SUFCWkV6SVA5eG1kVW50UUZsQkJiUXh0S21Cb3pUZzZLVDB5MUxfLUtGUEtB?oc=5",
+    "title": "Interacting With an AI Machine Is Not a Relationship - Psychology Today",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdW8wU2p6ajZxMjZpUHVkVnJFdkVtcVNERi1KS0p3Wk9adndhVWZoY1JDX29lVDc5S3FXWExQLTEzRlFIWm9Ud2I5aUhvYkJ3OHNUbkRKZUVOeXg2U216SWgzMWNiXzc3cHpqQkhtRWNJYkwzUkJwMnU4bzBJeURvakxlbjNwUEw2RTVPdjl1VFpSTE50ZURKM1ZMNkwxenhwTzZVVWRuakljVDNpSm1ndHM2Xzk0TFE4X3dSMEwtc2k1WUpu?oc=5",
+    "date": "2026-12-18",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E41",
+    "source": "google_news",
+    "title": "Personal Agents Struggle with Emotional Intelligence - The Information",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTI0SUZ5SEhpQmtCRjhJb2FFZW1wYzhpRU1EMXpabWZTOG5PaE5TUkJoUV9NUmcxZU51RnJrcTNqRXhtb1phX1JhTW1oUUtKc25GNlNIcWNfSW9CajFkYklIdFNPR1YzbFB4NnlHclhvM2h0WGdHZDlSNXdyQ2R0NFU2NkVDX0lSbW9Tam54alo5OHAyN1dZSXhUZEVjQU5uRGc?oc=5",
+    "date": "2026-12-17",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E44",
+    "source": "google_news",
+    "title": "Artificial Intelligence Vs. Emotional Intelligence - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGROWXJ6TDZCMURtZDJzemRTSzNBYkpia3RaSExMU2FvMGp5RHlINi1qM0Y1b3dzZF9la0JSTDRSaXdod3FpcGhKWlJadllONGdFa1k4NC15N2ZrR3h4NlFrNHhUU2tXaTJQZzFvRm9wbEJEZlBmN2Y4NWdvQ0RVX3dEODUzX2VmRDZ2MFhzbnhUN2tLcHFxTVhJNUxra2tFVUQ4QnRVd0xrdGcwRFNnZFRB?oc=5",
     "date": "2026-12-21",
     "metrics_verified": {}
    }
@@ -68,26 +125,104 @@
   "page": "ntm"
  },
  {
-  "title": "Why Narcissism Explodes Online: The Search for Supply",
-  "angle": "Examining why public interest in Narcissistic Personality Disorder is at an all-time high and how digital environments act as a playground for toxic validation.",
-  "why": "E27 shows massive search volume spike on Wikipedia with over 18,000 views in a week, indicating a surging public need to understand narcissistic behavior.",
-  "audience": "People healing from narcissistic abuse, social media users, and psychology enthusiasts.",
+  "title": "The 'Remember When' Mood Hack",
+  "angle": "Using the psychology of shared nostalgia as a tool for immediate emotional regulation.",
+  "why": "E45 discusses how the phrase 'Remember When?' helps build better emotional regulation.",
+  "audience": "Couples and friends looking for ways to handle conflict or stress.",
   "hooks": [
-   "Why everyone is suddenly talking about narcissism, and why your feed is engineered to attract them.",
-   "The exact moment a healthy connection turns into an endless search for narcissistic supply."
+   "Struggling to handle your emotions during a fight?",
+   "There is a simple three-word phrase that can reset your mood."
   ],
-  "story": "Trace the mechanics of how modern digital loops feed narcissistic tendencies and why spotting the cycle early protects your mental health.",
-  "format": "Split screen cinematic commentary with dark background styling.",
+  "story": "Demonstrating how recalling a positive shared history acts as a psychological stabilizer during emotional turbulence.",
+  "format": "POV style, walking and talking with text overlays of the 'hack'.",
   "evidence": [
    {
-    "id": "E27",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Narcissistic personality disorder",
-    "url": "https://en.wikipedia.org/wiki/Narcissistic_personality_disorder",
+    "id": "E45",
+    "source": "google_news",
+    "title": "Why \"Remember When?\" Time Builds Better Emotional Regulation - Psychology Today",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdTllUmIwQ3ZWYXRkS0xnTWF6NjFkYTBpelloZFAxeHNUSVpETUx1RDZNdjZiSTVmQnNSQnREaTJLUTZnVHhnaUVocEpGbXVoT282akFoeTdMYVplQXM5R2FPMmJaNERPV05UTHNmVXZhZjczcDRlTFZCdndGTlo3TGw1bVNORnE3S09DSk1uSkgwRnloaVNKbHVXM3lkc1g5ZzFidzJVUFZncTBpYm93WDltTzdDdw?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ },
+ {
+  "title": "The First Meeting Red Flag",
+  "angle": "Warning against the dark psychology of 'instant trust' and how it can be used as a tool for manipulation.",
+  "why": "E13 highlights that winning trust in the first meeting can be a calculated 'game' (chal), and E1 discusses mind-slavery in the name of love.",
+  "audience": "People who are overly trusting or currently entering new relationships.",
+  "hooks": [
+   "Did they make you trust them instantly?",
+   "That 'instant connection' might actually be a carefully planned trap."
+  ],
+  "story": "Analyzing the red flag of rapid trust-building and how it differs from genuine organic connection.",
+  "format": "Text-on-screen with suspenseful background music and psychological warning signs.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "प्यार के नाम पर दिमाग को गुलाम बनाने वाली सबसे खतरनाक तकनीक | Dark Psychology in Hindi",
+    "url": "https://www.youtube.com/watch?v=rlB_80vooEE",
+    "date": "2026-12-15",
+    "metrics_verified": {
+     "viewCount": 101220,
+     "commentCount": 45
+    }
+   },
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "Pehli MULAKAT mein trust jeetna ek chal hai. 🧠⚠️ #darkpsychology #trustissues #Mindset #shorts",
+    "url": "https://www.youtube.com/watch?v=fYGlUAYUN5I",
     "date": "2026-12-22",
     "metrics_verified": {
-     "views_last_7_days": 18022,
-     "daily_avg_before": 1355
+     "viewCount": 9336,
+     "commentCount": 3
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 110556,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-23",
+  "page": "ntm"
+ },
+ {
+  "title": "The Impostor's Paradox",
+  "angle": "Exploring why high achievers often feel like frauds and how this cognitive bias functions.",
+  "why": "E30 shows a significant surge in interest, with over 8,600 views in the last 7 days.",
+  "audience": "Professionals, students, and high-performers.",
+  "hooks": [
+   "Do you feel like a fraud despite all your success?",
+   "Your brain is lying to you about your own achievements."
+  ],
+  "story": "Explaining the gap between external validation and internal perception known as Impostor Syndrome.",
+  "format": "Rapid-fire facts with visual metaphors of 'wearing a mask'.",
+  "evidence": [
+   {
+    "id": "E30",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Impostor syndrome",
+    "url": "https://en.wikipedia.org/wiki/Impostor_syndrome",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 8633,
+     "daily_avg_before": 1771
     }
    }
   ],
@@ -103,92 +238,30 @@
   "page": "ntm"
  },
  {
-  "title": "The Dark Triad in History: Old Traits, Modern Victims",
-  "angle": "Proving that narcissism, Machiavellianism, and psychopathy are not new internet buzzwords, but historical survival strategies that still infiltrate modern institutions.",
-  "why": "E16 and E29 highlight active public and academic discussion surrounding the historical consistency of the Dark Triad.",
-  "audience": "History buffs, corporate workers, and deep-dive psychology lovers.",
+  "title": "The Science of Fictional Bonds",
+  "angle": "Validating the psychological phenomenon of forming deep emotional attachments to fictional characters.",
+  "why": "E39 references a study of 1,605 anime fans regarding 'waifus' and 'husbandos'.",
+  "audience": "Anime fans, gamers, and people interested in parasocial relationships.",
   "hooks": [
-   "The Dark Triad isn't a modern internet invention—history's most successful survivors used these exact three traits.",
-   "How ancient power structures perfected the manipulation tactics you see in boardrooms today."
+   "Why are you emotionally attached to a character who isn't real?",
+   "It's not just for single people—here is the science of fictional bonds."
   ],
-  "story": "Explore how the core traits of the Dark Triad have persisted across centuries and how modern systems accidentally reward them.",
-  "format": "Documentary-style voiceover with archival or moody historical imagery.",
+  "story": "Discussing how the brain processes emotional attachments to fictional archetypes and why it happens.",
+  "format": "Collage of fictional characters with a psychology-focused voiceover.",
   "evidence": [
    {
-    "id": "E16",
-    "source": "stackexchange:psychology",
-    "title": "Historical Dark Triad",
-    "url": "https://psychology.stackexchange.com/questions/31302/historical-dark-triad",
-    "date": "2026-10-25",
-    "metrics_verified": {
-     "views": 50,
-     "score": 3,
-     "answers": 0
-    }
-   },
-   {
-    "id": "E29",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Dark triad",
-    "url": "https://en.wikipedia.org/wiki/Dark_triad",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "views_last_7_days": 5154,
-     "daily_avg_before": 924
-    }
+    "id": "E39",
+    "source": "google_news",
+    "title": "Having a \"waifu\" or \"husbando\" is not just for single people, study of 1,605 anime fans suggests - PsyPost",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTl1Vk1sdDAwVEI5dGEtQUptMnhvbHBkb2gyM3Q3X1VQSEF3MFVZa0JNTmFVWjBsQjEwWUhYbjJ4QXh5SnZQZ2gtaXFMRzlWOEJlWFJBcTJmWDdrQmhMNXFPLTJrc1pINm5TWmpmeVFkeTlEX2xReU9ZaVR0VjF3MHRUdVNYRVVKeklTbTNRa0xNcnFtbnItTE9DOHBvdnRXM000RmJQS1Q5cXM1Z0lXTWl0WHk5Zw?oc=5",
+    "date": "2026-12-19",
+    "metrics_verified": {}
    }
   ],
   "signal": {
    "verified_views_in_cited_videos": 0,
    "cited_sources": [
-    "stackexchange:psychology",
-    "wikipedia_pageviews"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-23",
-  "page": "ntm"
- },
- {
-  "title": "Why Emotional Intelligence is the Ultimate Shield Against Manipulation",
-  "angle": "Demonstrating how high emotional intelligence functions less like a tool for making friends and more like an impenetrable firewall against dark psychology.",
-  "why": "E25 shows surging Wikipedia interest in emotional intelligence alongside widespread content on manipulation techniques like E1 and E2.",
-  "audience": "Individuals wanting to protect their boundaries from emotional predators and master their own reactions.",
-  "hooks": [
-   "Emotional intelligence isn't about being nice; it's your only defense against psychological manipulation.",
-   "Why manipulators instantly back away the moment you stop reacting with emotion."
-  ],
-  "story": "Break down how high EQ allows you to recognize emotional traps in real-time, cutting off a manipulator's supply before they can sink their teeth in.",
-  "format": "Direct-to-camera psychological breakdown with clean infographic pop-ups.",
-  "evidence": [
-   {
-    "id": "E25",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Emotional intelligence",
-    "url": "https://en.wikipedia.org/wiki/Emotional_intelligence",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "views_last_7_days": 2621,
-     "daily_avg_before": 425
-    }
-   },
-   {
-    "id": "E31",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Manipulation (psychology)",
-    "url": "https://en.wikipedia.org/wiki/Manipulation_(psychology)",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "views_last_7_days": 2740,
-     "daily_avg_before": 401
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 0,
-   "cited_sources": [
-    "wikipedia_pageviews"
+    "google_news"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },

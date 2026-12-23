@@ -10,7 +10,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 1090568,
+   "viewCount": 1090542,
    "likeCount": 12695,
    "commentCount": 10
   },
@@ -46,7 +46,7 @@
   "seconds": 34,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 479971,
+   "viewCount": 480150,
    "likeCount": 1402,
    "commentCount": 3
   },
@@ -64,9 +64,9 @@
   "seconds": 45,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 237391,
-   "likeCount": 2422,
-   "commentCount": 92
+   "viewCount": 237764,
+   "likeCount": 2426,
+   "commentCount": 93
   },
   "id": "E4",
   "fetched": "2026-12-23"
@@ -100,8 +100,8 @@
   "seconds": 39,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 76599,
-   "likeCount": 567,
+   "viewCount": 76728,
+   "likeCount": 568,
    "commentCount": 0
   },
   "id": "E6",
@@ -136,7 +136,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 74836,
+   "viewCount": 75579,
    "likeCount": 245,
    "commentCount": 4
   },
@@ -154,7 +154,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 53605,
+   "viewCount": 53872,
    "likeCount": 308,
    "commentCount": 0
   },
@@ -172,8 +172,8 @@
   "seconds": 15,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 49557,
-   "likeCount": 317,
+   "viewCount": 49550,
+   "likeCount": 316,
    "commentCount": 3
   },
   "id": "E10",
@@ -208,7 +208,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 41301,
+   "viewCount": 41302,
    "likeCount": 252,
    "commentCount": 0
   },
@@ -275,7 +275,7 @@
   "date": "2026-11-01",
   "kind": "question",
   "metrics": {
-   "views": 674,
+   "views": 677,
    "score": 7,
    "answers": 2
   },
@@ -317,7 +317,7 @@
   "date": "2026-10-26",
   "kind": "question",
   "metrics": {
-   "views": 1196,
+   "views": 1197,
    "score": 6,
    "answers": 2
   },
@@ -331,7 +331,7 @@
   "date": "2026-10-22",
   "kind": "question",
   "metrics": {
-   "views": 546,
+   "views": 548,
    "score": 4,
    "answers": 3
   },
@@ -359,7 +359,7 @@
   "date": "2026-12-09",
   "kind": "question",
   "metrics": {
-   "views": 251,
+   "views": 256,
    "score": 4,
    "answers": 4
   },
@@ -373,7 +373,7 @@
   "date": "2026-11-25",
   "kind": "question",
   "metrics": {
-   "views": 857,
+   "views": 861,
    "score": 3,
    "answers": 4
   },
@@ -462,9 +462,9 @@
  },
  {
   "source": "google_news",
-  "title": "UK imposes provisional anti-dumping duties of up to 48% on US LLDPE - Plastics News",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeDdnbVNuc2UzV1FaZFVYX09jS2Y3X3ZGaUdvdmhPLUtZYXdNd0tESFg5ZGRwdzI5b0dTTWtqVUM1X3dFZG10QnZZeXczakFqdHhiM2JJYU9xNkpndFVvek84bk9FTzNickJRbmJLUWlFb1p6UG1ldmVhWExVUkxDLWc1MA?oc=5",
-  "date": "2026-12-16",
+  "title": "Reshoring, data centers lift injection molding machinery market - Plastics News",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON3ZFRkF0U3U5V1F2emtBM0tlcjR5S3pXN2ZJZE91Tng0M1BGcXF5NjZNanBha0JzZldmRmxsOHNiNm1JcDR3S04xazQwSVhJYURNb1loT1kzWG9PRGVfc2VsZGlwdzFCZ0hicFJoNzdOZ1ZaVGF1Y2FMVGRnR2MtSnJvczR5LURySTZtbjM1cjROR3NvSjVkZXRjeWVqOW44NDBYb2dxOEVIUE02?oc=5",
+  "date": "2026-12-22",
   "metrics": {},
   "kind": "headline",
   "id": "E29",
@@ -492,22 +492,12 @@
  },
  {
   "source": "google_news",
-  "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen - Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFQxNTM4ZUJyRUZad29zc08wVHFob080VGJOcXFUYm9sTmJqR0wyZ0dxWkJfNTV1OXFobnFWakJkUF9sN2NtZmtTbkp0TWo0cTY3bmRDdlBRS3VJakVmajdaODZaQjlrcUFmZW9uc2JjVTNCVkNxMERtTi1FVlczTjdMQ09iSnpuQWJpNVIyc3J5SmN4ZkthWTdhVzVJYjYzRmtmRGphOFYwV2tuN3E4STVR?oc=5",
-  "date": "2026-12-16",
-  "metrics": {},
-  "kind": "headline",
-  "id": "E32",
-  "fetched": "2026-12-23"
- },
- {
-  "source": "google_news",
   "title": "Santa’s Workshop Under Pressure: The Plastics Markets Behind Rising Toy Prices - ResourceWise",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal9xY0ZqbGJyaDBTRFM2ckhBbEVzaDdkMWo5Sm5ZXzJTUFkzelRqSGlqaG9Ba0M5UDlSNWN2NVhVT0tmMjBTbmtnY1kzRUV5aFE4VFdqLWpod084SXJYU2x3QXM5b1BJbk9fNUVJNWdwMXNUSnJqTDRDTnZwWjRnNDI3VGNmMFBhV3Y3T3BjOEU0Rk0wSUtlUHVBSXk2ZmozdEJiU3BmRTNJNzFBMzc00gG_AUFVX3lxTE5iX0lMeVFiTXB4UmN3ZVpnX1lVeEVlTEw4aEhNX0ZZUVRuRUVZNUl5RWZpeXZQTVZ4SmtCQ2lwNHBXOXZiOUZqTy1IQUktbi1ZQjI5eFVDYWF6QXRISGU3bU9ZRkVnN0VpdkRvUGxBUXBfREdYaGt6T1BKSmFRMTl4bGNMQnd5SWZIZ0wtSnNDcFBrVVFrUDd6UFhqUzFiMmxOWFEwTGRWakNKc2lZVTZSa3BGdDNHWGFFMVQxT1g4?oc=5",
   "date": "2026-12-21",
   "metrics": {},
   "kind": "headline",
-  "id": "E33",
+  "id": "E32",
   "fetched": "2026-12-23"
  },
  {
@@ -517,17 +507,17 @@
   "date": "2026-12-22",
   "metrics": {},
   "kind": "headline",
-  "id": "E34",
+  "id": "E33",
   "fetched": "2026-12-23"
  },
  {
   "source": "google_news",
-  "title": "Colombia Expands Trade Deal With El Salvador, Giving 16 Products Zero-Tariff Access - International Business Times",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JTTU3MTJUQ1JuSkthRmVKZWdwVWJCaG9qOEh4ZUNwVWhtdW9Dc0xLU1poNkdoQ2llZGpLRDhsVDF2akdyTC1hQ1VYNzd6X2lNLTlDWmcwdDFBQy16b1BtSFZXc1NVYWdJSS11S1Q2WEQzdw?oc=5",
-  "date": "2026-12-23",
+  "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen - Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFQxNTM4ZUJyRUZad29zc08wVHFob080VGJOcXFUYm9sTmJqR0wyZ0dxWkJfNTV1OXFobnFWakJkUF9sN2NtZmtTbkp0TWo0cTY3bmRDdlBRS3VJakVmajdaODZaQjlrcUFmZW9uc2JjVTNCVkNxMERtTi1FVlczTjdMQ09iSnpuQWJpNVIyc3J5SmN4ZkthWTdhVzVJYjYzRmtmRGphOFYwV2tuN3E4STVR?oc=5",
+  "date": "2026-12-16",
   "metrics": {},
   "kind": "headline",
-  "id": "E35",
+  "id": "E34",
   "fetched": "2026-12-23"
  },
  {
@@ -535,6 +525,16 @@
   "title": "Real Christmas Trees Hold Their Price as New Tariffs Loom for Plastic - Wood Central",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tbmRKcmtMY2tsTnpHNGc3YTRKV3FPODdIam1tV3B3RnJuTVNURW1XUW4tZWdISXRqMmZ1c090Xy1WR3FtYjJEQUlzTDJhc0p6M0RteHZ0d3NodUZUZHN4NWZDYWg?oc=5",
   "date": "2026-12-18",
+  "metrics": {},
+  "kind": "headline",
+  "id": "E35",
+  "fetched": "2026-12-23"
+ },
+ {
+  "source": "google_news",
+  "title": "Colombia Expands Trade Deal With El Salvador, Giving 16 Products Zero-Tariff Access - International Business Times",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JTTU3MTJUQ1JuSkthRmVKZWdwVWJCaG9qOEh4ZUNwVWhtdW9Dc0xLU1poNkdoQ2llZGpLRDhsVDF2akdyTC1hQ1VYNzd6X2lNLTlDWmcwdDFBQy16b1BtSFZXc1NVYWdJSS11S1Q2WEQzdw?oc=5",
+  "date": "2026-12-23",
   "metrics": {},
   "kind": "headline",
   "id": "E36",

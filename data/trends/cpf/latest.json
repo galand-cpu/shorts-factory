@@ -10,7 +10,7 @@
  "competitors": [],
  "log": [
   "licensed music: 67 tracks known",
-  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
+  "candidates skipped: HTTPError",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
