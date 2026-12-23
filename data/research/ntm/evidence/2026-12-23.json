@@ -10,7 +10,7 @@
   "seconds": 75,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 98600,
+   "viewCount": 99044,
    "commentCount": 45
   },
   "id": "E1",
@@ -27,9 +27,9 @@
   "seconds": 173,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 67776,
-   "likeCount": 2616,
-   "commentCount": 243
+   "viewCount": 67830,
+   "likeCount": 2619,
+   "commentCount": 244
   },
   "id": "E2",
   "fetched": "2026-12-23"
@@ -45,8 +45,8 @@
   "seconds": 1912,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 66352,
-   "likeCount": 1887,
+   "viewCount": 66400,
+   "likeCount": 1891,
    "commentCount": 471
   },
   "id": "E3",
@@ -63,8 +63,8 @@
   "seconds": 709,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 46331,
-   "likeCount": 1001,
+   "viewCount": 46529,
+   "likeCount": 1003,
    "commentCount": 21
   },
   "id": "E4",
@@ -81,8 +81,8 @@
   "seconds": 115,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 34146,
-   "likeCount": 3128,
+   "viewCount": 34161,
+   "likeCount": 3129,
    "commentCount": 82
   },
   "id": "E5",
@@ -99,7 +99,7 @@
   "seconds": 7228,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 29370,
+   "viewCount": 29381,
    "likeCount": 443,
    "commentCount": 25
   },
@@ -153,7 +153,7 @@
   "seconds": 80,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 15072,
+   "viewCount": 15095,
    "commentCount": 100
   },
   "id": "E9",
@@ -188,7 +188,7 @@
   "seconds": 16,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 22088,
+   "viewCount": 22158,
    "likeCount": 248,
    "commentCount": 3
   },
@@ -206,7 +206,7 @@
   "seconds": 15,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 15241,
+   "viewCount": 15244,
    "likeCount": 263,
    "commentCount": 7
   },
@@ -224,7 +224,7 @@
   "seconds": 44,
   "query": "dark psychology awareness",
   "metrics": {
-   "viewCount": 9282,
+   "viewCount": 9286,
    "commentCount": 3
   },
   "id": "E13",
@@ -286,7 +286,7 @@
   "date": "2026-12-07",
   "kind": "question",
   "metrics": {
-   "views": 50,
+   "views": 51,
    "score": 2,
    "answers": 0
   },
@@ -342,7 +342,7 @@
   "date": "2026-09-29",
   "kind": "question",
   "metrics": {
-   "views": 186,
+   "views": 187,
    "score": 0,
    "answers": 1
   },
@@ -370,7 +370,7 @@
   "date": "2026-11-14",
   "kind": "question",
   "metrics": {
-   "views": 27,
+   "views": 28,
    "score": 0,
    "answers": 0
   },

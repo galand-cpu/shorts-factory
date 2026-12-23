@@ -10,7 +10,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 1090545,
+   "viewCount": 1090568,
    "likeCount": 12695,
    "commentCount": 10
   },
@@ -28,7 +28,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 960636,
+   "viewCount": 960640,
    "likeCount": 2867,
    "commentCount": 2
   },
@@ -46,8 +46,8 @@
   "seconds": 34,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 479919,
-   "likeCount": 1401,
+   "viewCount": 479971,
+   "likeCount": 1402,
    "commentCount": 3
   },
   "id": "E3",
@@ -64,8 +64,8 @@
   "seconds": 45,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 237299,
-   "likeCount": 2419,
+   "viewCount": 237391,
+   "likeCount": 2422,
    "commentCount": 92
   },
   "id": "E4",
@@ -100,7 +100,7 @@
   "seconds": 39,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 76569,
+   "viewCount": 76599,
    "likeCount": 567,
    "commentCount": 0
   },
@@ -118,7 +118,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 84880,
+   "viewCount": 84881,
    "likeCount": 552,
    "commentCount": 0
   },
@@ -136,7 +136,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 74497,
+   "viewCount": 74836,
    "likeCount": 245,
    "commentCount": 4
   },
@@ -154,7 +154,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 53713,
+   "viewCount": 53605,
    "likeCount": 308,
    "commentCount": 0
   },
@@ -190,7 +190,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 39311,
+   "viewCount": 39314,
    "likeCount": 132,
    "commentCount": 0
   },
@@ -244,7 +244,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 37209,
+   "viewCount": 37211,
    "likeCount": 287,
    "commentCount": 0
   },
@@ -275,7 +275,7 @@
   "date": "2026-11-01",
   "kind": "question",
   "metrics": {
-   "views": 673,
+   "views": 674,
    "score": 7,
    "answers": 2
   },
@@ -303,7 +303,7 @@
   "date": "2026-12-08",
   "kind": "question",
   "metrics": {
-   "views": 1328,
+   "views": 1329,
    "score": 7,
    "answers": 3
   },
@@ -317,7 +317,7 @@
   "date": "2026-10-26",
   "kind": "question",
   "metrics": {
-   "views": 1195,
+   "views": 1196,
    "score": 6,
    "answers": 2
   },

@@ -1,55 +1,55 @@
 [
  {
-  "title": "The Quietest Season",
-  "angle": "Contrasting the loud public 'comeback' with the silent, monotonous hours of discipline that make it possible.",
-  "why": "E1 has over 3 million views and E12 shows high interest in 'academic comebacks' specifically for competitive exams.",
-  "audience": "Students and lifelong learners feeling behind in their goals.",
+  "title": "The Silent Semester",
+  "angle": "The contrast between the public perception of failure and the private discipline of an academic comeback.",
+  "why": "E2 has 3M+ views and E7 has nearly 500k views, showing a high demand for student-specific comeback motivation.",
+  "audience": "Students feeling behind in their studies or facing academic failure.",
   "hooks": [
-   "Everyone celebrates the comeback.",
-   "Nobody celebrates the 4 AM silence."
+   "Your current grades aren't your identity.",
+   "The greatest academic comebacks happen in silence."
   ],
-  "story": "A stick figure ignores a festive party to study in a dim room, showing a montage of boring repetitions before finally walking confidently into an exam hall.",
-  "format": "Split-screen: 'The Result' (loud/bright) vs 'The Process' (quiet/dim).",
+  "story": "A stick figure is shown with a failing grade, then transitions into a montage of studying while others party, ending with a quiet, triumphant return to success.",
+  "format": "Split-screen comparison: 'The Noise' (distractions) vs 'The Silence' (study).",
   "evidence": [
    {
-    "id": "E1",
+    "id": "E2",
     "source": "youtube",
     "title": "Academic Comeback 📈 #studymotivation #animation #discipline",
     "url": "https://www.youtube.com/watch?v=5I3WdBwjKTA",
     "date": "2026-11-29",
     "metrics_verified": {
-     "viewCount": 3076901,
-     "likeCount": 34604,
-     "commentCount": 212
+     "viewCount": 3078221,
+     "likeCount": 34623,
+     "commentCount": 213
     }
    },
    {
-    "id": "E6",
+    "id": "E7",
     "source": "youtube",
     "title": "ठण्ड में पढ़कर COMEBACK करना है तो सुनो🔥| Study Motivation",
     "url": "https://www.youtube.com/watch?v=9c9VzmNQ2f8",
     "date": "2026-12-08",
     "metrics_verified": {
-     "viewCount": 487279,
-     "likeCount": 12663,
-     "commentCount": 2516
+     "viewCount": 487777,
+     "likeCount": 12668,
+     "commentCount": 2517
     }
    },
    {
-    "id": "E12",
+    "id": "E13",
     "source": "youtube",
     "title": "IIT JEE SELECTED IN 2026 #iitdelhi #motivation #comeback #jeemains #jee2027 #tips #edits #iit",
     "url": "https://www.youtube.com/watch?v=20JM4ewobBs",
     "date": "2026-12-17",
     "metrics_verified": {
-     "viewCount": 106971,
-     "likeCount": 3425,
+     "viewCount": 107547,
+     "likeCount": 3446,
      "commentCount": 50
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 3671151,
+   "verified_views_in_cited_videos": 3673545,
    "cited_sources": [
     "youtube"
    ],
@@ -60,30 +60,58 @@
   "page": "mot"
  },
  {
-  "title": "The 82-Year-Old Peak",
-  "angle": "Deconstructing the myth that strength and achievement have an expiration date.",
-  "why": "E25 reports on an 82-year-old becoming a powerlifting world champion, proving resilience across ages.",
-  "audience": "People who feel they have 'missed their window' or are too old to start over.",
+  "title": "The Anatomy of a Return",
+  "angle": "Deconstructing a 'comeback' not as a sudden jump, but as a series of tiny, unremarkable daily wins.",
+  "why": "E1 has 4.6M views, indicating a massive trend in 'comeback series' content.",
+  "audience": "People who feel overwhelmed by the distance between where they are and where they want to be.",
   "hooks": [
-   "You think you're too late.",
-   "He waited 82 years to reach his peak."
+   "A comeback isn't a miracle.",
+   "It's just a thousand boring choices made correctly."
   ],
-  "story": "A stick figure looks at a ticking clock and feels defeated, then starts lifting a tiny weight that gradually grows into a world championship trophy.",
-  "format": "Time-lapse animation showing the passage of years but the growth of strength.",
+  "story": "A stick figure falls from a height and, instead of jumping back up, carefully places one tiny brick at a time to build a staircase back to the top.",
+  "format": "Time-lapse animation of the staircase being built brick by brick.",
   "evidence": [
    {
-    "id": "E25",
-    "source": "google_news",
-    "title": "A story of resilience: 82-year-old Westborough man crowned powerlifting world champion - Community Advocate",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSGdaazdTajdXS0pRTDJoUHJXeVJPU0theWMtVWNZbklidklucnRmdmIxU3pZYWFEWEY0LUlhT25nT0ZXcGo4NElqenZPc1VaZnM4bVlHSlNBX2VrZWlxbEhHZE5uNlB0ZF91dXBQMGM5T0syTWxNa1JzUkZ0SndQQS1sSUVNRmpRM2NkaFZ4V3RDVUdXQ212RVV6ZmVHSmlwM2F6TVIzN2lOVDl1MkpkNGM3TnpVU2ZGWWdJWm1MSHluRDgxRm1xUmplMVVwd1k2d28wazVMelZuRUNSN2t4OWpEOEdHcmRfeU1HT3FyZ21KVWJUY2FQREFUZFV1UFJRcXVtUw?oc=5",
-    "date": "2026-12-18",
-    "metrics_verified": {}
+    "id": "E1",
+    "source": "youtube",
+    "title": "Risk is the Key! COMEBACK SERIES PT.239  #growth #motivation #success #day239 #part239",
+    "url": "https://www.youtube.com/watch?v=yVKn12FNit4",
+    "date": "2026-12-05",
+    "metrics_verified": {
+     "viewCount": 4611152,
+     "likeCount": 110888,
+     "commentCount": 1107
+    }
+   },
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "The ultimate comeback in the history #motivation #story #shorts #shortsfeed",
+    "url": "https://www.youtube.com/watch?v=hjmVzAV9lRE",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 286369,
+     "likeCount": 3933,
+     "commentCount": 3
+    }
+   },
+   {
+    "id": "E12",
+    "source": "youtube",
+    "title": "The Comeback | Ep. 2 | Chal, Kar Dikhate Hain!",
+    "url": "https://www.youtube.com/watch?v=4WeQPpj4x6E",
+    "date": "2026-12-13",
+    "metrics_verified": {
+     "viewCount": 1075975,
+     "likeCount": 5670,
+     "commentCount": 8
+    }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 0,
+   "verified_views_in_cited_videos": 5973496,
    "cited_sources": [
-    "google_news"
+    "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
@@ -92,16 +120,16 @@
   "page": "mot"
  },
  {
-  "title": "The Stoic Shield",
-  "angle": "Using Stoic principles to neutralize the emotional paralysis of procrastination.",
-  "why": "Wikipedia pageviews for Stoicism (E21) and Procrastination (E20) both saw massive spikes simultaneously.",
-  "audience": "Overwhelmed young adults struggling with task paralysis.",
+  "title": "The Mood Trap",
+  "angle": "Using Stoic principles to decouple action from emotion to defeat procrastination.",
+  "why": "Wikipedia views for Stoicism (E21) and Procrastination (E20) both saw massive spikes, suggesting a search for practical mental frameworks.",
+  "audience": "Chronic procrastinators and those struggling with mood-dependent productivity.",
   "hooks": [
-   "Your mind is lying to you.",
-   "Stop fighting the feeling; just start the task."
+   "Stop waiting for the 'right' mood to start.",
+   "Motivation is a feeling; discipline is a decision."
   ],
-  "story": "A stick figure is surrounded by 'distraction monsters' and 'fear clouds' but puts on a symbolic Stoic shield and calmly walks toward a single, small goal.",
-  "format": "Symbolic animation where emotions are depicted as monsters.",
+  "story": "A stick figure is held back by a heavy cloud labeled 'I don't feel like it,' but they simply walk through it, the cloud dissolving as they keep moving.",
+  "format": "Minimalist animation focusing on the physical weight of procrastination vs the lightness of action.",
   "evidence": [
    {
     "id": "E20",
@@ -138,42 +166,54 @@
   "page": "mot"
  },
  {
-  "title": "The Unseen Miles",
-  "angle": "Focusing on the grueling, unglamorous recovery phase that happens before a 'miraculous' return.",
-  "why": "High view counts for sports comebacks like Marc Márquez (E5, E13) and Damar Hamlin (E3).",
-  "audience": "Athletes or anyone recovering from a major physical or mental setback.",
+  "title": "The Invisible Rehab",
+  "angle": "The disparity between the public glory of a sports comeback and the grueling, lonely process of physical recovery.",
+  "why": "Multiple high-performing videos focus on sports comebacks, including MotoGP (E3, E6, E14) and NFL (E4).",
+  "audience": "Athletes or anyone recovering from a physical or mental setback.",
   "hooks": [
-   "The miracle took months of pain.",
-   "The cheering starts at the finish line, not the rehab center."
+   "The world only cheers for the finish line.",
+   "They didn't see the days you couldn't even stand."
   ],
-  "story": "A stick figure falls hard, struggles to stand for a long time, takes one trembling step, and eventually transitions into a full sprint.",
-  "format": "Slow-motion struggle transitioning into fast-motion success.",
+  "story": "A stick figure is shown receiving a trophy in a flash of light, then the video rewinds to show hours of slow, painful movement and failure in a dim room.",
+  "format": "Fast-cut reverse chronology (Trophy $\rightarrow$ Training $\rightarrow$ Injury).",
   "evidence": [
    {
     "id": "E3",
+    "source": "youtube",
+    "title": "THE MOST INSPIRING SPORTS STORY EVER! #MotoGP",
+    "url": "https://www.youtube.com/watch?v=jUur6lSani8",
+    "date": "2026-11-29",
+    "metrics_verified": {
+     "viewCount": 1832258,
+     "likeCount": 122282,
+     "commentCount": 792
+    }
+   },
+   {
+    "id": "E4",
     "source": "youtube",
     "title": "Damar Hamlin’s Miraculous Comeback Story ❤️‍🩹🏈 | A Moment That Shocked the World",
     "url": "https://www.youtube.com/watch?v=ywUNgB3bLU8",
     "date": "2026-12-22",
     "metrics_verified": {
-     "viewCount": 865568,
+     "viewCount": 879053,
      "commentCount": 142
     }
    },
    {
-    "id": "E5",
+    "id": "E6",
     "source": "youtube",
     "title": "Marc Márquez: The Man Who Never Gave Up 🥺 | Greatest MotoGP Comeback Story",
     "url": "https://www.youtube.com/watch?v=Q4P86dy7EJ4",
     "date": "2026-11-30",
     "metrics_verified": {
-     "viewCount": 574294,
-     "likeCount": 18542,
+     "viewCount": 575539,
+     "likeCount": 18598,
      "commentCount": 131
     }
    },
    {
-    "id": "E13",
+    "id": "E14",
     "source": "youtube",
     "title": "Marc Marquez: Comeback Story 💪🔥 | Telugu | Motivational |MotoGP",
     "url": "https://www.youtube.com/watch?v=-n4qPH0aPfY",
@@ -186,7 +226,7 @@
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 1516639,
+   "verified_views_in_cited_videos": 3363627,
    "cited_sources": [
     "youtube"
    ],
@@ -197,113 +237,50 @@
   "page": "mot"
  },
  {
-  "title": "The Anchor Promise",
-  "angle": "How a promise to someone else can provide the fuel when internal motivation is depleted.",
-  "why": "E10 specifically highlights a 'Promise to Grandpa' as the driving force for a comeback.",
-  "audience": "People who struggle with self-discipline but are deeply loyal to others.",
+  "title": "The Art of Bouncing Back",
+  "angle": "Psychological resilience as the ability to integrate a break/failure into a stronger new version of oneself.",
+  "why": "Increased interest in 'Psychological resilience' (E17) and real-world stories of resilience in news (E24, E25).",
+  "audience": "People experiencing a major life crisis or unexpected failure.",
   "hooks": [
-   "I didn't do it for me.",
-   "The promise was the only thing left."
+   "Resilience isn't about not breaking.",
+   "It's about how you put the pieces back together."
   ],
-  "story": "A stick figure is about to quit a difficult task, but a floating image of a loved one appears, acting as an anchor that pulls them forward.",
-  "format": "Emotional narrative with a recurring visual anchor.",
+  "story": "A stick figure is shattered like glass, but instead of trying to be the original shape, they rebuild themselves into a more complex, stronger structure.",
+  "format": "Abstract animation of a figure breaking and reforming.",
   "evidence": [
    {
-    "id": "E10",
-    "source": "youtube",
-    "title": "Never Quit | My Promise to Grandpa Kept Me Going #dontgiveup #comeback #shorts",
-    "url": "https://www.youtube.com/watch?v=oUi_n_GPcSg",
-    "date": "2026-12-19",
+    "id": "E17",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Psychological resilience",
+    "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
+    "date": "2026-12-22",
     "metrics_verified": {
-     "viewCount": 218679,
-     "likeCount": 4559,
-     "commentCount": 16
+     "views_last_7_days": 554,
+     "daily_avg_before": 103
     }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 218679,
-   "cited_sources": [
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-23",
-  "page": "mot"
- },
- {
-  "title": "The Courage to be Small",
-  "angle": "Resilience isn't always a loud victory; sometimes it's the quiet courage to face an impossible situation.",
-  "why": "E27 showcases the resilience of a child facing aggressive brain cancer.",
-  "audience": "People facing overwhelming odds or health crises.",
-  "hooks": [
-   "The giant was too big.",
-   "But the heart was bigger."
-  ],
-  "story": "A tiny stick figure stands before a massive, towering wall of obstacles and, instead of running, simply plants their feet and refuses to move back.",
-  "format": "Scale-contrast animation (Tiny figure vs. Huge obstacle).",
-  "evidence": [
+   },
    {
-    "id": "E27",
+    "id": "E24",
     "source": "google_news",
-    "title": "Kid Captain Ellie Walker faced rare, aggressive brain cancer with courage and resilience - University of Iowa Health Car",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHVkYU5Dd1ZoT3l6M0NWYjlVcFhXVG9EcWl5bVRaODhOQWpTajMyVTA0SEd2OFpnNUg5TTNjRUh5T2ZRaHQwYzRZNkUxeXhyYTROTzBWYjFibk1VUjl4Y1RTUENXeU8zbHVzY2VOMzd1ejRnWFRGNElBRjQ5MFdGQmlaUXRvRkw5YUlNdC1LZ2hqcE5Ia092WHNzbFFwZ240RmJ1QU96VzR5cktjeUVOVGJB?oc=5",
-    "date": "2026-12-17",
+    "title": "Grise shares story of resilience through Unstoppable Project - Middlesboro News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFZYNUROOVFVOWRXdnc3VGsyV0o4enp0NkRzZDV1aGRLR0w4U2lOUlp2b0IzTWd4VmJxNDNkTkItdnV6WUhpTEhvMmJmZEFVSWREelJQUjVSYU5IZUJCRGZJRUtBSTJtZzVlNkZ4ODR4WUtkRE1JaTJsR21vVUJoenBRMS1uMkZxcUlMNVNqSlJsSUVyRkllc1MtUTNuZnRUY3c?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E25",
+    "source": "google_news",
+    "title": "Stories of Resilience Shared at EPPIIC Journeys Celebration - Millersville University",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLVhMSTQwaUNLbDNmMWpBTWF2ZC1lSkt2anllV0lzR3JUbjBuQ1BUd1B2YkJuYUp4MVlYOGFpSVRzVGxhUFF6SFdnQk9ObFFIQVE4TlJnWUlHRVFNcFZRbnRKUzNuWkJoV2lzbGdIZGZ5TmVRTzZFSmFUQ0xLRGJWeWJINlFBU2tQN01SYnBpLTgzRnlvLWZwV28wXzVLcEJ4Ylg2cFZjb0VVNWc?oc=5",
+    "date": "2026-12-22",
     "metrics_verified": {}
    }
   ],
   "signal": {
    "verified_views_in_cited_videos": 0,
    "cited_sources": [
-    "google_news"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-23",
-  "page": "mot"
- },
- {
-  "title": "The Personal War",
-  "angle": "The transition from seeking external validation (proving others wrong) to internal validation (proving yourself right).",
-  "why": "E15 and E7 (Robert Downey Jr.) emphasize that the most powerful comebacks are 'personal'.",
-  "audience": "High-achievers who feel burnt out by the need for approval.",
-  "hooks": [
-   "Stop trying to prove them wrong.",
-   "Start trying to prove yourself right."
-  ],
-  "story": "A stick figure stops looking at a crowd of critics and turns toward a mirror, seeing a stronger version of themselves and beginning to climb.",
-  "format": "POV shift: from looking outward to looking inward.",
-  "evidence": [
-   {
-    "id": "E7",
-    "source": "youtube",
-    "title": "जेल से लेकर Oscar और Doctor Doom तक: Robert Downey Jr. का सबसे बड़ा Comeback! 🔥😱 #robertdowneyjr",
-    "url": "https://www.youtube.com/watch?v=KjKJdJi1ynE",
-    "date": "2026-12-16",
-    "metrics_verified": {
-     "viewCount": 378157,
-     "likeCount": 11602,
-     "commentCount": 54
-    }
-   },
-   {
-    "id": "E15",
-    "source": "youtube",
-    "title": "The Comeback Is Going To Be Personal! 🥶👑",
-    "url": "https://www.youtube.com/watch?v=i5AdCpW7XHE",
-    "date": "2026-12-14",
-    "metrics_verified": {
-     "viewCount": 94373,
-     "commentCount": 7
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 472530,
-   "cited_sources": [
-    "youtube"
+    "google_news",
+    "wikipedia_pageviews"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
