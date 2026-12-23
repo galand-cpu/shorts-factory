@@ -322,6 +322,10 @@ def write(ask, tries: int = 5) -> dict:
     lessons = [l for l in writer.LESSONS["mot"] if l["id"] not in used] or list(writer.LESSONS["mot"])
     own = [l for l in FITS[scene] if l["id"] not in used] or FITS[scene]
     pick = random.Random(len(old)).sample(own, min(3, len(own))) + random.Random(len(old) + 1).sample(lessons, min(3, len(lessons)))
+    br = writer.researched("mot", [x for x in writer._log() if x["brand"] == "mot"])      # an idea from the daily research that scored 7+/10
+    if br:
+        bl = next(l for l in writer.LESSONS["mot"] if l["id"] == br["lesson"])
+        pick = [bl] + [l for l in pick if l["id"] != bl["id"]][:5]
     said = {x.get("words_said", "") for x in old}
     pic, slots = SCENES[scene]
     STR = {"type": "STRING"}
@@ -342,12 +346,17 @@ PICK ONE LESSON that this picture can honestly show, then write for it:
 WORDS (each appears alone on screen at that moment):
 """ + "\n".join(f"- {k}: at most {m} words. {why}." for k, m, why in slots) + """
 
-RULES
-- Short plain sentences, like spoken English. Past tense for what he does, present tense for the last line. Each slot must match what is on screen at that moment.
+CAPTION RULES (the owner's three rules - every film follows them)
+1. HOOK: the first caption ("{first}") must stop the scroll in half a second and make it about the viewer: it speaks to "you"/"your" (e.g. "You got the same 24 hours."). Never a plain description of the picture.
+2. TENSION: the middle captions add what the picture cannot show - the doubt, the cost, what most people do at this moment (e.g. "This is where most people quit."). Never describe what is already visible (not "He kept climbing.").
+3. REPLY: the last caption ("{last}") makes the viewer want to answer: a short question to them, or a direct "you" line they want to reply to (e.g. "Who gave you your first light?"). It still lands the lesson.
+
+OTHER RULES
+- Short plain sentences, like spoken English. Each slot must fit what is on screen at that moment, without just describing it.
 - The words together tell one small story with a turn; the last one lands the lesson in fresh words.
 - No slogans or cliches (never: never give up, believe in yourself, dream big, grind, hustle, one step at a time, comfort zone, journey, champion, you got this). No exclamation marks, emoji, hashtags or quotes from famous people.
 - Kind: never shame anyone. No promises that effort guarantees success.
-- "title": max 55 characters, curious and true, not the same as any line. "description": 1-2 plain sentences. "tags": 5 single words.""" + (f"\n\nYour last version was rejected: {problems}. Write a corrected version." if problems else "")
+- "title": max 55 characters, curious and true, not the same as any line. "description": 1-2 plain sentences. "tags": 5 single words.""".replace("{first}", slots[0][0]).replace("{last}", slots[-1][0]) + (writer.brief_text({"brief": br}).replace("ONLY the checked fact above", "ONLY the lesson " + br["lesson"] + " (pick that lesson)") if br else "") + (f"\n\nYour last version was rejected: {problems}. Write a corrected version." if problems else "")
         try:
             r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .95 if not problems else .7}}))
             w = {k: re.sub(r"\s+", " ", str(r["words"].get(k, ""))).strip() for k, _, _ in slots}
@@ -355,6 +364,7 @@ RULES
             bad = [f"{k} has {len(w[k].split())} words (max {m})" for k, m, _ in slots if not 1 <= len(w[k].split()) <= m]
             bad += [f"{k} uses a cliche" for k in w if re.search(writer.CLICHES, w[k], re.I)]
             bad += [f"{k} has an exclamation mark or emoji" for k in w if re.search(r"[!#\U0001F300-\U0001FAFF]", w[k])]
+            bad += caption_rules(w, slots)
             if " / ".join(w.values()) in said:
                 bad.append("these exact words were used before")
             if len(str(r.get("title", ""))) > 60 or not r.get("title"):
@@ -373,10 +383,10 @@ RULES
         except (ValueError, KeyError, TypeError) as e:
             problems = str(e)[:300]
             continue
-        return _episode(r, w, pick, scene, marks)
+        return _brief(_episode(r, w, pick, scene, marks), br)
     if best:      # no draft reached A+; the best one 7+ still goes out (the channel never goes dark), marked in the log
         print(f"mot film: below A+ after {tries} tries, using the best {best[2]}", flush=True)
-        return {**_episode(best[0], best[1], pick, scene, best[2]), "below_a_plus": True}
+        return {**_brief(_episode(best[0], best[1], pick, scene, best[2]), br), "below_a_plus": True}
     raise RuntimeError(f"no film words after {tries} tries: {problems}")
 
 
@@ -388,13 +398,41 @@ def _editor(pic: str, slots: list, w: dict, ask) -> tuple[dict, str]:
 8 = as good as the best wordless motivation films that people screenshot; 5 = average. THE PICTURE: {pic}
 THE WORDS, each alone on screen at its moment:
 {shown}
-Score 1-10: send (would a tired viewer screenshot this and send it to a friend?), fits (does every line match what is on screen at that moment?),
-fresh (said in a way they have not heard a hundred times?), turn (is there a real turn, and does the last line land?).
+Score 1-10: send (would a tired viewer screenshot this and send it to a friend?), fits (does every line fit what is on screen at that moment?),
+fresh (said in a way they have not heard a hundred times?), turn (is there a real turn, and does the last line land?),
+hook (does the FIRST line stop the scroll in half a second and make it about the viewer? a plain description of the picture is at most 4),
+tension (do the MIDDLE lines add what the picture cannot show - doubt, cost, what most people do? lines that only describe what we see are at most 4),
+reply (does the LAST line make the viewer want to answer - a question to them or a direct "you" line? a statement about "him" is at most 5).
 "fix": the most useful concrete change, max 30 words."""}]}],
-               "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["send", "fits", "fresh", "turn", "fix"],
-                   "properties": {"send": I, "fits": I, "fresh": I, "turn": I, "fix": {"type": "STRING"}}}}})
+               "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": list(MARKS) + ["fix"],
+                   "properties": {**{k: I for k in MARKS}, "fix": {"type": "STRING"}}}}})
     r = json.loads(raw)
-    return {k: int(r[k]) for k in ("send", "fits", "fresh", "turn")}, str(r.get("fix", ""))[:300]
+    return {k: int(r[k]) for k in MARKS}, str(r.get("fix", ""))[:300]
+
+
+MARKS = ("send", "fits", "fresh", "turn", "hook", "tension", "reply")
+YOU = re.compile(r"\b(you|your|you're|yours|yourself)\b", re.I)
+
+
+def caption_rules(w: dict, slots: list) -> list[str]:
+    """The owner's 3 caption rules (2026-12-23), the parts a program can check; the editor judges the rest."""
+    keys = [k for k, _, _ in slots]
+    first, last, mid = w[keys[0]], w[keys[-1]], [w[k] for k in keys[1:-1]]
+    bad = []
+    if not YOU.search(first):
+        bad.append(f"rule 1: the first caption must speak to the viewer ('you'/'your'): \"{first}\"")
+    if not (last.rstrip().endswith("?") or YOU.search(last)):
+        bad.append(f"rule 3: the last caption must be a question to the viewer or a direct 'you' line: \"{last}\"")
+    if mid and all(re.match(r"^(he|she|they)\s+(kept|did|went|stood|sat|took|climbed|walked|got|gave|held|watered)\b", m, re.I) for m in mid):
+        bad.append("rule 2: the middle captions only describe what he does; add the doubt, the cost or what most people do")
+    return bad
+
+
+def _brief(ep: dict, br: dict | None) -> dict:
+    if br and ep["ingredients"]["lesson"] == br["lesson"]:
+        ep["ingredients"]["brief"] = br["id"]          # this researched idea is used up
+        ep["research"] = {"idea": br["title"], "sources": br.get("sources", [])}
+    return ep
 
 
 def _episode(r: dict, w: dict, pick: list, scene: str, marks: dict) -> dict:

@@ -605,7 +605,7 @@ def _maybe(raw: str):
 
 
 # The same editor gives the five hand-made scripts 24 to 27 points (measured 2026-12-18), so that is what good looks like.
-MOT_GOOD, MOT_OK = (6, 26), (4, 23)      # stop at once / good enough when nothing better comes in all the tries
+MOT_GOOD, MOT_OK = (7, 28), (7, 28)      # owner 2026-12-23: never below 7/10 on any mark (was 6 / 4)
 
 
 def copied(s: dict, p: dict) -> str:
