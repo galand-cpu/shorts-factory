@@ -144,7 +144,7 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["12:00", "19:00"], "tmrw": ["11:00", "20:00"]}      # 2 Shorts a day (owner, 2026-12-22)
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "12:00", "18:00"], "lab": ["12:00", "19:00"], "tmrw": ["11:00", "20:00"]}      # 2 Shorts a day (owner, 2026-12-22); mot 3 a day (owner, 2026-12-23)
 LONG_SLOT = {"lab": ["10:00", "16:00"], "tmrw": ["09:00", "15:00"]}      # 2 long videos a day (owner, 2026-12-22)
 LONG_HOUR = {"lab": [2, 10], "tmrw": [4, 12]}      # the n-th long video of the day is made in the first run at or after its hour; never two in one run
 EXPLAIN = ("lab", "tmrw")
@@ -292,7 +292,7 @@ def refill_stock(only: str = "") -> None:
     live = ROOT / "brand" / "story" / "live.json"
     for brand, n in (json.loads(live.read_text(encoding="utf-8")) if live.exists() else {}).items():
         if n and (not only or only == brand) and brand not in DECK_DONE:
-            refill_stories(brand)
+            refill_stories(brand, target=8 if brand == "mot" else 5)      # mot posts 3 a day (owner, 2026-12-23): 8 in stock = over 2 days of cover
     low = []
     for brand, fn, label in (("cpf", refill_cpf, "CanPolymer"),):      # NTM's old-style stockpile is retired
         if only and only != brand:
