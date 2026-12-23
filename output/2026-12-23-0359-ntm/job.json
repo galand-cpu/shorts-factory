@@ -8,7 +8,7 @@
   "created": "2026-12-23T03:59:04",
   "given_script": true,
   "ideaId": "story-why-that-unfinished-task-stays-in-your-head",
-  "updated": "2026-12-23T04:26:04",
+  "updated": "2026-12-23T13:06:19",
   "title": "Why That Unfinished Task Stays In Your Head",
   "summary": "You lie awake at night thinking about unfinished goals until a simple plan quiets your mind.",
   "sources": [
@@ -28,10 +28,14 @@
   "privacy": "private",
   "publish_at": "2026-12-23T18:00:00Z",
   "ig_due": "2026-12-23T18:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-23T18:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "51275689180"
+  "media_run": "51275689180",
+  "ig_media_id": "18139371410495151",
+  "ig_url": "https://www.instagram.com/reel/DhTOvUDumiS/",
+  "fb_video_id": "2238196070908739",
+  "fb_url": "https://www.facebook.com/reel/2238196070908739"
 }
