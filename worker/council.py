@@ -16,7 +16,10 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MEMBERS = ["z-ai/glm-5.3:free", "nvidia/nemotron-3-ultra-550b-a55b:free"]      # + the free Gemini route = 3 makers
+SEATS = [      # each seat = one council member; if its model is busy (free models get crowded) the next one sits in
+    ["z-ai/glm-5.3:free", "prime-intellect/intellect-4:free", "google/gemma-4-31b-it:free"],
+    ["nvidia/nemotron-3.5-super-vl:free", "nvidia/nemotron-3-ultra-550b-a55b:free"]]
+MEMBERS = [s[0] for s in SEATS]      # + the free Gemini route
 URL = "https://openrouter.ai/api/v1/chat/completions"
 CAP = 40                 # OpenRouter calls a day (free accounts get about 50; the laptop app shares the key)
 USE = ROOT / "data" / "research" / "_openrouter_calls.json"
@@ -56,13 +59,22 @@ def judge(text: str, schema: dict, ask, log: list | None = None) -> str:
     log = log if log is not None else []
     first = ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": schema}})
     opinions = [first]
-    for m in MEMBERS:
-        try:
-            o = openrouter(m, text + "\n\nJSON shape to return: " + json.dumps(schema))
-            json.loads(o)
-            opinions.append(o)
-        except Exception as e:  # noqa: BLE001 - a missing member never stops the verdict
-            log.append(f"council: {m.split('/')[0]} skipped ({type(e).__name__}: {str(e)[:80]})")
+    for seat in SEATS:
+        for m in seat:
+            try:
+                o = openrouter(m, text + "\n\nJSON shape to return: " + json.dumps(schema))
+                json.loads(o)
+                opinions.append(o)
+                log.append(f"council: seat taken by {m}")
+                break
+            except LookupError as e:          # no key / today's cap: stop asking OpenRouter at all
+                log.append(f"council: {e}")
+                seat = None
+                break
+            except Exception as e:  # noqa: BLE001 - busy or broken: the next model in this seat tries
+                log.append(f"council: {m} busy ({type(e).__name__}: {str(e)[:60]})")
+        if seat is None:
+            break
     if len(opinions) == 1:
         log.append("council: only the usual editor this time")
         return first

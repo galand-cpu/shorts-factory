@@ -39,6 +39,17 @@ def run():
     assert v["hook"] == 6 and sent == council.MEMBERS                       # chairman's verdict, every member asked
     chair = asked[-1]
     assert "Opinion A" in chair and "Opinion C" in chair and "glm" not in chair.lower() and "nemotron" not in chair.lower()   # anonymised
+    # a busy first model -> the seat's next model sits in
+    sent.clear()
+
+    def busy_first(model, text, timeout=180):
+        sent.append(model)
+        if model == council.SEATS[0][0]:
+            raise OSError("429")
+        return json.dumps({"hook": 5})
+    council.openrouter = busy_first
+    council.judge("rate it", SCHEMA, ask, [])
+    assert sent[:2] == council.SEATS[0][:2] and council.SEATS[1][0] in sent
     council.openrouter = real
     try:
         council.openrouter("openai/gpt-5.1", "x")
@@ -53,7 +64,7 @@ def run():
     except LookupError:
         pass
     os.environ.pop("OPENROUTER_API_KEY")
-    assert all(m.endswith(":free") for m in council.MEMBERS)
+    assert all(m.endswith(":free") for seat in council.SEATS for m in seat)
     print("LLM council ($0): all checks passed")
 
 
