@@ -125,6 +125,22 @@ def _schema(brand: str) -> dict:
     return {"type": "OBJECT", "properties": top, "required": [k for k in top if k != "math"]}
 
 
+NTM_EXAMPLE = """A SCRIPT THAT REACHES THE BAR (a different topic: never reuse its idea, jokes or words; copy only the quality: a dare as hook, a turn, a real Brain joke, a picture that IS every line):
+narr: Think the word spoon. Now say it in your head twenty times. Go.   [clock: big "20 times"]
+brain: Spoon spoon spoon spoon spoon spoon.   [brain: hat headset, place control]
+narr: Somewhere around time fifteen, spoon stops sounding like a word at all.   [head: items "spoon", "sp-oon", "???"]
+a: Wait. Is spoon even real?   [solo: focus a, faces a shocked]
+narr: That is called semantic satiation. Repeat a word enough, and its meaning briefly fades.   [title: big "Semantic satiation", items "you said spoon", "meaning faded"]
+narr: Each time you hear a word, your brain lights up its meaning. Fire it too fast, too often, and that response gets tired.   [head: items "meaning on", "on", "tired"]
+narr: In a 1960 study, people repeated words out loud, then rated the words as less meaningful.   [cards: items "say it again", "rate meaning", big "weaker"]
+brain: Breaking news. Spoon has been downgraded.   [news: big "SPOON DOWNGRADED", items "forks nervous"]
+narr: So when a word looks strange on the page, you did not forget English.   [check: big "Not broken", items "ok: word looks odd", "ok: brain tired", "x: forgot English"]
+narr: Stop for ten seconds, and the meaning comes right back.   [clock: big "10 seconds"]
+narr: Try it on the next word that stares at you a little too long.   [split: items "repeat", "rest"]
+brain: Spoon. Still weird. I need a lie-down.   [end: prop coffee]
+"""
+
+
 GUIDE = {"ntm": """SHOTS (view) you can use, and what each needs:
 - two: both people together. faces for a and b.
 - solo: close-up of one person (focus a or b).
@@ -313,6 +329,7 @@ def prompt(brand: str, p: dict, problems: str = "") -> str:
 - Use at least 6 different views and never the same view more than 2 times in a row. Change the place when the story moves.
 - "how" is an acting note for the voice actor (e.g. "quietly, caught out"). "pause" is the silence after the line in seconds: 0.1 for quick replies, 0.6-0.9 right before a twist or after an awkward answer.
 - Words and numbers on screen (big, items, hud, stamp) must agree with what is being said at that moment.
+- PICTURE TEST for every line: with the sound off, would the picture alone show what this line says? Choose the shot whose picture IS the line, and put the line's own key words in big/items. A person just standing there, or a picture about the line before or after, fails.
 - Write numbers as digits and units normally ($0.58, 230°C, 44,000 lb). The voice reads them correctly.
 - The whole story must make sense to someone who hears it once with no explanation: who wants what, what goes wrong, what changes.
 - Plain spoken English. No hashtags, no emoji, no "did you know", no greeting. Original characters, no real people or brands."""
@@ -340,7 +357,7 @@ THE ONE IDEA (checked; keep it exact):
 
 THIS EPISODE
 HOW IT IS TOLD (this decides the structure and wins over the general rules): {p['format']['how']}
-{'' if brand == 'ntm' else 'Plot idea, use it only where it fits: ' + p['shape'] + chr(10)}Opening: {p['opener']}
+{('REQUIRED SHOTS (the video is rejected without them): ' + ', '.join(f'at least one line with view "{v}"' for v in p['format']['needs']) + chr(10)) if p['format'].get('needs') else ''}{'' if brand == 'ntm' else 'Plot idea, use it only where it fits: ' + p['shape'] + chr(10)}Opening: {p['opener']}
 People: {'you, the viewer (a); other people only as a picture' if brand == 'ntm' else p['cast']}
 Main place: {p['place']}
 {"Explain the idea through ONE specific everyday moment viewers will recognise as their own, not a general lecture. A new picture every 3-4 seconds, and one aha moment where the reason clicks." if brand == "ntm" else """Combine these into ONE specific, surprising little story about something viewers have not seen in a video before. Something changes or gets worse every 3-4 seconds, and there is one turn nobody sees coming."""} The plot must be different from all of these earlier episodes (different situation, different object, different twist):
@@ -350,7 +367,7 @@ Do not use these first names: {names}
 RULES
 {rules}
 
-{GUIDE[brand]}{CLIP_NOTE if brand == "cpf" and _has_footage() else ""}
+{GUIDE[brand]}{CLIP_NOTE if brand == "cpf" and _has_footage() else ""}{chr(10) + chr(10) + NTM_EXAMPLE if brand == "ntm" else ""}
 
 "title": max 60 characters, makes people curious, true. "plot": the story in one sentence. "description": 2 plain sentences for YouTube.{fix}"""
 
@@ -380,10 +397,42 @@ def _finish(s: dict, brand: str, p: dict, tries: int) -> dict:
     return s
 
 
+def _repair_note(base: dict, problems: str, brand: str, p: dict) -> str:
+    """The rejected draft plus a numbered list of exactly what to change; everything else stays (owner, 2026-12-22: make every draft hit its mark)."""
+    todo, e = [], base.get("editor") or {}
+    for part in [x.strip() for x in re.split(r";\s*(?=line \d|only \d|\d+ words|the last|four shots|this format)", problems) if x.strip()]:
+        todo.append(part)
+    if e and e.get("pictures", 10) < A_MIN:
+        weak = [f"line {i + 1}" for i, l in enumerate(base.get("lines", [])) if l.get("view") in ("two", "solo", "walk", "crowd") and not (l.get("items") or l.get("big"))]
+        todo.append("PICTURES scored " + str(e["pictures"]) + "/10: go through every line and apply the PICTURE TEST; change view, big and items so the picture shows that exact line" + (f" (start with {', '.join(weak[:6])}, which show nothing specific)" if weak else ""))
+    how = {"hook": "line 1 must be a strange true statement or a dare the viewer can try right now, at most 8 words",
+           "surprise": "add one turn: let the viewer predict something (or show what everybody believes), then reveal the opposite, from the lesson's own finding",
+           "fun": "give the Brain one line that is a real joke about this exact moment (it overreacts, takes it literally, or gets caught), and one moment where the viewer feels caught",
+           "clear": "one idea per line in plain words; the order is: moment, name, why, how we know, what to do"}
+    for k in ("hook", "surprise", "fun", "clear"):
+        if e and e.get(k, 10) < A_MIN:
+            todo.append(f"{k.upper()} scored {e[k]}/10: {how[k]}")
+    if e.get("fix"):
+        todo.append("the editor's advice: " + e["fix"])
+    if "needs these shots" in problems:
+        todo.append("add the missing shot as a NEW line where it fits the explanation; do not remove other lines")
+    if problems.startswith("not accurate"):
+        todo.append("rewrite only the sentences listed as not accurate so they say exactly what THE ONE IDEA says, nothing more")
+    keep = {k: base[k] for k in ("title", "hook", "plot", "description", "tags", "people", "lines") if k in base}
+    return ("\n\nTHE DRAFT TO FIX (it is close; keep its idea, title and every line that already works):\n" + json.dumps(keep, ensure_ascii=False)[:9000]
+            + "\n\nCHANGE EXACTLY THESE THINGS, then return the complete corrected script:\n" + "\n".join(f"{i + 1}. {t}" for i, t in enumerate(dict.fromkeys(todo))))
+
+
+def _marks(s: dict) -> int:
+    e = s.get("editor") or {}
+    return sum(e.get(k, 0) for k in ("hook", "surprise", "fun", "clear", "pictures"))
+
+
 def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "") -> dict:
     """ask(request) -> text of the model's JSON reply. Returns a checked story; raises if none passes."""
     p, problems, draft, best = pick(brand, seed), "", "", None
-    tries = 7 if brand == "mot" else tries
+    tries = 7 if brand == "mot" else 9 if brand == "ntm" else 7      # a draft is repaired up to 3 times before a fresh start
+    base, fixes, base_problems = None, 0, ""
     if fmt:
         p["format"] = next(f for f in FORMATS[brand] if f["id"] == fmt)
     if brand == "mot":      # the outline of this format that was used longest ago
@@ -392,8 +441,10 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
         p["outline_id"] = min(names, key=lambda n: max((i for i, u in enumerate(used) if u == n), default=-1))
         p["outline"] = OUTLINES[p["format"]["id"]][int(p["outline_id"][-1])]
     for n in range(tries):
-        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, problems) + draft}]}],
-                   "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .7}})
+        if brand != "mot":
+            draft = _repair_note(base, base_problems, brand, p) if base and problems else ""
+        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, "" if draft and brand != "mot" else problems) + draft}]}],
+                   "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .5 if draft else .7}})
         try:
             s = json.loads(raw)
             s["slug"] = s.get("slug") or s["title"]
@@ -416,6 +467,14 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
                 s, problems = best, ""
         except (story.StoryError, KeyError, TypeError, ValueError, AttributeError) as e:
             problems = str(e)[:600]
+            s = _maybe(raw)
+        if brand != "mot" and problems:      # repair the best draft so far; start fresh only when it is a copy, unreadable, or 3 repairs did not get there
+            got = s if isinstance(s, dict) and isinstance(s.get("lines"), list) else None
+            if got and (base is None or not got.get("editor") and not base.get("editor") or _marks(got) >= _marks(base)):
+                base, base_problems = got, problems      # the best-scoring draft so far, with its own problems
+            fixes = fixes + 1 if draft else 0
+            if "too close" in problems or base is None or fixes >= 4:
+                base, fixes = None, 0
         if brand == "mot" and problems and "too close" not in problems:
             draft = f"\n\nTHE REJECTED DRAFT:\n{raw[:7000]}" if n % 3 != 2 else ""      # every third time a completely fresh start
         if not problems:
@@ -570,7 +629,7 @@ Scores 1-10: hook (stops a stranger in 2 seconds), surprise (a turn they did not
     return ""
 
 
-A_MIN, A_SUM = 7, 37      # A+: every mark 7 or more and 37 of 50 (5 marks); the stockpile covers a day when no draft gets there
+A_MIN, A_SUM = 7, 35      # A+ = 7/10 or more on every mark (owner, 2026-12-22); the deck covers a day when no draft gets there
 
 
 TEACH = 'This is an explainer: the viewer must be able to name the effect, say why it happens and what to do about it afterwards. If one of these is missing, or if it is mostly a story with characters, clear is at most 4. For fun, count interest: the feeling of being caught or an aha moment, plus a smile.\n\n'
@@ -583,12 +642,33 @@ def teaches(s: dict) -> str:
     return '' if share >= .65 else f'the narrator says only {share:.0%} of the words; this must be an explanation, so at least 70%'
 
 
+def shown(l: dict, s: dict) -> str:
+    """What the viewer actually SEES on a line, in words, so the editor judges the real picture (it only saw 'solo' before)."""
+    if l.get("view") not in ("two", "solo", "brain", "walk", "crowd", "bed", "dream", "wild", "end", "head"):
+        return f"{l['view']} {l.get('big') or ''} {' / '.join(l.get('items') or [])}".strip()
+    f = l.get("faces") or {}
+    who = l.get("focus") or "a"
+    place = (l.get("place") or "").replace("_", " ")
+    x = {"two": f"both people together in the {place}, a looks {f.get('a', 'calm')}, b looks {f.get('b', 'calm')}",
+         "solo": f"close-up of {who} in the {place}, looking {f.get(who, 'calm')}",
+         "brain": f"the pink cartoon Brain in its {place or 'control room'}{', wearing a ' + l['hat'] + ' hat' if l.get('hat') not in (None, 'none') else ''}, looking {f.get('brain', 'excited')}",
+         "walk": f"{'both people walk' if l.get('alone') is False else 'the hero walks'} through the {place}",
+         "crowd": "a crowd of people all staring at the hero" + (" (then nobody cares)" if l.get("big") == "ignore" else ""),
+         "bed": "the hero lies awake in bed at night, thoughts above the pillow",
+         "dream": "a thought bubble: what the hero imagines",
+         "wild": "the hero seen through leaves like a nature documentary, with a species name card",
+         "end": f"the Brain's last joke{', holding a ' + l['prop'] if l.get('prop') else ''}",
+         "head": "a head seen from the side with the Brain working inside it, notes lighting up"}[l["view"]]
+    words = f"{l.get('big') or ''} {' / '.join(l.get('items') or [])}".strip()
+    return x + (f"; on screen: {words}" if words else "")
+
+
 def critic(s: dict, brand: str, p: dict, ask) -> str:
     """A second, separate AI call reads the script like a bored viewer and a strict expert. Empty text = good enough."""
     if brand == "mot":
         return critic_mot(s, p, ask)
     score = {"type": "INTEGER"}
-    script = "\n".join(f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]" for l in s["lines"])
+    script = "\n".join((f"{l['who']}: {l['text']}   [picture: {shown(l, s)}]" if brand == "ntm" else f"{l['who']}: {l['text']}   [on screen: {l['view']} {l.get('big') or ''} {' / '.join(l['items'])} {(l.get('hud') or {}).get('head') or ''} {(l.get('hud') or {}).get('value') or ''} {l.get('stamp') or ''} {l.get('value') or ''}]") for l in s["lines"])
     who = "someone who scrolls on their phone and loves learning how their own mind works" if brand == "ntm" else "a resin buyer with 20 years in plastics who scrolls past anything fake"
     raw = ask({"contents": [{"parts": [{"text": f"""You are a hard-to-please short video editor. Audience: {who}. Judge this 30-second script. Be strict: 5 is average, 8 is something you would send to a friend.
 
@@ -597,7 +677,7 @@ HOOK ON SCREEN: {s.get('hook', '')}
 SCRIPT:
 {script}
 
-{TEACH if brand == 'ntm' else ''}Score 1-10 for an A+ standard (8 = as good as the best channels of this kind): hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?), pictures (does what is [on screen] on every line show what that line says, never a vague or unrelated picture?). "wrong" = every statement that contradicts the fact, is technically false, or invents a cause, test condition or study result not in the fact; invented example prices and quantities are allowed, jokes and obvious exaggeration by the cartoon Brain are allowed. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
+{TEACH if brand == 'ntm' else ''}Score 1-10 for an A+ standard (8 = as good as the best channels of this kind): hook (would they stop in the first 2 seconds?), surprise (is there a turn they did not see coming?), fun (laugh or real tension), clear (does it make sense heard once?), pictures (does what is [on screen] on every line show what that line says, never a vague or unrelated picture?). "wrong" = only statements an expert would call FALSE: they contradict the fact, or invent a cause, number, test condition or study result that is not in it, or give an effect a made-up name. NOT wrong: the fact said in other words, a hedged summary ("in one study", "tend to", "can help"), a question to the viewer, an everyday example scene, the viewer being addressed as "you", jokes and obvious exaggeration by the cartoon Brain, invented example prices and quantities. When unsure, it is not wrong. Leave "wrong" empty if there is none. "fix" = the two most useful changes, concrete, max 40 words."""}]}],
                "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": {"type": "OBJECT", "required": ["hook", "surprise", "fun", "clear", "pictures", "wrong", "fix"],
                    "properties": {"hook": score, "surprise": score, "fun": score, "clear": score, "pictures": score, "wrong": LIST, "fix": STR}}}})
     r = json.loads(raw)

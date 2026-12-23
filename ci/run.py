@@ -144,9 +144,9 @@ def keep_media(job_id: str) -> None:
 # YouTube's API has no "when are my viewers online" data, so each channel learns from its own results:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
-DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["19:00"], "tmrw": ["20:00"]}
-LONG_SLOT = {"lab": ["13:00"], "tmrw": ["14:00"]}
-LONG_HOUR = {"lab": 2, "tmrw": 4}      # long videos are made in different runs so one run never has to render two
+DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "18:00"], "lab": ["12:00", "19:00"], "tmrw": ["11:00", "20:00"]}      # 2 Shorts a day (owner, 2026-12-22)
+LONG_SLOT = {"lab": ["10:00", "16:00"], "tmrw": ["09:00", "15:00"]}      # 2 long videos a day (owner, 2026-12-22)
+LONG_HOUR = {"lab": [2, 10], "tmrw": [4, 12]}      # the n-th long video of the day is made in the first run at or after its hour; never two in one run
 EXPLAIN = ("lab", "tmrw")
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
               "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
@@ -217,7 +217,7 @@ def slots_for(brand: str) -> list[str]:
 
 # ------------------------------------------------------------------ stockpile (5 ready ideas/scripts per channel)
 NTM_STOCK = ROOT / "topics" / "ntm-stock"
-STOCK_TARGET = 5
+STOCK_TARGET = 8      # NTM keeps up to 8 approved scripts so 3 posts a day never run dry
 REFILL_PER_RUN = 2          # each costs one AI call (1-3 min); runs every 2 h refill the pile within a day
 ALERT_FILE = ROOT / "output" / "_stock_alert.json"
 
@@ -271,11 +271,27 @@ def refill_cpf() -> int:
     return have
 
 
+DECK_DONE = set()      # channels whose deck was already topped up in this run
+
+
+def fill_ntm_deck() -> None:
+    """Notice the Mind writes FIRST in every run, before the other channels use up the main AI model's free daily
+    allowance (it resets at 3 AM Toronto). The first run after the reset writes up to 3 scripts, later runs 1.
+    Only scripts that passed the A+ editor go on the deck; each slot posts the one least like recent videos (owner, 2026-12-22)."""
+    h = int(time.strftime("%H"))
+    try:
+        n = refill_stories("ntm", target=STOCK_TARGET, per_run=4 if 3 <= h < 6 else 2)      # every run writes, all day (owner, 2026-12-23: post 3 a day)
+        log(f"NTM deck: {n}/{STOCK_TARGET} A+ scripts ready")
+    except Exception as e:  # noqa: BLE001 - the slot itself still tries to write
+        log("NTM deck not topped up:", str(e)[:300])
+    DECK_DONE.add("ntm")
+
+
 def refill_stock(only: str = "") -> None:
     from datetime import date
     live = ROOT / "brand" / "story" / "live.json"
     for brand, n in (json.loads(live.read_text(encoding="utf-8")) if live.exists() else {}).items():
-        if n and (not only or only == brand):
+        if n and (not only or only == brand) and brand not in DECK_DONE:
             refill_stories(brand)
     low = []
     for brand, fn, label in (("cpf", refill_cpf, "CanPolymer"),):      # NTM's old-style stockpile is retired
@@ -438,6 +454,7 @@ def write_story(brand: str, fmt: str = "") -> dict:
             raise RuntimeError("the AI is too slow right now")
         r = gateway("story", {"request": request}, timeout=960, tries=2 if gone < 600 else 1)
         log(f"{brand.upper()} story draft by {r.get('via')}")
+        LAST_VIA[brand] = str(r.get("via") or "")
         return r["text"]
     if brand in EXPLAIN:      # The Mind Lab / Tomorrow Explained: researched topics, Shorts or long videos
         from worker import explain
@@ -461,22 +478,34 @@ def write_story(brand: str, fmt: str = "") -> dict:
 STORY_STOCK = ROOT / "topics" / "story-stock"
 
 
+LAST_VIA: dict = {}
+
+
 def refill_stories(brand: str, target: int = 5, per_run: int = 2) -> int:
     """Keep five finished, checked scripts per channel; each is remembered at once so the next one differs from it."""
     from worker import writer
     d = STORY_STOCK / brand
     d.mkdir(parents=True, exist_ok=True)
     have = len(list(d.glob("*.json")))
+    t0, cap = time.time(), (3600 if 3 <= int(time.strftime("%H")) < 6 else 2400)      # never hold up the other channels' videos for long
     for _ in range(min(per_run, target - have)):
+        if time.time() - t0 > cap:
+            log(f"{brand.upper()} story stock: writing time for this run used up; more next run")
+            break
         try:
             s = write_story(brand)
         except Exception as e:  # noqa: BLE001
-            log(f"{brand.upper()} story stock: writer unavailable now:", str(e)[:200])
+            log(f"{brand.upper()} story stock: no script this time:", str(e)[:200])
+            if "no good" in str(e) and "gemma" not in LAST_VIA.get(brand, ""):
+                continue      # the editor turned this one down; the AI is answering well, so try a fresh idea
             break
         (__import__("worker.explain", fromlist=["remember"]).remember(s, brand) if brand in EXPLAIN else writer.remember(s))
         (d / f"{time.strftime('%Y%m%d-%H%M%S')}-{s['slug'][:40]}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
         have += 1
         log(f"{brand.upper()} story stock: + {s['title']} ({have}/{target})")
+        if "gemma" in LAST_VIA.get(brand, ""):      # only the slow backup model is answering: stop, the next run tries again
+            log(f"{brand.upper()} story stock: only the slow backup model is answering; topping up again next run")
+            break
     return have
 
 
@@ -487,7 +516,7 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     stock = sorted((STORY_STOCK / brand).glob("*.json"))
     if ready:
         s = ready
-    elif stock:      # written earlier, so an AI outage today doesn't matter; the one least like the last videos goes first
+    elif stock and fmt != "long":      # the pile holds Shorts only; a long video is always written fresh (bug 2026-12-22: a 33 s Short went out as the long video), so an AI outage today doesn't matter; the one least like the last videos goes first
         recent = []
         for p in sorted((ROOT / "output").glob("*/script.json"), reverse=True)[:40]:
             x = json.loads(p.read_text(encoding="utf-8"))
@@ -579,12 +608,13 @@ def produce_explain(brand: str) -> None:
     f = ROOT / "brand" / "story" / "longform.json"
     day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
     now = datetime.now()
-    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]) or now.hour != LONG_HOUR[brand]:
+    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]):
         return
-    for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json"):
-        j = json.loads(p.read_text(encoding="utf-8"))
-        if j.get("brand") == brand and j.get("form") == "long":
-            return
+    done = sum(1 for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json")
+               if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long")
+    hours = LONG_HOUR[brand]
+    if done >= len(hours) or now.hour < hours[done]:      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
+        return
     try:
         job = make_story(brand, "long")
         res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": LONG_SLOT[brand], "min_hours": 3})
@@ -805,6 +835,8 @@ def main() -> int:
     ok = True
     if cmd == "produce":
         only = os.environ.get("ONLY_BRAND", "")
+        if only in ("", "ntm"):
+            fill_ntm_deck()
         for name, fn in (("ntm", produce_ntm), ("cpf", produce_cpf), ("mot", produce_mot), ("lab", lambda: produce_explain("lab")), ("tmrw", lambda: produce_explain("tmrw"))):
             if only and only != name:
                 continue
