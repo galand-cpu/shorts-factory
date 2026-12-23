@@ -484,13 +484,16 @@ def looks_ok(video: Path, timing: dict, size: list) -> dict:
     return {"shots": len(pics), "shot_change": round(float(np.mean(diff)), 1)}
 
 
-QWEN_VOICE = {"lab": "", "tmrw": ""}      # chosen narrator from brand/voices/cast.json (owner's pick); empty = Kokoro
+QWEN_LONG = False      # turn on once a cloud test shows the acted voice finishes a long video in time
+QWEN_VOICE = {"lab": "lab_narr_a", "tmrw": "tmrw_narr_a"}      # owner picked 2026-12-23: sample 30 (Mind Lab A, warm friendly woman) and sample 37 (Tomorrow A, curious optimistic man, take 2); Kokoro only if the acted voice fails
 
 
 def _narrate(s: dict, brand: str, vd: Path) -> str:
     """Acted Qwen narrator when one is chosen and set up (every line re-heard and retried), else Kokoro. Never misses a video."""
     from . import story
     v, py = QWEN_VOICE.get(brand, ""), os.environ.get("QWEN_PY", "")
+    if s.get("explain") == "long" and not QWEN_LONG:      # a 10-minute script is 120+ lines: too slow on the free CPU machines until measured
+        v = ""
     lines = [story.spoken(l["text"]) for l in s["lines"]]
     if v and py and Path(py).exists() and (ROOT / "brand" / "voices" / f"{v}.wav").exists():
         try:
