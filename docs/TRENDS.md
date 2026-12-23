@@ -23,7 +23,7 @@ Every day, one researcher per Instagram page. It researches the page's niche (to
 | Trending audio per page | PARTIALLY AUTOMATED | The Audio API returns a selection of tracks for our accounts (**not the whole library**). App-only sounds come from you through the inbox |
 | Manual audio submissions (Instagram app, Edits, TikTok, Snaplytics, competitor Reels) | MANUAL | `data/trends/inbox.csv`, `python -m ci.trends add …`, or tell Claude |
 | Rising and declining sounds | FULLY AUTOMATED for API tracks; from your notes for app sounds | Today's trending position vs earlier days (`trending_history.json`), plus inbox rank and history |
-| Rights check before attaching music | PARTIALLY AUTOMATED | We only attach tracks the API returned to that account as "authorized for third-party use". On the business page (cpf) a track must also be marked ads-eligible. This is **not** a legal clearance, and attaching stays off until you turn it on |
+| Rights check before attaching music | PARTIALLY AUTOMATED | We only attach tracks the API returned to that account as "authorized for third-party use". The API gives **no business/commercial-use flag** (tested 2026-12-23: each track has only id, title, artist, length, type), so the business page (cpf) never gets Instagram music attached; it keeps its own soundtrack. This is **not** a legal clearance, and attaching stays off until you turn it on |
 | Key expiry and permissions | FULLY AUTOMATED check; MANUAL renewal | Every day each Meta key is checked (valid, expiry, data-access expiry, missing permissions), plus the YouTube logins. Problems appear in the report and on your phone. You renew; nothing is assumed to last forever |
 | $0 enforcement | FULLY AUTOMATED | `worker/trends/net.py` refuses any host that is not on the free official list before sending. There is no paid fallback. YouTube use is capped |
 
@@ -117,7 +117,7 @@ date,page,source,sound,artist,link,rank,uses,note
 
 The track always starts at its beginning, because the API has no start offset. YouTube and Facebook keep our own soundtrack, because Instagram's music rights cover Instagram only.
 
-**Rights, honestly:** "authorized for third-party use" is Meta's label for what the API offers our account. It is not a legal clearance. Account eligibility (business vs creator, region) and commercial use (ads-eligible on CanPolymer) are checked where the API reports them. Anything else is your call before you switch attaching on.
+**Rights, honestly:** "authorized for third-party use" is Meta's label for what the API offers our account. It is not a legal clearance. The API reports no eligibility or commercial-use information, so CanPolymer (a business page) keeps its own soundtrack. Anything else is your call before you switch attaching on.
 
 ## Setup
 
