@@ -1,7 +1,8 @@
 name: orbit-episode
 # Little Orbit, fully automatic: write (A+ editor) -> guest voice -> all voices in parallel -> lip sync, timing, score
 # -> picture in parallel pieces -> join, sound, QA. Free GitHub runners only; the free Gemini goes through the cloud n8n.
-# Nothing is uploaded to YouTube by this workflow: the finished episode is kept as the "episode" artifact.
+# Uploads (Made for Kids, scheduled) only when the script passed the A+ editor (7/10+ every mark) AND the video passed QA.
+# Owner 2026-12-23: post automatically, no manual approval.
 # Started by pushing orbit/episode.json (e.g. {"run": 1}) or by hand.
 
 on:
@@ -9,6 +10,8 @@ on:
     branches: [little-orbit-auto]
     paths: ["orbit/episode.json"]
   workflow_dispatch:
+  schedule:
+    - cron: "5 8 * * *"      # 3:05 AM Toronto, right after the free Gemini allowance resets (runs from main only)
 
 permissions:
   contents: read
@@ -176,3 +179,40 @@ jobs:
           ffprobe -v error -show_entries format=duration -of csv=p=0 short-${{ matrix.kind }}.mp4
       - uses: actions/upload-artifact@v4
         with: { name: "short-${{ matrix.kind }}", path: "ep/short-${{ matrix.kind }}.mp4\nep/shorts.json", retention-days: 30 }
+
+  upload:
+    needs: [finish, shorts]
+    if: ${{ always() && needs.finish.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    concurrency: { group: orbit-upload, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: ep-built, path: ep }
+      - uses: actions/download-artifact@v4
+        with: { name: episode, path: ep }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { pattern: "short-*", path: shorts }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: Little Orbit login (never printed)
+        env: { YT_TOKEN_ORBIT: "${{ secrets.YT_TOKEN_ORBIT }}" }
+        run: mkdir -p config/secrets && printf '%s' "$YT_TOKEN_ORBIT" > config/secrets/youtube-token-orbit.json
+      - run: python -m orbit.pipeline.upload ep shorts
+      - name: Remember this episode so the next ones are different
+        run: |
+          python - <<'PY'
+          import json, datetime, pathlib
+          ep = json.load(open('ep/script.json', encoding='utf-8')); up = json.load(open('ep/uploaded.json'))
+          h = pathlib.Path('orbit/history.json'); log = json.loads(h.read_text(encoding='utf-8')) if h.exists() else []
+          log.append({"date": datetime.date.today().isoformat(), "title": ep['title'], "idea": ep['idea'], "place": ep['place'], "lead": ep['lead'],
+                      "guest": ep['guest']['name'], "gag": ep.get('gag', ''), "editor": ep.get('editor'), "youtube": {k: v['id'] for k, v in up.items()}})
+          h.write_text(json.dumps(log, indent=1, ensure_ascii=False), encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add orbit/history.json && git commit -q -m "Little Orbit: episode log" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
