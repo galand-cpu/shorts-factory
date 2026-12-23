@@ -1,15 +1,15 @@
 [
  {
-  "title": "The Silent Semester",
-  "angle": "The contrast between the public perception of failure and the private discipline of an academic comeback.",
-  "why": "E2 has 3M+ views and E7 has nearly 500k views, showing a high demand for student-specific comeback motivation.",
-  "audience": "Students feeling behind in their studies or facing academic failure.",
+  "title": "The Quiet Grade Shift",
+  "angle": "The contrast between the public perception of a 'failed student' and the private, disciplined ritual of an academic comeback.",
+  "why": "High engagement on academic comeback content (E2 has 3M+ views, E7 and E13 show a strong student niche).",
+  "audience": "Students struggling with grades or facing academic burnout.",
   "hooks": [
-   "Your current grades aren't your identity.",
-   "The greatest academic comebacks happen in silence."
+   "They stopped expecting things from him.",
+   "The grades didn't change overnight."
   ],
-  "story": "A stick figure is shown with a failing grade, then transitions into a montage of studying while others party, ending with a quiet, triumphant return to success.",
-  "format": "Split-screen comparison: 'The Noise' (distractions) vs 'The Silence' (study).",
+  "story": "A stick figure is seen ignoring distractions and studying in the cold/dark while others party, culminating in a final grade that shocks the environment.",
+  "format": "Split-screen comparison: 'The Noise' vs 'The Work'.",
   "evidence": [
    {
     "id": "E2",
@@ -18,8 +18,8 @@
     "url": "https://www.youtube.com/watch?v=5I3WdBwjKTA",
     "date": "2026-11-29",
     "metrics_verified": {
-     "viewCount": 3078221,
-     "likeCount": 34623,
+     "viewCount": 3087956,
+     "likeCount": 34685,
      "commentCount": 213
     }
    },
@@ -30,9 +30,9 @@
     "url": "https://www.youtube.com/watch?v=9c9VzmNQ2f8",
     "date": "2026-12-08",
     "metrics_verified": {
-     "viewCount": 487777,
-     "likeCount": 12668,
-     "commentCount": 2517
+     "viewCount": 490160,
+     "likeCount": 12680,
+     "commentCount": 2518
     }
    },
    {
@@ -42,104 +42,94 @@
     "url": "https://www.youtube.com/watch?v=20JM4ewobBs",
     "date": "2026-12-17",
     "metrics_verified": {
-     "viewCount": 107547,
-     "likeCount": 3446,
+     "viewCount": 111775,
+     "likeCount": 3485,
      "commentCount": 50
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 3673545,
+   "verified_views_in_cited_videos": 3689891,
    "cited_sources": [
     "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-23",
-  "page": "mot"
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 10,
+   "fit": 9
+  },
+  "editor_note": "High demand for academic comebacks and fits the minimalist visual style.",
+  "reason": "below 7: original 6"
  },
  {
-  "title": "The Anatomy of a Return",
-  "angle": "Deconstructing a 'comeback' not as a sudden jump, but as a series of tiny, unremarkable daily wins.",
-  "why": "E1 has 4.6M views, indicating a massive trend in 'comeback series' content.",
-  "audience": "People who feel overwhelmed by the distance between where they are and where they want to be.",
+  "title": "The Clock is a Lie",
+  "angle": "Defying the social narrative that there is an expiration date on achieving greatness or strength.",
+  "why": "Based on the real-life story of an 82-year-old world champion powerlifter (E27).",
+  "audience": "People who feel they have 'missed their window' or are too old to start over.",
   "hooks": [
-   "A comeback isn't a miracle.",
-   "It's just a thousand boring choices made correctly."
+   "Everyone told him it was too late.",
+   "Age is just a number; strength is a choice."
   ],
-  "story": "A stick figure falls from a height and, instead of jumping back up, carefully places one tiny brick at a time to build a staircase back to the top.",
-  "format": "Time-lapse animation of the staircase being built brick by brick.",
+  "story": "A stick figure is shown as a small child, then an adult, then an elderly person, with the elderly version lifting a weight heavier than the younger versions ever did.",
+  "format": "Time-lapse progression of a single character's life.",
   "evidence": [
    {
-    "id": "E1",
-    "source": "youtube",
-    "title": "Risk is the Key! COMEBACK SERIES PT.239  #growth #motivation #success #day239 #part239",
-    "url": "https://www.youtube.com/watch?v=yVKn12FNit4",
-    "date": "2026-12-05",
-    "metrics_verified": {
-     "viewCount": 4611152,
-     "likeCount": 110888,
-     "commentCount": 1107
-    }
-   },
-   {
-    "id": "E9",
-    "source": "youtube",
-    "title": "The ultimate comeback in the history #motivation #story #shorts #shortsfeed",
-    "url": "https://www.youtube.com/watch?v=hjmVzAV9lRE",
-    "date": "2026-12-21",
-    "metrics_verified": {
-     "viewCount": 286369,
-     "likeCount": 3933,
-     "commentCount": 3
-    }
-   },
-   {
-    "id": "E12",
-    "source": "youtube",
-    "title": "The Comeback | Ep. 2 | Chal, Kar Dikhate Hain!",
-    "url": "https://www.youtube.com/watch?v=4WeQPpj4x6E",
-    "date": "2026-12-13",
-    "metrics_verified": {
-     "viewCount": 1075975,
-     "likeCount": 5670,
-     "commentCount": 8
-    }
+    "id": "E27",
+    "source": "google_news",
+    "title": "A story of resilience: 82-year-old Westborough man crowned powerlifting world champion - Community Advocate",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSGdaazdTajdXS0pRTDJoUHJXeVJPU0theWMtVWNZbklidklucnRmdmIxU3pZYWFEWEY0LUlhT25nT0ZXcGo4NElqenZPc1VaZnM4bVlHSlNBX2VrZWlxbEhHZE5uNlB0ZF91dXBQMGM5T0syTWxNa1JzUkZ0SndQQS1sSUVNRmpRM2NkaFZ4V3RDVUdXQ212RVV6ZmVHSmlwM2F6TVIzN2lOVDl1MkpkNGM3TnpVU2ZGWWdJWm1MSHluRDgxRm1xUmplMVVwd1k2d28wazVMelZuRUNSN2t4OWpEOEdHcmRfeU1HT3FyZ21KVWJUY2FQREFUZFV1UFJRcXVtUw?oc=5",
+    "date": "2026-12-18",
+    "metrics_verified": {}
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 5973496,
+   "verified_views_in_cited_videos": 0,
    "cited_sources": [
-    "youtube"
+    "google_news"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-23",
-  "page": "mot"
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 5,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "Fits the silent format and a listed fact, but the late-bloomer angle is cliché.",
+  "reason": "below 7: original 5, evidence 6"
  },
  {
-  "title": "The Mood Trap",
-  "angle": "Using Stoic principles to decouple action from emotion to defeat procrastination.",
-  "why": "Wikipedia views for Stoicism (E21) and Procrastination (E20) both saw massive spikes, suggesting a search for practical mental frameworks.",
-  "audience": "Chronic procrastinators and those struggling with mood-dependent productivity.",
+  "title": "The Stoic's Shield",
+  "angle": "Using Stoic principles to remain unmoved by failure, treating setbacks as raw material for growth.",
+  "why": "Massive spike in Wikipedia views for Stoicism (E21: 13,504 views vs 1,901 avg) and psychological resilience (E17).",
+  "audience": "Individuals dealing with high stress, criticism, or emotional turmoil.",
   "hooks": [
-   "Stop waiting for the 'right' mood to start.",
-   "Motivation is a feeling; discipline is a decision."
+   "Stop fighting the storm.",
+   "Become the storm."
   ],
-  "story": "A stick figure is held back by a heavy cloud labeled 'I don't feel like it,' but they simply walk through it, the cloud dissolving as they keep moving.",
-  "format": "Minimalist animation focusing on the physical weight of procrastination vs the lightness of action.",
+  "story": "A stick figure is pelted by 'stones' (labeled as Failure, Doubt, Loss), but instead of breaking, they use the stones to build a pedestal to stand higher.",
+  "format": "Metaphorical animation with minimal text labels.",
   "evidence": [
    {
-    "id": "E20",
+    "id": "E17",
     "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Procrastination",
-    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "title": "Wikipedia: Psychological resilience",
+    "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
     "date": "2026-12-22",
     "metrics_verified": {
-     "views_last_7_days": 2700,
-     "daily_avg_before": 426
+     "views_last_7_days": 554,
+     "daily_avg_before": 103
     }
    },
    {
@@ -161,34 +151,176 @@
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-23",
-  "page": "mot"
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 6,
+   "evidence": 6,
+   "fit": 9
+  },
+  "editor_note": "Ideal wordless visual for the format, but Stoic resilience is saturated.",
+  "reason": "below 7: original 6, evidence 6"
  },
  {
-  "title": "The Invisible Rehab",
-  "angle": "The disparity between the public glory of a sports comeback and the grueling, lonely process of physical recovery.",
-  "why": "Multiple high-performing videos focus on sports comebacks, including MotoGP (E3, E6, E14) and NFL (E4).",
-  "audience": "Athletes or anyone recovering from a physical or mental setback.",
+  "title": "The Price of the Key",
+  "angle": "Risk is not a gamble, but the necessary 'price' one must pay to unlock a comeback.",
+  "why": "E1 has over 4.6M views focusing on 'Risk is the Key' for growth.",
+  "audience": "People paralyzed by the fear of making the wrong move.",
   "hooks": [
-   "The world only cheers for the finish line.",
-   "They didn't see the days you couldn't even stand."
+   "The safest path is the most dangerous.",
+   "You can't unlock the door without the key."
   ],
-  "story": "A stick figure is shown receiving a trophy in a flash of light, then the video rewinds to show hours of slow, painful movement and failure in a dim room.",
-  "format": "Fast-cut reverse chronology (Trophy $\rightarrow$ Training $\rightarrow$ Injury).",
+  "story": "A stick figure stands before a locked door; they have to drop their 'comfort blanket' (safety) to reach for a key hanging over a gap.",
+  "format": "Symbolic short with a high-tension climax.",
   "evidence": [
    {
-    "id": "E3",
+    "id": "E1",
     "source": "youtube",
-    "title": "THE MOST INSPIRING SPORTS STORY EVER! #MotoGP",
-    "url": "https://www.youtube.com/watch?v=jUur6lSani8",
-    "date": "2026-11-29",
+    "title": "Risk is the Key! COMEBACK SERIES PT.239  #growth #motivation #success #day239 #part239",
+    "url": "https://www.youtube.com/watch?v=yVKn12FNit4",
+    "date": "2026-12-05",
     "metrics_verified": {
-     "viewCount": 1832258,
-     "likeCount": 122282,
-     "commentCount": 792
+     "viewCount": 4632774,
+     "likeCount": 111050,
+     "commentCount": 1107
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 4632774,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-23",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 6,
+   "evidence": 10,
+   "fit": 9
+  },
+  "editor_note": "Strong verified demand and a tight, wordless risk metaphor.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Gravity of Doing Nothing",
+  "angle": "Visualizing procrastination not as laziness, but as a physical weight that grows the longer you wait to start your comeback.",
+  "why": "Significant increase in Wikipedia searches for Procrastination (E20) and Growth Mindset (E19).",
+  "audience": "Chronic procrastinators and those feeling stuck in a loop of inaction.",
+  "hooks": [
+   "Doing nothing is the heaviest work of all.",
+   "The longer you wait, the heavier it gets."
+  ],
+  "story": "A stick figure tries to stand up, but a grey blob (procrastination) grows larger every time they check a clock, until a single small step makes the blob shrink.",
+  "format": "Visual metaphor focusing on weight and scale.",
+  "evidence": [
+   {
+    "id": "E19",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Growth mindset",
+    "url": "https://en.wikipedia.org/wiki/Growth_mindset",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 27,
+     "daily_avg_before": 4
     }
    },
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "views_last_7_days": 2700,
+     "daily_avg_before": 426
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-23",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 9,
+   "original": 8,
+   "evidence": 6,
+   "fit": 10
+  },
+  "editor_note": "Perfect alignment between the visual 'blob' and the specific fact provided.",
+  "reason": "below 7: evidence 6"
+ },
+ {
+  "title": "A Debt to the Past",
+  "angle": "How a promise to someone else can provide the discipline that self-motivation cannot.",
+  "why": "Based on the emotional narrative of keeping a promise to a grandparent to keep going (E12).",
+  "audience": "People who struggle to find internal motivation and need a 'why' larger than themselves.",
+  "hooks": [
+   "I didn't do it for me.",
+   "A promise is a bond that doesn't break."
+  ],
+  "story": "A stick figure is exhausted and about to quit, but looks at a photo/token of a loved one, which transforms into a ghostly hand pulling them forward.",
+  "format": "Emotional storytelling with a focus on a singular object/token.",
+  "evidence": [
+   {
+    "id": "E12",
+    "source": "youtube",
+    "title": "Never Quit | My Promise to Grandpa Kept Me Going #dontgiveup #comeback #shorts",
+    "url": "https://www.youtube.com/watch?v=oUi_n_GPcSg",
+    "date": "2026-12-19",
+    "metrics_verified": {
+     "viewCount": 231381,
+     "likeCount": 4671,
+     "commentCount": 16
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 231381,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-23",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 6,
+   "evidence": 7,
+   "fit": 6
+  },
+  "editor_note": "Moderate verified views and emotional pull, but the promise angle is familiar.",
+  "reason": "below 7: original 6, fit 6"
+ },
+ {
+  "title": "The Unbreakable Thread",
+  "angle": "The sheer willpower required to return when the body has suffered a catastrophic failure.",
+  "why": "Inspired by the miraculous comebacks of Damar Hamlin (E4) and cancer survivors (E28).",
+  "audience": "People recovering from illness, injury, or severe health setbacks.",
+  "hooks": [
+   "The body gave up.",
+   "The spirit refused to."
+  ],
+  "story": "A stick figure is shown as a shattered glass sculpture that slowly, piece by piece, pulls itself back together through sheer effort.",
+  "format": "Slow-motion assembly animation.",
+  "evidence": [
    {
     "id": "E4",
     "source": "youtube",
@@ -196,96 +328,38 @@
     "url": "https://www.youtube.com/watch?v=ywUNgB3bLU8",
     "date": "2026-12-22",
     "metrics_verified": {
-     "viewCount": 879053,
-     "commentCount": 142
+     "viewCount": 908163,
+     "commentCount": 144
     }
    },
    {
-    "id": "E6",
-    "source": "youtube",
-    "title": "Marc Márquez: The Man Who Never Gave Up 🥺 | Greatest MotoGP Comeback Story",
-    "url": "https://www.youtube.com/watch?v=Q4P86dy7EJ4",
-    "date": "2026-11-30",
-    "metrics_verified": {
-     "viewCount": 575539,
-     "likeCount": 18598,
-     "commentCount": 131
-    }
-   },
-   {
-    "id": "E14",
-    "source": "youtube",
-    "title": "Marc Marquez: Comeback Story 💪🔥 | Telugu | Motivational |MotoGP",
-    "url": "https://www.youtube.com/watch?v=-n4qPH0aPfY",
-    "date": "2026-12-02",
-    "metrics_verified": {
-     "viewCount": 76777,
-     "likeCount": 1575,
-     "commentCount": 5
-    }
+    "id": "E28",
+    "source": "google_news",
+    "title": "Kid Captain Ellie Walker faced rare, aggressive brain cancer with courage and resilience - University of Iowa Health Car",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHVkYU5Dd1ZoT3l6M0NWYjlVcFhXVG9EcWl5bVRaODhOQWpTajMyVTA0SEd2OFpnNUg5TTNjRUh5T2ZRaHQwYzRZNkUxeXhyYTROTzBWYjFibk1VUjl4Y1RTUENXeU8zbHVzY2VOMzd1ejRnWFRGNElBRjQ5MFdGQmlaUXRvRkw5YUlNdC1LZ2hqcE5Ia092WHNzbFFwZ240RmJ1QU96VzR5cktjeUVOVGJB?oc=5",
+    "date": "2026-12-17",
+    "metrics_verified": {}
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 3363627,
+   "verified_views_in_cited_videos": 908163,
    "cited_sources": [
+    "google_news",
     "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-23",
-  "page": "mot"
- },
- {
-  "title": "The Art of Bouncing Back",
-  "angle": "Psychological resilience as the ability to integrate a break/failure into a stronger new version of oneself.",
-  "why": "Increased interest in 'Psychological resilience' (E17) and real-world stories of resilience in news (E24, E25).",
-  "audience": "People experiencing a major life crisis or unexpected failure.",
-  "hooks": [
-   "Resilience isn't about not breaking.",
-   "It's about how you put the pieces back together."
-  ],
-  "story": "A stick figure is shattered like glass, but instead of trying to be the original shape, they rebuild themselves into a more complex, stronger structure.",
-  "format": "Abstract animation of a figure breaking and reforming.",
-  "evidence": [
-   {
-    "id": "E17",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Psychological resilience",
-    "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "views_last_7_days": 554,
-     "daily_avg_before": 103
-    }
-   },
-   {
-    "id": "E24",
-    "source": "google_news",
-    "title": "Grise shares story of resilience through Unstoppable Project - Middlesboro News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFZYNUROOVFVOWRXdnc3VGsyV0o4enp0NkRzZDV1aGRLR0w4U2lOUlp2b0IzTWd4VmJxNDNkTkItdnV6WUhpTEhvMmJmZEFVSWREelJQUjVSYU5IZUJCRGZJRUtBSTJtZzVlNkZ4ODR4WUtkRE1JaTJsR21vVUJoenBRMS1uMkZxcUlMNVNqSlJsSUVyRkllc1MtUTNuZnRUY3c?oc=5",
-    "date": "2026-12-21",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E25",
-    "source": "google_news",
-    "title": "Stories of Resilience Shared at EPPIIC Journeys Celebration - Millersville University",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLVhMSTQwaUNLbDNmMWpBTWF2ZC1lSkt2anllV0lzR3JUbjBuQ1BUd1B2YkJuYUp4MVlYOGFpSVRzVGxhUFF6SFdnQk9ObFFIQVE4TlJnWUlHRVFNcFZRbnRKUzNuWkJoV2lzbGdIZGZ5TmVRTzZFSmFUQ0xLRGJWeWJINlFBU2tQN01SYnBpLTgzRnlvLWZwV28wXzVLcEJ4Ylg2cFZjb0VVNWc?oc=5",
-    "date": "2026-12-22",
-    "metrics_verified": {}
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 0,
-   "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 6,
+   "evidence": 8,
+   "fit": 6
   },
-  "status": "proposed",
-  "date": "2026-12-23",
-  "page": "mot"
+  "editor_note": "Solid verified demand and emotional hook, but the metaphor is not new.",
+  "reason": "below 7: original 6, fit 6"
  }
 ]

@@ -62,5 +62,53 @@
  "poly_bags_india": {
   "checked": "2026-12-23",
   "rejected": "business discovery needs the page key re-issued with instagram_manage_insights (docs/TRENDS.md setup step 1)"
+ },
+ "plastic_industry_news": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "packaging_machinery_world": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "industrial_packaging_solutions": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "poly_bags_manufacturer": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "fibc_bags": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 19,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-23"
+ },
+ "bulk_bag_manufacturer": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "plastic_extrusion_line": {
+  "reels": 25,
+  "median_views": 2082,
+  "best_views": 8079,
+  "engagement": 0.0093,
+  "followers": 1796,
+  "in_niche": true,
+  "consistent": false,
+  "score": 833,
+  "seed": false,
+  "checked": "2026-12-23"
+ },
+ "industrial_bags_manufacturer": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

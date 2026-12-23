@@ -28,7 +28,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 960640,
+   "viewCount": 960647,
    "likeCount": 2867,
    "commentCount": 2
   },
@@ -46,8 +46,8 @@
   "seconds": 34,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 479971,
-   "likeCount": 1402,
+   "viewCount": 480230,
+   "likeCount": 1403,
    "commentCount": 3
   },
   "id": "E3",
@@ -64,11 +64,29 @@
   "seconds": 45,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 237391,
-   "likeCount": 2422,
-   "commentCount": 92
+   "viewCount": 238111,
+   "likeCount": 2433,
+   "commentCount": 93
   },
   "id": "E4",
+  "fetched": "2026-12-23"
+ },
+ {
+  "source": "youtube",
+  "title": "How it's Made: Amazing Plastic Product Manufacturing! #shorts",
+  "url": "https://www.youtube.com/watch?v=EN4CZXKS8U4",
+  "date": "2026-12-20",
+  "kind": "video",
+  "creator": "River discovery ",
+  "channel_id": "UCfQl1irsVTeK5ti33QCDcPg",
+  "seconds": 17,
+  "query": "injection molding",
+  "metrics": {
+   "viewCount": 297596,
+   "likeCount": 640,
+   "commentCount": 0
+  },
+  "id": "E5",
   "fetched": "2026-12-23"
  },
  {
@@ -85,24 +103,6 @@
    "viewCount": 121152,
    "likeCount": 310,
    "commentCount": 4
-  },
-  "id": "E5",
-  "fetched": "2026-12-23"
- },
- {
-  "source": "youtube",
-  "title": "Amazing plastic bucket molding inside a factory die!",
-  "url": "https://www.youtube.com/watch?v=NrzpP_YeRTU",
-  "date": "2026-12-20",
-  "kind": "video",
-  "creator": "Crafts Zone",
-  "channel_id": "UCtTTcG6hEi-sSCE7Xrg6Jxw",
-  "seconds": 39,
-  "query": "injection molding",
-  "metrics": {
-   "viewCount": 76599,
-   "likeCount": 567,
-   "commentCount": 0
   },
   "id": "E6",
   "fetched": "2026-12-23"
@@ -136,9 +136,9 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 74836,
-   "likeCount": 245,
-   "commentCount": 4
+   "viewCount": 76159,
+   "likeCount": 247,
+   "commentCount": 5
   },
   "id": "E8",
   "fetched": "2026-12-23"
@@ -154,7 +154,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 53605,
+   "viewCount": 53883,
    "likeCount": 308,
    "commentCount": 0
   },
@@ -172,7 +172,7 @@
   "seconds": 15,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 49557,
+   "viewCount": 49709,
    "likeCount": 317,
    "commentCount": 3
   },
@@ -208,7 +208,7 @@
   "seconds": 11,
   "query": "injection molding",
   "metrics": {
-   "viewCount": 41301,
+   "viewCount": 41304,
    "likeCount": 252,
    "commentCount": 0
   },
@@ -275,7 +275,7 @@
   "date": "2026-11-01",
   "kind": "question",
   "metrics": {
-   "views": 674,
+   "views": 678,
    "score": 7,
    "answers": 2
   },
@@ -289,7 +289,7 @@
   "date": "2026-11-23",
   "kind": "question",
   "metrics": {
-   "views": 703,
+   "views": 704,
    "score": 7,
    "answers": 3
   },
@@ -317,7 +317,7 @@
   "date": "2026-10-26",
   "kind": "question",
   "metrics": {
-   "views": 1196,
+   "views": 1202,
    "score": 6,
    "answers": 2
   },
@@ -331,7 +331,7 @@
   "date": "2026-10-22",
   "kind": "question",
   "metrics": {
-   "views": 546,
+   "views": 548,
    "score": 4,
    "answers": 3
   },
@@ -345,7 +345,7 @@
   "date": "2026-12-06",
   "kind": "question",
   "metrics": {
-   "views": 375,
+   "views": 376,
    "score": 4,
    "answers": 1
   },
@@ -359,7 +359,7 @@
   "date": "2026-12-09",
   "kind": "question",
   "metrics": {
-   "views": 251,
+   "views": 258,
    "score": 4,
    "answers": 4
   },
@@ -373,7 +373,7 @@
   "date": "2026-11-25",
   "kind": "question",
   "metrics": {
-   "views": 857,
+   "views": 865,
    "score": 3,
    "answers": 4
   },
@@ -462,9 +462,9 @@
  },
  {
   "source": "google_news",
-  "title": "UK imposes provisional anti-dumping duties of up to 48% on US LLDPE - Plastics News",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeDdnbVNuc2UzV1FaZFVYX09jS2Y3X3ZGaUdvdmhPLUtZYXdNd0tESFg5ZGRwdzI5b0dTTWtqVUM1X3dFZG10QnZZeXczakFqdHhiM2JJYU9xNkpndFVvek84bk9FTzNickJRbmJLUWlFb1p6UG1ldmVhWExVUkxDLWc1MA?oc=5",
-  "date": "2026-12-16",
+  "title": "Reshoring, data centers lift injection molding machinery market - Plastics News",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON3ZFRkF0U3U5V1F2emtBM0tlcjR5S3pXN2ZJZE91Tng0M1BGcXF5NjZNanBha0JzZldmRmxsOHNiNm1JcDR3S04xazQwSVhJYURNb1loT1kzWG9PRGVfc2VsZGlwdzFCZ0hicFJoNzdOZ1ZaVGF1Y2FMVGRnR2MtSnJvczR5LURySTZtbjM1cjROR3NvSjVkZXRjeWVqOW44NDBYb2dxOEVIUE02?oc=5",
+  "date": "2026-12-22",
   "metrics": {},
   "kind": "headline",
   "id": "E29",
@@ -522,9 +522,9 @@
  },
  {
   "source": "google_news",
-  "title": "Colombia Expands Trade Deal With El Salvador, Giving 16 Products Zero-Tariff Access - International Business Times",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JTTU3MTJUQ1JuSkthRmVKZWdwVWJCaG9qOEh4ZUNwVWhtdW9Dc0xLU1poNkdoQ2llZGpLRDhsVDF2akdyTC1hQ1VYNzd6X2lNLTlDWmcwdDFBQy16b1BtSFZXc1NVYWdJSS11S1Q2WEQzdw?oc=5",
-  "date": "2026-12-23",
+  "title": "Real Christmas Trees Hold Their Price as New Tariffs Loom for Plastic - Wood Central",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tbmRKcmtMY2tsTnpHNGc3YTRKV3FPODdIam1tV3B3RnJuTVNURW1XUW4tZWdISXRqMmZ1c090Xy1WR3FtYjJEQUlzTDJhc0p6M0RteHZ0d3NodUZUZHN4NWZDYWg?oc=5",
+  "date": "2026-12-18",
   "metrics": {},
   "kind": "headline",
   "id": "E35",
@@ -532,12 +532,23 @@
  },
  {
   "source": "google_news",
-  "title": "Real Christmas Trees Hold Their Price as New Tariffs Loom for Plastic - Wood Central",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tbmRKcmtMY2tsTnpHNGc3YTRKV3FPODdIam1tV3B3RnJuTVNURW1XUW4tZWdISXRqMmZ1c090Xy1WR3FtYjJEQUlzTDJhc0p6M0RteHZ0d3NodUZUZHN4NWZDYWg?oc=5",
-  "date": "2026-12-18",
+  "title": "Colombia Expands Trade Deal With El Salvador, Giving 16 Products Zero-Tariff Access - International Business Times",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JTTU3MTJUQ1JuSkthRmVKZWdwVWJCaG9qOEh4ZUNwVWhtdW9Dc0xLU1poNkdoQ2llZGpLRDhsVDF2akdyTC1hQ1VYNzd6X2lNLTlDWmcwdDFBQy16b1BtSFZXc1NVYWdJSS11S1Q2WEQzdw?oc=5",
+  "date": "2026-12-23",
   "metrics": {},
   "kind": "headline",
   "id": "E36",
+  "fetched": "2026-12-23"
+ },
+ {
+  "source": "gdelt",
+  "title": "LabEX Makes Custom Label Selection and Online Ordering Easy for Australian Businesses",
+  "url": "https://www.briefingwire.com/pr/labex-makes-custom-label-selection-and-online-ordering-easy-for-australian-businesses",
+  "date": "2026-12-21",
+  "metrics": {},
+  "kind": "headline",
+  "outlet": "briefingwire.com",
+  "id": "E37",
   "fetched": "2026-12-23"
  }
 ]

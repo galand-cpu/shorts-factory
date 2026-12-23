@@ -1,1 +1,58 @@
-{}
+{
+ "mindset.animation": {
+  "reels": 19,
+  "median_views": 150,
+  "best_views": 262,
+  "engagement": 0.0178,
+  "followers": 3,
+  "in_niche": true,
+  "consistent": false,
+  "score": 60,
+  "seed": false,
+  "checked": "2026-12-23"
+ },
+ "growth.animation": {
+  "reels": 8,
+  "median_views": 4,
+  "best_views": 113,
+  "engagement": 0.0,
+  "followers": 0,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-23"
+ },
+ "discipline.animation": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "success.animation": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "wisdom.animation": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "life.animation": {
+  "reels": 4,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 199,
+  "in_niche": true,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-23"
+ },
+ "motivation.animation": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "habit.animation": {
+  "checked": "2026-12-23",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ }
+}

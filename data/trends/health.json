@@ -3,15 +3,14 @@
  "meta": {
   "cpf": {
    "page_key": "valid",
-   "problems": [
-    "missing permission instagram_manage_insights (competitor research (Business Discovery))"
-   ],
+   "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 87,
+   "data_access_expires_in_days": 90,
    "scopes": [
     "pages_show_list",
     "business_management",
     "instagram_basic",
+    "instagram_manage_insights",
     "instagram_content_publish",
     "pages_read_engagement",
     "pages_manage_posts",
@@ -21,15 +20,14 @@
   },
   "mot": {
    "page_key": "valid",
-   "problems": [
-    "missing permission instagram_manage_insights (competitor research (Business Discovery))"
-   ],
+   "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 87,
+   "data_access_expires_in_days": 90,
    "scopes": [
     "pages_show_list",
     "business_management",
     "instagram_basic",
+    "instagram_manage_insights",
     "instagram_content_publish",
     "pages_read_engagement",
     "pages_manage_posts",
@@ -39,15 +37,14 @@
   },
   "ntm": {
    "page_key": "valid",
-   "problems": [
-    "missing permission instagram_manage_insights (competitor research (Business Discovery))"
-   ],
+   "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 87,
+   "data_access_expires_in_days": 90,
    "scopes": [
     "pages_show_list",
     "business_management",
     "instagram_basic",
+    "instagram_manage_insights",
     "instagram_content_publish",
     "pages_read_engagement",
     "pages_manage_posts",
@@ -63,9 +60,5 @@
   "lab": "ok",
   "tmrw": "ok"
  },
- "problems": [
-  "cpf: missing permission instagram_manage_insights (competitor research (Business Discovery))",
-  "mot: missing permission instagram_manage_insights (competitor research (Business Discovery))",
-  "ntm: missing permission instagram_manage_insights (competitor research (Business Discovery))"
- ]
+ "problems": []
 }
