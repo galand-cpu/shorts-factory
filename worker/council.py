@@ -54,11 +54,19 @@ def openrouter(model: str, text: str, timeout: int = 180) -> str:
     return out[out.find("{"): out.rfind("}") + 1]
 
 
-def judge(text: str, schema: dict, ask, log: list | None = None) -> str:
-    """Returns the JSON text of the verdict, exactly like ask() would. ask = the free Gemini route."""
+def judge(text: str, schema: dict, ask, log: list | None = None, merge=None) -> str:
+    """Returns the JSON text of the verdict, exactly like ask() would. ask = the free Gemini route.
+    Free fallbacks only: if Gemini fails, the OpenRouter ':free' seats still judge; if the chairman fails, merge(opinions)
+    decides (e.g. the strictest mark), else the first opinion. Raises only when no editor at all answered."""
     log = log if log is not None else []
-    first = ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": schema}})
-    opinions = [first]
+    opinions = []
+    try:
+        first = ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .2, "responseSchema": schema}})
+        json.loads(first)
+        opinions.append(first)
+    except Exception as e:  # noqa: BLE001 - timeouts happen on the free route
+        log.append(f"council: Gemini editor failed ({type(e).__name__}: {str(e)[:60]}); free OpenRouter seats judge")
+        first = None
     for seat in SEATS:
         for m in seat:
             try:
@@ -75,12 +83,25 @@ def judge(text: str, schema: dict, ask, log: list | None = None) -> str:
                 log.append(f"council: {m} busy ({type(e).__name__}: {str(e)[:60]})")
         if seat is None:
             break
+    if not opinions:
+        raise RuntimeError("no editor answered (Gemini and every free seat failed)")
     if len(opinions) == 1:
-        log.append("council: only the usual editor this time")
-        return first
+        log.append("council: only one editor this time" + ("" if first else " (a free OpenRouter model)"))
+        return opinions[0]
     names = "ABCDEFG"
     shown = "\n\n".join(f"Opinion {names[i]}:\n{o}" for i, o in enumerate(opinions))
-    final = ask({"contents": [{"parts": [{"text": f"""You chair a council of independent editors. They each judged the task below; their identities are hidden.
+    try:
+        final = _chair(ask, text, shown, schema)
+        json.loads(final)
+    except Exception as e:  # noqa: BLE001
+        log.append(f"council: chairman failed ({type(e).__name__}); " + ("strictest mark of each editor used" if merge else "first opinion used"))
+        return merge(opinions) if merge else opinions[0]
+    log.append(f"council: {len(opinions)} editors (" + ("Gemini + " if first else "") + f"{len(opinions) - (1 if first else 0)} OpenRouter free models), chairman decided")
+    return final
+
+
+def _chair(ask, text, shown, schema):
+    return ask({"contents": [{"parts": [{"text": f"""You chair a council of independent editors. They each judged the task below; their identities are hidden.
 Read every opinion, weigh where they agree and disagree, and give the council's FINAL verdict in exactly the same JSON shape.
 Be strict: when the editors disagree about a mark, explain nothing, just give the mark the strongest argument supports; never round up to pass something.
 
@@ -89,5 +110,3 @@ THE TASK THEY JUDGED:
 
 THEIR OPINIONS:
 {shown}"""}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .1, "responseSchema": schema}})
-    log.append(f"council: {len(opinions)} editors (Gemini + {len(opinions) - 1} OpenRouter free models), chairman decided")
-    return final

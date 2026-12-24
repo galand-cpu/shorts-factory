@@ -24,7 +24,7 @@ def run():
     os.environ.pop("OPENROUTER_API_KEY", None)
     log = []
     assert json.loads(council.judge("rate it", SCHEMA, ask, log))["hook"] == 9 and len(asked) == 1      # no key: the usual editor
-    assert "only the usual editor" in log[-1]
+    assert "only one editor this time" in log[-1]
 
     sent = []
 

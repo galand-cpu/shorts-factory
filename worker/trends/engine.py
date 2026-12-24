@@ -360,7 +360,8 @@ def research_section(L: dict) -> list[str]:
     out = ["", "## Content ideas (ideas scoring 7+/10 with a checked fact go to the writer automatically)",
            "Each idea cites real evidence. VERIFIED = numbers published by the source; relevance and audience are the AI's ESTIMATE."]
     for n, i in enumerate(R.get("ideas", []), 1):
-        st = {"auto_approved": f"✅ SENT TO THE WRITER (teaches the checked fact: {i.get('lesson_name', '')})"}.get(i.get("status"), f"✖ not used: {i.get('reason', 'not rated')}")
+        st = {"auto_approved": f"✅ SENT TO THE WRITER (teaches the checked fact: {i.get('lesson_name', '')})",
+                  "waiting_for_editor": "⏳ waiting: the editor was unreachable, scored on the next run (never approved without it)"}.get(i.get("status"), f"✖ not used: {i.get('reason', 'not rated')}")
         out += [f"### {n}. {i['title']}", f"- {st}" + (f" · marks {i['marks']}" if i.get("marks") else ""), f"- angle: {i['angle']}", f"- why now: {i['why']}", f"- who it helps: {i['audience']}",
                 f"- hooks: " + " | ".join(i.get("hooks", [])), f"- story: {i['story']} · format: {i['format']}",
                 f"- verified signal: {i['signal']['verified_views_in_cited_videos']:,} views in the cited videos ({', '.join(i['signal']['cited_sources'])})"] + [

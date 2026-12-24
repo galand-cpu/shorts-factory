@@ -304,8 +304,104 @@ def formats(ev: list[dict]) -> list[str]:
             f"titles: {q}/{len(t)} questions, {num}/{len(t)} contain a number, {you}/{len(t)} speak to 'you'"]
 
 
-def ideas(page: str, prof: dict, ev: list[dict], ask) -> list[dict]:
-    """5-10 ideas written ONLY from the evidence; each must cite evidence ids that exist. Repeats are dropped."""
+IDEA_MIN = 7          # every mark must be at least 7/10 (the same bar as the scripts). NEVER lowered automatically.
+QUEUE_DAYS = 10       # an approved idea waits at most this long for the writer
+BATCH = (10, 15)      # ideas per round
+WANT = 2              # approved ideas we hope for each day; fewer -> one more round that learns from the rejections
+ROUND2_BUDGET = 75 * 60      # seconds since the research started; after that no 2nd round (the job has 150 min in all)
+PENDING_DAYS = 3      # ideas the editor could not score (AI down) are scored again on the next runs, then dropped
+START = __import__("time").time()
+FIT = {"ntm": "a 35-50 s narrated stick-figure explainer that teaches ONE real psychology effect (name, everyday moment, why, how we know, what to do)",
+       "mot": "an almost wordless 15-30 s stick-figure film: one person, one object, one quiet turn; the lesson is shown, not said",
+       "cpf": "a 35-50 s explainer that answers ONE real buyer question about PP/PE resin, FIBC bags or industrial packaging, with simple icons, machines and diagrams"}
+
+# The SAME rules go to the idea writer (before it writes) and to the editor (when it scores). One list per page.
+RULES = {
+    "mot": [
+        "ONE person on screen (one stick figure) - the films are made for one character. Never two, three or more characters, teams, duos or rivals. "
+        "Background crowds are fine only as faint scenery, never as characters with their own actions.",
+        "Visual storytelling: one person, one object, one quiet turn; the lesson is SHOWN, not said (at most a few short on-screen words).",
+        "Original: never remake a popular video's premise (e.g. 'motivation vs discipline' races, a figure climbing a staircase of days). "
+        "If the evidence shows a premise is already a hit, find a different picture for the feeling.",
+        "Must be makeable with our tools: 2D stick-figure animation with simple shapes, light and objects; no real footage, no talking, no complex crowds or vehicles chases.",
+        "Teach ONE checked fact from the list (its id goes in 'lesson').",
+    ],
+    "ntm": [
+        "Teach ONLY one psychology fact from the CHECKED FACTS list (its id goes in 'lesson'). Never invent a fact, study, number or diagnosis.",
+        "The angle must be fresh: a familiar topic (people-pleasing, chameleon friends, 'red flags') is allowed only with a genuinely new everyday moment or twist.",
+        "Hook in the first 2 seconds names a moment the viewer has lived ('You rehearse a text 10 times...').",
+        "Practical: the viewer leaves with one thing to notice or do.",
+        "Never present an opinion, archetype or internet label as research.",
+    ],
+    "cpf": [
+        "NO fictional business stories, mysteries, disasters or characters with drama. Every idea answers ONE real question a buyer types into Google or asks a supplier.",
+        "Audience: manufacturers, plant engineers, distributors, importers and procurement staff who buy PP, PE, FIBC bags or industrial packaging.",
+        "Subjects: sourcing difficulties, material specifications (melt flow, density, grades, COA/TDS), how pricing and freight work, supply shortages and lead times, "
+        "purchasing decisions, defects and troubleshooting, storage and handling.",
+        "'question' = the buyer's exact question, ending with '?'. The title is that question or its plain answer.",
+        "Explain how prices work, never quote a price; never name or criticise a competitor; no food-safe or certification claims unless the checked fact says so.",
+        "Teach ONE checked fact from the list (its id goes in 'lesson').",
+    ],
+}
+# What a low mark teaches the writer for next time (rejection learning)
+AVOID = {"relevance": "pick something the audience cares about now (lean on evidence with real views or questions)",
+         "hook": "open on a concrete moment or problem the viewer recognises in 2 seconds",
+         "original": "do not echo existing popular videos or our earlier ideas: find an angle nobody has filmed",
+         "evidence": "base the idea on evidence with real demand (views, questions), not a lone headline",
+         "fit": "fit the page's format exactly (see the rules)",
+         "lesson": "start from a fact on the CHECKED FACTS list; ideas with no matching fact are never used",
+         "people": "one person only (Unstoppable Steps)",
+         "fiction": "answer a real buyer question, no fictional story (CanPolymer)",
+         "copy": "too close to an existing popular video",
+         "repeat": "too close to an idea that was already rejected"}
+
+
+def lessons_of(page: str) -> list[dict]:
+    f = TRENDS.parents[1] / "brand" / "story" / "lessons.json"
+    return (_load(f, {}) or {}).get(page, [])
+
+
+def _rules(page: str) -> str:
+    return "\n".join(f"- {r}" for r in RULES.get(page, []))
+
+
+def _facts(page: str) -> str:
+    return "\n".join(f"- {l['id']}: {l['name']}: {l['fact']}" for l in lessons_of(page))
+
+
+def rejections(page: str) -> list[dict]:
+    return _load(DATA / page / "rejections.json", [])
+
+
+def remember_rejections(page: str, ide: list[dict]) -> None:
+    """Every rejected idea is kept with its marks, why it failed, what to change and how to avoid it next time."""
+    f = DATA / page / "rejections.json"
+    old = rejections(page)
+    for i in ide:
+        if i.get("status") != "rejected":
+            continue
+        low = i.get("failed", [])
+        old.append({"date": i.get("date", today()), "title": i["title"], "angle": i.get("angle", ""), "stage": i.get("stage", "editor"),
+                    "marks": i.get("marks", {}), "why": i.get("reason", ""), "change": i.get("fix") or i.get("editor_note", ""),
+                    "avoid": [AVOID[k] for k in low if k in AVOID]})
+    _save(f, old[-300:])
+
+
+def lessons_learned(page: str, days: int = 30) -> str:
+    """The writer's memory of what failed: the most common reasons + recent rejected titles (never propose them again)."""
+    from collections import Counter
+    rec = [r for r in rejections(page) if (date.today() - date.fromisoformat(r["date"])).days <= days]
+    if not rec:
+        return "(none yet)"
+    c = Counter(a for r in rec for a in r.get("avoid", []))
+    top = "\n".join(f"- {a} (failed {n}x)" for a, n in c.most_common(6))
+    last = "\n".join(f"- \"{r['title']}\": {r['why']}; change: {r['change'][:140]}" for r in rec[-12:])
+    return f"MOST COMMON REASONS IDEAS FAILED:\n{top}\nRECENTLY REJECTED (never propose these again, even reworded):\n{last}"
+
+
+def ideas(page: str, prof: dict, ev: list[dict], ask, feedback: str = "") -> list[dict]:
+    """10-15 ideas written ONLY from the evidence, with the editor's own rules and the page's checked facts in hand.
+    Each must cite evidence ids that exist and name the checked fact it teaches. Repeats are dropped."""
     if not ev:
         return []
     lines = []
@@ -315,23 +411,38 @@ def ideas(page: str, prof: dict, ev: list[dict], ask) -> list[dict]:
         lines.append(f"{e['id']} [{e['source']}, {e.get('date') or 'no date'}{', ' + m if m else ''}] {e['title'][:140]}{extra}")
     done = published(page)
     prev = [i["title"] for f in sorted((DATA / page / "ideas").glob("*.json"))[-30:] for i in _load(f, [])]
-    STR, LIST = {"type": "STRING"}, {"type": "ARRAY", "items": {"type": "STRING"}}
+    STR, LIST, INT = {"type": "STRING"}, {"type": "ARRAY", "items": {"type": "STRING"}}, {"type": "INTEGER"}
     schema = {"type": "OBJECT", "required": ["ideas"], "properties": {"ideas": {"type": "ARRAY", "items": {"type": "OBJECT",
-              "required": ["title", "angle", "why", "audience", "hooks", "story", "format", "evidence"],
-              "properties": {"title": STR, "angle": STR, "why": STR, "audience": STR, "hooks": LIST, "story": STR, "format": STR, "evidence": LIST}}}}}
+              "required": ["title", "angle", "why", "audience", "hooks", "story", "format", "evidence", "lesson", "people", "question"],
+              "properties": {"title": STR, "angle": STR, "why": STR, "audience": STR, "hooks": LIST, "story": STR, "format": STR, "evidence": LIST,
+                             "lesson": STR, "people": INT, "question": STR}}}}}
     raw = ask({"contents": [{"parts": [{"text": f"""You research content for the Instagram page "{prof['name']}" ({prof['niche']}: {prof['sub_niche']}).
+The page makes: {FIT.get(page, 'short vertical videos')}.
+
+THE EDITOR'S RULES (an independent editor will score every idea 1-10 on relevance, hook, original, evidence and fit against these;
+anything under 7 on ANY mark is thrown away, so follow them exactly):
+{_rules(page)}
+
+CHECKED FACTS THE PAGE MAY TEACH (id: name: fact) - every idea must teach exactly one of these truthfully:
+{_facts(page)}
+
+WHAT FAILED BEFORE (learn from it):
+{lessons_learned(page)}
+{('THIS MORNING ROUND 1 WAS REJECTED LIKE THIS - fix these problems in the new ideas:' + chr(10) + feedback + chr(10)) if feedback else ''}
 Today's EVIDENCE (real items from free sources; ids in front):
 """ + "\n".join(lines) + f"""
 
 ALREADY PUBLISHED OR PROPOSED (do not repeat; a new idea on the same subject needs a clearly new angle):
-""" + "\n".join(f"- {t}" for t in (done + prev)[-80:]) + """
+""" + "\n".join(f"- {t}" for t in (done + prev)[-80:]) + f"""
 
-Write 5 to 10 content ideas for short vertical videos. Rules:
+Write {BATCH[0]} to {BATCH[1]} content ideas. Rules:
 - Every idea must come from the evidence: "evidence" lists the ids it is based on (at least one). Never invent facts, numbers or trends.
+- "lesson": the id of the ONE checked fact it teaches (from the list above, exactly as written).
+- "people": how many characters act on screen. "question": the real viewer/buyer question it answers (ends with "?").
 - "why": why it is relevant now, pointing at what the evidence shows (e.g. "E3 has 2.1M views in 2 weeks"). "audience": who finds it useful.
-- "hooks": 2 strong opening lines (spoken in the first 2 seconds). "story": the storytelling approach in one sentence. "format": the video format.
-- Original angles only: never copy a creator's title or script.
-Return JSON."""}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .7, "responseSchema": schema}})
+- "hooks": 2 strong opening lines (the first 2 seconds). "story": the storytelling approach in one sentence. "format": the video format.
+- Original angles only: never copy a creator's title, premise or script. Before you return, check each idea against the editor's rules and drop any that break one.
+Return JSON."""}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": .8, "responseSchema": schema}})
     got = json.loads(raw).get("ideas", [])
     ids = {e["id"]: e for e in ev}
     out = []
@@ -348,19 +459,55 @@ Return JSON."""}]}], "generationConfig": {"responseMimeType": "application/json"
                          "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"},
                  status="proposed", date=today(), page=page)
         out.append(i)
-    return out[:10]
+    return out[:BATCH[1]]
 
 
-IDEA_MIN = 7          # every mark must be at least 7/10 (the same bar as the scripts)
-QUEUE_DAYS = 10       # an approved idea waits at most this long for the writer
-FIT = {"ntm": "a 35-50 s narrated stick-figure explainer that teaches ONE real psychology effect (name, everyday moment, why, how we know, what to do)",
-       "mot": "an almost wordless 15-30 s stick-figure film: one person, one object, one quiet turn; the lesson is shown, not said",
-       "cpf": "a 35-50 s factory explainer that teaches ONE true fact about plastics, FIBC bags or packaging, shown with simple people and machines"}
+FICTION = r"\b(once upon|mystery|detective|ghost|villain|thriller|haunted|disaster|nightmare|saga|curse|secret life|hero|legend of)\b"
+CROWD = r"\b(two|three|four|five|several|2|3|4|5)\s+(stick[- ]?)?(figures|characters|people|friends|siblings|rivals|runners|brothers|sisters)\b|\b(duo|trio|team of)\b"
 
 
-def lessons_of(page: str) -> list[dict]:
-    f = TRENDS.parents[1] / "brand" / "story" / "lessons.json"
-    return (_load(f, {}) or {}).get(page, [])
+def prescreen(page: str, ide: list[dict], ev: list[dict]) -> list[dict]:
+    """Cheap checks BEFORE the editor (no AI): the editor's hard rules that code can check. Returns the ideas that pass;
+    the others are marked rejected with the reason, so they are learned from too."""
+    ids = {l["id"] for l in lessons_of(page)}
+    popular = [e["title"] for e in ev if e.get("source") == "youtube" and e.get("metrics", {}).get("viewCount", 0) >= 100_000]
+    bad_titles = [r["title"] for r in rejections(page)]
+    keep = []
+    for i in ide:
+        txt = f"{i['title']} {i.get('angle', '')} {i.get('story', '')}"
+        why, key = "", ""
+        if i.get("lesson") not in ids:
+            why, key = "no checked fact named (the writers never make facts up)", "lesson"
+        elif page == "mot" and (int(i.get("people") or 1) > 1 or re.search(CROWD, txt, re.I)):
+            why, key = "breaks the one-person format", "people"
+        elif page == "cpf" and (re.search(FICTION, txt, re.I) or not str(i.get("question", "")).strip().endswith("?")):
+            why, key = "a fictional story, not a real buyer question", "fiction"
+        elif any(similar(i["title"], t) >= .5 for t in popular):
+            why, key = "too close to an existing popular video", "copy"
+        elif any(similar(i["title"], t) >= .5 for t in bad_titles):
+            why, key = "already rejected before", "repeat"
+        if why:
+            i.update(status="rejected", stage="pre-screen", reason=why, failed=[key])
+        else:
+            keep.append(i)
+    return keep
+
+
+def _min_merge(opinions: list[str]) -> str:
+    """If the chairman cannot be reached: each idea gets the LOWEST mark any editor gave (strict, never rounds up)."""
+    ok = [json.loads(o) for o in opinions]
+    by = {}
+    for o in ok:
+        for r in o.get("ratings", []):
+            n = r.get("n")
+            if n not in by:
+                by[n] = dict(r)
+                continue
+            for k in ("relevance", "hook", "original", "evidence", "fit"):
+                by[n][k] = min(int(by[n][k]), int(r[k]))
+            if r.get("lesson") != by[n].get("lesson"):
+                by[n]["lesson"] = "none"          # editors disagree about the fact -> no fact -> not used
+    return json.dumps({"ratings": list(by.values())})
 
 
 COUNCIL_LOG: list[str] = []
@@ -369,7 +516,8 @@ COUNCIL_LOG: list[str] = []
 def rate(page: str, prof: dict, ide: list[dict], ask) -> list[dict]:
     """The idea editor: scores each idea 1-10 and ties it to one of the page's CHECKED facts (brand/story/lessons.json).
     Approved = every mark >= IDEA_MIN and a checked fact fits. The writers only ever teach checked facts, so an idea
-    with no matching fact is never used (nothing is made up)."""
+    with no matching fact is never used (nothing is made up). If every free AI is down the ideas wait (status
+    'waiting_for_editor') and are scored on the next run - they are never approved without the editor."""
     L = lessons_of(page)
     if not ide or not L:
         for i in ide:
@@ -377,44 +525,84 @@ def rate(page: str, prof: dict, ide: list[dict], ask) -> list[dict]:
         return ide
     STR, INT = {"type": "STRING"}, {"type": "INTEGER"}
     schema = {"type": "OBJECT", "required": ["ratings"], "properties": {"ratings": {"type": "ARRAY", "items": {"type": "OBJECT",
-              "required": ["n", "relevance", "hook", "original", "evidence", "fit", "lesson", "why"],
-              "properties": {"n": INT, "relevance": INT, "hook": INT, "original": INT, "evidence": INT, "fit": INT, "lesson": STR, "why": STR}}}}}
+              "required": ["n", "relevance", "hook", "original", "evidence", "fit", "lesson", "why", "fix"],
+              "properties": {"n": INT, "relevance": INT, "hook": INT, "original": INT, "evidence": INT, "fit": INT, "lesson": STR, "why": STR, "fix": STR}}}}}
     lines = "\n".join(f"{n}. {i['title']} | angle: {i['angle']} | why: {i['why']} | hooks: {' / '.join(i.get('hooks', []))} | story: {i['story']} | "
                       f"evidence: {i['signal']['verified_views_in_cited_videos']:,} verified views, sources {', '.join(i['signal']['cited_sources'])}" for n, i in enumerate(ide, 1))
-    facts = "\n".join(f"- {l['id']}: {l['name']}: {l['fact']}" for l in L)
     from worker import council
     text = f"""You are the strict content editor of the Instagram page "{prof['name']}" ({prof['niche']}). Rate these researched ideas.
 The page makes: {FIT.get(page, 'short vertical videos')}.
+
+THE PAGE'S RULES (an idea that breaks one cannot score 7 on fit):
+{_rules(page)}
 
 IDEAS
 {lines}
 
 CHECKED FACTS THE PAGE MAY TEACH (id: name: fact)
-{facts}
+{_facts(page)}
 
 For each idea give 1-10 marks (be strict, 7 = good enough to publish, 9-10 = rare):
 relevance (the page's audience cares now), hook (the first 2 seconds stop the scroll), original (a fresh angle, not a copy of a creator),
-evidence (real demand shown by the cited sources; 0 verified views and only a headline = at most 6), fit (this page's format can make it well).
+evidence (real demand shown by the cited sources; 0 verified views and only a headline = at most 6), fit (this page's format and rules can make it well).
 "lesson": the id of the ONE checked fact that the idea would teach truthfully, or "none" if no fact above fits closely. Never stretch a fact.
-"why": one short sentence. Return JSON."""
-    raw = council.judge(text, schema, ask, COUNCIL_LOG)      # several free models judge, a chairman decides (worker/council.py)
+"why": one short sentence. "fix": one sentence on what would have to change for it to pass (or "" if it passes). Return JSON."""
+    raw = None
+    for attempt in (1, 2):          # the council itself falls back seat by seat; this retries the whole vote once after a pause
+        try:
+            raw = council.judge(text, schema, ask, COUNCIL_LOG, merge=_min_merge)
+            json.loads(raw)
+            break
+        except Exception as e:  # noqa: BLE001
+            COUNCIL_LOG.append(f"idea editor: vote {attempt} failed ({type(e).__name__}: {str(e)[:80]})")
+            raw = None
+            if attempt == 1:
+                __import__("time").sleep(RETRY_PAUSE)
+    if raw is None:
+        for i in ide:
+            i.update(status="waiting_for_editor", reason="every free AI editor was unreachable; scored again on the next run")
+        return ide
     got = {r["n"]: r for r in json.loads(raw).get("ratings", [])}
     ids = {l["id"]: l for l in L}
     for n, i in enumerate(ide, 1):
         r = got.get(n)
         if not r:
-            i.update(status="rejected", reason="the editor gave no rating")
+            i.update(status="waiting_for_editor", reason="the editor gave no rating; scored again on the next run")
             continue
         marks = {k: int(r[k]) for k in ("relevance", "hook", "original", "evidence", "fit")}
-        i["marks"], i["editor_note"] = marks, r.get("why", "")
+        i["marks"], i["editor_note"], i["fix"], i["stage"] = marks, r.get("why", ""), r.get("fix", ""), "editor"
         low = [k for k, v in marks.items() if v < IDEA_MIN]
         if low:
-            i.update(status="rejected", reason="below 7: " + ", ".join(f"{k} {marks[k]}" for k in low))
+            i.update(status="rejected", reason="below 7: " + ", ".join(f"{k} {marks[k]}" for k in low), failed=low)
         elif r.get("lesson") not in ids:
-            i.update(status="rejected", reason="no checked fact fits it (the writers never make facts up)")
+            i.update(status="rejected", reason="no checked fact fits it (the writers never make facts up)", failed=["lesson"])
         else:
             i.update(status="auto_approved", lesson=r["lesson"], lesson_name=ids[r["lesson"]]["name"])
     return ide
+
+
+RETRY_PAUSE = 60
+
+
+def pending(page: str) -> list[dict]:
+    """Ideas from the last PENDING_DAYS days that the editor could not score (AI down): they get scored now."""
+    out = []
+    for f in sorted((DATA / page / "ideas").glob("*.json"))[-(PENDING_DAYS + 1):]:
+        if f.stem == today():
+            continue
+        x = _load(f, [])
+        for i in x:
+            if i.get("status") == "waiting_for_editor":
+                i["status"] = "carried"          # it moves to today's file (scored there); never carried twice
+                if (date.today() - date.fromisoformat(i.get("date", today()))).days <= PENDING_DAYS:
+                    out.append({**i, "status": "proposed"})
+        _save(f, x)
+    return out
+
+
+def feedback_of(ide: list[dict]) -> str:
+    bad = [i for i in ide if i.get("status") == "rejected"]
+    return "\n".join(f"- \"{i['title']}\": {i.get('reason', '')}" + (f"; change: {i['fix']}" if i.get("fix") else "") for i in bad[:15])
 
 
 def queue(page: str, approved: list[dict]) -> list[dict]:
@@ -427,10 +615,63 @@ def queue(page: str, approved: list[dict]) -> list[dict]:
         if i["title"].lower() in have:
             continue
         q.append({"id": "R" + hashlib.sha1(i["title"].encode()).hexdigest()[:8], "date": i["date"], "title": i["title"], "angle": i["angle"],
-                  "hooks": i.get("hooks", []), "story": i["story"], "format": i["format"], "audience": i["audience"], "lesson": i["lesson"],
+                  "hooks": i.get("hooks", []), "story": i["story"], "format": i["format"], "audience": i["audience"], "lesson": i["lesson"], "question": i.get("question", ""),
                   "marks": i["marks"], "sources": [e["url"] for e in i["evidence"]]})
     _save(f, q)
     return q
+
+
+def _write(page, prof, ev, ask, log, feedback=""):
+    import time
+    for attempt in (1, 2):          # the free AI route is sometimes busy: one more try after a pause
+        try:
+            return ideas(page, prof, ev, ask, feedback)
+        except Exception as e:  # noqa: BLE001
+            log.append(f"ideas: try {attempt} failed ({type(e).__name__}: {str(e)[:100]})")
+            if attempt == 1:
+                time.sleep(RETRY_PAUSE * 2)
+    return []
+
+
+def rounds(page: str, prof: dict, ev: list[dict], ask, log: list[str]) -> list[dict]:
+    """Round 1: write 10-15 ideas with the editor's rules -> pre-screen -> council scores. If fewer than WANT pass and
+    there is time, round 2 writes a new batch from round 1's rejection reasons. The 7/10 bar never moves.
+    Ideas the editor could not score (AI down) are kept and scored first on the next run."""
+    import time
+    allx, carry = [], pending(page)
+    if carry:
+        log.append(f"ideas: {len(carry)} waiting from earlier runs (the editor was unreachable) - scored first")
+    fb = ""
+    for rnd in (1, 2):
+        if rnd == 2:
+            ok = sum(i.get("status") == "auto_approved" for i in allx)
+            if ok >= WANT:
+                break
+            if time.time() - START > ROUND2_BUDGET:
+                log.append("ideas: no time left for a second round today")
+                break
+        new = _write(page, prof, ev, ask, log, fb)
+        seen = [i["title"] for i in allx]
+        new = [i for i in new if not any(similar(i["title"], t) >= .5 for t in seen)]
+        passed = prescreen(page, new, ev)
+        log.append(f"ideas round {rnd}: {len(new)} written, {len(new) - len(passed)} failed the pre-screen, {len(passed)} sent to the editor")
+        batch = (carry if rnd == 1 else []) + passed
+        if batch:
+            COUNCIL_LOG.clear()
+            rate(page, prof, batch, ask)
+            log.extend(COUNCIL_LOG)
+            ok = [i for i in batch if i.get("status") == "auto_approved"]
+            wait = [i for i in batch if i.get("status") == "waiting_for_editor"]
+            log.append(f"idea editor round {rnd}: {len(ok)} of {len(batch)} scored 7+/10 with a checked fact" + (f"; {len(wait)} kept for the next run (editor unreachable)" if wait else ""))
+        allx += new + (carry if rnd == 1 else [])
+        remember_rejections(page, new + (carry if rnd == 1 else []))
+        fb = feedback_of(new)
+        if not new and rnd == 1:
+            break
+    ok = [i for i in allx if i.get("status") == "auto_approved"]
+    q = queue(page, ok)
+    log.append(f"idea editor: {len(ok)} approved -> sent to the writer automatically ({len(q)} waiting)")
+    return allx
 
 
 def run(page: str, prof: dict, ask=None, yt=None) -> dict:
@@ -439,28 +680,9 @@ def run(page: str, prof: dict, ask=None, yt=None) -> dict:
     hist = topic_history(page, ev)
     ide = []
     if ask:
-        import time
-        for attempt in (1, 2):          # the free AI route is sometimes busy: one more try after a pause
-            try:
-                ide = ideas(page, prof, ev, ask)
-                break
-            except Exception as e:  # noqa: BLE001
-                log.append(f"ideas: try {attempt} failed ({type(e).__name__}: {str(e)[:100]})")
-                if attempt == 1:
-                    time.sleep(120)
+        ide = rounds(page, prof, ev, ask, log)
     else:
         log.append("ideas: skipped (no AI route)")
-    log.append(f"ideas: {len(ide)} kept after evidence and repeat checks" + (" (fewer than 5: not padded)" if 0 < len(ide) < 5 else ""))
-    if ide:
-        try:
-            COUNCIL_LOG.clear()
-            rate(page, prof, ide, ask)
-            log.extend(COUNCIL_LOG)
-            ok = [i for i in ide if i.get("status") == "auto_approved"]
-            q = queue(page, ok)
-            log.append(f"idea editor: {len(ok)} of {len(ide)} scored 7+/10 with a checked fact -> sent to the writer automatically ({len(q)} waiting)")
-        except Exception as e:  # noqa: BLE001 - unrated ideas are simply not used
-            log.append(f"idea editor: failed ({type(e).__name__}: {str(e)[:100]}); no idea sent today")
     _save(DATA / page / "ideas" / f"{today()}.json", ide)
     return {"evidence": len(ev), "ideas": ide, "topics": hist, "formats": formats(ev), "log": log,
             "top_videos": sorted((e for e in ev if e["source"] == "youtube"), key=lambda e: -e["metrics"].get("viewCount", 0))[:5],

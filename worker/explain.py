@@ -105,9 +105,30 @@ def topics(brand: str) -> list[dict]:
         return []
 
 
+def researched_topic(brand: str, log: list[dict]) -> dict | None:
+    """An idea from the daily research that the council scored 7+/10 and tied to one of the brand's CHECKED facts
+    (data/research/<brand>/queue.json). Its only fact is that checked fact, so nothing is made up. Shorts only."""
+    try:
+        q = json.loads((ROOT / "data" / "research" / brand / "queue.json").read_text(encoding="utf-8"))
+        L = {l["id"]: l for l in json.loads((ROOT / "brand" / "story" / "lessons.json").read_text(encoding="utf-8")).get(brand, [])}
+    except (OSError, ValueError):
+        return None
+    used = {x["topic"] for x in log}
+    for i in q:
+        if i["id"] not in used and i.get("lesson") in L:
+            f = L[i["lesson"]]
+            return {"id": i["id"], "title": i.get("question") or i["title"], "angle": i["angle"], "pillar": "researched",
+                    "facts": [f["fact"]] + ([f"Source: {f['source']}"] if f.get("source") else []), "researched": True}
+    return None
+
+
 def pick_topic(brand: str, form: str) -> dict:
-    """The topic not used for the longest time (never used first), from the pillar used least lately."""
+    """A researched 7+/10 idea first (Shorts), else the topic not used for the longest time, from the pillar used least lately."""
     log = [x for x in _log() if x.get("brand") == brand]
+    if form == "short":
+        r = researched_topic(brand, log)
+        if r:
+            return r
     last = {x["topic"]: n for n, x in enumerate(log)}
     pil = [x.get("pillar") for x in log[-6:]]
     bank = [t for t in topics(brand) if form in t.get("form", "short long")]
