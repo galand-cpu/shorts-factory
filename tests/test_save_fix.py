@@ -89,6 +89,13 @@ def duplicate_guard():
     assert youtube.already_uploaded(yt, "HDPE moulding shrinkage - what to expect") == "QREWVDL0eU0"
     assert youtube.already_uploaded(yt, "What one tiny flame can do #Shorts") is None          # 9 days ago: a fair re-use
     assert youtube.already_uploaded(yt, "A brand new title") is None
+    class Statuses(FakeYT):          # 2 copies: the newest is hidden by the owner -> point at the public one
+        def list(self, part="", **k):
+            if "id" in k and "," in k["id"]:
+                return Exec({"items": [{"id": "HIDDEN", "status": {"privacyStatus": "private"}}, {"id": "QREWVDL0eU0", "status": {"privacyStatus": "public"}}]})
+            return super().list(part, **k)
+    two = Statuses([("HIDDEN", "HDPE Moulding Shrinkage: What to Expect #Shorts", iso(0.1)), ("QREWVDL0eU0", "HDPE Moulding Shrinkage: What to Expect #Shorts", iso(0.3))])
+    assert youtube.already_uploaded(two, "HDPE Moulding Shrinkage: What to Expect") == "QREWVDL0eU0"
     import googleapiclient.discovery as gd
     orig_build, orig_creds, orig_check = gd.build, youtube._creds, youtube.check_channel
     gd.build = lambda *a, **k: yt

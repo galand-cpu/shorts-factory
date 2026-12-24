@@ -117,12 +117,17 @@ def already_uploaded(yt, title: str, days: int = DUP_DAYS) -> str | None:
         print(f"YouTube duplicate check skipped ({type(e).__name__})", flush=True)
         return None
     since = datetime.now(timezone.utc) - timedelta(days=days)
-    for it in items:
-        sn = it["snippet"]
-        when = datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
-        if when >= since and _norm(sn["title"]) == _norm(title):
-            return sn["resourceId"]["videoId"]
-    return None
+    hits = [it["snippet"]["resourceId"]["videoId"] for it in items
+            if datetime.fromisoformat(it["snippet"]["publishedAt"].replace("Z", "+00:00")) >= since and _norm(it["snippet"]["title"]) == _norm(title)]
+    if len(hits) <= 1:
+        return hits[0] if hits else None
+    # several copies (e.g. the owner kept one and hid the rest): point at the one that is public or scheduled to go public
+    try:
+        st = {v["id"]: v["status"] for v in yt.videos().list(part="status", id=",".join(hits)).execute().get("items", [])}
+        live = [h for h in hits if st.get(h, {}).get("privacyStatus") == "public" or st.get(h, {}).get("publishAt")]
+        return (live or hits)[0]
+    except Exception:  # noqa: BLE001
+        return hits[0]
 
 
 def cancel_scheduled(video_id: str, brand: str) -> dict:
