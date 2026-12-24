@@ -1,0 +1,259 @@
+[
+ {
+  "title": "The Chameleon Friend",
+  "angle": "Exploring the psychological cost of social mirroring and losing one's identity to fit in.",
+  "why": "E4 has over 2.2M views, indicating massive interest in social archetypes.",
+  "audience": "People who feel they change their personality depending on who they are with.",
+  "hooks": [
+   "Are you a real person, or just a social mirror?",
+   "The chameleon friend isn't just being nice; they're disappearing."
+  ],
+  "story": "A breakdown of why people subconsciously mimic others to gain acceptance and the toll it takes on the self.",
+  "format": "Talking head with text overlays.",
+  "evidence": [
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "The chameleon friend. #psychologyfacts",
+    "url": "https://www.youtube.com/watch?v=BMTiEydTbBc",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 2202357,
+     "likeCount": 110923,
+     "commentCount": 3050
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2202357,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 6,
+   "evidence": 8,
+   "fit": 8
+  },
+  "editor_note": "Strong social relevance and verified demand, but no checked fact covers identity loss through mirroring.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Panopticon Trap",
+  "angle": "The psychological horror of feeling constantly watched, even when you aren't.",
+  "why": "E1 has 6.2M views, showing high engagement with the concept of surveillance psychology.",
+  "audience": "Fans of dark psychology and social commentary.",
+  "hooks": [
+   "The scariest prison is the one you can't see.",
+   "What happens to your mind when you feel watched 24/7?"
+  ],
+  "story": "Explaining how the perception of constant surveillance leads to self-censorship and permanent anxiety.",
+  "format": "Dark, atmospheric visuals with voiceover.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts",
+    "url": "https://www.youtube.com/watch?v=_ihghltSrZc",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 6207351,
+     "commentCount": 135
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 6207351,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 9,
+   "original": 6,
+   "evidence": 9,
+   "fit": 8
+  },
+  "editor_note": "Massive verified demand, but Panopticon surveillance is not directly taught by any checked fact.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Floater Friend Syndrome",
+  "angle": "The specific loneliness of the person who belongs to every group but has no core anchor.",
+  "why": "E2 has 2.5M views, tapping into a widely relatable social feeling.",
+  "audience": "People who feel socially connected but emotionally isolated.",
+  "hooks": [
+   "You're invited to every party, but do you actually belong?",
+   "The hidden loneliness of being the 'floater friend'."
+  ],
+  "story": "Validating the emotional exhaustion of moving between social circles without a deep, primary connection.",
+  "format": "Relatable POV/Text on screen.",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "The floater friend #deepthinker #overthinker #psychologyfacts #emotionalintelligence #unitedstates",
+    "url": "https://www.youtube.com/watch?v=Vh3Gbb87wGY",
+    "date": "2026-12-01",
+    "metrics_verified": {
+     "viewCount": 2549630,
+     "likeCount": 121435,
+     "commentCount": 3802
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2549630,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 5,
+   "evidence": 8,
+   "fit": 8
+  },
+  "editor_note": "Relatable and well-viewed, but 'floater friend' is an existing archetype rather than a fresh psychological effect.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "The Vulnerability Trap",
+  "angle": "How manipulators use 'oversharing' and emotional openness to bypass your boundaries.",
+  "why": "E44 highlights a specific, modern manipulation tactic warned about by psychologists.",
+  "audience": "People in toxic relationships or those who struggle with boundaries.",
+  "hooks": [
+   "Is it vulnerability, or is it a trap?",
+   "Watch out for the person who uses their trauma to control the conversation."
+  ],
+  "story": "Explaining how 'weaponized vulnerability' is used to force intimacy and deflect accountability.",
+  "format": "Cinematic reenactment/POV.",
+  "evidence": [
+   {
+    "id": "E44",
+    "source": "google_news",
+    "title": "People Who 'Weaponize Vulnerability' Often Use This Manipulation Tactic in Conversation, Psychologists Warn - Parade Mag",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSU9jTmNEcjVaQ3BBVXhlc1pCVVBISmhMQU1xRVRZQXUxV09HM1RpaVAxR0hXc3VVRkI3S0ZZUjJNaGxRaURvWnduRnpta2ZQaXgxdHE4VlVMVzZKc04zdTZjWlRWckI3U3ppQ2NKNzZRanBMcTVLSEdianFxMWpHQXZndk0wSUF6YXFFVkNVeWxjcDY1WEE?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 7,
+   "evidence": 6,
+   "fit": 7
+  },
+  "editor_note": "Timely topic with a sharp hook, but zero verified views caps evidence and no checked fact covers weaponized vulnerability.",
+  "reason": "below 7: evidence 6"
+ },
+ {
+  "title": "The Social Intuition Lie",
+  "angle": "Challenging the false confidence people have in their ability to read others.",
+  "why": "E34 discusses the Harvard 7-minute test, providing a high-authority angle.",
+  "audience": "People interested in emotional intelligence and social skills.",
+  "hooks": [
+   "Think you can read anyone in seconds? Harvard says you're probably wrong.",
+   "Your social intuition might be lying to you."
+  ],
+  "story": "Discussing how cognitive biases often make us project our own feelings onto others instead of reading them.",
+  "format": "Fast-paced educational explainer.",
+  "evidence": [
+   {
+    "id": "E34",
+    "source": "google_news",
+    "title": "Think You’re Good at Reading People? Harvard’s 7-Minute Test Says You’re Probably Wrong - Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQlJ2aFliT2dYc0RaM2FJNFNLVWRxdFRTR1JmUnRTY2tBZHFiODNQQ2tsUnJKSU1BQ0hhaWFia3phLWNsOHdJRGRQd1g2dUhNTlZFQXAwMDQ5bmR3bjhPVGhWMVZNQkdzR1lSVHZ6ZkQtMkNpS3VZdWhxZXBjMlN2TThMMUFEUHhlY1RNal8tbDJOWUhMNExfMHFVWU1WelUycVRRZW94VTRSQXp4WTBJOGpnOGNrN1NKYU5jcXNNd2pySS1qLWRIc3kzd21ySTNtRmlN?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 9,
+   "original": 7,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "Harvard hook and mind-reading fact fit well, but lack of verified views caps evidence.",
+  "reason": "below 7: evidence 6"
+ },
+ {
+  "title": "The Dark Side of Leadership",
+  "angle": "Why certain 'toxic' traits are often rewarded in professional environments.",
+  "why": "E41 links the Dark Triad specifically to leadership characteristics.",
+  "audience": "Professionals and those navigating toxic work cultures.",
+  "hooks": [
+   "Why do the most toxic people often become the best leaders?",
+   "The dark truth about the corporate ladder."
+  ],
+  "story": "Analyzing the connection between Dark Triad traits and the ability to climb the professional hierarchy.",
+  "format": "Educational explainer.",
+  "evidence": [
+   {
+    "id": "E41",
+    "source": "google_news",
+    "title": "Characteristics of Leadership: The Dark Triad - Alaska Business Magazine",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWTBnbGxCQ1lWWGVxc0VBcE9yaVdBRnFuNjBjR2w2bGx3Mzc2NWx2bExXU0kySVZSSWRsUjVhcTFJV3lvazU5djM2OU1hc2prUExpZ1k4ekpvaHVkelVvblRDNFBZWlVYNU1qcA?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 5,
+   "evidence": 6,
+   "fit": 7
+  },
+  "editor_note": "Strong hook and topic, but Dark Triad leadership is well-covered and no checked fact matches.",
+  "reason": "below 7: original 5, evidence 6"
+ }
+]

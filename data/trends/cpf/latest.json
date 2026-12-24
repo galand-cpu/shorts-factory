@@ -1,6 +1,6 @@
 {
  "page": "cpf",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "profile": {
   "niche": "manufacturing",
   "sub_niche": "polypropylene (PP), polyethylene (PE), FIBC bulk bags, industrial packaging, plastics manufacturing, procurement and commodity markets",
@@ -15,115 +15,47 @@
  ],
  "top_audio": [
   {
-   "audio_id": "326419273084628",
-   "key": "326419273084628",
-   "score": 2.0,
-   "title": "Revival",
-   "artist": "Austin Cannon",
+   "audio_id": "1218989562110740",
+   "key": "1218989562110740",
+   "score": 2.2,
+   "title": "Si",
+   "artist": "Damian Ferrari",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/326419273084628/",
+   "url": "https://www.instagram.com/reels/audio/1218989562110740/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 223,
+   "seconds": 182,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1579921342191993",
-   "key": "1579921342191993",
-   "score": 2.0,
-   "title": "Motive (Instrumental)",
-   "artist": "Giulio Cercato",
+   "audio_id": "996101066655996",
+   "key": "996101066655996",
+   "score": 2.2,
+   "title": "Sky",
+   "artist": "Jordan Olmos",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1579921342191993/",
+   "url": "https://www.instagram.com/reels/audio/996101066655996/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 189,
+   "seconds": 65,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "7922415871205451",
-   "key": "7922415871205451",
-   "score": 2.0,
-   "title": "Island Time (feat. DSD)",
-   "artist": "The K Club",
+   "audio_id": "564171319633869",
+   "key": "564171319633869",
+   "score": 2.2,
+   "title": "Smiling",
+   "artist": "half.cool",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/7922415871205451/",
-   "sources": [
-    "instagram_audio_api"
-   ],
-   "emerging": false,
-   "competitor_reels": 0,
-   "seconds": 129,
-   "ads_eligible": null,
-   "movement": ""
-  },
-  {
-   "audio_id": "1090923063181541",
-   "key": "1090923063181541",
-   "score": 2.0,
-   "title": "Invincible",
-   "artist": "Giulio Cercato",
-   "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1090923063181541/",
-   "sources": [
-    "instagram_audio_api"
-   ],
-   "emerging": false,
-   "competitor_reels": 0,
-   "seconds": 133,
-   "ads_eligible": null,
-   "movement": ""
-  },
-  {
-   "audio_id": "1606763111170419",
-   "key": "1606763111170419",
-   "score": 2.0,
-   "title": "Clear Signal",
-   "artist": "Neon Avenue",
-   "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1606763111170419/",
-   "sources": [
-    "instagram_audio_api"
-   ],
-   "emerging": false,
-   "competitor_reels": 0,
-   "seconds": 63,
-   "ads_eligible": null,
-   "movement": ""
-  },
-  {
-   "audio_id": "932486288340954",
-   "key": "932486288340954",
-   "score": 2.0,
-   "title": "Moment",
-   "artist": "Global Genius",
-   "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/932486288340954/",
-   "sources": [
-    "instagram_audio_api"
-   ],
-   "emerging": false,
-   "competitor_reels": 0,
-   "seconds": 199,
-   "ads_eligible": null,
-   "movement": ""
-  },
-  {
-   "audio_id": "1379743266787702",
-   "key": "1379743266787702",
-   "score": 2.0,
-   "title": "Imagination",
-   "artist": "Giulio Cercato",
-   "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1379743266787702/",
+   "url": "https://www.instagram.com/reels/audio/564171319633869/",
    "sources": [
     "instagram_audio_api"
    ],
@@ -131,58 +63,126 @@
    "competitor_reels": 0,
    "seconds": 136,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "660029496086919",
-   "key": "660029496086919",
-   "score": 2.0,
-   "title": "Project Power",
+   "audio_id": "1300221620592366",
+   "key": "1300221620592366",
+   "score": 2.2,
+   "title": "Gökdelen",
+   "artist": "SIRMA",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1300221620592366/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 194,
+   "ads_eligible": null,
+   "movement": "new"
+  },
+  {
+   "audio_id": "639014834938286",
+   "key": "639014834938286",
+   "score": 2.2,
+   "title": "Bounce Around",
    "artist": "Trout Recording",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/660029496086919/",
+   "url": "https://www.instagram.com/reels/audio/639014834938286/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 215,
+   "seconds": 174,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1852688158814799",
-   "key": "1852688158814799",
-   "score": 2.0,
-   "title": "Hypnotized (Instrumental)",
-   "artist": "Company Money",
+   "audio_id": "1371422301150309",
+   "key": "1371422301150309",
+   "score": 2.2,
+   "title": "Ghosts",
+   "artist": "Summer Islands",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1852688158814799/",
+   "url": "https://www.instagram.com/reels/audio/1371422301150309/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 173,
+   "seconds": 61,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1510426590204744",
-   "key": "1510426590204744",
-   "score": 2.0,
-   "title": "Affection (Instrumental)",
-   "artist": "Giulio Cercato",
+   "audio_id": "1443113689829167",
+   "key": "1443113689829167",
+   "score": 2.2,
+   "title": "Ancestors (feat. Noir)",
+   "artist": "Ecklectic Music",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1510426590204744/",
+   "url": "https://www.instagram.com/reels/audio/1443113689829167/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 113,
+   "seconds": 193,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
+  },
+  {
+   "audio_id": "4148441648622952",
+   "key": "4148441648622952",
+   "score": 2.2,
+   "title": "Before It All Falls Away",
+   "artist": "Auralux",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/4148441648622952/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 63,
+   "ads_eligible": null,
+   "movement": "new"
+  },
+  {
+   "audio_id": "985220530440091",
+   "key": "985220530440091",
+   "score": 2.2,
+   "title": "Bajo La Luna",
+   "artist": "Clark",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/985220530440091/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 156,
+   "ads_eligible": null,
+   "movement": "new"
+  },
+  {
+   "audio_id": "1000697182046081",
+   "key": "1000697182046081",
+   "score": 2.2,
+   "title": "I Wouldn't Go There",
+   "artist": "Ruby Amanfu",
+   "licensed": true,
+   "url": "https://www.instagram.com/reels/audio/1000697182046081/",
+   "sources": [
+    "instagram_audio_api"
+   ],
+   "emerging": false,
+   "competitor_reels": 0,
+   "seconds": 177,
+   "ads_eligible": null,
+   "movement": "new"
   }
  ],
  "emerging": [],

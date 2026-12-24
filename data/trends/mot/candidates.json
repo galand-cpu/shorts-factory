@@ -54,5 +54,37 @@
  "habit.animation": {
   "checked": "2026-12-23",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "better.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "focus.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "willpower.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "grit.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "mental.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "stronger.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "daily.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "power.animation": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }
