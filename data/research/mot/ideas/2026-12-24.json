@@ -1,15 +1,15 @@
 [
  {
-  "title": "The Race of the Mind",
-  "angle": "Comparing the different ways Motivation, Discipline, and Obsession handle an unexpected obstacle to show why discipline is the only sustainable path.",
-  "why": "Comparison videos featuring 'Motivation vs Discipline vs Obsession' are massive hits, with E2 and E14 garnering 56M and 11M views respectively.",
-  "audience": "People struggling with consistency and burnout.",
+  "title": "The Energy of Survival",
+  "angle": "A comparison of how different mentalities (Motivation, Discipline, Obsession) deplete their user while facing a crisis.",
+  "why": "Videos comparing these mentalities in survival scenarios (E2, E7, E14, E15) have garnered tens of millions of views.",
+  "audience": "People struggling to maintain long-term consistency.",
   "hooks": [
-   "One burns out. One breaks. But one never stops.",
-   "Motivation gets you to the start, but discipline gets you to the finish."
+   "Motivation burns bright, but it burns out.",
+   "One is a spark, one is a fire, and one is a wildfire."
   ],
-  "story": "Three stick figures face a sudden mountain; the Motivation figure stops when tired, the Obsession figure runs until they collapse, but the Discipline figure maintains a steady, unstoppable pace.",
-  "format": "Stick-figure animation",
+  "story": "A stick figure uses Motivation to run fast but collapses; another uses Obsession to run wildly but loses their way; a third uses Discipline to maintain a steady, unstoppable pace.",
+  "format": "Stick-figure animation.",
   "evidence": [
    {
     "id": "E2",
@@ -18,8 +18,8 @@
     "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
     "date": "2026-12-13",
     "metrics_verified": {
-     "viewCount": 56515082,
-     "likeCount": 342560,
+     "viewCount": 56517739,
+     "likeCount": 342574,
      "commentCount": 2628
     }
    },
@@ -30,21 +30,9 @@
     "url": "https://www.youtube.com/watch?v=4CtfvWWdB7E",
     "date": "2026-12-17",
     "metrics_verified": {
-     "viewCount": 17611775,
-     "likeCount": 112346,
+     "viewCount": 17665428,
+     "likeCount": 112564,
      "commentCount": 642
-    }
-   },
-   {
-    "id": "E9",
-    "source": "youtube",
-    "title": "Who Escapes the Grave? Motivation vs Ego vs Obsession vs Discipline",
-    "url": "https://www.youtube.com/watch?v=XvbceS2TMWs",
-    "date": "2026-12-13",
-    "metrics_verified": {
-     "viewCount": 12845425,
-     "likeCount": 114878,
-     "commentCount": 1078
     }
    },
    {
@@ -54,8 +42,8 @@
     "url": "https://www.youtube.com/watch?v=T52FZYDAODs",
     "date": "2026-12-12",
     "metrics_verified": {
-     "viewCount": 11370025,
-     "likeCount": 116045,
+     "viewCount": 11370555,
+     "likeCount": 116054,
      "commentCount": 3064
     }
    },
@@ -66,14 +54,14 @@
     "url": "https://www.youtube.com/watch?v=tLau1YR0yQE",
     "date": "2026-12-18",
     "metrics_verified": {
-     "viewCount": 11300484,
-     "likeCount": 79123,
-     "commentCount": 801
+     "viewCount": 11317640,
+     "likeCount": 79192,
+     "commentCount": 803
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 109642791,
+   "verified_views_in_cited_videos": 96871362,
    "cited_sources": [
     "youtube"
    ],
@@ -84,25 +72,25 @@
   "page": "mot",
   "marks": {
    "relevance": 8,
-   "hook": 8,
-   "original": 3,
-   "evidence": 9,
-   "fit": 3
+   "hook": 7,
+   "original": 4,
+   "evidence": 10,
+   "fit": 4
   },
-  "editor_note": "Breaks the 'one person' format constraint by using three characters.",
-  "reason": "below 7: original 3, fit 3"
+  "editor_note": "Breaks the one-person format and needs dialogue to distinguish three mentalities.",
+  "reason": "below 7: original 4, fit 4"
  },
  {
-  "title": "The Silence of the Comeback",
-  "angle": "Visualizing that a comeback isn't a single heroic moment, but a long, lonely period of invisible, repetitive work.",
-  "why": "Recent news (E23, E27, E29) highlights the intense and often slow recovery processes of elite athletes making comebacks.",
-  "audience": "People recovering from failure, injury, or a major setback.",
+  "title": "The Unseen Comeback",
+  "angle": "Focusing on the lonely, repetitive, and unglamorous work of recovery rather than the moment of victory.",
+  "why": "Recent news (E23, E27, E29) highlights significant athletic comebacks from major injuries, emphasizing the struggle.",
+  "audience": "Individuals facing setbacks, injuries, or failures.",
   "hooks": [
-   "Everyone sees the return. No one sees the rebuild.",
-   "A comeback isn't a jump; it's a thousand tiny crawls."
+   "The comeback isn't the trophy.",
+   "It's the thousand steps no one saw."
   ],
-  "story": "A stick figure is shown broken on the ground, then transitions to a montage of them performing small, boring, repetitive tasks in the dark before finally standing up in a bright arena.",
-  "format": "Stick-figure animation",
+  "story": "A stick figure falls from a height and, instead of a montage of winning, we see the slow, grueling, and repetitive daily grind of rebuilding strength.",
+  "format": "Stick-figure animation.",
   "evidence": [
    {
     "id": "E23",
@@ -141,85 +129,28 @@
   "page": "mot",
   "marks": {
    "relevance": 8,
-   "hook": 7,
-   "original": 6,
+   "hook": 6,
+   "original": 7,
    "evidence": 5,
    "fit": 9
   },
-  "editor_note": "Ideal one-person visual arc and emotional hook.",
-  "reason": "below 7: original 6, evidence 5"
+  "editor_note": "Strong visual storytelling but lacks viral evidence.",
+  "reason": "below 7: hook 6, evidence 5"
  },
  {
-  "title": "The Perfectionist's Prison",
-  "angle": "Contrasting the mental weight of waiting for the 'perfect' moment with the freedom found in starting with imperfect tools.",
-  "why": "The conflict between 'Waiting for Perfect' (E13) and 'Procrastination' (E20) is a proven high-interest topic in personal development.",
-  "audience": "Perfectionists and chronic procrastinators.",
+  "title": "The Digital Guilt Trip",
+  "angle": "How the obsession with tracking progress (steps, calories, habits) can trigger stress and sabotage actual growth.",
+  "why": "Studies (E34, E38) suggest fitness trackers can turn healthy habits into sources of guilt and stress.",
+  "audience": "Self-improvement enthusiasts who feel burnt out by habit-tracking apps.",
   "hooks": [
-   "Stop waiting for the perfect moment. It's a lie.",
-   "The master was once a beginner who actually started."
+   "Stop counting steps. Start moving.",
+   "Your tracker is making you quit."
   ],
-  "story": "One stick figure spends time building a complex, gold-plated machine that never turns on, while another builds a simple, shaky wooden tool that actually completes the task.",
-  "format": "Stick-figure animation",
+  "story": "A stick figure becomes increasingly paralyzed and anxious by a digital counter that demands perfection, eventually stopping all movement because they missed a goal.",
+  "format": "Stick-figure animation.",
   "evidence": [
    {
-    "id": "E13",
-    "source": "youtube",
-    "title": "Waiting for Perfect vs Just Starting 🎨 #motivation #discipline #animation",
-    "url": "https://www.youtube.com/watch?v=IeByfuUX1dg",
-    "date": "2026-12-03",
-    "metrics_verified": {
-     "viewCount": 14092818,
-     "likeCount": 51963,
-     "commentCount": 375
-    }
-   },
-   {
-    "id": "E20",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Procrastination",
-    "url": "https://en.wikipedia.org/wiki/Procrastination",
-    "date": "2026-12-23",
-    "metrics_verified": {
-     "views_last_7_days": 2690,
-     "daily_avg_before": 424
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 14092818,
-   "cited_sources": [
-    "wikipedia_pageviews",
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "rejected",
-  "date": "2026-12-24",
-  "page": "mot",
-  "marks": {
-   "relevance": 8,
-   "hook": 8,
-   "original": 5,
-   "evidence": 8,
-   "fit": 4
-  },
-  "editor_note": "Violates the 'one person' rule by contrasting two different figures.",
-  "reason": "below 7: original 5, fit 4"
- },
- {
-  "title": "The Digital Leash",
-  "angle": "Exploring the psychological trap where fitness and progress trackers transition from helpful tools to sources of guilt and anxiety.",
-  "why": "Emerging reports (E33, E37) indicate that fitness trackers can actually turn healthy habits into a source of stress and guilt.",
-  "audience": "Fitness enthusiasts and people prone to obsessive tracking.",
-  "hooks": [
-   "Is your tracker helping you, or haunting you?",
-   "Don't let a number define your worth."
-  ],
-  "story": "A stick figure follows a glowing circle on their wrist, running faster and faster with a look of increasing dread, until they realize they've lost the joy of the movement itself.",
-  "format": "Stick-figure animation",
-  "evidence": [
-   {
-    "id": "E33",
+    "id": "E34",
     "source": "google_news",
     "title": "Fitness trackers can turn healthy habits into a source of guilt and stress - Earth.com",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3FaV2NDdkFXb3NUR1RpR2JFWWh2VUdUbmhVWTRKT05wUEhqOHo2Ui1kRzk1OUZXVWJpM1FWM0VQckphQVRJSkJiZmh3WGxVelRENUUyRUpPeGlSWlRVTHpXb0U0c3A2TUhITzVhTDluWm81dllrRXhWRHd3ZzRuejV2YlFsQzhqM19vNjdDRHJDNXNaTjJ6c3JvVGlBd1A0TGtVM25mWFp0STg?oc=5",
@@ -227,7 +158,7 @@
     "metrics_verified": {}
    },
    {
-    "id": "E37",
+    "id": "E38",
     "source": "google_news",
     "title": "Forgetting Her Fitbit ‘Ruined My Whole Weekend’l: When Step Goals Take Over - StudyFinds",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMXpqOEJEVktQMW1LUkpIZjBHTldXMnZXWFM2Ukd0Z0JSVm1LTFlTVE1pTkZsQVdSRmUxWEx0cU8zWm1SSmpjVXlUYU1jazVFZE9MQ0lqaFMyUEE?oc=5",
@@ -247,50 +178,97 @@
   "page": "mot",
   "marks": {
    "relevance": 7,
-   "hook": 6,
-   "original": 7,
-   "evidence": 4,
-   "fit": 9
+   "hook": 7,
+   "original": 8,
+   "evidence": 5,
+   "fit": 8
   },
-  "editor_note": "Strong fit for format, but no matching fact in the provided library.",
-  "reason": "below 7: hook 6, evidence 4"
+  "editor_note": "Fresh angle but does not align with the provided checked facts.",
+  "reason": "below 7: evidence 5"
  },
  {
-  "title": "The Stoic's Anchor",
-  "angle": "Demonstrating the power of focusing only on what you can control when life becomes chaotic.",
-  "why": "Wikipedia data shows significant interest in Stoicism (E21) and the virtue of patience (E35).",
-  "audience": "People feeling overwhelmed by external circumstances or life's chaos.",
+  "title": "The Architect of Limits",
+  "angle": "Visualizing how procrastination and 'waiting for perfection' act as the bricks of a mental prison.",
+  "why": "E5 discusses mentalities stuck in prison, and E13/E20 focus on procrastination and waiting for perfection.",
+  "audience": "Procrastinators and perfectionists.",
   "hooks": [
-   "You can't stop the storm. But you can build a better ship.",
-   "Master your mind, or the world will master you."
+   "The bars aren't made of iron.",
+   "You built this prison one 'tomorrow' at a time."
   ],
-  "story": "A storm of chaotic symbols hits a stick figure; instead of fighting the rain, the figure focuses on the small, controlled actions of tightening their laces and standing steady.",
-  "format": "Stick-figure animation",
+  "story": "A stick figure tries to step forward but is blocked by invisible walls built from bricks labeled 'Not Ready' and 'Perfect.'",
+  "format": "Stick-figure animation.",
   "evidence": [
    {
-    "id": "E16",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Self-discipline",
-    "url": "https://en.wikipedia.org/wiki/Self-discipline",
-    "date": "2026-12-23",
+    "id": "E5",
+    "source": "youtube",
+    "title": "Mentalities Stuck In Prison: Who Escapes First? #shorts",
+    "url": "https://www.youtube.com/watch?v=oKhoUx_J-KQ",
+    "date": "2026-12-02",
     "metrics_verified": {
-     "views_last_7_days": 81,
-     "daily_avg_before": 10
+     "viewCount": 30927874,
+     "likeCount": 299634,
+     "commentCount": 3442
     }
    },
    {
-    "id": "E21",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Stoicism",
-    "url": "https://en.wikipedia.org/wiki/Stoicism",
-    "date": "2026-12-23",
+    "id": "E13",
+    "source": "youtube",
+    "title": "Waiting for Perfect vs Just Starting 🎨 #motivation #discipline #animation",
+    "url": "https://www.youtube.com/watch?v=IeByfuUX1dg",
+    "date": "2026-12-03",
     "metrics_verified": {
-     "views_last_7_days": 13417,
-     "daily_avg_before": 1897
+     "viewCount": 14130463,
+     "likeCount": 52037,
+     "commentCount": 375
     }
    },
    {
-    "id": "E35",
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-23",
+    "metrics_verified": {
+     "views_last_7_days": 2690,
+     "daily_avg_before": 424
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 45058337,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 9,
+   "fit": 9
+  },
+  "editor_note": "Perfect alignment between visual metaphor, evidence, and lesson.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Patience Dividend",
+  "angle": "Reframing patience not as waiting, but as a strategic tool for long-term acquisition.",
+  "why": "E36 cites Benjamin Franklin's principle that patience allows one to have whatever they will.",
+  "audience": "People feeling discouraged by slow progress.",
+  "hooks": [
+   "Patience isn't waiting.",
+   "It's how you handle the wait."
+  ],
+  "story": "Two stick figures plant seeds; one digs them up daily to check for growth and fails, while the other keeps watering despite seeing nothing until a forest appears.",
+  "format": "Stick-figure animation.",
+  "evidence": [
+   {
+    "id": "E36",
     "source": "google_news",
     "title": "Benjamin Franklin, politician and inventor: “He that can have patience can have what he will” - MARCA",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbVEzUURnaUNZa1dWRk4xNHkxTE5GaHBEUDd6M2NtWGp3ZDR3UFFwZXk4SndPTUtXbC0xTGdtZlFkQ1IyV041MGhEU2FHVlRLN1NnaFZZNDdPMzlVVHlBSnNuNzNJNGEtd2pUREN6SVNaM3NzVzM0VU9nS09KMnNCbVduSlJYdlFMLVlzakZhMjNGTG8yTDZ0Z1hMaDdDUDNsaEZBX2FLQy1PX3hlWFJTNklXNzM1Z3FDRTRMcVRxQmNuVjFJd0hkRWQ4UVdvUUowT1ZCR3ZSUGxKTVBNRHg5RDhFR2NJcmvSAecBQVVfeXFMTTU3eG1MN1E2NG5MUzAza010eDBRelk1WVdJUnA0TTdYTmExaGFzVFRveWdlR3BxUHFSZkdUUHJFTHoxQ3plNVRvSmVzT24ySTJSdnRnVkhORTZZemFZR3ZhVnp2ZVpORDV5VllzbFVVWkk4NWhPTVBGY3VaM3cxX2ozWUdTaUk3SXBlaXQ2cjZ1aHhQY1dJM1BaSnNuU3RucWNSRkw1aktGeUJMY0pHa1JZemdvUGJ2bDgxTFl4WnhwWXR3d0w2N2drU2NyQml1by02V01CM0xiU284WmFSSFBFNnJjRmM0?oc=5",
@@ -301,8 +279,7 @@
   "signal": {
    "verified_views_in_cited_videos": 0,
    "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews"
+    "google_news"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
@@ -310,13 +287,13 @@
   "date": "2026-12-24",
   "page": "mot",
   "marks": {
-   "relevance": 7,
-   "hook": 6,
-   "original": 6,
+   "relevance": 6,
+   "hook": 5,
+   "original": 3,
    "evidence": 5,
-   "fit": 8
+   "fit": 6
   },
-  "editor_note": "Great visual fit, but the specific Stoic lesson isn't in the checked facts.",
-  "reason": "below 7: hook 6, original 6, evidence 5"
+  "editor_note": "Overused seed metaphor and breaks the one-person format.",
+  "reason": "below 7: relevance 6, hook 5, original 3, evidence 5, fit 6"
  }
 ]

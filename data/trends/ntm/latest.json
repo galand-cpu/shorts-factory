@@ -10,7 +10,7 @@
  "competitors": [],
  "log": [
   "licensed music: 87 tracks known",
-  "candidates skipped: HTTPError",
+  "candidates skipped: TimeoutError",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [

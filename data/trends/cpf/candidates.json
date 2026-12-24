@@ -111,68 +111,68 @@
   "checked": "2026-12-23",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  },
- "rectorseal": {
-  "reels": 9,
-  "median_views": 1081,
-  "best_views": 11488,
-  "engagement": 0.018,
-  "followers": 13005,
-  "in_niche": false,
-  "consistent": false,
-  "score": 0,
-  "seed": false,
-  "checked": "2026-12-24"
- },
- "braskem": {
-  "reels": 11,
-  "median_views": 6152,
-  "best_views": 3292022,
-  "engagement": 0.0341,
-  "followers": 106074,
-  "in_niche": false,
-  "consistent": false,
-  "score": 0,
-  "seed": false,
-  "checked": "2026-12-24"
- },
- "millikenandcompany": {
+ "krones_ag": {
   "checked": "2026-12-24",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "starlinger_group": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "windmoeller_hoelscher": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "buhlergroup": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "plasticbank": {
+  "reels": 10,
+  "median_views": 933,
+  "best_views": 1730,
+  "engagement": 0.0311,
+  "followers": 67266,
+  "in_niche": true,
+  "consistent": false,
+  "score": 373,
+  "seed": false,
+  "checked": "2026-12-24"
+ },
+ "terracycle": {
+  "reels": 12,
+  "median_views": 1984,
+  "best_views": 4084,
+  "engagement": 0.0215,
+  "followers": 153962,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-24"
  },
  "lyondellbasell": {
   "reels": 15,
   "median_views": 8432,
   "best_views": 41952,
   "engagement": 0.0084,
-  "followers": 6917,
+  "followers": 6916,
   "in_niche": false,
   "consistent": false,
   "score": 0,
   "seed": false,
   "checked": "2026-12-24"
  },
- "ineos": {
-  "checked": "2026-12-24",
-  "rejected": "business discovery: Graph API 400 Invalid user id"
- },
- "solvay": {
-  "checked": "2026-12-24",
-  "rejected": "business discovery: Graph API 400 Invalid user id"
- },
- "covestro": {
-  "reels": 5,
-  "median_views": 1165,
-  "best_views": 3277,
-  "engagement": 0.0189,
-  "followers": 9597,
+ "exxonmobil": {
+  "reels": 13,
+  "median_views": 27735,
+  "best_views": 66457,
+  "engagement": 0.025,
+  "followers": 139565,
   "in_niche": false,
-  "consistent": false,
+  "consistent": true,
   "score": 0,
   "seed": false,
   "checked": "2026-12-24"
- },
- "novamont": {
-  "checked": "2026-12-24",
-  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

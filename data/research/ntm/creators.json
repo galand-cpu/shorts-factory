@@ -93,7 +93,7 @@
    },
    {
     "date": "2026-12-24",
-    "subscribers": 81200,
+    "subscribers": 81700,
     "views": 11655220,
     "videos": 49
    }
@@ -113,7 +113,7 @@
    },
    {
     "date": "2026-12-24",
-    "subscribers": 8540,
+    "subscribers": 8550,
     "views": 294146,
     "videos": 31
    }
@@ -194,7 +194,7 @@
    },
    {
     "date": "2026-12-24",
-    "subscribers": 8970,
+    "subscribers": 8980,
     "views": 9471497,
     "videos": 476
    }
@@ -214,7 +214,7 @@
    },
    {
     "date": "2026-12-24",
-    "subscribers": 2910,
+    "subscribers": 2920,
     "views": 2327130,
     "videos": 241
    }
@@ -236,7 +236,7 @@
     "date": "2026-12-24",
     "subscribers": 126000,
     "views": 30922534,
-    "videos": 292
+    "videos": 291
    }
   ]
  },
@@ -331,7 +331,7 @@
   "history": [
    {
     "date": "2026-12-24",
-    "subscribers": 68500,
+    "subscribers": 68600,
     "views": 10801014,
     "videos": 82
    }
@@ -359,7 +359,7 @@
   "history": [
    {
     "date": "2026-12-24",
-    "subscribers": 26500,
+    "subscribers": 26600,
     "views": 3550854,
     "videos": 14
    }
@@ -382,13 +382,12 @@
  "UC4P-N5x_gC78jlHLRq_pxKg": {
   "name": "tsru",
   "hits": [
-   "https://www.youtube.com/watch?v=tIJvQ_s_MGw",
-   "https://www.youtube.com/watch?v=1GjSIUJDhp0"
+   "https://www.youtube.com/watch?v=tIJvQ_s_MGw"
   ],
   "history": [
    {
     "date": "2026-12-24",
-    "subscribers": 5200,
+    "subscribers": 5240,
     "views": 4244245,
     "videos": 37
    }
@@ -402,7 +401,7 @@
   "history": [
    {
     "date": "2026-12-24",
-    "subscribers": 7310,
+    "subscribers": 7370,
     "views": 4910491,
     "videos": 33
    }
@@ -416,7 +415,7 @@
   "history": [
    {
     "date": "2026-12-24",
-    "subscribers": 31400,
+    "subscribers": 31500,
     "views": 13206961,
     "videos": 905
    }
@@ -440,6 +439,13 @@
   "name": "Dr Selfhelp",
   "hits": [
    "https://www.youtube.com/watch?v=bsQAZL3Q3P4"
+  ],
+  "history": []
+ },
+ "UCWT6Vtxxq11aBpZUIeEkPSg": {
+  "name": "The truth vault",
+  "hits": [
+   "https://www.youtube.com/watch?v=6vO1_g6LW2k"
   ],
   "history": []
  },

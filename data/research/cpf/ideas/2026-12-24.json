@@ -1,32 +1,45 @@
 [
  {
-  "title": "The Cube Shape Secret",
-  "angle": "Using mesh baffles to prevent residue and maintain structure in powder packaging.",
-  "why": "E6 showcases the specific utility of mesh baffle FIBCs for maintaining shape and preventing material residue.",
-  "audience": "Powder and chemical manufacturers, logistics managers.",
+  "title": "The Danger of Flying Bulk Bags",
+  "angle": "A safety warning focusing on the aerodynamics of unsecured FIBCs in high winds.",
+  "why": "E10 shows visually shocking footage of bulk bags flying, while E19 discusses the physics of objects blowing away in wind.",
+  "audience": "Logistics managers, site safety officers, and warehouse operators.",
   "hooks": [
-   "Tired of residue in your bulk bags?",
-   "How to keep your FIBC in perfect cube shape."
+   "A bulk bag is just a giant sail if you aren't careful.",
+   "This is why unsecured loads are a liability."
   ],
-  "story": "A comparison between a standard bag and a mesh baffle bag to show how the baffle prevents collapse and residue.",
-  "format": "Split-screen comparison",
+  "story": "Contrast the satisfying look of a full, stable bag with the chaotic reality of one caught in a windstorm to emphasize securement.",
+  "format": "Split-screen: 'Expectation' (stable bag) vs 'Reality' (flying bags from E10).",
   "evidence": [
    {
-    "id": "E6",
+    "id": "E10",
     "source": "youtube",
-    "title": "Mesh baffle FIBC, no material residue, keeps cube shape #MeshBaffleFIBC #BulkBag #PowderPackaging",
-    "url": "https://www.youtube.com/watch?v=ijTqQrpXo2o",
-    "date": "2026-11-27",
+    "title": "Bulk Bags Flying 😲 #landscapemart #outdoorliving #construction #vancouver #fyp",
+    "url": "https://www.youtube.com/watch?v=H-iCDq2pOQg",
+    "date": "2026-12-15",
     "metrics_verified": {
-     "viewCount": 3311,
-     "likeCount": 13,
-     "commentCount": 0
+     "viewCount": 1454,
+     "likeCount": 10,
+     "commentCount": 2
+    }
+   },
+   {
+    "id": "E19",
+    "source": "stackexchange:engineering",
+    "title": "How heavy must something be to not blow away in high winds?",
+    "url": "https://engineering.stackexchange.com/questions/66134/how-heavy-must-something-be-to-not-blow-away-in-high-winds",
+    "date": "2026-10-26",
+    "metrics_verified": {
+     "views": 1206,
+     "score": 6,
+     "answers": 2
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 3311,
+   "verified_views_in_cited_videos": 1454,
    "cited_sources": [
+    "stackexchange:engineering",
     "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
@@ -36,16 +49,16 @@
   "page": "cpf"
  },
  {
-  "title": "The Liner Drop Disaster",
-  "angle": "Preventing moisture and leaks by using integrated liners instead of loose ones.",
-  "why": "E14 highlights the risks of 'liner drop' and the benefits of integrated liners for moisture-proof shipping.",
-  "audience": "Industrial shippers, chemical manufacturers, warehouse managers.",
+  "title": "The Liner Drop Nightmare",
+  "angle": "Solving the critical risk of internal liners falling into the product during discharge.",
+  "why": "E14 specifically addresses the risks of powder shipping and the solution of integrated liners to prevent liner drops.",
+  "audience": "Chemical manufacturers and powder-based product shippers.",
   "hooks": [
-   "Is your liner about to drop?",
-   "The easiest way to prevent moisture in powder shipping."
+   "The worst thing a powder shipper can see?",
+   "A dropped liner can ruin an entire production batch."
   ],
-  "story": "Explaining how integrated liners eliminate the risk of liner drop and moisture contamination compared to traditional methods.",
-  "format": "Problem/Solution demonstration",
+  "story": "Explain the technical failure of traditional liners and how integrated liners eliminate the risk of contamination.",
+  "format": "Educational 'Problem vs. Solution' walkthrough.",
   "evidence": [
    {
     "id": "E14",
@@ -72,30 +85,74 @@
   "page": "cpf"
  },
  {
-  "title": "The Polymer Price Ripple",
-  "angle": "How plastics market volatility drives up the cost of consumer goods like toys and electronics.",
-  "why": "E30 and E34 link plastics market pressures and resin costs to rising prices in toys and electronics.",
-  "audience": "Procurement professionals, retail analysts, commodity traders.",
+  "title": "Why Your Bulk Bags Aren't Cubes",
+  "angle": "How mesh baffles optimize container space by preventing 'bulging'.",
+  "why": "E6 demonstrates how mesh baffle FIBCs keep a cube shape and reduce material residue.",
+  "audience": "Shipping coordinators and procurement specialists.",
   "hooks": [
-   "Why is your next toy more expensive?",
-   "The hidden driver behind electronics inflation."
+   "Stop wasting expensive space in your containers.",
+   "Why do some bulk bags stay square while others bulge?"
   ],
-  "story": "Tracing the cost increase from resin market volatility to the final price tag on consumer electronics.",
-  "format": "Explainer/News breakdown",
+  "story": "Show the difference in volume efficiency between a standard bag and a baffled bag to prove cost savings in freight.",
+  "format": "Side-by-side visual comparison of bag shapes.",
   "evidence": [
    {
-    "id": "E30",
+    "id": "E6",
+    "source": "youtube",
+    "title": "Mesh baffle FIBC, no material residue, keeps cube shape #MeshBaffleFIBC #BulkBag #PowderPackaging",
+    "url": "https://www.youtube.com/watch?v=ijTqQrpXo2o",
+    "date": "2026-11-27",
+    "metrics_verified": {
+     "viewCount": 3311,
+     "likeCount": 13,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 3311,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-24",
+  "page": "cpf"
+ },
+ {
+  "title": "One Fire, Thousands of Price Hikes",
+  "angle": "The ripple effect of a single industrial accident on global resin pricing.",
+  "why": "E29 reports on a LyondellBasell fire impacting the price outlook for PE and PP.",
+  "audience": "Procurement officers and plastics commodity traders.",
+  "hooks": [
+   "One factory fire just changed the price of your resin.",
+   "The market doesn't sleep when a major plant goes down."
+  ],
+  "story": "Connect the dots from a specific event (the fire) to the immediate volatility in PP/PE futures prices.",
+  "format": "News-style breakdown with headlines and price chart overlays.",
+  "evidence": [
+   {
+    "id": "E29",
     "source": "google_news",
-    "title": "Santa’s Workshop Under Pressure: The Plastics Markets Behind Rising Toy Prices - ResourceWise",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal9xY0ZqbGJyaDBTRFM2ckhBbEVzaDdkMWo5Sm5ZXzJTUFkzelRqSGlqaG9Ba0M5UDlSNWN2NVhVT0tmMjBTbmtnY1kzRUV5aFE4VFdqLWpod084SXJYU2x3QXM5b1BJbk9fNUVJNWdwMXNUSnJqTDRDTnZwWjRnNDI3VGNmMFBhV3Y3T3BjOEU0Rk0wSUtlUHVBSXk2ZmozdEJiU3BmRTNJNzFBMzc00gG_AUFVX3lxTE5iX0lMeVFiTXB4UmN3ZVpnX1lVeEVlTEw4aEhNX0ZZUVRuRUVZNUl5RWZpeXZQTVZ4SmtCQ2lwNHBXOXZiOUZqTy1IQUktbi1ZQjI5eFVDYWF6QXRISGU3bU9ZRkVnN0VpdkRvUGxBUXBfREdYaGt6T1BKSmFRMTl4bGNMQnd5SWZIZ0wtSnNDcFBrVVFrUDd6UFhqUzFiMmxOWFEwTGRWakNKc2lZVTZSa3BGdDNHWGFFMVQxT1g4?oc=5",
-    "date": "2026-12-21",
+    "title": "LyondellBasell fire clouds PE, PP price outlook - Plastics News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEN2UDFpZU9sckVxUV9Xd2Y4bWVXNU1wcGhYbjIwbGIyTjdWVVhrcVlGUUV0RXZkUzFudmhnM2V5OXNvdlp4dHhmTG1iVXBLTUgwQ3JIV1hQY25fQ0JYa3dpTmRJUnFTSHZvQTJJaUZITEplMjM4THRTMVhNNmNlSmpTbmk3bWdEX3ZLRURXazlkYVZTaUJ5aFRGeXJjeGcwOXJGcGtJVldzTFdWN3c?oc=5",
+    "date": "2026-12-18",
     "metrics_verified": {}
    },
    {
-    "id": "E34",
+    "id": "E31",
     "source": "google_news",
-    "title": "Get ready for AI-fueled inflation to make computers and electronics even more expensive in 2027 - Business Insider",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXIyV21CSklqbUMwb0ttZWUtX2JwMTU0bGZXS3pReF9UQWItbXVWRGpOOWRCM1Y3cWZtbW40RE5fZGRoUGc1VG1lUFJoamV2eV9MMlpkQ3c5NnE3UjdRSTJDbUstVzREWUxQZkFfa2o3cENURTV2WFE4dFJaZWd4U1otSl9VMWRRTGYzUWpRaDE1ZzROS0Jpb0pZTQ?oc=5",
+    "title": "DCE Polypropylene Nov '27 Futures Price History - Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WWXJtM2hvRWQ1Q2JxczNMeFN4OXBLNUMtakZQclljRkVvRDAzblNtbDBRVjVfZ3dibjRucHh2ckIxTl9Nd252V041QXlYMWF2VXRIbGYxNWpvaDY3TElQeVFjeF9uMllCRFZxbXhKMEdYSDBVZXRLOGV3?oc=5",
+    "date": "2026-12-19",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E32",
+    "source": "google_news",
+    "title": "PP Polypropylene (PCW) BALMO Futures (Jan 27 D13) Chart & Price — NYMEX:PPW13F2027 - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBadjBtRUVUOXV0UVNsRWNpY1pYeG9GVEN5Zm9sZi1YSmpRZXh2cTlOaFpURVJZcnJsdWV1ckJSM1BMLVRwdG92SF9VTW1IdWM3WWJCWUlNQXEwb2RlRzlIOUR5czRoM0dqZlNWVWdLWmRrSFdpM3BZ?oc=5",
     "date": "2026-12-23",
     "metrics_verified": {}
    }
@@ -112,34 +169,38 @@
   "page": "cpf"
  },
  {
-  "title": "Wind vs. Bulk Bags",
-  "angle": "The engineering of weight to prevent wind displacement during outdoor storage.",
-  "why": "E19 explores the engineering physics of how heavy an object must be to resist high winds.",
-  "audience": "Warehouse safety officers, outdoor storage managers, FIBC users.",
+  "title": "Is Your Bottle Cap Actually a Plant?",
+  "angle": "The transition from fossil-fuel PE to bio-based polyethylene in consumer goods.",
+  "why": "E37 highlights Sansu Beverage adopting Braskem’s bio-based PE, and E43 discusses EU bio-plastic trends.",
+  "audience": "Sustainable packaging designers and eco-conscious brand owners.",
   "hooks": [
-   "Will your bulk bags fly away?",
-   "The math of wind resistance for heavy loads."
+   "This bottle cap didn't come from oil.",
+   "The switch to bio-based PE is happening faster than you think."
   ],
-  "story": "Applying engineering principles to determine the safe weight requirements for storing large bags outdoors.",
-  "format": "Educational/Physics breakdown",
+  "story": "Trace the journey of a bio-based polymer from raw feedstock to a finished beverage cap.",
+  "format": "Fast-cut 'Did you know?' montage.",
   "evidence": [
    {
-    "id": "E19",
-    "source": "stackexchange:engineering",
-    "title": "How heavy must something be to not blow away in high winds?",
-    "url": "https://engineering.stackexchange.com/questions/66134/how-heavy-must-something-be-to-not-blow-away-in-high-winds",
-    "date": "2026-10-26",
-    "metrics_verified": {
-     "views": 1206,
-     "score": 6,
-     "answers": 2
-    }
+    "id": "E37",
+    "source": "google_news",
+    "title": "Sansu Beverage adopts Braskem’s bio-based polyethylene for caps - World Bio Market Insights",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmxLMV9HekpIVl9IdXVLVnVWQlJQZW9GQTFqNThOWXZCdmtaZ01vd0kwMW1jSDRTUVRTVnBYYnhEc2Z4ODZiSnhyOGI3QzlVTWNjUU9JUXFyWktKdXpjU0ZlNDRiUDFWeVhieGhWNWthcHF3bXJjbFpBUW5vS2RRTmRBSFQzd2NXOUoxZF9VMldMYjduMk0xWWdCaUQwVk0?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E43",
+    "source": "google_news",
+    "title": "Bio-based, biodegradable and compostable plastics - environment.ec.europa.eu",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTllU2lJcFFzdjZFa2xpZUI2dW1RdXk5SE1KWVB4LXFHbDNZazJfVEx1d0RBWWtOVV9EWFlaYUZ2T0dzMjBSMzl4RmZXS0lESFo1NUZkWDRTUDZWVkhuU0lzVk9TTzNVdDlQQ1FOVHJtZWdZYjRWMVVXRzd1QjZVYnN1NEJ6ZTgySkEyZTRmS29aWkw5QkZwTXdTSlY2ektTekE?oc=5",
+    "date": "2026-12-18",
+    "metrics_verified": {}
    }
   ],
   "signal": {
    "verified_views_in_cited_videos": 0,
    "cited_sources": [
-    "stackexchange:engineering"
+    "google_news"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
@@ -148,55 +209,69 @@
   "page": "cpf"
  },
  {
-  "title": "The Polymer Search Spike",
-  "angle": "Analyzing massive surges in Wikipedia interest for PP, PE, and HDPE as market indicators.",
-  "why": "E24, E25, and E27 show massive spikes in Wikipedia views, such as PE jumping from a 431 daily average to 2,444.",
-  "audience": "Commodity traders, market analysts, procurement specialists.",
+  "title": "The Fastest Way to Empty a Ton",
+  "angle": "A comparison of industrial discharge methods for bulk bags to find the most efficient workflow.",
+  "why": "E4, E5, E8, and E9 show vastly different ways to empty bags, from steel blades to specialized dispensers.",
+  "audience": "Factory floor managers and industrial engineers.",
   "hooks": [
-   "Polyethylene interest is exploding.",
-   "What the data says about the next polymer trend."
+   "Stop cutting your bulk bags by hand.",
+   "Which bag opener is actually the fastest?"
   ],
-  "story": "Using Wikipedia search volume spikes as a leading indicator for industry-wide interest or market shifts.",
-  "format": "Data visualization/Trend report",
+  "story": "A 'battle' of methods: comparing the blade-drop (E4), the innovative dispenser (E5), and the fast-unloading trick (E8/E9).",
+  "format": "Fast-paced compilation/comparison video.",
   "evidence": [
    {
-    "id": "E24",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Polypropylene",
-    "url": "https://en.wikipedia.org/wiki/Polypropylene",
-    "date": "2026-12-23",
+    "id": "E4",
+    "source": "youtube",
+    "title": "이 거대한 자루는 어떻게 비울까? 톤백을 호퍼 위 강철 칼날에 내려 바닥을 찢는 현장｜톤백 파대 투입",
+    "url": "https://www.youtube.com/watch?v=gngwVALKr8A",
+    "date": "2026-11-29",
     "metrics_verified": {
-     "views_last_7_days": 3389,
-     "daily_avg_before": 580
+     "viewCount": 7053,
+     "likeCount": 4,
+     "commentCount": 1
     }
    },
    {
-    "id": "E25",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Polyethylene",
-    "url": "https://en.wikipedia.org/wiki/Polyethylene",
-    "date": "2026-12-23",
+    "id": "E5",
+    "source": "youtube",
+    "title": "대형 톤백을 뜯지 않고 내용물을 배출하는 기발한 장치! #BulkBag #BagDispenser #ToolInnovation #IndustrialTools #Satisfying",
+    "url": "https://www.youtube.com/watch?v=HTy-F-lxaok",
+    "date": "2026-11-25",
     "metrics_verified": {
-     "views_last_7_days": 2444,
-     "daily_avg_before": 431
+     "viewCount": 4332,
+     "likeCount": 6,
+     "commentCount": 0
     }
    },
    {
-    "id": "E27",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: High-density polyethylene",
-    "url": "https://en.wikipedia.org/wiki/High-density_polyethylene",
-    "date": "2026-12-23",
+    "id": "E8",
+    "source": "youtube",
+    "title": "​Unloading Bulk Almonds From a Jumbo Bag in Seconds! 🌰📦 Fast Nut Handling & Bin Filling",
+    "url": "https://www.youtube.com/watch?v=ScbdHYOXotI",
+    "date": "2026-12-13",
     "metrics_verified": {
-     "views_last_7_days": 1231,
-     "daily_avg_before": 194
+     "viewCount": 2249,
+     "likeCount": 6,
+     "commentCount": 0
+    }
+   },
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "Could This Bulk Bag Opener Trick Save Thousands?",
+    "url": "https://www.youtube.com/watch?v=bZNG-89e4ds",
+    "date": "2026-11-28",
+    "metrics_verified": {
+     "viewCount": 2222,
+     "commentCount": 0
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 0,
+   "verified_views_in_cited_videos": 15856,
    "cited_sources": [
-    "wikipedia_pageviews"
+    "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
@@ -205,16 +280,56 @@
   "page": "cpf"
  },
  {
-  "title": "From Resin to Jumbo Bag",
-  "angle": "The complete manufacturing lifecycle of an FIBC.",
-  "why": "E11 provides a full visual of the production process from raw material to the finished product.",
-  "audience": "Industrial buyers, manufacturing enthusiasts, new industry professionals.",
+  "title": "The Hidden Cost of Toys",
+  "angle": "Linking the global plastics market directly to holiday retail inflation.",
+  "why": "E30 and E39 discuss how plastics markets are putting pressure on toy prices.",
+  "audience": "General business enthusiasts and consumers.",
   "hooks": [
-   "How is a 1-ton bag actually made?",
-   "The journey from raw resin to the finished Big Bag."
+   "Why are toy prices spiking this year?",
+   "It's not just inflation—it's the polymer market."
   ],
-  "story": "A fast-paced, satisfying look at the entire FIBC manufacturing line from raw material to the final bag.",
-  "format": "Process montage",
+  "story": "Connect the macro-economic pressure of resin procurement to the final price tag on a toy store shelf.",
+  "format": "Narrative 'Follow the Money' style explanation.",
+  "evidence": [
+   {
+    "id": "E30",
+    "source": "google_news",
+    "title": "Santa’s Workshop Under Pressure: The Plastics Markets Behind Rising Toy Prices - ResourceWise",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal9xY0ZqbGJyaDBTRFM2ckhBbEVzaDdkMWo5Sm5ZXzJTUFkzelRqSGlqaG9Ba0M5UDlSNWN2NVhVT0tmMjBTbmtnY1kzRUV5aFE4VFdqLWpod084SXJYU2x3QXM5b1BJbk9fNUVJNWdwMXNUSnJqTDRDTnZwWjRnNDI3VGNmMFBhV3Y3T3BjOEU0Rk0wSUtlUHVBSXk2ZmozdEJiU3BmRTNJNzFBMzc00gG_AUFVX3lxTE5iX0lMeVFiTXB4UmN3ZVpnX1lVeEVlTEw4aEhNX0ZZUVRuRUVZNUl5RWZpeXZQTVZ4SmtCQ2lwNHBXOXZiOUZqTy1IQUktbi1ZQjI5eFVDYWF6QXRISGU3bU9ZRkVnN0VpdkRvUGxBUXBfREdYaGt6T1BKSmFRMTl4bGNMQnd5SWZIZ0wtSnNDcFBrVVFrUDd6UFhqUzFiMmxOWFEwTGRWakNKc2lZVTZSa3BGdDNHWGFFMVQxT1g4?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E39",
+    "source": "google_news",
+    "title": "Santa’s Workshop Under Pressure: The Plastics Markets Behind Rising Toy Prices - ResourceWise",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal9xY0ZqbGJyaDBTRFM2ckhBbEVzaDdkMWo5Sm5ZXzJTUFkzelRqSGlqaG9Ba0M5UDlSNWN2NVhVT0tmMjBTbmtnY1kzRUV5aFE4VFdqLWpod084SXJYU2x3QXM5b1BJbk9fNUVJNWdwMXNUSnJqTDRDTnZwWjRnNDI3VGNmMFBhV3Y3T3BjOEU0Rk0wSUtlUHVBSXk2ZmozdEJiU3BmRTNJNzFBMzc00gG_AUFVX3lxTE5iX0lMeVFiTXB4UmN3ZVpnX1lVeEVlTEw4aEhNX0ZZUVRuRUVZNUl5RWZpeXZQTVZ4SmtCQ2lwNHBXOXZiOUZqTy1IQUktbi1ZQjI5eFVDYWF6QXRISGU3bU9ZRkVnN0VpdkRvUGxBUXBfREdYaGt6T1BKSmFRMTl4bGNMQnd5SWZIZ0wtSnNDcFBrVVFrUDd6UFhqUzFiMmxOWFEwTGRWakNKc2lZVTZSa3BGdDNHWGFFMVQxT1g4?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-24",
+  "page": "cpf"
+ },
+ {
+  "title": "From Pellets to Jumbo",
+  "angle": "The satisfying full-cycle production of a heavy-duty FIBC.",
+  "why": "E11 provides a comprehensive view of the production process from raw materials to the finished product.",
+  "audience": "Aspiring manufacturers and procurement buyers wanting to see quality control.",
+  "hooks": [
+   "Ever wonder how a 1,000kg bag is actually made?",
+   "From raw PP resin to a finished jumbo bag."
+  ],
+  "story": "A visual journey through the weaving, cutting, and sewing process of an FIBC.",
+  "format": "ASMR-style production montage with minimal talking.",
   "evidence": [
    {
     "id": "E11",
@@ -223,14 +338,14 @@
     "url": "https://www.youtube.com/watch?v=q8HR-1vLniQ",
     "date": "2026-12-23",
     "metrics_verified": {
-     "viewCount": 1362,
+     "viewCount": 1364,
      "likeCount": 10,
      "commentCount": 3
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 1362,
+   "verified_views_in_cited_videos": 1364,
    "cited_sources": [
     "youtube"
    ],

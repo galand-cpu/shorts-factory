@@ -325,10 +325,10 @@
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 1 open with a question, 0 with a number, 6 speak to 'you'",
-  "pattern: Use a large, specific number to provide a mathematical perspective on a personal or universal truth.",
-  "pattern: Ask a metaphorical question that prompts the viewer to reflect on their support system.",
-  "pattern: Contrast a current comfort or habit with its potential negative consequence in the future.",
-  "pattern: Pose a direct, challenging question about a specific life metric to spark immediate self-reflection.",
+  "pattern: Use a large mathematical scale to reframe a single event or feeling.",
+  "pattern: Contrast a current action with its potential future consequence.",
+  "pattern: Ask a direct, provocative question about the viewer's current status.",
+  "pattern: Prompt the viewer to identify a person who provided essential support.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "rising": [],

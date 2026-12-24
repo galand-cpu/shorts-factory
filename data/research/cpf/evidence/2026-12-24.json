@@ -10,8 +10,8 @@
   "seconds": 79,
   "query": "FIBC bulk bag",
   "metrics": {
-   "viewCount": 56194,
-   "likeCount": 634,
+   "viewCount": 56429,
+   "likeCount": 636,
    "commentCount": 14
   },
   "id": "E1",
@@ -46,7 +46,7 @@
   "seconds": 9,
   "query": "FIBC bulk bag",
   "metrics": {
-   "viewCount": 9633,
+   "viewCount": 9640,
    "likeCount": 15,
    "commentCount": 0
   },
@@ -64,7 +64,7 @@
   "seconds": 8,
   "query": "FIBC bulk bag",
   "metrics": {
-   "viewCount": 7052,
+   "viewCount": 7053,
    "likeCount": 4,
    "commentCount": 1
   },
@@ -189,7 +189,7 @@
   "seconds": 65,
   "query": "FIBC bulk bag",
   "metrics": {
-   "viewCount": 1362,
+   "viewCount": 1364,
    "likeCount": 10,
    "commentCount": 3
   },
@@ -331,7 +331,7 @@
   "date": "2026-10-22",
   "kind": "question",
   "metrics": {
-   "views": 557,
+   "views": 559,
    "score": 4,
    "answers": 3
   },
@@ -359,7 +359,7 @@
   "date": "2026-12-09",
   "kind": "question",
   "metrics": {
-   "views": 268,
+   "views": 270,
    "score": 4,
    "answers": 4
   },
@@ -373,7 +373,7 @@
   "date": "2026-11-25",
   "kind": "question",
   "metrics": {
-   "views": 872,
+   "views": 873,
    "score": 3,
    "answers": 4
   },
@@ -592,9 +592,9 @@
  },
  {
   "source": "google_news",
-  "title": "2026 packaging trends by the numbers - Packaging Dive",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0hEd1M0N1dkRnlpNVRoNEtVcmlIVG9uZi1xSm80RmNGQXFpQUxiYWtnR1NhT3lVd01YeXBIYzRtaDJkOUxMMUxsOTVxX1YtaTZuakEyOGREbmhLMzJRUWtOYUNWQ0JGYmJuR2FnNnFIQUhUS2QyMzNCb0JwaFdodEhnbTFHWmZTN281aEJ0Y0x5M3FPTFpmYWM3SGQ?oc=5",
-  "date": "2026-12-23",
+  "title": "Europe top stories: weekly summary - ICIS",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQktjTHIyRjcyUGZtOTdJSW1LTk9MdTExU3lhdUNrb2ZYenNTVkVhakxMOGZtM1FsbFJweUM0S1pRS1hscjNldm43THVPRjQ3cjVqZ09DMFdkWmFZc3M1SW5PYlFGME9ZQ1hzb2ZJaDV6RW5LQ081QzlfXzFwaHhzTnFydzVidzlBT0tZNWZPUUluT0dpZ0dURnBqeFJJdw?oc=5",
+  "date": "2026-12-21",
   "metrics": {},
   "kind": "headline",
   "id": "E42",
@@ -602,9 +602,9 @@
  },
  {
   "source": "google_news",
-  "title": "Europe top stories: weekly summary - ICIS",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQktjTHIyRjcyUGZtOTdJSW1LTk9MdTExU3lhdUNrb2ZYenNTVkVhakxMOGZtM1FsbFJweUM0S1pRS1hscjNldm43THVPRjQ3cjVqZ09DMFdkWmFZc3M1SW5PYlFGME9ZQ1hzb2ZJaDV6RW5LQ081QzlfXzFwaHhzTnFydzVidzlBT0tZNWZPUUluT0dpZ0dURnBqeFJJdw?oc=5",
-  "date": "2026-12-21",
+  "title": "Bio-based, biodegradable and compostable plastics - environment.ec.europa.eu",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTllU2lJcFFzdjZFa2xpZUI2dW1RdXk5SE1KWVB4LXFHbDNZazJfVEx1d0RBWWtOVV9EWFlaYUZ2T0dzMjBSMzl4RmZXS0lESFo1NUZkWDRTUDZWVkhuU0lzVk9TTzNVdDlQQ1FOVHJtZWdZYjRWMVVXRzd1QjZVYnN1NEJ6ZTgySkEyZTRmS29aWkw5QkZwTXdTSlY2ektTekE?oc=5",
+  "date": "2026-12-18",
   "metrics": {},
   "kind": "headline",
   "id": "E43",
@@ -612,9 +612,9 @@
  },
  {
   "source": "google_news",
-  "title": "Bio-based, biodegradable and compostable plastics - environment.ec.europa.eu",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTllU2lJcFFzdjZFa2xpZUI2dW1RdXk5SE1KWVB4LXFHbDNZazJfVEx1d0RBWWtOVV9EWFlaYUZ2T0dzMjBSMzl4RmZXS0lESFo1NUZkWDRTUDZWVkhuU0lzVk9TTzNVdDlQQ1FOVHJtZWdZYjRWMVVXRzd1QjZVYnN1NEJ6ZTgySkEyZTRmS29aWkw5QkZwTXdTSlY2ektTekE?oc=5",
-  "date": "2026-12-18",
+  "title": "China Polyethylene Prices Dip Then Rise; Upward Momentum Expected to Slow - Sunsirs",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qM2ZwQ016aTFheFBXSW1hMHhaeUQyeEtZTGVCd0FscTZnVXdyRmFsTHg1b3VhaFFsNnZzcnozdU9FTlVwcDhLTTBCSUhlY3lra2JaVEwzb0VZYXlMUUE?oc=5",
+  "date": "2026-12-21",
   "metrics": {},
   "kind": "headline",
   "id": "E44",

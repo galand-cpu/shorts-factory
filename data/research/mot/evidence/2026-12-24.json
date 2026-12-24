@@ -10,9 +10,9 @@
   "seconds": 37,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 59774737,
-   "likeCount": 886602,
-   "commentCount": 9826
+   "viewCount": 59795430,
+   "likeCount": 886791,
+   "commentCount": 9830
   },
   "id": "E1",
   "fetched": "2026-12-24"
@@ -28,8 +28,8 @@
   "seconds": 36,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 56515082,
-   "likeCount": 342560,
+   "viewCount": 56517739,
+   "likeCount": 342574,
    "commentCount": 2628
   },
   "id": "E2",
@@ -46,8 +46,8 @@
   "seconds": 22,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 45869496,
-   "likeCount": 255717,
+   "viewCount": 45879004,
+   "likeCount": 255783,
    "commentCount": 2251
   },
   "id": "E3",
@@ -64,9 +64,9 @@
   "seconds": 47,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 27342607,
-   "likeCount": 515033,
-   "commentCount": 2965
+   "viewCount": 27557036,
+   "likeCount": 517606,
+   "commentCount": 2981
   },
   "id": "E4",
   "fetched": "2026-12-24"
@@ -82,9 +82,9 @@
   "seconds": 36,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 30926820,
-   "likeCount": 299626,
-   "commentCount": 3441
+   "viewCount": 30927874,
+   "likeCount": 299634,
+   "commentCount": 3442
   },
   "id": "E5",
   "fetched": "2026-12-24"
@@ -100,9 +100,9 @@
   "seconds": 19,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 20570853,
-   "likeCount": 130655,
-   "commentCount": 13801
+   "viewCount": 20678751,
+   "likeCount": 131082,
+   "commentCount": 13825
   },
   "id": "E6",
   "fetched": "2026-12-24"
@@ -118,8 +118,8 @@
   "seconds": 37,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 17611775,
-   "likeCount": 112346,
+   "viewCount": 17665428,
+   "likeCount": 112564,
    "commentCount": 642
   },
   "id": "E7",
@@ -136,7 +136,7 @@
   "seconds": 56,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 14011269,
+   "viewCount": 14037271,
    "commentCount": 1535
   },
   "id": "E8",
@@ -153,8 +153,8 @@
   "seconds": 39,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 12845425,
-   "likeCount": 114878,
+   "viewCount": 12855952,
+   "likeCount": 115003,
    "commentCount": 1078
   },
   "id": "E9",
@@ -171,8 +171,8 @@
   "seconds": 14,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 16674991,
-   "likeCount": 56194,
+   "viewCount": 16690816,
+   "likeCount": 56232,
    "commentCount": 273
   },
   "id": "E10",
@@ -189,7 +189,7 @@
   "seconds": 37,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 12902615,
+   "viewCount": 12920156,
    "commentCount": 270
   },
   "id": "E11",
@@ -206,8 +206,8 @@
   "seconds": 43,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 10810843,
-   "likeCount": 55386,
+   "viewCount": 10815467,
+   "likeCount": 55390,
    "commentCount": 284
   },
   "id": "E12",
@@ -224,8 +224,8 @@
   "seconds": 20,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 14092818,
-   "likeCount": 51963,
+   "viewCount": 14130463,
+   "likeCount": 52037,
    "commentCount": 375
   },
   "id": "E13",
@@ -242,8 +242,8 @@
   "seconds": 36,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 11370025,
-   "likeCount": 116045,
+   "viewCount": 11370555,
+   "likeCount": 116054,
    "commentCount": 3064
   },
   "id": "E14",
@@ -260,9 +260,9 @@
   "seconds": 36,
   "query": "discipline motivation",
   "metrics": {
-   "viewCount": 11300484,
-   "likeCount": 79123,
-   "commentCount": 801
+   "viewCount": 11317640,
+   "likeCount": 79192,
+   "commentCount": 803
   },
   "id": "E15",
   "fetched": "2026-12-24"
@@ -461,12 +461,22 @@
  },
  {
   "source": "google_news",
+  "title": "Six science-backed activities to help teens build healthy habits in the new year - Michigan State University",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXRHWW51UG5rSGVETmdBWlg2bVZnWS1sTkJnT2h0a29qQ3JuZ1J0TXNraHZPc294SmhUY3JPV2wzQ0Vzc2cxS0ZhaDlKZ1JYb2dXbGxnNjk1RzV3MVFfRDhkNG1ybVJFU0dLNlE0NzVsbHQzX0RscVM4ZkVDS3VBc2pEckZIMUpOV1ZJX3JtMlhueGlpYXAwX29WTlA1c1Y3YjlZSFVzdTlfbWR3dy0w?oc=5",
+  "date": "2026-12-18",
+  "metrics": {},
+  "kind": "headline",
+  "id": "E31",
+  "fetched": "2026-12-24"
+ },
+ {
+  "source": "google_news",
   "title": "‘Superagers’ Have These 2 Memory-Boosting Lifestyle Habits in Common, Study Finds - Prevention",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRkVQSjVMenJLaWNDN1BNQmdhemt0N0FNWlE1MDI3S0lKS3RDdHJtc05YczVKeWJQUi1wUFJsVm1HV0hBZHl6ZC1FaGV0V25yTUVfUlAzRTVXYnZVVm9CdXlTTU05RG4ydzNNVURCM1o3X0hWWFE?oc=5",
   "date": "2026-12-23",
   "metrics": {},
   "kind": "headline",
-  "id": "E31",
+  "id": "E32",
   "fetched": "2026-12-24"
  },
  {
@@ -476,7 +486,7 @@
   "date": "2026-12-22",
   "metrics": {},
   "kind": "headline",
-  "id": "E32",
+  "id": "E33",
   "fetched": "2026-12-24"
  },
  {
@@ -486,7 +496,7 @@
   "date": "2026-12-21",
   "metrics": {},
   "kind": "headline",
-  "id": "E33",
+  "id": "E34",
   "fetched": "2026-12-24"
  },
  {
@@ -496,7 +506,7 @@
   "date": "2026-12-19",
   "metrics": {},
   "kind": "headline",
-  "id": "E34",
+  "id": "E35",
   "fetched": "2026-12-24"
  },
  {
@@ -506,7 +516,7 @@
   "date": "2026-12-20",
   "metrics": {},
   "kind": "headline",
-  "id": "E35",
+  "id": "E36",
   "fetched": "2026-12-24"
  },
  {
@@ -516,7 +526,7 @@
   "date": "2026-12-24",
   "metrics": {},
   "kind": "headline",
-  "id": "E36",
+  "id": "E37",
   "fetched": "2026-12-24"
  },
  {
@@ -524,16 +534,6 @@
   "title": "Forgetting Her Fitbit ‘Ruined My Whole Weekend’l: When Step Goals Take Over - StudyFinds",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMXpqOEJEVktQMW1LUkpIZjBHTldXMnZXWFM2Ukd0Z0JSVm1LTFlTVE1pTkZsQVdSRmUxWEx0cU8zWm1SSmpjVXlUYU1jazVFZE9MQ0lqaFMyUEE?oc=5",
   "date": "2026-12-24",
-  "metrics": {},
-  "kind": "headline",
-  "id": "E37",
-  "fetched": "2026-12-24"
- },
- {
-  "source": "google_news",
-  "title": "Can AI agents learn from their mistakes without changing the models behind them? New research explores ho - The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd2tFRlVnSlJqWnZIZG5LZ2ZaV1FpWFNjaWRNYW5WbFc1Y0pyVUd2RmlVdUFWY3hpcE1qY3A4VDVlYWRVVFRHRGltVjBFMmdQd1RSYUpnYk1TbGQ2WlRTVDUybHFXaTJoZXhDTTdlZHdod1BLWEh1cXZBOHI5T184ckgtRXJHb2lzWC1oWjBYSk1Vc09OOFZCWmNOT29kcEhxTmdaZjlwMGEyLXFwUUxMa2xmTDBNakdLNXh0b1dHRml2dEhvUkR6cklOYzVLem1ndFBsdUdNbXp0ZDc2d1RfMjdmeGxUbzZDSlhMa2pnT3FmUUVvZTN1c0RwdG5IQdIBgwJBVV95cUxPQ1hLZWkzZ2VMb0pBUUg3VmxvbjVPMU1RTWdSM2tPQ0htSk9COXNUNmMzNmF4RUFlYVJFQUliY1VrQWRIVWRsbzRXNUtGOXBSTFZlNng3WnRYV0dQekowZGVyYVBnZmtnQVNsUWlrS1RWWTh1dV95Q29QeHkzb3N2V280RUg2THdBb3FtNHJQbnR1a2VGeHFOXzlmaTdVU2Y3VXpUNVQzQTRnNXE4dTVFRy1xYVlYN2RTVXlPYnpkdkJTT2k1cXVtckZ4VHNzM2VFZl9OMG12dDlTaHh3b0wtbHlRVlZrNjRubEhMXzAyVmQwd3UxNC16MG1LNU1pMWxYVGVR?oc=5",
-  "date": "2026-12-23",
   "metrics": {},
   "kind": "headline",
   "id": "E38",

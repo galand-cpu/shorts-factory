@@ -10,7 +10,7 @@
   "seconds": 97,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 6207351,
+   "viewCount": 6207365,
    "commentCount": 135
   },
   "id": "E1",
@@ -27,9 +27,9 @@
   "seconds": 54,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 2549630,
-   "likeCount": 121435,
-   "commentCount": 3802
+   "viewCount": 2550051,
+   "likeCount": 121449,
+   "commentCount": 3806
   },
   "id": "E2",
   "fetched": "2026-12-24"
@@ -45,8 +45,8 @@
   "seconds": 45,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 2720800,
-   "likeCount": 69385,
+   "viewCount": 2729144,
+   "likeCount": 69457,
    "commentCount": 128
   },
   "id": "E3",
@@ -63,8 +63,8 @@
   "seconds": 72,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 2202357,
-   "likeCount": 110923,
+   "viewCount": 2202475,
+   "likeCount": 110926,
    "commentCount": 3050
   },
   "id": "E4",
@@ -81,9 +81,9 @@
   "seconds": 60,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 2362682,
-   "likeCount": 63331,
-   "commentCount": 4567
+   "viewCount": 2366965,
+   "likeCount": 63351,
+   "commentCount": 4568
   },
   "id": "E5",
   "fetched": "2026-12-24"
@@ -99,8 +99,8 @@
   "seconds": 44,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 2708234,
-   "likeCount": 131632,
+   "viewCount": 2710375,
+   "likeCount": 131661,
    "commentCount": 760
   },
   "id": "E6",
@@ -117,8 +117,8 @@
   "seconds": 37,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 2053143,
-   "likeCount": 43045,
+   "viewCount": 2053879,
+   "likeCount": 43046,
    "commentCount": 7277
   },
   "id": "E7",
@@ -135,7 +135,7 @@
   "seconds": 42,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 1833587,
+   "viewCount": 1836548,
    "commentCount": 198
   },
   "id": "E8",
@@ -152,9 +152,9 @@
   "seconds": 61,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 1121214,
-   "likeCount": 50786,
-   "commentCount": 1412
+   "viewCount": 1123773,
+   "likeCount": 50901,
+   "commentCount": 1415
   },
   "id": "E9",
   "fetched": "2026-12-24"
@@ -170,7 +170,7 @@
   "seconds": 69,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 1229503,
+   "viewCount": 1229531,
    "likeCount": 31477,
    "commentCount": 1083
   },
@@ -188,9 +188,9 @@
   "seconds": 65,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 1309749,
-   "likeCount": 34682,
-   "commentCount": 620
+   "viewCount": 1335967,
+   "likeCount": 35170,
+   "commentCount": 624
   },
   "id": "E11",
   "fetched": "2026-12-24"
@@ -206,8 +206,8 @@
   "seconds": 44,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 1127834,
-   "likeCount": 29596,
+   "viewCount": 1129108,
+   "likeCount": 29604,
    "commentCount": 146
   },
   "id": "E12",
@@ -224,27 +224,27 @@
   "seconds": 44,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 904550,
-   "likeCount": 19712,
-   "commentCount": 22046
+   "viewCount": 905865,
+   "likeCount": 19713,
+   "commentCount": 22048
   },
   "id": "E13",
   "fetched": "2026-12-24"
  },
  {
   "source": "youtube",
-  "title": "5 Signs Your School Crush Is Into You #Shorts",
-  "url": "https://www.youtube.com/watch?v=1GjSIUJDhp0",
-  "date": "2026-12-12",
+  "title": "Psychology Facts  #psychology #intrestingfacts #randomfact #storytime #getthefacts #redditstories",
+  "url": "https://www.youtube.com/watch?v=6vO1_g6LW2k",
+  "date": "2026-12-20",
   "kind": "video",
-  "creator": "tsru",
-  "channel_id": "UC4P-N5x_gC78jlHLRq_pxKg",
-  "seconds": 61,
+  "creator": "The truth vault",
+  "channel_id": "UCWT6Vtxxq11aBpZUIeEkPSg",
+  "seconds": 65,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 664989,
-   "likeCount": 17991,
-   "commentCount": 1293
+   "viewCount": 620771,
+   "likeCount": 27991,
+   "commentCount": 1789
   },
   "id": "E14",
   "fetched": "2026-12-24"
@@ -260,8 +260,8 @@
   "seconds": 48,
   "query": "psychology facts",
   "metrics": {
-   "viewCount": 690002,
-   "likeCount": 19082,
+   "viewCount": 694650,
+   "likeCount": 19160,
    "commentCount": 226
   },
   "id": "E15",
@@ -288,7 +288,7 @@
   "date": "2026-12-07",
   "kind": "question",
   "metrics": {
-   "views": 52,
+   "views": 53,
    "score": 2,
    "answers": 0
   },
@@ -559,9 +559,9 @@
  },
  {
   "source": "google_news",
-  "title": "Why \"Remember When?\" Time Builds Better Emotional Regulation - Psychology Today",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdTllUmIwQ3ZWYXRkS0xnTWF6NjFkYTBpelloZFAxeHNUSVpETUx1RDZNdjZiSTVmQnNSQnREaTJLUTZnVHhnaUVocEpGbXVoT282akFoeTdMYVplQXM5R2FPMmJaNERPV05UTHNmVXZhZjczcDRlTFZCdndGTlo3TGw1bVNORnE3S09DSk1uSkgwRnloaVNKbHVXM3lkc1g5ZzFidzJVUFZncTBpYm93WDltTzdDdw?oc=5",
-  "date": "2026-12-21",
+  "title": "It’s Easy to Change the World - Psychology Today",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdjIyMXZmX3FmQXBxaDcwZmRhbVVHZ2ZvMDQweUNlblplMW1GWGlpUHNpZVBwVWN2ZlMxbUQ2WEdQM1NQNG92UVUtRGJSMGhvT21xVHl6VUcyUEk2Mm1lc1B1RDdXdmxFLVlYQXMxSlI1VUdJWW1mREZwMVd0OTNVcmdkV0pqVXloTWFfcDdiSWpxaXFxTnB5bU9Wcw?oc=5",
+  "date": "2026-12-18",
   "metrics": {},
   "kind": "headline",
   "id": "E37",
@@ -569,9 +569,9 @@
  },
  {
   "source": "google_news",
-  "title": "Esther Perel Says This Is the Dating Skill We’re All Missing - Cosmopolitan",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVg2NmliUk5HWUtFNXBXS012d2o5U0FxTDhfR2IyNTFoenc2WFNzTVpzXzFOclZzMjZOcnQ4elpneTFwN1ViYlRYMUJpNnhBdWVfMEM3b19uSU05YWJGTV9xUkZWb0lyc25FYURjWW9aOW9YbGIzZlltamNsaGJBRWtXS1RxZTRHc1AwS09lU1FSUVI0NjFxN0NLamhrb3VheXAwNXJwYlg?oc=5",
-  "date": "2026-12-23",
+  "title": "Psychologists Say Boomer Parents With High Emotional Intelligence All Do This 1 Thing - Parade Magazine",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDZ1YjZZLS1vWl92b1cwMWFmeWN3bDlVRHpiN1VfcFdzRTg2eUFnYU5BSnNBWkJqTU1sVHBxZGplOUNnNWVTb1dCN2hqYXl4VTlWLTlyTGI4ZDJFV0xYaS1DVnRnaERtdVdSVkdMc1lqWFB2RTFNUGk3YmowM29TVUdmU2Rld0xmYW9fbURVZw?oc=5",
+  "date": "2026-12-24",
   "metrics": {},
   "kind": "headline",
   "id": "E38",
@@ -579,9 +579,9 @@
  },
  {
   "source": "google_news",
-  "title": "AI sorts emotions into groups and captures subtle differences, much like people do - Tech Xplore",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSVpTOHh4UldyMUdsV2QtMHhzRnF6Z2hiTVgxZzZJMl9fNE1IckVzZlZyREhKaHl5UEQ5T2hZX3pQTzc4U1RzVlRTQ1RFeUR5Y0xqVENGbmdwRVB4eWNEQ2Zac01jUC1BeTBGWXpNTHJyaE8tTVdaU1dPRmZCV3FTdg?oc=5",
-  "date": "2026-12-21",
+  "title": "Esther Perel Says This Is the Dating Skill We’re All Missing - Cosmopolitan",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVg2NmliUk5HWUtFNXBXS012d2o5U0FxTDhfR2IyNTFoenc2WFNzTVpzXzFOclZzMjZOcnQ4elpneTFwN1ViYlRYMUJpNnhBdWVfMEM3b19uSU05YWJGTV9xUkZWb0lyc25FYURjWW9aOW9YbGIzZlltamNsaGJBRWtXS1RxZTRHc1AwS09lU1FSUVI0NjFxN0NLamhrb3VheXAwNXJwYlg?oc=5",
+  "date": "2026-12-23",
   "metrics": {},
   "kind": "headline",
   "id": "E39",

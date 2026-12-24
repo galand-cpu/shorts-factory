@@ -55,35 +55,59 @@
   "checked": "2026-12-23",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  },
- "better.animation": {
+ "mindset.visuals": {
   "checked": "2026-12-24",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  },
- "focus.animation": {
+ "discipline.visuals": {
+  "reels": 21,
+  "median_views": 231,
+  "best_views": 983,
+  "engagement": 0.0364,
+  "followers": 318,
+  "in_niche": true,
+  "consistent": false,
+  "score": 92,
+  "seed": false,
+  "checked": "2026-12-24"
+ },
+ "growth.visuals": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 43,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-24"
+ },
+ "success.visuals": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 0,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-24"
+ },
+ "wisdom.visuals": {
   "checked": "2026-12-24",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  },
- "willpower.animation": {
+ "life.visuals": {
   "checked": "2026-12-24",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  },
- "grit.animation": {
+ "habit.visuals": {
   "checked": "2026-12-24",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  },
- "mental.animation": {
-  "checked": "2026-12-24",
-  "rejected": "business discovery: Graph API 400 Invalid user id"
- },
- "stronger.animation": {
-  "checked": "2026-12-24",
-  "rejected": "business discovery: Graph API 400 Invalid user id"
- },
- "daily.animation": {
-  "checked": "2026-12-24",
-  "rejected": "business discovery: Graph API 400 Invalid user id"
- },
- "power.animation": {
+ "focus.visuals": {
   "checked": "2026-12-24",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  }
