@@ -8,7 +8,7 @@
   "created": "2026-12-24T03:06:48",
   "given_script": true,
   "ideaId": "story-why-you-explain-too-little",
-  "updated": "2026-12-24T03:34:42",
+  "updated": "2026-12-24T13:04:31",
   "title": "Why You Explain Too Little",
   "summary": "You tap a song on a table, expecting your friend to name it instantly, but they hear only random clicks.",
   "sources": [
@@ -28,10 +28,76 @@
   "privacy": "private",
   "publish_at": "2026-12-24T18:00:00Z",
   "ig_due": "2026-12-24T18:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-24T18:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "51535332967"
+  "media_run": "51535332967",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "544713431841568",
+        "title": "Lofi Street",
+        "artist": "bbox",
+        "url": "https://www.instagram.com/reels/audio/544713431841568/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "6649404295148094",
+        "title": "Lofi Sunset",
+        "artist": "Neko Fuzz",
+        "url": "https://www.instagram.com/reels/audio/6649404295148094/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "2477944699150252",
+        "title": "Peaceful Piano",
+        "artist": "Dr. Pheel",
+        "url": "https://www.instagram.com/reels/audio/2477944699150252/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "22 fitting tracks for a 44 s voice video, mood 'curious, calm, a little playful'"
+  },
+  "ig_media_id": "18149497108595929",
+  "ig_url": "https://www.instagram.com/reel/DhVzVBuvdRv/",
+  "fb_video_id": "2271442017112895",
+  "fb_url": "https://www.facebook.com/reel/2271442017112895"
 }
