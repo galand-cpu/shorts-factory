@@ -138,6 +138,35 @@ def keep_media(job_id: str) -> None:
     pipeline.save_job(job)
     with NEW_MEDIA.open("a", encoding="utf-8") as f:
         f.write(job_id + "\n")
+    checkpoint(job_id)
+
+
+def checkpoint(job_id: str) -> bool:
+    """Save the records to git RIGHT AFTER an upload. A run that is stopped later (3-hour limit, cancelled) used to lose
+    them, and the next run uploaded the same video again (4 copies of one CanPolymer Short on 2026-12-24)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("GITHUB_REF_NAME") != "main" or os.environ.get("TASK") == "test":
+        return False
+
+    def git(*a):
+        return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
+    git("config", "user.name", "factory-bot")
+    git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+    paths = [p for p in ("output", "topics", "brand/explain") if (ROOT / p).exists()]      # a missing path makes git add nothing at all
+    if git("add", "-A", *paths).returncode != 0:
+        log(f"could not stage {job_id}'s record; the end-of-run save tries again")
+        return False
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return True
+    git("commit", "-q", "-m", f"status: {job_id} uploaded (saved straight away, run {os.environ.get('GITHUB_RUN_ID', '')})")
+    for i in range(4):
+        r = git("pull", "-q", "--rebase", "--autostash", "-X", "theirs")
+        if r.returncode == 0 and git("push", "-q").returncode == 0:
+            log(f"saved {job_id} to the records")
+            return True
+        git("rebase", "--abort")
+        time.sleep(5 * (i + 1))
+    log(f"could not save {job_id} yet; the end-of-run save tries again")
+    return False
 
 
 # ------------------------------------------------------------------ posting times that learn
