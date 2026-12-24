@@ -1,0 +1,143 @@
+{
+  "slug": "what-a-year-of-quiet-days-actually-looks-like",
+  "title": "What a year of quiet days actually looks like",
+  "plot": "split film: Your day 365 starts. / Doubt whispers to quit here. / Most people leave now. / Suddenly everyone sees it. / What will you build?",
+  "summary": "Daily progress is too small to see for a long time, then suddenly everyone can see it.",
+  "description": "Small daily habits stay invisible until they suddenly become impossible to ignore.\n\nSave this for the day you need it.",
+  "tags": [
+    "habit",
+    "time",
+    "growth",
+    "change",
+    "focus"
+  ],
+  "brand": "mot",
+  "hook": "",
+  "people": {
+    "a": {
+      "name": "He"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Same hours each day. / Months passed without change. / Still looking the same. / Then the rise showed. / Your quiet work waits.",
+      "view": "film",
+      "items": []
+    }
+  ],
+  "film": {
+    "scene": "split",
+    "days": [
+      [
+        0,
+        1
+      ],
+      [
+        2.4,
+        1
+      ],
+      [
+        4.6,
+        60
+      ],
+      [
+        7.6,
+        200
+      ],
+      [
+        10.0,
+        330
+      ],
+      [
+        11.6,
+        364
+      ],
+      [
+        12.3,
+        365
+      ]
+    ],
+    "payoff": 12.3,
+    "merge": 14.3,
+    "stand": 15.0,
+    "final": 15.4,
+    "total": 18.4
+  },
+  "words": {
+    "open": "Your day 365 starts.",
+    "mid1": "Doubt whispers to quit here.",
+    "mid2": "Most people leave now.",
+    "pay": "Suddenly everyone sees it.",
+    "end": "What will you build?"
+  },
+  "sources": [],
+  "words_said": "Your day 365 starts. / Doubt whispers to quit here. / Most people leave now. / Suddenly everyone sees it. / What will you build?",
+  "ingredients": {
+    "format": "film",
+    "lesson": "invisible-gains",
+    "shape": "split",
+    "opener": "dark",
+    "cast": "he",
+    "place": "split",
+    "words_said": "Your day 365 starts. / Doubt whispers to quit here. / Most people leave now. / Suddenly everyone sees it. / What will you build?"
+  },
+  "editor": {
+    "send": 8,
+    "fits": 9,
+    "fresh": 8,
+    "turn": 9,
+    "hook": 9,
+    "tension": 9,
+    "reply": 9
+  },
+  "upgraded": {
+    "from": {
+      "open": "Same hours each day.",
+      "mid1": "Months passed without change.",
+      "mid2": "Still looking the same.",
+      "pay": "Then the rise showed.",
+      "end": "Your quiet work waits."
+    },
+    "date": "2026-12-24"
+  },
+  "texts": [
+    {
+      "k": "open",
+      "t": 0.15,
+      "d": 2.2,
+      "say": "Your day 365 starts.",
+      "y": 170
+    },
+    {
+      "k": "mid1",
+      "t": 5.0,
+      "d": 2.2,
+      "say": "Doubt whispers to quit here.",
+      "y": 170
+    },
+    {
+      "k": "mid2",
+      "t": 8.3,
+      "d": 2.0,
+      "say": "Most people leave now.",
+      "y": 170
+    },
+    {
+      "k": "pay",
+      "t": 12.5,
+      "d": 1.8,
+      "say": "Suddenly everyone sees it.",
+      "gold": true,
+      "y": 170
+    },
+    {
+      "k": "end",
+      "t": 14.9,
+      "d": 3.4,
+      "say": "What will you build?",
+      "gold": true,
+      "y": 170
+    }
+  ]
+}

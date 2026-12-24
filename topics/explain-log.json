@@ -110,5 +110,29 @@
 "pillar": "social life",
 "form": "short",
 "title": "Why Nobody Helps In A Crowd"
+},
+{
+"brand": "lab",
+"date": "2026-12-24",
+"topic": "cognitive-dissonance",
+"pillar": "decisions",
+"form": "long",
+"title": "Why Your Brain Constantly Lies To You"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-24",
+"topic": "drone-delivery",
+"pillar": "transport",
+"form": "short",
+"title": "Will Drones Really Deliver Your Packages?"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-24",
+"topic": "space-elevator",
+"pillar": "space",
+"form": "long",
+"title": "Could We Really Build An Elevator To Space?"
 }
 ]

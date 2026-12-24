@@ -1,0 +1,1500 @@
+{
+  "title": "Could We Really Build An Elevator To Space?",
+  "description": "Discover the incredible engineering dream of a space elevator and why we cannot build it just yet. Explore the physics, the history, and the futuristic materials that might one day make it real. Find out what stands between humanity and a direct ride to the stars.",
+  "tags": [
+    "space",
+    "elevator",
+    "science",
+    "future",
+    "physics",
+    "rockets",
+    "engineering",
+    "technology"
+  ],
+  "lines": [
+    {
+      "text": "Imagine stepping into an elevator and riding straight up to the stars without a single rocket.",
+      "view": "title",
+      "items": [
+        "Elevator To Space",
+        "rocket"
+      ],
+      "chapter": "The Ultimate Ride To Space",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It sounds like pure science fiction, but physicists have studied this idea for over a century.",
+      "view": "lab",
+      "items": [
+        "A century of big dreams"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could we actually build a cable stretching tens of thousands of kilometers into the sky?",
+      "view": "question",
+      "items": [
+        "Can we build a space elevator?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Today we look at the real science, the giant hurdles, and whether this dream will ever come true.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Is it possible?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about leaving Earth behind not in a burning explosion, but in a quiet glass cabin.",
+      "view": "globe",
+      "items": [
+        "The ultimate ride up"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Gravity holds us tight, but physics whispers that a different path is mathematically possible.",
+      "view": "scale",
+      "items": [
+        "Gravity",
+        "Orbit",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 1895, a visionary scientist looked at the stars and first described this impossible cable.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "First dreamed in 1895"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Konstantin Tsiolkovsky imagined a tower touching space, inspired by the Eiffel Tower in Paris.",
+      "view": "title",
+      "items": [
+        "Konstantin Tsiolkovsky imagined a tower touc"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The core concept is surprisingly simple, yet staggering in its sheer physical scale.",
+      "view": "icon",
+      "items": [
+        "star",
+        "The core concept is surprisingly simple,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You anchor a massive tether to the equator and spin it out far beyond our atmosphere.",
+      "view": "lab",
+      "items": [
+        "Anchored to the surface"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Centrifugal force keeps the cable taut, swinging it around the planet like a giant cosmic jump rope.",
+      "view": "globe",
+      "items": [
+        "Spinning with the planet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rockets are wildly expensive and burn insane amounts of fuel just to escape our atmosphere.",
+      "view": "title",
+      "items": [
+        "Rockets are wildly expensive and burn"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "An elevator would slash those costs, carrying cargo and people upward with electric power.",
+      "view": "steps",
+      "items": [
+        "battery|Power up",
+        "rocket|Skip fuel",
+        "star|Reach orbit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But before you pack your bags for orbit, we need to talk about the terrifying distance involved.",
+      "view": "question",
+      "items": [
+        "How long must the cable be?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A space elevator would need a cable about 36000 km long reaching geostationary orbit.",
+      "view": "stat",
+      "items": [
+        "36000 km",
+        "Length of the cable"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is nearly a tenth of the way to the Moon, hanging entirely by its own strength.",
+      "view": "globe",
+      "items": [
+        "Hanging in the void"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can we actually forge a material strong enough to survive this brutal cosmic test?",
+      "view": "person",
+      "items": [
+        "worried",
+        "Will the cable snap?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The astonishing idea of a space elevator was first described by Konstantin Tsiolkovsky in 1895.",
+      "view": "timeline",
+      "items": [
+        "1895|First described",
+        "Today|Still a dream"
+      ],
+      "chapter": "A Century Old Vision",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "He looked at the Eiffel Tower and wondered if a structure could reach high enough to connect the Earth directly to orbit.",
+      "view": "globe",
+      "items": [
+        "Reaching high into orbit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For decades, this concept remained a fascinating thought experiment for dreamers and early scientists.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "A ladder to the stars"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How would a structure of that immense scale even stay anchored in place against the pull of gravity?",
+      "view": "question",
+      "items": [
+        "How to anchor the sky?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about spinning a ball on a string. If you swing it fast enough, the string stays tight.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Centrifugal force"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A space elevator works the exact same way on a planetary scale.",
+      "view": "globe",
+      "items": [
+        "Spinning with the Earth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The anchor on Earth holds the bottom, while a massive counterweight far out in space pulls from the top.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Counterweight in orbit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Gravity and centrifugal force fight a constant tug of war across thousands of kilometers.",
+      "view": "scale",
+      "items": [
+        "Gravity pull",
+        "Orbital pull",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "On paper, the math actually checks out.",
+      "view": "title",
+      "items": [
+        "On paper, the math actually checks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tsiolkovsky proved that physics does not forbid us from building a road to the stars.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Physics allows it"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch that stopped engineers in their tracks for over a century.",
+      "view": "person",
+      "items": [
+        "worried",
+        "The major engineering wall"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No ordinary steel or titanium could ever support its own weight over that vast distance.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Materials break easily"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You need something impossibly light yet unfathomably strong.",
+      "view": "lab",
+      "items": [
+        "Searching for super materials"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could microscopic structures in a laboratory finally give us the miracle thread we desperately need?",
+      "view": "title",
+      "items": [
+        "Could microscopic structures in a laboratory"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine a cable stretching thirty six thousand kilometers straight up.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Reaching geostationary orbit above us"
+      ],
+      "chapter": "The 36,000 Kilometer Cable",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This colossal tether must reach all the way to geostationary orbit.",
+      "view": "globe",
+      "items": [
+        "Connecting the ground to space"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That distance is nearly a tenth of the way to the Moon.",
+      "view": "space",
+      "items": [
+        "moon",
+        "Almost ten percent of lunar distance"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do you keep such a massive structure from falling down?",
+      "view": "question",
+      "items": [
+        "How do you anchor orbit?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The bottom anchors firmly to the spinning Earth below.",
+      "view": "title",
+      "items": [
+        "The bottom anchors firmly to the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meanwhile the top acts as a heavy counterweight in space.",
+      "view": "space",
+      "items": [
+        "earth",
+        "A counterweight pulling from above"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Centrifugal force pulls the top outward to keep the cable taut.",
+      "view": "chart",
+      "items": [
+        "Tension|36000",
+        "Orbit|36000"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What kind of insane tension would this tether actually experience?",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Extreme physical stress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Gravity pulls down while orbital momentum pulls relentlessly up.",
+      "view": "scale",
+      "items": [
+        "Gravity Pull",
+        "Orbital Force",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This creates unimaginable stress at the deepest point of the line.",
+      "view": "stat",
+      "items": [
+        "36,000 km",
+        "Total length of the cable"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No conventional metal could ever survive these violent forces.",
+      "view": "title",
+      "items": [
+        "No conventional metal could ever survive"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The pull on the material would tear normal steel apart like paper.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Steel snaps under the weight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You need something so light yet so strong it sounds like fiction.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "A miraculous new material"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could scientists build this thread atom by tiny atom in a lab?",
+      "view": "lab",
+      "items": [
+        "Synthesizing advanced carbon structures"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us look at the tiny tubes that might save this dream.",
+      "view": "title",
+      "items": [
+        "Let us look at the tiny"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Here is the catch that breaks the engineering dream today.",
+      "view": "scale",
+      "items": [
+        "cable weight",
+        "cable strength",
+        "left"
+      ],
+      "chapter": "The Material Wall",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No material can yet be made strong and light enough for the job.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "not strong enough"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "At thousands of kilometers long, any normal steel cable fails fast.",
+      "view": "title",
+      "items": [
+        "At thousands of kilometers long, any"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It would snap under its own crushing weight in seconds.",
+      "view": "stat",
+      "items": [
+        "36,000 km",
+        "crushing weight limit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Carbon nanotubes are often suggested by researchers as the ultimate super material.",
+      "view": "title",
+      "items": [
+        "Carbon nanotubes are often suggested by"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can we manufacture these microscopic tubes in lengths long enough to build it?",
+      "view": "question",
+      "items": [
+        "Can we build long nanotubes?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us peer inside the laboratory to see how these tiny structures form.",
+      "view": "lab",
+      "items": [
+        "growing microscopic carbon tubes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A single sheet of carbon atoms rolls into a tiny cylinder.",
+      "view": "title",
+      "items": [
+        "A single sheet of carbon atoms"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These tubes boast stiffness that leaves steel far behind.",
+      "view": "versus",
+      "items": [
+        "bolt|steel",
+        "dna|nanotube"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet making them long enough remains a massive hurdle for science.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "too short right now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Most production methods yield fibers just a few centimeters long.",
+      "view": "stat",
+      "items": [
+        "36,000 km",
+        "needed cable length"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Growing a flawless strand across thousands of kilometers is pure science fiction today.",
+      "view": "space",
+      "items": [
+        "earth",
+        "flawless strand missing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "One tiny defect can ruin the strength of the entire tether.",
+      "view": "title",
+      "items": [
+        "One tiny defect can ruin the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The pull on the anchor point would tear our best materials apart.",
+      "view": "scale",
+      "items": [
+        "applied stress",
+        "material limit",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect decades of materials research before a prototype is ready.",
+      "view": "timeline",
+      "items": [
+        "2026|lab tests",
+        "2050|first prototypes",
+        "2100|real tests"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could a breakthrough in nanotechnology finally save the space elevator dream?",
+      "view": "question",
+      "items": [
+        "Will nanotechnology save the dream?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Right now, making perfect carbon nanotubes at a massive scale remains extremely difficult.",
+      "view": "lab",
+      "items": [
+        "Massive scale production is still hard"
+      ],
+      "chapter": "The Future Horizon",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every microscopic flaw in the structure drops the overall strength dramatically.",
+      "view": "title",
+      "items": [
+        "Every microscopic flaw in the structure"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect that until material science catches up, the space elevator stays on the drawing board.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Still on the drawing board"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Until then, rockets remain our only heavy gateway to the cosmos.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Rockets remain our only gateway"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could a completely different approach change the game entirely?",
+      "view": "question",
+      "items": [
+        "What other technologies might surprise us?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Some researchers look at revolutionary launch loops instead of vertical tethers.",
+      "view": "title",
+      "items": [
+        "Some researchers look at revolutionary launc"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Others dream of magnetically accelerated launch systems.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Others dream of magnetically accelerated"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The engineering challenges are immense, but human ambition has always pushed boundaries.",
+      "view": "globe",
+      "items": [
+        "Pushing human boundaries further"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about how impossible flight seemed just a few centuries ago.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Flight once seemed impossible"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every giant leap starts with a wild idea that sounds like pure science fiction.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Wild ideas spark innovation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The space elevator might take decades, or even a century, to finally become real.",
+      "view": "timeline",
+      "items": [
+        "2024|Today's limit",
+        "2100|Future elevator"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When it finally happens, it will completely transform how we live among the stars.",
+      "view": "title",
+      "items": [
+        "When it finally happens, it will"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Keep questioning the limits of what is possible today.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Always question the limits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The future of space travel is waiting for your generation to build it.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Your generation builds the future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and remember to subscribe for more tomorrow explained.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "space-elevator",
+  "pillar": "space",
+  "slug": "could-we-really-build-an-elevator-to-space",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "space-elevator",
+    "place": "space",
+    "opener": "title",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

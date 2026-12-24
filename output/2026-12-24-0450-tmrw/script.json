@@ -1,0 +1,269 @@
+{
+  "title": "Will Drones Really Deliver Your Packages?",
+  "lines": [
+    {
+      "text": "Imagine a package landing in your yard in minutes.",
+      "view": "city",
+      "items": [
+        "flying",
+        "Instant delivery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Drone delivery isn't a dream; it's already happening.",
+      "view": "icon",
+      "items": [
+        "drone",
+        "Drone Delivery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Since 2016, Zipline drones have delivered blood and medical supplies in Rwanda.",
+      "view": "globe",
+      "items": [
+        "Medical flights in Rwanda"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now, several companies are testing services across the US.",
+      "view": "city",
+      "items": [
+        "day",
+        "US delivery trials"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But there's a catch: why aren't they everywhere?",
+      "view": "question",
+      "items": [
+        "Why aren't they everywhere?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Battery range and bad weather can ground a fleet.",
+      "view": "list",
+      "items": [
+        "battery|Battery",
+        "cloud|Weather"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Strict safety rules also limit their flight paths.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Safety Rules"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And imagine the noise of thousands of buzzing rotors.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "So noisy!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect a gradual shift to your doorstep.",
+      "view": "timeline",
+      "items": [
+        "2016|Zipline",
+        "Future|Your home"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The technology is ready, but the laws are catching up.",
+      "view": "scale",
+      "items": [
+        "Tech",
+        "Laws",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your porch is the final frontier. Follow for more future tech.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Drone delivery is already saving lives in some countries. Here is why it hasn't reached your front door yet.",
+  "tags": [
+    "drones",
+    "delivery",
+    "technology",
+    "aviation",
+    "future",
+    "logistics"
+  ],
+  "brand": "tmrw",
+  "explain": "short",
+  "topic": "drone-delivery",
+  "pillar": "transport",
+  "slug": "will-drones-really-deliver-your-packages",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 8,
+    "pictures": 7,
+    "payoff": 7
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "drone-delivery",
+    "place": "transport",
+    "opener": "city",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "pull_reveal",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}

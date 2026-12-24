@@ -1,0 +1,32 @@
+{
+  "job_id": "2026-12-24-0352",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "4D64EA",
+  "created": "2026-12-24T03:52:39",
+  "given_script": false,
+  "updated": "2026-12-24T03:56:03",
+  "title": "Recycled vs Virgin Resin Tensile Strength",
+  "summary": "Comparing mechanical property retention between virgin and recycled polymer grades for manufacturing.",
+  "sources": [
+    "resin supplier technical data sheets",
+    "ASTM D638 test standards"
+  ],
+  "slug": "recycled-vs-virgin-resin-tensile-strength",
+  "duration_s": 35.0,
+  "lufs": -12.0,
+  "scheduled": true,
+  "youtube_id": "nlOXvumBIX4",
+  "youtube_url": "https://youtube.com/shorts/nlOXvumBIX4",
+  "privacy": "private",
+  "publish_at": "2026-12-24T17:00:00Z",
+  "ig_due": "2026-12-24T17:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-24T17:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "51535332967"
+}
