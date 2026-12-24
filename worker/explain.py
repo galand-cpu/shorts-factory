@@ -81,7 +81,9 @@ standard or typical range); never quote prices, never name a competitor, never p
 SEARCH_RULES = """SEARCH MODE (buyers and engineers):
 - The title answers a real search: plain words, the key term in the first 40 characters, no clickbait. It may keep curiosity ("... and why it matters").
 - First line: one real plant or buying problem in under 2 seconds (a rejected lot, a cracked part, a quote that hides freight), then answer the title's question.
-- Teach the answer clearly: what it is, why it happens, what to check or ask the supplier. A buyer should be able to act on it today.
+- Teach the answer clearly: what it is, why it happens, what to check. A buyer should be able to act on it today.
+- Land a memorable rule of thumb before the end line (e.g. "Same MFI number, different test? Different resin."). Never end on "call your supplier" or "contact us".
+- Pick icons that are the thing itself: pellets, bag, molder, bottle, cap, film, pipe, truck, thermo, certificate. If no icon fits, use a title card with the words.
 - Never quote prices, never name or criticise a competitor, never promise a property for a specific grade, never call any material "safe" or "food-safe" without the certification behind it.
 - "description": first sentence repeats the question and gives the short answer in plain words (it shows in search results).
 """
@@ -344,7 +346,8 @@ biggest channels in this niche, 5 = average YouTube. Score this {s['explain']} v
 hook: would a scrolling teenager stop in the first 2 seconds and keep watching? clear: does the viewer understand WHY, heard once?
 true: is every claim accurate and fairly stated (no invented studies or numbers, predictions marked as predictions)?
 pictures: does the picture in [brackets] on every line show what that line says? A picture from another subject (a robot in a medicine
-video) or a vague one counts against it. List the line numbers of wrong or vague pictures in wrong_pictures.
+video) or a vague one counts against it. List the line numbers of wrong or vague pictures in wrong_pictures. The last line's [end] picture is the channel's
+animated end card by design: never count it as empty or wrong.
 payoff: is there a real twist or surprise in the middle, and does the last spoken line land a memorable takeaway?
 Use these facts as ground truth:
 {json.dumps(topic.get('facts', []))}
