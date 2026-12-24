@@ -1,1 +1,1 @@
-write:cpf:short
+ci/sample-cpf.json

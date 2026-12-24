@@ -93,3 +93,10 @@ try:
 except RuntimeError:
     pass
 print("CanPolymer icons + keep-best-draft: all checks passed")
+
+# CanPolymer's look never shows another channel's name (sample 5 had "TOMORROW EXPLAINED" on the badge and end card)
+skin_js = (ROOT / "brand/story/cpfx.js").read_text(encoding="utf-8")
+import re as _re
+assert not _re.search(r"(?i)tomorrow|the future|mind lab", skin_js), "another channel's branding in cpfx.js"
+assert "CANPOLYMER" in skin_js and "icon('pellets'" in skin_js
+print("CanPolymer branding only: all checks passed")

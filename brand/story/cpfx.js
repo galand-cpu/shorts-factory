@@ -57,12 +57,12 @@ const SK={
     let sc=Math.min(1,960/tot),x=W/2-tot*sc/2;hold(()=>{c.translate(0,y);c.scale(sc,sc);x/=sc;c.textBaseline='middle';c.textAlign='left';
       up.forEach((w,n)=>{c.fillStyle=n==a?TMC.b:n<a?'#F3F0E8':'rgba(243,240,232,.5)';if(n==a)glowT(w,x,0,TMC.b,22);else c.fillText(w,x,0);x+=wd[n]+sp})})},
   handle(t){hold(()=>{c.globalAlpha=.75;c.fillStyle=TMC.b;c.font=`700 ${PORT?28:24}px "Montserrat"`;c.textAlign=PORT?'center':'left';c.textBaseline='middle';
-    c.fillText('◆ TOMORROW EXPLAINED',PORT?W/2:70,PORT?150:56)})},
+    c.fillText('◆ CANPOLYMER',PORT?W/2:70,PORT?150:56)})},
   chapter(title,n,a){if(a<=0)return;hold(()=>{c.globalAlpha=a;const x=110,y=120;c.fillStyle=TMC.b;c.font='700 30px "Montserrat"';c.textAlign='left';c.textBaseline='middle';
     c.fillText('CHAPTER '+String(n).padStart(2,'0'),x,y);SK.ink([[x,y+30],[x+700*a,y+30]],1,TMC.b,3);c.fillStyle='#F3F0E8';c.font='700 66px Montserrat';glowT(String(title).toUpperCase(),x,y+90,'rgba(255,211,77,.5)')})},
-  endcard(k){const y0=BY-BS*.18;SK.halo(BX,y0,BS*.2,k);icon('atom',BX,y0,BS*.3,cl(k/1.2),{line:TMC.b});
-    SK.write('TOMORROW EXPLAINED',BX,BY+BS*.2,PORT?100:110,'#F3F0E8',cl((k-.5)/.7),{font:`700 ${PORT?100:110}px Montserrat`,max:BOX.w*.95});
-    SK.write('SUBSCRIBE: THE FUTURE, EXPLAINED',BX,BY+BS*.32,PORT?36:40,TMC.b,cl((k-1)/.6),{font:`700 ${PORT?36:40}px "Montserrat"`,max:BOX.w*.95})},
+  endcard(k){const y0=BY-BS*.18;SK.halo(BX,y0,BS*.2,k);icon('pellets',BX,y0,BS*.3,cl(k/1.2),{line:TMC.b});
+    SK.write('CANPOLYMER',BX,BY+BS*.2,PORT?100:110,'#F3F0E8',cl((k-.5)/.7),{font:`700 ${PORT?100:110}px Montserrat`,max:BOX.w*.95});
+    SK.write('PP & PE RESIN, EXPLAINED  |  CANPOLYMER.COM',BX,BY+BS*.32,PORT?36:40,TMC.b,cl((k-1)/.6),{font:`700 ${PORT?36:40}px "Montserrat"`,max:BOX.w*.95})},
   over(t,i){const l=LN[i];if(/city|globe|end/.test(l.view))return;hold(()=>{c.globalAlpha=.5;SK.over2(1)})},
   views:{
     dna(k,l,i,D){const it=items(l),mode=String(it[0]||'spin').toLowerCase(),cap=it[1]||'',n=PORT?16:22,len=PORT?BOX.h*.78:BOX.w*.86,amp=PORT?BOX.w*.2:BOX.h*.24,ph=k*1.6,cx=BX,cy=PORT?BY-BS*.02:BY-BS*.04;
