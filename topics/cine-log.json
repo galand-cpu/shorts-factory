@@ -487,5 +487,34 @@
 "dissolve",
 "iris"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-eye-contact-feels-so-intense",
+"cam": [
+"crash",
+"truck",
+"push_detail",
+"truck",
+"push_detail",
+"truck",
+"push_detail",
+"truck",
+"push_detail",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"slide",
+"zoom",
+"slide",
+"smash",
+"zoom",
+"iris",
+"slide",
+"zoom",
+"dissolve",
+"zoom"
+]
 }
 ]
