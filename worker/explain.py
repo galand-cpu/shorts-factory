@@ -334,6 +334,9 @@ def _true_numbers(s: dict, topic: dict) -> None:
             l["view"], l["items"] = "title", [head[:44]]
 
 
+HOOK_TEST = {"cpf": "would a plastics buyer or engineer who searched this question click it and keep watching, because the first line names their real problem and the answer comes fast? Calm and clear is right for this audience; hype is wrong."}
+
+
 def critic(s: dict, brand: str, topic: dict, ask) -> tuple[int, list[str]]:
     """A second read: facts, the hook and the payoff. Returns (score 1-10, problems)."""
     STR = {"type": "STRING"}
@@ -343,7 +346,7 @@ def critic(s: dict, brand: str, topic: dict, ask) -> tuple[int, list[str]]:
     script = "\n".join(f"{n + 1}. [{l['view']}: {' / '.join(l['items'])}] {l['text']}" for n, l in enumerate(s["lines"]))
     text = f"""You are the toughest editor of {BRANDS[brand]['name']}, grading for an A+ standard: 8 = as good as the best videos of the
 biggest channels in this niche, 5 = average YouTube. Score this {s['explain']} video script 1-10 on:
-hook: would a scrolling teenager stop in the first 2 seconds and keep watching? clear: does the viewer understand WHY, heard once?
+hook: {HOOK_TEST.get(brand, "would a scrolling teenager stop in the first 2 seconds and keep watching?")} clear: does the viewer understand WHY, heard once?
 true: is every claim accurate and fairly stated (no invented studies or numbers, predictions marked as predictions)?
 pictures: does the picture in [brackets] on every line show what that line says? A picture from another subject (a robot in a medicine
 video) or a vague one counts against it. List the line numbers of wrong or vague pictures in wrong_pictures. The last line's [end] picture is the channel's
