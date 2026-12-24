@@ -7,7 +7,7 @@
   "approve_code": "4D64EA",
   "created": "2026-12-24T03:52:39",
   "given_script": false,
-  "updated": "2026-12-24T03:56:03",
+  "updated": "2026-12-24T12:05:01",
   "title": "Recycled vs Virgin Resin Tensile Strength",
   "summary": "Comparing mechanical property retention between virgin and recycled polymer grades for manufacturing.",
   "sources": [
@@ -23,10 +23,76 @@
   "privacy": "private",
   "publish_at": "2026-12-24T17:00:00Z",
   "ig_due": "2026-12-24T17:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-24T17:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "51535332967"
+  "media_run": "51535332967",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "326419273084628",
+        "title": "Revival",
+        "artist": "Austin Cannon",
+        "url": "https://www.instagram.com/reels/audio/326419273084628/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "1579921342191993",
+        "title": "Motive (Instrumental)",
+        "artist": "Giulio Cercato",
+        "url": "https://www.instagram.com/reels/audio/1579921342191993/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "7922415871205451",
+        "title": "Island Time (feat. DSD)",
+        "artist": "The K Club",
+        "url": "https://www.instagram.com/reels/audio/7922415871205451/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "11 fitting tracks for a 35 s voice video, mood 'focused, documentary, quiet tension'"
+  },
+  "ig_media_id": "18670119838063838",
+  "ig_url": "https://www.instagram.com/reel/DhVsihkhgMg/",
+  "fb_video_id": "1664588611333503",
+  "fb_url": "https://www.facebook.com/reel/1664588611333503"
 }
