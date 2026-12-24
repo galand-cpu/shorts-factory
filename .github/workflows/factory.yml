@@ -109,11 +109,11 @@ jobs:
           rm -rf config/secrets
           git config user.name "factory-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A output topics
+          git add -A output topics brand/explain      # brand/explain: the topic banks that research grows
           git diff --cached --quiet && exit 0
           git commit -q -m "status: $TASK run ${{ github.run_id }}"
           for i in 1 2 3 4 5; do
-            git pull -q --rebase -X theirs && git push -q && exit 0
+            git pull -q --rebase --autostash -X theirs && git push -q && exit 0      # --autostash: other changed files no longer block the save (bug 2026-12-24: a film stayed in stock and posted twice)
             sleep $((i * 7))
           done
           exit 1
