@@ -1,0 +1,299 @@
+[
+ {
+  "title": "The Energy of Survival",
+  "angle": "A comparison of how different mentalities (Motivation, Discipline, Obsession) deplete their user while facing a crisis.",
+  "why": "Videos comparing these mentalities in survival scenarios (E2, E7, E14, E15) have garnered tens of millions of views.",
+  "audience": "People struggling to maintain long-term consistency.",
+  "hooks": [
+   "Motivation burns bright, but it burns out.",
+   "One is a spark, one is a fire, and one is a wildfire."
+  ],
+  "story": "A stick figure uses Motivation to run fast but collapses; another uses Obsession to run wildly but loses their way; a third uses Discipline to maintain a steady, unstoppable pace.",
+  "format": "Stick-figure animation.",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
+    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
+    "date": "2026-12-13",
+    "metrics_verified": {
+     "viewCount": 56517739,
+     "likeCount": 342574,
+     "commentCount": 2628
+    }
+   },
+   {
+    "id": "E7",
+    "source": "youtube",
+    "title": "Discipline VS Motivation VS Obsession: Who Digs Out Of The Polar Bear Cave First 🐻‍❄️ #discipline",
+    "url": "https://www.youtube.com/watch?v=4CtfvWWdB7E",
+    "date": "2026-12-17",
+    "metrics_verified": {
+     "viewCount": 17665428,
+     "likeCount": 112564,
+     "commentCount": 642
+    }
+   },
+   {
+    "id": "E14",
+    "source": "youtube",
+    "title": "Motivation vs Discipline vs Obsession: Who Can Escape The T-Rex First 🦖🚤 #motivation #discipline",
+    "url": "https://www.youtube.com/watch?v=T52FZYDAODs",
+    "date": "2026-12-12",
+    "metrics_verified": {
+     "viewCount": 11370555,
+     "likeCount": 116054,
+     "commentCount": 3064
+    }
+   },
+   {
+    "id": "E15",
+    "source": "youtube",
+    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
+    "url": "https://www.youtube.com/watch?v=tLau1YR0yQE",
+    "date": "2026-12-18",
+    "metrics_verified": {
+     "viewCount": 11317640,
+     "likeCount": 79192,
+     "commentCount": 803
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 96871362,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 4,
+   "evidence": 10,
+   "fit": 4
+  },
+  "editor_note": "Breaks the one-person format and needs dialogue to distinguish three mentalities.",
+  "reason": "below 7: original 4, fit 4"
+ },
+ {
+  "title": "The Unseen Comeback",
+  "angle": "Focusing on the lonely, repetitive, and unglamorous work of recovery rather than the moment of victory.",
+  "why": "Recent news (E23, E27, E29) highlights significant athletic comebacks from major injuries, emphasizing the struggle.",
+  "audience": "Individuals facing setbacks, injuries, or failures.",
+  "hooks": [
+   "The comeback isn't the trophy.",
+   "It's the thousand steps no one saw."
+  ],
+  "story": "A stick figure falls from a height and, instead of a montage of winning, we see the slow, grueling, and repetitive daily grind of rebuilding strength.",
+  "format": "Stick-figure animation.",
+  "evidence": [
+   {
+    "id": "E23",
+    "source": "google_news",
+    "title": "Beau Greaves close to World Championship history after comeback: ‘I will never forget this feeling’ - The Athletic - The",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYjFVOU5MZjRfVGNmem9hTWxOU3VQcURla0NWcmZkWHBseG1MQTc2eVNFcjBmbENValBjUU9zVlhoUGRPU2haV3R0bnVibDBQWG9kaS1JMkdaQ2dSNWNydm9qY2hSOEotdF82clFhc3ZvWGh3blhUQm5zV2k1czVDMUtRNlE2QTZhMy1aSWpMb0xKcG5S?oc=5",
+    "date": "2026-12-20",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E27",
+    "source": "google_news",
+    "title": "Caudery confirmed for Madrid on her comeback from injury - European Athletics",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHVoRmd1c3RWX3F3X1R2dW1YZXdTTHp0QndDakk3LVdaaVdyQlJwQ3RmMng4WW1LaHAwMGhxaXVBVTExZ1A1LW5SODE1LUZzUHMyYWl4N2ROQVJYQ1prUVZSU2ZPeEJEbFY1M2lRQWZtRElQZi01N08wQ1hjdDhkV1hDdlN2N3BoWXNsbENEc1d6ekRfdEdWNVB5UldxUC1O?oc=5",
+    "date": "2026-12-18",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E29",
+    "source": "google_news",
+    "title": "Lauren Macuga Wins St. Moritz Super-G in Remarkable Comeback From ACL Injury - Ski Racing Media",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOekFGeXBEOG1OUGt2SUpXTGw5aU9iRDBsbUR0R0hqT0U3c0VlU2RDNWtDUU9WczV0OTlaQjlyZmVrZzZoWGNGQTNPX0ctRmNXdU9OZnR4WjI0RW1jZ2k3VDJOWmZBejdhXzFlSXFzWTNSQkppalRrUWsxQXlCQ1FxX01mV3AwSFVmdXJpa3BseEFIU1VCWmNyTnRaOFFNXzQ?oc=5",
+    "date": "2026-12-24",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 6,
+   "original": 7,
+   "evidence": 5,
+   "fit": 9
+  },
+  "editor_note": "Strong visual storytelling but lacks viral evidence.",
+  "reason": "below 7: hook 6, evidence 5"
+ },
+ {
+  "title": "The Digital Guilt Trip",
+  "angle": "How the obsession with tracking progress (steps, calories, habits) can trigger stress and sabotage actual growth.",
+  "why": "Studies (E34, E38) suggest fitness trackers can turn healthy habits into sources of guilt and stress.",
+  "audience": "Self-improvement enthusiasts who feel burnt out by habit-tracking apps.",
+  "hooks": [
+   "Stop counting steps. Start moving.",
+   "Your tracker is making you quit."
+  ],
+  "story": "A stick figure becomes increasingly paralyzed and anxious by a digital counter that demands perfection, eventually stopping all movement because they missed a goal.",
+  "format": "Stick-figure animation.",
+  "evidence": [
+   {
+    "id": "E34",
+    "source": "google_news",
+    "title": "Fitness trackers can turn healthy habits into a source of guilt and stress - Earth.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3FaV2NDdkFXb3NUR1RpR2JFWWh2VUdUbmhVWTRKT05wUEhqOHo2Ui1kRzk1OUZXVWJpM1FWM0VQckphQVRJSkJiZmh3WGxVelRENUUyRUpPeGlSWlRVTHpXb0U0c3A2TUhITzVhTDluWm81dllrRXhWRHd3ZzRuejV2YlFsQzhqM19vNjdDRHJDNXNaTjJ6c3JvVGlBd1A0TGtVM25mWFp0STg?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E38",
+    "source": "google_news",
+    "title": "Forgetting Her Fitbit ‘Ruined My Whole Weekend’l: When Step Goals Take Over - StudyFinds",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMXpqOEJEVktQMW1LUkpIZjBHTldXMnZXWFM2Ukd0Z0JSVm1LTFlTVE1pTkZsQVdSRmUxWEx0cU8zWm1SSmpjVXlUYU1jazVFZE9MQ0lqaFMyUEE?oc=5",
+    "date": "2026-12-24",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 8,
+   "evidence": 5,
+   "fit": 8
+  },
+  "editor_note": "Fresh angle but does not align with the provided checked facts.",
+  "reason": "below 7: evidence 5"
+ },
+ {
+  "title": "The Architect of Limits",
+  "angle": "Visualizing how procrastination and 'waiting for perfection' act as the bricks of a mental prison.",
+  "why": "E5 discusses mentalities stuck in prison, and E13/E20 focus on procrastination and waiting for perfection.",
+  "audience": "Procrastinators and perfectionists.",
+  "hooks": [
+   "The bars aren't made of iron.",
+   "You built this prison one 'tomorrow' at a time."
+  ],
+  "story": "A stick figure tries to step forward but is blocked by invisible walls built from bricks labeled 'Not Ready' and 'Perfect.'",
+  "format": "Stick-figure animation.",
+  "evidence": [
+   {
+    "id": "E5",
+    "source": "youtube",
+    "title": "Mentalities Stuck In Prison: Who Escapes First? #shorts",
+    "url": "https://www.youtube.com/watch?v=oKhoUx_J-KQ",
+    "date": "2026-12-02",
+    "metrics_verified": {
+     "viewCount": 30927874,
+     "likeCount": 299634,
+     "commentCount": 3442
+    }
+   },
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "Waiting for Perfect vs Just Starting 🎨 #motivation #discipline #animation",
+    "url": "https://www.youtube.com/watch?v=IeByfuUX1dg",
+    "date": "2026-12-03",
+    "metrics_verified": {
+     "viewCount": 14130463,
+     "likeCount": 52037,
+     "commentCount": 375
+    }
+   },
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-23",
+    "metrics_verified": {
+     "views_last_7_days": 2690,
+     "daily_avg_before": 424
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 45058337,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 9,
+   "fit": 9
+  },
+  "editor_note": "Perfect alignment between visual metaphor, evidence, and lesson.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Patience Dividend",
+  "angle": "Reframing patience not as waiting, but as a strategic tool for long-term acquisition.",
+  "why": "E36 cites Benjamin Franklin's principle that patience allows one to have whatever they will.",
+  "audience": "People feeling discouraged by slow progress.",
+  "hooks": [
+   "Patience isn't waiting.",
+   "It's how you handle the wait."
+  ],
+  "story": "Two stick figures plant seeds; one digs them up daily to check for growth and fails, while the other keeps watering despite seeing nothing until a forest appears.",
+  "format": "Stick-figure animation.",
+  "evidence": [
+   {
+    "id": "E36",
+    "source": "google_news",
+    "title": "Benjamin Franklin, politician and inventor: “He that can have patience can have what he will” - MARCA",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbVEzUURnaUNZa1dWRk4xNHkxTE5GaHBEUDd6M2NtWGp3ZDR3UFFwZXk4SndPTUtXbC0xTGdtZlFkQ1IyV041MGhEU2FHVlRLN1NnaFZZNDdPMzlVVHlBSnNuNzNJNGEtd2pUREN6SVNaM3NzVzM0VU9nS09KMnNCbVduSlJYdlFMLVlzakZhMjNGTG8yTDZ0Z1hMaDdDUDNsaEZBX2FLQy1PX3hlWFJTNklXNzM1Z3FDRTRMcVRxQmNuVjFJd0hkRWQ4UVdvUUowT1ZCR3ZSUGxKTVBNRHg5RDhFR2NJcmvSAecBQVVfeXFMTTU3eG1MN1E2NG5MUzAza010eDBRelk1WVdJUnA0TTdYTmExaGFzVFRveWdlR3BxUHFSZkdUUHJFTHoxQ3plNVRvSmVzT24ySTJSdnRnVkhORTZZemFZR3ZhVnp2ZVpORDV5VllzbFVVWkk4NWhPTVBGY3VaM3cxX2ozWUdTaUk3SXBlaXQ2cjZ1aHhQY1dJM1BaSnNuU3RucWNSRkw1aktGeUJMY0pHa1JZemdvUGJ2bDgxTFl4WnhwWXR3d0w2N2drU2NyQml1by02V01CM0xiU284WmFSSFBFNnJjRmM0?oc=5",
+    "date": "2026-12-20",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "mot",
+  "marks": {
+   "relevance": 6,
+   "hook": 5,
+   "original": 3,
+   "evidence": 5,
+   "fit": 6
+  },
+  "editor_note": "Overused seed metaphor and breaks the one-person format.",
+  "reason": "below 7: relevance 6, hook 5, original 3, evidence 5, fit 6"
+ }
+]

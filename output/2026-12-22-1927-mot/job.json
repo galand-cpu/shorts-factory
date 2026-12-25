@@ -8,7 +8,7 @@
   "created": "2026-12-22T19:27:38",
   "given_script": true,
   "ideaId": "story-walking-into-the-dark",
-  "updated": "2026-12-22T19:32:57",
+  "updated": "2026-12-23T18:01:34",
   "title": "Walking into the Dark",
   "summary": "The road you build by going first becomes easier for the people behind you.",
   "sources": [],
@@ -26,10 +26,76 @@
   "privacy": "private",
   "publish_at": "2026-12-23T23:00:00Z",
   "ig_due": "2026-12-23T23:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-23T23:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "51198540282"
+  "media_run": "51198540282",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "4650417888346814",
+        "title": "Blue Danube",
+        "artist": "Mike Block",
+        "url": "https://www.instagram.com/reels/audio/4650417888346814/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "1372666635060078",
+        "title": "Breathtaker",
+        "artist": "Giulio Cercato",
+        "url": "https://www.instagram.com/reels/audio/1372666635060078/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "1013491503978128",
+        "title": "Movie Magic",
+        "artist": "Global Genius",
+        "url": "https://www.instagram.com/reels/audio/1013491503978128/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "10 fitting tracks for a 21 s wordless video, mood 'emotional, rising, hopeful'"
+  },
+  "ig_media_id": "18129751891722009",
+  "ig_url": "https://www.instagram.com/reel/DhTwjhdT7bq/",
+  "fb_video_id": "1013428928093027",
+  "fb_url": "https://www.facebook.com/reel/1013428928093027"
 }

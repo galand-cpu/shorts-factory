@@ -1,0 +1,287 @@
+{
+  "title": "Why Naming Your Feelings Actually Calms You Down",
+  "lines": [
+    {
+      "text": "Ever noticed how just saying you are stressed makes it hurt less?",
+      "view": "question",
+      "items": [
+        "Why naming emotions calms you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain holds a secret alarm system for every bad mood.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Brain alarm"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When a dark wave hits, you usually just try to push it away.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Go away!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But a famous 2007 UCLA study by Lieberman found something wild.",
+      "view": "icon",
+      "items": [
+        "book",
+        "UCLA study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you put your emotion into words, something shifts.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Putting feelings in words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists watched brains light up during a simple picture test.",
+      "view": "title",
+      "items": [
+        "Scientists watched brains light up during"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Just naming the feeling actually shrank activity in the amygdala.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Amygdala calms down"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This trick is called affect labelling in psychology.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Affect labelling"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of fighting the storm, you give it a tiny tag.",
+      "view": "versus",
+      "items": [
+        "shield|Fight it",
+        "|Name it"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It tames the beast by dragging it into the light.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Taming the beast"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time you feel overwhelmed, just name it and watch what happens.",
+      "view": "person",
+      "items": [
+        "calm",
+        "I feel anxious"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Try this today and follow for more brain secrets.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover the surprising neuroscience behind why simply naming your emotions helps calm your brain. Learn how a simple mental trick can take the edge off stress.",
+  "tags": [
+    "psychology",
+    "emotions",
+    "brain",
+    "mind",
+    "habits",
+    "science"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "name-the-feeling",
+  "pillar": "emotions",
+  "slug": "why-naming-your-feelings-actually-calms-you-down",
+  "marks": {
+    "hook": 8,
+    "clear": 9,
+    "true": 10,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "name-the-feeling",
+    "place": "emotions",
+    "opener": "question",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

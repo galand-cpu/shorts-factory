@@ -1,6 +1,6 @@
 {
  "page": "mot",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "profile": {
   "niche": "motivation",
   "sub_niche": "motivation, discipline, confidence, consistency, resilience, self-improvement and personal development (almost wordless stick-figure films)",
@@ -18,30 +18,30 @@
  ],
  "top_audio": [
   {
-   "audio_id": "4650417888346814",
-   "key": "4650417888346814",
-   "score": 2.0,
-   "title": "Blue Danube",
-   "artist": "Mike Block",
+   "audio_id": "4222440554715903",
+   "key": "4222440554715903",
+   "score": 2.2,
+   "title": "Christmas Cheer",
+   "artist": "Mandy Madison",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/4650417888346814/",
+   "url": "https://www.instagram.com/reels/audio/4222440554715903/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 213,
+   "seconds": 207,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1372666635060078",
-   "key": "1372666635060078",
-   "score": 2.0,
-   "title": "Breathtaker",
-   "artist": "Giulio Cercato",
+   "audio_id": "2260124787862624",
+   "key": "2260124787862624",
+   "score": 2.2,
+   "title": "Funny Screaming Santa Is Coming shorts",
+   "artist": "Con Ech Xanh",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1372666635060078/",
+   "url": "https://www.instagram.com/reels/audio/2260124787862624/",
    "sources": [
     "instagram_audio_api"
    ],
@@ -49,143 +49,143 @@
    "competitor_reels": 0,
    "seconds": 60,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1013491503978128",
-   "key": "1013491503978128",
-   "score": 2.0,
-   "title": "Movie Magic",
-   "artist": "Global Genius",
+   "audio_id": "675991622951253",
+   "key": "675991622951253",
+   "score": 2.2,
+   "title": "Back In Black",
+   "artist": "AC/DC",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1013491503978128/",
+   "url": "https://www.instagram.com/reels/audio/675991622951253/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 179,
+   "seconds": 256,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "497518643975940",
-   "key": "497518643975940",
-   "score": 2.0,
-   "title": "We Fly High",
-   "artist": "Giulio Cercato",
+   "audio_id": "1504185981592554",
+   "key": "1504185981592554",
+   "score": 2.2,
+   "title": "The End Of The World (From “Avengers: Doomsday”)",
+   "artist": "SIENNA SPIRO",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/497518643975940/",
+   "url": "https://www.instagram.com/reels/audio/1504185981592554/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 161,
+   "seconds": 171,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1866485437031985",
-   "key": "1866485437031985",
-   "score": 2.0,
-   "title": "Understory",
-   "artist": "Ross Lara",
+   "audio_id": "2134199177972212",
+   "key": "2134199177972212",
+   "score": 2.2,
+   "title": "It’s the Most Wonderful Time of the Year",
+   "artist": "Coco Jones",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1866485437031985/",
+   "url": "https://www.instagram.com/reels/audio/2134199177972212/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 318,
+   "seconds": 160,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1540755600953104",
-   "key": "1540755600953104",
-   "score": 2.0,
-   "title": "Stardust (Instrumental)",
-   "artist": "Giulio Cercato",
+   "audio_id": "2367251460775263",
+   "key": "2367251460775263",
+   "score": 2.2,
+   "title": "Phantom Ferrari",
+   "artist": "Sidhu Moose Wala, Intense",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1540755600953104/",
+   "url": "https://www.instagram.com/reels/audio/2367251460775263/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 142,
+   "seconds": 288,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "9513789255356881",
-   "key": "9513789255356881",
-   "score": 2.0,
-   "title": "Power On (Instrumental)",
-   "artist": "Giulio Cercato",
+   "audio_id": "1398377865561423",
+   "key": "1398377865561423",
+   "score": 2.2,
+   "title": "Santa Mouse",
+   "artist": "T. Kyle",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/9513789255356881/",
+   "url": "https://www.instagram.com/reels/audio/1398377865561423/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 117,
+   "seconds": 168,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "2569981020089689",
-   "key": "2569981020089689",
-   "score": 2.0,
-   "title": "Momentum Rising",
-   "artist": "Auralux",
+   "audio_id": "3834193213473810",
+   "key": "3834193213473810",
+   "score": 2.2,
+   "title": "Challa - Spotify Singles",
+   "artist": "Gurdas Maan, Diljit Dosanjh, Ikky",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/2569981020089689/",
+   "url": "https://www.instagram.com/reels/audio/3834193213473810/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 62,
+   "seconds": 284,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1140588937751449",
-   "key": "1140588937751449",
-   "score": 2.0,
-   "title": "New Horizons",
-   "artist": "Giulio Cercato",
+   "audio_id": "2163179481237121",
+   "key": "2163179481237121",
+   "score": 2.2,
+   "title": "Santa Baby",
+   "artist": "Eartha Kitt",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1140588937751449/",
+   "url": "https://www.instagram.com/reels/audio/2163179481237121/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 145,
+   "seconds": 171,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "473815599863496",
-   "key": "473815599863496",
-   "score": 2.0,
-   "title": "Glass Piano",
-   "artist": "Ella Joy Meir",
+   "audio_id": "2032648740786857",
+   "key": "2032648740786857",
+   "score": 2.2,
+   "title": "SOMETHING LOVELY",
+   "artist": "Zuze",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/473815599863496/",
+   "url": "https://www.instagram.com/reels/audio/2032648740786857/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 165,
+   "seconds": 237,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   }
  ],
  "emerging": [],
@@ -203,7 +203,7 @@
    "url": "https://www.instagram.com/reel/Df6d-qJoO8R/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18655088005050619",
@@ -216,7 +216,7 @@
    "url": "https://www.instagram.com/reel/DgrXdO7oZ9y/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18130825822657856",
@@ -229,7 +229,7 @@
    "url": "https://www.instagram.com/reel/DgErhXUIVXy/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18101260196425366",
@@ -242,7 +242,7 @@
    "url": "https://www.instagram.com/reel/Df1ZX0Ko6O6/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18142566043758305",
@@ -255,7 +255,7 @@
    "url": "https://www.instagram.com/reel/DgHRXGhI725/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18032908172702461",
@@ -268,7 +268,7 @@
    "url": "https://www.instagram.com/reel/DhNjOubosqr/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18151366369599034",
@@ -281,7 +281,7 @@
    "url": "https://www.instagram.com/reel/DgMaWhpovQ9/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18079815290723995",
@@ -294,7 +294,7 @@
    "url": "https://www.instagram.com/reel/DgO2tkfo8AX/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18143019013729599",
@@ -307,7 +307,7 @@
    "url": "https://www.instagram.com/reel/DhFMj9tofDy/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "18113558405231854",
@@ -320,15 +320,15 @@
    "url": "https://www.instagram.com/reel/DfzLpGsILuM/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 1 open with a question, 0 with a number, 6 speak to 'you'",
-  "pattern: Use statistical improbability to emphasize the rarity or significance of an occurrence.",
-  "pattern: Ask the viewer to identify someone who provided support during a specific hardship.",
-  "pattern: Relate a single negative event to a much larger total to shift perspective.",
-  "pattern: Contrast a current ease with a future consequence to create a sense of urgency.",
+  "pattern: Use a large mathematical scale to reframe a single event or feeling.",
+  "pattern: Contrast a current action with its potential future consequence.",
+  "pattern: Ask a direct, provocative question about the viewer's current status.",
+  "pattern: Prompt the viewer to identify a person who provided essential support.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "rising": [],

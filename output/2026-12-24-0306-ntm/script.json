@@ -1,0 +1,348 @@
+{
+  "title": "Why You Explain Too Little",
+  "description": "Learn why the curse of knowledge makes it hard to imagine not knowing what you know. A quick psychology look at why our explanations fail.",
+  "tags": [
+    "psychology",
+    "curse of knowledge",
+    "mind",
+    "explain",
+    "study"
+  ],
+  "hook": "Tap a song right now.",
+  "plot": "You tap a song on a table, expecting your friend to name it instantly, but they hear only random clicks.",
+  "people": {
+    "a": {
+      "name": "Jasper",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Sart",
+      "voice": "ntm_friend",
+      "beard": false,
+      "glasses": false,
+      "hair": "messy",
+      "hair_color": 3,
+      "outfit": "hoodie",
+      "skin": 2,
+      "top": "green"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Tap any famous tune. Can they guess it?",
+      "how": "firmly, pointing out the odd fact",
+      "pause": 0.4,
+      "view": "two",
+      "items": [
+        "tap",
+        "guess"
+      ],
+      "faces": {
+        "a": "smug",
+        "b": "bored"
+      },
+      "place": "livingroom"
+    },
+    {
+      "who": "a",
+      "text": "It is so obvious! How can you miss this?",
+      "how": "incredulous",
+      "pause": 0.6,
+      "view": "solo",
+      "items": [
+        "obvious"
+      ],
+      "focus": "a",
+      "pick": 0,
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "place": "livingroom",
+      "faces": {
+        "a": "thinking"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "That is the curse of knowledge in action.",
+      "how": "calm, explaining",
+      "pause": 0.5,
+      "view": "title",
+      "items": [
+        "melody known",
+        "only clicks heard"
+      ],
+      "big": "Curse of Knowledge",
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Once you know a tune, your brain plays the lyrics inside your head while you tap.",
+      "how": "warm, explaining the reason",
+      "pause": 0.6,
+      "view": "head",
+      "items": [
+        "song playing",
+        "words heard"
+      ],
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "All I hear is wood hitting wood.",
+      "how": "confused, shrugging",
+      "pause": 0.4,
+      "view": "solo",
+      "items": [
+        "tap tap"
+      ],
+      "focus": "b",
+      "pick": 0,
+      "prop": "coffee",
+      "slow": false,
+      "typing": false,
+      "place": "livingroom",
+      "faces": {
+        "b": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Your friend hears none of that. They get only bare clicks with no rhythm attached.",
+      "how": "matter-of-fact",
+      "pause": 0.5,
+      "view": "two",
+      "items": [
+        "just clicks"
+      ],
+      "faces": {
+        "a": "shocked",
+        "b": "shocked"
+      },
+      "place": "livingroom"
+    },
+    {
+      "who": "narr",
+      "text": "In a Stanford study, tappers expected folks to guess half the time.",
+      "how": "educational, recounting the study",
+      "pause": 0.6,
+      "view": "cards",
+      "items": [
+        "Stanford study",
+        "expected half"
+      ],
+      "big": "Expected",
+      "place": "livingroom",
+      "faces": {
+        "brain": "thinking"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "The real guess rate was barely 1 in 40.",
+      "how": "revealing the surprising truth",
+      "pause": 0.7,
+      "view": "cards",
+      "items": [
+        "real rate",
+        "1 in 40"
+      ],
+      "big": "Actual",
+      "place": "livingroom",
+      "faces": {
+        "brain": "bored"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "We cannot un-know what we know, so we fail to explain enough.",
+      "how": "dry, summing it up",
+      "pause": 0.6,
+      "view": "brain",
+      "items": [
+        "stuck knowing"
+      ],
+      "hat": "detective",
+      "place": "livingroom",
+      "faces": {
+        "brain": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "When you teach or explain, add the missing details you take for granted.",
+      "how": "kind, giving advice",
+      "pause": 0.5,
+      "view": "check",
+      "items": [
+        "slow down",
+        "state basics"
+      ],
+      "big": "What To Do",
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I will just hum the entire dictionary instead.",
+      "how": "cheerful, cracking a joke",
+      "pause": 0.1,
+      "view": "end",
+      "items": [
+        "dictionary hum"
+      ],
+      "prop": "book",
+      "place": "livingroom",
+      "faces": {}
+    }
+  ],
+  "slug": "why-you-explain-too-little",
+  "editor": {
+    "hook": 7,
+    "surprise": 8,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 9,
+    "fix": "Trim the opening interaction so the tap-and-guess experiment starts instantly at second one. Speed up the middle explanation to keep the momentum high before the Stanford study drop."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 4,
+  "ingredients": {
+    "format": "study",
+    "lesson": "curse-knowledge",
+    "shape": "HEIST: the hero and the brain plan something ordinary like a bank robbery; it goes wrong for a psychological reason.",
+    "opener": "start by describing what the viewer is doing right now",
+    "cast": "siblings",
+    "place": "classroom"
+  },
+  "lesson": {
+    "id": "curse-knowledge",
+    "name": "The curse of knowledge",
+    "fact": "Once we know something, it is hard to imagine not knowing it, so we explain too little.",
+    "source": "Camerer, Loewenstein & Weber (1989)"
+  },
+  "summary": "You tap a song on a table, expecting your friend to name it instantly, but they hear only random clicks.",
+  "sources": [
+    "Camerer, Loewenstein & Weber (1989)"
+  ],
+  "writer_tries": 2,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}

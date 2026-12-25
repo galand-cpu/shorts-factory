@@ -1,0 +1,16 @@
+{
+  "job_id": "2026-12-24-0525-tmrw",
+  "brand": "tmrw",
+  "status": "failed",
+  "step": "explain",
+  "error": "npx failed:  (428ms)\n[initSession:beginframe] static-frame dedup: disabled (capture mode beginframe, not screenshot) (459ms)\n[INFO] [Render:trace] {\"renderJobId\":\"843837e1-119b-4e18-9d4c-4f75eb415939\",\"phase\":\"capture_streaming\",\"status\":\"error\",\"elapsedMs\":37558,\"durationMs\":28214,\"message\":\"render_cancelled\",\"stagePhase\":\"capturing\",\"workerCount\":1,\"forceScreenshot\":false,\"totalFrames\":11715,\"framesCompleted\":196,\"captureMode\":\"beginframe\",\"captureOperation\":\"beginFrame\"}\n\n\u2717  Render failed\n\n   render_cancelled\n   Try --docker for containerized rendering\n\nRender cancelled: render_cancelled_parent_exited\n",
+  "approve_code": "E7AEE8",
+  "created": "2026-12-24T05:25:11",
+  "given_script": true,
+  "ideaId": "story-could-we-really-build-an-elevator-to-space",
+  "updated": "2026-12-24T05:32:44",
+  "title": "Could We Really Build An Elevator To Space?",
+  "summary": "",
+  "sources": [],
+  "slug": "could-we-really-build-an-elevator-to-space"
+}

@@ -1,0 +1,328 @@
+[
+ {
+  "title": "The Social Shape-Shifter",
+  "angle": "The psychological toll and identity loss associated with being the 'floater' or 'chameleon' friend who adapts to every group but feels a lack of genuine belonging.",
+  "why": "E2 and E4 have combined for over 4.7M views, showing high audience resonance with social displacement and adaptation.",
+  "audience": "People who feel socially versatile but emotionally isolated or 'invisible' in their friend groups.",
+  "hooks": [
+   "Do you fit in everywhere, but feel like you belong nowhere?",
+   "There is a huge difference between being liked by everyone and being known by someone."
+  ],
+  "story": "Contrast the 'floater' who drifts between circles with the 'chameleon' who changes their personality to fit in, explaining the mental exhaustion of constant adaptation.",
+  "format": "Split-screen comparison or POV sketches showing the different 'versions' of the person in different groups.",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "The floater friend #deepthinker #overthinker #psychologyfacts #emotionalintelligence #unitedstates",
+    "url": "https://www.youtube.com/watch?v=Vh3Gbb87wGY",
+    "date": "2026-12-01",
+    "metrics_verified": {
+     "viewCount": 2550051,
+     "likeCount": 121449,
+     "commentCount": 3806
+    }
+   },
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "The chameleon friend. #psychologyfacts",
+    "url": "https://www.youtube.com/watch?v=BMTiEydTbBc",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 2202475,
+     "likeCount": 110926,
+     "commentCount": 3050
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 4752526,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 9,
+   "original": 6,
+   "evidence": 10,
+   "fit": 9
+  },
+  "editor_note": "High resonance with social identity and belonging themes.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Vulnerability Trap",
+  "angle": "Distinguishing between healthy emotional openness and 'weaponized vulnerability,' where personal trauma is used to manipulate others into compliance or forgiveness.",
+  "why": "E44 highlights a specific manipulation tactic that psychologists are currently warning about.",
+  "audience": "People in relationships (romantic or platonic) who feel guilty for setting boundaries with someone who shares a lot of trauma.",
+  "hooks": [
+   "Not all vulnerability is a sign of trust.",
+   "Some people don't share their trauma to connect—they do it to control."
+  ],
+  "story": "Explain the mechanism of 'weaponizing vulnerability' by showing how a manipulator uses a 'sad story' to shut down a partner's legitimate complaint.",
+  "format": "Talking head with text overlays defining the 'Red Flags' of weaponized vulnerability.",
+  "evidence": [
+   {
+    "id": "E44",
+    "source": "google_news",
+    "title": "People Who 'Weaponize Vulnerability' Often Use This Manipulation Tactic in Conversation, Psychologists Warn - Parade Mag",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSU9jTmNEcjVaQ3BBVXhlc1pCVVBISmhMQU1xRVRZQXUxV09HM1RpaVAxR0hXc3VVRkI3S0ZZUjJNaGxRaURvWnduRnpta2ZQaXgxdHE4VlVMVzZKc04zdTZjWlRWckI3U3ppQ2NKNzZRanBMcTVLSEdianFxMWpHQXZndk0wSUF6YXFFVkNVeWxjcDY1WEE?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 7,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "Compelling manipulation angle but lacks proven audience demand.",
+  "reason": "below 7: evidence 6"
+ },
+ {
+  "title": "The Prison in Your Head",
+  "angle": "Applying the Panopticon theory to modern social media, where the feeling of being constantly watched forces us to self-censor and perform a 'perfect' life.",
+  "why": "E1 is a high-performer with 6.2M views, indicating a strong interest in psychological horror and systemic control.",
+  "audience": "Gen Z and Millennials struggling with social media anxiety and the pressure of digital curation.",
+  "hooks": [
+   "You're being watched, even when no one is there.",
+   "This 18th-century prison design is exactly how your Instagram feed works."
+  ],
+  "story": "Connect the architectural concept of the Panopticon (the invisible guard) to the internal psychological pressure of the 'digital gaze.'",
+  "format": "Visual essay using archival imagery of the Panopticon transitioning into modern smartphone interfaces.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts",
+    "url": "https://www.youtube.com/watch?v=_ihghltSrZc",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 6207365,
+     "commentCount": 135
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 6207365,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 10,
+   "original": 7,
+   "evidence": 10,
+   "fit": 9
+  },
+  "editor_note": "Powerful hook connecting architectural theory to digital behavior.",
+  "reason": "no checked fact fits it (the writers never make facts up)"
+ },
+ {
+  "title": "Why 'Don't Cry' Is a Fail",
+  "angle": "The psychology of emotional invalidation and why common comfort phrases often act as shutdowns rather than support.",
+  "why": "E9 has 1.1M views, tapping into a specific, relatable friction point in gendered communication and emotional support.",
+  "audience": "People who feel misunderstood during emotional breakdowns and those who want to be better supporters.",
+  "hooks": [
+   "Stop telling people 'don't cry' when you're trying to help.",
+   "Why does the most common comfort phrase actually make us feel more alone?"
+  ],
+  "story": "Analyze the disconnect between the intent (to stop the pain) and the psychological effect (silencing the emotion), offering alternative phrases.",
+  "format": "Roleplay showing a 'Wrong Way' vs. 'Right Way' to comfort someone in distress.",
+  "evidence": [
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "Why do men only say don't cry when they try to comfort you? #Shorts",
+    "url": "https://www.youtube.com/watch?v=tIJvQ_s_MGw",
+    "date": "2026-12-11",
+    "metrics_verified": {
+     "viewCount": 1123773,
+     "likeCount": 50901,
+     "commentCount": 1415
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1123773,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 7,
+   "evidence": 8,
+   "fit": 9
+  },
+  "editor_note": "Relatable social friction with strong demand.",
+  "reason": "no checked fact fits it (the writers never make facts up)"
+ },
+ {
+  "title": "The CEO's Dark Side",
+  "angle": "How Dark Triad traits (narcissism, Machiavellianism, psychopathy) can be mistaken for 'strong leadership' or 'efficiency' in corporate environments.",
+  "why": "E29 shows a significant spike in Wikipedia views for the Dark Triad, and E41 specifically links these traits to leadership.",
+  "audience": "Corporate employees and aspiring leaders interested in the intersection of power and personality.",
+  "hooks": [
+   "Your most 'effective' boss might actually be a Dark Triad.",
+   "The traits that get people promoted are often the ones that destroy teams."
+  ],
+  "story": "Break down how Machiavellian traits allow a leader to navigate corporate politics effectively while potentially exploiting their subordinates.",
+  "format": "Fast-paced breakdown with 'Corporate Translation' (e.g., 'Strategic' = 'Machiavellian').",
+  "evidence": [
+   {
+    "id": "E29",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Dark triad",
+    "url": "https://en.wikipedia.org/wiki/Dark_triad",
+    "date": "2026-12-23",
+    "metrics_verified": {
+     "views_last_7_days": 5003,
+     "daily_avg_before": 916
+    }
+   },
+   {
+    "id": "E41",
+    "source": "google_news",
+    "title": "Characteristics of Leadership: The Dark Triad - Alaska Business Magazine",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWTBnbGxCQ1lWWGVxc0VBcE9yaVdBRnFuNjBjR2w2bGx3Mzc2NWx2bExXU0kySVZSSWRsUjVhcTFJV3lvazU5djM2OU1hc2prUExpZ1k4ekpvaHVkelVvblRDNFBZWlVYNU1qcA?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 6,
+   "evidence": 6,
+   "fit": 7
+  },
+  "editor_note": "Workplace relevance is solid, but content is common.",
+  "reason": "below 7: original 6, evidence 6"
+ },
+ {
+  "title": "The Illusion of Insight",
+  "angle": "Challenging the ego's belief that we can 'read' people, using the Harvard 7-minute test to explain why our intuition is often a cognitive bias.",
+  "why": "E34 provides a high-authority hook (Harvard) that contradicts a common belief (that we are good at reading people).",
+  "audience": "People who pride themselves on their 'intuition' or those who feel overwhelmed by trying to guess others' intentions.",
+  "hooks": [
+   "Think you can read people? You're probably wrong.",
+   "Harvard found a way to prove we are terrible at judging others."
+  ],
+  "story": "Present the reality of the Harvard test and explain the cognitive biases that make us think we see patterns in people that aren't actually there.",
+  "format": "Quiz-style video where the viewer is asked to 'read' a scenario, followed by the psychological reveal.",
+  "evidence": [
+   {
+    "id": "E34",
+    "source": "google_news",
+    "title": "Think You’re Good at Reading People? Harvard’s 7-Minute Test Says You’re Probably Wrong - Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQlJ2aFliT2dYc0RaM2FJNFNLVWRxdFRTR1JmUnRTY2tBZHFiODNQQ2tsUnJKSU1BQ0hhaWFia3phLWNsOHdJRGRQd1g2dUhNTlZFQXAwMDQ5bmR3bjhPVGhWMVZNQkdzR1lSVHZ6ZkQtMkNpS3VZdWhxZXBjMlN2TThMMUFEUHhlY1RNal8tbDJOWUhMNExfMHFVWU1WelUycVRRZW94VTRSQXp4WTBJOGpnOGNrN1NKYU5jcXNNd2pySS1qLWRIc3kzd21ySTNtRmlN?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 7,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "Directly teaches the mind-reading fact with a strong authority hook.",
+  "reason": "below 7: evidence 6"
+ },
+ {
+  "title": "The Unfakeable Bond",
+  "angle": "Identifying the specific behavioral markers in a relationship that cannot be simulated by a manipulator over the long term.",
+  "why": "E15 has nearly 700k views, focusing on the desire for authenticity in romantic partnerships.",
+  "audience": "People recovering from toxic relationships or those seeking to verify the sincerity of a new partner.",
+  "hooks": [
+   "A manipulator can fake love, but they can't fake these 4 things.",
+   "Want to know if your partner is real? Look for these 'non-fakeables'."
+  ],
+  "story": "Detail the four pillars of authenticity (based on E15) that require genuine emotional investment rather than a calculated performance.",
+  "format": "Checklist style video with a 'Green Flag' vs. 'Red Flag' comparison for each point.",
+  "evidence": [
+   {
+    "id": "E15",
+    "source": "youtube",
+    "title": "4 Things Couples Can't Fake With the Right Person ❤️ #shorts",
+    "url": "https://www.youtube.com/watch?v=gBqV9eZRaic",
+    "date": "2026-12-20",
+    "metrics_verified": {
+     "viewCount": 694650,
+     "likeCount": 19160,
+     "commentCount": 226
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 694650,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-24",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 6,
+   "evidence": 8,
+   "fit": 7
+  },
+  "editor_note": "Authenticity in relationships resonates, but the angle is generic.",
+  "reason": "below 7: original 6"
+ }
+]

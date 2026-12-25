@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "meta": {
   "cpf": {
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 90,
+   "data_access_expires_in_days": 89,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -22,7 +22,7 @@
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 90,
+   "data_access_expires_in_days": 89,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -39,7 +39,7 @@
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 90,
+   "data_access_expires_in_days": 89,
    "scopes": [
     "pages_show_list",
     "business_management",

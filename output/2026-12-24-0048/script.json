@@ -1,0 +1,199 @@
+{
+  "title": "The Ghost in the Melted PET",
+  "description": "A sealed container of PET resin looks perfect on the desk. But when the melt hits the mould, the parts snap clean.",
+  "tags": [
+    "PET",
+    "resin",
+    "moisture",
+    "manufacturing",
+    "CanPolymer"
+  ],
+  "hook": "Dry resin breaks. Wet shatters.",
+  "plot": "An investigator traces brittle PET parts back to moisture trapped inside the melt.",
+  "people": {
+    "a": {
+      "name": "Nesta",
+      "voice": "cpf_engineer",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "light": "amber",
+      "role": "lab"
+    },
+    "b": {
+      "name": "Vane",
+      "voice": "cpf_buyer",
+      "beard": false,
+      "glasses": false,
+      "hair": "bald",
+      "light": "cool",
+      "role": "buyer"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Every bottle snapped under zero load.",
+      "how": "grim, steady",
+      "pause": 0.2,
+      "view": "file",
+      "items": [
+        "Lot 981",
+        "Water bubbles",
+        "Dry seal"
+      ],
+      "big": "Case 09",
+      "item": "bag",
+      "place": "office",
+      "faces": {},
+      "tone": "bad"
+    },
+    {
+      "who": "a",
+      "text": "The pellets looked totally dry.",
+      "how": "sharp, tense",
+      "pause": 0.4,
+      "view": "talk",
+      "items": [
+        "pellets"
+      ],
+      "tone": "bad",
+      "value": "dry",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "We ran 44,000 lb through.",
+      "how": "anxious, fast",
+      "pause": 0.3,
+      "view": "talk",
+      "items": [
+        "44,000 lb"
+      ],
+      "tone": "bad",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Every single bottle failed the drop test.",
+      "how": "cold, factual",
+      "pause": 0.5,
+      "view": "test",
+      "items": [
+        "drop"
+      ],
+      "kind": "drop",
+      "tone": "bad",
+      "value": "0.1%",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Look at the barrel foaming.",
+      "how": "quiet, revealing",
+      "pause": 0.8,
+      "view": "line",
+      "items": [
+        "Foaming",
+        "Water bubbles"
+      ],
+      "big": "Extruder",
+      "tone": "bad",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "I thought sealed bags meant zero water.",
+      "how": "stunned, dodging",
+      "pause": 0.6,
+      "view": "two",
+      "items": [
+        "sealed"
+      ],
+      "tone": "warn",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Moisture in hot melt hydrolyzes PET chains.",
+      "how": "precise, final",
+      "pause": 0.5,
+      "view": "talk",
+      "items": [
+        "moisture"
+      ],
+      "tone": "bad",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Check your dryer dew point before melting.",
+      "how": "firm",
+      "pause": 0.5,
+      "view": "list",
+      "items": [
+        "Check dew point?|prevents chain break",
+        "Verify dry time?|stops hidden water"
+      ],
+      "big": "Key Questions",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Or send CanPolymer your grade, volume and city.",
+      "how": "steady",
+      "pause": 0.1,
+      "view": "end",
+      "items": [
+        "CanPolymer"
+      ],
+      "place": "office",
+      "faces": {}
+    }
+  ],
+  "facts": [
+    "Lot 981",
+    "44,000 lb",
+    "PET must be dried before melting. Moisture in hot melt cuts the polymer chains, so bottles and parts lose strength even if they look fine."
+  ],
+  "example": true,
+  "math": [],
+  "slug": "the-ghost-in-the-melted-pet",
+  "editor": {
+    "hook": 8,
+    "surprise": 8,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 7,
+    "fix": "Cut the confusing dialogue between characters 'a' and 'b' and let the narrator drive the whole piece to maintain tension. Show a close-up of the actual hydrolytic degradation (brittle fracture surface) on screen instead of generic text."
+  },
+  "brand": "cpf",
+  "music": "tense",
+  "theme": 0,
+  "ingredients": {
+    "format": "casefile",
+    "lesson": "pet-drying",
+    "shape": "LINE DOWN: a production line stops; the plant manager has minutes to find out why.",
+    "opener": "start with a machine stopping",
+    "cast": "lab engineer (a) and buyer (b)",
+    "place": "desk"
+  },
+  "lesson": {
+    "id": "pet-drying",
+    "name": "Wet PET breaks down",
+    "fact": "PET must be dried before melting. Moisture in hot melt cuts the polymer chains, so bottles and parts lose strength even if they look fine.",
+    "source": "PET processing guides"
+  },
+  "summary": "An investigator traces brittle PET parts back to moisture trapped inside the melt.",
+  "sources": [
+    "PET processing guides"
+  ],
+  "writer_tries": 5
+}

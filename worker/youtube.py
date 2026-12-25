@@ -81,6 +81,12 @@ def upload(video: Path, title: str, description: str, tags: list[str], privacy: 
     if publish_at:
         body["status"].update(privacyStatus="private", publishAt=publish_at)
     check_channel(brand)
+    dup = already_uploaded(yt, title)
+    if dup:          # a run that was stopped before saving its record must not upload the same video again
+        st = yt.videos().list(part="status", id=dup).execute()["items"][0]["status"]
+        print(f"YouTube: '{title[:60]}' is already on the channel ({dup}); not uploaded again", flush=True)
+        return {"youtube_id": dup, "youtube_url": f"https://youtube.com/shorts/{dup}", "privacy": st.get("privacyStatus", privacy),
+                "publish_at": st.get("publishAt", ""), "duplicate_prevented": True}
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(str(video), mimetype="video/mp4", chunksize=-1, resumable=True))
     resp = None
@@ -90,6 +96,38 @@ def upload(video: Path, title: str, description: str, tags: list[str], privacy: 
     st = resp.get("status", {})
     return {"youtube_id": vid, "youtube_url": f"https://youtube.com/shorts/{vid}",
             "privacy": st.get("privacyStatus", privacy), "publish_at": st.get("publishAt", "")}
+
+
+DUP_DAYS = 3
+
+
+def _norm(t: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9]+", " ", t.lower().replace("#shorts", "")).strip()
+
+
+def already_uploaded(yt, title: str, days: int = DUP_DAYS) -> str | None:
+    """The id of a video with the same title uploaded to this channel in the last `days` days, else None.
+    Costs 2 of the 10,000 daily API units. If the check itself fails the upload goes ahead (never lose a post)."""
+    from datetime import datetime, timedelta, timezone
+    try:
+        up = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        items = yt.playlistItems().list(part="snippet", playlistId=up, maxResults=25).execute().get("items", [])
+    except Exception as e:  # noqa: BLE001
+        print(f"YouTube duplicate check skipped ({type(e).__name__})", flush=True)
+        return None
+    since = datetime.now(timezone.utc) - timedelta(days=days)
+    hits = [it["snippet"]["resourceId"]["videoId"] for it in items
+            if datetime.fromisoformat(it["snippet"]["publishedAt"].replace("Z", "+00:00")) >= since and _norm(it["snippet"]["title"]) == _norm(title)]
+    if len(hits) <= 1:
+        return hits[0] if hits else None
+    # several copies (e.g. the owner kept one and hid the rest): point at the one that is public or scheduled to go public
+    try:
+        st = {v["id"]: v["status"] for v in yt.videos().list(part="status", id=",".join(hits)).execute().get("items", [])}
+        live = [h for h in hits if st.get(h, {}).get("privacyStatus") == "public" or st.get(h, {}).get("publishAt")]
+        return (live or hits)[0]
+    except Exception:  # noqa: BLE001
+        return hits[0]
 
 
 def cancel_scheduled(video_id: str, brand: str) -> dict:
@@ -102,6 +140,7 @@ def cancel_scheduled(video_id: str, brand: str) -> dict:
     status = {k: v for k, v in cur[0]["status"].items() if k in ("privacyStatus", "embeddable", "license",
               "publicStatsViewable", "selfDeclaredMadeForKids")}
     status["privacyStatus"] = "private"
+    status["publishAt"] = None          # must be cleared explicitly, or YouTube still publishes it at the old time (seen 2026-12-24)
     yt.videos().update(part="status", body={"id": video_id, "status": status}).execute()
     return {"youtube_id": video_id, "privacy": "private", "cancelled": True}
 

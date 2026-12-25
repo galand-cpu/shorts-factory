@@ -1,0 +1,101 @@
+{
+  "job_id": "2026-12-24-0356-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "B2A4F8",
+  "created": "2026-12-24T03:56:24",
+  "given_script": true,
+  "ideaId": "story-what-a-year-of-quiet-days-actually-looks-like",
+  "updated": "2026-12-24T12:06:01",
+  "title": "What a year of quiet days actually looks like",
+  "summary": "Daily progress is too small to see for a long time, then suddenly everyone can see it.",
+  "sources": [],
+  "slug": "what-a-year-of-quiet-days-actually-looks-like",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 6.6,
+  "kind": "story",
+  "plot": "split film: Your day 365 starts. / Doubt whispers to quit here. / Most people leave now. / Suddenly everyone sees it. / What will you build?",
+  "duration_s": 18.4,
+  "lufs": -14.6,
+  "scheduled": true,
+  "youtube_id": "UEz8Cpaf20o",
+  "youtube_url": "https://youtube.com/shorts/UEz8Cpaf20o",
+  "privacy": "private",
+  "publish_at": "2026-12-24T17:00:00Z",
+  "ig_due": "2026-12-24T17:00:00Z",
+  "ig_status": "posted",
+  "ig_tries": 0,
+  "fb_due": "2026-12-24T17:00:00Z",
+  "fb_status": "posted",
+  "fb_tries": 0,
+  "media_run": "51535332967",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "4650417888346814",
+        "title": "Blue Danube",
+        "artist": "Mike Block",
+        "url": "https://www.instagram.com/reels/audio/4650417888346814/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "1372666635060078",
+        "title": "Breathtaker",
+        "artist": "Giulio Cercato",
+        "url": "https://www.instagram.com/reels/audio/1372666635060078/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "1013491503978128",
+        "title": "Movie Magic",
+        "artist": "Global Genius",
+        "url": "https://www.instagram.com/reels/audio/1013491503978128/",
+        "score": 2.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "10 fitting tracks for a 18 s wordless video, mood 'emotional, rising, hopeful'"
+  },
+  "ig_media_id": "18039199460672279",
+  "ig_url": "https://www.instagram.com/reel/DhVsqwChiOm/",
+  "fb_video_id": "1054417911036193",
+  "fb_url": "https://www.facebook.com/reel/1054417911036193"
+}

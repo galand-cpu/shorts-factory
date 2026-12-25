@@ -110,5 +110,69 @@
  "industrial_bags_manufacturer": {
   "checked": "2026-12-23",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "krones_ag": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "starlinger_group": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "windmoeller_hoelscher": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "buhlergroup": {
+  "checked": "2026-12-24",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "plasticbank": {
+  "reels": 10,
+  "median_views": 933,
+  "best_views": 1730,
+  "engagement": 0.0311,
+  "followers": 67266,
+  "in_niche": true,
+  "consistent": false,
+  "score": 373,
+  "seed": false,
+  "checked": "2026-12-24"
+ },
+ "terracycle": {
+  "reels": 12,
+  "median_views": 1984,
+  "best_views": 4084,
+  "engagement": 0.0215,
+  "followers": 153962,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-24"
+ },
+ "lyondellbasell": {
+  "reels": 15,
+  "median_views": 8432,
+  "best_views": 41952,
+  "engagement": 0.0084,
+  "followers": 6916,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-24"
+ },
+ "exxonmobil": {
+  "reels": 13,
+  "median_views": 27735,
+  "best_views": 66457,
+  "engagement": 0.025,
+  "followers": 139565,
+  "in_niche": false,
+  "consistent": true,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-24"
  }
 }

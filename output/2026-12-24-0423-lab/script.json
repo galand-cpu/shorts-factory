@@ -1,0 +1,1969 @@
+{
+  "title": "Why Your Brain Constantly Lies To You",
+  "description": "Discover the hidden mental trick your brain plays when your actions and beliefs do not match. Learn how cognitive dissonance shapes your everyday choices without you noticing. Find out how to spot your own mental blind spots and start thinking more clearly.",
+  "tags": [
+    "psychology",
+    "mind",
+    "habits",
+    "emotions",
+    "behavior",
+    "thinking",
+    "decisions",
+    "truth"
+  ],
+  "lines": [
+    {
+      "text": "You just told a tiny white lie and your brain instantly believed it.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Believing your own lies"
+      ],
+      "chapter": "The Little Lie",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why do we bend the truth to ourselves every single day?",
+      "view": "question",
+      "items": [
+        "Why bend the truth?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This video reveals the hidden mental gear turning inside your head.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Hidden mental gears"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the last time your actions did not match your beliefs.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Actions vs beliefs",
+        "brain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels deeply uncomfortable, like wearing shoes that are way too small.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Uncomfortable mismatch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists call this messy friction cognitive dissonance.",
+      "view": "title",
+      "items": [
+        "Cognitive dissonance"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind hates this friction more than almost anything else.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Hating mental friction"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So it quietly rewrites the story to make you feel okay again.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Rewriting the story"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You convince yourself you actually wanted to do that boring chore.",
+      "view": "person",
+      "items": [
+        "happy",
+        "I wanted to do it"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Or that you never really cared about the goal you just missed.",
+      "view": "title",
+      "items": [
+        "I never cared anyway"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It happens so fast you never even catch it happening.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Happens instantly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are you ready to see how easily your own mind fools you?",
+      "view": "question",
+      "items": [
+        "Ready to see the truth?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us look at a classic experiment that proves this strange habit.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Classic experiment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Get ready for chapter two to see how a simple dollar changed everything.",
+      "view": "title",
+      "items": [
+        "The power of one dollar"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Actions and beliefs sometimes crash hard against each other.",
+      "view": "versus",
+      "items": [
+        "bolt|actions",
+        "brain|beliefs"
+      ],
+      "chapter": "The Clashing Mind",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You say you value honesty.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Honesty first"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet you just told a tiny white lie to your best friend.",
+      "view": "icon",
+      "items": [
+        "chat",
+        "White lie"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Suddenly, an invisible alarm goes off inside your head.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Alarm ringing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That uncomfortable mental friction is real cognitive dissonance.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Cognitive dissonance"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels like your thoughts are pulling you in two opposite directions.",
+      "view": "scale",
+      "items": [
+        "Action",
+        "Belief",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How does your brain fix this messy internal conflict instantly?",
+      "view": "question",
+      "items": [
+        "How does your brain fix conflict?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It rarely admits that you made a mistake.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Not my fault"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, it quietly rewrites your core belief to match your behavior.",
+      "view": "steps",
+      "items": [
+        "bolt|action",
+        "brain|belief rewrite"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You convince yourself that the lie was actually kind and necessary.",
+      "view": "icon",
+      "items": [
+        "heart",
+        "It was kind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now the friction vanishes and peace is restored.",
+      "view": "title",
+      "items": [
+        "Peace restored"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But you traded your objective truth for a comfortable illusion.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "My illusion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This invisible trick happens every single day without your permission.",
+      "view": "timeline",
+      "items": [
+        "Morning|Action",
+        "Night|Belief changed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists wanted to measure just how far this mental magic goes.",
+      "view": "icon",
+      "items": [
+        "search",
+        "Measuring the magic"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They set up a trap using a remarkably boring task.",
+      "view": "title",
+      "items": [
+        "The boring task trap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happened when people were paid pocket change to lie?",
+      "view": "question",
+      "items": [
+        "Paid pocket change to lie?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers set up a painfully boring experiment to test human minds.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Boring task ahead",
+        "clock"
+      ],
+      "chapter": "The Boring Task",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine turning pegs for an hour until your fingers hurt.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Peg turning task"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It was designed to be the most tedious job on earth.",
+      "view": "title",
+      "items": [
+        "It was designed to be the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then the researchers asked participants to do one awkward favor.",
+      "view": "question",
+      "items": [
+        "Would you tell a lie?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tell the next person waiting outside that the task was actually fun.",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "Should I lie?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Some people were handed a crisp twenty dollar bill for the fib.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "Twenty dollars reward"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Others received just a single dollar bill as pocket change.",
+      "view": "stat",
+      "items": [
+        "$1",
+        "Tiny payment for a lie"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You would think the big payers would feel the best about it.",
+      "view": "scale",
+      "items": [
+        "Paid $20",
+        "Paid $1",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the wild twist that shocked the lab team.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Unexpected brain reaction"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People paid $1 to say a boring task was fun later rated it as more enjoyable.",
+      "view": "stat",
+      "items": [
+        "$1",
+        "Changed their own memory"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why did the low payment change their actual memory?",
+      "view": "question",
+      "items": [
+        "Why did cheap pay change minds?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain hates when your actions do not match your rewards.",
+      "view": "versus",
+      "items": [
+        "shield|My actions",
+        "bolt|Low reward"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Twenty dollars is enough reason to justify telling a little white lie.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "Justified by the money"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You know you lied for the cash and nothing more.",
+      "view": "person",
+      "items": [
+        "calm",
+        "I lied for cash"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But for one dollar, your brain finds no good financial excuse.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Not enough money"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So it invents a brand new belief to save your ego.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Rewriting the truth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You convince yourself you actually loved peg turning.",
+      "view": "person",
+      "items": [
+        "happy",
+        "I loved this task!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time you defend a bad decision, check what you are hiding.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Watch your own mind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People paid twenty dollars did not change their minds at all.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Just a boring task."
+      ],
+      "chapter": "The $20 Difference",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A bigger reward means a ready-made excuse for lying.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "Easy cash excuse"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When the bribe is tiny, your brain invents a new truth.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Rewriting reality"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine selling your honest opinion for pocket change.",
+      "view": "question",
+      "items": [
+        "What is your price?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels totally absurd to compromise your integrity for peanuts.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Not worth it!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So your mental wiring works overtime to protect your self-image.",
+      "view": "steps",
+      "items": [
+        "gear|Conflict",
+        "brain|Rationalize",
+        "shield|Protect ego"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You tell yourself you were actually helping science move forward.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Doing my part"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is the magic trick of cognitive dissonance in action.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "The hidden trick"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We rarely notice how effortlessly our motives shift overnight.",
+      "view": "timeline",
+      "items": [
+        "Day 1|Doubt",
+        "Day 2|Rationalize",
+        "Day 3|Absolute truth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the last time you defended a terrible purchase.",
+      "view": "question",
+      "items": [
+        "Regret or reason?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You spent too much on a gadget that barely works.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Buyer remorse"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of admitting the mistake, you praise its unique features.",
+      "view": "versus",
+      "items": [
+        "cross|Bad choice",
+        "check|Best gadget ever"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The twenty dollar subjects had a convenient shield against guilt.",
+      "view": "scale",
+      "items": [
+        "Big reward",
+        "Zero guilt",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They knew they just traded their words for quick cash.",
+      "view": "icon",
+      "items": [
+        "money",
+        "Just a transaction"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without that cash buffer, your soul demands a deeper reason.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Seeking meaning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your inner narrator scrambles to write a comforting fairy tale.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Making sense of it"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time you justify the unjustifiable, pause and look closer.",
+      "view": "question",
+      "items": [
+        "Why do you believe this?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might be tricking yourself into a very comfortable corner.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Trapped by my mind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You buy something totally useless and instantly convince yourself you actually needed it.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Instant justification"
+      ],
+      "chapter": "Your Daily Blind Spots",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind works overtime to protect your fragile ego from feeling foolish.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Ego defense"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It happens every time your actions and your deep beliefs crash head-on.",
+      "view": "versus",
+      "items": [
+        "bolt|Actions",
+        "bulb|Beliefs"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of admitting a mistake, your thoughts quietly shift to match the choice.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Must stay consistent"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can you catch your brain red-handed the very next time it happens?",
+      "view": "question",
+      "items": [
+        "Can you catch your brain?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Most people walk through life completely blind to this mental slight of hand.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Blind spot"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They argue their new preference is totally logical and completely objective.",
+      "view": "list",
+      "items": [
+        "chat|Total logic",
+        "check|Pure truth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But the truth is much simpler and a lot more uncomfortable to face.",
+      "view": "scale",
+      "items": [
+        "Sweet lie",
+        "Hard truth",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your inner narrator just wants peace, even if it has to fake the receipts.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Fake receipts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Pause for a second and look at your recent purchases and choices.",
+      "view": "icon",
+      "items": [
+        "search",
+        "Check choices"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are you really sure you wanted that item, or did you just need to feel right?",
+      "view": "question",
+      "items": [
+        "Did you need it?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Spotting the trick is the first step toward true mental freedom.",
+      "view": "steps",
+      "items": [
+        "eye|Notice",
+        "shield|Defend",
+        "star|Free"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time, watch how fast your thoughts scramble to cover up a slip.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Watch the speed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because the biggest trick your mind plays is convincing you that you are immune.",
+      "view": "brain",
+      "items": [
+        "back",
+        "Immune illusion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are you really sure you wanted that item, or did you just need to feel right?",
+      "view": "question",
+      "items": [
+        "Did you really want it?"
+      ],
+      "chapter": "Own Your Truth",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Spotting the trick is the first step toward true mental freedom every single day.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Spot the trick"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time, watch how fast your thoughts scramble to cover up a tiny slip.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Watch your thoughts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because the biggest trick your mind plays is convincing you that you are immune.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "I am immune",
+        "shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Noticing your mental shortcuts is the ultimate key to true clarity.",
+      "view": "steps",
+      "items": [
+        "bulb|Notice shortcuts",
+        "target|Find clarity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Embrace the heavy discomfort instead of running away into a sweet little lie.",
+      "view": "scale",
+      "items": [
+        "Discomfort",
+        "Sweet lie",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain will try to build a bridge of excuses over any awkward gap.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Building excuses"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It wants everything to match neatly, even if the facts get totally bent.",
+      "view": "versus",
+      "items": [
+        "check|Neat match",
+        "warning|Bent facts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When your choices and beliefs clash, pause for just a single moment.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Pause and think"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ask yourself why you feel the sudden urge to defend your choice.",
+      "view": "question",
+      "items": [
+        "Why defend this choice?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Is it actual truth, or just your ego trying to feel comfortable?",
+      "view": "two",
+      "items": [
+        "calm",
+        "calm",
+        "It is the truth",
+        "I just feel comfortable"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Admitting you made a mistake hurts for a second, but it sets you free.",
+      "view": "person",
+      "items": [
+        "happy",
+        "I was wrong",
+        "check"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time your mind twists reality into a pretzel, smile and catch it.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Catch your mind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not need mental gymnastics when you can simply own your truth.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Own your truth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Catching your own mental tricks is the secret to living with true clarity.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Live with clarity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and remember to subscribe for more deep dives into the mind.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "cognitive-dissonance",
+  "pillar": "decisions",
+  "slug": "why-your-brain-constantly-lies-to-you",
+  "marks": {
+    "hook": 9,
+    "clear": 9,
+    "true": 9,
+    "pictures": 10,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "cognitive-dissonance",
+    "place": "decisions",
+    "opener": "brain",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
  "page": "ntm",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "profile": {
   "niche": "psychology",
   "sub_niche": "psychology, human behaviour, relationships, emotional intelligence, manipulation awareness and personal psychology",
@@ -10,179 +10,179 @@
  "competitors": [],
  "log": [
   "licensed music: 87 tracks known",
-  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
+  "candidates skipped: TimeoutError",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
   {
-   "audio_id": "544713431841568",
-   "key": "544713431841568",
-   "score": 2.0,
-   "title": "Lofi Street",
-   "artist": "bbox",
+   "audio_id": "4222440554715903",
+   "key": "4222440554715903",
+   "score": 2.2,
+   "title": "Christmas Cheer",
+   "artist": "Mandy Madison",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/544713431841568/",
+   "url": "https://www.instagram.com/reels/audio/4222440554715903/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 182,
+   "seconds": 207,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "6649404295148094",
-   "key": "6649404295148094",
-   "score": 2.0,
-   "title": "Lofi Sunset",
-   "artist": "Neko Fuzz",
+   "audio_id": "2260124787862624",
+   "key": "2260124787862624",
+   "score": 2.2,
+   "title": "Funny Screaming Santa Is Coming shorts",
+   "artist": "Con Ech Xanh",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/6649404295148094/",
+   "url": "https://www.instagram.com/reels/audio/2260124787862624/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 191,
+   "seconds": 60,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "2477944699150252",
-   "key": "2477944699150252",
-   "score": 2.0,
-   "title": "Peaceful Piano",
-   "artist": "Dr. Pheel",
+   "audio_id": "675991622951253",
+   "key": "675991622951253",
+   "score": 2.2,
+   "title": "Back In Black",
+   "artist": "AC/DC",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/2477944699150252/",
+   "url": "https://www.instagram.com/reels/audio/675991622951253/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 176,
+   "seconds": 256,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "5513486825393122",
-   "key": "5513486825393122",
-   "score": 2.0,
-   "title": "Hidden Beneath",
-   "artist": "Sam Marshall",
+   "audio_id": "1504185981592554",
+   "key": "1504185981592554",
+   "score": 2.2,
+   "title": "The End Of The World (From “Avengers: Doomsday”)",
+   "artist": "SIENNA SPIRO",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/5513486825393122/",
+   "url": "https://www.instagram.com/reels/audio/1504185981592554/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 220,
+   "seconds": 171,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "523966117385305",
-   "key": "523966117385305",
-   "score": 2.0,
-   "title": "Big Leagues (Instrumental)",
-   "artist": "Mike Floss",
+   "audio_id": "2134199177972212",
+   "key": "2134199177972212",
+   "score": 2.2,
+   "title": "It’s the Most Wonderful Time of the Year",
+   "artist": "Coco Jones",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/523966117385305/",
+   "url": "https://www.instagram.com/reels/audio/2134199177972212/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 128,
+   "seconds": 160,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1945352069623138",
-   "key": "1945352069623138",
-   "score": 2.0,
-   "title": "Drift Away",
-   "artist": "Giulio Cercato",
+   "audio_id": "2367251460775263",
+   "key": "2367251460775263",
+   "score": 2.2,
+   "title": "Phantom Ferrari",
+   "artist": "Sidhu Moose Wala, Intense",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1945352069623138/",
+   "url": "https://www.instagram.com/reels/audio/2367251460775263/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 193,
+   "seconds": 288,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1033455569449469",
-   "key": "1033455569449469",
-   "score": 2.0,
-   "title": "Peace",
-   "artist": "LAVLO",
+   "audio_id": "1398377865561423",
+   "key": "1398377865561423",
+   "score": 2.2,
+   "title": "Santa Mouse",
+   "artist": "T. Kyle",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1033455569449469/",
+   "url": "https://www.instagram.com/reels/audio/1398377865561423/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 66,
+   "seconds": 168,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "2263439694405407",
-   "key": "2263439694405407",
-   "score": 2.0,
-   "title": "Golden Ascent",
-   "artist": "Afterlight",
+   "audio_id": "3834193213473810",
+   "key": "3834193213473810",
+   "score": 2.2,
+   "title": "Challa - Spotify Singles",
+   "artist": "Gurdas Maan, Diljit Dosanjh, Ikky",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/2263439694405407/",
+   "url": "https://www.instagram.com/reels/audio/3834193213473810/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 65,
+   "seconds": 284,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "1969553887185917",
-   "key": "1969553887185917",
-   "score": 2.0,
-   "title": "Sheesh (Instrumental)",
-   "artist": "Sugartapes",
+   "audio_id": "2163179481237121",
+   "key": "2163179481237121",
+   "score": 2.2,
+   "title": "Santa Baby",
+   "artist": "Eartha Kitt",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/1969553887185917/",
+   "url": "https://www.instagram.com/reels/audio/2163179481237121/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 138,
+   "seconds": 171,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   },
   {
-   "audio_id": "388232958426545",
-   "key": "388232958426545",
-   "score": 2.0,
-   "title": "Cherry Blossom",
-   "artist": "Ella Joy Meir",
+   "audio_id": "2032648740786857",
+   "key": "2032648740786857",
+   "score": 2.2,
+   "title": "SOMETHING LOVELY",
+   "artist": "Zuze",
    "licensed": true,
-   "url": "https://www.instagram.com/reels/audio/388232958426545/",
+   "url": "https://www.instagram.com/reels/audio/2032648740786857/",
    "sources": [
     "instagram_audio_api"
    ],
    "emerging": false,
    "competitor_reels": 0,
-   "seconds": 238,
+   "seconds": 237,
    "ads_eligible": null,
-   "movement": ""
+   "movement": "new"
   }
  ],
  "emerging": [],

@@ -1,0 +1,86 @@
+{
+  "slug": "recycled-vs-virgin-resin-tensile-strength",
+  "title": "Recycled vs Virgin Resin Tensile Strength",
+  "summary": "Comparing mechanical property retention between virgin and recycled polymer grades for manufacturing.",
+  "description": "Discover how mechanical property retention compares between virgin and recycled polymer grades in manufacturing. Ranges vary by grade, processing history, and compounding ratio.",
+  "tags": [
+    "recycled resin",
+    "virgin resin",
+    "tensile strength",
+    "polymer physics",
+    "canpolymer"
+  ],
+  "sources": [
+    "resin supplier technical data sheets",
+    "ASTM D638 test standards"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Does using recycled P P drop your tensile strength? Let us check the data sheets.",
+      "show": "Does using recycled PP drop your tensile strength? Let us check the data sheets.",
+      "scene": {
+        "type": "hook",
+        "left": "VIRGIN",
+        "right": "RECYCLED",
+        "sub": "Tensile strength comparison",
+        "title": "Property retention"
+      }
+    },
+    {
+      "id": "b1",
+      "say": "Virgin polymer chains are fully intact, giving maximum yield stress across standard injection molded bars.",
+      "show": "Virgin polymer chains are fully intact, giving maximum yield stress across standard injection molded bars.",
+      "scene": {
+        "type": "stat",
+        "headline": "Chain Integrity",
+        "kicker": "Molecular structure",
+        "note": "Ranges vary by grade",
+        "value": "100%"
+      }
+    },
+    {
+      "id": "b2",
+      "say": "Recycled resins often experience chain scission during thermal processing, typically lowering tensile values by ten to twenty percent.",
+      "show": "Recycled resins often experience chain scission during thermal processing, typically lowering tensile values by ten to twenty percent.",
+      "scene": {
+        "type": "compare",
+        "title": "Yield Drop",
+        "unit": "Percentage loss",
+        "left": {
+          "label": "Virgin",
+          "value": "Base spec"
+        },
+        "right": {
+          "label": "Recycled",
+          "value": "-15%"
+        }
+      }
+    },
+    {
+      "id": "b3",
+      "say": "You can offset this drop by selecting heavily compounded recycled grades with tailored additive packages.",
+      "show": "You can offset this drop by selecting heavily compounded recycled grades with tailored additive packages.",
+      "scene": {
+        "type": "chips",
+        "chips": [
+          "Compounded blends",
+          "Additive packages",
+          "Grade selection"
+        ],
+        "headline": "Offset drops",
+        "kicker": "Formulation"
+      }
+    },
+    {
+      "id": "end",
+      "say": "Need consistent recycled resin specs? Contact CanPolymer for testing data.",
+      "show": "Need consistent recycled resin specs? Contact CanPolymer for testing data.",
+      "scene": {
+        "type": "end",
+        "line": "Contact CanPolymer for consistent resin specs"
+      }
+    }
+  ],
+  "writer": "PSY 08 (Gemini) 2026-12-17"
+}

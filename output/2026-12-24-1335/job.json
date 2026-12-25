@@ -1,0 +1,32 @@
+{
+  "job_id": "2026-12-24-1335",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "9D2A30",
+  "created": "2026-12-24T13:35:42",
+  "given_script": false,
+  "updated": "2026-12-24T13:38:51",
+  "title": "HDPE Moulding Shrinkage: What to Expect",
+  "summary": "Understand HDPE mould shrinkage rates to prevent dimensional defects in your final parts.",
+  "sources": [
+    "resin supplier data sheets",
+    "standard moulding guidelines"
+  ],
+  "slug": "hdpe-moulding-shrinkage-rate",
+  "duration_s": 27.7,
+  "lufs": -11.8,
+  "scheduled": true,
+  "youtube_id": "h7PwAQAowoU",
+  "youtube_url": "https://youtube.com/shorts/h7PwAQAowoU",
+  "privacy": "private",
+  "publish_at": "2026-12-25T14:00:00Z",
+  "ig_due": "2026-12-25T14:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-25T14:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "51634429774"
+}
