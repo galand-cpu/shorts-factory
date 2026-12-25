@@ -1460,5 +1460,36 @@
 "zoom",
 "dissolve"
 ]
+},
+{
+"brand": "tmrw",
+"slug": "can-we-grow-food-without-soil",
+"cam": [
+"crash",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"dolly_out",
+"pull_reveal"
+],
+"tr": [
+"wipe",
+"iris",
+"wipe",
+"iris",
+"wipe",
+"iris",
+"smash",
+"iris",
+"wipe",
+"dissolve",
+"iris"
+]
 }
 ]
