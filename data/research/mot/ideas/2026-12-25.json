@@ -1,0 +1,230 @@
+[
+ {
+  "title": "3 Percent Better",
+  "angle": "Focusing on the compounding effect of small habits based on high search volume and historical view spikes",
+  "why": "E18 shows high Wikipedia interest with 1,040 pageviews for habits, proving high audience curiosity around daily routines.",
+  "audience": "Professionals and students trying to build lasting daily consistency without burning out.",
+  "hooks": [
+   "3 percent daily improvement compounds past your goals in 365 days.",
+   "Stop waiting for motivation when your daily habits are doing the math."
+  ],
+  "story": "A stick figure stacks a single tiny block every single day, ignoring the empty space around it until a tower forms.",
+  "format": "Wordless stick-figure film with minimal sound design and bold on-screen numbers.",
+  "evidence": [
+   {
+    "id": "E18",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Habit",
+    "url": "https://en.wikipedia.org/wiki/Habit",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 1040,
+     "daily_avg_before": 137
+    }
+   },
+   {
+    "id": "E14",
+    "source": "youtube",
+    "title": "Self Improvement, Motivation & Discipline for Success #discipline",
+    "url": "https://www.youtube.com/watch?v=7yHxvLzSvNo",
+    "date": "2026-12-17",
+    "metrics_verified": {
+     "viewCount": 2878106,
+     "likeCount": 7583,
+     "commentCount": 23
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2878106,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 6,
+   "evidence": 8,
+   "fit": 9
+  },
+  "editor_note": "The stacking blocks fit the format well, though the concept is familiar.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The 5 Second Delay",
+  "angle": "Overcoming procrastination instantly by bridging the gap between thought and movement",
+  "why": "E20 demonstrates massive engagement with 2,618 Wikipedia pageviews on procrastination, signaling urgent demand for anti-delay tactics.",
+  "audience": "Chronically overwhelmed individuals who overthink their tasks instead of executing.",
+  "hooks": [
+   "5 seconds is all your brain needs to talk you out of starting.",
+   "Procrastination is just a conversation you are having with yourself too long."
+  ],
+  "story": "A stick figure sits frozen in front of a heavy boulder, watches a countdown timer drop, and pushes through the zero mark.",
+  "format": "Fast-paced kinetic typography and minimalist line animation.",
+  "evidence": [
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 2618,
+     "daily_avg_before": 420
+    }
+   },
+   {
+    "id": "E5",
+    "source": "youtube",
+    "title": "How Human Minds Think and take Action Best example......Motivation, #motivation #shorts",
+    "url": "https://www.youtube.com/watch?v=9zUBfQpFAAY",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 4411701,
+     "likeCount": 59449,
+     "commentCount": 140
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 4411701,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 5,
+   "evidence": 8,
+   "fit": 8
+  },
+  "editor_note": "High relevance and clear demand, but the anti-delay approach is widely shared.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "The Resilience Test",
+  "angle": "Bouncing back after failing repeatedly when nobody is watching",
+  "why": "E17 shows 579 Wikipedia pageviews for psychological resilience, indicating strong interest in mental toughness.",
+  "audience": "Creators and entrepreneurs experiencing hidden setbacks and doubting their path.",
+  "hooks": [
+   "97 percent of people quit right before the resistance finally breaks.",
+   "He fell down five times and started the exact same climb on the sixth."
+  ],
+  "story": "A stick figure slips down a steep slope, gets up without looking back, and climbs one foot higher than before.",
+  "format": "Sequential visual narrative using high-contrast black and white frames.",
+  "evidence": [
+   {
+    "id": "E17",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Psychological resilience",
+    "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 579,
+     "daily_avg_before": 103
+    }
+   },
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "He Wasn't Better. He Just Started Again.",
+    "url": "https://www.youtube.com/watch?v=gOFdeyq2BTM",
+    "date": "2026-12-19",
+    "metrics_verified": {
+     "viewCount": 11980581,
+     "likeCount": 89982,
+     "commentCount": 681
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 11980581,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 6,
+   "original": 6,
+   "evidence": 9,
+   "fit": 8
+  },
+  "editor_note": "Strong evidence supports the view, but the visual narrative relies on common tropes.",
+  "reason": "below 7: hook 6, original 6"
+ },
+ {
+  "title": "The Stoic Boundary",
+  "angle": "Protecting mental energy by eliminating unnecessary commitments and learning to say no",
+  "why": "E21 shows massive viral interest with 13,319 pageviews on Stoicism, and E13 proves people struggle with saying no.",
+  "audience": "People pleasers burnt out from trying to accommodate everyone else's timeline.",
+  "hooks": [
+   "Saying yes to everything is saying no to your own discipline.",
+   "Stoicism isn't hiding from emotion; it is guarding your focus."
+  ],
+  "story": "A stick figure builds a simple wall out of discarded stones, blocking out external noise while maintaining a clear path forward.",
+  "format": "Calm, deliberate stick-figure animation emphasizing space and minimalism.",
+  "evidence": [
+   {
+    "id": "E21",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Stoicism",
+    "url": "https://en.wikipedia.org/wiki/Stoicism",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 13319,
+     "daily_avg_before": 1897
+    }
+   },
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "Why Always Saying NO Keeps You Struggling #mindset  #selfimprovement  #podcastclips 5",
+    "url": "https://www.youtube.com/watch?v=vM4GSJG7eVs",
+    "date": "2026-12-17",
+    "metrics_verified": {
+     "viewCount": 2600975,
+     "likeCount": 31823,
+     "commentCount": 821
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2600975,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 6,
+   "evidence": 8,
+   "fit": 8
+  },
+  "editor_note": "Strong structural fit for boundaries, but the topic is less urgent than direct execution habits.",
+  "reason": "below 7: original 6"
+ }
+]

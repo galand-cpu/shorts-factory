@@ -1,11 +1,11 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "meta": {
   "cpf": {
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 89,
+   "data_access_expires_in_days": 88,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -22,7 +22,7 @@
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 89,
+   "data_access_expires_in_days": 88,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -39,7 +39,7 @@
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 89,
+   "data_access_expires_in_days": 88,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -51,6 +51,24 @@
     "public_profile"
    ],
    "posting_key": "answers"
+  },
+  "lab": {
+   "page_key": "missing",
+   "problems": [
+    "Meta Page key missing (save-meta-token.ps1)"
+   ]
+  },
+  "tmrw": {
+   "page_key": "missing",
+   "problems": [
+    "Meta Page key missing (save-meta-token.ps1)"
+   ]
+  },
+  "orbit": {
+   "page_key": "missing",
+   "problems": [
+    "Meta Page key missing (save-meta-token.ps1)"
+   ]
   }
  },
  "youtube_logins": {
@@ -60,5 +78,10 @@
   "lab": "ok",
   "tmrw": "ok"
  },
- "problems": []
+ "problems": [
+  "lab: Meta Page key missing (save-meta-token.ps1)",
+  "tmrw: Meta Page key missing (save-meta-token.ps1)",
+  "orbit: Meta Page key missing (save-meta-token.ps1)"
+ ],
+ "notified": "2026-12-25"
 }

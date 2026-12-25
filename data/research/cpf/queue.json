@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "id": "R32005c56",
+  "date": "2026-12-25",
+  "title": "From Toy Swords to Food Containers: How Melt Flow Index Drives Product Destiny",
+  "angle": "Contrast two PP applications—tricolour toy swords and food‑grade containers—showing how different MFI values dictate processing speed and part thickness.",
+  "hooks": [
+   "One plastic, two worlds—what decides a sword vs. a container?",
+   "The number that makes or breaks your product!"
+  ],
+  "story": "Show two parallel production lines, each fed with PP of different MFI, ending with the final products and a quick explanation.",
+  "format": "Dual‑track vertical video with side‑by‑side timers and captions.",
+  "audience": "Resin buyers, product developers, and quality engineers.",
+  "lesson": "flow-toughness",
+  "marks": {
+   "relevance": 10,
+   "hook": 9,
+   "original": 8,
+   "evidence": 10,
+   "fit": 9
+  },
+  "sources": [
+   "https://www.youtube.com/watch?v=JLxBJwa8kWQ",
+   "https://www.youtube.com/watch?v=S0d8CVQDuv0"
+  ]
+ }
+]

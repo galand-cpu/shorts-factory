@@ -62,5 +62,53 @@
  "psychology_facts": {
   "checked": "2026-12-23",
   "rejected": "business discovery needs the page key re-issued with instagram_manage_insights (docs/TRENDS.md setup step 1)"
+ },
+ "mindful_peace": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "themindgeek": {
+  "reels": 17,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 304156,
+  "in_niche": true,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-25"
+ },
+ "psychology_junction": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "human.behaviour": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "social.psychology": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "mindset.therapy": {
+  "reels": 11,
+  "median_views": 376,
+  "best_views": 1840632,
+  "engagement": 0.0133,
+  "followers": 11059682,
+  "in_niche": true,
+  "consistent": false,
+  "score": 150,
+  "seed": false,
+  "checked": "2026-12-25"
+ },
+ "emotional.intelligence": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "relationshippsychology": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

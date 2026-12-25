@@ -1,0 +1,254 @@
+{
+ "page": "lab",
+ "date": "2026-12-25",
+ "profile": {
+  "niche": "psychology",
+  "sub_niche": "whiteboard psychology explainers about habits, emotions, confidence and decisions",
+  "mood": null,
+  "has_voice": true
+ },
+ "competitors": [
+  "kurzgesagt",
+  "asapscience"
+ ],
+ "log": [
+  "licensed music: 0 tracks known",
+  "competitors: 33 Reels from 2 accounts",
+  "manual inbox: 0 new sightings"
+ ],
+ "top_audio": [],
+ "emerging": [],
+ "recurring": [],
+ "avoid": [],
+ "best_reels": [
+  {
+   "id": "18101167301544255",
+   "creator": "kurzgesagt",
+   "plays": 845513,
+   "likes": 40662,
+   "comments": 994,
+   "posted": "2026-11-08T15:01:44+0000",
+   "caption": "From bread and yogurt to frozen vegetables, most of us eat processed food every day. The real story is more complicated than “processed = bad”, and some processing can even make food safer and more nutritious.",
+   "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "18140486410655444",
+   "creator": "kurzgesagt",
+   "plays": 802241,
+   "likes": 32676,
+   "comments": 203,
+   "posted": "2026-11-22T15:01:36+0000",
+   "caption": "If you averaged all 8 billion people together, what would you get? Meet the world’s most average person: where he lives, what he earns, what he eats, and how he’ll change over the next century.",
+   "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "18118377692075898",
+   "creator": "asapscience",
+   "plays": 480564,
+   "likes": 12977,
+   "comments": 420,
+   "posted": "2026-10-22T20:48:41+0000",
+   "caption": "Brothers = GAY!?!?",
+   "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "17935316658385596",
+   "creator": "asapscience",
+   "plays": 445243,
+   "likes": 12671,
+   "comments": 1435,
+   "posted": "2026-10-01T18:22:22+0000",
+   "caption": "Is your hand gay?",
+   "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "18121145071824100",
+   "creator": "kurzgesagt",
+   "plays": 423468,
+   "likes": 14472,
+   "comments": 136,
+   "posted": "2026-12-06T15:00:42+0000",
+   "caption": "Which common ingredient in your kitchen is the deadliest? Sugar, salt, cinnamon, saffron... bananas?",
+   "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "18192631339412471",
+   "creator": "kurzgesagt",
+   "plays": 375389,
+   "likes": 10623,
+   "comments": 75,
+   "posted": "2026-11-29T15:01:25+0000",
+   "caption": "How many organs can YOU live without? Turns out: More than we thought.",
+   "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "17932735890429370",
+   "creator": "kurzgesagt",
+   "plays": 314147,
+   "likes": 11882,
+   "comments": 100,
+   "posted": "2026-12-20T15:01:59+0000",
+   "caption": "Antidepressants don't make people happy overnight. Instead, they slowly change how brain cells communicate, helping worn-down neural circuits recover over time. Here's why they take weeks to work, and why they help millions of people.",
+   "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "18064739447789706",
+   "creator": "asapscience",
+   "plays": 247836,
+   "likes": 10093,
+   "comments": 301,
+   "posted": "2026-10-22T19:22:12+0000",
+   "caption": "The truth about bisexuality 🤤 💪🏼",
+   "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "18095478044468440",
+   "creator": "kurzgesagt",
+   "plays": 246983,
+   "likes": 9971,
+   "comments": 170,
+   "posted": "2026-11-01T15:01:41+0000",
+   "caption": "So, which one are you?",
+   "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "18123131236962874",
+   "creator": "kurzgesagt",
+   "plays": 246726,
+   "likes": 6503,
+   "comments": 73,
+   "posted": "2026-11-15T15:01:47+0000",
+   "caption": "Why does fentanyl feel so good, how exactly does it affect the body, and why is quitting it so difficult?",
+   "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-25"
+  }
+ ],
+ "formats": [
+  "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
+  "pattern: From [item A] to [item B], most people [action/state] daily.",
+  "pattern: [Provocative/unexpected statement or question] regarding [object or identity].",
+  "pattern: Which [everyday item] is actually the most [extreme/dangerous] in your [environment]?",
+  "pattern: [Topic] [does/doesn't do X] or the reality of [topic].",
+  "editing style and audio: no free API gives these - open the best Reels' links (manual)"
+ ],
+ "learned": {
+  "date": "2026-12-25",
+  "accounts": [
+   "kurzgesagt",
+   "asapscience"
+  ],
+  "measured": [
+   "breakouts: 3 Reels at 1.51-3.01x their account's usual views; compared with 5 ordinary Reels",
+   "0% of breakouts open with a question vs 40% of ordinary Reels",
+   "33% of breakouts have a number in the first line vs 0% of ordinary Reels",
+   "67% of breakouts speak to 'you' in the first line vs 40% of ordinary Reels",
+   "median caption words: 35 on breakouts vs 20 on ordinary Reels",
+   "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
+   "most breakouts were posted on Sun (3 of 3)"
+  ],
+  "why": [
+   {
+    "what": "Breakouts avoid starting the first line with a question.",
+    "why": "Declarative statements establish an immediate fact or premise, creating a curiosity gap that compels the viewer to see the evidence rather than asking them to perform the mental work of answering a question.",
+    "apply": "Start psychology explainers with a bold claim about a habit or emotion instead of asking the viewer if they experience it.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakouts incorporate specific numerical values in the opening line.",
+    "why": "Numbers provide concrete scale and a sense of authority, making the subject matter feel more tangible and surprising.",
+    "apply": "Use specific statistics or quantified psychological effects in the first sentence to anchor the topic in reality.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakouts frequently use second-person pronouns or inclusive collective terms.",
+    "why": "Directly addressing the viewer or grouping them into a collective experience increases personal relevance and relatability.",
+    "apply": "Frame insights on confidence and decisions as something 'you' or 'we' experience daily to increase personal stakes.",
+    "kind": "emotion",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakouts utilize significantly longer captions than ordinary posts.",
+    "why": "Extended text provides additional context and primes the viewer's interest, increasing the perceived value of the content before they watch.",
+    "apply": "Expand captions to provide a deeper theoretical explanation of the psychological mechanism being illustrated.",
+    "kind": "format",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakouts are consistently published on Sundays.",
+    "why": "Viewers may be more inclined to consume educational and reflective content during a day associated with leisure and preparation for the week.",
+    "apply": "Schedule the most complex whiteboard explainers for Sunday to align with a more reflective viewer mindset.",
+    "kind": "timing",
+    "label": "AI ESTIMATE from captions + numbers"
+   }
+  ],
+  "breakouts": [
+   {
+    "creator": "kurzgesagt",
+    "views": 845513,
+    "ratio": 3.01,
+    "account_median": 280565,
+    "likes": 40662,
+    "comments": 994,
+    "posted": "2026-11-08",
+    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
+    "first_line": "From bread and yogurt to frozen vegetables, most of us eat processed food every day"
+   },
+   {
+    "creator": "kurzgesagt",
+    "views": 802241,
+    "ratio": 2.86,
+    "account_median": 280565,
+    "likes": 32676,
+    "comments": 203,
+    "posted": "2026-11-22",
+    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
+    "first_line": "If you averaged all 8 billion people together, what would you get"
+   },
+   {
+    "creator": "kurzgesagt",
+    "views": 423468,
+    "ratio": 1.51,
+    "account_median": 280565,
+    "likes": 14472,
+    "comments": 136,
+    "posted": "2026-12-06",
+    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
+    "first_line": "Which common ingredient in your kitchen is the deadliest"
+   }
+  ],
+  "note": "MEASURED = computed from Instagram's numbers; 'why' = AI ESTIMATE (it cannot see the videos)."
+ },
+ "rising": [],
+ "declining": []
+}

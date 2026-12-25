@@ -1,0 +1,26 @@
+{
+ "kurzgesagt": {
+  "reels": 10,
+  "median_views": 280565,
+  "best_views": 845513,
+  "engagement": 0.037,
+  "followers": 1611146,
+  "in_niche": true,
+  "consistent": true,
+  "score": 280565,
+  "seed": true,
+  "checked": "2026-12-25"
+ },
+ "asapscience": {
+  "reels": 23,
+  "median_views": 167655,
+  "best_views": 1413550,
+  "engagement": 0.0318,
+  "followers": 633682,
+  "in_niche": true,
+  "consistent": true,
+  "score": 167655,
+  "seed": true,
+  "checked": "2026-12-25"
+ }
+}

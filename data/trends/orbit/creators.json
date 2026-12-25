@@ -1,0 +1,38 @@
+{
+ "pocoyo": {
+  "reels": 10,
+  "median_views": 100630,
+  "best_views": 2907816,
+  "engagement": 0.0238,
+  "followers": 787868,
+  "in_niche": true,
+  "consistent": true,
+  "score": 100630,
+  "seed": true,
+  "checked": "2026-12-25"
+ },
+ "cocomelon": {
+  "reels": 15,
+  "median_views": 96619,
+  "best_views": 266164,
+  "engagement": 0.0037,
+  "followers": 788421,
+  "in_niche": true,
+  "consistent": true,
+  "score": 96619,
+  "seed": true,
+  "checked": "2026-12-25"
+ },
+ "numberblocks": {
+  "reels": 17,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 74015,
+  "in_niche": true,
+  "consistent": false,
+  "score": 0,
+  "seed": true,
+  "checked": "2026-12-25"
+ }
+}

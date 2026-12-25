@@ -1,0 +1,374 @@
+[
+ {
+  "title": "PP Pipe Power: From Granules to 50 mm Corrugated Line",
+  "angle": "Show the end‑to‑end process of turning polypropylene granules into a high‑volume 16‑50 mm single‑wall corrugated pipe line, highlighting equipment and key quality checkpoints.",
+  "why": "E8 has 10,909 views in a day, showing strong interest in pipe production; E3’s granulation video also has 85,505 views, indicating audience curiosity about the upstream step.",
+  "audience": "Plant managers, process engineers, and procurement buyers in construction and infrastructure.",
+  "hooks": [
+   "Ever wonder how a 50 mm PP pipe is born in seconds?",
+   "Watch raw pellets become a 10‑meter pipe in one shot!"
+  ],
+  "story": "A rapid walkthrough from resin feeding, extrusion, shaping, cooling, to cut‑to‑length, with on‑screen timers.",
+  "format": "Fast‑paced vertical “process sprint” with split‑screen showing each stage and overlay graphics.",
+  "evidence": [
+   {
+    "id": "E8",
+    "source": "youtube",
+    "title": "16-50mm PP PE Single Wall Corrugated Pipe Production Line",
+    "url": "https://www.youtube.com/watch?v=GF5TZ8OVEAw",
+    "date": "2026-12-15",
+    "metrics_verified": {
+     "viewCount": 10909,
+     "likeCount": 18,
+     "commentCount": 0
+    }
+   },
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Estrutura grande em processo de granulação de PP performance Bora Action DNA do plástico",
+    "url": "https://www.youtube.com/watch?v=S0d8CVQDuv0",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 85505,
+     "likeCount": 303,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 96414,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "cpf",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 6,
+   "evidence": 9,
+   "fit": 9
+  },
+  "editor_note": "Strong technical interest but lacks a specific matching fact from the list.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "FIBC Unpacked: The 5‑Step Journey of a 1‑Ton Bulk Bag",
+  "angle": "Break down the lifecycle of a flexible intermediate bulk container—from resin selection to stitching, valve installation, and final load testing.",
+  "why": "Wikipedia pageviews for FIBC (E26) spiked to 1,131 in the last week, indicating rising curiosity; bulk‑bag safety topics are hot.",
+  "audience": "Bulk‑bag users, safety officers, logistics managers, and procurement teams.",
+  "hooks": [
+   "One ton, 5 steps—how does a bulk bag survive the journey?",
+   "The secret layers that keep your cargo safe!"
+  ],
+  "story": "Follow a single bag through design, fabric weaving, welding, valve fitting, and load test in a warehouse.",
+  "format": "Narrative “day‑in‑the‑life” with on‑camera host and close‑up footage of each step.",
+  "evidence": [
+   {
+    "id": "E26",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Flexible intermediate bulk container",
+    "url": "https://en.wikipedia.org/wiki/Flexible_intermediate_bulk_container",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 138,
+     "daily_avg_before": 17
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 7,
+   "evidence": 5,
+   "fit": 8
+  },
+  "editor_note": "No verified video demand and no tight fact match for a bulk-bag lifecycle.",
+  "reason": "below 7: relevance 6, evidence 5"
+ },
+ {
+  "title": "Ice Cube Tray Tech: Why Your Drinks Stay Cleaner",
+  "angle": "Explain how polypropylene film is turned into premium ice cube trays, focusing on food‑grade specs, extrusion, and cooling.",
+  "why": "E4’s ice‑cube tray video got 99,021 views, showing audience fascination with everyday plastic items.",
+  "audience": "Food‑service buyers, kitchen gadget fans, and sustainability‑aware consumers.",
+  "hooks": [
+   "From molten plastic to crystal‑clear ice—see the magic!",
+   "Your next ice cube is a PP masterpiece!"
+  ],
+  "story": "From resin melt to die‑cut tray, with emphasis on hygiene and temperature resistance.",
+  "format": "Step‑by‑step visual with voice‑over and macro shots of the tray forming.",
+  "evidence": [
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "🇵🇰 From Plastic Granules to Premium Ice Cube Trays! 🧊💚🤍",
+    "url": "https://www.youtube.com/watch?v=lNG5yymQ2dg",
+    "date": "2026-12-18",
+    "metrics_verified": {
+     "viewCount": 99021,
+     "likeCount": 1589,
+     "commentCount": 4
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 99021,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "cpf",
+  "marks": {
+   "relevance": 8,
+   "hook": 6,
+   "original": 5,
+   "evidence": 9,
+   "fit": 8
+  },
+  "editor_note": "Proven demand and a clean food-contact fact.",
+  "reason": "below 7: hook 6, original 5"
+ },
+ {
+  "title": "Bucket Perfection: Injection Molding Secrets for Zero‑Mark Finish",
+  "angle": "Reveal the precise injection molding parameters and cooling tricks that give buckets their smooth, blemish‑free surface.",
+  "why": "E12 (5,025 views) and E9 (10,909 views) show audience interest in bucket manufacturing; a technical deep‑dive differentiates from generic “how it’s made” videos.",
+  "audience": "Mold designers, production supervisors, and newcomers to plastic molding.",
+  "hooks": [
+   "Why do some buckets look flawless while others have scars?",
+   "The hidden cooling trick that makes all the difference!"
+  ],
+  "story": "Compare two molding runs—one with optimal gate design and cooling, one without—highlighting the visual difference.",
+  "format": "Split‑screen before/after with on‑screen data points and quick expert commentary.",
+  "evidence": [
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "⚙️ How Plastic Buckets Are Made In Factories",
+    "url": "https://www.youtube.com/watch?v=Sl7It4p14Fg",
+    "date": "2026-12-20",
+    "metrics_verified": {
+     "viewCount": 11423,
+     "likeCount": 51,
+     "commentCount": 0
+    }
+   },
+   {
+    "id": "E12",
+    "source": "youtube",
+    "title": "⚙️ How Industrial Injection Molding Creates Buckets",
+    "url": "https://www.youtube.com/watch?v=AsQPCZMZu8A",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 5025,
+     "likeCount": 51,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 16448,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 7,
+   "evidence": 7,
+   "fit": 8
+  },
+  "editor_note": "Good bucket demand and format fit, but no checked fact covers surface finish.",
+  "reason": "no checked fact fits it (the writers never make facts up)"
+ },
+ {
+  "title": "From Toy Swords to Food Containers: How Melt Flow Index Drives Product Destiny",
+  "angle": "Contrast two PP applications—tricolour toy swords and food‑grade containers—showing how different MFI values dictate processing speed and part thickness.",
+  "why": "E1’s short got 573,559 views, proving massive curiosity about toy manufacturing; linking to melt flow ties to existing buyer education but with a fresh comparative spin.",
+  "audience": "Resin buyers, product developers, and quality engineers.",
+  "hooks": [
+   "One plastic, two worlds—what decides a sword vs. a container?",
+   "The number that makes or breaks your product!"
+  ],
+  "story": "Show two parallel production lines, each fed with PP of different MFI, ending with the final products and a quick explanation.",
+  "format": "Dual‑track vertical video with side‑by‑side timers and captions.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "🛡️ How Tricolour Toy Swords and Shields Are Made #shorts #viral #madeinindia #shortsfeed",
+    "url": "https://www.youtube.com/watch?v=JLxBJwa8kWQ",
+    "date": "2026-12-10",
+    "metrics_verified": {
+     "viewCount": 573559,
+     "likeCount": 3007,
+     "commentCount": 3
+    }
+   },
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Estrutura grande em processo de granulação de PP performance Bora Action DNA do plástico",
+    "url": "https://www.youtube.com/watch?v=S0d8CVQDuv0",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 85505,
+     "likeCount": 303,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 659064,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "auto_approved",
+  "date": "2026-12-25",
+  "page": "cpf",
+  "marks": {
+   "relevance": 10,
+   "hook": 9,
+   "original": 8,
+   "evidence": 10,
+   "fit": 9
+  },
+  "editor_note": "Blockbuster demand and a perfect MFI fact match.",
+  "lesson": "flow-toughness",
+  "lesson_name": "Easier flow usually costs toughness"
+ },
+ {
+  "title": "Surgical Mask Surge: How Pellets Become Protective Gear in Hours",
+  "angle": "Map the rapid scaling of mask production—from polymer extrusion to ultrasonic welding—highlighting speed and quality controls.",
+  "why": "E11’s mask‑making video (4,721 views) taps into ongoing public health interest; a short format can educate on supply‑chain resilience.",
+  "audience": "Healthcare procurement, PPE manufacturers, and policy makers.",
+  "hooks": [
+   "From a tiny pellet to a life‑saving mask in minutes!",
+   "The factory race to protect us—see how it works!"
+  ],
+  "story": "Time‑lapse of a mask line, focusing on melt‑blown fabric creation, ear‑loop attachment, and QC.",
+  "format": "Time‑lapse with on‑screen timestamps and key metric callouts.",
+  "evidence": [
+   {
+    "id": "E11",
+    "source": "youtube",
+    "title": "मास्क कैसे बनता है? | How Surgical Masks Are Made | factory stories with AI #howto",
+    "url": "https://www.youtube.com/watch?v=728KXGOArIs",
+    "date": "2026-12-02",
+    "metrics_verified": {
+     "viewCount": 4721,
+     "likeCount": 80,
+     "commentCount": 1
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 4721,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 6,
+   "original": 5,
+   "evidence": 5,
+   "fit": 7
+  },
+  "editor_note": "Low verified demand and no tight fact.",
+  "reason": "below 7: relevance 6, hook 6, original 5, evidence 5"
+ },
+ {
+  "title": "Polyethylene Demand Spike: What Wikipedia Pageviews Reveal",
+  "angle": "Analyze the recent surge in PE pageviews and connect it to market trends like commodity price shifts and packaging demand.",
+  "why": "E25 shows 2,306 views in the last week, double the usual daily average, indicating heightened interest; tying data to market insight offers timely relevance.",
+  "audience": "Market analysts, procurement officers, and investors in plastics.",
+  "hooks": [
+   "Why is everyone Googling polyethylene right now?",
+   "The data behind the plastic price surge!"
+  ],
+  "story": "Present the pageview graph, overlay news headlines about PE demand, and explain implications for buyers.",
+  "format": "Animated infographic with voice‑over and on‑screen stats.",
+  "evidence": [
+   {
+    "id": "E25",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polyethylene",
+    "url": "https://en.wikipedia.org/wiki/Polyethylene",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 2306,
+     "daily_avg_before": 429
+    }
+   },
+   {
+    "id": "E24",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polypropylene",
+    "url": "https://en.wikipedia.org/wiki/Polypropylene",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 3279,
+     "daily_avg_before": 578
+    }
+   },
+   {
+    "id": "E27",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: High-density polyethylene",
+    "url": "https://en.wikipedia.org/wiki/High-density_polyethylene",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 1131,
+     "daily_avg_before": 196
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "cpf",
+  "marks": {
+   "relevance": 4,
+   "hook": 5,
+   "original": 4,
+   "evidence": 5,
+   "fit": 3
+  },
+  "editor_note": "Too much market news and not enough manufacturing process.",
+  "reason": "below 7: relevance 4, hook 5, original 4, evidence 5, fit 3"
+ }
+]

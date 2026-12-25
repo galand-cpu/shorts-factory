@@ -1,0 +1,380 @@
+[
+ {
+  "title": "3 Power Rules Manipulators Never Teach You",
+  "angle": "Reveal the hidden tactics of power that only manipulators use, presented as a concise three‑point list.",
+  "why": "E3’s 95k views and 7.5k likes show strong audience appetite for ‘dirty rules of power’; turning it into a short list meets that demand.",
+  "audience": "People curious about workplace dynamics, relationships, and anyone who feels others have an unfair advantage.",
+  "hooks": [
+   "Ever wonder why some people always get what they want?",
+   "Here are three power rules they keep secret."
+  ],
+  "story": "A rapid‑cut list where each rule is illustrated with a quick, relatable scenario and a tip to protect yourself.",
+  "format": "Vertical countdown style with bold on‑screen numbers, text overlays, and voiceover narration.",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "💀 3 Dirty Rules of Power That Most People Never Use",
+    "url": "https://www.youtube.com/watch?v=yIkHRc7YWYs",
+    "date": "2026-12-23",
+    "metrics_verified": {
+     "viewCount": 95331,
+     "likeCount": 7590,
+     "commentCount": 138
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 95331,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 5,
+   "original": 4,
+   "evidence": 7,
+   "fit": 3
+  },
+  "editor_note": "The idea relies on generic manipulation tropes rather than teaching a single validated cognitive bias from the provided list.",
+  "reason": "below 7: relevance 6, hook 5, original 4, fit 3"
+ },
+ {
+  "title": "Why Narcissists Make You Feel Guilty in 5 Seconds",
+  "angle": "Focus on the micro‑guilt‑tripping behavior of narcissists and how it hijacks your emotions instantly.",
+  "why": "E1 amassed 236k views, indicating massive interest; NPD Wikipedia spikes (E27) confirm current curiosity about narcissism.",
+  "audience": "Victims of narcissistic relationships, friends, and family seeking to understand the guilt trap.",
+  "hooks": [
+   "Do you feel guilty after a single comment?",
+   "That’s a classic narcissist move, and here's why."
+  ],
+  "story": "Explain the guilt‑trap technique step‑by‑step, then give a practical “stop‑the‑guilt” response.",
+  "format": "Split‑screen reenactment of a conversation with on‑screen bullet points and a calm voiceover.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "Narcissistic Manipulation",
+    "url": "https://www.youtube.com/watch?v=4N2KN4x1Fx0",
+    "date": "2026-12-08",
+    "metrics_verified": {
+     "viewCount": 236094,
+     "likeCount": 15955,
+     "commentCount": 405
+    }
+   },
+   {
+    "id": "E27",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Narcissistic personality disorder",
+    "url": "https://en.wikipedia.org/wiki/Narcissistic_personality_disorder",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 22166,
+     "daily_avg_before": 1367
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 236094,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 6,
+   "original": 4,
+   "evidence": 8,
+   "fit": 3
+  },
+  "editor_note": "While highly engaging, it deals with clinical narcissism rather than standard cognitive biases suitable for stick-figure explainers.",
+  "reason": "below 7: hook 6, original 4, fit 3"
+ },
+ {
+  "title": "12 Dark Psychology Hacks You Can Spot Today",
+  "angle": "Provide a practical detection checklist of twelve common dark‑psychology tricks people use daily.",
+  "why": "E6’s steady viewership shows people want actionable knowledge; manipulation Wikipedia (E31) shows ongoing search for detection methods.",
+  "audience": "General Instagram users who want to protect themselves from subtle influence tactics.",
+  "hooks": [
+   "Think you’re immune to mind tricks?",
+   "Watch these 12 signs and stay safe."
+  ],
+  "story": "A countdown where each hack is dramatized in a 3‑second vignette followed by a quick explanation.",
+  "format": "Vertical countdown with bold numbers, kinetic text, and voiceover narration.",
+  "evidence": [
+   {
+    "id": "E6",
+    "source": "youtube",
+    "title": "Dark Psychology Tricks (Part 12) 🦅🔥",
+    "url": "https://www.youtube.com/watch?v=j0wHrJpFSqw",
+    "date": "2026-12-01",
+    "metrics_verified": {
+     "viewCount": 73391,
+     "likeCount": 2307,
+     "commentCount": 68
+    }
+   },
+   {
+    "id": "E31",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Manipulation (psychology)",
+    "url": "https://en.wikipedia.org/wiki/Manipulation_(psychology)",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 2719,
+     "daily_avg_before": 402
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 73391,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 5,
+   "original": 3,
+   "evidence": 6,
+   "fit": 2
+  },
+  "editor_note": "A list of twelve dark psychology hacks is far too long for a single 45-second animated explainer focusing on one lesson.",
+  "reason": "below 7: relevance 6, hook 5, original 3, evidence 6, fit 2"
+ },
+ {
+  "title": "How Gaslighters Extract Your Deepest Secrets in 3 Steps",
+  "angle": "Break down the three‑step gaslighting process that forces victims to reveal personal information.",
+  "why": "Wikipedia pageviews for Gaslighting (E24) surged to 5,264 in a week, and a recent short video (E14) shows high curiosity about secret‑extraction tactics.",
+  "audience": "Anyone suspecting they’re being gaslit—partners, friends, coworkers.",
+  "hooks": [
+   "Ever told a secret and felt exposed?",
+   "That’s gaslighting at work—here’s the 3‑step play."
+  ],
+  "story": "Each step is illustrated with a short dramatized scene, followed by a concise tip to break the cycle.",
+  "format": "Mini‑drama clips with on‑screen captions and a calm explanatory voiceover.",
+  "evidence": [
+   {
+    "id": "E24",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Gaslighting",
+    "url": "https://en.wikipedia.org/wiki/Gaslighting",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 5264,
+     "daily_avg_before": 892
+    }
+   },
+   {
+    "id": "E14",
+    "source": "youtube",
+    "title": "How Manipulators Trick You Into Revealing Your Deepest Secrets?",
+    "url": "https://www.youtube.com/watch?v=P9wlj_sit_8",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "viewCount": 20855,
+     "commentCount": 3
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 20855,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 5,
+   "original": 4,
+   "evidence": 5,
+   "fit": 3
+  },
+  "editor_note": "Gaslighting is too complex for a micro-lesson format that requires a precise, single psychological effect and actionable fix.",
+  "reason": "below 7: relevance 6, hook 5, original 4, evidence 5, fit 3"
+ },
+ {
+  "title": "The Vulnerability Weapon: 4 Tactics Manipulators Use",
+  "angle": "Expose how manipulators turn genuine vulnerability into a tool for control, using four concrete tactics.",
+  "why": "Parade Magazine (E36) highlighted this trend, and a short‑form video (E5) on dark manipulation tricks drew notable engagement, proving the topic resonates.",
+  "audience": "People who share personal stories online or in conversation and want to guard against exploitation.",
+  "hooks": [
+   "Do you think sharing feels safe?",
+   "Manipulators are turning your vulnerability into a weapon."
+  ],
+  "story": "Each tactic is shown through an animated scenario, then a quick counter‑measure is offered.",
+  "format": "Animated infographic with kinetic text, voiceover, and brief on‑screen examples.",
+  "evidence": [
+   {
+    "id": "E36",
+    "source": "google_news",
+    "title": "People Who 'Weaponize Vulnerability' Often Use This Manipulation Tactic in Conversation, Psychologists Warn - Parade Mag",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSU9jTmNEcjVaQ3BBVXhlc1pCVVBISmhMQU1xRVRZQXUxV09HM1RpaVAxR0hXc3VVRkI3S0ZZUjJNaGxRaURvWnduRnpta2ZQaXgxdHE4VlVMVzZKc04zdTZjWlRWckI3U3ppQ2NKNzZRanBMcTVLSEdianFxMWpHQXZndk0wSUF6YXFFVkNVeWxjcDY1WEE?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E5",
+    "source": "youtube",
+    "title": "4 Dark Manipulation Tricks People Use On You 🧠 | Psychology Secrets #shorts",
+    "url": "https://www.youtube.com/watch?v=70T1YNVoxVg",
+    "date": "2026-12-19",
+    "metrics_verified": {
+     "viewCount": 147395,
+     "commentCount": 2
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 147395,
+   "cited_sources": [
+    "google_news",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 6,
+   "original": 4,
+   "evidence": 6,
+   "fit": 3
+  },
+  "editor_note": "Focusing on vulnerability and manipulation lacks a direct match to the approved list of cognitive effects.",
+  "reason": "below 7: relevance 6, hook 6, original 4, evidence 6, fit 3"
+ },
+ {
+  "title": "Beat Impostor Syndrome with 5 Psychological Counter‑Moves",
+  "angle": "Apply manipulation‑defense techniques to silence the inner impostor, presented as five actionable moves.",
+  "why": "Impostor syndrome Wikipedia (E30) saw 7,781 views in a week, while the “5 Psychology Tricks” video (E2) shows demand for quick psychological fixes.",
+  "audience": "Students, professionals, and creatives who struggle with self‑doubt.",
+  "hooks": [
+   "Feel like a fraud?",
+   "Use these 5 tricks to shut down that voice."
+  ],
+  "story": "Introduce each counter‑move, demonstrate it in a relatable work‑or‑study scenario, and end with a confidence boost.",
+  "format": "Bullet‑point list with on‑screen text, animated icons, and a friendly narrator.",
+  "evidence": [
+   {
+    "id": "E30",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Impostor syndrome",
+    "url": "https://en.wikipedia.org/wiki/Impostor_syndrome",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 7781,
+     "daily_avg_before": 1726
+    }
+   },
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "5 Psychology Tricks That Make Manipulators Back Off Instantly",
+    "url": "https://www.youtube.com/watch?v=GbUD0rqaAPs",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 138371,
+     "likeCount": 4309,
+     "commentCount": 35
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 138371,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 6,
+   "original": 4,
+   "evidence": 6,
+   "fit": 3
+  },
+  "editor_note": "Impostor syndrome counter-moves are valuable, but multiple moves cannot fit into a concise single-effect format.",
+  "reason": "below 7: hook 6, original 4, evidence 6, fit 3"
+ },
+ {
+  "title": "When Leaders Are Dark Triad: 3 Red Flags to Watch",
+  "angle": "Identify three unmistakable dark‑triad traits in managers or CEOs before they damage a team.",
+  "why": "Recent news (E33) on Dark Triad leadership and Wikipedia spikes (E29) indicate a timely interest in spotting these traits.",
+  "audience": "Employees, mid‑level managers, and HR professionals concerned about toxic leadership.",
+  "hooks": [
+   "Is your boss secretly a sociopath?",
+   "Spot these 3 red flags before it’s too late."
+  ],
+  "story": "Each red flag is explained with a workplace vignette, followed by a quick protective action.",
+  "format": "Talking‑head presenter with graphic overlays and on‑screen checklists.",
+  "evidence": [
+   {
+    "id": "E33",
+    "source": "google_news",
+    "title": "Characteristics of Leadership: The Dark Triad - Alaska Business Magazine",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWTBnbGxCQ1lWWGVxc0VBcE9yaVdBRnFuNjBjR2w2bGx3Mzc2NWx2bExXU0kySVZSSWRsUjVhcTFJV3lvazU5djM2OU1hc2prUExpZ1k4ekpvaHVkelVvblRDNFBZWlVYNU1qcA?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E29",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Dark triad",
+    "url": "https://en.wikipedia.org/wiki/Dark_triad",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "views_last_7_days": 4966,
+     "daily_avg_before": 901
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-25",
+  "page": "ntm",
+  "marks": {
+   "relevance": 5,
+   "hook": 5,
+   "original": 4,
+   "evidence": 4,
+   "fit": 2
+  },
+  "editor_note": "The evidence shows zero verified views and the dark triad concept does not align with the specific cognitive biases in the prompt.",
+  "reason": "below 7: relevance 5, hook 5, original 4, evidence 4, fit 2"
+ }
+]

@@ -9,6 +9,30 @@
   "consistent": true,
   "score": 19234,
   "seed": true,
-  "checked": "2026-12-24"
+  "checked": "2026-12-25"
+ },
+ "__blueflames": {
+  "reels": 16,
+  "median_views": 1151500,
+  "best_views": 36588195,
+  "engagement": 0.0779,
+  "followers": 123668,
+  "in_niche": true,
+  "consistent": true,
+  "score": 1151500,
+  "seed": true,
+  "checked": "2026-12-25"
+ },
+ "alanbecker": {
+  "reels": 24,
+  "median_views": 114578,
+  "best_views": 1156869,
+  "engagement": 0.0666,
+  "followers": 1274729,
+  "in_niche": true,
+  "consistent": true,
+  "score": 114578,
+  "seed": true,
+  "checked": "2026-12-25"
  }
 }

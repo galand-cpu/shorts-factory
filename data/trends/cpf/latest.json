@@ -1,6 +1,6 @@
 {
  "page": "cpf",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "profile": {
   "niche": "manufacturing",
   "sub_niche": "polypropylene (PP), polyethylene (PE), FIBC bulk bags, industrial packaging, plastics manufacturing, procurement and commodity markets",
@@ -17,7 +17,7 @@
   {
    "audio_id": "1218989562110740",
    "key": "1218989562110740",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Si",
    "artist": "Damian Ferrari",
    "licensed": true,
@@ -34,7 +34,7 @@
   {
    "audio_id": "996101066655996",
    "key": "996101066655996",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Sky",
    "artist": "Jordan Olmos",
    "licensed": true,
@@ -51,7 +51,7 @@
   {
    "audio_id": "564171319633869",
    "key": "564171319633869",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Smiling",
    "artist": "half.cool",
    "licensed": true,
@@ -68,7 +68,7 @@
   {
    "audio_id": "1300221620592366",
    "key": "1300221620592366",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Gökdelen",
    "artist": "SIRMA",
    "licensed": true,
@@ -85,7 +85,7 @@
   {
    "audio_id": "639014834938286",
    "key": "639014834938286",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Bounce Around",
    "artist": "Trout Recording",
    "licensed": true,
@@ -102,7 +102,7 @@
   {
    "audio_id": "1371422301150309",
    "key": "1371422301150309",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Ghosts",
    "artist": "Summer Islands",
    "licensed": true,
@@ -119,7 +119,7 @@
   {
    "audio_id": "1443113689829167",
    "key": "1443113689829167",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Ancestors (feat. Noir)",
    "artist": "Ecklectic Music",
    "licensed": true,
@@ -136,7 +136,7 @@
   {
    "audio_id": "4148441648622952",
    "key": "4148441648622952",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Before It All Falls Away",
    "artist": "Auralux",
    "licensed": true,
@@ -153,7 +153,7 @@
   {
    "audio_id": "985220530440091",
    "key": "985220530440091",
-   "score": 2.2,
+   "score": 2.8,
    "title": "Bajo La Luna",
    "artist": "Clark",
    "licensed": true,
@@ -170,7 +170,7 @@
   {
    "audio_id": "1000697182046081",
    "key": "1000697182046081",
-   "score": 2.2,
+   "score": 2.8,
    "title": "I Wouldn't Go There",
    "artist": "Ruby Amanfu",
    "licensed": true,
@@ -190,6 +190,14 @@
  "avoid": [],
  "best_reels": [],
  "formats": [],
+ "learned": {
+  "date": "2026-12-25",
+  "accounts": [],
+  "measured": [],
+  "why": [],
+  "breakouts": [],
+  "note": "MEASURED = computed from Instagram's numbers; 'why' = AI ESTIMATE (it cannot see the videos)."
+ },
  "rising": [],
  "declining": []
 }

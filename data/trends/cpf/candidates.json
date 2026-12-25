@@ -174,5 +174,53 @@
   "score": 0,
   "seed": false,
   "checked": "2026-12-24"
+ },
+ "engel_group": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "kraussmaffeigroup": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "borealisag": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "ineos": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "braskem": {
+  "reels": 11,
+  "median_views": 6152,
+  "best_views": 3292022,
+  "engagement": 0.0341,
+  "followers": 106074,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-25"
+ },
+ "totalenergies": {
+  "reels": 17,
+  "median_views": 25791,
+  "best_views": 9915389,
+  "engagement": 0.0079,
+  "followers": 174093,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-25"
+ },
+ "arburg_gmbh": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "milacron": {
+  "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

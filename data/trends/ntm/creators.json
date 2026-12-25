@@ -1,1 +1,26 @@
-{}
+{
+ "alanbecker": {
+  "reels": 24,
+  "median_views": 114578,
+  "best_views": 1156869,
+  "engagement": 0.0666,
+  "followers": 1274729,
+  "in_niche": true,
+  "consistent": true,
+  "score": 114578,
+  "seed": true,
+  "checked": "2026-12-25"
+ },
+ "sketchplanations": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 68927,
+  "in_niche": true,
+  "consistent": false,
+  "score": 0,
+  "seed": true,
+  "checked": "2026-12-25"
+ }
+}

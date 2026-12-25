@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-25",
+ "accounts": [
+  "kurzgesagt",
+  "asapscience"
+ ],
+ "measured": [
+  "breakouts: 3 Reels at 1.51-3.01x their account's usual views; compared with 5 ordinary Reels",
+  "0% of breakouts open with a question vs 40% of ordinary Reels",
+  "33% of breakouts have a number in the first line vs 0% of ordinary Reels",
+  "67% of breakouts speak to 'you' in the first line vs 40% of ordinary Reels",
+  "median caption words: 35 on breakouts vs 20 on ordinary Reels",
+  "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
+  "most breakouts were posted on Sun (3 of 3)"
+ ],
+ "why": [
+  {
+   "what": "Opening with declarative statements or scenarios instead of direct questions.",
+   "why": "Assertions create immediate intrigue and a sense of discovery without requiring the viewer to formulate an answer first.",
+   "apply": "Start future tech explainers with a bold claim about a coming change rather than asking if the viewer is ready for it.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Connecting complex scientific concepts to mundane, everyday objects or universal experiences.",
+   "why": "Relatability lowers the barrier to entry for complex topics by anchoring them in the viewer's known reality.",
+   "apply": "Link cosmic phenomena or advanced physics to common household items or daily human habits.",
+   "kind": "topic",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Integrating specific numerical values or large-scale quantities into the first line.",
+   "why": "Numbers provide a concrete sense of scale and precision, which triggers curiosity and establishes authority.",
+   "apply": "Use exact astronomical figures or projected future dates to frame the scope of a scientific discovery.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Using second-person pronouns to directly address the viewer.",
+   "why": "Personalization transforms a general fact into a personal relevance, increasing the emotional stake for the viewer.",
+   "apply": "Describe how future space travel or technology will specifically alter the viewer's personal existence.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Publishing content on Sundays.",
+   "why": "Weekend viewers typically have more cognitive bandwidth and leisure time for educational or thought-provoking content.",
+   "apply": "Schedule the most complex cinematic explainers for Sunday releases to capture a more relaxed audience.",
+   "kind": "timing",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Increasing the word count and detail of the accompanying caption.",
+   "why": "More descriptive text provides better context and builds a narrative bridge that primes the viewer for the video's depth.",
+   "apply": "Write more comprehensive captions that set the stage for the scientific narrative before the video begins.",
+   "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  }
+ ],
+ "breakouts": [
+  {
+   "creator": "kurzgesagt",
+   "views": 845513,
+   "ratio": 3.01,
+   "account_median": 280565,
+   "likes": 40662,
+   "comments": 994,
+   "posted": "2026-11-08",
+   "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
+   "first_line": "From bread and yogurt to frozen vegetables, most of us eat processed food every day"
+  },
+  {
+   "creator": "kurzgesagt",
+   "views": 802241,
+   "ratio": 2.86,
+   "account_median": 280565,
+   "likes": 32676,
+   "comments": 203,
+   "posted": "2026-11-22",
+   "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
+   "first_line": "If you averaged all 8 billion people together, what would you get"
+  },
+  {
+   "creator": "kurzgesagt",
+   "views": 423468,
+   "ratio": 1.51,
+   "account_median": 280565,
+   "likes": 14472,
+   "comments": 136,
+   "posted": "2026-12-06",
+   "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
+   "first_line": "Which common ingredient in your kitchen is the deadliest"
+  }
+ ],
+ "note": "MEASURED = computed from Instagram's numbers; 'why' = AI ESTIMATE (it cannot see the videos)."
+}
