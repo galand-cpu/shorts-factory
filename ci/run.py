@@ -352,7 +352,7 @@ def produce_ntm() -> None:
     if st["done"]:
         log(f"NTM: nothing to do (made today {st['made_today']}, waiting {st['waiting']})")
         return
-    if story_turn("ntm") and produce_story("ntm"):
+    if produce_shorts("ntm"):
         return
     log("NTM: slot skipped - only the new teaching style posts now (owner, 2026-12-21); the old style never takes over")
     return
@@ -430,7 +430,7 @@ def produce_mot() -> None:
     except Exception as e:  # noqa: BLE001
         log("MOT: skipped - YouTube login not ready:", type(e).__name__, str(e)[:160])
         return
-    produce_story("mot")
+    produce_shorts("mot")
 
 
 # ------------------------------------------------------------------ CanPolymer (was CPF 01 + CPF 02)
@@ -635,6 +635,54 @@ def story_turn(brand: str) -> bool:
     return made < want
 
 
+LAST_RUN_HOUR = 18      # each channel's last produce run of the day starts at 18:23 Toronto (factory.yml: every 2 h from 00:23)
+START = time.time()
+NEW_WORK_MINUTES = 110      # no new video is started after this long in one run, so the 175-minute limit never cuts one off
+
+
+def shorts_owed(brand: str) -> int:
+    """Shorts this channel still owes today (live.json target minus finished ones; failed or rejected ones don't count)."""
+    from datetime import date
+    f = ROOT / "brand" / "story" / "live.json"
+    want = int(json.loads(f.read_text(encoding="utf-8")).get(brand, 0)) if f.exists() else 0
+    made = 0
+    for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published")
+    return max(0, want - made)
+
+
+def runs_left_today(hour: int | None = None) -> int:
+    """Produce runs left today for one channel, this one included."""
+    from datetime import datetime
+    h = datetime.now().hour if hour is None else hour
+    return max(1, sum(1 for r in range(0, LAST_RUN_HOUR + 1, 2) if r >= h - 1))
+
+
+def shorts_this_run(brand: str, hour: int | None = None) -> int:
+    """1 Short per run normally; 2 when the channel is behind (fewer runs left today than Shorts owed). Never more."""
+    owed = shorts_owed(brand)
+    return 0 if not owed else (2 if owed > runs_left_today(hour) else 1)
+
+
+def time_for_more() -> bool:
+    return (time.time() - START) / 60 < NEW_WORK_MINUTES
+
+
+def produce_shorts(brand: str) -> int:
+    """This run's Shorts for one channel. A failed or 7/10-rejected try gets one more go in the same run, so a single
+    bad draw doesn't cost the day's post. The quality bar itself never changes."""
+    n = shorts_this_run(brand)
+    if n == 2:
+        log(f"{brand.upper()}: behind today ({shorts_owed(brand)} Shorts owed, {runs_left_today()} runs left) - making up to 2 this run")
+    made = tries = 0
+    while made < n and tries < n + 1 and time_for_more():
+        tries += 1
+        if produce_story(brand):
+            made += 1
+    return made
+
+
 def hear(video: Path, out: Path, label: str = "") -> None:
     """earshot listens to the finished video (cloud only; reports, never blocks)."""
     try:
@@ -683,17 +731,18 @@ def produce_explain(brand: str) -> None:
             voice_lab.setup()
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()}: acted voice could not be set up:", str(e)[:200])
-    if story_turn(brand) and not (brand == "cpf" and datetime.now().weekday() >= 5):      # buyers are off at weekends: no CanPolymer Shorts Sat/Sun
-        produce_story(brand)
+    if not (brand == "cpf" and datetime.now().weekday() >= 5):      # buyers are off at weekends: no CanPolymer Shorts Sat/Sun
+        produce_shorts(brand)
     f = ROOT / "brand" / "story" / "longform.json"
     day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
     now = datetime.now()
     if not day or (day != "daily" and now.strftime("%a").lower()[:3] not in [d.strip()[:3] for d in day.split(",")]):      # "daily", "sat" or "mon,wed,fri"
         return
     done = sum(1 for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json")
-               if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long")
+               if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long"
+               and j.get("status") in ("ready", "published"))      # a failed long video is tried again in the next run (bug: it used to count as made)
     hours = LONG_HOUR[brand]
-    if done >= len(hours) or now.hour < hours[done]:      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
+    if done >= len(hours) or now.hour < hours[done] or not time_for_more():      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
         return
     try:
         job = make_story(brand, "long")
@@ -834,10 +883,11 @@ def fetch_media(job: dict) -> None:
         if a["name"].startswith("media") and not a.get("expired"):
             data = _download_artifact(a["archive_download_url"], hdr)
             with zipfile.ZipFile(io.BytesIO(data)) as z:
-                for n in z.namelist():
-                    if n.startswith(job["job_id"] + "/"):
-                        z.extract(n, ROOT / "output")
-            return
+                names = [n for n in z.namelist() if n.startswith(job["job_id"] + "/")]
+                for n in names:
+                    z.extract(n, ROOT / "output")
+            if names:      # each channel has its own artifact per run now: keep looking until this job's file is found
+                return
 
 
 def ready_media() -> None:

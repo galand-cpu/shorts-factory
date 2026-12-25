@@ -38,7 +38,7 @@ assert "cpf" in run.EXPLAIN and run.CPF_SEARCH and run.LONG_HOUR["cpf"] == [6] a
 assert json.loads((ROOT / "brand/story/live.json").read_text())["cpf"] == 1
 day = json.loads((ROOT / "brand/story/longform.json").read_text())["cpf"]
 assert [x[:3] for x in day.split(",")] == ["mon", "wed", "fri"]
-assert not list((ROOT / "topics/story-stock/cpf").glob("*.json"))
+assert all(json.loads(f.read_text(encoding="utf-8")).get("explain") for f in (ROOT / "topics/story-stock/cpf").glob("*.json"))      # only search-mode explainers in stock; old thriller scripts stay retired
 # produce_cpf hands over to the explainer when uploading
 called = []
 run.produce_explain = lambda brand: called.append(brand)
