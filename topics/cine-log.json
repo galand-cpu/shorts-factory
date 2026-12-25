@@ -1024,5 +1024,36 @@
 "iris",
 "dissolve"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-nobody-helps-in-a-crowd",
+"cam": [
+"crash",
+"push_detail",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"zoom_in",
+"crane_up",
+"dolly_in",
+"push_detail",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"flash",
+"wipe",
+"cut",
+"zoom",
+"dissolve",
+"zoom"
+]
 }
 ]
