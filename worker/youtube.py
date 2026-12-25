@@ -26,7 +26,7 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 BRAND_SCOPES = {"cpf": SCOPES + ["https://www.googleapis.com/auth/youtube"], "ntm": SCOPES + ["https://www.googleapis.com/auth/youtube"],
                 "mot": SCOPES + ["https://www.googleapis.com/auth/youtube"], "lab": SCOPES + ["https://www.googleapis.com/auth/youtube"],
                 "tmrw": SCOPES + ["https://www.googleapis.com/auth/youtube"]}
-CATEGORY = {"lab": "27", "tmrw": "28"}      # Education; Science & Technology
+CATEGORY = {"lab": "27", "tmrw": "28", "cpf": "28"}      # Education; Science & Technology
 
 
 # Uploads for these brands are refused unless the token belongs to this exact channel.

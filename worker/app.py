@@ -38,7 +38,7 @@ PRIVACY = os.environ.get("YOUTUBE_PRIVACY", "private")
 app = FastAPI(title="CanPolymer factory worker")
 
 # Captions and footers per brand (YouTube description footer / Instagram + Facebook caption tail).
-FOOTER = {"cpf": "CanPolymer - PP & PE resin supply, Canada. canpolymer.com\n#Shorts",
+FOOTER = {"cpf": "CanPolymer - PP & PE resin supply, Canada. canpolymer.com\n#plastics #polypropylene #polyethylene",
           "ntm": "Notice the Mind - the psychology behind what people do, so you see it first.\n#Shorts #psychology",
           "mot": "Unstoppable Steps - small steps, a little tough love.\n#Shorts #motivation",
           "lab": "The Mind Lab - the psychology of everyday life, explained.\n#psychology #mindlab",
@@ -52,6 +52,8 @@ def _queue_social(job: dict, due: str) -> None:
     """Mark the brand's connected Instagram / Facebook accounts to receive this video once `due` has passed."""
     brand = job.get("brand", "cpf")
     for k, mod in (("ig", instagram), ("fb", facebook)):
+        if k == "ig" and brand == "cpf" and job.get("form") == "long":      # a 6-9 min 16:9 explainer is not a Reel: YouTube + Facebook only
+            continue
         if mod.connected(brand) and job.get(f"{k}_status") not in ("posted", "waiting"):
             job.update({f"{k}_due": due, f"{k}_status": "waiting", f"{k}_tries": 0})
 

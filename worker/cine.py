@@ -57,6 +57,7 @@ STUDY = re.compile(r"\b(study|studies|researchers?|scientists?|experiment|psycho
 BRAND_TRANS = {      # transitions that suit each look
     "lab": {"whip", "wipe", "slide", "iris", "dissolve", "cut", "zoom", "smash", "flash"},
     "tmrw": {"whip", "iris", "zoom", "cut", "flash", "smash", "dissolve", "wipe"},
+    "cpf": {"wipe", "slide", "dissolve", "cut", "zoom", "iris"},      # calm, professional: no flashes or smashes for buyers
 }
 BRAND_MOVES = {"lab": {"dolly_in", "dolly_out", "push_detail", "zoom_in", "truck", "pan", "crane_up", "crane_down", "tilt_up", "drift", "pull_reveal", "crash"}}
 

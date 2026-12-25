@@ -174,9 +174,10 @@ def checkpoint(job_id: str) -> bool:
 # every video's views 3 days after it went public are recorded with its posting hour; once a week the
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
 DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "12:00", "18:00"], "lab": ["12:00", "19:00"], "tmrw": ["11:00", "20:00"]}      # 2 Shorts a day (owner, 2026-12-22); mot 3 a day (owner, 2026-12-23)
-LONG_SLOT = {"lab": ["10:00", "16:00"], "tmrw": ["09:00", "15:00"]}      # 2 long videos a day (owner, 2026-12-22)
-LONG_HOUR = {"lab": [2, 10], "tmrw": [4, 12]}      # the n-th long video of the day is made in the first run at or after its hour; never two in one run
-EXPLAIN = ("lab", "tmrw")
+LONG_SLOT = {"lab": ["10:00", "16:00"], "tmrw": ["09:00", "15:00"], "cpf": ["10:00"]}      # 2 long videos a day (owner, 2026-12-22)
+LONG_HOUR = {"lab": [2, 10], "tmrw": [4, 12], "cpf": [6]}      # the n-th long video of the day is made in the first run at or after its hour; never two in one run
+EXPLAIN = ("lab", "tmrw", "cpf")
+CPF_SEARCH = True      # CanPolymer search mode (owner, 2026-12-23): buyer-question explainers; 1 Short each weekday, long videos per longform.json
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
               "cpf": ["07:00", "08:00", "09:00", "10:00", "12:00", "14:00", "15:00", "17:00", "19:00"],
               "mot": ["06:00", "07:00", "12:00", "16:00", "18:00", "20:00", "21:00"]}
@@ -323,7 +324,7 @@ def refill_stock(only: str = "") -> None:
         if n and (not only or only == brand) and brand not in DECK_DONE:
             refill_stories(brand, target=8 if brand == "mot" else 5)      # mot posts 3 a day (owner, 2026-12-23): 8 in stock = over 2 days of cover
     low = []
-    for brand, fn, label in (("cpf", refill_cpf, "CanPolymer"),):      # NTM's old-style stockpile is retired
+    for brand, fn, label in (() if CPF_SEARCH else (("cpf", refill_cpf, "CanPolymer"),)):      # NTM's old-style stockpile is retired; CanPolymer's too in search mode
         if only and only != brand:
             continue
         try:
@@ -430,6 +431,8 @@ def produce_mot() -> None:
 # ------------------------------------------------------------------ CanPolymer (was CPF 01 + CPF 02)
 def produce_cpf(upload: bool = True) -> None:
     from datetime import date
+    if upload and CPF_SEARCH:      # the old thriller pipeline below stays for the test task and as a way back
+        return produce_explain("cpf")
     per_day = 1 if date.today().weekday() >= 5 else 3   # buyers are off on weekends: 1 video Sat/Sun
     st = api("GET", "/auto/today", params={"brand": "cpf", "max": per_day})
     if st["done"] and upload:
@@ -675,12 +678,12 @@ def produce_explain(brand: str) -> None:
             voice_lab.setup()
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()}: acted voice could not be set up:", str(e)[:200])
-    if story_turn(brand):
+    if story_turn(brand) and not (brand == "cpf" and datetime.now().weekday() >= 5):      # buyers are off at weekends: no CanPolymer Shorts Sat/Sun
         produce_story(brand)
     f = ROOT / "brand" / "story" / "longform.json"
     day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
     now = datetime.now()
-    if not day or (day != "daily" and now.strftime("%a").lower()[:3] != day[:3]):
+    if not day or (day != "daily" and now.strftime("%a").lower()[:3] not in [d.strip()[:3] for d in day.split(",")]):      # "daily", "sat" or "mon,wed,fri"
         return
     done = sum(1 for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json")
                if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long")
@@ -715,7 +718,7 @@ MOT_TEST, MOT_WRITE_ONLY = "", False
 def test_stories() -> int:
     """Preview episodes only: no uploads, nothing saved to the channels."""
     cast = json.loads((ROOT / "brand" / "voices" / "cast.json").read_text(encoding="utf-8"))
-    if any(not (ROOT / "brand" / "voices" / f"{k}.wav").exists() for k in cast):      # new characters need a voice first
+    if not (ROOT / "ci" / "test-plan.txt").exists() and any(not (ROOT / "brand" / "voices" / f"{k}.wav").exists() for k in cast):      # new characters need a voice first (a chosen test plan runs as asked)
         from ci import voice_lab
         return voice_lab.design()
     import shutil
