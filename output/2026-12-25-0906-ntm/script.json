@@ -1,0 +1,337 @@
+{
+  "title": "Why Your Brain Jumps to the Worst",
+  "description": "Discover why your mind assumes the absolute worst when faced with uncertainty in an elevator. Learn how a simple mental question helps separate cold facts from scary guesses.",
+  "tags": [
+    "psychology",
+    "catastrophizing",
+    "mental health",
+    "cognitive bias"
+  ],
+  "hook": "Why silence feels like a crisis",
+  "plot": "You wait for a reply in an elevator and your Brain invents a total disaster.",
+  "people": {
+    "a": {
+      "name": "Logan",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "hoodie",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Morgan",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "bun",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "red"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Your phone stays silent, and your chest tightens instantly.",
+      "how": "curious, dry",
+      "pause": 0.4,
+      "view": "title",
+      "items": [
+        "no reply",
+        "worst outcome"
+      ],
+      "big": "Catastrophizing",
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "You stare at your phone in an elevator, watching three tiny typing dots vanish.",
+      "how": "calm",
+      "pause": 0.5,
+      "view": "phone",
+      "items": [
+        "typing...",
+        "deleted"
+      ],
+      "big": "Logan",
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Emergency! They are writing a breakup novel right now.",
+      "how": "panicked",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [],
+      "place": "control",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "That is called catastrophizing. Your mind treats a tiny doubt like a proven catastrophe.",
+      "how": "explanatory",
+      "pause": 0.4,
+      "view": "head",
+      "items": [
+        "doubt",
+        "worst guess",
+        "panic"
+      ],
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Most people assume the worst outcome is also the most likely one.",
+      "how": "gentle",
+      "pause": 0.4,
+      "view": "cards",
+      "items": [
+        "fear",
+        "equals",
+        "fact"
+      ],
+      "big": "The Bias",
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "worried"
+      }
+    },
+    {
+      "who": "a",
+      "text": "Wait. Is this elevator signal just dead or do they hate me?",
+      "how": "surprised",
+      "pause": 0.6,
+      "view": "solo",
+      "items": [],
+      "focus": "a",
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "a": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "In reality, the worst guess is rarely the true one.",
+      "how": "steady",
+      "pause": 0.5,
+      "view": "cards",
+      "items": [
+        "rarely true",
+        "just a guess"
+      ],
+      "big": "The Twist",
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "thinking"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "So when uncertainty strikes, ask yourself one plain question.",
+      "how": "kind",
+      "pause": 0.4,
+      "view": "quiz",
+      "items": [
+        "panic now",
+        "what do I actually know?"
+      ],
+      "big": "Stop and Ask",
+      "pick": 2,
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Listing actual facts separates real evidence from scary guesses.",
+      "how": "reassuring",
+      "pause": 0.4,
+      "view": "check",
+      "items": [
+        "fact: elevator metal box",
+        "fact: zero signal bars",
+        "guess: total disaster"
+      ],
+      "big": "Check Facts",
+      "place": "elevator",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Fine. The elevator doors open in five seconds anyway.",
+      "how": "grumpy",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "place": "control",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    }
+  ],
+  "slug": "why-your-brain-jumps-to-the-worst",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 7,
+    "fix": "Speed up the opening delivery so the chest-tightening line lands instantly in under two seconds. Make the final takeaway question stand out visually by using a bold full-screen text card for 'What do I actually know?'"
+  },
+  "brand": "ntm",
+  "music": "tense",
+  "theme": 1,
+  "ingredients": {
+    "format": "inside",
+    "lesson": "catastrophizing",
+    "shape": "SPLIT: the same moment lived twice, once the old way and once the new way.",
+    "opener": "start with 'Why do you...?' about a secret habit",
+    "cast": "strangers in a queue",
+    "place": "elevator"
+  },
+  "lesson": {
+    "id": "catastrophizing",
+    "name": "Catastrophizing",
+    "fact": "When something is unclear, the mind can jump to the worst possible ending and treat it as likely. Asking \"what do I actually know?\" separates facts from guesses.",
+    "source": "Beck's cognitive therapy, common thinking errors"
+  },
+  "summary": "You wait for a reply in an elevator and your Brain invents a total disaster.",
+  "sources": [
+    "Beck's cognitive therapy, common thinking errors"
+  ],
+  "writer_tries": 9,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "pull_reveal",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}

@@ -1684,5 +1684,32 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "ntm",
+"slug": "why-your-brain-jumps-to-the-worst",
+"cam": [
+"pull_reveal",
+"zoom_in",
+"drift",
+"zoom_in",
+"push_detail",
+"tilt_up",
+"dolly_in",
+"zoom_in",
+"dolly_out",
+"handheld"
+],
+"tr": [
+"cut",
+"cut",
+"iris",
+"cut",
+"cut",
+"iris",
+"cut",
+"dissolve",
+"whip"
+]
 }
 ]
