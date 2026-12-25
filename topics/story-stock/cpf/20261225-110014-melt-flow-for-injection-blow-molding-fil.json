@@ -1,0 +1,145 @@
+{
+ "title": "Melt Flow for Injection, Blow Molding & Film",
+ "lines": [
+  {
+   "text": "Your mold is short-shotting, so which melt flow index do you actually need to fix it?",
+   "view": "question",
+   "items": [
+    "Which melt flow do you need?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Injection molding grades usually have a higher melt flow for quick filling.",
+   "view": "list",
+   "items": [
+    "pellets|High melt flow for injection",
+    "molder|Fills thin walls fast",
+    "target|Long flow paths cleared"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The polymer needs to move fast through tight gates and complex cavities.",
+   "view": "icon",
+   "items": [
+    "bolt",
+    "Fast flow for thin walls"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But extrusion, blow molding and film grades usually have a lower melt flow.",
+   "view": "scale",
+   "items": [
+    "Injection",
+    "Blow molding",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This means higher melt viscosity so the material can hold its shape.",
+   "view": "icon",
+   "items": [
+    "thermo",
+    "Higher melt viscosity needed"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Sagging parisons ruin blow molded parts if your viscosity drops too low.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Parison is sagging badly",
+    "warning"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "For some HDPE blow-molding and pipe grades, suppliers report a high-load melt index.",
+   "view": "list",
+   "items": [
+    "pipe|HDPE pipe and blow molding",
+    "certificate|Standard tests apply",
+    "pellets|Resin grade check"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This is measured with a 21.6 kg weight under ASTM D1238.",
+   "view": "stat",
+   "items": [
+    "21.6 kg",
+    "Test weight for heavy load"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Standard melt index tests use much lighter weights that miss high molecular weight strength.",
+   "view": "versus",
+   "items": [
+    "scale|Standard weight",
+    "bolt|21.6 kg high load"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Match the process to the melt strength, not just the basic index number.",
+   "view": "icon",
+   "items": [
+    "bulb",
+    "Match process to melt strength"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more practical polymer buying guides every week.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Learn which melt flow index you need for injection molding, blow molding or film extrusion. Compare melt viscosity requirements and heavy load test methods.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "polypropylene",
+  "polyethylene",
+  "resin",
+  "molding",
+  "extrusion",
+  "purchasing"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "mfi-by-process",
+ "pillar": "processing basics",
+ "slug": "melt-flow-for-injection-blow-molding-film",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "mfi-by-process",
+  "place": "processing basics",
+  "opener": "question",
+  "cast": "cpf"
+ },
+ "people": {}
+}

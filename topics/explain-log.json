@@ -262,5 +262,29 @@
 "pillar": "PP vs PE",
 "form": "short",
 "title": "LDPE vs HDPE for Blown Film: Key Processing Differences"
+},
+{
+"brand": "cpf",
+"date": "2026-12-25",
+"topic": "mfi-by-process",
+"pillar": "processing basics",
+"form": "short",
+"title": "Melt Flow for Injection, Blow Molding & Film"
+},
+{
+"brand": "cpf",
+"date": "2026-12-25",
+"topic": "does-recycled-pp-need-compatibilizers",
+"pillar": "recycled and off-grade resin",
+"form": "short",
+"title": "Does recycled PP need compatibilizers? And why it matters"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-25",
+"topic": "flying-taxis",
+"pillar": "transport",
+"form": "short",
+"title": "When Will Flying Taxis Be Real?"
 }
 ]

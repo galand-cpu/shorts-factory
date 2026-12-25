@@ -1,0 +1,141 @@
+{
+ "title": "Does recycled PP need compatibilizers? And why it matters",
+ "lines": [
+  {
+   "text": "Your recycled polypropylene batch cracks under stress because PE and PP do not mix.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Parts are failing!"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Does recycled PP need compatibilizers to fix this separation issue?",
+   "view": "question",
+   "items": [
+    "Do you need a compatibilizer?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Yes, because incompatible blends of PE and PP phase separate during melt processing.",
+   "view": "icon",
+   "items": [
+    "pellets",
+    "Phase separation"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This phase separation leads to poor elongation at break and low impact strength.",
+   "view": "title",
+   "items": [
+    "This phase separation leads to poor"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Maleic anhydride-grafted polypropylene is commonly used as a compatibilizer.",
+   "view": "icon",
+   "items": [
+    "certificate",
+    "Grafted polymer"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It improves interfacial adhesion in mixed polyolefin blends.",
+   "view": "scale",
+   "items": [
+    "Poor adhesion",
+    "Strong interface",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch about how much you actually need to add.",
+   "view": "icon",
+   "items": [
+    "bolt",
+    "The catch"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Adding low percentages of compatibilizer can restore tensile strength effectively.",
+   "view": "stat",
+   "items": [
+    "80%",
+    "Tensile strength restored"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This recovery works directly in mixed post-consumer polyolefin waste streams.",
+   "view": "icon",
+   "items": [
+    "bag",
+    "Waste streams"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Rule of thumb: always test your blend adhesion before scaling up production.",
+   "view": "title",
+   "items": [
+    "Test adhesion first"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow this channel for more practical tips on buying polymer resin.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Does recycled PP need compatibilizers? Yes, because adding maleic anhydride-grafted polypropylene restores up to 80 percent of tensile strength in mixed waste.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "polypropylene",
+  "recycled",
+  "compatibilizer",
+  "polymer",
+  "resins",
+  "buyers"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "does-recycled-pp-need-compatibilizers",
+ "pillar": "recycled and off-grade resin",
+ "slug": "does-recycled-pp-need-compatibilizers-and-why-it-matters",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "does-recycled-pp-need-compatibilizers",
+  "place": "recycled and off-grade resin",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}

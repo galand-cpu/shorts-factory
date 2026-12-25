@@ -1,0 +1,122 @@
+{
+ "title": "When Will Flying Taxis Be Real?",
+ "lines": [
+  {
+   "text": "Electric air taxis are almost here, but can you trust them?",
+   "view": "title",
+   "items": [
+    "Flying Taxis",
+    "drone"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You might have seen videos of sleek new aircraft lifting straight up into the air.",
+   "view": "city",
+   "items": [
+    "flying",
+    "eVTOLs in the sky"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They are called eVTOLs, meaning electric vertical take-off and landing vehicles.",
+   "view": "robot",
+   "items": [
+    "work",
+    "Electric vertical flight"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Several companies are currently testing these machines and working through strict aviation safety certification.",
+   "view": "road",
+   "items": [
+    "traffic",
+    "Rigorous safety testing"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch. Battery weight seriously limits how far these electric aircraft can fly today.",
+   "view": "scale",
+   "items": [
+    "Heavy batteries",
+    "Short flight range",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Heavy power packs mean short trips, not cross-country journeys.",
+   "view": "globe",
+   "items": [
+    "Short city hops"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experts expect shorter urban routes first once regulators finally give approval.",
+   "view": "question",
+   "items": [
+    "City hops first?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Would you step inside one for your daily commute?",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Ready to fly?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more daily updates on future technology.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover when electric air taxis will finally take to the skies and what is holding them back today. Learn the real challenges behind future urban flight.",
+ "tags": [
+  "aviation",
+  "electric",
+  "flying",
+  "taxis",
+  "future",
+  "technology"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "flying-taxis",
+ "pillar": "transport",
+ "slug": "when-will-flying-taxis-be-real",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "flying-taxis",
+  "place": "transport",
+  "opener": "title",
+  "cast": "tmrw"
+ },
+ "people": {}
+}
