@@ -1,0 +1,58 @@
+{
+ "slug": "a-single-spark-changes-the-dark",
+ "title": "A single spark changes the dark",
+ "plot": "candle film: Your quiet spark matters. / Pass it on. / You lose nothing by giving. / Who lit your spark first?",
+ "summary": "One person can start something much bigger than themselves.",
+ "description": "How one quiet choice spreads across a crowd until everything changes.\n\nSave this for the day you need it.",
+ "tags": [
+  "spark",
+  "light",
+  "share",
+  "start",
+  "crowd"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your quiet spark matters. / Pass it on. / You lose nothing by giving. / Who lit your spark first?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "candle"
+ },
+ "words": {
+  "open": "Your quiet spark matters.",
+  "share": "Pass it on.",
+  "smaller": "You lose nothing by giving.",
+  "end": "Who lit your spark first?"
+ },
+ "sources": [],
+ "words_said": "Your quiet spark matters. / Pass it on. / You lose nothing by giving. / Who lit your spark first?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "one-person",
+  "shape": "candle",
+  "opener": "dark",
+  "cast": "he",
+  "place": "candle",
+  "words_said": "Your quiet spark matters. / Pass it on. / You lose nothing by giving. / Who lit your spark first?"
+ },
+ "editor": {
+  "send": 9,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 8,
+  "tension": 9,
+  "reply": 9
+ }
+}

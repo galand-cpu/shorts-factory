@@ -4327,5 +4327,99 @@
 "your",
 "yourself"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-25",
+"title": "Waiting for courage",
+"slug": "waiting-for-courage",
+"plot": "stairs film: You wait for nerve. / Fear only leaves after. / The ground drops. / You rise anyway. / Who are you waiting for?",
+"format": "film",
+"lesson": "courage-first",
+"shape": "stairs",
+"opener": "dark",
+"cast": "he",
+"place": "stairs",
+"words_said": "You wait for nerve. / Fear only leaves after. / The ground drops. / You rise anyway. / Who are you waiting for?",
+"names": [
+"He"
+],
+"plot_words": [
+"after",
+"anyway",
+"are",
+"drops",
+"fear",
+"film",
+"ground",
+"leaves",
+"nerve",
+"only",
+"rise",
+"stairs",
+"wait",
+"waiting",
+"you"
+],
+"text_words": [
+"after",
+"anyway",
+"are",
+"drops",
+"fear",
+"ground",
+"leaves",
+"nerve",
+"only",
+"rise",
+"wait",
+"waiting",
+"you"
+]
+},
+{
+"brand": "mot",
+"date": "2026-12-25",
+"title": "A single spark changes the dark",
+"slug": "a-single-spark-changes-the-dark",
+"plot": "candle film: Your quiet spark matters. / Pass it on. / You lose nothing by giving. / Who lit your spark first?",
+"format": "film",
+"lesson": "one-person",
+"shape": "candle",
+"opener": "dark",
+"cast": "he",
+"place": "candle",
+"words_said": "Your quiet spark matters. / Pass it on. / You lose nothing by giving. / Who lit your spark first?",
+"names": [
+"He"
+],
+"plot_words": [
+"candle",
+"film",
+"first",
+"giving",
+"lit",
+"lose",
+"matters",
+"nothing",
+"pass",
+"quiet",
+"spark",
+"you",
+"your"
+],
+"text_words": [
+"first",
+"giving",
+"lit",
+"lose",
+"matters",
+"nothing",
+"pass",
+"quiet",
+"spark",
+"you",
+"your"
+]
 }
 ]

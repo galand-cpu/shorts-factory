@@ -1,0 +1,130 @@
+{
+ "title": "LDPE vs HDPE for Blown Film: Key Processing Differences",
+ "lines": [
+  {
+   "text": "Your bubble collapses the second you switch your blown film line from LDPE to HDPE.",
+   "view": "question",
+   "items": [
+    "Bubble collapsing on film line?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "LDPE long-chain branching gives you the melt strength you need for bubble stability.",
+   "view": "icon",
+   "items": [
+    "pellets",
+    "High melt strength LDPE"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Polymer Engineering and Science showed this branching prevents sagging.",
+   "view": "title",
+   "items": [
+    "Polymer Engineering and Science showed this"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "HDPE features a linear molecular structure for higher crystallinity and stiffness.",
+   "view": "icon",
+   "items": [
+    "film",
+    "Linear HDPE structure"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Encyclopedia of Polymer Science confirms its barrier properties beat LDPE.",
+   "view": "versus",
+   "items": [
+    "pellets|LDPE Flex",
+    "film|HDPE Stiff"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch when you run them on the same machine.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Settings must change"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Blow-up ratios and frost line heights must be adjusted significantly for HMW-HDPE.",
+   "view": "steps",
+   "items": [
+    "thermo|Adjust BUR",
+    "|Frost line height"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "TAPPI Test Methods proves these parameters change the final film integrity.",
+   "view": "stat",
+   "items": [
+    "2021",
+    "TAPPI standard guidelines"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Match your processing window to the resin structure before you start the extruder.",
+   "view": "icon",
+   "items": [
+    "gear",
+    "Match window to structure"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more practical resin guides.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Learn the rheological and processing differences between LDPE and HDPE for blown film extrusion. Understand how to adjust your line parameters for each resin.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "ldpe",
+  "hdpe",
+  "film",
+  "extrusion",
+  "polymers",
+  "resins"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "ldpe-vs-hdpe-film-extrusion-differences",
+ "pillar": "PP vs PE",
+ "slug": "ldpe-vs-hdpe-for-blown-film-key-processing-differences",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "ldpe-vs-hdpe-film-extrusion-differences",
+  "place": "PP vs PE",
+  "opener": "question",
+  "cast": "cpf"
+ },
+ "people": {}
+}

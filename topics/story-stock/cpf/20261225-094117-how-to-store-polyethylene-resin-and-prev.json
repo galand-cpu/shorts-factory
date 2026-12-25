@@ -1,0 +1,153 @@
+{
+ "title": "How to Store Polyethylene Resin and Prevent Degradation",
+ "lines": [
+  {
+   "text": "Your polyethylene pellets arrive warm, sit in a cold warehouse, and suddenly your parts have moisture streaks.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Wet pellets again?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Here is how to store polyethylene resin properly without risking degradation or handling issues in your plant.",
+   "view": "title",
+   "items": [
+    "Store PE Right",
+    "pellets"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Polyethylene pellets do not absorb significant ambient moisture.",
+   "view": "icon",
+   "items": [
+    "pellets",
+    "Dry pellets"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But surface condensation can occur if you bring resin straight from cold to warm rooms.",
+   "view": "stat",
+   "items": [
+    "2019",
+    "ExxonMobil condensation warning"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Let bags acclimate before opening them near the press.",
+   "view": "steps",
+   "items": [
+    "truck|Arrive cold",
+    "clock|Acclimate room",
+    "pellets|Run dry"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Watch out for direct UV radiation on untreated polyolefins.",
+   "view": "icon",
+   "items": [
+    "sun",
+    "UV exposure"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Prolonged exposure without stabilizers causes crosslinking or chain scission.",
+   "view": "stat",
+   "items": [
+    "2016",
+    "ASTM D2565 standard"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Keep your warehouse temperatures below forty degrees Celsius.",
+   "view": "title",
+   "items": [
+    "Max warehouse temp"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Exceeding this limit leads straight to pellet agglomeration or box collapse.",
+   "view": "icon",
+   "items": [
+    "bag",
+    "Box collapse risk"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Keep resin shaded, dry, and temperature controlled.",
+   "view": "list",
+   "items": [
+    "sun|Shaded storage",
+    "water|Dry air",
+    "thermo|Cool room"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Acclimate cold resin before opening to stop surface moisture dead in its tracks.",
+   "view": "icon",
+   "items": [
+    "check",
+    "Smart storage rule"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow CanPolymer for more practical resin buying and plant engineering tips.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Learn how to store polyethylene resin correctly to prevent degradation, moisture accumulation, and handling issues in your warehouse. Follow these practical storage rules for PE pellets.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "polyethylene",
+  "resin",
+  "storage",
+  "plastics",
+  "pellets",
+  "manufacturing"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "how-to-store-polyethylene-resin",
+ "pillar": "storage and handling",
+ "slug": "how-to-store-polyethylene-resin-and-prevent-degradation",
+ "marks": {
+  "hook": 9,
+  "clear": 9,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "how-to-store-polyethylene-resin",
+  "place": "storage and handling",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}
