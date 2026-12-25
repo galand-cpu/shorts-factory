@@ -304,6 +304,11 @@ def formats(ev: list[dict]) -> list[str]:
             f"titles: {q}/{len(t)} questions, {num}/{len(t)} contain a number, {you}/{len(t)} speak to 'you'"]
 
 
+def _working(page: str) -> str:
+    from . import learn
+    return learn.lessons_text(page)
+
+
 def ideas(page: str, prof: dict, ev: list[dict], ask) -> list[dict]:
     """5-10 ideas written ONLY from the evidence; each must cite evidence ids that exist. Repeats are dropped."""
     if not ev:
@@ -321,7 +326,7 @@ def ideas(page: str, prof: dict, ev: list[dict], ask) -> list[dict]:
               "properties": {"title": STR, "angle": STR, "why": STR, "audience": STR, "hooks": LIST, "story": STR, "format": STR, "evidence": LIST}}}}}
     raw = ask({"contents": [{"parts": [{"text": f"""You research content for the Instagram page "{prof['name']}" ({prof['niche']}: {prof['sub_niche']}).
 Today's EVIDENCE (real items from free sources; ids in front):
-""" + "\n".join(lines) + f"""
+""" + "\n".join(lines) + _working(page) + f"""
 
 ALREADY PUBLISHED OR PROPOSED (do not repeat; a new idea on the same subject needs a clearly new angle):
 """ + "\n".join(f"- {t}" for t in (done + prev)[-80:]) + """

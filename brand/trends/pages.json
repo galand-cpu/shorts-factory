@@ -45,7 +45,10 @@
       ],
       "mood": "curious, calm, a little playful",
       "has_voice": true,
-      "seed_competitors": [],
+      "seed_competitors": [
+        "alanbecker",
+        "sketchplanations"
+      ],
       "attach_music": true,
       "research": {
         "youtube": [
@@ -117,7 +120,9 @@
       "mood": "emotional, rising, hopeful",
       "has_voice": false,
       "seed_competitors": [
-        "moonshotmotion"
+        "moonshotmotion",
+        "__blueflames",
+        "alanbecker"
       ],
       "attach_music": true,
       "research": {
@@ -225,6 +230,73 @@
           "polypropylene"
         ]
       }
+    },
+    "lab": {
+      "name": "The Mind Lab",
+      "niche": "psychology",
+      "sub_niche": "whiteboard psychology explainers about habits, emotions, confidence and decisions",
+      "relevance": [
+        "psychology",
+        "brain",
+        "habit",
+        "emotion",
+        "science"
+      ],
+      "seed_competitors": [
+        "kurzgesagt",
+        "asapscience"
+      ],
+      "watch_only": true,
+      "keys_from": "ntm",
+      "has_voice": true,
+      "attach_music": false,
+      "auto": true,
+      "_note": "research-only: learns from model pages' public Reels (Business Discovery via NTM's account); never posts to Instagram"
+    },
+    "tmrw": {
+      "name": "Tomorrow Explained",
+      "niche": "science",
+      "sub_niche": "cinematic animated explainers about future technology, space and science",
+      "relevance": [
+        "science",
+        "future",
+        "space",
+        "technology",
+        "robot"
+      ],
+      "seed_competitors": [
+        "kurzgesagt",
+        "asapscience"
+      ],
+      "watch_only": true,
+      "keys_from": "ntm",
+      "has_voice": true,
+      "attach_music": false,
+      "auto": true,
+      "_note": "research-only: learns from model pages' public Reels (Business Discovery via NTM's account); never posts to Instagram"
+    },
+    "orbit": {
+      "name": "Little Orbit",
+      "niche": "kids animation",
+      "sub_niche": "3D cartoon for kids 3-10: a space crew, songs and simple science",
+      "relevance": [
+        "kids",
+        "learn",
+        "song",
+        "cartoon",
+        "preschool"
+      ],
+      "seed_competitors": [
+        "pocoyo",
+        "cocomelon",
+        "numberblocks"
+      ],
+      "watch_only": true,
+      "keys_from": "ntm",
+      "has_voice": true,
+      "attach_music": false,
+      "auto": true,
+      "_note": "research-only: learns from model pages' public Reels (Business Discovery via NTM's account); never posts to Instagram"
     }
   }
 }
