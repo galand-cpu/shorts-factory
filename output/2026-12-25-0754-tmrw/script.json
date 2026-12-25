@@ -1,0 +1,1857 @@
+{
+  "title": "What If Robots Built Our Cities?",
+  "description": "Discover how advanced construction robots are changing the way we build our homes and cities. Explore the future of automated architecture where machines and humans work side by side. Find out what this means for the future of urban living.",
+  "tags": [
+    "robots",
+    "cities",
+    "construction",
+    "future",
+    "technology",
+    "architecture",
+    "engineering",
+    "automation"
+  ],
+  "lines": [
+    {
+      "text": "Imagine walking past a construction site where the workers are entirely mechanical.",
+      "view": "lab",
+      "items": [
+        "Building your future city"
+      ],
+      "chapter": "The Robotic Building Revolution",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Right now, heavy steel arms and autonomous vehicles are changing how we build.",
+      "view": "title",
+      "items": [
+        "Right now, heavy steel arms and"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder if human builders will soon become just a memory.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Where are the human workers?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Large 3D printers have printed the walls of houses in several countries since the 2020s.",
+      "view": "title",
+      "items": [
+        "Large 3D printers have printed the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These giant machines squeeze out concrete like toothpaste to shape entire rooms.",
+      "view": "lab",
+      "items": [
+        "Concrete flowing through giant nozzles"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could automated machines completely reshape how our urban environments are formed?",
+      "view": "question",
+      "items": [
+        "Can robots build our entire cities?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect that mechanical builders will take on more dangerous tasks soon.",
+      "view": "lab",
+      "items": [
+        "Experts expect that mechanical builders will"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. Real construction sites are messy and full of surprises.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Sites are unpredictable"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Mud, shifting weather, and unfinished foundations stop pure automation from working alone.",
+      "view": "title",
+      "items": [
+        "Mud, shifting weather, and unfinished founda"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is why robots and people must work side by side as partners.",
+      "view": "two",
+      "items": [
+        "confident",
+        "happy",
+        "I handle the heavy lifting",
+        "I manage the complex details"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You hold the creative vision while machines deliver the brute force and precision.",
+      "view": "scale",
+      "items": [
+        "Human Vision",
+        "Robot Power",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This collaboration could cut construction time in half across the globe.",
+      "view": "lab",
+      "items": [
+        "This collaboration could cut construction ti"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about what your neighborhood could look like when machines join the crew.",
+      "view": "cell",
+      "items": [
+        "Think about what your neighborhood could",
+        "Think about what your neighborhood could"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, we will see how giant concrete printers actually work.",
+      "view": "icon",
+      "items": [
+        "arrow",
+        "Next: Printers of the Concrete Age"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Huge nozzle arms slide across tracks on modern sites.",
+      "view": "lab",
+      "items": [
+        "Layering concrete with extreme precision"
+      ],
+      "chapter": "Printers of the Concrete Age",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They squeeze out layers of concrete to form solid walls.",
+      "view": "title",
+      "items": [
+        "They squeeze out layers of concrete"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Large 3D printers have printed the walls of houses in several countries since the 2020s.",
+      "view": "stat",
+      "items": [
+        "2020s",
+        "Printers building real walls worldwide"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You watch the robotic arm sweep smoothly through the air.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "How do they make it so flat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Entire structures rise in days instead of months.",
+      "view": "timeline",
+      "items": [
+        "Days",
+        "Robot print time",
+        "Months",
+        "Old human time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This speed cuts down heavy labor and wasted material.",
+      "view": "scale",
+      "items": [
+        "More Waste",
+        "Zero Waste",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every drop of cement goes exactly where code demands.",
+      "view": "lab",
+      "items": [
+        "Every drop of cement goes exactly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch with these giant machines.",
+      "view": "question",
+      "items": [
+        "Can a printer build a skyscraper?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do these massive machines handle the complex load-bearing walls of tall buildings?",
+      "view": "title",
+      "items": [
+        "How do these massive machines handle"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Right now, they excel at single floors and curved shapes.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Curved walls are easy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Straight lines and basic boxes are child play for the bots.",
+      "view": "title",
+      "items": [
+        "Straight lines and basic boxes are"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might live in a printed home much sooner than you think.",
+      "view": "icon",
+      "items": [
+        "star",
+        "You might live in a printed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect these printers to transform suburban expansion.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Next stop is whole neighborhoods"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet concrete alone cannot hold up a massive skyscraper.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Steel reinforcement needed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It needs steel bones hidden deep inside the walls.",
+      "view": "cell",
+      "items": [
+        "Strong inner skeleton",
+        "Strong inner skeleton"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, we will see how tiny bots tie steel rebar in the mud.",
+      "view": "title",
+      "items": [
+        "In the next chapter, we will"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Beyond walls, other repetitive tasks are moving from human hands to automated arms.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Moving beyond concrete walls"
+      ],
+      "chapter": "Precision on the Muddy Site",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Brick-laying and rebar-tying robots are used on some construction sites today.",
+      "view": "title",
+      "items": [
+        "Brick-laying and rebar-tying robots are used"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They work tirelessly through the night, placing every brick with mathematical exactness.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Exact placement every time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can watch them lift heavy metal rods and secure them without getting tired.",
+      "view": "icon",
+      "items": [
+        "arm",
+        "Lifting heavy steel"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every joint moves with precise calculation to match the digital blueprint perfectly.",
+      "view": "title",
+      "items": [
+        "Every joint moves with precise calculation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about how much time this saves your local building crews every single week.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Saving time on site"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet construction sites are famously chaotic and muddy environments.",
+      "view": "title",
+      "items": [
+        "Yet construction sites are famously chaotic"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Real sites have changing terrain, falling debris, and sudden weather shifts.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Real sites have changing terrain, fallin"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can a machine handle the mud as well as an experienced human builder?",
+      "view": "question",
+      "items": [
+        "Can robots handle real mud?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are testing new sensors to help these metal workers navigate rough ground.",
+      "view": "lab",
+      "items": [
+        "Testing advanced terrain sensors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Some models use advanced vision systems to spot obstacles hiding in the shadows.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Spotting hidden obstacles"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect these capabilities to expand as machine learning improves.",
+      "view": "title",
+      "items": [
+        "Experts expect these capabilities to expand"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are these specialized machines ready to take over every single building task?",
+      "view": "scale",
+      "items": [
+        "Specialized Tasks",
+        "Every Task",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Real sites are messy, so most construction robots still need people nearby.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Need human help now"
+      ],
+      "chapter": "The Messy Reality of Sites",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Real-world building sites are chaotic, unpredictable, and full of shifting obstacles.",
+      "view": "title",
+      "items": [
+        "Real-world building sites are chaotic, unpre"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Mud, sudden rain, and changing blueprints require human problem-solving skills.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "How do we fix this?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when unexpected structural errors appear that confuse the system?",
+      "view": "question",
+      "items": [
+        "Can machines handle total chaos?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A misplaced beam or shifting foundation stops cold steel in its tracks.",
+      "view": "title",
+      "items": [
+        "A misplaced beam or shifting foundation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sensors can scan the area, but sudden changes need a human touch.",
+      "view": "scale",
+      "items": [
+        "Machine logic",
+        "Human intuition",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Workers adapt instantly when plans change halfway through the afternoon.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Instant human adaptation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Robots follow rigid rules written by programmers miles away from the dust.",
+      "view": "title",
+      "items": [
+        "Robots follow rigid rules written by"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That gap between strict code and wild reality is massive.",
+      "view": "versus",
+      "items": [
+        "robot|Strict Code",
+        "person|Wild Reality"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are racing to teach machines how to improvise under pressure.",
+      "view": "lab",
+      "items": [
+        "Testing adaptive AI models"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could future machines learn common sense the way human apprentices do?",
+      "view": "question",
+      "items": [
+        "Will robots learn common sense?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect smarter software will arrive within the next decade.",
+      "view": "title",
+      "items": [
+        "Experts expect smarter software will arrive"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Until then, every successful skyscraper is a joint effort.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Until then, every successful skyscraper"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People and machines share the heavy lifting on tomorrow's skyline.",
+      "view": "robot",
+      "items": [
+        "talk",
+        "Working side by side"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we look at how this partnership changes urban life forever.",
+      "view": "title",
+      "items": [
+        "Next, we look at how this"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The future of construction is not about replacing workers entirely.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Are we building alone?"
+      ],
+      "chapter": "Human and Machine Partners",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is about creating a powerful collaboration between human and machine.",
+      "view": "title",
+      "items": [
+        "It is about creating a powerful"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Robots handle the heavy lifting while experienced people guide the strategy.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Heavy lifting in progress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Picture massive steel beams hoisted smoothly by autonomous cranes above you.",
+      "view": "title",
+      "items": [
+        "Picture massive steel beams hoisted smoothly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "On the ground, human supervisors ensure every precise measurement matches the plan.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Checking the blueprints"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Workers manage crucial safety checks, unexpected repairs, and creative design adjustments.",
+      "view": "title",
+      "items": [
+        "Workers manage crucial safety checks, unexpe"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Real sites are messy, so machines still need people nearby to adapt.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Real sites are messy, so machines"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This teamwork turns chaotic mud into an orchestrated dance of progress.",
+      "view": "title",
+      "items": [
+        "This teamwork turns chaotic mud into"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Brick-laying and rebar-tying robots are already operating on some construction sites.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Rebar tying in action"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They perform repetitive tasks tirelessly without getting fatigued under the hot sun.",
+      "view": "title",
+      "items": [
+        "They perform repetitive tasks tirelessly wit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meanwhile, human builders focus on problem solving and artistic architectural details.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Designing new horizons"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Large 3D printers have printed walls of houses in several countries.",
+      "view": "chart",
+      "items": [
+        "Printed walls|3D",
+        "Countries active|Several"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet every single structure still relies on human intuition and oversight.",
+      "view": "title",
+      "items": [
+        "Yet every single structure still relies"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How will this dynamic partnership change the daily lives of future builders?",
+      "view": "question",
+      "items": [
+        "How will daily builder lives change?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will construction become a high tech profession powered by robotics?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "The next generation of builders"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the towering skylines you will walk through very soon.",
+      "view": "title",
+      "items": [
+        "Think about the towering skylines you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we explore how designing our next horizon will transform cities.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Next, we explore how designing our"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Cities are growing faster than ever, demanding faster and safer construction methods.",
+      "view": "title",
+      "items": [
+        "Cities are growing faster than ever,"
+      ],
+      "chapter": "Designing Our Next Horizon",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine a skyline where towers rise twice as high in half the time.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Imagine a skyline where towers rise"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect automated tools to become standard equipment on most large projects.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Standard equipment on large projects"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might soon live in a home shaped by both human vision and robotic precision.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Living in a robot built home"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about how the buildings around you could rise faster and stronger tomorrow.",
+      "view": "question",
+      "items": [
+        "How will future buildings rise?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Large 3D printers have printed the walls of houses in several countries since the 2020s.",
+      "view": "stat",
+      "items": [
+        "2020s",
+        "Walls printed in countries"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is not science fiction anymore. It is happening on real sites today.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Real sites today"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Brick-laying and rebar-tying robots are used on some construction sites right now.",
+      "view": "robot",
+      "items": [
+        "talk",
+        "Robots working on real sites"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. Real construction sites are messy and completely unpredictable.",
+      "view": "title",
+      "items": [
+        "But here is the catch. Real"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because sites are so messy, most construction robots still need people nearby.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Because sites are so messy, most"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Human workers guide the machines through chaos, combining strength with creative problem solving.",
+      "view": "title",
+      "items": [
+        "Human workers guide the machines through"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The future of building is not about replacing workers. It is about a powerful partnership.",
+      "view": "scale",
+      "items": [
+        "Human",
+        "Machine",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will watch new neighborhoods appear almost overnight across your city.",
+      "view": "title",
+      "items": [
+        "You will watch new neighborhoods appear"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Safer work sites mean fewer injuries and faster housing for growing populations everywhere.",
+      "view": "cell",
+      "items": [
+        "Safer work sites mean fewer injuries",
+        "Safer work sites mean fewer injuries"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the streets you walk down and the walls that shelter you daily.",
+      "view": "icon",
+      "items": [
+        "house",
+        "Shelters that protect you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Robots and humans together will shape the next horizon of human civilization.",
+      "view": "timeline",
+      "items": [
+        "Today|Starting now",
+        "Tomorrow|Robots and humans build"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Robots build our physical world, but human imagination decides where we go next.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Human imagination leads the way"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe for more tomorrow explained adventures.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "robot-construction",
+  "pillar": "robots",
+  "slug": "what-if-robots-built-our-cities",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 10,
+    "pictures": 9,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "robot-construction",
+    "place": "robots",
+    "opener": "robot",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
