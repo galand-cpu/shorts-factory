@@ -1,0 +1,149 @@
+{
+ "title": "Why Quantum Computers Won’t Replace Your Laptop",
+ "lines": [
+  {
+   "text": "Ever wonder how a computer could solve puzzles in seconds?",
+   "view": "question",
+   "items": [
+    "How can a computer be that fast?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Qubits are tiny quantum bits that can be 0, 1, or both.",
+   "view": "lab",
+   "items": [
+    "Qubits live in labs"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That means they exist in superposition—simultaneously 0 and 1.",
+   "view": "title",
+   "items": [
+    "That means they exist in superposition—simul"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Because they explore many possibilities at once, they can test countless solutions instantly.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Because they explore many possibilities "
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here's the catch: qubits are extremely fragile.",
+   "view": "person",
+   "items": [
+    "worried",
+    "My qubit feels shaky"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The slightest noise—heat, vibration—flips their state.",
+   "view": "scale",
+   "items": [
+    "Noise",
+    "Stability",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That's why error correction becomes the biggest hurdle.",
+   "view": "robot",
+   "items": [
+    "think",
+    "Error correction needed"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Researchers build layers of extra qubits just to spot mistakes.",
+   "view": "lab",
+   "items": [
+    "Redundancy in labs"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "When it works, quantum machines can simulate molecules—something classical computers struggle with.",
+   "view": "network",
+   "items": [
+    "Molecule simulation"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But they aren’t built for browsing the web or scrolling feeds.",
+   "view": "robot",
+   "items": [
+    "talk",
+    "Not for everyday apps"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Takeaway: quantum computers excel at niche scientific problems, not your daily tasks.",
+   "view": "icon",
+   "items": [
+    "brain",
+    "Specialized power"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more mind‑bending tech explained!",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Quantum computers use qubits that can be both 0 and 1, giving them massive parallel power. But their fragility means they’re suited for niche science tasks, not everyday use.",
+ "tags": [
+  "quantum",
+  "computing",
+  "qubits",
+  "technology",
+  "future",
+  "science"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "quantum-computers",
+ "pillar": "everyday gadgets",
+ "slug": "why-quantum-computers-won-t-replace-your-laptop",
+ "marks": {
+  "hook": 8,
+  "clear": 9,
+  "true": 10,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "quantum-computers",
+  "place": "everyday gadgets",
+  "opener": "question",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

@@ -286,5 +286,21 @@
 "pillar": "transport",
 "form": "short",
 "title": "When Will Flying Taxis Be Real?"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-25",
+"topic": "asteroid-mining-race",
+"pillar": "space",
+"form": "short",
+"title": "Can We Mine Asteroids for Trillion\u2011Dollar Metals?"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-25",
+"topic": "quantum-computers",
+"pillar": "everyday gadgets",
+"form": "short",
+"title": "Why Quantum Computers Won\u2019t Replace Your Laptop"
 }
 ]
