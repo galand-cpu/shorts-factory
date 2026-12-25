@@ -3918,5 +3918,56 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-25",
+"title": "Why the path only shows up when you move",
+"slug": "why-the-path-only-shows-up-when-you-move",
+"plot": "stairs film: You keep waiting for certainty. / The light only answers motion. / The ground drops out. / You take the gap. / Who are you waiting for?",
+"format": "film",
+"lesson": "no-map",
+"shape": "stairs",
+"opener": "dark",
+"cast": "he",
+"place": "stairs",
+"words_said": "You keep waiting for certainty. / The light only answers motion. / The ground drops out. / You take the gap. / Who are you waiting for?",
+"names": [
+"He"
+],
+"plot_words": [
+"answers",
+"are",
+"certainty",
+"drops",
+"film",
+"gap",
+"ground",
+"keep",
+"light",
+"motion",
+"only",
+"out",
+"stairs",
+"take",
+"waiting",
+"you"
+],
+"text_words": [
+"answers",
+"are",
+"certainty",
+"drops",
+"gap",
+"ground",
+"keep",
+"light",
+"motion",
+"only",
+"out",
+"take",
+"waiting",
+"you"
+]
 }
 ]
