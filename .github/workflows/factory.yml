@@ -3,7 +3,7 @@ name: factory
 
 on:
   schedule:
-    - cron: "23 5-23/2 * * *"   # produce: every 2 h, 00:23-18:23 Toronto (UTC-5) - 3 videos a day per brand
+    - cron: "23 5-23/2 * * *"   # produce: every 2 h, 00:23-18:23 Toronto (UTC-5); each channel runs on its own, side by side
     - cron: "*/10 * * * *"       # poll: phone taps + due Instagram/Facebook posts
   workflow_dispatch:
     inputs:
@@ -13,9 +13,9 @@ on:
         options: [produce, poll, test]
         default: produce
       only_brand:
-        description: "produce only this brand (blank = both)"
+        description: "produce only this channel (blank = all)"
         type: choice
-        options: ["", ntm, cpf]
+        options: ["", ntm, cpf, mot, lab, tmrw]
         default: ""
 
 permissions:
@@ -25,15 +25,23 @@ permissions:
 env:
   TZ: America/Toronto
   TASK: ${{ inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce') }}
-  ONLY_BRAND: ${{ inputs.only_brand }}
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 175
+    # One job per channel, side by side (owner 2026-12-25: every channel posts its full count). Before, all five channels
+    # were made one after another in one 1-4 hour run, runs queued behind each other and GitHub cancelled the waiting ones,
+    # so a channel got only 4-6 chances a day. Now each channel has its own queue and about 10 chances a day.
+    strategy:
+      fail-fast: false
+      matrix:
+        brand: ${{ fromJSON((inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce')) == 'produce' && (inputs.only_brand && format('["{0}"]', inputs.only_brand) || '["ntm","cpf","mot","lab","tmrw"]') || '[""]') }}
     concurrency:
-      group: factory-${{ inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce') }}
+      group: factory-${{ (inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce')) }}${{ matrix.brand && format('-{0}', matrix.brand) || '' }}
       cancel-in-progress: false
+    env:
+      ONLY_BRAND: ${{ matrix.brand || inputs.only_brand }}
     steps:
       - uses: actions/checkout@v4
 
@@ -77,6 +85,10 @@ jobs:
           printf '%s' "$YT_TOKEN_CPF" > config/secrets/youtube-token.json
           printf '%s' "$YT_TOKEN_NTM" > config/secrets/youtube-token-ntm.json
 
+      - name: Stagger the channels (the free AI answers one at a time)
+        if: env.TASK == 'produce' && strategy.job-total > 1
+        run: sleep $(( ${{ strategy.job-index }} * 120 ))
+
       - name: Run ${{ env.TASK }}
         env:
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
@@ -90,7 +102,7 @@ jobs:
         if: always() && env.TASK == 'produce'
         uses: actions/upload-artifact@v7
         with:
-          name: media-${{ github.run_id }}
+          name: media-${{ github.run_id }}${{ matrix.brand && format('-{0}', matrix.brand) || '' }}
           path: output/*/social.mp4
           retention-days: 7
           compression-level: 0
@@ -113,7 +125,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A output topics brand/explain      # brand/explain: the topic banks that research grows
           git diff --cached --quiet && exit 0
-          git commit -q -m "status: $TASK run ${{ github.run_id }}"
+          git commit -q -m "status: $TASK${ONLY_BRAND:+ $ONLY_BRAND} run ${{ github.run_id }}"
           for i in 1 2 3 4 5; do
             git pull -q --rebase --autostash -X theirs && git push -q && exit 0      # --autostash: other changed files no longer block the save (bug 2026-12-24: a film stayed in stock and posted twice)
             sleep $((i * 7))
