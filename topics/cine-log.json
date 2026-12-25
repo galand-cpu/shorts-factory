@@ -995,5 +995,34 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "cpf",
+"slug": "black-specks-in-molded-parts-and-why-they-happen",
+"cam": [
+"crash",
+"crane_up",
+"truck",
+"zoom_in",
+"push_detail",
+"handheld",
+"orbit",
+"crane_up",
+"dolly_in",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"wipe",
+"cut",
+"cut",
+"slide",
+"smash",
+"wipe",
+"cut",
+"cut",
+"iris",
+"dissolve"
+]
 }
 ]
