@@ -7,7 +7,7 @@
   "approve_code": "9D2A30",
   "created": "2026-12-24T13:35:42",
   "given_script": false,
-  "updated": "2026-12-24T13:38:51",
+  "updated": "2026-12-25T09:01:36",
   "title": "HDPE Moulding Shrinkage: What to Expect",
   "summary": "Understand HDPE mould shrinkage rates to prevent dimensional defects in your final parts.",
   "sources": [
@@ -23,10 +23,76 @@
   "privacy": "private",
   "publish_at": "2026-12-25T14:00:00Z",
   "ig_due": "2026-12-25T14:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-25T14:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "51634429774"
+  "media_run": "51634429774",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "1218989562110740",
+        "title": "Si",
+        "artist": "Damian Ferrari",
+        "url": "https://www.instagram.com/reels/audio/1218989562110740/",
+        "score": 2.2,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "996101066655996",
+        "title": "Sky",
+        "artist": "Jordan Olmos",
+        "url": "https://www.instagram.com/reels/audio/996101066655996/",
+        "score": 2.2,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "564171319633869",
+        "title": "Smiling",
+        "artist": "half.cool",
+        "url": "https://www.instagram.com/reels/audio/564171319633869/",
+        "score": 2.2,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "21 fitting tracks for a 28 s voice video, mood 'focused, documentary, quiet tension'"
+  },
+  "ig_media_id": "18149386396720892",
+  "ig_url": "https://www.instagram.com/reel/DhX8WOXzoiK/",
+  "fb_video_id": "1825004778779633",
+  "fb_url": "https://www.facebook.com/reel/1825004778779633"
 }
