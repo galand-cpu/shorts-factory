@@ -2,9 +2,10 @@
 import json, os, sys, time, urllib.request, urllib.error
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+ai_UA = "shorts-factory/1.0 (+https://github.com/galand-cpu/shorts-factory)"
 for name, url in (("Groq", "https://api.groq.com/openai/v1/models"), ("Gemini", "https://generativelanguage.googleapis.com/v1beta/models")):
     try:
-        with urllib.request.urlopen(url, timeout=30) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ai_UA}), timeout=30) as r:
             print(f"RESULT {name} alive? {r.status} {r.read()[:120]!r}", flush=True)
     except urllib.error.HTTPError as e:
         print(f"RESULT {name} alive? HTTP {e.code} (expected 401/403 with no key) {e.read()[:160]!r}", flush=True)

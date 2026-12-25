@@ -26,6 +26,7 @@ GROQ_MODELS = ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
 OPENROUTER_MODELS = ["z-ai/glm-5.3:free", "nvidia/nemotron-3.5-super-vl:free", "google/gemma-4-31b-it:free"]      # preference; any free DeepSeek goes first
 OPENROUTER_TRIES = 3     # each try counts against the shared daily cap
 OPENROUTER_LIST = "https://openrouter.ai/api/v1/models"
+UA = "shorts-factory/1.0 (+https://github.com/galand-cpu/shorts-factory)"      # Groq's Cloudflare refuses Python's default agent (error 1010)
 _cache: dict = {}
 
 
@@ -37,7 +38,7 @@ class Failed(ConnectionError):      # callers already treat a lost connection as
 def _post(url: str, body: dict, headers: dict, timeout: float) -> dict:
     from worker.trends import net
     net.check(url)                       # the free-host gate: only hosts listed as $0 can be called
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={"Content-Type": "application/json", **headers})
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={"Content-Type": "application/json", "User-Agent": UA, **headers})
     with urllib.request.urlopen(req, timeout=max(20, timeout)) as r:
         return json.loads(r.read().decode() or "{}")
 
@@ -45,7 +46,7 @@ def _post(url: str, body: dict, headers: dict, timeout: float) -> dict:
 def _get(url: str, headers: dict | None = None, timeout: float = 30) -> dict:
     from worker.trends import net
     net.check(url)
-    with urllib.request.urlopen(urllib.request.Request(url, headers=headers or {}), timeout=timeout) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})}), timeout=timeout) as r:
         return json.loads(r.read().decode() or "{}")
 
 
