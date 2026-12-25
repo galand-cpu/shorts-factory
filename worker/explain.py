@@ -105,6 +105,14 @@ def topics(brand: str) -> list[dict]:
         return []
 
 
+def _working(brand: str) -> str:
+    try:
+        from .trends import learn
+        return learn.lessons_text(brand) + "\n"
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def pick_topic(brand: str, form: str) -> dict:
     """The topic not used for the longest time (never used first), from the pillar used least lately."""
     log = [x for x in _log() if x.get("brand") == brand]
@@ -342,7 +350,7 @@ def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
     """A checked script. ask(request) -> the model's text (the gateway to the free model)."""
     topic = pick_topic(brand, form)
     facts = "\n".join(f"- {f}" for f in topic.get("facts", []))
-    head = f"TOPIC: {topic['title']}\nANGLE: {topic['angle']}\nFACTS (the only numbers you may use):\n{facts}\n"
+    head = f"TOPIC: {topic['title']}\nANGLE: {topic['angle']}\nFACTS (the only numbers you may use):\n{facts}\n" + _working(brand)
     problems, best = "", None
     tries = tries or (4 if form == "short" else 3)
     for n in range(tries):

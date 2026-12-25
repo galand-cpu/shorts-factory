@@ -71,5 +71,11 @@ Write its research profile: "niche" (one or two words), "sub_niche" (one sentenc
 
 
 def pages(env: dict | None = None, ask=None) -> dict[str, dict]:
-    """brand -> profile, for every connected Instagram page."""
-    return {b: profile_for(b, ask) for b in ig_brands(env)}
+    """brand -> profile, for every connected Instagram page, plus research-only pages (watch_only: they learn from
+    model accounts through another page's keys and never post) when that page's keys exist."""
+    have = ig_brands(env)
+    out = {b: profile_for(b, ask) for b in have}
+    for b, prof in config()["pages"].items():
+        if prof.get("watch_only") and b not in out and prof.get("keys_from") in have:
+            out[b] = prof
+    return out

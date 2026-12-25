@@ -230,6 +230,15 @@ def researched(brand: str, old: list[dict]) -> dict | None:
     return None
 
 
+def _working(brand: str) -> str:
+    """What is doing well for the pages this brand learns from, and why (worker/trends/learn.py)."""
+    try:
+        from .trends import learn
+        return learn.lessons_text(brand)
+    except Exception:  # noqa: BLE001 - a bonus, never a reason to fail
+        return ""
+
+
 def brief_text(p: dict) -> str:
     b = p.get("brief")
     if not b:
@@ -472,7 +481,7 @@ def write(brand: str, ask, seed: int | None = None, tries: int = 5, fmt: str = "
     for n in range(tries):
         if brand != "mot":
             draft = _repair_note(base, base_problems, brand, p) if base and problems else ""
-        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, "" if draft and brand != "mot" else problems) + brief_text(p) + draft}]}],
+        raw = ask({"contents": [{"parts": [{"text": prompt(brand, p, "" if draft and brand != "mot" else problems) + brief_text(p) + _working(brand) + draft}]}],
                    "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(brand), "temperature": 1.0 if not problems else .5 if draft else .7}})
         try:
             s = json.loads(raw)

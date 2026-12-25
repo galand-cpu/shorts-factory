@@ -20,7 +20,7 @@ import statistics
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import sources
+from . import learn, sources
 from .pages import DATA, config, pages
 
 KEEP_DAYS = 90
@@ -190,9 +190,12 @@ def research(brand: str, prof: dict, ask=None, week_day: int | None = None) -> d
     creators, cands = _load(d / "creators.json", {}), _load(d / "candidates.json", {})
     log = []
     seeds = [s.lstrip("@").lower() for s in prof.get("seed_competitors", [])]
+    watch = bool(prof.get("watch_only"))
+    if watch:
+        sources.KEYS_FROM[brand] = prof.get("keys_from", "ntm")
 
-    # 1. licensed + trending music (automatic)
-    for q in [""] + prof.get("music_queries", []):
+    # 1. licensed + trending music (automatic; not for research-only pages)
+    for q in ([] if watch else [""] + prof.get("music_queries", [])):
         try:
             got_l = sources.licensed(brand, q)
             if q == "":
@@ -231,7 +234,7 @@ def research(brand: str, prof: dict, ask=None, week_day: int | None = None) -> d
 
     # 3. weekly: new candidates (free Gemini suggests, Business Discovery verifies)
     wd = date.today().weekday() if week_day is None else week_day
-    if ask and bd_ok and (wd == 0 or len(creators) < 3):
+    if ask and bd_ok and not watch and (wd == 0 or len(creators) < 3):
         try:
             checked = 0
             for u in suggest_candidates(prof, list(creators) + list(cands), ask)[:8]:
@@ -270,6 +273,7 @@ def research(brand: str, prof: dict, ask=None, week_day: int | None = None) -> d
               "recurring": sorted((dict(key=k, **s) for k, s in stats.items() if s["recurring"]), key=lambda s: (-s["competitor_reels"], -len(s["sources"])))[:10],
               "avoid": [dict(key=k, **s) for k, s in stats.items() if s["saturated"]][:10],
               "best_reels": best, "formats": formats(best, ask),
+              "learned": learn.learn(brand, reels, list(dict.fromkeys(seeds + sorted(good))), prof, ask),
               "rising": [dict(audio_id=a, title=t["title"], artist=t["artist"], url=t.get("link", ""), licensed=True) for a, t in lic.items() if movement(brand, a) == "rising"][:10],
               "declining": [dict(audio_id=a, title=t["title"], artist=t["artist"], url=t.get("link", ""), licensed=True) for a, t in lic.items() if movement(brand, a) in ("declining", "dropped")][:10]}
     for f, x in (("reels", reels), ("creators", creators), ("candidates", cands), ("sounds", sounds), ("licensed", lic), ("latest", latest)):
@@ -345,6 +349,11 @@ def report(brand: str, prof: dict, L: dict) -> str:
            "", "## Oversaturated - avoid"] + ([line(s) for s in L["avoid"]] or ["- none"]) + [
            "", "## Best competitor Reels (automatic)"] + ([f"- @{r['creator']}: {r['plays']:,} views, {r['likes']:,} likes, {r['posted'][:10]} · {r['url']}" for r in L["best_reels"]]
                                                        or ["- none yet (Business Discovery not connected yet, or no verified competitors)"]) + [
+           "", "## What is working for the pages we learn from, and why (fed to the writers)"] + (
+               [f"- MEASURED: {m}" for m in (L.get("learned") or {}).get("measured", [])] +
+               [f"- {w['what']} - why: {w['why']} - for us: {w['apply']} ({w['label']})" for w in (L.get("learned") or {}).get("why", [])] +
+               [f"- breakout: @{b['creator']} {b['views']:,} views = {b['ratio']}x its usual · {b['url']}" for b in (L.get("learned") or {}).get("breakouts", [])[:6]]
+               or ["- not enough Reels yet"]) + [
            "", "## Hooks and formats"] + ([f"- {f}" for f in L["formats"]] or ["- not enough data yet"]) + [
            "", "## Manual research today (about 5 minutes, optional)",
            f"Add what you see to data/trends/inbox.csv (or tell Claude and it adds them). Page = {brand} or all."] + [f"- {k}: {v}" for k, v in MANUAL_LINKS.items()] + (
