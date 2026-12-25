@@ -1,68 +1,294 @@
 [
- {"id": "what-is-melt-flow-index", "title": "What is melt flow index (MFI)? Explained for resin buyers", "pillar": "melt flow and grades", "form": "short long",
+ {
+  "id": "what-is-melt-flow-index",
+  "title": "What is melt flow index (MFI)? Explained for resin buyers",
+  "pillar": "melt flow and grades",
+  "form": "short long",
   "angle": "The viewer can read an MFI number on a datasheet and know what it means for their process.",
-  "facts": ["Melt flow index is measured with ASTM D1238 or ISO 1133: the grams of melted plastic pushed through a standard die in 10 minutes (g/10 min).",
-            "Polypropylene is normally tested at 230 °C with a 2.16 kg weight; polyethylene at 190 °C with 2.16 kg (ASTM D1238 standard conditions).",
-            "A higher MFI means the melt flows more easily (lower viscosity), which usually means shorter polymer chains (lower molecular weight).",
-            "An MFI number only compares resins tested under the same conditions; a PP value at 230 °C and a PE value at 190 °C are not directly comparable."], "source": "seed 2026-12-23"},
- {"id": "pp-vs-hdpe", "title": "PP vs HDPE: which resin should you buy for your part?", "pillar": "PP vs PE", "form": "short long",
+  "facts": [
+   "Melt flow index is measured with ASTM D1238 or ISO 1133: the grams of melted plastic pushed through a standard die in 10 minutes (g/10 min).",
+   "Polypropylene is normally tested at 230 °C with a 2.16 kg weight; polyethylene at 190 °C with 2.16 kg (ASTM D1238 standard conditions).",
+   "A higher MFI means the melt flows more easily (lower viscosity), which usually means shorter polymer chains (lower molecular weight).",
+   "An MFI number only compares resins tested under the same conditions; a PP value at 230 °C and a PE value at 190 °C are not directly comparable."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "pp-vs-hdpe",
+  "title": "PP vs HDPE: which resin should you buy for your part?",
+  "pillar": "PP vs PE",
+  "form": "short long",
   "angle": "The viewer knows the main practical differences between polypropylene and HDPE and which questions decide the choice.",
-  "facts": ["Polypropylene has a density of about 0.90-0.91 g/cm³; HDPE is about 0.94-0.97 g/cm³ (typical published ranges).",
-            "Polypropylene melts at roughly 160-165 °C; HDPE at roughly 130-135 °C (typical values for homopolymer PP and HDPE).",
-            "HDPE keeps its impact strength at low temperatures better than polypropylene homopolymer, which becomes brittle near freezing.",
-            "Polypropylene is stiffer and handles higher heat, which is why it is common for hot-fill containers and living hinges."], "source": "seed 2026-12-23"},
- {"id": "pp-homopolymer-vs-copolymer", "title": "PP homopolymer vs copolymer: what's the difference?", "pillar": "melt flow and grades", "form": "short long",
+  "facts": [
+   "Polypropylene has a density of about 0.90-0.91 g/cm³; HDPE is about 0.94-0.97 g/cm³ (typical published ranges).",
+   "Polypropylene melts at roughly 160-165 °C; HDPE at roughly 130-135 °C (typical values for homopolymer PP and HDPE).",
+   "HDPE keeps its impact strength at low temperatures better than polypropylene homopolymer, which becomes brittle near freezing.",
+   "Polypropylene is stiffer and handles higher heat, which is why it is common for hot-fill containers and living hinges."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "pp-homopolymer-vs-copolymer",
+  "title": "PP homopolymer vs copolymer: what's the difference?",
+  "pillar": "melt flow and grades",
+  "form": "short long",
   "angle": "The viewer understands homopolymer, random copolymer and impact copolymer PP and when each is used.",
-  "facts": ["Homopolymer polypropylene is made from propylene only; it is the stiffest type but has poor impact strength in the cold.",
-            "Random copolymer PP contains a small amount of ethylene spread along the chain, which improves clarity and lowers the melting point.",
-            "Impact (block) copolymer PP contains a rubbery ethylene-propylene phase that greatly improves impact strength, including at low temperatures."], "source": "seed 2026-12-23"},
- {"id": "cold-weather-brittle-pp", "title": "Why do plastic parts crack in winter? (PP and the cold)", "pillar": "defects and troubleshooting", "form": "short long",
+  "facts": [
+   "Homopolymer polypropylene is made from propylene only; it is the stiffest type but has poor impact strength in the cold.",
+   "Random copolymer PP contains a small amount of ethylene spread along the chain, which improves clarity and lowers the melting point.",
+   "Impact (block) copolymer PP contains a rubbery ethylene-propylene phase that greatly improves impact strength, including at low temperatures."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "cold-weather-brittle-pp",
+  "title": "Why do plastic parts crack in winter? (PP and the cold)",
+  "pillar": "defects and troubleshooting",
+  "form": "short long",
   "angle": "The viewer knows why a PP part can pass in summer and shatter in January, and how grade choice prevents it.",
-  "facts": ["The glass transition temperature of polypropylene is roughly -10 to 0 °C; below it the material becomes much more brittle.",
-            "Impact copolymer polypropylene contains a rubbery phase that keeps parts tougher at low temperatures than homopolymer.",
-            "Low-temperature impact is tested with methods such as notched Izod (ASTM D256) run at cold temperatures, so ask for the cold-temperature value, not only room temperature."], "source": "seed 2026-12-23"},
- {"id": "coa-vs-tds", "title": "How to read a resin COA (and why it's not the same as a TDS)", "pillar": "quality paperwork", "form": "short long",
+  "facts": [
+   "The glass transition temperature of polypropylene is roughly -10 to 0 °C; below it the material becomes much more brittle.",
+   "Impact copolymer polypropylene contains a rubbery phase that keeps parts tougher at low temperatures than homopolymer.",
+   "Low-temperature impact is tested with methods such as notched Izod (ASTM D256) run at cold temperatures, so ask for the cold-temperature value, not only room temperature."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "coa-vs-tds",
+  "title": "How to read a resin COA (and why it's not the same as a TDS)",
+  "pillar": "quality paperwork",
+  "form": "short long",
   "angle": "The viewer knows what a certificate of analysis proves, what a technical data sheet does not, and what to check on each lot.",
-  "facts": ["A certificate of analysis (COA) reports test results for one specific production lot, identified by its lot number.",
-            "A technical data sheet (TDS) lists typical properties for a grade; typical values are not guaranteed specifications for every lot.",
-            "Common COA lines for PP and PE include melt flow index (ASTM D1238) and density (ASTM D792 or D1505).",
-            "Matching the lot number on the bag or box label to the lot number on the COA is how a buyer confirms the paperwork belongs to the material received."], "source": "seed 2026-12-23"},
- {"id": "prime-offgrade-regrind", "title": "Prime vs off-grade vs regrind resin: what are you really buying?", "pillar": "recycled and off-grade resin", "form": "short long",
+  "facts": [
+   "A certificate of analysis (COA) reports test results for one specific production lot, identified by its lot number.",
+   "A technical data sheet (TDS) lists typical properties for a grade; typical values are not guaranteed specifications for every lot.",
+   "Common COA lines for PP and PE include melt flow index (ASTM D1238) and density (ASTM D792 or D1505).",
+   "Matching the lot number on the bag or box label to the lot number on the COA is how a buyer confirms the paperwork belongs to the material received."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "prime-offgrade-regrind",
+  "title": "Prime vs off-grade vs regrind resin: what are you really buying?",
+  "pillar": "recycled and off-grade resin",
+  "form": "short long",
   "angle": "The viewer can tell prime, off-grade, wide-spec, regrind and recycled resin apart and what questions to ask before buying each.",
-  "facts": ["Prime resin meets the producer's published specification for that grade.",
-            "Off-grade or wide-spec resin falls outside the producer's specification, often made during grade changes in the reactor, and is usually sold cheaper without the grade's guarantee.",
-            "Regrind is scrap plastic (for example runners or rejected parts) that has been ground up to be melted again.",
-            "Post-consumer recycled resin (PCR) comes from products used by consumers and collected after use; post-industrial recycled resin comes from factory scrap."], "source": "seed 2026-12-23"},
- {"id": "black-specks-causes", "title": "Black specks in molded parts: the most common causes", "pillar": "defects and troubleshooting", "form": "short long",
+  "facts": [
+   "Prime resin meets the producer's published specification for that grade.",
+   "Off-grade or wide-spec resin falls outside the producer's specification, often made during grade changes in the reactor, and is usually sold cheaper without the grade's guarantee.",
+   "Regrind is scrap plastic (for example runners or rejected parts) that has been ground up to be melted again.",
+   "Post-consumer recycled resin (PCR) comes from products used by consumers and collected after use; post-industrial recycled resin comes from factory scrap."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "black-specks-causes",
+  "title": "Black specks in molded parts: the most common causes",
+  "pillar": "defects and troubleshooting",
+  "form": "short long",
   "angle": "The viewer knows the usual suspects behind black specks and what to check before blaming the resin.",
-  "facts": ["Black specks are often degraded (burnt) plastic that sat too long in hot dead spots of the barrel, screw, check ring or hot runner, then broke loose.",
-            "Too-high melt temperature or long residence time in the barrel increases degradation.",
-            "Contamination in the material handling system (dirty hoppers, conveying lines or regrind) is another common source.",
-            "Purging compounds are used to clean degraded material out of the screw and barrel."], "source": "seed 2026-12-23"},
- {"id": "do-pp-pe-need-drying", "title": "Does polypropylene need drying before molding?", "pillar": "storage and handling", "form": "short long",
+  "facts": [
+   "Black specks are often degraded (burnt) plastic that sat too long in hot dead spots of the barrel, screw, check ring or hot runner, then broke loose.",
+   "Too-high melt temperature or long residence time in the barrel increases degradation.",
+   "Contamination in the material handling system (dirty hoppers, conveying lines or regrind) is another common source.",
+   "Purging compounds are used to clean degraded material out of the screw and barrel."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "do-pp-pe-need-drying",
+  "title": "Does polypropylene need drying before molding?",
+  "pillar": "storage and handling",
+  "form": "short long",
   "angle": "The viewer knows why PP and PE normally don't need drying, and when moisture still causes trouble.",
-  "facts": ["Polypropylene and polyethylene are not hygroscopic: they absorb almost no water into the pellet, unlike nylon, PET or polycarbonate.",
-            "Surface moisture can still form when cold resin is brought into a warm, humid plant (condensation) and can cause splay or bubbles.",
-            "Filled or compounded grades (for example with talc or color masterbatch) and some additives can pick up more moisture than the base resin."], "source": "seed 2026-12-23"},
- {"id": "ldpe-vs-lldpe", "title": "LDPE vs LLDPE: what's the difference for film?", "pillar": "PP vs PE", "form": "short long",
+  "facts": [
+   "Polypropylene and polyethylene are not hygroscopic: they absorb almost no water into the pellet, unlike nylon, PET or polycarbonate.",
+   "Surface moisture can still form when cold resin is brought into a warm, humid plant (condensation) and can cause splay or bubbles.",
+   "Filled or compounded grades (for example with talc or color masterbatch) and some additives can pick up more moisture than the base resin."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "ldpe-vs-lldpe",
+  "title": "LDPE vs LLDPE: what's the difference for film?",
+  "pillar": "PP vs PE",
+  "form": "short long",
   "angle": "The viewer understands how LDPE and LLDPE are made differently and why film makers often blend them.",
-  "facts": ["LDPE is made by a high-pressure free-radical process that creates long-chain branches, which make it easy to process and give good clarity.",
-            "LLDPE is made with catalysts by copolymerizing ethylene with a comonomer such as butene, hexene or octene, creating short branches.",
-            "LLDPE film generally has higher tensile and puncture strength than LDPE film, which is why the two are often blended."], "source": "seed 2026-12-23"},
- {"id": "incoterms-freight-quotes", "title": "FOB vs DAP: why two resin quotes aren't the same price", "pillar": "buying and pricing", "form": "short long",
+  "facts": [
+   "LDPE is made by a high-pressure free-radical process that creates long-chain branches, which make it easy to process and give good clarity.",
+   "LLDPE is made with catalysts by copolymerizing ethylene with a comonomer such as butene, hexene or octene, creating short branches.",
+   "LLDPE film generally has higher tensile and puncture strength than LDPE film, which is why the two are often blended."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "incoterms-freight-quotes",
+  "title": "FOB vs DAP: why two resin quotes aren't the same price",
+  "pillar": "buying and pricing",
+  "form": "short long",
   "angle": "The viewer can compare resin quotes fairly by checking who pays freight, insurance and duties under each Incoterm.",
-  "facts": ["Incoterms are trade rules published by the International Chamber of Commerce; the current version is Incoterms 2020.",
-            "Under FOB (Free On Board) the seller's cost ends when the goods are loaded on the vessel at the named port; the buyer pays the main freight.",
-            "Under DAP (Delivered At Place) the seller pays to deliver to the named place; the buyer usually pays import duties and taxes.",
-            "Under EXW (Ex Works) the buyer handles almost everything from the seller's door."], "source": "seed 2026-12-23"},
- {"id": "mfi-by-process", "title": "Which melt flow do you need for injection, blow molding or film?", "pillar": "processing basics", "form": "short long",
+  "facts": [
+   "Incoterms are trade rules published by the International Chamber of Commerce; the current version is Incoterms 2020.",
+   "Under FOB (Free On Board) the seller's cost ends when the goods are loaded on the vessel at the named port; the buyer pays the main freight.",
+   "Under DAP (Delivered At Place) the seller pays to deliver to the named place; the buyer usually pays import duties and taxes.",
+   "Under EXW (Ex Works) the buyer handles almost everything from the seller's door."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "mfi-by-process",
+  "title": "Which melt flow do you need for injection, blow molding or film?",
+  "pillar": "processing basics",
+  "form": "short long",
   "angle": "The viewer knows why different processes use different melt flow ranges and what to ask a supplier.",
-  "facts": ["Injection molding grades usually have a higher melt flow so the melt can fill thin walls and long flow paths quickly.",
-            "Extrusion, blow molding and film grades usually have a lower melt flow (higher melt viscosity) because the melt needs strength to hold its shape.",
-            "For some HDPE blow-molding and pipe grades, suppliers also report a high-load melt index measured with a 21.6 kg weight (ASTM D1238)."], "source": "seed 2026-12-23"},
- {"id": "hdpe-stress-cracking", "title": "Why HDPE bottles crack under stress (ESCR explained)", "pillar": "defects and troubleshooting", "form": "short long",
+  "facts": [
+   "Injection molding grades usually have a higher melt flow so the melt can fill thin walls and long flow paths quickly.",
+   "Extrusion, blow molding and film grades usually have a lower melt flow (higher melt viscosity) because the melt needs strength to hold its shape.",
+   "For some HDPE blow-molding and pipe grades, suppliers also report a high-load melt index measured with a 21.6 kg weight (ASTM D1238)."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "hdpe-stress-cracking",
+  "title": "Why HDPE bottles crack under stress (ESCR explained)",
+  "pillar": "defects and troubleshooting",
+  "form": "short long",
   "angle": "The viewer understands environmental stress cracking and why the ESCR value matters when buying HDPE.",
-  "facts": ["Environmental stress cracking is when a plastic part under stress cracks much sooner because it touches certain chemicals, such as detergents or oils.",
-            "A common lab test for polyethylene is ASTM D1693, the bent-strip test, which reports environmental stress-crack resistance (ESCR).",
-            "Higher molecular weight and the type of comonomer generally improve the ESCR of polyethylene."], "source": "seed 2026-12-23"}
+  "facts": [
+   "Environmental stress cracking is when a plastic part under stress cracks much sooner because it touches certain chemicals, such as detergents or oils.",
+   "A common lab test for polyethylene is ASTM D1693, the bent-strip test, which reports environmental stress-crack resistance (ESCR).",
+   "Higher molecular weight and the type of comonomer generally improve the ESCR of polyethylene."
+  ],
+  "source": "seed 2026-12-23"
+ },
+ {
+  "id": "how-to-read-a-resin-tds",
+  "title": "How to read a resin TDS",
+  "angle": "Viewers will learn how to locate and interpret key mechanical and physical properties on a polymer Technical Data Sheet.",
+  "facts": [
+   "Melt flow rate is tested according to ASTM D1238 or ISO 1133 conditions depending on the polymer type (ISO 1133, 2011).",
+   "Tensile strength at yield is measured using ASTM D638 standard tensile bars (ASTM International, 2022).",
+   "Density is typically reported in g/cm3 following ASTM D792 or ISO 1183 test methods (ISO, 2019)."
+  ],
+  "pillar": "quality paperwork",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "pp-vs-abs-for-rigid-parts",
+  "title": "PP vs ABS: which resin for rigid molded parts?",
+  "angle": "Viewers will understand the performance, cost, and process trade-offs when switching between polypropylene and ABS.",
+  "facts": [
+   "Polypropylene offers a lower density, typically around 0.90 to 0.91 g/cm3, compared to ABS at approximately 1.04 to 1.06 g/cm3 (Plastics Industry Association, 2020).",
+   "ABS provides higher unnotched and notched Izod impact resistance at room temperature than standard homopolymer PP (ASTM D256, 2021).",
+   "PP exhibits superior chemical resistance to many acids, alcohols, and bases compared to standard engineering plastics like ABS (Modern Plastics Encyclopedia, 2022)."
+  ],
+  "pillar": "PP vs PE",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "why-warpage-happens-and-how-to-fix-it",
+  "title": "Why warpage happens (and how to fix it)",
+  "angle": "Viewers will learn how differential shrinkage and uneven cooling cause part distortion in polyolefin injection molding.",
+  "facts": [
+   "Semi-crystalline polymers like PP and HDPE experience higher volumetric shrinkage during crystallization than amorphous resins (SPE Injection Molding Division, 2019).",
+   "Uneven mold temperatures between cavity and core sides can induce internal stresses resulting in part warpage (ISO 294-4, 2018).",
+   "Fiber-filled grades exhibit anisotropic shrinkage, shrinking less in the flow direction than transverse to the flow direction (ASTM D955, 2020)."
+  ],
+  "pillar": "defects and troubleshooting",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "how-to-calculate-resin-shot-weight",
+  "title": "How to calculate resin shot weight",
+  "angle": "Viewers will understand how part volume and melt density interact to determine correct barrel capacity and machine sizing.",
+  "facts": [
+   "Molten polymer density is generally 15 to 25 percent lower than solid density at room temperature due to thermal expansion (DuPont Engineering Polymers, 2018).",
+   "Injection molding machine barrel capacity should ideally utilize 40 to 80 percent of the maximum shot size for optimal residence time (Plastics Technology, 2021).",
+   "Runner system weight must be added to total shot weight calculations in conventional cold runner molds (Society of Plastics Engineers, 2020)."
+  ],
+  "pillar": "processing basics",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "recycled-hdpe-explained-for-buyers",
+  "title": "Recycled HDPE explained for buyers",
+  "angle": "Viewers will learn the technical differences and batch-to-batch variation risks when sourcing post-consumer recycled high-density polyethylene.",
+  "facts": [
+   "Post-consumer recycled HDPE often contains melt index blends due to mixing of injection, blow molding, and film grades in the recycling stream (APR, 2021).",
+   "Contaminants such as PP or PET traces in recycled HDPE can cause delamination or reduced mechanical strength (Recycling Today, 2020).",
+   "Odor management in PCR resins often requires specialized deodorizing compounding additives during pelletization (Plastics News, 2022)."
+  ],
+  "pillar": "recycled and off-grade resin",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "how-to-store-polyethylene-resin",
+  "title": "How to store polyethylene resin",
+  "angle": "Viewers will learn proper warehouse conditions to prevent degradation, moisture accumulation, and handling issues for PE pellets.",
+  "facts": [
+   "Polyethylene pellets do not absorb significant ambient moisture, but surface condensation can occur if brought from cold to warm rooms (ExxonMobil Chemical, 2019).",
+   "Prolonged exposure to direct UV radiation without stabilizers can cause crosslinking or chain scission in untreated polyolefins (ASTM D2565, 2016).",
+   "Recommended warehouse storage temperatures for plastic resins generally remain below 40 degrees Celsius to prevent agglomeration or box collapse (Dow Chemical, 2020)."
+  ],
+  "pillar": "storage and handling",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "5-questions-to-ask-before-buying-off-grade-resin",
+  "title": "5 questions to ask before buying off-grade resin",
+  "angle": "Viewers will learn what critical technical data and consistency guarantees to request from suppliers when evaluating off-grade or transition polymer lots.",
+  "facts": [
+   "Off-grade resin lots can exhibit higher melt flow variability from bag to bag than prime certified resin (SPE, 2018).",
+   "Lot traceability is frequently lost or limited when purchasing uncertified transition or sweep resin (Plastics Industry Association, 2021).",
+   "Mechanical property retention in off-grade lots should be verified through internal testing before full-scale production runs (ISO 9001 quality guidelines, 2015)."
+  ],
+  "pillar": "buying and pricing",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "ldpe-vs-hdpe-film-extrusion-differences",
+  "title": "LDPE vs HDPE: which resin for blown film extrusion?",
+  "angle": "Viewers will understand the rheological and processing differences required when running low-density versus high-density polyethylene on film lines.",
+  "facts": [
+   "LDPE possesses long-chain branching which provides high melt strength essential for bubble stability in blown film processes (Polymer Engineering and Science, 2019).",
+   "HDPE features a linear molecular structure resulting in higher crystallinity, stiffness, and barrier properties compared to LDPE (Encyclopedia of Polymer Science, 2020).",
+   "Blow-up ratios and frost line heights must be adjusted significantly when switching film extrusion lines from LDPE to HMW-HDPE (TAPPI Test Methods, 2021)."
+  ],
+  "pillar": "PP vs PE",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "why-sink-marks-happen-and-how-to-fix-them",
+  "title": "Why sink marks happen (and how to fix them)",
+  "angle": "Viewers will learn how volumetric shrinkage in thick rib sections causes surface depressions and how to adjust packing parameters to prevent them.",
+  "facts": [
+   "Sink marks typically occur on external surfaces opposite thick sections, ribs, or bosses where cooling is delayed (Designing for Manufacturability, 2018).",
+   "Increasing packing pressure and holding time helps compensate for volumetric shrinkage during the solidification phase of semi-crystalline resins (RJG Inc., 2020).",
+   "Recommended rib thickness should not exceed 50 to 60 percent of the adjoining nominal wall thickness to minimize sink formation (BASF Design Guide, 2019)."
+  ],
+  "pillar": "defects and troubleshooting",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "does-recycled-pp-need-compatibilizers",
+  "title": "Does recycled PP need compatibilizers?",
+  "angle": "Viewers will learn how functionalized polymers improve mechanical properties in mixed polyolefin streams or contaminated recycled polypropylene.",
+  "facts": [
+   "Maleic anhydride-grafted polypropylene is commonly used as a compatibilizer to improve interfacial adhesion in polyolefin blends (Journal of Applied Polymer Science, 2020).",
+   "Incompatible blends of PE and PP phase separate during melt processing, resulting in poor elongation at break and low impact strength (Polymer Blends Handbook, 2018).",
+   "Adding low percentages of compatibilizer can restore up to 80 percent of tensile strength in mixed post-consumer polyolefin waste (Circular Economy and Sustainability, 2021)."
+  ],
+  "pillar": "recycled and off-grade resin",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ }
 ]

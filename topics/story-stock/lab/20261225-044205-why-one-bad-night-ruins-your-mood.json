@@ -1,0 +1,154 @@
+{
+ "title": "Why One Bad Night Ruins Your Mood",
+ "lines": [
+  {
+   "text": "Ever wonder why you snap at everyone after sleeping poorly?",
+   "view": "question",
+   "items": [
+    "Why do you snap after poor sleep?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You feel grumpy, but your brain is actually in panic mode.",
+   "view": "brain",
+   "items": [
+    "amygdala",
+    "Panic mode activated"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "After a single sleepless night, scientists hooked up tired brains.",
+   "view": "person",
+   "items": [
+    "calm",
+    "Where is the sleep?",
+    "moon"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Researchers showed unpleasant images to participants in a lab.",
+   "view": "icon",
+   "items": [
+    "film",
+    "Lab image test"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The results revealed a massive shift in neural activity.",
+   "view": "timeline",
+   "items": [
+    "0h|Normal sleep",
+    "24h|No sleep at all"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The emotional center reacted about 60 percent more.",
+   "view": "stat",
+   "items": [
+    "60%",
+    "Amygdala reactivity jump"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Small annoyances suddenly feel like massive life crises.",
+   "view": "scale",
+   "items": [
+    "Minor stress",
+    "Giant crisis",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Normally, the front of your brain keeps feelings in check.",
+   "view": "brain",
+   "items": [
+    "front",
+    "Emotional control center"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Without rest, that brake system simply stops working.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Brake system fails"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You cannot logic your way out of exhaustion.",
+   "view": "person",
+   "items": [
+    "shocked",
+    "Nothing makes sense"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So cut yourself some slack when you are tired.",
+   "view": "icon",
+   "items": [
+    "heart",
+    "Be kind to yourself"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology facts every single day.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how a single sleepless night hijacks your emotional control and makes tiny annoyances feel huge. Learn the science behind your exhaustion and follow for daily insights.",
+ "tags": [
+  "sleep",
+  "emotions",
+  "brain",
+  "psychology",
+  "mood",
+  "science"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "sleep-and-emotions",
+ "pillar": "emotions",
+ "slug": "why-one-bad-night-ruins-your-mood",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 7
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "sleep-and-emotions",
+  "place": "emotions",
+  "opener": "question",
+  "cast": "lab"
+ },
+ "people": {}
+}

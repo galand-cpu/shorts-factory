@@ -1,0 +1,142 @@
+{
+ "title": "How to read a resin COA and why it differs from a TDS",
+ "lines": [
+  {
+   "text": "Your incoming PP resin lot fails on the press, but your paperwork looks completely fine.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Lot failed?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "How to read a resin COA and why it is not the same as a TDS.",
+   "view": "title",
+   "items": [
+    "Read COA vs TDS",
+    "certificate"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A certificate of analysis reports test results for one specific production lot by number.",
+   "view": "icon",
+   "items": [
+    "certificate",
+    "Lot test results"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A technical data sheet lists typical properties, which are not guaranteed for every lot.",
+   "view": "versus",
+   "items": [
+    "certificate|COA lot specs",
+    "book|TDS typical values"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Common COA lines for PP and PE check melt flow index and density.",
+   "view": "list",
+   "items": [
+    "pellets|Melt flow index",
+    "thermo|Density test"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "ASTM D1238 and ASTM D792 are the standard methods you will see.",
+   "view": "icon",
+   "items": [
+    "certificate",
+    "ASTM test methods"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch when the shipment arrives at your dock.",
+   "view": "question",
+   "items": [
+    "Does paperwork match?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Match the lot number on the bag label to the lot number on the COA.",
+   "view": "steps",
+   "items": [
+    "bag|Check bag label",
+    "certificate|Verify COA number"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This confirms the paperwork actually belongs to the material you received.",
+   "view": "icon",
+   "items": [
+    "check",
+    "Confirm resin match"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Always check actual lot test data instead of relying on typical data.",
+   "view": "person",
+   "items": [
+    "confident",
+    "Check actual data"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more practical tips on buying polypropylene and polyethylene resin.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "How to read a resin COA and why it is not the same as a TDS. Learn how to verify lot numbers and test data for incoming polypropylene and polyethylene.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "resin",
+  "polymer",
+  "polypropylene",
+  "polyethylene",
+  "manufacturing",
+  "purchasing"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "coa-vs-tds",
+ "pillar": "quality paperwork",
+ "slug": "how-to-read-a-resin-coa-and-why-it-differs-from-a-tds",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "coa-vs-tds",
+  "place": "quality paperwork",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}
