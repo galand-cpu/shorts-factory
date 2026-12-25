@@ -1,0 +1,60 @@
+{
+ "slug": "what-grows-when-nobody-looks",
+ "title": "What grows when nobody looks",
+ "plot": "seed film: You keep watering in secret. / No sign. / Still nothing. / Deep underground, the hidden weight gathers strength. / What are you hiding?",
+ "summary": "People who only see the surface will tell you it is not working. Look at what is growing underneath.",
+ "description": "Surface results take time while deep roots form in secret.\n\nSave this for the day you need it.",
+ "tags": [
+  "patience",
+  "hidden",
+  "roots",
+  "growth",
+  "time"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You keep watering in secret. / No sign. / Still nothing. / Deep underground, the hidden weight gathers strength. / What are you hiding?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "words": {
+  "open": "You keep watering in secret.",
+  "none1": "No sign.",
+  "none2": "Still nothing.",
+  "under": "Deep underground, the hidden weight gathers strength.",
+  "end": "What are you hiding?"
+ },
+ "sources": [],
+ "words_said": "You keep watering in secret. / No sign. / Still nothing. / Deep underground, the hidden weight gathers strength. / What are you hiding?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "others-doubt",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "he",
+  "place": "seed",
+  "words_said": "You keep watering in secret. / No sign. / Still nothing. / Deep underground, the hidden weight gathers strength. / What are you hiding?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 7,
+  "fresh": 8,
+  "turn": 8,
+  "hook": 7,
+  "tension": 8,
+  "reply": 9
+ },
+ "below_a_plus": true
+}

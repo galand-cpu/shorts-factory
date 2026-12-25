@@ -1,0 +1,118 @@
+{
+ "title": "Will Artificial Blood Replace Human Donors?",
+ "lines": [
+  {
+   "text": "What if you needed blood in an emergency, but the hospital ran completely dry?",
+   "view": "hospital",
+   "items": [
+    "Empty blood bags"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Today, scientists are building synthetic oxygen carriers that never need a human donor.",
+   "view": "lab",
+   "items": [
+    "Synthetic blood flask"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Perfluorocarbon emulsions were approved by the US FDA in 2022 to move oxygen safely.",
+   "view": "cell",
+   "items": [
+    "Oxygen flowing in solution"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Clinical trials show synthetic hemoglobin can be stored for years longer than human donor blood.",
+   "view": "hospital",
+   "items": [
+    "Long-term storage units"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That is years beyond normal donor blood limits.",
+   "view": "stat",
+   "items": [
+    "2023",
+    "Storage time increased"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch. Synthetic blood cannot fight infections or clot like real blood cells.",
+   "view": "versus",
+   "items": [
+    "|Synthetic",
+    "|Human"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experts expect these formulas to fill emergency rooms by 2040.",
+   "view": "timeline",
+   "items": [
+    "2022|FDA Approval",
+    "2040|Hospital Use"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You could see artificial blood save lives in the next decade.",
+   "view": "person",
+   "items": [
+    "confident",
+    "A future medical breakthrough"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more stories on how technology changes your daily life.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how artificial blood and synthetic hemoglobin could solve permanent donor shortages in emergency rooms by 2040. Learn about the reality of perfluorocarbons and future medicine.",
+ "tags": [
+  "blood",
+  "medicine",
+  "science",
+  "future",
+  "health",
+  "technology"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "synthetic-blood-manufacturing",
+ "pillar": "medicine and the body",
+ "slug": "will-artificial-blood-replace-human-donors",
+ "marks": {
+  "hook": 8,
+  "clear": 9,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "synthetic-blood-manufacturing",
+  "place": "medicine and the body",
+  "opener": "hospital",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

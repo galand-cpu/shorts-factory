@@ -1,0 +1,146 @@
+{
+ "title": "Why You Lose All Logic In An Argument",
+ "lines": [
+  {
+   "text": "Ever wonder why you say things you regret the second an argument gets heated?",
+   "view": "question",
+   "items": [
+    "Why do we lose all logic?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your body actually floods with stress before you even realize what is happening.",
+   "view": "brain",
+   "items": [
+    "amygdala",
+    "Physiological flooding starts"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your heart races past 100 beats per minute during a fierce conflict.",
+   "view": "stat",
+   "items": [
+    "100 bpm",
+    "Heart rate during conflict"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That sudden spike completely shuts down your logical reasoning.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Logic shuts down"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "According to the Gottman Institute, your brain enters survival mode.",
+   "view": "person",
+   "items": [
+    "shocked",
+    "Survival mode active"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The emotional amygdala takes over your thinking prefrontal cortex.",
+   "view": "versus",
+   "items": [
+    "bolt|Amygdala takes over",
+    "brain|Prefrontal cortex offline"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This powerful hijack instantly kills your empathy and perspective.",
+   "view": "icon",
+   "items": [
+    "heart",
+    "Empathy drops"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So you stop listening to understand and start fighting to win.",
+   "view": "two",
+   "items": [
+    "angry",
+    "angry",
+    "You fight to win",
+    "They defend themselves"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch. You cannot debate rationally when your body is hijacked.",
+   "view": "scale",
+   "items": [
+    "Emotion",
+    "Logic",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Next time, pause and take twenty minutes to let your heart rate drop.",
+   "view": "steps",
+   "items": [
+    "clock|Pause argument",
+    "heart|Lower heart rate",
+    "chat|Talk calmly"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology tips to master your next tough conversation.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover why your brain shuts down logic during emotional arguments and how to fix it. Learn how physiological flooding ruins communication and what to do instead.",
+ "tags": [
+  "psychology",
+  "arguments",
+  "emotions",
+  "relationships",
+  "brain",
+  "communication"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "why-arguments-escalate-so-quickly",
+ "pillar": "relationships",
+ "slug": "why-you-lose-all-logic-in-an-argument",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 8,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "why-arguments-escalate-so-quickly",
+  "place": "relationships",
+  "opener": "question",
+  "cast": "lab"
+ },
+ "people": {}
+}

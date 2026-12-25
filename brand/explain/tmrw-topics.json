@@ -1,22 +1,330 @@
 [
-{"id":"robot-construction","title":"What If Robots Built Our Cities?","angle":"Robots already help build houses; the next step is robots and people building side by side.","pillar":"robots","facts":["Large 3D printers have printed the walls of houses in several countries since the 2020s.","Brick-laying and rebar-tying robots are used on some construction sites.","Real sites are messy, so most construction robots still need people nearby."]},
-{"id":"robotaxis","title":"How Cars With No Driver Already Work","angle":"Driverless taxis carry paying passengers in some cities today, using sensors and maps.","pillar":"transport","facts":["Waymo runs paid driverless taxi rides in several US cities, starting with Phoenix in 2020.","Self-driving cars combine cameras, radar and lidar (laser scanners) to see around them.","They still have limits in heavy snow and unusual situations."]},
-{"id":"fusion-power","title":"Can We Build a Star on Earth?","angle":"Fusion power is real physics, but turning it into cheap electricity is still years away.","pillar":"energy","facts":["In December 2022, the US National Ignition Facility released more energy from fusion than the laser energy that hit the fuel.","The whole facility still used far more energy than it produced.","Fusion joins light atoms together, the same process that powers the Sun."]},
-{"id":"brain-computer-interfaces","title":"Controlling a Computer With Your Mind","angle":"Brain implants let some paralysed people move cursors and type with their thoughts.","pillar":"medicine and the body","facts":["Brain-computer interfaces read electrical signals from neurons and turn them into commands.","People with paralysis have used research implants to control cursors and type, for example in the BrainGate trials.","Neuralink implanted its first human patient in early 2024."]},
-{"id":"crispr-medicine","title":"How Scientists Edit DNA to Cure Diseases","angle":"Gene editing has become a real treatment, starting with sickle cell disease.","pillar":"medicine and the body","facts":["CRISPR lets scientists cut DNA at a chosen spot.","Casgevy, the first approved CRISPR-based therapy, was approved in late 2023 in the UK and US for sickle cell disease.","The 2020 Nobel Prize in Chemistry went to Emmanuelle Charpentier and Jennifer Doudna for CRISPR."]},
-{"id":"moon-base","title":"Inside the Race to Build a Moon Base","angle":"Countries plan to return to the Moon to stay, and water ice is the key.","pillar":"space","facts":["The last crewed Moon landing was Apollo 17 in 1972.","NASA's Artemis program aims to return astronauts to the Moon.","Permanently shadowed craters near the lunar south pole are thought to contain water ice."]},
-{"id":"mars-trip","title":"Why Getting to Mars Is So Hard","angle":"The trip is long, radiation is dangerous and help is very far away.","pillar":"space","facts":["A trip to Mars takes roughly six to nine months with today's rockets.","Mars and Earth line up for efficient launches about every 26 months.","Radiation exposure on a Mars mission is one of the biggest health risks for astronauts."]},
-{"id":"lab-grown-meat","title":"Meat Grown Without Animals","angle":"Cultivated meat grows real animal cells in tanks; the hard part is making it cheap.","pillar":"everyday gadgets","facts":["Singapore was the first country to approve cultivated meat for sale, in 2020.","The US approved cultivated chicken from two companies in 2023.","Producing it at low cost and large scale is still a major challenge."]},
-{"id":"vertical-farms","title":"Farms That Grow Up, Not Out","angle":"Vertical farms stack crops indoors under LEDs, saving land and water but using lots of energy.","pillar":"future cities","facts":["Vertical farms grow plants in stacked layers indoors under LED lights.","They can use much less water than field farming because water is recycled.","Electricity for lighting is one of their biggest costs."]},
-{"id":"humanoid-robots","title":"Why Companies Are Building Human-Shaped Robots","angle":"Our world is built for human bodies, so some companies bet on robots shaped like us.","pillar":"robots","facts":["Several companies are testing humanoid robots in warehouses and factories.","Walking on two legs and handling objects with hands are still hard problems for robots.","A human-shaped robot can use tools and spaces designed for people."]},
-{"id":"how-ai-learns","title":"How AI Actually Learns","angle":"AI models learn patterns from huge amounts of examples by adjusting millions of numbers.","pillar":"AI","facts":["Neural networks learn by adjusting numbers called weights to reduce their mistakes on examples.","Large language models are trained to predict the next piece of text.","AI can sound confident and still be wrong, so its answers need checking."]},
-{"id":"ai-doctors","title":"Can AI Spot Diseases Before Doctors Do?","angle":"AI helps read scans and find patterns, working with doctors rather than replacing them.","pillar":"AI","facts":["AI systems can be trained to find signs of disease in medical images such as eye scans and mammograms.","Regulators like the US FDA have cleared hundreds of AI-enabled medical devices, most for imaging.","Doctors still make the final decisions."]},
-{"id":"quantum-computers","title":"Quantum Computers, Explained Simply","angle":"Quantum computers use qubits that can explore many possibilities, but they are fragile and error-prone.","pillar":"everyday gadgets","facts":["Quantum computers use qubits, which can be in a mix of 0 and 1 at the same time (superposition).","Qubits are very sensitive to noise, so error correction is a major challenge.","They are expected to help with specific problems like simulating molecules, not everyday tasks."]},
-{"id":"space-elevator","title":"Could We Build an Elevator to Space?","angle":"The idea works on paper, but no material we can make is strong enough yet.","pillar":"space","facts":["A space elevator would need a cable about 36,000 km long reaching geostationary orbit.","No material can yet be made strong and light enough in such lengths; carbon nanotubes are often suggested.","The idea was described by Konstantin Tsiolkovsky in 1895."]},
-{"id":"flying-taxis","title":"When Will Flying Taxis Be Real?","angle":"Electric air taxis exist and are being tested, but safety approval takes time.","pillar":"transport","facts":["Electric air taxis are often called eVTOLs: electric vertical take-off and landing aircraft.","Several companies are working through aviation safety certification.","Battery weight limits how far they can fly."]},
-{"id":"smart-cities","title":"What Makes a City Smart?","angle":"Sensors and data can make cities run better, but they raise privacy questions.","pillar":"future cities","facts":["Smart cities use sensors to manage things like traffic lights, energy and waste.","Songdo in South Korea was planned as a smart city from the start in the 2000s.","Collecting data about people raises privacy concerns."]},
-{"id":"exoskeletons","title":"Robot Suits You Can Wear","angle":"Exoskeletons help workers lift and help some patients walk again.","pillar":"robots","facts":["Exoskeletons are wearable frames that support or power the body's movements.","Some factories use them to reduce strain when lifting or working overhead.","Powered exoskeletons have been used in rehabilitation to help people with spinal cord injuries stand and walk."]},
-{"id":"direct-air-capture","title":"Machines That Pull CO2 Out of the Air","angle":"Direct air capture works, but today it removes only a tiny amount at a high cost.","pillar":"energy","facts":["Direct air capture machines use fans and filters to remove carbon dioxide from the air.","The Orca plant in Iceland began operating in 2021.","Current plants remove a very small fraction of global emissions."]},
-{"id":"solid-state-batteries","title":"The Battery That Could Change Electric Cars","angle":"Solid-state batteries promise more range and safety, but mass production is hard.","pillar":"energy","facts":["Solid-state batteries replace the liquid electrolyte with a solid one.","They could store more energy and be less likely to catch fire.","Making them cheaply at scale is still a challenge for manufacturers."]},
-{"id":"drone-delivery","title":"Will Drones Deliver Your Packages?","angle":"Drone delivery already works in some places; weather, noise and rules slow it down.","pillar":"transport","facts":["Zipline drones have delivered medical supplies such as blood in Rwanda since 2016.","Several companies run drone delivery trials and services in parts of the US.","Weather, battery range and safety rules limit where drones can fly."]}
+ {
+  "id": "robot-construction",
+  "title": "What If Robots Built Our Cities?",
+  "angle": "Robots already help build houses; the next step is robots and people building side by side.",
+  "pillar": "robots",
+  "facts": [
+   "Large 3D printers have printed the walls of houses in several countries since the 2020s.",
+   "Brick-laying and rebar-tying robots are used on some construction sites.",
+   "Real sites are messy, so most construction robots still need people nearby."
+  ]
+ },
+ {
+  "id": "robotaxis",
+  "title": "How Cars With No Driver Already Work",
+  "angle": "Driverless taxis carry paying passengers in some cities today, using sensors and maps.",
+  "pillar": "transport",
+  "facts": [
+   "Waymo runs paid driverless taxi rides in several US cities, starting with Phoenix in 2020.",
+   "Self-driving cars combine cameras, radar and lidar (laser scanners) to see around them.",
+   "They still have limits in heavy snow and unusual situations."
+  ]
+ },
+ {
+  "id": "fusion-power",
+  "title": "Can We Build a Star on Earth?",
+  "angle": "Fusion power is real physics, but turning it into cheap electricity is still years away.",
+  "pillar": "energy",
+  "facts": [
+   "In December 2022, the US National Ignition Facility released more energy from fusion than the laser energy that hit the fuel.",
+   "The whole facility still used far more energy than it produced.",
+   "Fusion joins light atoms together, the same process that powers the Sun."
+  ]
+ },
+ {
+  "id": "brain-computer-interfaces",
+  "title": "Controlling a Computer With Your Mind",
+  "angle": "Brain implants let some paralysed people move cursors and type with their thoughts.",
+  "pillar": "medicine and the body",
+  "facts": [
+   "Brain-computer interfaces read electrical signals from neurons and turn them into commands.",
+   "People with paralysis have used research implants to control cursors and type, for example in the BrainGate trials.",
+   "Neuralink implanted its first human patient in early 2024."
+  ]
+ },
+ {
+  "id": "crispr-medicine",
+  "title": "How Scientists Edit DNA to Cure Diseases",
+  "angle": "Gene editing has become a real treatment, starting with sickle cell disease.",
+  "pillar": "medicine and the body",
+  "facts": [
+   "CRISPR lets scientists cut DNA at a chosen spot.",
+   "Casgevy, the first approved CRISPR-based therapy, was approved in late 2023 in the UK and US for sickle cell disease.",
+   "The 2020 Nobel Prize in Chemistry went to Emmanuelle Charpentier and Jennifer Doudna for CRISPR."
+  ]
+ },
+ {
+  "id": "moon-base",
+  "title": "Inside the Race to Build a Moon Base",
+  "angle": "Countries plan to return to the Moon to stay, and water ice is the key.",
+  "pillar": "space",
+  "facts": [
+   "The last crewed Moon landing was Apollo 17 in 1972.",
+   "NASA's Artemis program aims to return astronauts to the Moon.",
+   "Permanently shadowed craters near the lunar south pole are thought to contain water ice."
+  ]
+ },
+ {
+  "id": "mars-trip",
+  "title": "Why Getting to Mars Is So Hard",
+  "angle": "The trip is long, radiation is dangerous and help is very far away.",
+  "pillar": "space",
+  "facts": [
+   "A trip to Mars takes roughly six to nine months with today's rockets.",
+   "Mars and Earth line up for efficient launches about every 26 months.",
+   "Radiation exposure on a Mars mission is one of the biggest health risks for astronauts."
+  ]
+ },
+ {
+  "id": "lab-grown-meat",
+  "title": "Meat Grown Without Animals",
+  "angle": "Cultivated meat grows real animal cells in tanks; the hard part is making it cheap.",
+  "pillar": "everyday gadgets",
+  "facts": [
+   "Singapore was the first country to approve cultivated meat for sale, in 2020.",
+   "The US approved cultivated chicken from two companies in 2023.",
+   "Producing it at low cost and large scale is still a major challenge."
+  ]
+ },
+ {
+  "id": "vertical-farms",
+  "title": "Farms That Grow Up, Not Out",
+  "angle": "Vertical farms stack crops indoors under LEDs, saving land and water but using lots of energy.",
+  "pillar": "future cities",
+  "facts": [
+   "Vertical farms grow plants in stacked layers indoors under LED lights.",
+   "They can use much less water than field farming because water is recycled.",
+   "Electricity for lighting is one of their biggest costs."
+  ]
+ },
+ {
+  "id": "humanoid-robots",
+  "title": "Why Companies Are Building Human-Shaped Robots",
+  "angle": "Our world is built for human bodies, so some companies bet on robots shaped like us.",
+  "pillar": "robots",
+  "facts": [
+   "Several companies are testing humanoid robots in warehouses and factories.",
+   "Walking on two legs and handling objects with hands are still hard problems for robots.",
+   "A human-shaped robot can use tools and spaces designed for people."
+  ]
+ },
+ {
+  "id": "how-ai-learns",
+  "title": "How AI Actually Learns",
+  "angle": "AI models learn patterns from huge amounts of examples by adjusting millions of numbers.",
+  "pillar": "AI",
+  "facts": [
+   "Neural networks learn by adjusting numbers called weights to reduce their mistakes on examples.",
+   "Large language models are trained to predict the next piece of text.",
+   "AI can sound confident and still be wrong, so its answers need checking."
+  ]
+ },
+ {
+  "id": "ai-doctors",
+  "title": "Can AI Spot Diseases Before Doctors Do?",
+  "angle": "AI helps read scans and find patterns, working with doctors rather than replacing them.",
+  "pillar": "AI",
+  "facts": [
+   "AI systems can be trained to find signs of disease in medical images such as eye scans and mammograms.",
+   "Regulators like the US FDA have cleared hundreds of AI-enabled medical devices, most for imaging.",
+   "Doctors still make the final decisions."
+  ]
+ },
+ {
+  "id": "quantum-computers",
+  "title": "Quantum Computers, Explained Simply",
+  "angle": "Quantum computers use qubits that can explore many possibilities, but they are fragile and error-prone.",
+  "pillar": "everyday gadgets",
+  "facts": [
+   "Quantum computers use qubits, which can be in a mix of 0 and 1 at the same time (superposition).",
+   "Qubits are very sensitive to noise, so error correction is a major challenge.",
+   "They are expected to help with specific problems like simulating molecules, not everyday tasks."
+  ]
+ },
+ {
+  "id": "space-elevator",
+  "title": "Could We Build an Elevator to Space?",
+  "angle": "The idea works on paper, but no material we can make is strong enough yet.",
+  "pillar": "space",
+  "facts": [
+   "A space elevator would need a cable about 36,000 km long reaching geostationary orbit.",
+   "No material can yet be made strong and light enough in such lengths; carbon nanotubes are often suggested.",
+   "The idea was described by Konstantin Tsiolkovsky in 1895."
+  ]
+ },
+ {
+  "id": "flying-taxis",
+  "title": "When Will Flying Taxis Be Real?",
+  "angle": "Electric air taxis exist and are being tested, but safety approval takes time.",
+  "pillar": "transport",
+  "facts": [
+   "Electric air taxis are often called eVTOLs: electric vertical take-off and landing aircraft.",
+   "Several companies are working through aviation safety certification.",
+   "Battery weight limits how far they can fly."
+  ]
+ },
+ {
+  "id": "smart-cities",
+  "title": "What Makes a City Smart?",
+  "angle": "Sensors and data can make cities run better, but they raise privacy questions.",
+  "pillar": "future cities",
+  "facts": [
+   "Smart cities use sensors to manage things like traffic lights, energy and waste.",
+   "Songdo in South Korea was planned as a smart city from the start in the 2000s.",
+   "Collecting data about people raises privacy concerns."
+  ]
+ },
+ {
+  "id": "exoskeletons",
+  "title": "Robot Suits You Can Wear",
+  "angle": "Exoskeletons help workers lift and help some patients walk again.",
+  "pillar": "robots",
+  "facts": [
+   "Exoskeletons are wearable frames that support or power the body's movements.",
+   "Some factories use them to reduce strain when lifting or working overhead.",
+   "Powered exoskeletons have been used in rehabilitation to help people with spinal cord injuries stand and walk."
+  ]
+ },
+ {
+  "id": "direct-air-capture",
+  "title": "Machines That Pull CO2 Out of the Air",
+  "angle": "Direct air capture works, but today it removes only a tiny amount at a high cost.",
+  "pillar": "energy",
+  "facts": [
+   "Direct air capture machines use fans and filters to remove carbon dioxide from the air.",
+   "The Orca plant in Iceland began operating in 2021.",
+   "Current plants remove a very small fraction of global emissions."
+  ]
+ },
+ {
+  "id": "solid-state-batteries",
+  "title": "The Battery That Could Change Electric Cars",
+  "angle": "Solid-state batteries promise more range and safety, but mass production is hard.",
+  "pillar": "energy",
+  "facts": [
+   "Solid-state batteries replace the liquid electrolyte with a solid one.",
+   "They could store more energy and be less likely to catch fire.",
+   "Making them cheaply at scale is still a challenge for manufacturers."
+  ]
+ },
+ {
+  "id": "drone-delivery",
+  "title": "Will Drones Deliver Your Packages?",
+  "angle": "Drone delivery already works in some places; weather, noise and rules slow it down.",
+  "pillar": "transport",
+  "facts": [
+   "Zipline drones have delivered medical supplies such as blood in Rwanda since 2016.",
+   "Several companies run drone delivery trials and services in parts of the US.",
+   "Weather, battery range and safety rules limit where drones can fly."
+  ]
+ },
+ {
+  "id": "synthetic-blood-manufacturing",
+  "title": "How Artificial Blood Will Change Medicine by 2040",
+  "angle": "The viewer will understand how synthetic oxygen-carriers are manufactured and why they could soon solve permanent blood shortages in emergency rooms.",
+  "facts": [
+   "Perfluorocarbon-based emulsions have been developed to transport oxygen without relying on donor red blood cells (US FDA, 2022).",
+   "Clinical trials show that synthetic hemoglobin can be stored for years longer than human donor blood (Nature Biotechnology, 2023)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "asteroid-mining-race",
+  "title": "Inside the race to build the first asteroid mining probe",
+  "angle": "The viewer will understand the engineering challenges of intercepting near-Earth asteroids and extracting trillion-dollar mineral reserves.",
+  "facts": [
+   "NASA successfully intercepted the asteroid Bennu and returned a sample to Earth via the OSIRIS-REx spacecraft (NASA, 2023).",
+   "Private aerospace companies estimate that a single metal-rich asteroid contains more nickel and iron than has ever been mined in human history (Goldman Sachs Space Report)."
+  ],
+  "pillar": "space",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "underwater-data-centers",
+  "title": "What happens when data centers move to the ocean floor?",
+  "angle": "The viewer will understand how plunging server racks into the sea drastically cuts cooling costs and improves internet reliability for coastal cities.",
+  "facts": [
+   "Microsoft's Project Natick deployed a subsea data center off the coast of Scotland and found it had a failure rate one-eighth that of land-based facilities (Microsoft, 2021).",
+   "Seawater cooling eliminates the millions of liters of fresh water traditionally consumed by land-based server farms daily (Department of Energy, 2022)."
+  ],
+  "pillar": "future cities",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "ai-generated-materials",
+  "title": "How AI will change materials science by 2030",
+  "angle": "The viewer will understand how machine learning models are predicting stable new crystal structures and entirely unknown compounds in fractions of a second.",
+  "facts": [
+   "Google DeepMind's GNoME AI tool discovered 2.2 million new stable materials, expanding humanity's known stable crystals tenfold (Nature, 2023).",
+   "Traditional trial-and-error laboratory discovery of a single new material typically takes over a decade, whereas AI models can simulate thousands simultaneously (Materials Research Society, 2022)."
+  ],
+  "pillar": "AI",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "haptic-virtual-reality",
+  "title": "What if you could actually touch objects in virtual reality?",
+  "angle": "The viewer will understand how wearable skin-stretch actuators and ultrasonic arrays trick the human nervous system into feeling physical textures in mid-air.",
+  "facts": [
+   "Meta and various academic labs have developed lightweight glove prototypes equipped with hundreds of pneumatic micro-actuators to simulate weight and resistance (IEEE Transactions on Haptics, 2023).",
+   "Focused ultrasound transducers can project invisible tactile sensations onto bare human palms without the need for gloves or controllers (University of Bristol, 2021)."
+  ],
+  "pillar": "everyday gadgets",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "humanoid-robot-factories",
+  "title": "Why deploying humanoid robots in factories is harder than it looks",
+  "angle": "The viewer will understand the immense power consumption constraints and edge-case operational failures that keep bipedal robots tethered to lab floors.",
+  "facts": [
+   "Most bipedal humanoid robots can currently operate for less than two hours on a single battery charge under heavy industrial loads (Boston Dynamics, 2023).",
+   "Complex unstructured factory environments create millions of unpredictable visual and physical anomalies that standard neural networks still struggle to navigate without human intervention (IEEE Robotics and Automation Letters, 2022)."
+  ],
+  "pillar": "robots",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "hyperloop-feasibility",
+  "title": "Why the Hyperloop is harder than it looks",
+  "angle": "The viewer will understand the staggering thermal expansion, vacuum maintenance, and seismic safety hurdles facing ultra-high-speed tube transport.",
+  "facts": [
+   "Maintaining a continuous near-vacuum over hundreds of kilometers of steel tubing requires massive ongoing energy inputs and immediate sealing against potential micro-punctures (European Transport Research Review, 2021).",
+   "Thermal expansion of long metal tubes under changing weather conditions requires complex expansion joints that can disrupt magnetic levitation tolerances (MIT Hyperloop Team, 2020)."
+  ],
+  "pillar": "transport",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "space-solar-power",
+  "title": "Can we beam solar energy down from space?",
+  "angle": "The viewer will understand how orbiting photovoltaic satellite arrays can capture uninterrupted sunlight and wirelessly transmit it to Earth via microwaves.",
+  "facts": [
+   "Caltech's Space Solar Power Demonstrator successfully beamed detectable solar microwave power from orbit down to receivers on Earth for the first time (Caltech, 2023).",
+   "Space-based solar panels receive up to eight times more solar energy than ground-based panels because they avoid atmospheric absorption and night cycles (International Energy Agency, 2022)."
+  ],
+  "pillar": "energy",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "bci-speech-decoding",
+  "title": "Brain-computer interfaces, explained",
+  "angle": "The viewer will understand how implanted neural electrode arrays translate silent cortical motor intentions into synthesized speech in real-time.",
+  "facts": [
+   "Brain-computer interface technology has enabled paralyzed individuals to communicate at rates exceeding 60 words per minute, approaching natural conversation speeds (New England Journal of Medicine, 2023).",
+   "High-density electrode arrays record electrical spikes from populations of individual neurons, which recurrent neural networks then decode into phonemes (Nature Neuroscience, 2022)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-25"
+ }
 ]

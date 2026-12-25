@@ -222,5 +222,29 @@
 "pillar": "robots",
 "form": "long",
 "title": "What If Robots Built Our Cities?"
+},
+{
+"brand": "lab",
+"date": "2026-12-25",
+"topic": "why-arguments-escalate-so-quickly",
+"pillar": "relationships",
+"form": "short",
+"title": "Why You Lose All Logic In An Argument"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-25",
+"topic": "solid-state-batteries",
+"pillar": "energy",
+"form": "short",
+"title": "The Battery That Changes Everything"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-25",
+"topic": "synthetic-blood-manufacturing",
+"pillar": "medicine and the body",
+"form": "short",
+"title": "Will Artificial Blood Replace Human Donors?"
 }
 ]

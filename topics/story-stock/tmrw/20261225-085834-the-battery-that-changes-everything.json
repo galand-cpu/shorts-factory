@@ -1,0 +1,140 @@
+{
+ "title": "The Battery That Changes Everything",
+ "lines": [
+  {
+   "text": "What if your electric car could drive twice as far on a single charge?",
+   "view": "question",
+   "items": [
+    "Drive twice as far today?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Solid-state batteries replace the liquid inside with a solid material.",
+   "view": "city",
+   "items": [
+    "night",
+    "Solid-state batteries replace the liquid ins"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They could store much more energy and stay completely safe.",
+   "view": "icon",
+   "items": [
+    "star",
+    "They could store much more energy"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They are also much less likely to catch fire.",
+   "view": "title",
+   "items": [
+    "They are also much less likely"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You might wonder why we are not using them right now.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Where are they?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Making them cheaply at scale remains a massive challenge.",
+   "view": "title",
+   "items": [
+    "Making them cheaply at scale remains"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Factories struggle to build them without defects.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Factories struggle to build them without"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Researchers are testing new ways to press the materials together.",
+   "view": "lab",
+   "items": [
+    "Testing solid components"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experts expect commercial cars to arrive later this decade.",
+   "view": "timeline",
+   "items": [
+    "2025|Lab testing",
+    "2030|Expected mass market"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The technology is real, but the manufacturing is still catching up.",
+   "view": "scale",
+   "items": [
+    "Technology ready",
+    "Production hard",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more daily breakthroughs in future technology.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how solid-state batteries are transforming electric vehicles and why mass production is taking so long. Learn what scientists are doing to solve the manufacturing challenge.",
+ "tags": [
+  "batteries",
+  "electric",
+  "cars",
+  "technology",
+  "science",
+  "future"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "solid-state-batteries",
+ "pillar": "energy",
+ "slug": "the-battery-that-changes-everything",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 8,
+  "pictures": 7,
+  "payoff": 7
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "solid-state-batteries",
+  "place": "energy",
+  "opener": "question",
+  "cast": "tmrw"
+ },
+ "people": {}
+}
