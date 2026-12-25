@@ -55,8 +55,12 @@ def _store(f, x):
     return x
 
 
+KEYS_FROM: dict[str, str] = {}      # research-only page -> the connected page whose keys it reads with (set by the engine)
+
+
 def _keys(brand: str) -> tuple[str, str]:
     """The Facebook-login Page key (Graph API) and the Instagram account id of our page."""
+    brand = KEYS_FROM.get(brand, brand)
     sfx = "" if brand == "ntm" else f"_{brand.upper()}"
     tok = os.environ.get(f"FB_PAGE_TOKEN{sfx}", "").strip() or os.environ.get(f"IG_TOKEN{sfx}", "").strip()
     uid = os.environ.get(f"IG_USER_ID{sfx}", "").strip()

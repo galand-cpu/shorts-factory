@@ -140,8 +140,18 @@ Recent episodes (do something clearly DIFFERENT: new problem, new guest, new jok
 {RULES}"""
 
 
+def _working() -> str:
+    """What is doing well for the kids pages Little Orbit learns from (format only), from the daily research."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        from worker.trends import learn
+        return learn.lessons_text("orbit")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def plan_prompt(p: dict, note: str = "") -> str:
-    return brief(p) + f"""
+    return brief(p) + _working() + f"""
 STEP 1 OF 2: PLAN the episode. Return the title (short, fun, for kids), a one-line logline, "place" = {p['place']}, the TRUE fact (one simple sentence), the gag (the episode's own visual joke besides Tumble's falls), the guest, and exactly 11 "scenes" in the order of the EPISODE SHAPE: each with "kind" (talk, launch, fly, game, song, fact, home, finale), "set" ({', '.join(SETS)} or station; launch/fly/fact/home use "space"), "cast" (lower-case names in the scene, max 7) and "what" (2-3 sentences: what happens, the jokes, how it moves the story).{note}
 Return JSON only."""
 
