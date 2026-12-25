@@ -964,5 +964,36 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-you-are-friends-with-that-one-random-person",
+"cam": [
+"crane_down",
+"crane_up",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"crane_up",
+"dolly_in",
+"crash",
+"crane_up",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"zoom",
+"wipe",
+"zoom",
+"whip",
+"zoom",
+"wipe",
+"zoom",
+"smash",
+"zoom",
+"dissolve",
+"zoom"
+]
 }
 ]
