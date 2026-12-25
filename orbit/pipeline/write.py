@@ -93,20 +93,19 @@ class Bad(Exception):
 
 
 def gateway(body: dict, timeout: int = 960) -> str:
-    waits = (90, 180, 300, 420)
+    """The free AI chain (worker/ai.py: Gemini direct, Groq, GitHub Models, the n8n gateway); if every one is busy, wait and ask again."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from worker import ai
+    waits = (90, 180, 300)
     for i in range(len(waits) + 1):
         try:
-            req = urllib.request.Request(os.environ["GATEWAY_URL"].rstrip("/") + "/story", method="POST", data=json.dumps({"request": body}).encode(),
-                                         headers={"Content-Type": "application/json", "X-GH-Gateway": os.environ["GATEWAY_TOKEN"]})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                d = json.loads(r.read().decode() or "{}")
-            d = d[0] if isinstance(d, list) and d else d
+            d = ai.story(body, timeout=timeout, log=lambda *a: print(*a, flush=True))
             print("  draft by", d.get("via"), flush=True)
             return d["text"]
-        except urllib.error.HTTPError as e:
-            if e.code < 500 or i == len(waits):
+        except ai.Failed as e:
+            if i == len(waits):
                 raise
-            print(f"  cloud busy ({e.code}), retrying in {waits[i]} s", flush=True)
+            print(f"  every free AI busy ({str(e)[:120]}), retrying in {waits[i]} s", flush=True)
             time.sleep(waits[i])
 
 

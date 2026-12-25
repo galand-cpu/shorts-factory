@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write   # commit the small status files back
+  models: read      # GitHub Models (free) as a backup script writer
   actions: read     # download earlier runs' video artifacts
 
 env:
@@ -82,6 +83,8 @@ jobs:
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
           GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}      # optional free AI Studio key (project without billing)
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}          # optional free Groq key (no card)
         run: python -m ci.run "$TASK"
 
       - name: Keep video files 7 days (for Instagram/Facebook posts later)
