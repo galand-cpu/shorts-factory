@@ -174,5 +174,37 @@
 "pillar": "attraction",
 "form": "short",
 "title": "Are They Into You? 4 Secret Signs"
+},
+{
+"brand": "lab",
+"date": "2026-12-25",
+"topic": "what-happens-in-your-brain-during-nostalgia",
+"pillar": "memory and the brain",
+"form": "short",
+"title": "Why Your Brain Loves Your Old Memories"
+},
+{
+"brand": "lab",
+"date": "2026-12-25",
+"topic": "power-pose-myth",
+"pillar": "confidence",
+"form": "short",
+"title": "Does Standing Like a Superhero Actually Work?"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-25",
+"topic": "vertical-farms",
+"pillar": "future cities",
+"form": "short",
+"title": "Can We Grow Food Without Soil?"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-25",
+"topic": "ai-doctors",
+"pillar": "AI",
+"form": "short",
+"title": "Can AI Spot Diseases Faster Than Doctors?"
 }
 ]

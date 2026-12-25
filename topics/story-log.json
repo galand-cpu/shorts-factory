@@ -3969,5 +3969,48 @@
 "waiting",
 "you"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-25",
+"title": "Starting in the dark",
+"slug": "starting-in-the-dark",
+"plot": "candle film: You are waiting for permission. / Nobody is watching yet. / You do not need a crowd. / Who are you waiting for?",
+"format": "film",
+"lesson": "first-light",
+"shape": "candle",
+"opener": "dark",
+"cast": "he",
+"place": "candle",
+"words_said": "You are waiting for permission. / Nobody is watching yet. / You do not need a crowd. / Who are you waiting for?",
+"names": [
+"He"
+],
+"plot_words": [
+"are",
+"candle",
+"crowd",
+"film",
+"need",
+"nobody",
+"not",
+"permission",
+"waiting",
+"watching",
+"yet",
+"you"
+],
+"text_words": [
+"are",
+"crowd",
+"need",
+"nobody",
+"not",
+"permission",
+"waiting",
+"watching",
+"yet",
+"you"
+]
 }
 ]

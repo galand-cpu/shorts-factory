@@ -1,0 +1,162 @@
+{
+ "title": "Does Standing Like a Superhero Actually Work?",
+ "lines": [
+  {
+   "text": "Can a superhero pose completely change your life in two minutes?",
+   "view": "question",
+   "items": [
+    "Superhero pose change your life?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You stand tall, chest out, hands on your hips right before a big test.",
+   "view": "person",
+   "items": [
+    "confident",
+    "I am ready for this",
+    "star"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A famous 2010 study claimed these power poses completely alter your hormones.",
+   "view": "brain",
+   "items": [
+    "front",
+    "Power poses change hormones"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Suddenly you feel unstoppable and ready to conquer any challenge ahead.",
+   "view": "icon",
+   "items": [
+    "fire",
+    "Unstoppable feeling"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch when scientists tried to test it again.",
+   "view": "brain",
+   "items": [
+    "whole",
+    "The catch"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Larger later studies in 2015 did not find that same hormone effect.",
+   "view": "title",
+   "items": [
+    "Larger later studies in did"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The magic chemical boost inside your brain turned out to be a myth.",
+   "view": "icon",
+   "items": [
+    "brain",
+    "Chemical boost is a myth"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So do these expansive poses completely fail us in the real world?",
+   "view": "question",
+   "items": [
+    "Do power poses fail us?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Not quite because some studies still find people feel a little more powerful.",
+   "view": "scale",
+   "items": [
+    "Hormones",
+    "Feeling",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your mind responds to the physical space you take up right now.",
+   "view": "icon",
+   "items": [
+    "target",
+    "Mind responds to space"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You might not change your biology, but you can definitely boost your confidence.",
+   "view": "title",
+   "items": [
+    "Boost your confidence"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Try a power pose today and see how your own mindset shifts.",
+   "view": "person",
+   "items": [
+    "happy",
+    "My mindset is shifting",
+    "bolt"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology secrets that explain how your mind actually works.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover the truth behind power poses and whether standing like a superhero actually changes your body. Learn what modern psychology says about confidence and your physical posture.",
+ "tags": [
+  "psychology",
+  "confidence",
+  "habits",
+  "mindset",
+  "science",
+  "body"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "power-pose-myth",
+ "pillar": "confidence",
+ "slug": "does-standing-like-a-superhero-actually-work",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "power-pose-myth",
+  "place": "confidence",
+  "opener": "question",
+  "cast": "lab"
+ },
+ "people": {}
+}
