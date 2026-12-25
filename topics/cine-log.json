@@ -1236,5 +1236,34 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "ntm",
+"slug": "why-you-do-not-know-how-a-zipper-works",
+"cam": [
+"crash",
+"pan",
+"crane_up",
+"pan",
+"crane_up",
+"push_detail",
+"orbit",
+"crane_up",
+"pan",
+"dolly_out",
+"pan"
+],
+"tr": [
+"slide",
+"wipe",
+"slide",
+"wipe",
+"iris",
+"zoom",
+"wipe",
+"zoom",
+"dissolve",
+"slide"
+]
 }
 ]

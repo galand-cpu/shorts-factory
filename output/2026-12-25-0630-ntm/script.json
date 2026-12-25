@@ -1,0 +1,342 @@
+{
+  "title": "Why You Do Not Know How a Zipper Works",
+  "description": "You think you know how everyday objects work until you try to explain them. Here is the illusion of explanatory depth in action.",
+  "tags": [
+    "psychology",
+    "explainers",
+    "mind",
+    "science",
+    "illusion"
+  ],
+  "hook": "Explain how a zipper works right now.",
+  "plot": "A viewer realizes they cannot explain a simple zipper step by step, which reveals the illusion of explanatory depth.",
+  "people": {
+    "a": {
+      "name": "Alex",
+      "voice": "ntm_him",
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Sam",
+      "voice": "ntm_her",
+      "hair": "bun",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "yellow",
+      "beard": false
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Explain how a zipper works right now, down to the teeth.",
+      "how": "dry, challenging",
+      "pause": 0.8,
+      "view": "wild",
+      "items": [
+        "specimen: confused human"
+      ],
+      "alone": true,
+      "big": "Zipper Mystery",
+      "place": "cafe",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Easy. Teeth go click and clothes stay closed.",
+      "how": "smug",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [
+        "teeth click",
+        "magic"
+      ],
+      "alone": true,
+      "hat": "party",
+      "place": "control",
+      "faces": {
+        "brain": "smug"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Now trace the exact wedge shape that pushes them together.",
+      "how": "calm",
+      "pause": 0.9,
+      "view": "head",
+      "items": [
+        "blank mind",
+        "missing wedge"
+      ],
+      "alone": true,
+      "big": "Gap",
+      "place": "control",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Wait. I actually have no idea.",
+      "how": "shocked",
+      "pause": 0.6,
+      "view": "solo",
+      "items": [],
+      "alone": true,
+      "faces": {
+        "a": "shocked"
+      },
+      "focus": "a",
+      "place": "cafe"
+    },
+    {
+      "who": "narr",
+      "text": "That is the illusion of explanatory depth in plain view.",
+      "how": "gentle",
+      "pause": 0.5,
+      "view": "title",
+      "items": [
+        "felt like expert",
+        "actually knew nothing"
+      ],
+      "big": "Explanatory Depth",
+      "place": "cafe",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "We confuse being familiar with an object for understanding how it works.",
+      "how": "explanatory",
+      "pause": 0.6,
+      "view": "two",
+      "items": [],
+      "alone": false,
+      "faces": {
+        "a": "thinking",
+        "b": "bored"
+      },
+      "place": "cafe"
+    },
+    {
+      "who": "narr",
+      "text": "In a classic study, people rated their understanding of common items as high.",
+      "how": "dry",
+      "pause": 0.5,
+      "view": "cards",
+      "items": [
+        "zipper",
+        "toilet",
+        "lock"
+      ],
+      "big": "High Confidence",
+      "place": "cafe",
+      "faces": {
+        "brain": "thinking"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Then, when asked to write down every step, their confidence crashed.",
+      "how": "neutral",
+      "pause": 0.7,
+      "view": "check",
+      "items": [
+        "x: step one missing",
+        "x: teeth unknown"
+      ],
+      "big": "Confidence Crash",
+      "place": "cafe",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I blame public schooling and also tiny metal teeth.",
+      "how": "panic",
+      "pause": 0.4,
+      "view": "brain",
+      "items": [
+        "blame teeth"
+      ],
+      "alone": true,
+      "hat": "helmet",
+      "place": "control",
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Before you lecture anyone, try writing down the steps yourself.",
+      "how": "kind",
+      "pause": 0.6,
+      "view": "bed",
+      "items": [
+        "write steps",
+        "find gaps"
+      ],
+      "alone": true,
+      "big": "Test It",
+      "place": "control",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I refuse to learn how a pen works. Ever.",
+      "how": "defiant",
+      "pause": 0.2,
+      "view": "end",
+      "items": [],
+      "alone": true,
+      "prop": "book",
+      "place": "control",
+      "faces": {}
+    }
+  ],
+  "slug": "why-you-do-not-know-how-a-zipper-works",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 7,
+    "pictures": 9,
+    "fix": "Name the effect ('the illusion of explanatory depth') right after the zipper challenge so the viewer has the concept early. Make the study explanation punchier to fit the 30-second pacing."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 0,
+  "ingredients": {
+    "format": "wild",
+    "lesson": "explain-it",
+    "shape": "BET: two friends bet on how people will behave; the result surprises both.",
+    "opener": "start with a question the viewer answers in their head",
+    "cast": "cousins",
+    "place": "cafe"
+  },
+  "lesson": {
+    "id": "explain-it",
+    "name": "We know less than we think",
+    "fact": "People often feel they understand how everyday things work until they try to explain them step by step.",
+    "source": "Rozenblit & Keil (2002)"
+  },
+  "summary": "A viewer realizes they cannot explain a simple zipper step by step, which reveals the illusion of explanatory depth.",
+  "sources": [
+    "Rozenblit & Keil (2002)"
+  ],
+  "writer_tries": 6,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
