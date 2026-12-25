@@ -1,0 +1,223 @@
+{
+ "title": "Why You Miss What Is Right In Front Of You",
+ "description": "Discover why intense focus can blind you to obvious details. Learn about inattentional blindness, the classic study, and a simple tip to stay aware.",
+ "tags": [
+  "psychology",
+  "attention",
+  "mind",
+  "science"
+ ],
+ "hook": "Can you count these passes?",
+ "plot": "You concentrate so hard on counting basketball passes that a bright orange suit walking by goes unnoticed.",
+ "people": {
+  "a": {
+   "name": "Felix",
+   "voice": "ntm_him",
+   "hair": "short",
+   "hair_color": 1,
+   "skin": 1,
+   "top": "blue",
+   "outfit": "plain",
+   "glasses": false,
+   "beard": false
+  },
+  "b": {
+   "name": "Julia",
+   "voice": "ntm_her",
+   "hair": "bun",
+   "hair_color": 2,
+   "skin": 2,
+   "top": "red",
+   "outfit": "plain",
+   "glasses": false,
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Can you count these passes?",
+   "how": "calm, clear",
+   "pause": 0.4,
+   "view": "clock",
+   "items": [
+    "10 seconds"
+   ],
+   "place": "classroom",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "In ten seconds, watch the basketball bounce back and forth between the players.",
+   "how": "steady, inviting",
+   "pause": 0.5,
+   "view": "two",
+   "items": [
+    "ball"
+   ],
+   "place": "classroom",
+   "faces": {
+    "a": "shocked",
+    "b": "shocked"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Will you notice the orange suit?",
+   "how": "curious, inviting",
+   "pause": 1.3,
+   "view": "quiz",
+   "items": [
+    "yes",
+    "no"
+   ],
+   "place": "classroom",
+   "faces": {},
+   "pick": 0
+  },
+  {
+   "who": "brain",
+   "text": "I bet you’ll miss it.",
+   "how": "confident, smug",
+   "pause": 0.5,
+   "view": "brain",
+   "items": [
+    "orange suit"
+   ],
+   "hat": "detective",
+   "place": "classroom",
+   "faces": {
+    "brain": "smug"
+   }
+  },
+  {
+   "who": "a",
+   "text": "Wait, was that person in a bright orange suit walking across the room?",
+   "how": "shocked",
+   "pause": 0.7,
+   "view": "solo",
+   "items": [
+    "bright orange suit"
+   ],
+   "focus": "a",
+   "faces": {
+    "a": "shocked"
+   },
+   "place": "classroom"
+  },
+  {
+   "who": "narr",
+   "text": "That’s inattentional blindness: missing obvious things when focused.",
+   "how": "informative",
+   "pause": 0.5,
+   "view": "title",
+   "items": [
+    "you focused",
+    "detail missed"
+   ],
+   "place": "classroom",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Your brain narrows attention, filtering out unexpected items.",
+   "how": "dry, kind",
+   "pause": 0.5,
+   "view": "head",
+   "items": [
+    "narrow focus",
+    "filter",
+    "drop"
+   ],
+   "place": "classroom",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "In a classic inattentional blindness test, about half of the viewers completely missed the orange suit.",
+   "how": "factual",
+   "pause": 0.5,
+   "view": "cards",
+   "items": [
+    "50% missed",
+    "classic test"
+   ],
+   "place": "classroom",
+   "faces": {
+    "brain": "bored"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Ask yourself now: what am I concentrating on, and what might I be ignoring?",
+   "how": "helpful",
+   "pause": 0.4,
+   "view": "solo",
+   "items": [
+    "focus question"
+   ],
+   "place": "classroom",
+   "faces": {
+    "narr": "thinking"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Spotting checklist: ok: pause briefly, ok: widen your view, x: stay in tunnel vision.",
+   "how": "helpful",
+   "pause": 0.5,
+   "view": "check",
+   "items": [
+    "ok: pause briefly",
+    "ok: widen view",
+    "x: tunnel vision"
+   ],
+   "place": "classroom",
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "Now I’ll keep hunting orange suits everywhere!",
+   "how": "cheerful",
+   "pause": 0.1,
+   "view": "end",
+   "items": [
+    "done"
+   ],
+   "prop": "plant",
+   "place": "classroom",
+   "faces": {}
+  }
+ ],
+ "slug": "why-you-miss-what-is-right-in-front-of-you",
+ "editor": {
+  "hook": 7,
+  "surprise": 8,
+  "fun": 7,
+  "clear": 8,
+  "pictures": 9,
+  "fix": "Start with a quick 2‑second clip of the ball bouncing while asking the count, then cut to the orange‑suit reveal earlier for stronger surprise; trim the extra Brain joke to keep pacing tight."
+ },
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 0,
+ "ingredients": {
+  "format": "signs",
+  "lesson": "unseen",
+  "shape": "SPIRAL: a tiny event, the brain makes it bigger and bigger, then the boring truth.",
+  "opener": "start with 'When you...' and a moment everybody knows",
+  "cast": "two old friends",
+  "place": "classroom"
+ },
+ "lesson": {
+  "id": "unseen",
+  "name": "Looking is not seeing",
+  "fact": "When we concentrate hard on one thing, we can miss something obvious right in front of us.",
+  "source": "Simons & Chabris (1999)"
+ },
+ "summary": "You concentrate so hard on counting basketball passes that a bright orange suit walking by goes unnoticed.",
+ "sources": [
+  "Simons & Chabris (1999)"
+ ],
+ "writer_tries": 5
+}
