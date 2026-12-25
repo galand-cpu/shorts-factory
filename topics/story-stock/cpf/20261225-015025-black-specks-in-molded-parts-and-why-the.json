@@ -1,0 +1,145 @@
+{
+ "title": "Black specks in molded parts and why they happen",
+ "lines": [
+  {
+   "text": "Your QC just rejected a thousand parts for black specks.",
+   "view": "person",
+   "items": [
+    "worried",
+    "QC failure"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Usually, it's not the resin; it's burnt plastic breaking loose in the machine.",
+   "view": "icon",
+   "items": [
+    "molder",
+    "Machine issue"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Material traps in dead spots like the check ring or hot runner.",
+   "view": "steps",
+   "items": [
+    "gear|Dead spot",
+    "fire|Degradation",
+    "pellets|Specks"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Too-high melt temperatures speed up this degradation.",
+   "view": "scale",
+   "items": [
+    "Melt Temp",
+    "Quality",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Long residence time in the barrel does the same.",
+   "view": "icon",
+   "items": [
+    "clock",
+    "Residence Time"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here's the catch: look at your handling system.",
+   "view": "versus",
+   "items": [
+    "bag|Clean resin",
+    "molder|Dirty hopper"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Dirty hoppers, conveying lines, or old regrind can be the source.",
+   "view": "list",
+   "items": [
+    "bag|Dirty hopper",
+    "pipe|Conveying line",
+    "pellets|Old regrind"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Run a purging compound to clean the screw and barrel.",
+   "view": "icon",
+   "items": [
+    "check",
+    "Purge compound"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "If specks remain after a full purge, then check the resin.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Is it the resin?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Rule of thumb: Clean the machine before blaming the bag.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Machine first"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more practical resin tips.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Black specks are often caused by degraded plastic in the machine rather than resin contamination. Learn what to check first.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "resin",
+  "polypropylene",
+  "polyethylene",
+  "molding",
+  "manufacturing",
+  "quality"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "black-specks-causes",
+ "pillar": "defects and troubleshooting",
+ "slug": "black-specks-in-molded-parts-and-why-they-happen",
+ "marks": {
+  "hook": 9,
+  "clear": 9,
+  "true": 10,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "black-specks-causes",
+  "place": "defects and troubleshooting",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}
