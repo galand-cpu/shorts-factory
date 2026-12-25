@@ -152,7 +152,9 @@ def _working() -> str:
 
 def plan_prompt(p: dict, note: str = "") -> str:
     return brief(p) + _working() + f"""
-STEP 1 OF 2: PLAN the episode. Return the title (short, fun, for kids), a one-line logline, "place" = {p['place']}, the TRUE fact (one simple sentence), the gag (the episode's own visual joke besides Tumble's falls), the guest, and exactly 11 "scenes" in the order of the EPISODE SHAPE: each with "kind" (talk, launch, fly, game, song, fact, home, finale), "set" ({', '.join(SETS)} or station; launch/fly/fact/home use "space"), "cast" (lower-case names in the scene, max 7) and "what" (2-3 sentences: what happens, the jokes, how it moves the story).{note}
+STEP 1 OF 2: PLAN the episode. Return the title (short, fun, for kids), a one-line logline, "place" = {p['place']}, the TRUE fact (one simple sentence), the gag (the episode's own visual joke besides Tumble's falls), the guest, and exactly 11 "scenes" in the order of the EPISODE SHAPE: each with "kind" (talk, launch, fly, game, song, fact, home, finale), "set" ({', '.join(SETS)} or station; launch/fly/fact/home use "space"), "cast" (lower-case names in the scene, max 7) and "what" (2-3 sentences: what happens, the jokes, how it moves the story).
+For the "game" scene, "what" must list Bolt's 3 questions, the screen picture for each (shape, dots, colour, letter, number or Moon) and how each answer moves the MISSION forward; every question comes from the TRUE fact or the mission's place, never a random shape or colour quiz (the editor marks down off-topic games every time).
+The TRUE fact must be exactly right as a scientist would say it in simple words: no comparison that is false when taken literally (water is not oxygen, gills are not straws), no "always/never" unless it really is always.{note}
 Return JSON only."""
 
 
