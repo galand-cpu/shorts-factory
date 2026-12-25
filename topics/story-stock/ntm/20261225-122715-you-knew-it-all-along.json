@@ -1,0 +1,244 @@
+{
+ "title": "You Knew It All Along",
+ "description": "Why history always feels obvious after it happens. A quick look at the hindsight bias.",
+ "tags": [
+  "psychology",
+  "mind",
+  "hindsight",
+  "learning",
+  "science"
+ ],
+ "hook": "Guess the coin flip now.",
+ "plot": "The narrator explains how learning an outcome tricks the brain into thinking it was predictable all along.",
+ "people": {
+  "a": {
+   "name": "Rory",
+   "voice": "ntm_him",
+   "beard": false,
+   "glasses": false,
+   "hair": "short",
+   "hair_color": 2,
+   "outfit": "plain",
+   "skin": 1,
+   "top": "blue"
+  },
+  "b": {
+   "name": "Dana",
+   "voice": "ntm_her",
+   "beard": false,
+   "glasses": true,
+   "hair": "bun",
+   "hair_color": 4,
+   "outfit": "hoodie",
+   "skin": 2,
+   "top": "teal"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Guess the coin flip before it lands.",
+   "how": "firmly",
+   "pause": 0.5,
+   "view": "split",
+   "items": [
+    "guess now",
+    "see result"
+   ],
+   "place": "bedroom",
+   "place2": "bedroom",
+   "prop": "phone",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "You bet on heads, and it lands on tails.",
+   "how": "calmly",
+   "pause": 0.4,
+   "view": "solo",
+   "items": [
+    "landed tails"
+   ],
+   "focus": "a",
+   "place": "bedroom",
+   "prop": "phone",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "a": "shocked"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "I knew it was tails all along!",
+   "how": "loudly",
+   "pause": 0.3,
+   "view": "brain",
+   "items": [
+    "total certainty"
+   ],
+   "hat": "party",
+   "place": "control",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "brain": "shocked"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "That is the hindsight bias in action.",
+   "how": "kindly",
+   "pause": 0.5,
+   "view": "title",
+   "items": [
+    "outcome known",
+    "feels obvious"
+   ],
+   "place": "bedroom",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Once you know the end, the path looks straight.",
+   "how": "dryly",
+   "pause": 0.4,
+   "view": "head",
+   "items": [
+    "rewriting memory",
+    "straight path"
+   ],
+   "place": "bedroom",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Your brain instantly erases your early doubts.",
+   "how": "evenly",
+   "pause": 0.5,
+   "view": "bed",
+   "items": [
+    "doubts erased"
+   ],
+   "place": "bedroom",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "In a classic study, people guessed outcomes after being told the answers.",
+   "how": "clearly",
+   "pause": 0.5,
+   "view": "cards",
+   "items": [
+    "read answer",
+    "guess past"
+   ],
+   "place": "bedroom",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "brain": "thinking"
+   }
+  },
+  {
+   "who": "brain",
+   "text": "We are geniuses.",
+   "how": "smugly",
+   "pause": 0.3,
+   "view": "brain",
+   "items": [
+    "genius mode"
+   ],
+   "hat": "crown",
+   "place": "control",
+   "slow": false,
+   "typing": false,
+   "faces": {
+    "brain": "smug"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "They completely forgot their first guesses.",
+   "how": "softly",
+   "pause": 0.4,
+   "view": "check",
+   "items": [
+    "x: remembered doubt",
+    "ok: fake certainty"
+   ],
+   "place": "bedroom",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Write down your predictions before looking.",
+   "how": "kindly",
+   "pause": 0.5,
+   "view": "clock",
+   "items": [
+    "write it down"
+   ],
+   "place": "bedroom",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "My diary says I knew everything.",
+   "how": "cheerfully",
+   "pause": 0.2,
+   "view": "end",
+   "items": [
+    "fake diary"
+   ],
+   "place": "bedroom",
+   "prop": "book",
+   "slow": false,
+   "typing": false,
+   "faces": {}
+  }
+ ],
+ "slug": "you-knew-it-all-along",
+ "editor": {
+  "hook": 8,
+  "surprise": 7,
+  "fun": 8,
+  "clear": 7,
+  "pictures": 7,
+  "fix": "Make the coin flip feel more real in the first 2 seconds to boost the hook. Strengthen the payoff at the end so the viewer instantly knows how to beat the bias."
+ },
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 4,
+ "ingredients": {
+  "format": "myth",
+  "lesson": "hindsight",
+  "shape": "SWAP: the hero sees the same scene through the other person's eyes and learns they were thinking about something else.",
+  "opener": "start with the strangest part of the study",
+  "cast": "a couple on a third date",
+  "place": "bedroom"
+ },
+ "lesson": {
+  "id": "hindsight",
+  "name": "I knew it all along",
+  "fact": "After we learn how something ended, it feels more predictable than it was.",
+  "source": "Fischhoff (1975)"
+ },
+ "summary": "The narrator explains how learning an outcome tricks the brain into thinking it was predictable all along.",
+ "sources": [
+  "Fischhoff (1975)"
+ ],
+ "writer_tries": 7
+}
