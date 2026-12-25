@@ -1,0 +1,1740 @@
+{
+  "title": "Why Monday Actually Rewires Your Brain",
+  "description": "Discover the hidden psychological trigger behind why Mondays and New Years make you feel unstoppable. Learn how to harness the fresh start effect to finally crush your goals. Master your motivation and trick your brain into building lasting habits.",
+  "tags": [
+    "psychology",
+    "habits",
+    "motivation",
+    "mindset",
+    "productivity",
+    "brain",
+    "goals",
+    "focus"
+  ],
+  "lines": [
+    {
+      "text": "You wake up on Monday, and suddenly you feel ready to conquer the entire world.",
+      "view": "title",
+      "items": [
+        "Monday Morning Magic",
+        "sun"
+      ],
+      "chapter": "The Monday Morning Magic",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your coffee tastes better, your desk looks cleaner, and this time, you actually mean it.",
+      "view": "person",
+      "items": [
+        "happy",
+        "This week is mine!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why does a flipped page on the calendar instantly rewrite your entire personality?",
+      "view": "question",
+      "items": [
+        "Why do dates change you?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels like your brain just hit a hard reset button overnight.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Fresh start reset"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You look at your old habits and mentally toss them straight into the past.",
+      "view": "icon",
+      "items": [
+        "calendar",
+        "Leaving the old behind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers actually gave this exact psychological glitch a proper name.",
+      "view": "title",
+      "items": [
+        "The science of starts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They call it the fresh start effect, and it rules your motivation more than you think.",
+      "view": "stat",
+      "items": [
+        "2014",
+        "Fresh start effect study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In a famous 2014 study, scientists Dai, Milkman, and Riis tracked our hidden desires.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "What drives our goals?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They noticed a massive spike in searches for the word diet right after calendar resets.",
+      "view": "title",
+      "items": [
+        "They noticed a massive spike in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Gym visits shoot up like crazy at the start of a brand new week or month.",
+      "view": "icon",
+      "items": [
+        "dumbbell",
+        "Gym visits spike"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even the start of a new year makes us feel invincible for a few days.",
+      "view": "timeline",
+      "items": [
+        "Monday|New week",
+        "Month|New month",
+        "Year|New year"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain loves to draw a thick black line between your past self and your current self.",
+      "view": "versus",
+      "items": [
+        "|Past you",
+        "star|New you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It treats your previous failures like they happened to an entirely different person.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Disconnecting from past failures"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Clever, right? Your mind uses time landmarks to protect your fragile ego.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Protecting your ego"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the sneaky catch hidden inside that shiny new clock.",
+      "view": "title",
+      "items": [
+        "The calendar trap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when Tuesday rolls around and the magic wears off?",
+      "view": "question",
+      "items": [
+        "What happens on Tuesday?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why do searches for diets and gym visits suddenly spike right after a fresh start?",
+      "view": "title",
+      "items": [
+        "Why do gym visits suddenly spike?"
+      ],
+      "chapter": "The Fresh Start Effect",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers actually have a name for this exact phenomenon.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "The Fresh Start Effect"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They call it the fresh start effect.",
+      "view": "stat",
+      "items": [
+        "2014",
+        "Dai Milkman and Riis Study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A study by Dai, Milkman, and Riis proved that calendar landmarks act as mental reset buttons.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Mental reset buttons"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feel like your messy life has finally wiped the slate clean.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Slate is finally clean"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is a psychological trick that lets you mentally bury past failures in yesterday.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Protecting your ego"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain treats New Years and random Mondays like a brand new book.",
+      "view": "title",
+      "items": [
+        "A brand new chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yesterday you ate junk food, but today you are basically a wellness guru.",
+      "view": "two",
+      "items": [
+        "sad",
+        "confident",
+        "I ate junk food yesterday",
+        "Today I am a wellness guru"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That stark division is what researchers call a temporal landmark.",
+      "view": "timeline",
+      "items": [
+        "Sunday",
+        "Old Me",
+        "Monday",
+        "New Me"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind cuts time into neat little chapters to protect your fragile ego.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Cutting time into chapters"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It whispers that your old self made mistakes, but your new self is flawless.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "The new self is totally flawless"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Clever, right? But temporal landmarks work differently for New Years versus random Tuesdays.",
+      "view": "versus",
+      "items": [
+        "calendar|New Years Boost",
+        "clock|Tuesday Reality"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A massive milestone like January first gives you an enormous surge of motivation.",
+      "view": "title",
+      "items": [
+        "A massive milestone like January first"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A random Tuesday gives you a much smaller, quieter nudge.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "A random Tuesday gives you a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet both can be weaponized if you understand how the mechanism works.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Weaponize your timeline"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not need to wait for January to redesign your entire life.",
+      "view": "title",
+      "items": [
+        "Design any day"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can create your own artificial temporal landmarks whenever you desperately need them.",
+      "view": "steps",
+      "items": [
+        "gear|Pick a day",
+        "shield|Reset ego",
+        "check|Take action"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we will look at why those motivation spikes crash so fast.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "The motivation crash"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of your life as a long, messy notebook.",
+      "view": "title",
+      "items": [
+        "book"
+      ],
+      "chapter": "Buried In The Past",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "On Monday, you don't just turn the page.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Fresh start!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You imagine a thick line cutting through your history.",
+      "view": "icon",
+      "items": [
+        "arrow",
+        "The Divider"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Everything before that line? That was the \"Old You\".",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "I was so lazy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The one who ate the whole cake and skipped the gym.",
+      "view": "versus",
+      "items": [
+        "bag|Old habits",
+        "dumbbell|New goals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It's a clever trick to make your failures feel like someone else's problem.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Cognitive Illusion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain separates your identity from your actions.",
+      "view": "scale",
+      "items": [
+        "Identity",
+        "Actions",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is why a tiny mistake on Sunday feels like a disaster.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Sunday Slip"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You're staring at the finish line, and one slip-up ruins the streak.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "No!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feel an urgent need to scrub the slate clean.",
+      "view": "icon",
+      "items": [
+        "water",
+        "Reset"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because on Monday, you can pretend the \"Old You\" is gone.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I'm new"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch with these imaginary boundaries.",
+      "view": "question",
+      "items": [
+        "Why does it fade?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They only provide a boost when the line is fresh.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Freshness"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By Wednesday, the \"Old You\" and \"New You\" start to merge.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "Merging Selves"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The distance vanishes, and the effort feels heavy again.",
+      "view": "scale",
+      "items": [
+        "Motivation",
+        "Effort",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You're no longer running away from a past version of yourself.",
+      "view": "person",
+      "items": [
+        "sad",
+        "I'm back"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You're just you, fighting the same old habits.",
+      "view": "icon",
+      "items": [
+        "dumbbell",
+        "Daily Grind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And that's exactly when most people abandon their goals.",
+      "view": "title",
+      "items": [
+        "And that's exactly when most people"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But why does the clock steal your willpower so fast?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Where did it go?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are suddenly relying entirely on calendar magic as a trap for your actual progress.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Calendar trap"
+      ],
+      "chapter": "The Catch In The Clock",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels so safe to wait for Monday to finally fix everything.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Waiting for Monday"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Calendar magic makes you feel like a new person without doing the actual work.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Fake progress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then the motivation cliff arrives, and it crashes harder than a sugar rush.",
+      "view": "title",
+      "items": [
+        "Then the motivation cliff arrives, and"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You hit Tuesday afternoon and wonder where all that burning energy went.",
+      "view": "question",
+      "items": [
+        "Where did energy go?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The newness officially wears off.",
+      "view": "icon",
+      "items": [
+        "calendar",
+        "Newness fades"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are left alone with just yourself and your stubborn old habits.",
+      "view": "person",
+      "items": [
+        "sad",
+        "Just yourself"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is like buying running shoes and expecting them to run the marathon for you.",
+      "view": "versus",
+      "items": [
+        "|Buying gear",
+        "target|Doing the work"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The clock is not your personal savior.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Not a savior"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is just a neutral loop of repeating numbers.",
+      "view": "timeline",
+      "items": [
+        "08:00|Morning loop",
+        "12:00|Noon loop",
+        "16:00|Evening loop"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So how do you stop waiting for the right moment to magically appear?",
+      "view": "question",
+      "items": [
+        "Stop waiting"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You start to weaponize the messy moments you already have right now.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Weaponize right now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A random Wednesday afternoon works just as well as January first.",
+      "view": "scale",
+      "items": [
+        "Wednesday",
+        "January First",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You just need to trick your brain into building a different kind of fresh start.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Build fresh starts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because the secret is not hiding inside the clock hands at all.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Real secret"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is hiding in the very next choice you are about to make.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Your next choice"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us see what happens when you stop waiting and hack the system entirely.",
+      "view": "icon",
+      "items": [
+        "arrow",
+        "Hack the system"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not need to wait for Monday or New Years.",
+      "view": "title",
+      "items": [
+        "calendar"
+      ],
+      "chapter": "Hacking Your Own Timeline",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can artificially create your own fresh start on a random Wednesday afternoon.",
+      "view": "steps",
+      "items": [
+        "sun|Wednesday",
+        "arrow|Reset",
+        "battery|Motivation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What is the exact mental reframe needed to wipe the slate clean without needing a holiday?",
+      "view": "question",
+      "items": [
+        "How to reset today?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain treats time like a series of clean chapters.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Chapters of time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you close one mental tab, the old mistakes suddenly stay behind.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "Close past mistakes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do you use tiny temporal landmarks to trick your brain into a sudden motivation burst?",
+      "view": "question",
+      "items": [
+        "Trigger instant motivation?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You set a micro deadline right after lunch.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Micro deadline"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You treat the next hour like a brand new year.",
+      "view": "person",
+      "items": [
+        "confident",
+        "My year starts now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Searches for diet and gym visits rise after fresh starts.",
+      "view": "title",
+      "items": [
+        "Searches for diet and gym visits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People use these temporal landmarks to break away from their past selves.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Break past self"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers call this the fresh start effect.",
+      "view": "title",
+      "items": [
+        "Fresh start effect"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can deploy this exact psychological trick whenever your focus dips.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Deploy focus trick"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is your new superpower for turning any ordinary hour into an unstoppable fresh beginning.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Your new superpower"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stop waiting for the calendar to give you permission to change.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "No more waiting"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You hold the remote control to your own timeline.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Control your time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Make your next ordinary moment your brand new beginning.",
+      "view": "title",
+      "items": [
+        "Start right now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe for more psychology secrets.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "fresh-start-effect",
+  "pillar": "habits",
+  "slug": "why-monday-actually-rewires-your-brain",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 10,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "fresh-start-effect",
+    "place": "habits",
+    "opener": "title",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
