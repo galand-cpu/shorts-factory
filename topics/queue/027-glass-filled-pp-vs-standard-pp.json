@@ -1,0 +1,82 @@
+{
+  "slug": "glass-filled-pp-vs-standard-pp",
+  "title": "Glass-Filled PP vs Standard PP: Stiffness Explained",
+  "summary": "Comparison of flexural modulus and shrinkage between glass-reinforced and unreinforced polypropylene.",
+  "description": "Understand how glass fiber reinforcement impacts the structural properties of PP. Flexural modulus and shrinkage ranges vary by fiber percentage and grade.",
+  "tags": [
+    "polypropylene",
+    "glass-filled",
+    "injection-molding",
+    "resin-supplier"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D790"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "Glass-filled P P versus standard P P. Which one stops the bend for your automotive brackets?",
+      "show": "Glass-filled PP vs Standard PP: Automotive Brackets",
+      "scene": {
+        "type": "hook",
+        "left": "PURE",
+        "right": "GLASS",
+        "sub": "Automotive Brackets"
+      }
+    },
+    {
+      "id": "body1",
+      "say": "Standard P P typically ranges from one thousand to one thousand five hundred mega pascals. Glass-filled grades can soar past six thousand mega pascals.",
+      "show": "Standard PP: 1,000-1,500 MPa | Glass-Filled: 6,000+ MPa",
+      "scene": {
+        "type": "stat",
+        "headline": "Flexural Modulus",
+        "value": "6000+",
+        "unit": "MPa",
+        "kicker": "Massive Jump"
+      }
+    },
+    {
+      "id": "body2",
+      "say": "Adding glass fibers boosts stiffness and heat deflection, but reduces impact toughness and surface gloss.",
+      "show": "Pros: Stiffness, Heat | Cons: Impact, Gloss",
+      "scene": {
+        "type": "chips",
+        "headline": "The Trade-off",
+        "chips": [
+          "Higher Stiffness",
+          "Better Heat",
+          "Lower Gloss"
+        ]
+      }
+    },
+    {
+      "id": "body3",
+      "say": "Standard P P shrinks heavily, but glass fibers anchor the polymer, cutting mould shrinkage by up to fifty percent.",
+      "show": "Shrinkage: Standard (High) vs Glass-Filled (-50%)",
+      "scene": {
+        "type": "compare",
+        "title": "Mould Shrinkage",
+        "left": {
+          "label": "Standard",
+          "value": "High"
+        },
+        "right": {
+          "label": "Glass-Filled",
+          "value": "-50%"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "say": "Get the right reinforced resin at CanPolymer.",
+      "show": "Get reinforced resins at CanPolymer",
+      "scene": {
+        "type": "end",
+        "line": "Reinforced resins at CanPolymer"
+      }
+    }
+  ],
+  "writer": "PSY 08 (gemma-4-31b-it) 2026-12-25"
+}

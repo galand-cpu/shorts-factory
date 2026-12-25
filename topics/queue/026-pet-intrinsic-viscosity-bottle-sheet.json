@@ -1,0 +1,82 @@
+{
+  "slug": "pet-intrinsic-viscosity-bottle-sheet",
+  "title": "PET Intrinsic Viscosity: Bottle vs Sheet",
+  "summary": "Explaining how Intrinsic Viscosity (IV) determines if PET is suitable for bottles or thermoforming.",
+  "description": "Understand the role of Intrinsic Viscosity (IV) in PET resin selection. Typical IV ranges vary by grade and application.",
+  "tags": [
+    "PET",
+    "Intrinsic Viscosity",
+    "Blow Molding",
+    "Thermoforming",
+    "CanPolymer"
+  ],
+  "sources": [
+    "resin supplier data sheets",
+    "ASTM D4833"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "say": "P E T Intrinsic Viscosity. Is your resin grade right for the part?",
+      "show": "PET IV: Bottle vs Sheet",
+      "scene": {
+        "type": "hook",
+        "left": "BOTTLE",
+        "right": "SHEET",
+        "sub": "Intrinsic Viscosity"
+      }
+    },
+    {
+      "id": "body1",
+      "say": "I V measures molecular weight. Higher values mean higher melt strength, typically ranging from zero point seven to one point zero.",
+      "show": "IV: 0.7 - 1.0 dL/g",
+      "scene": {
+        "type": "stat",
+        "headline": "Melt Strength",
+        "value": "0.7-1.0",
+        "kicker": "dL/g"
+      }
+    },
+    {
+      "id": "body2",
+      "say": "Bottle grades need high I V to prevent sagging during blow molding, while thermoforming sheets use lower I V for better flow.",
+      "show": "Bottle: High IV | Sheet: Low IV",
+      "scene": {
+        "type": "compare",
+        "title": "IV Application",
+        "unit": "Viscosity",
+        "left": {
+          "label": "Bottle",
+          "value": "High IV"
+        },
+        "right": {
+          "label": "Sheet",
+          "value": "Low IV"
+        }
+      }
+    },
+    {
+      "id": "body3",
+      "say": "Choosing the wrong I V leads to wall thickness variation or poor structural integrity.",
+      "show": "Wall Thickness / Structural Integrity",
+      "scene": {
+        "type": "chips",
+        "headline": "Wrong IV Risks",
+        "chips": [
+          "Wall Variation",
+          "Poor Structure"
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "say": "Get the right P E T grade at CanPolymer.",
+      "show": "CanPolymer",
+      "scene": {
+        "type": "end",
+        "line": "Source from CanPolymer"
+      }
+    }
+  ],
+  "writer": "PSY 08 (gemma-4-31b-it) 2026-12-25"
+}
