@@ -1711,5 +1711,30 @@
 "dissolve",
 "whip"
 ]
+},
+{
+"brand": "tmrw",
+"slug": "will-artificial-blood-replace-human-donors",
+"cam": [
+"crane_down",
+"push_detail",
+"orbit",
+"zoom_in",
+"push_detail",
+"crash",
+"push_detail",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"iris",
+"whip",
+"iris",
+"whip",
+"flash",
+"iris",
+"dissolve",
+"iris"
+]
 }
 ]
