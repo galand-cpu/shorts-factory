@@ -1,0 +1,1928 @@
+{
+  "title": "What is melt flow index (MFI)? Explained for resin buyers",
+  "description": "Melt flow index measures the grams of melted plastic pushed through a standard die in 10 minutes. This video explains how to read an MFI number on a datasheet and what it means for your molding process. Learn how temperature and weight conditions affect your polypropylene and polyethylene resin choices.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+  "tags": [
+    "resin",
+    "polypropylene",
+    "polyethylene",
+    "mfi",
+    "buyers",
+    "molding",
+    "plastics",
+    "datasheet"
+  ],
+  "lines": [
+    {
+      "text": "Your parts are flashing or short shooting, but the MFI matches the last batch.",
+      "view": "title",
+      "items": [
+        "The Datasheet Trap",
+        "warning"
+      ],
+      "chapter": "The Datasheet Trap",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You buy polypropylene or polyethylene based on a single number on the certificate.",
+      "view": "icon",
+      "items": [
+        "certificate",
+        "Resin Certificate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Melt flow index tells you how easily a resin flows through a mold.",
+      "view": "title",
+      "items": [
+        "Resin Flow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can a higher MFI really solve your fill issues today?",
+      "view": "question",
+      "items": [
+        "Can a higher MFI solve fill issues?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Or will a quick switch ruin your final part strength on the line?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Will part strength drop?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us look at how this number is actually measured in the lab.",
+      "view": "icon",
+      "items": [
+        "thermo",
+        "Lab Testing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Melt flow index is tested under strict industry standards.",
+      "view": "title",
+      "items": [
+        "Test Standards"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It uses ASTM D1238 or ISO 1133 methods for consistency.",
+      "view": "list",
+      "items": [
+        "certificate|ASTM D1238",
+        "certificate|ISO 1133"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The test measures grams of melted plastic pushed through a standard die.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Melted Plastic"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The timer is set for exactly 10 minutes.",
+      "view": "title",
+      "items": [
+        "10 Minutes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The result is given in grams per 10 minutes.",
+      "view": "stat",
+      "items": [
+        "10",
+        "Grams per 10 minutes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polypropylene is normally tested at 230 degrees Celsius.",
+      "view": "icon",
+      "items": [
+        "thermo",
+        "PP Test Temp"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polyethylene is tested at 190 degrees Celsius.",
+      "view": "title",
+      "items": [
+        "PE Test Temp"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Both tests use a standard 2.16 kilogram weight.",
+      "view": "scale",
+      "items": [
+        "Weight",
+        "2.16 kg",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Never compare a PP value at 230 C directly to a PE value at 190 C.",
+      "view": "versus",
+      "items": [
+        "thermo|PP at 230 C",
+        "thermo|PE at 190 C"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is an apples to oranges mistake in resin purchasing.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Check test conditions first"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we will see how molecular chain length controls that flow.",
+      "view": "icon",
+      "items": [
+        "dna",
+        "Chain Length"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your resin datasheet lists an MFI number, but how do labs actually get that result?",
+      "view": "question",
+      "items": [
+        "How is MFI measured in labs?"
+      ],
+      "chapter": "How MFI Is Measured",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Labs follow strict global standards to measure melt flow index.",
+      "view": "title",
+      "items": [
+        "ASTM and ISO",
+        "certificate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The test relies on ASTM D1238 or ISO 1133 methods.",
+      "view": "list",
+      "items": [
+        "certificate|ASTM D1238 standard",
+        "certificate|ISO 1133 standard"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us walk through the exact steps of the test.",
+      "view": "title",
+      "items": [
+        "The Test Steps",
+        "thermo"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "First, the plastic sample is loaded into a heated barrel.",
+      "view": "steps",
+      "items": [
+        "pellets|Load sample",
+        "thermo|Heat barrel"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, a piston applies weight to push the molten polymer.",
+      "view": "title",
+      "items": [
+        "Push polymer"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The plastic extrudes through a precise standard die at the bottom.",
+      "view": "icon",
+      "items": [
+        "pipe",
+        "Standard test die"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Workers collect and weigh the polymer that comes out over time.",
+      "view": "scale",
+      "items": [
+        "Polymer sample",
+        "Target weight",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The result counts the grams of melted plastic pushed through the die.",
+      "view": "stat",
+      "items": [
+        "10",
+        "Minutes of test time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That output is reported simply as grams per 10 minutes on your datasheet.",
+      "view": "title",
+      "items": [
+        "That output is reported simply as"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A higher number means the material flows much faster through the tool.",
+      "view": "icon",
+      "items": [
+        "water",
+        "Faster melt flow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A lower number means a stiffer melt that resists the screw and die.",
+      "view": "title",
+      "items": [
+        "Stiff polymer melt"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch: test conditions change depending on the polymer type.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Check the test conditions!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polypropylene requires a testing temperature of 230 degrees Celsius.",
+      "view": "stat",
+      "items": [
+        "230 °C",
+        "Polypropylene test temperature"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polyethylene drops down to 190 degrees Celsius for its standard test.",
+      "view": "title",
+      "items": [
+        "Polyethylene test temperature"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why do different resins require completely different testing temperatures and weights?",
+      "view": "question",
+      "items": [
+        "Why change test conditions?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we will look at how temperature and weight dictate your resin grade.",
+      "view": "title",
+      "items": [
+        "Temperature and Weight",
+        "thermo"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polypropylene is normally tested at 230 degrees Celsius with a 2.16 kilogram weight.",
+      "view": "stat",
+      "items": [
+        "230 °C",
+        "PP Test Temp"
+      ],
+      "chapter": "Temperature and Weight",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This higher temperature matches the stiffer backbone of polypropylene during processing.",
+      "view": "icon",
+      "items": [
+        "thermo",
+        "Higher Heat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polyethylene is normally tested at 190 degrees Celsius with a 2.16 kilogram weight.",
+      "view": "stat",
+      "items": [
+        "190 °C",
+        "PE Test Temp"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polyethylene melts at a lower threshold than polypropylene in standard shop conditions.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Resin Melt"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These specific parameters are required by ASTM D1238 standard test conditions.",
+      "view": "title",
+      "items": [
+        "ASTM Standard"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single test must follow the exact same load and thermal profile.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Exact Profile"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when you try to compare a polypropylene MFI directly against a polyethylene MFI?",
+      "view": "question",
+      "items": [
+        "Can you compare PP and PE?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You get a number that tells you nothing useful for your actual shop floor.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Misleading data"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us look at how the physical weight forces the polymer through the die.",
+      "view": "icon",
+      "items": [
+        "scale",
+        "Test Weight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The 2.16 kilogram piston weight stays constant across both resin families.",
+      "view": "stat",
+      "items": [
+        "2.16 kg",
+        "Standard Piston Load"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet the temperature difference changes the viscosity completely before flow even starts.",
+      "view": "versus",
+      "items": [
+        "thermo|230 C PP",
+        "thermo|190 C PE"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is why testing parameters dictate the final datasheet value you read.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Datasheet Rules"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Change the temperature by ten degrees and the MFI result shifts dramatically.",
+      "view": "title",
+      "items": [
+        "Change the temperature by ten degrees"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Buyers who ignore test conditions end up buying the wrong grade for their mold.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Wrong resin bought"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we will see how mixing up these test standards ruins your part quality.",
+      "view": "icon",
+      "items": [
+        "arrow",
+        "Next Chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Comparing resins tested under different conditions destroys your processing window.",
+      "view": "versus",
+      "items": [
+        "thermo|230 C PP",
+        "thermo|190 C PE"
+      ],
+      "chapter": "Apples to Oranges",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "An MFI number only compares resins tested under the exact same conditions.",
+      "view": "scale",
+      "items": [
+        "ASTM D1238",
+        "ISO 1133",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of it as comparing two different units of measurement entirely.",
+      "view": "icon",
+      "items": [
+        "question",
+        "Different Standards"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A polypropylene value at 230 degrees and a polyethylene value at 190 degrees are not directly comparable.",
+      "view": "chart",
+      "items": [
+        "PP 230C|230",
+        "PE 190C|190"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "One test uses a heavier temperature setting for a different polymer family.",
+      "view": "icon",
+      "items": [
+        "thermo",
+        "Temperature matters"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If you line them up on a spreadsheet, the numbers lie to your purchasing department.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Spreadsheet trap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Comparing them directly on a spreadsheet will cause severe processing failures on your shop floor.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Shop floor risk"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your molding machine will either flash the part or short shot the cavity.",
+      "view": "title",
+      "items": [
+        "Molding failure"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That flash ruins the part geometry and wastes hundreds of pounds of resin.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Wasted resin"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Buyers often miss this fine print at the bottom of the technical datasheet.",
+      "view": "title",
+      "items": [
+        "Read the fine print"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Always verify the test method before you approve a drop-in replacement grade.",
+      "view": "list",
+      "items": [
+        "check|Check ASTM method",
+        "check|Verify temperature",
+        "check|Confirm weight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Same grade name from a new supplier does not guarantee identical melt flow.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Verify suppliers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How does a higher MFI actually change the physical behavior of the polymer chains inside?",
+      "view": "question",
+      "items": [
+        "How does MFI change chain behavior?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A higher melt flow index means your plastic flows much more easily during processing.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Higher MFI flows easier"
+      ],
+      "chapter": "Chain Length and Flow",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That easier flow comes directly from lower melt viscosity in the barrel.",
+      "view": "title",
+      "items": [
+        "That easier flow comes directly from"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why does the viscosity drop so much?",
+      "view": "question",
+      "items": [
+        "Why does viscosity drop?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because higher MFI usually means shorter polymer chains in the resin.",
+      "view": "icon",
+      "items": [
+        "dna",
+        "Shorter polymer chains"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Shorter chains also mean lower molecular weight overall.",
+      "view": "stat",
+      "items": [
+        "10M",
+        "Lower molecular weight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us trace what happens when those shorter chains hit your mold.",
+      "view": "steps",
+      "items": [
+        "molder|Feed resin",
+        "thermo|Melt material",
+        "arrow|Fill cavity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Those shorter chains fill thin-wall parts much faster.",
+      "view": "icon",
+      "items": [
+        "bottle",
+        "Fill thin walls faster"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your cycle time might even improve on the press.",
+      "view": "title",
+      "items": [
+        "Better cycle time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch for your mechanical engineers.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Watch your impact strength"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Shorter chains can seriously reduce your finished part impact strength.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Lower impact strength"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A drop-in replacement with a higher MFI may crack during drop tests.",
+      "view": "title",
+      "items": [
+        "Risk of cracking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How can you evaluate substitute resins without risking your product quality?",
+      "view": "question",
+      "items": [
+        "How to evaluate substitutes?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Never approve a resin swap based on MFI alone.",
+      "view": "icon",
+      "items": [
+        "certificate",
+        "Check full datasheet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Always test the physical properties alongside the flow rate.",
+      "view": "list",
+      "items": [
+        "search|Check tensile strength",
+        "shield|Check impact resistance"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Same MFI does not mean same toughness in the final part.",
+      "view": "two",
+      "items": [
+        "confident",
+        "worried",
+        "Same melt flow",
+        "Different toughness"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, let us look at the golden rule of resin purchasing.",
+      "view": "icon",
+      "items": [
+        "target",
+        "The purchasing rule"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Never approve a resin swap based on MFI alone.",
+      "view": "title",
+      "items": [
+        "certificate"
+      ],
+      "chapter": "The Purchasing Rule",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Always test the physical properties alongside the flow rate.",
+      "view": "list",
+      "items": [
+        "pellets|Check the base resin",
+        "thermo|Verify the melt temperature",
+        "scale|Measure the actual weight",
+        "certificate|Review full datasheet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Same MFI does not mean same toughness in the final part.",
+      "view": "versus",
+      "items": [
+        "pellets|MFI number",
+        "target|Real part toughness"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, let us look at the golden rule of resin purchasing.",
+      "view": "steps",
+      "items": [
+        "search|Find method",
+        "scale|Check weight",
+        "thermo|Confirm temp",
+        "check|Approve lot"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Never accept an MFI number as equal unless the test temperature and weight match completely.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Match test conditions"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Always check the ASTM D1238 or ISO 1133 test parameters before you approve a new resin lot.",
+      "view": "list",
+      "items": [
+        "certificate|ASTM D1238 standard",
+        "certificate|ISO 1133 standard",
+        "pellets|Resin grade",
+        "check|Lot approval"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Same MFI number, different test conditions?",
+      "view": "question",
+      "items": [
+        "Same MFI, different test?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are buying a completely different resin for your plant floor.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Watch out for test mismatches"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Use this standard rule of thumb on every single resin datasheet that lands on your desk.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Rule of thumb"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine a shipment of polypropylene arriving at your loading dock with a familiar MFI.",
+      "view": "title",
+      "items": [
+        "Resin delivery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If the lab tested it at a different temperature, your molding press will run completely blind.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Check the lab conditions"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Pressure spikes and short shots start the moment the process parameters drift.",
+      "view": "title",
+      "items": [
+        "Pressure spikes and short shots start"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Save your company thousands in scrap by verifying every single testing condition on paper.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "Prevent plant scrap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The melt flow index is only as reliable as the standard test parameters behind it.",
+      "view": "scale",
+      "items": [
+        "MFI Number",
+        "Test Standard",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Same MFI number, different test? Different resin.",
+      "view": "icon",
+      "items": [
+        "target",
+        "The purchasing rule"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe for more practical resin buying guides.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "cpf",
+  "explain": "long",
+  "topic": "what-is-melt-flow-index",
+  "pillar": "melt flow and grades",
+  "slug": "what-is-melt-flow-index-mfi-explained-for-resin-buyers",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 88,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "what-is-melt-flow-index",
+    "place": "melt flow and grades",
+    "opener": "title",
+    "cast": "cpf"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "800 80px Montserrat",
+    "700 80px Montserrat"
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "whip",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "zoom",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}
