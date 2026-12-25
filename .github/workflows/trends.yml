@@ -41,6 +41,8 @@ jobs:
         env:
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}      # optional free AI Studio key (project without billing)
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}          # optional free Groq key (no card)
         run: python -m ci.trends ${{ inputs.pages || '' }}
       - name: Save the trend data
         if: always()
