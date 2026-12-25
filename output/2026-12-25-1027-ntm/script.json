@@ -1,0 +1,312 @@
+{
+  "title": "Why You Think They Hate You",
+  "description": "Learn about the liking gap and why people often underestimate how much others enjoyed talking to them. A quick psychology explainer.",
+  "tags": [
+    "psychology",
+    "liking gap",
+    "social anxiety",
+    "notice the mind"
+  ],
+  "hook": "They secretly hated talking to you.",
+  "plot": "You chat with a stranger in a park and immediately assume they found you annoying, while the liking gap explains the truth.",
+  "people": {
+    "a": {
+      "name": "You",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Stranger",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "long",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "yellow"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Guess how much that stranger liked talking to you just now.",
+      "how": "calmly, inviting",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "They liked me",
+        "They disliked me"
+      ],
+      "pick": 0,
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Your brain assumes they judged every clumsy word.",
+      "how": "dry",
+      "pause": 0.6,
+      "view": "head",
+      "items": [
+        "awkward pause",
+        "they hated it"
+      ],
+      "faces": {
+        "a": "worried"
+      },
+      "place": "livingroom"
+    },
+    {
+      "who": "narr",
+      "text": "That is the liking gap at work.",
+      "how": "clear",
+      "pause": 0.8,
+      "view": "title",
+      "items": [
+        "they liked you",
+        "you guessed low"
+      ],
+      "big": "The Liking Gap",
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "After a chat with someone new, people consistently underestimate how much they were liked.",
+      "how": "explaining",
+      "pause": 0.7,
+      "view": "two",
+      "items": [],
+      "faces": {
+        "a": "thinking",
+        "b": "happy"
+      },
+      "place": "livingroom"
+    },
+    {
+      "who": "narr",
+      "text": "Researchers had strangers talk, then asked both sides how they felt.",
+      "how": "informative",
+      "pause": 0.6,
+      "view": "cards",
+      "items": [
+        "chat",
+        "rate",
+        "compare"
+      ],
+      "big": "Too Low",
+      "place": "livingroom",
+      "faces": {
+        "brain": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Every time, the speaker guessed below the actual score.",
+      "how": "steady",
+      "pause": 0.7,
+      "view": "quiz",
+      "items": [
+        "They liked me",
+        "They disliked me"
+      ],
+      "pick": 1,
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I give us a solid four out of ten.",
+      "how": "panicked",
+      "pause": 0.5,
+      "view": "brain",
+      "items": [],
+      "hat": "headset",
+      "place": "control",
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "We focus on our own flaws while they just enjoy the company.",
+      "how": "kind",
+      "pause": 0.7,
+      "view": "walk",
+      "items": [],
+      "alone": false,
+      "place": "park",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Next time you replay an awkward chat, assume they liked you more than you think.",
+      "how": "warm",
+      "pause": 0.8,
+      "view": "check",
+      "items": [
+        "ok: you were fine",
+        "ok: they smiled back"
+      ],
+      "big": "Takeaway",
+      "place": "park",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Fine. I will upgrade us to five.",
+      "how": "reluctant",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "prop": "coffee",
+      "place": "park",
+      "faces": {}
+    }
+  ],
+  "slug": "why-you-think-they-hate-you",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 7,
+    "fix": "Sharpen the opening hook to directly challenge the viewer's self-doubt rather than stating a fake premise. Make the cartoon brain's punchlines hit closer to everyday social anxiety to boost the emotional payoff."
+  },
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 2,
+  "ingredients": {
+    "format": "trick",
+    "lesson": "liking-gap",
+    "shape": "GHOST: a memory from years ago keeps turning up in an everyday scene like an unwanted guest.",
+    "opener": "start with a true sentence that sounds wrong",
+    "cast": "a boss and an employee",
+    "place": "park"
+  },
+  "lesson": {
+    "id": "liking-gap",
+    "name": "The liking gap",
+    "fact": "After a conversation with someone new, people tend to underestimate how much the other person liked them.",
+    "source": "Boothby et al. (2018)",
+    "study": "Researchers let strangers talk, then asked how much they liked the other person and how much they thought the other person liked them. On average people guessed too low. It showed up after short and long conversations and lasted for months among college dorm mates."
+  },
+  "summary": "You chat with a stranger in a park and immediately assume they found you annoying, while the liking gap explains the truth.",
+  "sources": [
+    "Boothby et al. (2018)"
+  ],
+  "writer_tries": 1,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "zoom",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    }
+  ]
+}

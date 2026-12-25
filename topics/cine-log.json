@@ -1736,5 +1736,32 @@
 "dissolve",
 "iris"
 ]
+},
+{
+"brand": "ntm",
+"slug": "why-you-think-they-hate-you",
+"cam": [
+"crane_down",
+"truck",
+"orbit",
+"dolly_in",
+"truck",
+"push_detail",
+"drift",
+"orbit",
+"pull_reveal",
+"drift"
+],
+"tr": [
+"zoom",
+"wipe",
+"slide",
+"zoom",
+"slide",
+"zoom",
+"wipe",
+"zoom",
+"slide"
+]
 }
 ]
