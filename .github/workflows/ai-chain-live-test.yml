@@ -4,7 +4,7 @@ on:
     branches: [free-ai-chain]
 permissions:
   contents: read
-  models: read
+
 jobs:
   test:
     runs-on: ubuntu-latest

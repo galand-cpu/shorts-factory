@@ -3,10 +3,10 @@ no writer changes. Every provider here is $0; each one REFUSES (429 / error) at 
 
   1. Gemini direct   GEMINI_API_KEY (free AI Studio key, project WITHOUT billing): Flash -> Flash-Lite -> newest Gemma
   2. Groq            GROQ_API_KEY (free plan, no card): openai/gpt-oss-120b -> qwen
-  3. GitHub Models   the run's own GITHUB_TOKEN (workflow permission `models: read`): DeepSeek V3 -> GPT-4.1
-  4. OpenRouter      OPENROUTER_API_KEY, ":free" models only, sharing the council's daily cap: DeepSeek (when free) -> GLM -> Nemotron 3.5 -> Gemma
-  5. n8n gateway     GATEWAY_URL/GATEWAY_TOKEN (the old route, its own Gemini key) - first when there is no Gemini key yet
+  3. OpenRouter      OPENROUTER_API_KEY, ":free" models only, sharing the council's daily cap: DeepSeek (when free) -> GLM -> Nemotron 3.5 -> Gemma
+  4. n8n gateway     GATEWAY_URL/GATEWAY_TOKEN (the old route, its own Gemini key) - first when there is no Gemini key yet
 
+(GitHub Models was tried and left out: GitHub shut the service down in 2026 - its address only answers "OK".)
 A provider without its key is skipped. A reply that should be JSON but is not counts as a failure and the next one tries.
 Every script still goes to the same 7/10 editors afterwards: who wrote it never changes the bar.
 """
@@ -23,8 +23,6 @@ GEMINI = "https://generativelanguage.googleapis.com/v1beta"
 GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]      # each has its own free daily limit; Gemma found at run time
 GROQ = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODELS = ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
-GITHUB = "https://models.github.ai/inference/chat/completions"
-GITHUB_MODELS = ["deepseek/deepseek-v3-0324", "openai/gpt-4.1"]
 OPENROUTER_MODELS = ["z-ai/glm-5.3:free", "nvidia/nemotron-3.5-super-vl:free", "google/gemma-4-31b-it:free"]      # preference; any free DeepSeek goes first
 OPENROUTER_TRIES = 3     # each try counts against the shared daily cap
 OPENROUTER_LIST = "https://openrouter.ai/api/v1/models"
@@ -156,13 +154,6 @@ def groq(req: dict, timeout: float, log) -> tuple[str, str]:
     return _chat(GROQ, {"Authorization": f"Bearer {key}"}, GROQ_MODELS, "Groq", req, timeout, log)
 
 
-def github(req: dict, timeout: float, log) -> tuple[str, str]:
-    tok = os.environ.get("GITHUB_TOKEN", "").strip() if os.environ.get("GITHUB_ACTIONS") == "true" else ""
-    if not tok:
-        raise LookupError("GitHub Models only inside GitHub Actions")
-    return _chat(GITHUB, {"Authorization": f"Bearer {tok}"}, GITHUB_MODELS, "GitHub Models", req, timeout, log)
-
-
 def openrouter_models() -> list[str]:
     if "or" not in _cache:
         try:
@@ -210,7 +201,7 @@ def _why(e) -> str:
 # ------------------------------------------------------------------ the chain
 def order() -> list[tuple[str, object, float]]:
     """(name, provider, the most seconds it may use). With no Gemini key yet the old gateway keeps its place at the front."""
-    backups = [("groq", groq, 150), ("github", github, 240), ("openrouter", openrouter, 240)]
+    backups = [("groq", groq, 150), ("openrouter", openrouter, 240)]
     if os.environ.get("GEMINI_API_KEY", "").strip():
         return [("gemini", gemini, 300)] + backups + [("gateway", gateway, 600)]
     return [("gateway", gateway, 600)] + backups

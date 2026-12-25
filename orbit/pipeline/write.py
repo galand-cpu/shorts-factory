@@ -93,7 +93,7 @@ class Bad(Exception):
 
 
 def gateway(body: dict, timeout: int = 960) -> str:
-    """The free AI chain (worker/ai.py: Gemini direct, Groq, GitHub Models, the n8n gateway); if every one is busy, wait and ask again."""
+    """The free AI chain (worker/ai.py: Gemini direct, Groq, the n8n gateway); if every one is busy, wait and ask again."""
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     from worker import ai
     waits = (90, 180, 300)

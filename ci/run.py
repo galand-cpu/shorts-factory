@@ -94,8 +94,8 @@ def api(method: str, path: str, **kw) -> dict:
 def gateway(path: str, body: dict, timeout: int = 330, tries: int = 3) -> dict:
     """The cloud n8n (ideas, scripts) via its token-protected gateway. Gemini is sometimes briefly
     overloaded (the cloud answers 500/503), so retry a few times, 90 s apart.
-    Scripts ("story") go through the free AI chain (worker/ai.py): Gemini direct, Groq, GitHub Models, OpenRouter
-    free and this gateway, so one busy provider no longer skips a video."""
+    Scripts ("story") go through the free AI chain (worker/ai.py): Gemini direct, Groq, OpenRouter free
+    and this gateway, so one busy provider no longer skips a video."""
     if path == "story":
         from worker import ai
         return ai.story(body["request"], timeout=timeout, log=log)      # one deadline for the whole chain

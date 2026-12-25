@@ -1,13 +1,21 @@
-"""TEMPORARY: what GitHub Models really answers inside Actions (removed before merge)."""
-import json, os, urllib.request, urllib.error
-tok = os.environ["GITHUB_TOKEN"]
-for hdrs in ({}, {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}):
-    body = json.dumps({"model": "deepseek/deepseek-v3-0324", "messages": [{"role": "user", "content": "Reply with JSON {\"a\": 1}"}], "max_tokens": 2000}).encode()
-    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=body, method="POST",
-                                 headers={"Content-Type": "application/json", "Authorization": f"Bearer {tok}", **hdrs})
+"""TEMPORARY live check inside GitHub Actions (removed before merge): are Groq and Gemini real services, and does the chain answer?"""
+import json, os, sys, time, urllib.request, urllib.error
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+for name, url in (("Groq", "https://api.groq.com/openai/v1/models"), ("Gemini", "https://generativelanguage.googleapis.com/v1beta/models")):
     try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            raw = r.read()
-            print("RESULT headers", hdrs, "->", r.status, dict(r.headers).get("Content-Type"), dict(r.headers).get("Content-Encoding"), len(raw), repr(raw[:300]), flush=True)
+        with urllib.request.urlopen(url, timeout=30) as r:
+            print(f"RESULT {name} alive? {r.status} {r.read()[:120]!r}", flush=True)
     except urllib.error.HTTPError as e:
-        print("RESULT headers", hdrs, "-> HTTP", e.code, repr(e.read()[:300]), flush=True)
+        print(f"RESULT {name} alive? HTTP {e.code} (expected 401/403 with no key) {e.read()[:160]!r}", flush=True)
+from worker import ai, council
+council.USE = Path("/tmp/or_calls.json")
+REQ = {"contents": [{"parts": [{"text": "Give one surprising, true psychology fact for a 30-second Short, with a one-line hook."}]}],
+       "generationConfig": {"responseMimeType": "application/json", "temperature": .7,
+                            "responseSchema": {"type": "OBJECT", "required": ["hook", "fact"], "properties": {"hook": {"type": "STRING"}, "fact": {"type": "STRING"}}}}}
+t = time.time()
+try:
+    r = ai.story(REQ, timeout=900, log=lambda *a: print(*a, flush=True))
+    print(f"RESULT full chain as production: OK by {r['via']} in {time.time()-t:.0f}s -> {json.loads(r['text'])}", flush=True)
+except Exception as e:
+    print(f"RESULT full chain as production: FAILED {type(e).__name__}: {str(e)[:200]}", flush=True)

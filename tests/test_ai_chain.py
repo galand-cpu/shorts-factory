@@ -94,18 +94,11 @@ def bad_json_is_a_failure_and_the_next_model_tries():
     print("  a reply that is not valid JSON never reaches the editor: the next free model writes it")
 
 
-def github_models_only_inside_actions_and_deepseek_first():
-    calls = setup({"GITHUB_TOKEN": "t"}, {})
-    try:
-        run()
-        raise AssertionError("should fail: nothing set up")
-    except ai.Failed:
-        pass
-    assert calls == []
-    calls = setup({"GITHUB_TOKEN": "t", "GITHUB_ACTIONS": "true"}, {"deepseek-v3": ['{"a": "deepseek"}']})
-    r, _ = run()
-    assert r["via"] == "GitHub Models deepseek/deepseek-v3-0324"
-    print("  GitHub Models uses the run's own token (only in GitHub Actions) and asks DeepSeek V3 first")
+def github_models_is_gone():
+    assert not hasattr(ai, "github") and "models.github.ai" not in net.FREE_HOSTS     # GitHub shut the service down in 2026
+    setup({"GEMINI_API_KEY": "k"}, {})
+    assert [n for n, _, _ in ai.order()] == ["gemini", "groq", "openrouter", "gateway"]
+    print("  GitHub Models left out (GitHub shut it down); order with the Gemini key: Gemini, Groq, OpenRouter free, gateway")
 
 
 def openrouter_free_only_and_shares_the_council_cap():
@@ -132,7 +125,7 @@ def openrouter_free_only_and_shares_the_council_cap():
 
 def pictures_go_to_gemini_only_and_total_failure_is_busy():
     img = {"contents": [{"parts": [{"text": "Rate"}, {"inline_data": {"mime_type": "image/jpeg", "data": "AA=="}}]}]}
-    calls = setup({"GROQ_API_KEY": "g", "GITHUB_TOKEN": "t", "GITHUB_ACTIONS": "true"}, {})
+    calls = setup({"GROQ_API_KEY": "g", "OPENROUTER_API_KEY": "o"}, {})
     try:
         run(img)
         raise AssertionError("text-only models got a picture")
@@ -159,11 +152,11 @@ def gemma_gets_plain_prompt():
 
 
 def wired_in_and_free_hosts():
-    for h in ("generativelanguage.googleapis.com", "api.groq.com", "models.github.ai"):
+    for h in ("generativelanguage.googleapis.com", "api.groq.com"):
         assert h in net.FREE_HOSTS
     for f in ("factory", "trends", "orbit-episode"):
         y = yaml.safe_load((ROOT / ".github" / "workflows" / f"{f}.yml").read_text(encoding="utf-8"))
-        assert y["permissions"].get("models") == "read", f
+        assert "models" not in y["permissions"], f
         text = (ROOT / ".github" / "workflows" / f"{f}.yml").read_text(encoding="utf-8")
         assert "GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}" in text and "GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}" in text
     run_py = (ROOT / "ci" / "run.py").read_text(encoding="utf-8")
@@ -177,9 +170,9 @@ if __name__ == "__main__":
     no_key_keeps_gateway_first_then_backups()
     gemini_first_and_its_own_models_fall_back()
     bad_json_is_a_failure_and_the_next_model_tries()
-    github_models_only_inside_actions_and_deepseek_first()
+    github_models_is_gone()
     openrouter_free_only_and_shares_the_council_cap()
     pictures_go_to_gemini_only_and_total_failure_is_busy()
     gemma_gets_plain_prompt()
     wired_in_and_free_hosts()
-    print("free AI chain (Gemini direct, Groq, GitHub Models, OpenRouter free, gateway; $0 guards): all checks passed")
+    print("free AI chain (Gemini direct, Groq, OpenRouter free, gateway; $0 guards): all checks passed")

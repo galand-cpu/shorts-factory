@@ -20,7 +20,6 @@ on:
 
 permissions:
   contents: write   # commit the small status files back
-  models: read      # GitHub Models (free) as a backup script writer
   actions: read     # download earlier runs' video artifacts
 
 env:

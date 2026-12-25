@@ -16,7 +16,6 @@ on:
 
 permissions:
   contents: write
-  models: read      # GitHub Models (free) as a backup AI
 
 concurrency: { group: trends, cancel-in-progress: false }
 
@@ -42,7 +41,6 @@ jobs:
         env:
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
-          GITHUB_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}      # optional free AI Studio key (project without billing)
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}          # optional free Groq key (no card)
         run: python -m ci.trends ${{ inputs.pages || '' }}
