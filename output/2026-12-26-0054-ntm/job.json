@@ -8,7 +8,7 @@
   "created": "2026-12-26T00:54:00",
   "given_script": true,
   "ideaId": "story-did-your-question-just-rewrite-your-memory",
-  "updated": "2026-12-26T08:07:43",
+  "updated": "2026-12-26T08:11:58",
   "title": "Did Your Question Just Rewrite Your Memory?",
   "summary": "A viewer remembers a nonexistent blue car after a subtle change in how a question is asked.",
   "sources": [
@@ -28,10 +28,10 @@
   "privacy": "private",
   "publish_at": "2026-12-26T13:00:00Z",
   "ig_due": "2026-12-26T13:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 1,
   "fb_due": "2026-12-26T13:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
   "media_run": "51902471029",
   "ig_audio_rec": {
@@ -95,5 +95,9 @@
       }
     ],
     "why": "32 fitting tracks for a 46 s voice video, mood 'curious, calm, a little playful'"
-  }
+  },
+  "ig_media_id": "18082685762475663",
+  "ig_url": "https://www.instagram.com/reel/DhabbhGh8CR/",
+  "fb_video_id": "1989974438834521",
+  "fb_url": "https://www.facebook.com/reel/1989974438834521"
 }
