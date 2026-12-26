@@ -1,0 +1,1899 @@
+{
+  "title": "Why Factory Humanoid Robots Are Actually Trapped",
+  "description": "Discover why humanoid robots face massive power and perception hurdles in modern factories. We explore the hidden engineering walls that keep bipedal machines tethered to labs. Find out what it will take for mechanical workers to finally step out into the real world.",
+  "tags": [
+    "robotics",
+    "factory",
+    "batteries",
+    "ai",
+    "engineering",
+    "future",
+    "automation",
+    "hardware"
+  ],
+  "lines": [
+    {
+      "text": "You picture sleek metal workers streaming onto active assembly lines right now.",
+      "view": "title",
+      "items": [
+        "Why Robots Are Trapped",
+        "robot"
+      ],
+      "chapter": "The Illusion of Ready Workers",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Smooth promotional clips hide a fragile reality that breaks down in seconds.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Looks easy until it drops."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We will reveal why those expensive bipedal bodies are actually stuck on lab floors today.",
+      "view": "lab",
+      "items": [
+        "Tethered to power and people."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What stops a machine from handling your local warehouse floor without crashing?",
+      "view": "question",
+      "items": [
+        "What stops the metal worker?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about your own daily energy limits after a long shift.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Running on empty"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Most bipedal humanoid robots can currently operate for less than two hours on a single battery charge under heavy industrial loads.",
+      "view": "lab",
+      "items": [
+        "Most bipedal humanoid robots can currently"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is a massive wall holding back the automated factory dream.",
+      "view": "scale",
+      "items": [
+        "Heavy Work",
+        "Weak Battery",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You cannot simply plug a heavy metal torso into a standard wall socket all day long.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Power shortage"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every motor fighting gravity draws staggering amounts of juice.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Drawing massive power"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But battery weight scales up exponentially the more capacity you try to pack inside.",
+      "view": "title",
+      "items": [
+        "But battery weight scales up exponentially"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Physics creates a brutal trap for any walking machine.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Physics creates a brutal trap for"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Beyond power, the physical world outside the lab is wildly chaotic.",
+      "view": "lab",
+      "items": [
+        "Beyond power, the physical world outside"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Complex unstructured factory environments create millions of unpredictable visual and physical anomalies.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Complex unstructured factory environment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Standard neural networks still struggle to navigate these surprises without human intervention.",
+      "view": "title",
+      "items": [
+        "Standard neural networks still struggle to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A misplaced box or a spilled drop of oil completely breaks the pathfinding logic.",
+      "view": "icon",
+      "items": [
+        "star",
+        "A misplaced box or a spilled"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when your mechanical worker faces a puzzle it has never seen before?",
+      "view": "question",
+      "items": [
+        "What happens next?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us look closer at the hidden cost of keeping balance.",
+      "view": "lab",
+      "items": [
+        "Analyzing the core failure"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You expect a metal worker to pull a full shift without rest.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Working hard"
+      ],
+      "chapter": "The Brutal Battery Wall",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Most bipedal humanoid robots can currently operate for less than two hours on a single battery charge under heavy industrial loads.",
+      "view": "title",
+      "items": [
+        "Most bipedal humanoid robots can currently"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Moving fifty mechanical joints at once requires a massive surge of electrical current.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Powering all joints at once"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Energy density has not caught up to the heavy demands of walking on two legs.",
+      "view": "scale",
+      "items": [
+        "Battery capacity",
+        "Joint power demand",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How can a machine run three shifts when its fuel tank empties before lunch?",
+      "view": "question",
+      "items": [
+        "Can a robot work a full shift?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every step you take uses clever balance and tiny calorie burns.",
+      "view": "title",
+      "items": [
+        "Every step you take uses clever"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For a robot, every single step is a brutal math problem costing huge watts.",
+      "view": "cell",
+      "items": [
+        "For a robot, every single step",
+        "For a robot, every single step"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Lithium cells inside the torso grow searing hot under this heavy load.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Overheating power cells"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers strap cooling fans onto joints just to stop the circuits from melting.",
+      "view": "lab",
+      "items": [
+        "Testing cooling systems in the lab"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But a cooling fan burns even more power from the already dying battery.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Power drain spiral"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You plug your phone in at night and it lasts all day.",
+      "view": "title",
+      "items": [
+        "Daily charging routine"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine plugging a worker into the wall twenty times a single day.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Constant charging breaks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Production lines stop dead when workers need constant recharging stops.",
+      "view": "title",
+      "items": [
+        "Production lines stop dead when workers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Wireless charging pads on the floor sound like a clever fix.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Wireless charging pads on the floor"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet power transfer loses half its punch across thin air gaps.",
+      "view": "title",
+      "items": [
+        "Yet power transfer loses half its"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Physics sets a strict wall that no software update can climb over.",
+      "view": "cell",
+      "items": [
+        "Physics sets a strict wall that",
+        "Physics sets a strict wall that"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Until batteries change completely, these metal bodies remain tied to cords.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "Tethered to the power cord"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we look at why the chaotic factory floor breaks their minds.",
+      "view": "title",
+      "items": [
+        "Up next: factory chaos"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You think a factory is just a predictable grid of steel and bolts.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Factory floors look simple",
+        "city"
+      ],
+      "chapter": "The Unstructured Chaos",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step inside a real warehouse and chaos hits you instantly.",
+      "view": "title",
+      "items": [
+        "Step inside a real warehouse and"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Millions of tiny anomalies hide in every single corner.",
+      "view": "cell",
+      "items": [
+        "Millions of tiny anomalies hide in",
+        "Millions of tiny anomalies hide in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A stray coffee cup on the floor breaks an entire neural network.",
+      "view": "icon",
+      "items": [
+        "cup",
+        "Coffee cup anomaly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Standard algorithms cannot process a greasy puddle in real time.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Greasy puddle glitch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Clean laboratory floors bear zero resemblance to messy industrial spaces.",
+      "view": "scale",
+      "items": [
+        "Lab floor",
+        "Factory floor",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why do simple visual glitches cause advanced artificial intelligence to freeze completely?",
+      "view": "question",
+      "items": [
+        "Why do simple visual glitches freeze AI?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The machine sees a shadow and calculates a solid wall.",
+      "view": "title",
+      "items": [
+        "The machine sees a shadow and"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without human intervention, the bipedal worker simply stands and waits.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Without human intervention, the bipedal"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers at IEEE Robotics and Automation Letters mapped this exact failure rate.",
+      "view": "lab",
+      "items": [
+        "Mapping factory navigation failures"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every shift brings new clutter that no training dataset ever predicted.",
+      "view": "timeline",
+      "items": [
+        "Shift 1|New clutter",
+        "Shift 2|Unseen obstacles",
+        "Shift 3|System freeze"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your eyes adjust to a fallen box in milliseconds.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Human eyes adapt instantly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The robot processes millions of pixels and still falls over.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Processing millions of pixels"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Software cannot easily guess what a crumpled plastic wrapper represents.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Unrecognized plastic wrapper"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we look at the hidden cost of keeping those metal legs balanced.",
+      "view": "title",
+      "items": [
+        "Next, we look at the hidden"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Keeping a heavy metal torso upright demands constant micro adjustments every single millisecond.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Balancing heavy metal"
+      ],
+      "chapter": "The Hidden Cost of Balance",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your own skeleton relies on built in reflexes you never even have to think about.",
+      "view": "title",
+      "items": [
+        "Your own skeleton relies on built"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A humanoid machine must compute every single joint angle from scratch.",
+      "view": "icon",
+      "items": [
+        "star",
+        "A humanoid machine must compute every"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every footstep calculates torque, friction, and gravity faster than a supercomputer.",
+      "view": "title",
+      "items": [
+        "Every footstep calculates torque, friction,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That massive brain power drains the battery even faster than hauling heavy cargo.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Brain drain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sensors stream gigabytes of telemetry data while ankles fight invisible micro slips.",
+      "view": "lab",
+      "items": [
+        "Telemetry data stream"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "One tiny sensor misread sends seventy kilograms crashing straight down to concrete.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Crash!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You catch yourself instantly with a stumble, but the robot shatters its expensive gears.",
+      "view": "scale",
+      "items": [
+        "Human Reflex",
+        "Robot Gear Break",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers struggle to build a lighter frame without sacrificing raw lifting strength.",
+      "view": "icon",
+      "items": [
+        "scale",
+        "Weight versus strength"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Carbon fiber helps, but it costs a fortune and still dents under factory abuse.",
+      "view": "title",
+      "items": [
+        "Carbon fiber limits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can engineers find a way to make balance effortless for mechanical workers?",
+      "view": "question",
+      "items": [
+        "Can balance become effortless?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Until they crack this physics barrier, walking in a straight line remains a monumental risk.",
+      "view": "title",
+      "items": [
+        "Until they crack this physics barrier,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we explore the software reality check holding back autonomous artificial intelligence.",
+      "view": "steps",
+      "items": [
+        "gear|Physics",
+        "chip|Software"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Neural networks process petabytes of visual data every second.",
+      "view": "title",
+      "items": [
+        "Neural networks process petabytes of visual"
+      ],
+      "chapter": "The Software Reality Check",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet standard neural networks still struggle to navigate without human intervention.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Sensor failure warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You would expect advanced artificial intelligence to easily spot a stray box.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Seeing a simple box"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, complex unstructured factory environments create millions of unpredictable anomalies.",
+      "view": "title",
+      "items": [
+        "Instead, complex unstructured factory enviro"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A moving shadow looks like a solid wall to a confused camera.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Confused by a shadow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Real-world glare from overhead lights blinds optical sensors instantly.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Blinded optical sensors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thick industrial dust coats the lenses within minutes of starting work.",
+      "view": "lab",
+      "items": [
+        "Dust on camera lenses"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Flickering neon bulbs turn a routine assembly line into a digital puzzle.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Flickering lights"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remote operators must step in to save stuck automatons constantly.",
+      "view": "title",
+      "items": [
+        "Remote operators must step in to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Human supervisors intervene hundreds of times a day just to keep lines moving.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Human supervisors intervene hundreds of"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is not true autonomy.",
+      "view": "scale",
+      "items": [
+        "Autonomous",
+        "Remote Help",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is just a puppet show with expensive carbon fiber strings.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Puppet on strings"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You have to ask a hard engineering question.",
+      "view": "question",
+      "items": [
+        "Why force bipedal movement?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are we asking bipedal forms to solve problems better suited for simple wheeled carts?",
+      "view": "title",
+      "items": [
+        "Are we asking bipedal forms to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Wheels do not need complex algorithms just to stay upright on flat concrete.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Simple wheeled design"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we uncover the hidden financial toll of keeping these dream machines alive.",
+      "view": "title",
+      "items": [
+        "Next, we uncover the hidden financial"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "True industrial freedom requires breakthrough chemistry and smarter edge computing chips.",
+      "view": "lab",
+      "items": [
+        "New chemistry and smart chips"
+      ],
+      "chapter": "The Future Outside the Lab",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Until energy limits lift, your local warehouse will rely on human hands.",
+      "view": "title",
+      "items": [
+        "Until energy limits lift, your local"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "True progress means facing physical limits rather than editing out the failures.",
+      "view": "scale",
+      "items": [
+        "Edit failures",
+        "Face limits",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about what you would design first: a better battery or a smarter brain.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Battery or brain?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every metallic stride takes immense power.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Heavy power draw"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every unexpected box on the floor tests the limits of spatial software.",
+      "view": "title",
+      "items": [
+        "Every unexpected box on the floor"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The gap between laboratory demos and real factories is massive.",
+      "view": "versus",
+      "items": [
+        "|Lab demos",
+        "city|Real factory"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are racing to close that gap every single day.",
+      "view": "steps",
+      "items": [
+        "gear|Design",
+        "bolt|Build",
+        "check|Test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Materials science is advancing at an unprecedented pace.",
+      "view": "title",
+      "items": [
+        "Materials science is advancing at an"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Better batteries will soon change what mobile machines can achieve.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Better batteries will soon change what"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Software is also evolving to handle messy environments safely.",
+      "view": "title",
+      "items": [
+        "Software is also evolving to handle"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might see bipedal workers handling routine tasks sooner than you think.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Sooner than you think"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But the transition will take patience and persistent engineering.",
+      "view": "timeline",
+      "items": [
+        "Today|Labs",
+        "Soon|Pilots",
+        "Later|Factories"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Physics always has the final say in mechanical design.",
+      "view": "title",
+      "items": [
+        "Physics always has the final say"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Understanding these limits helps us appreciate true technological breakthroughs.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Understanding these limits helps us appr"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The future of automation is built on solving hard physical realities.",
+      "view": "title",
+      "items": [
+        "The future of automation is built"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching and subscribing for more deep dives into future technology.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "humanoid-robot-factories",
+  "pillar": "robots",
+  "slug": "why-factory-humanoid-robots-are-actually-trapped",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 10,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "humanoid-robot-factories",
+    "place": "robots",
+    "opener": "title",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
