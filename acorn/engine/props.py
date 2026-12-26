@@ -162,7 +162,7 @@ def card(cr, show: dict, age: float, dur: float, W=1920, H=1080):
     cr.arc(w / 2 - r, h / 2 - r, r, 0, 0.5 * math.pi); cr.arc(-w / 2 + r, h / 2 - r, r, 0.5 * math.pi, math.pi); cr.close_path()
     cr.set_source_rgba(1, 0.98, 0.92, 0.96); cr.fill_preserve(); cr.set_source_rgba(*hexc("#e8b04a")); cr.set_line_width(10); cr.stroke()
     item = show.get("item", "acorn") if show.get("item") in ICONS else "star"
-    col = COLOURS.get(show.get("color", ""), None)
+    col = hexc(COLOURS[show["color"]]) if show.get("color") in COLOURS else None
     if kind == "count":
         n = max(1, min(10, int(show.get("n", 3))))
         per = max(0.5, min(1.2, (dur - 1.2) / n))
@@ -189,6 +189,8 @@ def card(cr, show: dict, age: float, dur: float, W=1920, H=1080):
             _text(cr, show["word_a"].upper(), -260, 165, 64, hexc("#3f7fd0"))
         if show.get("word_b"):
             _text(cr, show["word_b"].upper(), 260, 165, 64, hexc("#e8453c"))
+    elif show.get("item") not in ICONS and show.get("text"):    # a word with no picture: the word, big
+        _text(cr, show["text"].upper()[:14], 0, 45, 130, hexc("#5fae4e"))
     else:                                                  # item / word
         icon(cr, item, 0 if not show.get("text") else -260, -10, 130, col, age)
         if show.get("text"):

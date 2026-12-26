@@ -27,7 +27,8 @@ VOICES = {
     "Otis": ("am_echo", 1.12, 0.98),
     "Granny Moss": ("bf_emma", 0.96, 0.86),
 }
-GAP = 0.45            # breath between lines
+GAP = 0.6             # breath between lines
+ASK_PAUSE = 1.6       # after a question to the viewer, little ones get time to answer
 SCENE_GAP = 1.1       # room for the circle wipe
 TITLE_LEN = 5.5
 END_LEN = 6.0
@@ -121,7 +122,7 @@ def build(ep: Path) -> dict:
             d = len(a) / SR
             t += d
             hold = hold_for(ln.get("show"))
-            end = max(t + GAP, b0 + hold)
+            end = max(t + GAP + (ASK_PAUSE if text.rstrip().endswith("?") else 0), b0 + hold)
             beats.append({"start": round(b0, 3), "end": round(end, 3), "who": who, "text": text,
                           "emotion": ln.get("emotion", "happy"), "action": ln.get("action", "idle"),
                           "show": ln.get("show"), "shot": ln.get("shot")})

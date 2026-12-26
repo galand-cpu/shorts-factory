@@ -137,7 +137,7 @@ Plan ONE new episode, 8 to 10 minutes long, that teaches this real thing and not
 {p['lead']} leads the story. Start in or near the {p['place']}. Season: {p['season']}.
 A simple story a 3-year-old can follow: a small everyday problem, the friends try, Granny Moss (or a friend) explains the real fact, they solve it together,
 everyone feels proud. Gentle, warm, funny; no danger, no meanness, no scary moments. The lesson is said clearly and repeated 3+ times in different ways.
-Use 5 or 6 scenes in different places or times (sets: {', '.join(SETS)}). 2 to 4 friends per scene. Each "what" = 2-3 sentences of what happens.
+Use exactly 6 scenes in different places or times (sets: {', '.join(SETS)}). 2 to 4 friends per scene. Each "what" = 2-3 sentences of what happens.
 Title: short, fun, for parents' search (max 6 words). It must be different from these earlier episodes: {'; '.join(t for t in p['recent_titles'] if t) or 'none yet'}.
 {note}"""
 
@@ -154,10 +154,11 @@ This scene: {sc['what']} (place {sc['set']}, {sc['time']}, weather {sc['weather'
 End of the previous scene:
 {prev}
 
-Write 16 to 22 lines. Rules:
+Write 24 to 30 lines (the episode must last 8-10 minutes, so take time: little moments, viewer questions, small jokes). Rules:
 - Each line max 16 words, simple words a toddler knows, warm and playful. Friends talk to each other AND sometimes to the viewer ("Can you count with me?", "What colour is it?") and then wait a beat.
 - "who" is a friend in this scene, "Narrator" (a warm storyteller, use sparingly) or "All" (everyone together, for cheers like "Hooray!").
 - Give every line an emotion and an action that fit it (enter for a friend arriving, exit for leaving, jump, dance, wave, clap, point, think, hug...).
+- Cards must show what that line says AND belong to today's lesson (never a random apple). Pictures that exist: {', '.join(ICONS)}. If none fits, use kind "item" with only a short "text" word.
 - At least 2 lines in this scene have a "show" teaching card that matches what is said: count (item + n, the line counts out loud), color (color + item), shape (shape), item (item + short text), pair (a, b, sa/sb sizes, word_a/word_b).
 - Funny moments: gentle silly mix-ups, a giggle, a running joke; never mean. No songs or rhymes to sing.
 - Keep each friend's personality."""
@@ -180,13 +181,13 @@ def check(s: dict) -> str:
     probs = []
     lines = [l for sc in s["scenes"] for l in sc["lines"]]
     words = sum(len(l["text"].split()) for l in lines)
-    if len(lines) < 75:
-        probs.append(f"only {len(lines)} lines; an 8-10 minute episode needs 80-120")
-    if words < 650:
-        probs.append(f"only {words} words; needs 700-1100")
+    if len(lines) < 130:
+        probs.append(f"only {len(lines)} lines; an 8-10 minute episode needs 140-180 (24-30 per scene)")
+    if words < 1050:
+        probs.append(f"only {words} words; needs 1100-1500")
     shows = [l for l in lines if l.get("show")]
-    if len(shows) < 6:
-        probs.append(f"only {len(shows)} teaching cards; needs 6+")
+    if len(shows) < 8:
+        probs.append(f"only {len(shows)} teaching cards; needs 8+")
     for l in lines:
         if len(l["text"].split()) > 22:
             probs.append(f"line too long: {l['text'][:60]}")
@@ -206,9 +207,16 @@ def fix_show(show):
         return None
     k = show["kind"]
     out = {"kind": k}
+    if k == "item" and show.get("item") not in ICONS:          # no picture for it: use the word itself if it names one, else word only
+        w = str(show.get("text") or "").strip().lower().rstrip("s")
+        show = {**show, "item": w if w in ICONS else None}
+        if not show["item"] and not show.get("text"):
+            return None
+    if k == "pair" and not (show.get("a") in ICONS and show.get("b") in ICONS):
+        return None
     for key in ("item", "a", "b"):
-        if show.get(key):
-            out[key] = show[key] if show[key] in ICONS else "star"
+        if show.get(key) in ICONS:
+            out[key] = show[key]
     if k == "count":
         out["n"] = max(1, min(10, int(show.get("n") or 3))); out.setdefault("item", "acorn")
     if k == "color":
