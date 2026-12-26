@@ -578,11 +578,36 @@ def upgrade_stocked(s: dict, path: Path) -> dict:
     return new
 
 
+def set_aside_off_topic(stock: list[Path]) -> list[Path]:
+    """Owner 2026-12-26: NTM posts only its seven chosen areas. A waiting script on another topic is kept in
+    topics/retired/ntm-off-topic (never deleted) and is not posted."""
+    from worker import writer
+    ok = {l["id"] for l in writer.LESSONS["ntm"]}
+    keep = ROOT / "topics" / "retired" / "ntm-off-topic"
+    out = []
+    for f in stock:
+        try:
+            x = json.loads(f.read_text(encoding="utf-8"))
+            le = x.get("lesson") or (x.get("ingredients") or {}).get("lesson") or {}
+            lid = le.get("id") if isinstance(le, dict) else le
+        except Exception:  # noqa: BLE001 - an unreadable file is left alone
+            out.append(f); continue
+        if lid and lid not in ok:
+            keep.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(f), str(keep / f.name))
+            log(f"NTM script {f.name} set aside (topic '{lid}' is not one of the seven chosen areas)")
+        else:
+            out.append(f)
+    return out
+
+
 def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
     from ci import voice_lab
     from worker import writer
     stock = sorted((STORY_STOCK / brand).glob("*.json"))
+    if brand == "ntm":
+        stock = set_aside_off_topic(stock)
     if ready:
         s = ready
     elif stock and fmt != "long":      # the pile holds Shorts only; a long video is always written fresh (bug 2026-12-22: a 33 s Short went out as the long video), so an AI outage today doesn't matter; the one least like the last videos goes first
