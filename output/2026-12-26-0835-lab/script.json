@@ -1,0 +1,1943 @@
+{
+  "title": "Why Everyone Notices Your Worst Mistakes",
+  "description": "You probably feel like every tiny slip-up is broadcast to the whole room for everyone to judge. Discover the surprising psychological bias that makes you feel this way and why nobody is actually paying attention. Learn how to let go of self-consciousness and finally feel confident in your own skin.",
+  "tags": [
+    "psychology",
+    "confidence",
+    "anxiety",
+    "habits",
+    "mind",
+    "emotions",
+    "behavior",
+    "growth"
+  ],
+  "lines": [
+    {
+      "text": "You walk into a crowded room wearing a profoundly embarrassing T-shirt.",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "Everyone is staring at me"
+      ],
+      "chapter": "The Embarrassing T-Shirt Experiment",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are convinced that every single pair of eyes is locked right onto your blunder.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "All eyes on you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Students in a famous study guessed about half the room noticed their weird shirt.",
+      "view": "title",
+      "items": [
+        "Students in a famous study guessed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In reality, only about a quarter of the people actually paid any attention.",
+      "view": "icon",
+      "items": [
+        "star",
+        "In reality, only about a quarter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why do we drastically overestimate how much strangers care about our flaws?",
+      "view": "question",
+      "items": [
+        "Why do we care so much?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are the absolute star of your own psychological movie.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Star of your show"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single movement, stumble, and awkward silence gets magnified in your mind.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Magnified in your mind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about how your brain processes attention.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "The catch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Everyone else is too busy starring in their own private movies to notice yours.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "My own problems"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists call this heavy mental bias the spotlight effect.",
+      "view": "icon",
+      "items": [
+        "target",
+        "The spotlight effect"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feel like you are standing on a bright stage under blazing lights.",
+      "view": "title",
+      "items": [
+        "Bright stage lights"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When in truth, you are just walking dimly through a very crowded park.",
+      "view": "icon",
+      "items": [
+        "cloud",
+        "Passing through quietly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your internal alarm system constantly screams that everyone is judging you.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Alarm system active"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet your biggest mistakes barely register on anyone else radar at all.",
+      "view": "title",
+      "items": [
+        "Yet your biggest mistakes barely register"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us see what happens when we trace this quirk back to chapter two.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Next chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You play the absolute star, director, and lead actor of your entire life movie.",
+      "view": "person",
+      "items": [
+        "confident",
+        "My life movie"
+      ],
+      "chapter": "The Star of Your Show",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Naturally, you assume everyone else in the audience is taking detailed notes on your performance.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Watching you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single stumble or awkward pause feels like the main event on the big screen.",
+      "view": "title",
+      "items": [
+        "Every single stumble or awkward pause"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists officially call this common mental blind spot the spotlight effect.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Spotlight effect"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your own internal state is so loud to you that you assume it radiates outward like neon lights.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Loud thoughts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feel every bead of sweat and every racing heartbeat.",
+      "view": "title",
+      "items": [
+        "Racing heartbeat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But other people are entirely wrapped up in playing the lead roles in their own movies.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Their own movie"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They are too busy worrying about their own lines and costume malfunctions.",
+      "view": "icon",
+      "items": [
+        "mask",
+        "Costume worries"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when we measure how trapped we really are inside our own heads?",
+      "view": "question",
+      "items": [
+        "How trapped are we?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Students wearing an embarrassing T-shirt guessed about half the room noticed.",
+      "view": "title",
+      "items": [
+        "Students wearing an embarrassing T-shirt gue"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They stepped into the lab fully convinced everyone was staring at their blunder.",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "Everyone is staring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet only about a quarter actually did notice the questionable fashion choice.",
+      "view": "title",
+      "items": [
+        "Yet only about a quarter actually"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The gap between what you feel and what they see is massive.",
+      "view": "scale",
+      "items": [
+        "What you feel",
+        "What they see",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain anchors you so deeply to your own perspective that you forget everyone else has tunnel vision too.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Tunnel vision"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, let us uncover why your brain plays this clever trick on you every single day.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Next chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain uses your own vivid experience as the primary anchor for reality every single second.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Primary anchor for reality"
+      ],
+      "chapter": "Anchored to Your Own Perspective",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you spill your coffee on your shirt, your internal panic overwhelms your senses completely.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "My coffee is everywhere!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Others are simply too busy running their own mental movies to analyze your minor accident.",
+      "view": "icon",
+      "items": [
+        "film",
+        "Busy running mental movies"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We suffer from egocentric bias, assuming others perceive the exact details we feel inside.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Egocentric bias"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How can we measure the huge gap between what we feel and what they see?",
+      "view": "question",
+      "items": [
+        "What is the gap in perception?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You think everyone is watching your every move under a harsh spotlight.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Harsh spotlight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In reality, people are glancing away and worrying about their own embarrassing moments.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Did I turn off the oven?",
+        "house"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind exaggerates your visibility because your perspective is the loudest one you hear.",
+      "view": "scale",
+      "items": [
+        "What you feel",
+        "What they see",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the last time someone else stumbled or said something awkward in public.",
+      "view": "person",
+      "items": [
+        "happy",
+        "That was funny",
+        "chat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You probably forgot about it five minutes later while they spent hours replaying it.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Five minutes later"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This disconnect is why you feel exposed even when nobody is paying attention.",
+      "view": "title",
+      "items": [
+        "Feeling exposed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your internal volume is turned all the way up while everyone else hears static.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Internal volume high"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists call this egocentric anchoring, and it traps us in our own subjective bubble.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Egocentric anchoring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, let us reveal how this mental trap creates the illusion of transparency in social settings.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Illusion of transparency"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feel like your nervousness is glowing neon for the entire world to read.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "everyone is staring at me"
+      ],
+      "chapter": "The Illusion of Transparency",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This illusion of transparency tricks you into thinking your emotions are completely broadcasted.",
+      "view": "brain",
+      "items": [
+        "front",
+        "emotion broadcast"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Public speakers often feel drenched in sweat while the audience sees calm poise.",
+      "view": "two",
+      "items": [
+        "sad",
+        "happy",
+        "I am totally shaking right now!",
+        "You look totally relaxed and confident."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Our internal volume settings do not match the outside world's audio feed at all.",
+      "view": "title",
+      "items": [
+        "Our internal volume settings do not"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your heart pounds like a bass drum in your chest during a simple presentation.",
+      "view": "icon",
+      "items": [
+        "heart",
+        "Pounding heartbeat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You assume everyone in the room hears that exact same rhythm echoing loudly.",
+      "view": "person",
+      "items": [
+        "worried",
+        "can they hear this?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet they are completely lost in their own private mental checklists and worries.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "Private thoughts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This massive disconnect happens because you live permanently inside your own head.",
+      "view": "title",
+      "items": [
+        "Inside your head"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every tiny tremor feels like a massive earthquake to your sensitive nervous system.",
+      "view": "versus",
+      "items": [
+        "bolt|Your tremor",
+        "globe|Real world"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To an outside observer, that same tremor looks like nothing more than a passing breeze.",
+      "view": "icon",
+      "items": [
+        "leaf",
+        "Passing breeze"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You overestimate how much your internal state leaks out into the physical universe.",
+      "view": "scale",
+      "items": [
+        "What you feel",
+        "What they see",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about this constant self monitoring habit running in the background.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Background habit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain evolved this hyper awareness as a protective shield against social rejection.",
+      "view": "title",
+      "items": [
+        "Protective shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Staying hyper focused on your flaws kept our ancient ancestors safe from tribal exile.",
+      "view": "timeline",
+      "items": [
+        "Past|Tribal safety",
+        "Now|Modern anxiety"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Today that same survival mechanism just creates unnecessary stress before every social interaction.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Unnecessary stress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What is the hidden evolutionary benefit behind this constant self monitoring habit anyway?",
+      "view": "question",
+      "items": [
+        "Why do we keep tracking our flaws?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain treats every social slip like a life or death emergency on the ancient savanna.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Survival alarm center"
+      ],
+      "chapter": "The Evolutionary Antidote",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Back in prehistoric times, standing out meant getting kicked out of the safety of the tribe.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Tribe safety shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Exile from the group practically guaranteed a swift end for our early ancestors.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Outcast alone",
+        "warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So evolution wired you to obsess over every tiny mistake to keep you safely inside the group.",
+      "view": "title",
+      "items": [
+        "So evolution wired you to obsess"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That relentless hyper awareness was a brilliant survival mechanism when predators lurked in the tall grass.",
+      "view": "icon",
+      "items": [
+        "fire",
+        "Savanna night"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. You are no longer trying to survive a hostile wilderness filled with sabertooth cats.",
+      "view": "versus",
+      "items": [
+        "leaf|Ancient savanna",
+        "city|Modern world"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, you are just walking into a routine coffee shop or standing in a normal grocery line.",
+      "view": "icon",
+      "items": [
+        "cup",
+        "Coffee shop"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet your primitive alarm system still fires off the exact same intense panic signals.",
+      "view": "brain",
+      "items": [
+        "front",
+        "False alarm"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It turns a minor awkward silence into a massive threat to your social survival.",
+      "view": "scale",
+      "items": [
+        "Minor slip",
+        "Huge disaster",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That ancient evolutionary baggage creates completely exhausting and totally unnecessary social anxiety today.",
+      "view": "person",
+      "items": [
+        "sad",
+        "Exhausted by overthinking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You waste hours replaying a clumsy sentence that nobody else even registered.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Wasted mental energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Realizing you are simply not being constantly watched frees up massive amounts of mental energy.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Energy unlocked"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can finally drop the heavy invisible shield you have been carrying around everywhere.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Drop the shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine how much more relaxed your daily conversations will feel without that constant internal pressure.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Total relief"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How can you use this liberating truth to completely transform your daily confidence from now on?",
+      "view": "question",
+      "items": [
+        "Ready to unlock pure confidence?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time you mess up, remember that nobody is grading your every move.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Nobody is grading your every move",
+        "check"
+      ],
+      "chapter": "Stepping Out of the Light",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People are too wrapped up in their own insecurities to judge your minor slips.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Too busy with own worries"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You have permission to stop performing and simply exist without constant dread.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Drop the heavy shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Embrace the freedom of being a minor extra in everyone else's movie.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Just an extra in their movie",
+        "star"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the last time you noticed a stranger tripping on the sidewalk.",
+      "view": "question",
+      "items": [
+        "Remember that stranger tripping?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You probably forgot about it within ten seconds because you had your own life to live.",
+      "view": "timeline",
+      "items": [
+        "0s|You noticed",
+        "10s|Totally forgotten"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Everyone else is doing the exact same thing when it comes to your awkward moments.",
+      "view": "two",
+      "items": [
+        "thinking",
+        "thinking",
+        "Did they notice me?",
+        "I am so busy worrying about me"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They are too busy starring in their own mental movies to review your footage.",
+      "view": "title",
+      "items": [
+        "They are too busy starring in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This means your biggest blunders shrink down to practically nothing in reality.",
+      "view": "scale",
+      "items": [
+        "Your worry",
+        "Actual impact",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can finally trade that heavy spotlight for a comfortable, warm sweater.",
+      "view": "icon",
+      "items": [
+        "sun",
+        "Warm sweater comfort"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step out of the burning glare and into the relaxed crowd of everyday life.",
+      "view": "steps",
+      "items": [
+        "fire|Leave the spotlight",
+        "people|Join the crowd"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let your shoulders drop and let out that breath you have been holding.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Releasing tension"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Confidence is not about being flawless; it is about knowing flaws do not matter.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Flaws do not matter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are entirely free to stumble, laugh, and keep walking without fear.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Freedom to stumble"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Nobody cares about your awkward slip as much as your own brain pretends.",
+      "view": "versus",
+      "items": [
+        "brain|Your brain's panic",
+        "people|What others actually care"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Carry this little truth in your pocket whenever you feel self-conscious.",
+      "view": "icon",
+      "items": [
+        "gift",
+        "Carry this truth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are the star of your own show, but everyone else is watching theirs.",
+      "view": "title",
+      "items": [
+        "Your Own Show",
+        "star"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stop performing for an audience that is too busy looking in the mirror.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "Stop performing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Nobody is watching as closely as you think, so just go be yourself.",
+      "view": "title",
+      "items": [
+        "Go be yourself"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for hanging out, and remember to subscribe for more psychology made simple.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "spotlight-effect",
+  "pillar": "social life",
+  "slug": "why-everyone-notices-your-worst-mistakes",
+  "marks": {
+    "hook": 8,
+    "clear": 9,
+    "true": 10,
+    "pictures": 10,
+    "payoff": 9
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "spotlight-effect",
+    "place": "social life",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
