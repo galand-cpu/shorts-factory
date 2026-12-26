@@ -1,0 +1,180 @@
+{
+  "slug": "what-grows-in-the-dark",
+  "title": "What grows in the dark",
+  "plot": "seed film: Your small work looks quiet. / No reward. / Nobody notices. / The hidden roots grew strong while you waited. / What are you feeding?",
+  "summary": "Small care repeated every day adds up to things one big effort never could.",
+  "description": "Daily care works beneath the surface long before anything shows.\n\nSave this for the day you need it.",
+  "tags": [
+    "growth",
+    "patience",
+    "daily",
+    "roots",
+    "quiet"
+  ],
+  "brand": "mot",
+  "hook": "",
+  "people": {
+    "a": {
+      "name": "He"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Your small work looks quiet. / No reward. / Nobody notices. / The hidden roots grew strong while you waited. / What are you feeding?",
+      "view": "film",
+      "items": []
+    }
+  ],
+  "film": {
+    "scene": "seed",
+    "days": [
+      [
+        0,
+        1
+      ],
+      [
+        2.2,
+        1
+      ],
+      [
+        3.3,
+        25
+      ],
+      [
+        5.3,
+        110
+      ],
+      [
+        7.4,
+        190
+      ],
+      [
+        8.5,
+        230
+      ],
+      [
+        11.2,
+        340
+      ],
+      [
+        12.3,
+        365
+      ]
+    ],
+    "slump": 7.6,
+    "dive": 8.5,
+    "up": 11.0,
+    "burst": 12.3,
+    "rise": 12.7,
+    "cheer": 13.5,
+    "walkby": 3.4,
+    "final": 14.4,
+    "total": 17.8,
+    "cam": [
+      [
+        0,
+        1.3,
+        -60,
+        -170
+      ],
+      [
+        7.6,
+        1.25,
+        -60,
+        -165
+      ],
+      [
+        8.5,
+        1.2,
+        -60,
+        -120
+      ],
+      [
+        9.7,
+        0.7,
+        -20,
+        380
+      ],
+      [
+        11.0,
+        0.7,
+        -20,
+        380
+      ],
+      [
+        12.0,
+        0.72,
+        -20,
+        -120
+      ],
+      [
+        17.8,
+        0.7,
+        -20,
+        -10
+      ]
+    ]
+  },
+  "words": {
+    "open": "Your small work looks quiet.",
+    "none1": "No reward.",
+    "none2": "Nobody notices.",
+    "under": "The hidden roots grew strong while you waited.",
+    "end": "What are you feeding?"
+  },
+  "sources": [],
+  "words_said": "Your small work looks quiet. / No reward. / Nobody notices. / The hidden roots grew strong while you waited. / What are you feeding?",
+  "ingredients": {
+    "format": "film",
+    "lesson": "water-daily",
+    "shape": "seed",
+    "opener": "dark",
+    "cast": "he",
+    "place": "seed",
+    "words_said": "Your small work looks quiet. / No reward. / Nobody notices. / The hidden roots grew strong while you waited. / What are you feeding?"
+  },
+  "editor": {
+    "send": 8,
+    "fits": 9,
+    "fresh": 8,
+    "turn": 9,
+    "hook": 7,
+    "tension": 8,
+    "reply": 9
+  },
+  "below_a_plus": true,
+  "texts": [
+    {
+      "k": "open",
+      "t": 0.15,
+      "d": 2.1,
+      "say": "Your small work looks quiet."
+    },
+    {
+      "k": "none1",
+      "t": 3.2,
+      "d": 1.7,
+      "say": "No reward."
+    },
+    {
+      "k": "none2",
+      "t": 5.3,
+      "d": 1.9,
+      "say": "Nobody notices."
+    },
+    {
+      "k": "under",
+      "t": 8.9,
+      "d": 2.3,
+      "say": "The hidden roots grew strong while you waited."
+    },
+    {
+      "k": "end",
+      "t": 13.4,
+      "d": 4.3,
+      "say": "What are you feeding?",
+      "gold": true
+    }
+  ]
+}
