@@ -1,7 +1,8 @@
 name: acorn-episode
-# Acorn Lane Pals, fully automatic, 3 long episodes a day (owner 2026-12-26):
+# Acorn Lane Pals, fully automatic, 3 long episodes + 3 Shorts a day (owner 2026-12-26):
 # write (free AI, 7/10 kids' editor) -> Kokoro voices -> original music -> 2D cairo render on every core -> QA -> upload.
-# Each slot (7 AM, 12 PM, 5 PM Toronto) is its own job, so one failed episode never stops the other two.
+# Each slot (long 7 AM / 12 PM / 5 PM Toronto, its Short 2 h later) is its own job; one failure never stops the others.
+# Run by hand with today=true to make today's slots: a slot whose time has passed goes up as soon as it is ready.
 # The evening run makes the next day's three right after the free AI limits reset (7 PM Toronto); the morning run
 # makes any slot that is still missing. Upload only from main, only Made for Kids, only if editor and QA both passed.
 # Test on a branch by pushing acorn/run.json: the episodes are kept as artifacts and nothing is posted.
@@ -11,6 +12,8 @@ on:
     branches: [acorn-lane]
     paths: ["acorn/run.json"]
   workflow_dispatch:
+    inputs:
+      today: { description: "make today's slots (passed ones post as soon as ready)", type: boolean, default: false }
   schedule:
     - cron: "40 0 * * *"      # 7:40 PM Toronto: tomorrow's three episodes
     - cron: "10 12 * * *"     # 7:10 AM Toronto: catch up any slot still missing
@@ -31,12 +34,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: p
+        env: { ACORN_TODAY: "${{ inputs.today }}" }
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, pathlib, sys
           sys.path.insert(0, ".")
-          from acorn.pipeline.plan import missing
-          print("slots=" + json.dumps(missing()))
+          from acorn.pipeline.plan import todo
+          print("slots=" + json.dumps(todo()))
           PY
           cat "$GITHUB_OUTPUT"
 
@@ -48,7 +52,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        slot: ${{ fromJSON(needs.plan.outputs.slots) }}
+        s: ${{ fromJSON(needs.plan.outputs.slots) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -70,9 +74,9 @@ jobs:
           echo "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx" | sha256sum -c -
           echo "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin" | sha256sum -c -
       - name: Stagger the slots so the free AI is not asked three times at once
-        run: sleep $(( (${{ matrix.slot }} - 1) * 240 ))
+        run: sleep $(( (${{ matrix.s.slot }} - 1) * 240 ))
       - name: Write (free AI + kids' editor 7/10)
-        run: python -m acorn.pipeline.write ep ${{ matrix.slot }}
+        run: python -m acorn.pipeline.write ep ${{ matrix.s.slot }}
         env:
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
@@ -87,10 +91,14 @@ jobs:
       - name: Picture (all cores)
         run: python -m acorn.engine.render ep
       - name: QA
-        run: python -m acorn.pipeline.upload ep ${{ matrix.slot }} --qa
+        run: python -m acorn.pipeline.upload ep ${{ matrix.s.slot }} "${{ matrix.s.for }}" --qa
+      - name: Short (vertical, cut from this episode)
+        id: short
+        continue-on-error: true
+        run: python -m acorn.pipeline.short ep && python -m acorn.pipeline.upload ep ${{ matrix.s.slot }} "${{ matrix.s.for }}" --qa --short
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "acorn-slot-${{ matrix.slot }}", path: "ep/*.mp4\nep/*.json", retention-days: 7 }
+        with: { name: "acorn-slot-${{ matrix.s.slot }}", path: "ep/*.mp4\nep/*.json\nep/*.jpg", retention-days: 7 }
       - name: Acorn Lane Pals login (never printed)
         if: github.ref == 'refs/heads/main'
         env: { YT_TOKEN_ACORN: "${{ secrets.YT_TOKEN_ACORN }}" }
@@ -98,16 +106,21 @@ jobs:
           [ -n "$YT_TOKEN_ACORN" ] || { echo "no YT_TOKEN_ACORN secret yet - not uploading"; exit 1; }
           mkdir -p config/secrets && printf '%s' "$YT_TOKEN_ACORN" > config/secrets/youtube-token-acorn.json
       - name: Upload (Made for Kids, scheduled)
+        id: up
         if: github.ref == 'refs/heads/main'
-        run: python -m acorn.pipeline.upload ep ${{ matrix.slot }}
+        run: python -m acorn.pipeline.upload ep ${{ matrix.s.slot }} "${{ matrix.s.for }}"
+      - name: Upload the Short (Made for Kids, 2 h after the episode)
+        if: github.ref == 'refs/heads/main' && steps.up.outcome == 'success' && steps.short.outcome == 'success'
+        continue-on-error: true
+        run: python -m acorn.pipeline.upload ep ${{ matrix.s.slot }} "${{ matrix.s.for }}" --short
       - name: Remember this episode so the next ones are different
-        if: github.ref == 'refs/heads/main'
+        if: always() && steps.up.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git checkout -q -B episode-log origin/main
             python -m acorn.pipeline.plan remember ep
-            git add acorn/history.json && git commit -q -m "Acorn Lane Pals: episode log (slot ${{ matrix.slot }})"
+            git add acorn/history.json && git commit -q -m "Acorn Lane Pals: episode log (slot ${{ matrix.s.slot }})"
             git push -q origin HEAD:main && break
             sleep $((RANDOM % 20 + 5))
           done
