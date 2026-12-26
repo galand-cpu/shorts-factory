@@ -278,9 +278,10 @@ def _clean(s: dict, p: dict) -> dict:
                 raise Bad("the game needs at least 2 questions for the viewer (ask: true)")
             for j in asks:
                 l = sh['lines'][j]
-                if not re.fullmatch(r'(shape:(circle|square|triangle|star|heart|rectangle|diamond|oval)|count:([1-9]|10)|color:(red|blue|yellow|green|orange|purple|pink)|letter:[A-Z]|number:[0-9]|moon:(full|half|crescent))', l.get('pic', '')):
-                    raise Bad(f"game question {l['text'][:40]!r} needs a valid pic, got {l.get('pic')!r}")
                 nxt = sh['lines'][j + 1] if j + 1 < len(sh['lines']) else None
+                l['pic'] = fix_pic(l.get('pic'), (nxt or {}).get('answer'))      # a missing or odd screen picture is read from the crew's answer
+                if not re.fullmatch(PIC_RE, l['pic']):
+                    raise Bad(f"game question {l['text'][:40]!r} needs a valid pic, got {l.get('pic')!r}")
                 if not nxt or not nxt.get('answer'):
                     raise Bad(f"the line after the question {l['text'][:40]!r} must be the crew's answer with an 'answer'")
                 l['question'] = (l.get('question') or 'What is it?')[:24]
@@ -335,6 +336,38 @@ Score 1-10: story (a clear problem, tries, a satisfying fix, kids want to know w
     if min(marks.values()) < A_MIN or sum(marks.values()) < A_SUM:
         return f"the editor says it is not A+ yet ({marks}): {ed['fix']}", ed
     return "", ed
+
+
+PIC_RE = r'(shape:(circle|square|triangle|star|heart|rectangle|diamond|oval)|count:([1-9]|10)|color:(red|blue|yellow|green|orange|purple|pink)|letter:[A-Z]|number:[0-9]|moon:(full|half|crescent))'
+NUM_WORDS = {"ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5, "SIX": 6, "SEVEN": 7, "EIGHT": 8, "NINE": 9, "TEN": 10}
+
+
+def fix_pic(pic, answer) -> str:
+    """Bolt's screen picture. Kept when valid (spelling tidied: 'Colour:Red' -> 'color:red'); otherwise read from the
+    crew's answer ("RED" -> color:red, "STAR" -> shape:star, "4"/"FOUR" -> count:4, "B" -> letter:B, "HALF MOON" ->
+    moon:half). Returns '' when neither gives a picture, so the draft is still refused."""
+    p = str(pic or "").strip().replace(" ", "")
+    kind, _, val = p.partition(":")
+    kind = {"colour": "color", "shapes": "shape", "dots": "count"}.get(kind.lower(), kind.lower())
+    val = val.upper() if kind == "letter" else val.lower()
+    p = f"{kind}:{val}" if val else ""
+    if re.fullmatch(PIC_RE, p):
+        return p
+    a = re.sub(r"[^A-Z0-9 ]", "", str(answer or "").upper()).strip()
+    words = a.split()
+    for w in words:
+        if w.lower() in ("red", "blue", "yellow", "green", "orange", "purple", "pink"):
+            return f"color:{w.lower()}"
+        if w.lower() in ("circle", "square", "triangle", "star", "heart", "rectangle", "diamond", "oval"):
+            return f"shape:{w.lower()}"
+        if w.lower() in ("full", "half", "crescent") and "MOON" in words:
+            return f"moon:{w.lower()}"
+        n = NUM_WORDS.get(w) or (int(w) if w.isdigit() else None)
+        if n and 1 <= n <= 10:
+            return f"count:{n}"
+    if len(a) == 1 and a.isalpha():
+        return f"letter:{a}"
+    return ""
 
 
 def write(seed=None, tries: int = 6) -> dict:
