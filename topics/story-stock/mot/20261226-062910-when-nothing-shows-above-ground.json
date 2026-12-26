@@ -1,0 +1,60 @@
+{
+ "slug": "when-nothing-shows-above-ground",
+ "title": "When nothing shows above ground",
+ "plot": "seed film: You are tired of waiting. / No sign yet. / Months of silence. / The real work happens where you cannot look. / Will you stay?",
+ "summary": "The time when you most want to stop is often right before it starts to show.",
+ "description": "Growth often hides beneath the surface long before it finally breaks through into the light.\n\nSave this for the day you need it.",
+ "tags": [
+  "patience",
+  "growth",
+  "hidden",
+  "time",
+  "quiet"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You are tired of waiting. / No sign yet. / Months of silence. / The real work happens where you cannot look. / Will you stay?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "words": {
+  "open": "You are tired of waiting.",
+  "none1": "No sign yet.",
+  "none2": "Months of silence.",
+  "under": "The real work happens where you cannot look.",
+  "end": "Will you stay?"
+ },
+ "sources": [],
+ "words_said": "You are tired of waiting. / No sign yet. / Months of silence. / The real work happens where you cannot look. / Will you stay?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "doubt-season",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "he",
+  "place": "seed",
+  "words_said": "You are tired of waiting. / No sign yet. / Months of silence. / The real work happens where you cannot look. / Will you stay?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 7,
+  "turn": 8,
+  "hook": 8,
+  "tension": 8,
+  "reply": 9
+ },
+ "below_a_plus": true
+}
