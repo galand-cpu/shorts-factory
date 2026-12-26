@@ -30,6 +30,7 @@ ACTIONS = ["idle", "wave", "point", "cheer", "think", "walk", "jump", "dance", "
 SHOWS = ["count", "color", "shape", "item", "pair"]
 A_MIN = 7
 BANNED = re.compile(r"\b(kill|dead|die[sd]?|blood|gun|knife|stupid|idiot|shut up|hate you|monster|ghost|scary|weapon|fight|punch|kick|hit him|hit her|bomb|devil|hell|damn)\b", re.I)
+BANNED_WORDS = "kill, dead, die, blood, gun, knife, stupid, idiot, shut up, hate, monster, ghost, scary, weapon, fight, punch, kick, hit, bomb, devil, hell, damn"
 PERSON = {
     "Hazel": "curious red squirrel with a curly tail and green leaf scarf; asks 'why?', loves collecting things, sometimes rushes",
     "Puddle": "giggly yellow duckling with a blue bow; loves splashing and jumping, says 'Quack-tastic!', the youngest",
@@ -158,6 +159,7 @@ Write 24 to 30 lines (the episode must last 8-10 minutes, so take time: little m
 - Each line max 16 words, simple words a toddler knows, warm and playful. Friends talk to each other AND sometimes to the viewer ("Can you count with me?", "What colour is it?") and then wait a beat.
 - "who" is a friend in this scene, "Narrator" (a warm storyteller, use sparingly) or "All" (everyone together, for cheers like "Hooray!").
 - Give every line an emotion and an action that fit it (enter for a friend arriving, exit for leaving, jump, dance, wave, clap, point, think, hug...).
+- NEVER use these words, not even to say something is NOT one ("not a monster", "not scary"): {BANNED_WORDS}. Gentle surprises only: "Oh! What is that?", "It is just a shadow!"
 - Cards must show what that line says AND belong to today's lesson (never a random apple). Pictures that exist: {', '.join(ICONS)}. If none fits, use kind "item" with only a short "text" word.
 - At least 2 lines in this scene have a "show" teaching card that matches what is said: count (item + n, the line counts out loud), color (color + item), shape (shape), item (item + short text), pair (a, b, sa/sb sizes, word_a/word_b).
 - Funny moments: gentle silly mix-ups, a giggle, a running joke; never mean. No songs or rhymes to sing.
@@ -192,7 +194,7 @@ def check(s: dict) -> str:
         if len(l["text"].split()) > 22:
             probs.append(f"line too long: {l['text'][:60]}")
         if BANNED.search(l["text"]):
-            probs.append(f"not for little ones: {l['text'][:60]}")
+            probs.append(f"remove the word '{BANNED.search(l['text']).group(0)}' (not for little ones): {l['text'][:60]}")
     for sc in s["scenes"]:
         for l in sc["lines"]:
             if l["who"] in CAST and l["who"] not in sc["cast"]:
