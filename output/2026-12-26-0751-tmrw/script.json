@@ -1,0 +1,1582 @@
+{
+  "title": "Controlling Computers With Your Mind Is Here",
+  "description": "Discover how advanced brain computer interfaces are allowing paralyzed individuals to control cursors and type using only their thoughts. We explore the breakthrough science of reading neural signals and examine what this means for the future of human capability. Learn the reality behind early human trials and where this mind bending technology is heading next.",
+  "tags": [
+    "technology",
+    "brain",
+    "science",
+    "neuralink",
+    "future",
+    "mind",
+    "health",
+    "innovation"
+  ],
+  "lines": [
+    {
+      "text": "Imagine typing a message on a screen without moving a single finger.",
+      "view": "title",
+      "items": [
+        "Controlling With Thought",
+        "brain"
+      ],
+      "chapter": "The Power of Thought",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not need a keyboard or a mouse to operate your digital world anymore.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "No hands needed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Inside your skull, billions of neurons fire electrical signals every single second.",
+      "view": "cell",
+      "items": [
+        "neurons firing signals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every thought you have creates a tiny wave of electricity in your brain.",
+      "view": "title",
+      "items": [
+        "Every thought you have creates a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Brain-computer interfaces read these electrical signals directly from your active neurons.",
+      "view": "lab",
+      "items": [
+        "reading neural signals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The interface catches the raw data and translates it instantly into digital commands.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "Translating brainwaves"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This lets a computer know exactly what action you want to take next.",
+      "view": "title",
+      "items": [
+        "Precise intent"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is no longer science fiction found only in old books and movies.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Reality today"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Real patients are experiencing this incredible capability in active medical trials right now.",
+      "view": "hospital",
+      "items": [
+        "Patients testing tech"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People with severe paralysis have used research implants to control cursors on a screen.",
+      "view": "icon",
+      "items": [
+        "robot",
+        "BrainGate trials"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They type out full sentences simply by picturing the movement of their hands.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Typing with thoughts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In early 2024, Neuralink successfully implanted its very first human patient.",
+      "view": "stat",
+      "items": [
+        "2024",
+        "First human implant"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That milestone pushed thought-controlled computing from university labs into the real world.",
+      "view": "title",
+      "items": [
+        "That milestone pushed thought-controlled com"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But how do tiny micro-sensors actually turn messy brain activity into precise computer actions?",
+      "view": "question",
+      "items": [
+        "How do tiny implants translate thoughts?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Inside your head, billions of tiny cells fire electrical signals every single second.",
+      "view": "cell",
+      "items": [
+        "neurons firing inside"
+      ],
+      "chapter": "Reading the Mind",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every movement you make starts as a microscopic spark of electricity.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "electrical spark"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your thoughts are literally made of physical energy flashing through tissue.",
+      "view": "lab",
+      "items": [
+        "brain activity on screen"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To catch those signals, researchers place ultra-fine sensors directly onto the cortex.",
+      "view": "dna",
+      "items": [
+        "spin",
+        "sensors touching tissue"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These microscopic needles listen to the chaotic storm of your active mind.",
+      "view": "title",
+      "items": [
+        "These microscopic needles listen to the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. The raw data is messy, loud, and totally unorganized.",
+      "view": "scale",
+      "items": [
+        "raw signals",
+        "clean data",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A raw electrical wave looks like random static on a fuzzy screen.",
+      "view": "icon",
+      "items": [
+        "chart",
+        "noisy brain waves"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do you turn wild neural chaos into a smooth click on a screen?",
+      "view": "question",
+      "items": [
+        "Turning static into commands"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Advanced algorithms step in to decode the storm into clean instructions.",
+      "view": "title",
+      "items": [
+        "Advanced algorithms step in to decode"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The software learns your personal brain patterns over just a few hours.",
+      "view": "cell",
+      "items": [
+        "The software learns your personal brain",
+        "The software learns your personal brain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It maps your intention to move a hand straight to a digital cursor.",
+      "view": "icon",
+      "items": [
+        "target",
+        "cursor control"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about pushing a button, and the computer instantly responds to your wish.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "digital response"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Brain-computer interfaces act as a translator between biology and silicon.",
+      "view": "versus",
+      "items": [
+        "dna|biology",
+        "chip|silicon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Clinical trials prove this technology works remarkably well outside of theory.",
+      "view": "hospital",
+      "items": [
+        "patient testing system"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when these decoded signals are sent to an external device?",
+      "view": "question",
+      "items": [
+        "Beyond basic cursors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You look at a screen and your cursor glides across the pixels.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Cursor moves by thought"
+      ],
+      "chapter": "Moving the Cursor",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For people living with severe paralysis, this simple action is a major hurdle.",
+      "view": "person",
+      "items": [
+        "sad",
+        "Paralysis changes daily digital life"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Research implants change the game by turning neural noise into digital control.",
+      "view": "dna",
+      "items": [
+        "spin",
+        "Translating neural signals to code"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Clinical trials like BrainGate proved that human thoughts can operate standard computers.",
+      "view": "hospital",
+      "items": [
+        "Patient controls computer with mind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Participants type messages and browse the internet using only brain activity.",
+      "view": "title",
+      "items": [
+        "Participants type messages and browse the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine playing a fast video game without holding a single controller.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Imagine playing a fast video game"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every microscopic electrical spike from your neurons becomes a purposeful command.",
+      "view": "cell",
+      "items": [
+        "Neurons firing precise commands"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This restored digital independence lets patients reconnect with loved ones instantly.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Communicating easily again"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch: building these interfaces requires highly invasive brain surgery.",
+      "view": "scale",
+      "items": [
+        "High reward",
+        "Invasive surgery",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Surgeons must place tiny sensor arrays directly into the motor cortex.",
+      "view": "lab",
+      "items": [
+        "Placing sensor arrays in cortex"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The margin for error is microscopic when dealing with living human tissue.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Extreme surgical precision needed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can these incredible lab successes scale up for reliable everyday medical use?",
+      "view": "question",
+      "items": [
+        "Can brain implants scale up?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are racing to make these hardware systems wireless and completely safe.",
+      "view": "title",
+      "items": [
+        "Engineers are racing to make these"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Future versions could last for decades inside the human body without failure.",
+      "view": "cell",
+      "items": [
+        "Future versions could last for decades",
+        "Future versions could last for decades"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are witnessing the birth of a brand new human digital language.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "New era of brain tech"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when commercial companies enter this medical frontier next?",
+      "view": "question",
+      "items": [
+        "What happens when companies enter?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Neuralink implanted its first human patient in early 2024.",
+      "view": "hospital",
+      "items": [
+        "First human implant in early 2024"
+      ],
+      "chapter": "Entering a New Era",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This milestone brought public attention to neural interfacing hardware.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Public attention grows"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The procedure involves placing tiny threads directly into active brain regions.",
+      "view": "cell",
+      "items": [
+        "Threads inside active brain tissue"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These threads are much thinner than a single human hair.",
+      "view": "dna",
+      "items": [
+        "spin",
+        "Thinner than human hair"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can barely see them under a standard laboratory microscope.",
+      "view": "lab",
+      "items": [
+        "Microscope view of threads"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Commercial companies are charging into this uncharted medical frontier.",
+      "view": "title",
+      "items": [
+        "Commercial companies are charging into this"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about commercial devices.",
+      "view": "scale",
+      "items": [
+        "Safety",
+        "Speed",
+        "Safety"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers must overcome major hurdles before this becomes widespread.",
+      "view": "question",
+      "items": [
+        "What are the major hurdles?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Long term safety inside the body remains a massive challenge.",
+      "view": "hospital",
+      "items": [
+        "Long term safety challenge"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Immune reactions could cause hardware to fail over time.",
+      "view": "cell",
+      "items": [
+        "Immune response risks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are testing new biocompatible materials today.",
+      "view": "lab",
+      "items": [
+        "Testing new materials"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Data transmission speeds must also increase dramatically.",
+      "view": "title",
+      "items": [
+        "Data transmission speeds must also increase"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might soon stream thoughts as fast as fiber optic internet.",
+      "view": "icon",
+      "items": [
+        "wifi",
+        "Streaming thoughts at high speeds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect rapid clinical trials to expand through this decade.",
+      "view": "title",
+      "items": [
+        "Experts expect rapid clinical trials to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are you ready for the day your thoughts power your entire home?",
+      "view": "icon",
+      "items": [
+        "star",
+        "Are you ready for the day"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The next chapter reveals how hackers could target your mind.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Next chapter on security"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Hardware safety remains a critical area of ongoing study.",
+      "view": "hospital",
+      "items": [
+        "Patient resting safely"
+      ],
+      "chapter": "The Road Ahead",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Long term biocompatibility is tested every single day.",
+      "view": "lab",
+      "items": [
+        "Testing safe materials"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Interpreting complex cognitive intent accurately requires advanced technology.",
+      "view": "title",
+      "items": [
+        "Interpreting complex cognitive intent accura"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sophisticated artificial intelligence helps decode the signals.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Sophisticated artificial intelligence he"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect steady refinements rather than overnight miracles.",
+      "view": "scale",
+      "items": [
+        "Slow progress",
+        "Quick magic",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Neural control will evolve step by careful step.",
+      "view": "steps",
+      "items": [
+        "chip|Safety tests",
+        "gear|Software updates",
+        "rocket|Clinical trials"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How will merging human thought with digital systems redefine our everyday existence?",
+      "view": "question",
+      "items": [
+        "How will thoughts change daily life?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your living room could soon respond directly to your focus.",
+      "view": "title",
+      "items": [
+        "Your living room could soon respond"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might control lights and music without lifting a finger.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Thought controlled rooms"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Communication could transform for people with severe mobility challenges.",
+      "view": "person",
+      "items": [
+        "happy",
+        "New ways to speak freely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The boundary between human biology and digital machines is blurring.",
+      "view": "dna",
+      "items": [
+        "fix",
+        "Merging biology with machines"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is not science fiction anymore.",
+      "view": "icon",
+      "items": [
+        "check",
+        "Real world science"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Real patients are already typing with their minds today.",
+      "view": "hospital",
+      "items": [
+        "Typing with thoughts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The future of the human mind is unfolding right now.",
+      "view": "title",
+      "items": [
+        "The future of the human mind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your thoughts are becoming the ultimate operating system.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "The mind as software"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Mind control technology is opening doors we once only imagined.",
+      "view": "title",
+      "items": [
+        "Mind control technology is opening doors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Technology amplifies what makes us human.",
+      "view": "cell",
+      "items": [
+        "Expanding human potential"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about what you would build first.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "What will you create?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind holds the key to the next digital revolution.",
+      "view": "icon",
+      "items": [
+        "target",
+        "The power of thought"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and remember to subscribe for more future tech.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "brain-computer-interfaces",
+  "pillar": "medicine and the body",
+  "slug": "controlling-computers-with-your-mind-is-here",
+  "marks": {
+    "hook": 8,
+    "clear": 9,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "brain-computer-interfaces",
+    "place": "medicine and the body",
+    "opener": "title",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
