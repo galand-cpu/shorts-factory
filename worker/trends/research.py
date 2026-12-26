@@ -365,7 +365,10 @@ FIT = {"ntm": "a 35-50 s narrated stick-figure explainer that teaches ONE real p
 
 def lessons_of(page: str) -> list[dict]:
     f = TRENDS.parents[1] / "brand" / "story" / "lessons.json"
-    return (_load(f, {}) or {}).get(page, [])
+    out = (_load(f, {}) or {}).get(page, [])
+    if page == "ntm":            # owner 2026-12-26: only the seven chosen areas (see worker/writer.py NTM_CATS)
+        out = [l for l in out if l.get("cat")]
+    return out
 
 
 COUNCIL_LOG: list[str] = []

@@ -1,92 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "accounts": [
   "alanbecker",
-  "sketchplanations"
+  "sketchplanations",
+  "calmsteps"
  ],
- "measured": [
-  "breakouts: 4 Reels at 2.08-10.1x their account's usual views; compared with 13 ordinary Reels",
-  "25% of breakouts open with a question vs 0% of ordinary Reels",
-  "25% of breakouts have a number in the first line vs 0% of ordinary Reels",
-  "median caption words: 5.5 on breakouts vs 3 on ordinary Reels",
-  "engagement per view: 0.109 on breakouts vs 0.066 (1.7x)",
-  "most breakouts were posted on Mon (3 of 4)"
- ],
- "why": [
-  {
-   "what": "Incorporate questions or numbers into the opening line.",
-   "why": "These elements trigger curiosity and provide a concrete mental anchor for the viewer.",
-   "apply": "Use numerical lists or inquiry-based text to frame psychological insights.",
-   "kind": "hook",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Use longer, more descriptive opening text.",
-   "why": "Increased word count provides more context, helping viewers immediately grasp the video's premise.",
-   "apply": "Move from single-word labels to short, descriptive phrases that define the specific psychological scenario.",
-   "kind": "format",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Prioritize posting high-value content on Mondays.",
-   "why": "The data shows a concentration of breakout views occurring at the start of the week.",
-   "apply": "Schedule your most important psychological breakdowns for Monday releases.",
-   "kind": "timing",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Structure topics around specific processes or situational outcomes.",
-   "why": "Viewers are drawn to the anticipation of a demonstration or a specific resolution.",
-   "apply": "Present psychological concepts as situational interactions or instructional frameworks rather than just naming an abstract emotion.",
-   "kind": "topic",
-   "label": "AI ESTIMATE from captions + numbers"
-  }
- ],
- "breakouts": [
-  {
-   "creator": "alanbecker",
-   "views": 1156869,
-   "ratio": 10.1,
-   "account_median": 114578,
-   "likes": 86678,
-   "comments": 271,
-   "posted": "2026-12-18",
-   "url": "https://www.instagram.com/reel/DhFtEwgBp6h/",
-   "first_line": "Eggman Meets His Match"
-  },
-  {
-   "creator": "alanbecker",
-   "views": 626755,
-   "ratio": 5.47,
-   "account_median": 114578,
-   "likes": 72928,
-   "comments": 773,
-   "posted": "2026-12-07",
-   "url": "https://www.instagram.com/reel/DgqExfBBZhm/",
-   "first_line": "12"
-  },
-  {
-   "creator": "alanbecker",
-   "views": 510054,
-   "ratio": 4.45,
-   "account_median": 114578,
-   "likes": 67594,
-   "comments": 526,
-   "posted": "2026-11-23",
-   "url": "https://www.instagram.com/reel/DgGJ4Q3BL0R/",
-   "first_line": "How To: Open A Door - An Actual Short"
-  },
-  {
-   "creator": "alanbecker",
-   "views": 237778,
-   "ratio": 2.08,
-   "account_median": 114578,
-   "likes": 22651,
-   "comments": 160,
-   "posted": "2026-11-16",
-   "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
-   "first_line": "Walk Cycles - An Actual Short"
-  }
- ],
+ "measured": [],
+ "why": [],
+ "breakouts": [],
  "note": "MEASURED = computed from Instagram's numbers; 'why' = AI ESTIMATE (it cannot see the videos)."
 }

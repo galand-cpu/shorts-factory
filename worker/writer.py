@@ -16,6 +16,9 @@ from . import story
 ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "topics" / "story-log.json"
 LESSONS = json.loads((ROOT / "brand" / "story" / "lessons.json").read_text(encoding="utf-8"))
+# Owner 2026-12-26: Notice the Mind teaches only these seven areas (lessons carry a "cat"); older lessons stay in the file, unused
+NTM_CATS = {"body", "dark", "behavior", "interpersonal", "self-defense", "dominance", "evolutionary"}
+LESSONS["ntm"] = [l for l in LESSONS["ntm"] if l.get("cat") in NTM_CATS]
 
 SHAPES = {
     "ntm": ["SPIRAL: a tiny event, the brain makes it bigger and bigger, then the boring truth.", "TRIAL: the brain puts the hero on trial for something small; evidence, verdict, appeal.",
