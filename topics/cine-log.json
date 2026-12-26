@@ -1819,5 +1819,34 @@
 "dissolve",
 "cut"
 ]
+},
+{
+"brand": "ntm",
+"slug": "you-knew-it-all-along",
+"cam": [
+"crash",
+"dolly_in",
+"drift",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"drift",
+"crane_up",
+"dolly_out",
+"drift"
+],
+"tr": [
+"zoom",
+"slide",
+"zoom",
+"slide",
+"zoom",
+"wipe",
+"zoom",
+"slide",
+"zoom",
+"slide"
+]
 }
 ]
