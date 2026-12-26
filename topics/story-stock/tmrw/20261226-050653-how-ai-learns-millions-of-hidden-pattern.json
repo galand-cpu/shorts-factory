@@ -1,0 +1,121 @@
+{
+ "title": "How AI Learns Millions of Hidden Patterns",
+ "lines": [
+  {
+   "text": "Your phone guesses your next word using millions of tiny numbers hidden inside.",
+   "view": "robot",
+   "items": [
+    "think",
+    "Guessing the next word"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "These numbers are called weights, and they shift every time the system makes a mistake.",
+   "view": "network",
+   "items": [
+    "Shifting weights inside the network"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Think of it like tuning a giant guitar until every single string sounds right.",
+   "view": "icon",
+   "items": [
+    "gear",
+    "Tuning the system"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Large language models stare at mountains of text just to predict what comes next.",
+   "view": "title",
+   "items": [
+    "Large language models stare at mountains"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It spots recurring patterns across books, articles, and endless lines of human chat.",
+   "view": "list",
+   "items": [
+    "book|Reading huge text libraries",
+    "chat|Finding human patterns"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch. The model can sound completely confident while being totally wrong.",
+   "view": "person",
+   "items": [
+    "shocked",
+    "Confident but wrong"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Because it only mimics patterns, it never truly understands the real world facts.",
+   "view": "scale",
+   "items": [
+    "Pattern",
+    "Truth",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That is why your own careful checking remains essential whenever you use smart tools.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Always check the answers"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more daily breakthroughs in technology.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how artificial intelligence models adjust millions of hidden numbers to learn language patterns. Learn why verification is still needed.",
+ "tags": [
+  "technology",
+  "science",
+  "learning",
+  "future",
+  "coding",
+  "digital"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "how-ai-learns",
+ "pillar": "AI",
+ "slug": "how-ai-learns-millions-of-hidden-patterns",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "how-ai-learns",
+  "place": "AI",
+  "opener": "robot",
+  "cast": "tmrw"
+ },
+ "people": {}
+}
