@@ -1765,26 +1765,32 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "can-ai-spot-diseases-faster-than-doctors",
+"brand": "ntm",
+"slug": "did-your-question-just-rewrite-your-memory",
 "cam": [
 "crane_down",
+"handheld",
+"crane_up",
 "zoom_in",
-"orbit",
-"zoom_in",
-"crash",
-"zoom_in",
-"pull_reveal",
-"dolly_out"
+"push_detail",
+"handheld",
+"crane_up",
+"dolly_in",
+"push_detail",
+"crane_up",
+"handheld"
 ],
 "tr": [
+"whip",
 "iris",
 "whip",
 "iris",
-"flash",
+"whip",
+"iris",
+"whip",
 "iris",
 "dissolve",
-"iris"
+"whip"
 ]
 }
 ]

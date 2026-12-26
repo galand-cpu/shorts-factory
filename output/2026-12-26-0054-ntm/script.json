@@ -1,0 +1,351 @@
+{
+  "title": "Did Your Question Just Rewrite Your Memory?",
+  "description": "Learn how the wording of a question can alter what you remember seeing. A short psychological explainer on the misinformation effect.",
+  "tags": [
+    "psychology",
+    "memory",
+    "misinformation effect",
+    "cognition"
+  ],
+  "hook": "Answer this car crash quiz now.",
+  "plot": "A viewer remembers a nonexistent blue car after a subtle change in how a question is asked.",
+  "people": {
+    "a": {
+      "name": "Milo",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Nora",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "long",
+      "hair_color": 3,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "red"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Spot the blue car in this crash.",
+      "how": "directly, with mild curiosity",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "Yes, blue car",
+        "No, it was white"
+      ],
+      "pick": 0,
+      "place": "street",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I painted it blue in your head just now.",
+      "how": "smugly",
+      "pause": 0.6,
+      "view": "brain",
+      "items": [],
+      "hat": "party",
+      "place": "control",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "smug"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "That is the misinformation effect in action.",
+      "how": "calmly, clearly",
+      "pause": 0.9,
+      "view": "title",
+      "items": [
+        "you saw white",
+        "question said blue"
+      ],
+      "big": "Misinformation effect",
+      "place": "street",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "When a question introduces a false detail, your memory quietly absorbs it.",
+      "how": "thoughtfully",
+      "pause": 0.7,
+      "view": "head",
+      "items": [
+        "hearing blue",
+        "changing memory"
+      ],
+      "place": "street",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In one study, people recalled broken glass that was never anywhere near the crash.",
+      "how": "as an explainer",
+      "pause": 0.8,
+      "view": "cards",
+      "items": [
+        "watched film",
+        "asked about glass",
+        "remembered shards"
+      ],
+      "big": "Fake details",
+      "place": "street",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "worried"
+      }
+    },
+    {
+      "who": "a",
+      "text": "Wait, I am certain I saw blue.",
+      "how": "confused",
+      "pause": 0.6,
+      "view": "solo",
+      "items": [],
+      "focus": "a",
+      "prop": "book",
+      "typing": false,
+      "place": "street",
+      "faces": {
+        "a": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Your brain prefers a smooth story over raw factual accuracy.",
+      "how": "gently",
+      "pause": 0.8,
+      "view": "bed",
+      "items": [
+        "tidy narrative",
+        "patching gaps"
+      ],
+      "place": "street",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Let us check that first quiz question again.",
+      "how": "warmly",
+      "pause": 0.5,
+      "view": "quiz",
+      "items": [
+        "Yes, blue car",
+        "No, it was white"
+      ],
+      "pick": 2,
+      "place": "street",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Most people guess the suggested detail because it feels familiar.",
+      "how": "evenly",
+      "pause": 0.8,
+      "view": "two",
+      "items": [],
+      "faces": {
+        "a": "worried",
+        "b": "worried"
+      },
+      "place": "street",
+      "slow": false,
+      "typing": false
+    },
+    {
+      "who": "narr",
+      "text": "Before you answer, pause and ask yourself what you actually witnessed.",
+      "how": "softly",
+      "pause": 0.8,
+      "view": "check",
+      "items": [
+        "ok: pause",
+        "ok: check notes",
+        "ok: ignore prompts"
+      ],
+      "big": "Protect memory",
+      "place": "street",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Next time, I will invent a friendly dragon.",
+      "how": "cheerfully",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "place": "street",
+      "faces": {}
+    }
+  ],
+  "slug": "did-your-question-just-rewrite-your-memory",
+  "editor": {
+    "hook": 8,
+    "surprise": 8,
+    "fun": 7,
+    "clear": 7,
+    "pictures": 7,
+    "fix": "Make the opening quiz question feel even more interactive so the viewer actually tries to answer it in their head. Shorten the final two lines to speed up the pacing before the loop."
+  },
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 3,
+  "ingredients": {
+    "format": "guess",
+    "lesson": "leading-question",
+    "shape": "COUNTDOWN: the hero has one minute to decide and the brain keeps interrupting.",
+    "opener": "start with the exact thought in the viewer's head, in quotes",
+    "cast": "two coworkers",
+    "place": "street"
+  },
+  "lesson": {
+    "id": "leading-question",
+    "name": "A question can change a memory",
+    "fact": "The wording of a question can change what people remember about something they saw.",
+    "source": "Loftus & Palmer (1974)"
+  },
+  "summary": "A viewer remembers a nonexistent blue car after a subtle change in how a question is asked.",
+  "sources": [
+    "Loftus & Palmer (1974)"
+  ],
+  "writer_tries": 4,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "crane_up",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}
