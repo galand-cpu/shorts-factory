@@ -1,0 +1,133 @@
+{
+  "slug": "why-the-first-year-feels-so-empty",
+  "title": "Why the first year feels so empty",
+  "plot": "split film: You have today. / Months pass with no proof. / Nobody is watching you try. / Then the work shows. / What day are you on?",
+  "summary": "It is never too late to begin. The best day to start was a year ago; the second best is today.",
+  "description": "A quiet look at how invisible effort finally builds into something real.\n\nSave this for the day you need it.",
+  "tags": [
+    "time",
+    "habit",
+    "effort",
+    "focus",
+    "start"
+  ],
+  "brand": "mot",
+  "hook": "",
+  "people": {
+    "a": {
+      "name": "He"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "You have today. / Months pass with no proof. / Nobody is watching you try. / Then the work shows. / What day are you on?",
+      "view": "film",
+      "items": []
+    }
+  ],
+  "film": {
+    "scene": "split",
+    "days": [
+      [
+        0,
+        1
+      ],
+      [
+        2.4,
+        1
+      ],
+      [
+        4.6,
+        60
+      ],
+      [
+        7.6,
+        200
+      ],
+      [
+        10.0,
+        330
+      ],
+      [
+        11.6,
+        364
+      ],
+      [
+        12.3,
+        365
+      ]
+    ],
+    "payoff": 12.3,
+    "merge": 14.3,
+    "stand": 15.0,
+    "final": 15.4,
+    "total": 18.4
+  },
+  "words": {
+    "open": "You have today.",
+    "mid1": "Months pass with no proof.",
+    "mid2": "Nobody is watching you try.",
+    "pay": "Then the work shows.",
+    "end": "What day are you on?"
+  },
+  "sources": [],
+  "words_said": "You have today. / Months pass with no proof. / Nobody is watching you try. / Then the work shows. / What day are you on?",
+  "ingredients": {
+    "format": "film",
+    "lesson": "start-today",
+    "shape": "split",
+    "opener": "dark",
+    "cast": "he",
+    "place": "split",
+    "words_said": "You have today. / Months pass with no proof. / Nobody is watching you try. / Then the work shows. / What day are you on?"
+  },
+  "editor": {
+    "send": 8,
+    "fits": 9,
+    "fresh": 8,
+    "turn": 9,
+    "hook": 9,
+    "tension": 8,
+    "reply": 9
+  },
+  "texts": [
+    {
+      "k": "open",
+      "t": 0.15,
+      "d": 2.2,
+      "say": "You have today.",
+      "y": 170
+    },
+    {
+      "k": "mid1",
+      "t": 5.0,
+      "d": 2.2,
+      "say": "Months pass with no proof.",
+      "y": 170
+    },
+    {
+      "k": "mid2",
+      "t": 8.3,
+      "d": 2.0,
+      "say": "Nobody is watching you try.",
+      "y": 170
+    },
+    {
+      "k": "pay",
+      "t": 12.5,
+      "d": 1.8,
+      "say": "Then the work shows.",
+      "gold": true,
+      "y": 170
+    },
+    {
+      "k": "end",
+      "t": 14.9,
+      "d": 3.4,
+      "say": "What day are you on?",
+      "gold": true,
+      "y": 170
+    }
+  ]
+}
