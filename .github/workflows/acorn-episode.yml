@@ -1,0 +1,113 @@
+name: acorn-episode
+# Acorn Lane Pals, fully automatic, 3 long episodes a day (owner 2026-12-26):
+# write (free AI, 7/10 kids' editor) -> Kokoro voices -> original music -> 2D cairo render on every core -> QA -> upload.
+# Each slot (7 AM, 12 PM, 5 PM Toronto) is its own job, so one failed episode never stops the other two.
+# The evening run makes the next day's three right after the free AI limits reset (7 PM Toronto); the morning run
+# makes any slot that is still missing. Upload only from main, only Made for Kids, only if editor and QA both passed.
+# Test on a branch by pushing acorn/run.json: the episodes are kept as artifacts and nothing is posted.
+
+on:
+  push:
+    branches: [acorn-lane]
+    paths: ["acorn/run.json"]
+  workflow_dispatch:
+  schedule:
+    - cron: "40 0 * * *"      # 7:40 PM Toronto: tomorrow's three episodes
+    - cron: "10 12 * * *"     # 7:10 AM Toronto: catch up any slot still missing
+
+permissions:
+  contents: write
+
+env:
+  KOKORO_MODEL: ${{ github.workspace }}/.kokoro/kokoro-v1.0.onnx
+  KOKORO_VOICES: ${{ github.workspace }}/.kokoro/voices-v1.0.bin
+  ACORN_FONT: Comic Neue
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      slots: ${{ steps.p.outputs.slots }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib, sys
+          sys.path.insert(0, ".")
+          from acorn.pipeline.plan import missing
+          print("slots=" + json.dumps(missing()))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+  episode:
+    needs: plan
+    if: needs.plan.outputs.slots != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: ${{ fromJSON(needs.plan.outputs.slots) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm libcairo2-dev pkg-config > /dev/null
+          sudo apt-get install -y -qq fonts-comic-neue > /dev/null || echo "Comic Neue not available; cairo uses its default font"
+          pip install -q pycairo numpy soundfile kokoro-onnx google-api-python-client google-auth google-auth-oauthlib
+      - uses: actions/cache@v4
+        with: { path: .kokoro, key: kokoro-v1.0 }
+      - name: Kokoro voice model (official kokoro-onnx release, checked)
+        run: |
+          mkdir -p .kokoro && cd .kokoro
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f kokoro-v1.0.onnx ] || curl -sSL --retry 3 -o kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          [ -f voices-v1.0.bin ] || curl -sSL --retry 3 -o voices-v1.0.bin $base/voices-v1.0.bin
+          echo "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx" | sha256sum -c -
+          echo "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin" | sha256sum -c -
+      - name: Stagger the slots so the free AI is not asked three times at once
+        run: sleep $(( (${{ matrix.slot }} - 1) * 240 ))
+      - name: Write (free AI + kids' editor 7/10)
+        run: python -m acorn.pipeline.write ep ${{ matrix.slot }}
+        env:
+          GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
+          GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      - name: Voices
+        run: python -m acorn.pipeline.voice ep
+      - name: Music
+        run: python -m acorn.pipeline.music ep
+        env: { SF2: /usr/share/sounds/sf2/FluidR3_GM.sf2 }
+      - name: Picture (all cores)
+        run: python -m acorn.engine.render ep
+      - name: QA
+        run: python -m acorn.pipeline.upload ep ${{ matrix.slot }} --qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "acorn-slot-${{ matrix.slot }}", path: "ep/*.mp4\nep/*.json", retention-days: 7 }
+      - name: Acorn Lane Pals login (never printed)
+        if: github.ref == 'refs/heads/main'
+        env: { YT_TOKEN_ACORN: "${{ secrets.YT_TOKEN_ACORN }}" }
+        run: |
+          [ -n "$YT_TOKEN_ACORN" ] || { echo "no YT_TOKEN_ACORN secret yet - not uploading"; exit 1; }
+          mkdir -p config/secrets && printf '%s' "$YT_TOKEN_ACORN" > config/secrets/youtube-token-acorn.json
+      - name: Upload (Made for Kids, scheduled)
+        if: github.ref == 'refs/heads/main'
+        run: python -m acorn.pipeline.upload ep ${{ matrix.slot }}
+      - name: Remember this episode so the next ones are different
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git checkout -q -B episode-log origin/main
+            python -m acorn.pipeline.plan remember ep
+            git add acorn/history.json && git commit -q -m "Acorn Lane Pals: episode log (slot ${{ matrix.slot }})"
+            git push -q origin HEAD:main && break
+            sleep $((RANDOM % 20 + 5))
+          done

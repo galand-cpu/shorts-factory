@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import os
 
 import cairo
 
@@ -132,7 +133,7 @@ def icon(cr, kind, x, y, r, col=None, t=0.0):
 
 
 def _text(cr, txt, x, y, size, col=(1, 1, 1, 1), outline=INK):
-    cr.select_font_face("Comic Sans MS", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    cr.select_font_face(os.environ.get("ACORN_FONT", "Comic Sans MS"), cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     cr.set_font_size(size)
     e = cr.text_extents(txt)
     cr.move_to(x - e.width / 2 - e.x_bearing, y)

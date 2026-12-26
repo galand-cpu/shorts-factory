@@ -86,6 +86,7 @@ def build(ep: Path) -> dict:
     tts = kokoro()
     clips, t = [], 0.0
     env_tracks: dict = {}
+    env_only: list = []
     scenes = [{"set": "title", "start": 0.0, "end": TITLE_LEN, "cast": [], "beats": []}]
     intro = f"Acorn Lane Pals! {sc['title']}."
     a, _ = tts.create(intro, voice=VOICES["Narrator"][0], speed=0.95, lang="en-us")
@@ -95,15 +96,29 @@ def build(ep: Path) -> dict:
         beats = []
         for ln in s["lines"]:
             who = ln.get("who", "Narrator")
-            v, p, spd = VOICES.get(who, VOICES["Narrator"])
             text = clean(ln.get("text", ""))
             if not text:
                 continue
-            a, _ = tts.create(text, voice=v, speed=spd, lang="en-us")
-            a = pitch(np.asarray(a, dtype="float32"), p)
+            if who in ("All", "Everyone"):          # a little chorus of the friends in this scene, mouths all moving
+                voices = [n for n in s.get("cast", []) if n in VOICES][:3] or ["Hazel", "Puddle", "Otis"]
+                parts = []
+                for n in voices:
+                    v, p, spd = VOICES[n]
+                    x, _ = tts.create(text, voice=v, speed=spd, lang="en-us"); parts.append((n, pitch(np.asarray(x, dtype="float32"), p)))
+                L = max(len(x) for _, x in parts)
+                a = sum(np.pad(x, (0, L - len(x))) for _, x in parts) / len(parts) * 1.3
+                b0 = t
+                for k, (n, x) in enumerate(parts):
+                    clips.append((t + 0.03 * k, x * 0, n))      # silent copy: gives each friend lip-sync loudness
+                    env_only.append((t + 0.03 * k, x, n))
+                clips.append((t, a, "Narrator"))
+            else:
+                v, p, spd = VOICES.get(who, VOICES["Narrator"])
+                a, _ = tts.create(text, voice=v, speed=spd, lang="en-us")
+                a = pitch(np.asarray(a, dtype="float32"), p)
+                b0 = t
+                clips.append((t, a, who))
             d = len(a) / SR
-            b0 = t
-            clips.append((t, a, who))
             t += d
             hold = hold_for(ln.get("show"))
             end = max(t + GAP, b0 + hold)
@@ -121,9 +136,11 @@ def build(ep: Path) -> dict:
     scenes.append({"set": "title", "start": round(t, 3), "end": round(t + END_LEN, 3), "cast": [], "beats": [], "end_card": True})
     total = t + END_LEN
     mix = np.zeros(int(total * SR) + SR, dtype="float32")
-    for (st, a, who) in clips:
-        i = int(st * SR); mix[i:i + len(a)] += a[: len(mix) - i]
-        if who != "Narrator":
+    for (st, a, who) in clips + [(st, x, n) for (st, x, n) in env_only]:
+        i = int(st * SR)
+        if any(a is c[1] for c in clips):
+            mix[i:i + len(a)] += a[: len(mix) - i]
+        if who != "Narrator" and (abs(a).max() > 0 if len(a) else False):
             e = env_tracks.setdefault(who, [0.0] * (int(total * ENV_RATE) + ENV_RATE))
             j = int(st * ENV_RATE)
             for k, v in enumerate(envelope(a)):
