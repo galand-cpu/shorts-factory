@@ -1,0 +1,144 @@
+{
+ "title": "Why Losing $10 Stings Twice As Hard",
+ "lines": [
+  {
+   "text": "Dropping a ten-dollar bill ruins your whole day.",
+   "view": "person",
+   "items": [
+    "sad",
+    "Where did it go?",
+    "coin"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Yet finding ten dollars just makes you smile for a second.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Quick happy boost"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your brain treats bad moments much heavier than good ones.",
+   "view": "brain",
+   "items": [
+    "amygdala",
+    "Danger focus"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Psychologists Daniel Kahneman and Amos Tversky gave this a name.",
+   "view": "icon",
+   "items": [
+    "book",
+    "Kahneman and Tversky"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They found you feel a loss twice as strong as an equal gain.",
+   "view": "title",
+   "items": [
+    "They found you feel a loss"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This trick is called loss aversion.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Loss aversion"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It kept your ancestors alive when food was scarce.",
+   "view": "timeline",
+   "items": [
+    "Past|Survival instinct",
+    "Now|Same old brain"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But today it makes you terrified to take safe risks.",
+   "view": "scale",
+   "items": [
+    "Safety",
+    "Risk",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You hold onto bad investments or bad jobs just to avoid failing.",
+   "view": "steps",
+   "items": [
+    "lock|Hold on",
+    "warning|Fear of failure"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So next time fear stops you, remember the math is rigged.",
+   "view": "brain",
+   "items": [
+    "front",
+    "Override the bias"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology tricks to hack your daily decisions.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover why your brain is wired to hate losing more than it loves winning. Learn how this ancient survival trick shapes your modern choices.",
+ "tags": [
+  "psychology",
+  "habits",
+  "brain",
+  "decisions",
+  "emotions",
+  "mind"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "loss-aversion",
+ "pillar": "decisions",
+ "slug": "why-losing-10-stings-twice-as-hard",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "loss-aversion",
+  "place": "decisions",
+  "opener": "person",
+  "cast": "lab"
+ },
+ "people": {}
+}

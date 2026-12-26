@@ -1,0 +1,152 @@
+{
+ "title": "Why You Can Skip A Day And Still Keep Your Habit",
+ "lines": [
+  {
+   "text": "You think missing one day ruins your habit.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Did I just ruin it?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Science shows a single miss changes nothing long term.",
+   "view": "brain",
+   "items": [
+    "front",
+    "Habit memory intact"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Rigid routines actually snap when stress hits hard.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Rigid habits break easily"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Flexible plans bend instead of breaking under pressure.",
+   "view": "scale",
+   "items": [
+    "Rigid",
+    "Flexible",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That is implementation intentions doing their quiet work.",
+   "view": "brain",
+   "items": [
+    "reward",
+    "Smart planning"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Missing a single day of a habit does not significantly impair automaticity.",
+   "view": "title",
+   "items": [
+    "Missing a single day of a"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Lally found that consistency matters less than total repetition over time.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Lally found that consistency matters les"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch about your backup plans.",
+   "view": "question",
+   "items": [
+    "What is your backup plan?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Gollwitzer proved flexible rules survive high stress conditions much better.",
+   "view": "icon",
+   "items": [
+    "target",
+    "Flexible rules win"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So stop stressing over one tiny slip up today.",
+   "view": "person",
+   "items": [
+    "happy",
+    "I can relax now"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Just bounce right back to your routine tomorrow.",
+   "view": "steps",
+   "items": [
+    "cross|Miss",
+    "arrow|Reset",
+    "check|Grow"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology tips that make sense.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover why missing a single day of your habit does not ruin your long term progress. Learn how psychological flexibility beats rigid routines every time.",
+ "tags": [
+  "habits",
+  "psychology",
+  "consistency",
+  "flexibility",
+  "mind",
+  "growth"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "why-morning-routines-are-overrated",
+ "pillar": "habits",
+ "slug": "why-you-can-skip-a-day-and-still-keep-your-habit",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "why-morning-routines-are-overrated",
+  "place": "habits",
+  "opener": "person",
+  "cast": "lab"
+ },
+ "people": {}
+}

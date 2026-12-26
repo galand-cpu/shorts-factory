@@ -310,5 +310,21 @@
 "pillar": "future cities",
 "form": "short",
 "title": "The Secret Cost of Smart Cities"
+},
+{
+"brand": "lab",
+"date": "2026-12-26",
+"topic": "loss-aversion",
+"pillar": "decisions",
+"form": "short",
+"title": "Why Losing $10 Stings Twice As Hard"
+},
+{
+"brand": "lab",
+"date": "2026-12-26",
+"topic": "why-morning-routines-are-overrated",
+"pillar": "habits",
+"form": "short",
+"title": "Why You Can Skip A Day And Still Keep Your Habit"
 }
 ]
