@@ -5,13 +5,13 @@
       "name": "Notice the Mind",
       "handle": "noticethemind",
       "niche": "psychology",
-      "sub_niche": "psychology, human behaviour, relationships, emotional intelligence, manipulation awareness and personal psychology",
+      "sub_niche": "body language and nonverbal communication, dark psychology awareness, human behaviour analysis, interpersonal psychology, psychological self-defense, social dominance and status, evolutionary psychology",
       "keywords": [
-        "psychology facts",
-        "cognitive bias",
+        "body language psychology",
+        "dark psychology",
         "human behavior",
-        "psychology tricks",
-        "why your brain"
+        "manipulation tactics",
+        "evolutionary psychology"
       ],
       "relevance": [
         "psychology",
@@ -35,7 +35,20 @@
         "toxic",
         "trauma",
         "personality",
-        "social"
+        "social",
+        "body language",
+        "nonverbal",
+        "eye contact",
+        "posture",
+        "deception",
+        "persuasion",
+        "dominance",
+        "status",
+        "power",
+        "confidence",
+        "evolutionary",
+        "influence",
+        "intimidation"
       ],
       "music_queries": [
         "lofi",
@@ -52,12 +65,13 @@
       "attach_music": true,
       "research": {
         "youtube": [
-          "psychology facts",
+          "body language psychology",
+          "dark psychology awareness",
           "manipulation tactics psychology",
-          "emotional intelligence",
-          "relationship psychology",
           "human behavior psychology",
-          "dark psychology awareness"
+          "social dominance psychology",
+          "evolutionary psychology facts",
+          "how to spot manipulation"
         ],
         "stackexchange": [
           "psychology"
@@ -70,7 +84,14 @@
           "Cognitive bias",
           "Dark triad",
           "Impostor syndrome",
-          "Manipulation (psychology)"
+          "Manipulation (psychology)",
+          "Body language",
+          "Nonverbal communication",
+          "Deception",
+          "Evolutionary psychology",
+          "Dominance hierarchy",
+          "Social influence",
+          "Persuasion"
         ],
         "news": [
           "psychology study behavior",

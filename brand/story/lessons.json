@@ -10,39 +10,45 @@
    "id": "mind-reading",
    "name": "Mind reading",
    "fact": "We often treat a guess about what someone thinks of us as if it were a fact. Asking them beats guessing.",
-   "source": "Beck's cognitive therapy, common thinking errors"
+   "source": "Beck's cognitive therapy, common thinking errors",
+   "cat": "interpersonal"
   },
   {
    "id": "spotlight",
    "name": "The spotlight effect",
    "fact": "People overestimate how much others notice their looks and mistakes.",
-   "source": "Gilovich, Medvec & Savitsky (2000)"
+   "source": "Gilovich, Medvec & Savitsky (2000)",
+   "cat": "interpersonal"
   },
   {
    "id": "liking-gap",
    "name": "The liking gap",
    "fact": "After a conversation with someone new, people tend to underestimate how much the other person liked them.",
    "source": "Boothby et al. (2018)",
-   "study": "Researchers let strangers talk, then asked how much they liked the other person and how much they thought the other person liked them. On average people guessed too low. It showed up after short and long conversations and lasted for months among college dorm mates."
+   "study": "Researchers let strangers talk, then asked how much they liked the other person and how much they thought the other person liked them. On average people guessed too low. It showed up after short and long conversations and lasted for months among college dorm mates.",
+   "cat": "interpersonal"
   },
   {
    "id": "transparency",
    "name": "The illusion of transparency",
    "fact": "We overestimate how visible our feelings, such as nervousness, are to other people.",
    "source": "Gilovich, Savitsky & Medvec (1998); Savitsky & Gilovich (2003)",
-   "study": "In one study people gave short speeches; they thought they looked more nervous than others rated them. In a second one, speakers who were told about the illusion beforehand gave speeches rated better by themselves and by observers."
+   "study": "In one study people gave short speeches; they thought they looked more nervous than others rated them. In a second one, speakers who were told about the illusion beforehand gave speeches rated better by themselves and by observers.",
+   "cat": "body"
   },
   {
    "id": "confirmation",
    "name": "Confirmation bias",
    "fact": "Once we believe something, we notice what fits and skip what doesn't. Looking for one thing that would prove you wrong helps.",
-   "source": "Nickerson (1998) review"
+   "source": "Nickerson (1998) review",
+   "cat": "behavior"
   },
   {
    "id": "attribution",
    "name": "The fundamental attribution error",
    "fact": "When others slip up we blame their character; when we slip up we blame the situation.",
-   "source": "Ross (1977); Jones & Nisbett (1971)"
+   "source": "Ross (1977); Jones & Nisbett (1971)",
+   "cat": "behavior"
   },
   {
    "id": "planning",
@@ -73,7 +79,8 @@
    "id": "bystander",
    "name": "Diffusion of responsibility",
    "fact": "When many people could help, each one can feel less responsible. Asking one specific person makes help more likely.",
-   "source": "Darley & Latane (1968)"
+   "source": "Darley & Latane (1968)",
+   "cat": "behavior"
   },
   {
    "id": "sunk-cost",
@@ -91,13 +98,15 @@
    "id": "pluralistic",
    "name": "Pluralistic ignorance",
    "fact": "Everyone can privately disagree while thinking they are the only one, because nobody says it.",
-   "source": "Prentice & Miller (1993)"
+   "source": "Prentice & Miller (1993)",
+   "cat": "behavior"
   },
   {
    "id": "negativity",
    "name": "Negativity bias",
    "fact": "Bad moments usually hit harder and stick longer than good ones of the same size.",
-   "source": "Baumeister et al. (2001)"
+   "source": "Baumeister et al. (2001)",
+   "cat": "evolutionary"
   },
   {
    "id": "false-consensus",
@@ -109,19 +118,22 @@
    "id": "reactance",
    "name": "Reactance",
    "fact": "When people feel their freedom is being taken away, they want the forbidden option more. Offering a choice works better than an order.",
-   "source": "Brehm (1966)"
+   "source": "Brehm (1966)",
+   "cat": "self-defense"
   },
   {
    "id": "foot-in-door",
    "name": "Foot in the door",
    "fact": "People who agree to a small request are more likely to agree to a bigger one later. Noticing it helps you say no.",
-   "source": "Freedman & Fraser (1966)"
+   "source": "Freedman & Fraser (1966)",
+   "cat": "self-defense"
   },
   {
    "id": "anchoring",
    "name": "Anchoring",
    "fact": "The first number we hear pulls our later guesses toward it, even when it means little.",
-   "source": "Tversky & Kahneman (1974)"
+   "source": "Tversky & Kahneman (1974)",
+   "cat": "self-defense"
   },
   {
    "id": "change-blind",
@@ -145,13 +157,15 @@
    "id": "halo",
    "name": "The halo effect",
    "fact": "One good quality, such as good looks or confidence, makes us assume other good qualities.",
-   "source": "Thorndike (1920); Nisbett & Wilson (1977)"
+   "source": "Thorndike (1920); Nisbett & Wilson (1977)",
+   "cat": "behavior"
   },
   {
    "id": "ben-franklin",
    "name": "The Ben Franklin effect",
    "fact": "Doing someone a small favour can make us like them more.",
-   "source": "Jecker & Landy (1969)"
+   "source": "Jecker & Landy (1969)",
+   "cat": "interpersonal"
   },
   {
    "id": "beautiful-mess",
@@ -181,7 +195,8 @@
    "id": "naive-realism",
    "name": "Naive realism",
    "fact": "We feel we see the world as it is, so people who disagree seem uninformed or biased.",
-   "source": "Ross & Ward (1996)"
+   "source": "Ross & Ward (1996)",
+   "cat": "interpersonal"
   },
   {
    "id": "if-then",
@@ -217,7 +232,8 @@
    "id": "mere-exposure",
    "name": "Familiar feels good",
    "fact": "We tend to like things more simply because we have seen them before.",
-   "source": "Zajonc (1968)"
+   "source": "Zajonc (1968)",
+   "cat": "interpersonal"
   },
   {
    "id": "endowment",
@@ -235,13 +251,294 @@
    "id": "leading-question",
    "name": "A question can change a memory",
    "fact": "The wording of a question can change what people remember about something they saw.",
-   "source": "Loftus & Palmer (1974)"
+   "source": "Loftus & Palmer (1974)",
+   "cat": "dark"
   },
   {
    "id": "unseen",
    "name": "Looking is not seeing",
    "fact": "When we concentrate hard on one thing, we can miss something obvious right in front of us.",
    "source": "Simons & Chabris (1999)"
+  },
+  {
+   "id": "lie-cues",
+   "name": "Spotting lies",
+   "fact": "In studies people catch lies only a little better than a coin flip, about 54 percent. No single sign, like looking away, reliably means someone is lying.",
+   "source": "Bond & DePaulo 2006, meta-analysis of 206 studies",
+   "cat": "body"
+  },
+  {
+   "id": "mehrabian-myth",
+   "name": "The 93 percent myth",
+   "fact": "The famous claim that 93 percent of communication is body language and tone comes from small studies of single words about feelings. It does not mean words barely matter in normal talk.",
+   "source": "Mehrabian & Wiener 1967; Mehrabian & Ferris 1967",
+   "cat": "body"
+  },
+  {
+   "id": "duchenne",
+   "name": "The real smile",
+   "fact": "A genuine smile usually also tightens the muscles around the eyes, making crinkles at the corners. A polite smile often moves only the mouth.",
+   "source": "Ekman, Davidson & Friesen 1990, the Duchenne smile",
+   "cat": "body"
+  },
+  {
+   "id": "gaze-listening",
+   "name": "Who looks at whom",
+   "fact": "In conversation people tend to look at the other person more while listening than while speaking; speakers often glance away while they think.",
+   "source": "Kendon 1967; Argyle & Cook 1976, gaze research",
+   "cat": "body"
+  },
+  {
+   "id": "chameleon",
+   "name": "The mirror effect",
+   "fact": "People often copy the posture and gestures of the person they talk to without noticing, and being subtly mimicked tends to make people like the mimicker more.",
+   "source": "Chartrand & Bargh 1999, the chameleon effect",
+   "cat": "body"
+  },
+  {
+   "id": "thin-slices",
+   "name": "Judged in seconds",
+   "fact": "People form surprisingly consistent impressions of someone from just a few seconds of silent video, and those snap judgments often match judgments made after much longer.",
+   "source": "Ambady & Rosenthal 1993, thin slices",
+   "cat": "body"
+  },
+  {
+   "id": "face-100ms",
+   "name": "The 100 millisecond face",
+   "fact": "People make judgments of how trustworthy a face looks after seeing it for about a tenth of a second, and more time mostly makes them more confident, not different.",
+   "source": "Willis & Todorov 2006",
+   "cat": "body"
+  },
+  {
+   "id": "gaslighting",
+   "name": "Gaslighting",
+   "fact": "Gaslighting is manipulation that makes a person doubt their own memory or perception, for example by repeatedly denying things that happened. Writing things down helps you trust your own record.",
+   "source": "Sweet 2019, American Sociological Review",
+   "cat": "dark"
+  },
+  {
+   "id": "love-bombing",
+   "name": "Love bombing",
+   "fact": "Love bombing means showering someone with too much attention and praise very early to gain influence over them; studies link it to narcissistic traits. Healthy closeness usually grows slowly.",
+   "source": "Strutzenberg et al. 2017",
+   "cat": "dark"
+  },
+  {
+   "id": "door-in-face",
+   "name": "The door in the face",
+   "fact": "Asking for something big first, then a smaller thing, makes people more likely to agree to the smaller thing, because the second ask feels like a compromise.",
+   "source": "Cialdini et al. 1975",
+   "cat": "dark"
+  },
+  {
+   "id": "scarcity",
+   "name": "Only two left",
+   "fact": "Things seem more valuable when they look scarce or limited. In one study people rated the same cookies as better when the jar held only two instead of ten.",
+   "source": "Worchel, Lee & Adewole 1975",
+   "cat": "dark"
+  },
+  {
+   "id": "dark-triad",
+   "name": "The dark triad",
+   "fact": "Psychologists study three linked traits, narcissism, Machiavellianism and psychopathy, called the dark triad. People high in them are more likely to use manipulation and deception.",
+   "source": "Paulhus & Williams 2002",
+   "cat": "dark"
+  },
+  {
+   "id": "reciprocity",
+   "name": "The favour trap",
+   "fact": "A small unasked-for favour makes people feel they owe something back. In one study people bought more raffle tickets from someone who had given them a free drink.",
+   "source": "Regan 1971; Cialdini, Influence",
+   "cat": "dark"
+  },
+  {
+   "id": "low-ball",
+   "name": "The low-ball trick",
+   "fact": "Once people agree to a deal, they often stick with it even when the price or terms quietly get worse, because they already committed.",
+   "source": "Cialdini et al. 1978",
+   "cat": "dark"
+  },
+  {
+   "id": "actor-observer",
+   "name": "Actor and observer",
+   "fact": "We tend to explain our own actions by the situation (I was tired) but other people's actions by their character (he is lazy).",
+   "source": "Jones & Nisbett 1971",
+   "cat": "behavior"
+  },
+  {
+   "id": "self-serving",
+   "name": "Wins are mine, losses are luck",
+   "fact": "People tend to credit their successes to themselves and blame their failures on outside circumstances.",
+   "source": "Miller & Ross 1975; Mezulis et al. 2004 meta-analysis",
+   "cat": "behavior"
+  },
+  {
+   "id": "hostile-attribution",
+   "name": "Reading attacks into accidents",
+   "fact": "Some people tend to read neutral or unclear actions, like a bump in a hallway, as deliberate hostility, and this habit is linked with more aggression.",
+   "source": "Dodge 1980, hostile attribution bias",
+   "cat": "behavior"
+  },
+  {
+   "id": "conformity",
+   "name": "Going with the group",
+   "fact": "When others all give the same wrong answer, many people go along at least some of the time. In Asch's line studies about three quarters conformed at least once.",
+   "source": "Asch 1951, 1956",
+   "cat": "behavior"
+  },
+  {
+   "id": "loss-aversion",
+   "name": "Losses hit harder",
+   "fact": "Losing something tends to feel about twice as strong as gaining the same thing, which shapes many choices.",
+   "source": "Kahneman & Tversky 1979, prospect theory",
+   "cat": "behavior"
+  },
+  {
+   "id": "fundamental-need",
+   "name": "Liked back",
+   "fact": "We tend to like people who show they like us, so showing genuine interest is one of the quickest ways to be liked.",
+   "source": "Backman & Secord 1959; reciprocal liking research",
+   "cat": "behavior"
+  },
+  {
+   "id": "pratfall",
+   "name": "The pratfall effect",
+   "fact": "A person who seems very competent can become more likable after a small, harmless blunder, because it makes them feel more human.",
+   "source": "Aronson, Willerman & Floyd 1966",
+   "cat": "interpersonal"
+  },
+  {
+   "id": "similarity",
+   "name": "Birds of a feather",
+   "fact": "People are drawn to others who share their attitudes and values, more than to opposites.",
+   "source": "Byrne 1971, the similarity-attraction effect",
+   "cat": "interpersonal"
+  },
+  {
+   "id": "good-news",
+   "name": "How you hear good news",
+   "fact": "Answering a friend's good news with real enthusiasm and questions strengthens the relationship more than a flat 'nice'.",
+   "source": "Gable et al. 2004, active-constructive responding",
+   "cat": "interpersonal"
+  },
+  {
+   "id": "follow-up",
+   "name": "Ask one more question",
+   "fact": "People who ask more follow-up questions in conversation are liked more by their partners.",
+   "source": "Huang et al. 2017, Journal of Personality and Social Psychology",
+   "cat": "interpersonal"
+  },
+  {
+   "id": "36-questions",
+   "name": "Closeness by questions",
+   "fact": "Strangers who took turns answering gradually more personal questions felt much closer after 45 minutes than pairs who made small talk.",
+   "source": "Aron et al. 1997",
+   "cat": "interpersonal"
+  },
+  {
+   "id": "inoculation",
+   "name": "The manipulation vaccine",
+   "fact": "Learning how a manipulation trick works before you meet it makes you better at resisting it, like a vaccine for the mind.",
+   "source": "McGuire 1961; Roozenbeek & van der Linden 2019",
+   "cat": "self-defense"
+  },
+  {
+   "id": "time-pressure",
+   "name": "Rushed brains",
+   "fact": "When people are rushed or distracted they judge a message by quick cues, like confidence or popularity, instead of the actual arguments. Slowing down protects you.",
+   "source": "Petty & Cacioppo 1986, elaboration likelihood model",
+   "cat": "self-defense"
+  },
+  {
+   "id": "thats-not-all",
+   "name": "That's not all",
+   "fact": "Adding a bonus or lowering the price before the buyer even answers makes people more likely to buy, so a sudden extra offer is a moment to pause.",
+   "source": "Burger 1986",
+   "cat": "self-defense"
+  },
+  {
+   "id": "broken-record",
+   "name": "Saying no without excuses",
+   "fact": "Long explanations give a pushy person more to argue with. A short, calm, repeated no is a common assertiveness technique taught by therapists.",
+   "source": "Assertiveness training; Smith 1975, When I Say No, I Feel Guilty",
+   "cat": "self-defense"
+  },
+  {
+   "id": "authority",
+   "name": "The uniform effect",
+   "fact": "People obey authority signals like uniforms and titles even when the request is odd. Asking what the person really knows protects you.",
+   "source": "Milgram 1963; Bickman 1974",
+   "cat": "self-defense"
+  },
+  {
+   "id": "power-pose",
+   "name": "The power pose myth",
+   "fact": "The claim that standing like a superhero for two minutes changes your hormones failed to replicate. Such poses may only slightly change how powerful you feel.",
+   "source": "Ranehill et al. 2015; Carney 2016",
+   "cat": "dominance"
+  },
+  {
+   "id": "prestige",
+   "name": "Two kinds of status",
+   "fact": "Research describes two routes to status: dominance, based on fear, and prestige, based on respect for skill. Both can work, but prestige makes people want to learn from you.",
+   "source": "Henrich & Gil-White 2001; Cheng et al. 2013",
+   "cat": "dominance"
+  },
+  {
+   "id": "low-voice",
+   "name": "The lower voice",
+   "fact": "In studies, people tend to choose candidates with lower-pitched voices as leaders and see them as stronger, even with the same words.",
+   "source": "Klofstad, Anderson & Peters 2012",
+   "cat": "dominance"
+  },
+  {
+   "id": "confidence-status",
+   "name": "Confidence looks like skill",
+   "fact": "Overconfident people are often given more status by a group, because confidence is easily mistaken for competence.",
+   "source": "Anderson et al. 2012, Journal of Personality and Social Psychology",
+   "cat": "dominance"
+  },
+  {
+   "id": "calm-power",
+   "name": "Speaking first",
+   "fact": "In new groups, people who speak first and most often tend to be seen as leaders, even when their ideas are not better.",
+   "source": "Mullen, Salas & Driskell 1989, the babble effect",
+   "cat": "dominance"
+  },
+  {
+   "id": "social-pain",
+   "name": "Rejection hurts",
+   "fact": "Being left out, even in a simple ball-tossing game with strangers, activates brain areas that overlap with those involved in physical pain.",
+   "source": "Eisenberger, Lieberman & Williams 2003, Cyberball",
+   "cat": "evolutionary"
+  },
+  {
+   "id": "snake-detection",
+   "name": "Spotting snakes",
+   "fact": "Adults and even young children find a snake in a set of pictures faster than a flower or frog, which researchers think reflects an old survival alarm.",
+   "source": "LoBue & DeLoache 2008",
+   "cat": "evolutionary"
+  },
+  {
+   "id": "dunbar",
+   "name": "The 150 friends limit",
+   "fact": "People tend to keep only about 150 stable, meaningful relationships, a limit some researchers link to the size of the human brain.",
+   "source": "Dunbar 1992, Dunbar's number",
+   "cat": "evolutionary"
+  },
+  {
+   "id": "smoke-detector",
+   "name": "The smoke detector brain",
+   "fact": "Anxiety often raises false alarms because, for our ancestors, a false alarm was cheap and a missed danger could be deadly.",
+   "source": "Nesse 2001, the smoke detector principle",
+   "cat": "evolutionary"
+  },
+  {
+   "id": "baby-schema",
+   "name": "Cute on purpose",
+   "fact": "Big eyes, round cheeks and a big forehead make faces look cute and make adults want to care for them, in babies, puppies and cartoons.",
+   "source": "Lorenz 1943; Glocker et al. 2009",
+   "cat": "evolutionary"
   }
  ],
  "cpf": [
