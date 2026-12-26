@@ -1,0 +1,324 @@
+[
+ {
+  "title": "From Waste Plastic to Blue Drums: The Hidden Energy Savings",
+  "angle": "Show how recycling plastic waste into large blue drums dramatically cuts energy use and CO₂ emissions, turning trash into a high‑value industrial container.",
+  "why": "E1 has 2.96 M views and E7 1.74 M views, proving strong audience interest in recycling transformations and their environmental impact right now.",
+  "audience": "Sustainability managers, procurement officers, and eco‑conscious engineers looking for greener packaging solutions.",
+  "hooks": [
+   "Watch a trash bag turn into a massive drum in seconds!",
+   "Did you know recycling saves enough energy to power a small city?"
+  ],
+  "story": "Follow the journey from collected plastic waste, through shredding, melting, injection molding, to the finished blue drum, highlighting energy‑saving stats along the way.",
+  "format": "Fast‑cut vertical timelapse with on‑screen energy‑saving graphics and voice‑over narration.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "From waste plastic to large blue drums! ♻️💙 A fascinating recycling process!",
+    "url": "https://www.youtube.com/watch?v=31OLJ2t0PpU",
+    "date": "2026-11-30",
+    "metrics_verified": {
+     "viewCount": 2962386,
+     "likeCount": 26655,
+     "commentCount": 111
+    }
+   },
+   {
+    "id": "E7",
+    "source": "youtube",
+    "title": "Most Satisfying Process of Recycle plastic into blue drum 😮 #manufacturing #oddlysatisfying",
+    "url": "https://www.youtube.com/watch?v=ZLZwfBpe1qM",
+    "date": "2026-12-12",
+    "metrics_verified": {
+     "viewCount": 1738996,
+     "likeCount": 5034,
+     "commentCount": 2
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 4701382,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "cpf",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 5,
+   "evidence": 9,
+   "fit": 8
+  },
+  "editor_note": "High verified demand and strong factory fit, but the recycling-transformation angle is overused and matches no checked fact.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "Inside a Motorcycle Helmet: PP vs HDPE Layers",
+  "angle": "Dissect a motorcycle helmet to reveal why polypropylene and high‑density polyethylene are paired for safety and comfort.",
+  "why": "E3 garnered 2.01 M views, indicating high curiosity about how everyday safety gear is built from polymers.",
+  "audience": "Product designers, safety engineers, and hobbyists interested in material selection for protective equipment.",
+  "hooks": [
+   "Ever wonder what protects your head at 100 km/h?",
+   "The secret is hidden in a thin plastic layer!"
+  ],
+  "story": "A step‑by‑step teardown of a helmet shows the PP outer shell, HDPE foam liner, and explains each material’s role in impact absorption.",
+  "format": "Vertical teardown video with close‑up shots, pop‑up text, and concise voice‑over.",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Motorcycle Helmet Manufacturing | From Plastic to Finished Product",
+    "url": "https://www.youtube.com/watch?v=TpbDWeRaQxs",
+    "date": "2026-12-05",
+    "metrics_verified": {
+     "viewCount": 2007506,
+     "likeCount": 20908,
+     "commentCount": 31
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2007506,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 6,
+   "evidence": 8,
+   "fit": 6
+  },
+  "editor_note": "Strong curiosity hook and views, but a helmet teardown bends the factory brief and no listed fact fits PP/HDPE helmet layers.",
+  "reason": "below 7: original 6, fit 6"
+ },
+ {
+  "title": "How Red Plastic Pellets Are Born: From Resin to Ready‑to‑Mold",
+  "angle": "Expose the pelletizing process that turns raw polymer resin into uniform red granules, the first step for every molded product.",
+  "why": "E8’s 1.28 M views demonstrate strong demand for behind‑the‑scenes looks at raw material production.",
+  "audience": "Polymer buyers, new plant operators, and students studying plastics manufacturing.",
+  "hooks": [
+   "From molten plastic to perfect pellets in under a minute!",
+   "This is where every product’s journey begins."
+  ],
+  "story": "Track resin feeding, extrusion, cooling, cutting, and packaging, highlighting temperature control and quality checks.",
+  "format": "Factory walkthrough with macro shots, on‑screen metrics, and rapid narration.",
+  "evidence": [
+   {
+    "id": "E8",
+    "source": "youtube",
+    "title": "Red Plastic Pellets Manufacturing | How Raw Plastic Granules Are Made in a Factory",
+    "url": "https://www.youtube.com/watch?v=5_9qWuKdKVM",
+    "date": "2026-12-02",
+    "metrics_verified": {
+     "viewCount": 1277749,
+     "likeCount": 5365,
+     "commentCount": 6
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1277749,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 5,
+   "evidence": 7,
+   "fit": 8
+  },
+  "editor_note": "Clean factory process with proven interest, but it is a standard pelletizing video and teaches no checked fact.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "Turning Defective Buckets into Everyday Heroes",
+  "angle": "Show how broken plastic buckets are up‑cycled into new, useful products, turning waste into value for manufacturers.",
+  "why": "E6 attracted 1.37 M views, proving audience fascination with creative recycling of defective items.",
+  "audience": "Sustainability officers, FIBC manufacturers, and small‑batch producers seeking cost‑effective material reuse.",
+  "hooks": [
+   "A broken bucket? Not a problem!",
+   "Watch it become a tool you use daily."
+  ],
+  "story": "A cracked bucket is collected, shredded, re‑granulated, and injection‑molded into a new consumer item, with before‑and‑after comparisons.",
+  "format": "Split‑screen transformation video with time‑lapse and explanatory captions.",
+  "evidence": [
+   {
+    "id": "E6",
+    "source": "youtube",
+    "title": "From defective plastic buckets to useful everyday products through recycling! ♻️🔥",
+    "url": "https://www.youtube.com/watch?v=8cQtkeSC_gI",
+    "date": "2026-12-20",
+    "metrics_verified": {
+     "viewCount": 1372000,
+     "likeCount": 9332,
+     "commentCount": 61
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1372000,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 6,
+   "original": 5,
+   "evidence": 7,
+   "fit": 7
+  },
+  "editor_note": "Proven upcycling demand and factory fit, but the angle is derivative and the regrind fact is not actually taught.",
+  "reason": "below 7: hook 6, original 5"
+ },
+ {
+  "title": "FIBC Bulk Bag Lifecycle in 60 Seconds",
+  "angle": "Map the complete 1‑ton bulk bag journey from polymer resin to shipped container, tying in recent Wikipedia interest spikes.",
+  "why": "E26 shows 135 K recent Wikipedia views on Flexible Intermediate Bulk Containers, indicating rising curiosity about bulk bag tech.",
+  "audience": "Bulk‑bag buyers, logistics managers, and engineers evaluating large‑scale packaging options.",
+  "hooks": [
+   "From resin to 1‑ton giant in one minute!",
+   "Ever wondered how a bag can hold a ton?"
+  ],
+  "story": "Start with polymer granules, show film extrusion, bag stitching, valve installation, and final loading of a ton of material.",
+  "format": "Rapid animated infographic blended with real‑world footage, narrated in a vertical video.",
+  "evidence": [
+   {
+    "id": "E26",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Flexible intermediate bulk container",
+    "url": "https://en.wikipedia.org/wiki/Flexible_intermediate_bulk_container",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "views_last_7_days": 135,
+     "daily_avg_before": 16
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 7,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "Well-suited factory story and fresh niche, but zero verified video views caps evidence and no fact matches.",
+  "reason": "below 7: relevance 6, evidence 6"
+ },
+ {
+  "title": "Snack Packets to Bench: The Plastic Waste Flip",
+  "angle": "Turn everyday snack packaging waste into a sturdy public bench, proving even the smallest plastics can become structural.",
+  "why": "E13’s 602 K views highlight audience intrigue with unconventional waste‑to‑product stories.",
+  "audience": "Architects, urban planners, and sustainability educators looking for inspiring up‑cycling case studies.",
+  "hooks": [
+   "Snack wrappers turned into a bench you can sit on!",
+   "From trash to furniture in 30 seconds."
+  ],
+  "story": "Collect snack packets, clean, shred, melt, and mold the material into a bench, emphasizing durability testing.",
+  "format": "Stop‑motion collage of packets assembling into a bench, interspersed with real‑time molding clips.",
+  "evidence": [
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "નકામા ચિપ્સ અને નમકીનના પેકેટમાંથી બને છે મજબૂત બેન્ચ! 😲♻️ | Plastic Waste to Bench",
+    "url": "https://www.youtube.com/watch?v=_d_XfXhzvkQ",
+    "date": "2026-12-02",
+    "metrics_verified": {
+     "viewCount": 602476,
+     "likeCount": 6746,
+     "commentCount": 37
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 602476,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 6,
+   "evidence": 6,
+   "fit": 7
+  },
+  "editor_note": "Strong hook and moderate demand, but snack packets are technically messy for a simple explainer and no fact fits.",
+  "reason": "below 7: original 6, evidence 6"
+ },
+ {
+  "title": "Replaceable Inserts: The Cost‑Saving Secret in Custom Molds",
+  "angle": "Explain how replaceable inserts in custom molds cut tooling expenses and lead times, using the latest industry guide.",
+  "why": "E29 is a fresh news piece on replaceable inserts, making the topic timely for buyers seeking efficiency.",
+  "audience": "Mold designers, procurement specialists, and small‑to‑mid‑size manufacturers evaluating tooling investments.",
+  "hooks": [
+   "Cut mold costs by 30% with one simple trick!",
+   "Replaceable inserts are the future of plastic tooling."
+  ],
+  "story": "Introduce a standard mold, swap in a replaceable insert, compare cycle time and cost, and show a finished part.",
+  "format": "Side‑by‑side comparison video with graphics overlay and brief expert voice‑over.",
+  "evidence": [
+   {
+    "id": "E29",
+    "source": "google_news",
+    "title": "Custom Plastic Molds with Replaceable Inserts: A Sourcing Guide - EIN News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWVJXzNSbTZ3U3EtMHRrUkRqcmx6U0dQNm83SVIxeFhobTNRZmJnRkhRRy1Xa09GQWs5REFmc2VSVFhJRnBZYmxZSFJVVDR6TFRzNzVibVl4U0tOOV9GTU9YUTMxcEROaHBLRWRpV2xhZGJ4aUdnYVFRbEVyQ0lKNENLV0Z6bTE1bWpxX0N0N0dHZzBfMW5mUUF5Q2FfYXN0LXRBdGlqOA?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 7,
+   "evidence": 6,
+   "fit": 7
+  },
+  "editor_note": "Fresh B2B angle with a good hook, but no verified audience demand and no matching checked fact.",
+  "reason": "below 7: relevance 6, evidence 6"
+ }
+]

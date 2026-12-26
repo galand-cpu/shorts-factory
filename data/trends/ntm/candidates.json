@@ -110,5 +110,61 @@
  "relationshippsychology": {
   "checked": "2026-12-25",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "thepsychologyhub": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 8,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-26"
+ },
+ "thebodylanguagecoach": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "bodylanguageexpert": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "psychologytoday": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "evolutionarypsychology": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 23,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-26"
+ },
+ "humanbehaviorinsights": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "darkpsychology101": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 683,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-26"
+ },
+ "socialpsychologyhq": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

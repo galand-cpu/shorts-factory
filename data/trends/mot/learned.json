@@ -3,11 +3,141 @@
  "accounts": [
   "moonshotmotion",
   "__blueflames",
-  "alanbecker",
-  "calmsteps"
+  "alanbecker"
  ],
- "measured": [],
- "why": [],
- "breakouts": [],
+ "measured": [
+  "breakouts: 8 Reels at 2.08-946.77x their account's usual views; compared with 19 ordinary Reels",
+  "25% of breakouts have a number in the first line vs 0% of ordinary Reels",
+  "median caption words: 7.5 on breakouts vs 4 on ordinary Reels",
+  "engagement per view: 0.066 on breakouts vs 0.063 (1.0x)",
+  "most breakouts were posted on Mon (4 of 8)"
+ ],
+ "why": [
+  {
+   "what": "Start the caption with a striking numeric fact or large figure.",
+   "why": "Big numbers create an instant sense of scale that triggers curiosity and makes the viewer wonder how the figure relates to the short, prompting a click.",
+   "apply": "Open our reels with a concise, attention‑grabbing statistic that ties to a personal‑growth theme, e.g., “Over 1 million moments of doubt…”.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Use a paradoxical or counter‑intuitive statement as the first line.",
+   "why": "When the opening line challenges expectations, the brain registers a surprise cue and seeks resolution, increasing the urge to watch the video.",
+   "apply": "Craft opening lines that flip a common belief about motivation, such as “The hardest habit to break is starting.”",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Include a slightly longer caption (around 7‑8 words) that adds context or a mini‑story.",
+   "why": "A modestly longer caption signals additional value and gives the algorithm more text to index, while still being quick enough to keep scrolling users engaged.",
+   "apply": "Add a brief, relatable sentence after the hook that expands the idea, like a one‑sentence anecdote about perseverance.",
+   "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Incorporate a direct call‑to‑action that invites tagging or sharing.",
+   "why": "Explicitly asking viewers to involve others leverages social proof and community participation, boosting shares and algorithmic reach.",
+   "apply": "End the caption with an invitation such as “Tag someone who needs this push.”",
+   "kind": "topic",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Publish the breakout‑type reels on Monday.",
+   "why": "Monday sees a spike in users seeking motivation for the week, so timely content aligns with audience intent and captures higher organic reach.",
+   "apply": "Schedule our most compelling reels for Monday mornings to match the audience’s fresh‑start mindset.",
+   "kind": "timing",
+   "label": "AI ESTIMATE from captions + numbers"
+  }
+ ],
+ "breakouts": [
+  {
+   "creator": "moonshotmotion",
+   "views": 18210221,
+   "ratio": 946.77,
+   "account_median": 19234,
+   "likes": 507887,
+   "comments": 4280,
+   "posted": "2026-11-19",
+   "url": "https://www.instagram.com/reel/Df6d-qJoO8R/",
+   "first_line": "Before you existed, 268,435,456 people had to meet"
+  },
+  {
+   "creator": "moonshotmotion",
+   "views": 8006220,
+   "ratio": 416.25,
+   "account_median": 19234,
+   "likes": 151160,
+   "comments": 251,
+   "posted": "2026-12-08",
+   "url": "https://www.instagram.com/reel/DgrXdO7oZ9y/",
+   "first_line": "When life gets heavy, don't walk away"
+  },
+  {
+   "creator": "moonshotmotion",
+   "views": 6052293,
+   "ratio": 314.67,
+   "account_median": 19234,
+   "likes": 339534,
+   "comments": 561,
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/reel/DgErhXUIVXy/",
+   "first_line": "Tag the one who held your rope"
+  },
+  {
+   "creator": "moonshotmotion",
+   "views": 3947975,
+   "ratio": 205.26,
+   "account_median": 19234,
+   "likes": 111596,
+   "comments": 661,
+   "posted": "2026-11-17",
+   "url": "https://www.instagram.com/reel/Df1ZX0Ko6O6/",
+   "first_line": "Time doesn’t wait"
+  },
+  {
+   "creator": "alanbecker",
+   "views": 1156869,
+   "ratio": 10.1,
+   "account_median": 114578,
+   "likes": 86678,
+   "comments": 271,
+   "posted": "2026-12-18",
+   "url": "https://www.instagram.com/reel/DhFtEwgBp6h/",
+   "first_line": "Eggman Meets His Match"
+  },
+  {
+   "creator": "alanbecker",
+   "views": 626755,
+   "ratio": 5.47,
+   "account_median": 114578,
+   "likes": 72928,
+   "comments": 773,
+   "posted": "2026-12-07",
+   "url": "https://www.instagram.com/reel/DgqExfBBZhm/",
+   "first_line": "12"
+  },
+  {
+   "creator": "alanbecker",
+   "views": 510054,
+   "ratio": 4.45,
+   "account_median": 114578,
+   "likes": 67594,
+   "comments": 526,
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/reel/DgGJ4Q3BL0R/",
+   "first_line": "How To: Open A Door - An Actual Short"
+  },
+  {
+   "creator": "alanbecker",
+   "views": 237778,
+   "ratio": 2.08,
+   "account_median": 114578,
+   "likes": 22651,
+   "comments": 160,
+   "posted": "2026-11-16",
+   "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
+   "first_line": "Walk Cycles - An Actual Short"
+  }
+ ],
  "note": "MEASURED = computed from Instagram's numbers; 'why' = AI ESTIMATE (it cannot see the videos)."
 }

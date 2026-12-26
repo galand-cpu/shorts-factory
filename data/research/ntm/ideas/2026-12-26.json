@@ -1,0 +1,304 @@
+[
+ {
+  "title": "The Well-Wisher's Trap",
+  "angle": "Distinguishing between genuine support and 'fake well-wishers' who use positivity to mask sabotage.",
+  "why": "E7 and E9 target the common fear of fake friends, with E7 focusing on those who 'secretly destroy you'.",
+  "audience": "People feeling uneasy about their social circle or experiencing passive-aggressive friendship.",
+  "hooks": [
+   "Why does their support feel like a trap?",
+   "3 signs your 'well-wisher' is actually destroying you."
+  ],
+  "story": "Contrast a genuine supportive reaction to success with the subtle, undermining 'compliments' used by fake friends.",
+  "format": "Split-screen comparison: Genuine Friend vs. Fake Well-Wisher.",
+  "evidence": [
+   {
+    "id": "E7",
+    "source": "youtube",
+    "title": "How to Spot Fake Well-Wishers Who Secretly Destroy You | Toxic People #Shorts | UFB Quotes",
+    "url": "https://www.youtube.com/watch?v=KkGUS-j2FLQ",
+    "date": "2026-12-19",
+    "metrics_verified": {
+     "viewCount": 37223,
+     "likeCount": 884,
+     "commentCount": 2
+    }
+   },
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "Spot A Fake Friend 😧",
+    "url": "https://www.youtube.com/watch?v=gDop43jtcYQ",
+    "date": "2026-12-19",
+    "metrics_verified": {
+     "viewCount": 22648,
+     "likeCount": 371,
+     "commentCount": 7
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 59871,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 4,
+   "evidence": 7,
+   "fit": 8
+  },
+  "editor_note": "Strong demand and hook, but the 'fake friend' angle is saturated and lacks a specific checked fact anchor.",
+  "reason": "below 7: original 4"
+ },
+ {
+  "title": "The Science of 'The Ick'",
+  "angle": "Analyzing sudden repulsion in relationships as a psychological signal rather than a random phase.",
+  "why": "E50 explores the psychology of sudden repulsion, a highly relatable and trending relationship topic.",
+  "audience": "Individuals in the early stages of dating or those experiencing sudden loss of attraction.",
+  "hooks": [
+   "Why did you suddenly feel disgusted?",
+   "Is 'the ick' a warning sign or just a phase?"
+  ],
+  "story": "Explain the psychological mechanism of sudden repulsion and whether it's a survival instinct or a cognitive glitch.",
+  "format": "Educational breakdown with rapid-cut visual examples of 'ick' triggers.",
+  "evidence": [
+   {
+    "id": "E50",
+    "source": "google_news",
+    "title": "Is ‘the ick’ a fatal flaw or just a phase? What psychology says about sudden repulsion in relationships - The Conversati",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkdldFVZRk9XTUlaMG5rOElVbHE5cEdTaURKOHZyLTJlajVIZTg0TTN2djE0YlJwd2ttQTRkYjdfYnI5UlFaSThMTlh0QnhydFdLRlBLanVybUhtcEcxOGZrSnVNc2MwN3NDbURqc0Y0N1E3eUR0VnUzMTVaZWtXeVJ3Y1ZLOXNtUlR0Z3RPT0w5ZHFOdGI1MVNRbHJRXzFmRWJZTkdxTjRjbEw2RGI5bUJNbktOZXB3dHVNT0p4OFUtb1NfYmhZSlJ3NTdhc0xq?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 3,
+   "evidence": 4,
+   "fit": 7
+  },
+  "editor_note": "Highly relatable topic but zero verified views and a saturated angle limit its publishability.",
+  "reason": "below 7: original 3, evidence 4"
+ },
+ {
+  "title": "The First-Meeting Red Flag",
+  "angle": "The danger of 'instant trust' and how manipulators use rapid rapport to bypass psychological defenses.",
+  "why": "E13 warns that winning trust in the first meeting is often a calculated move in dark psychology.",
+  "audience": "People who are 'too trusting' or prone to being manipulated by charismatic strangers.",
+  "hooks": [
+   "Why is instant trust a dangerous sign?",
+   "The 1-meeting trick manipulators use to bypass your guards."
+  ],
+  "story": "Break down the 'trust-building' phase of a manipulator, showing how they mirror and validate to create a false bond.",
+  "format": "POV scenario showing a 'too-perfect' first interaction.",
+  "evidence": [
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "Pehli MULAKAT mein trust jeetna ek chal hai. 🧠⚠️ #darkpsychology #trustissues #Mindset #shorts",
+    "url": "https://www.youtube.com/watch?v=fYGlUAYUN5I",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 10037,
+     "commentCount": 3
+    }
+   },
+   {
+    "id": "E14",
+    "source": "youtube",
+    "title": "Catch A Liar Instantly 🔥 #shorts #DarkPsychology #MindGames",
+    "url": "https://www.youtube.com/watch?v=2r16bOYW1rE",
+    "date": "2026-12-15",
+    "metrics_verified": {
+     "viewCount": 10700,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 20737,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 5,
+   "evidence": 7,
+   "fit": 8
+  },
+  "editor_note": "Directly supported by the mirror effect fact, though the manipulator narrative is common.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "The Toxicity Predictor",
+  "angle": "Identifying the specific, early behavioral markers that correlate with future violent or toxic partner behavior.",
+  "why": "E1 has 1.5M views, showing massive demand for early detection of violent partners.",
+  "audience": "People entering new relationships who want to prioritize psychological safety.",
+  "hooks": [
+   "Can you spot a toxic partner in the first month?",
+   "What are the 3 red flags that predict long-term violence?"
+  ],
+  "story": "Walk through the 'small' behaviors (like extreme jealousy or control) that are precursors to violent patterns.",
+  "format": "Checklist style video with a 'Red Flag' overlay.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "Criminal Psychologist: Spot a Toxic or Violent Partner Early | Gaurav Gill | FO599 Raj Shamani",
+    "url": "https://www.youtube.com/watch?v=Z5QqBvkm9fw",
+    "date": "2026-12-10",
+    "metrics_verified": {
+     "viewCount": 1580842,
+     "likeCount": 12613,
+     "commentCount": 521
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1580842,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 3,
+   "evidence": 9,
+   "fit": 8
+  },
+  "editor_note": "Massive proven demand but the red-flag topic is oversaturated and no checked fact covers early violence markers.",
+  "reason": "below 7: original 3"
+ },
+ {
+  "title": "The High-Status Signal",
+  "angle": "How dominance hierarchies are established nonverbally in social settings.",
+  "why": "Wikipedia pageviews for Dominance Hierarchy (E36) and Social Influence (E37) show steady interest in status dynamics.",
+  "audience": "Professionals or students wanting to understand social power and status.",
+  "hooks": [
+   "Who is actually in charge of the room?",
+   "3 nonverbal cues that signal high social status."
+  ],
+  "story": "Demonstrate the difference between 'forced' dominance and 'natural' high-status body language.",
+  "format": "Visual analysis of a group dynamic (real or staged) highlighting dominance cues.",
+  "evidence": [
+   {
+    "id": "E36",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Dominance hierarchy",
+    "url": "https://en.wikipedia.org/wiki/Dominance_hierarchy",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "views_last_7_days": 1257,
+     "daily_avg_before": 183
+    }
+   },
+   {
+    "id": "E37",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Social influence",
+    "url": "https://en.wikipedia.org/wiki/Social_influence",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "views_last_7_days": 380,
+     "daily_avg_before": 69
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 7,
+   "evidence": 4,
+   "fit": 8
+  },
+  "editor_note": "Strong fact fit and visual format, but weak proven demand and moderate relevance.",
+  "reason": "below 7: relevance 6, evidence 4"
+ },
+ {
+  "title": "The Precision Praise Method",
+  "angle": "Using specific, research-backed compliments to increase relationship satisfaction and trust.",
+  "why": "E52 highlights that specific compliments improve relationships more than generic ones.",
+  "audience": "Couples or friends looking to improve their interpersonal communication.",
+  "hooks": [
+   "Why are your compliments not working?",
+   "The 2-step formula for praise that actually builds trust."
+  ],
+  "story": "Contrast a generic compliment ('You're great') with a specific psychological compliment and explain why the latter works.",
+  "format": "Before-and-after dialogue examples.",
+  "evidence": [
+   {
+    "id": "E52",
+    "source": "google_news",
+    "title": "Specific Compliments That Improve Relationships - Psychology Today",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalBZZkZWc3FrcmlBUDFia3BDTDRMS2hJS196TEd5bWNsVnRCZ01MWkFmUHVhTmtnd2JmMGpCbmowMHBMRTZzUEJYeWdXN2RkZlM4dmViNzVpbGIwVDdzSDhRaDctMHpFZGdFdmZYek1iUmNfTDM0bC0wbS0wZ3FCVVVaSXBTRG8tbVhmcGMway1yNElzXy1zQ01vNFVFNl82TFExOVQtbU9fWHkzeEVfdGk4Zw?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E47",
+    "source": "google_news",
+    "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most n",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMV9DOVVMLUxCR2tCeFN0MnREcGE4WmJJNkFWamlMQ1dHaW1DVnVqdWhndzlZSnUtY09weExockRqWGZGUHg2UHhDVnAxV3BxZTFpdXlxeGMyZkRrTTg0MWpFeWpVSV92SDhKS3BsMFptWDV5TkxnNlJJejhiV2xReUtSakdnRlJsak5Z0gGQAUFVX3lxTE9BX1RIVEpGdldNRTFGNnJIOXlFRjN0enc2Z1lOX0hFR2V5cC15OTVhaXlvY21RZnR2b0YwYmk0d0dFTXJTeVhudzB3bWsxQm5GZGNxVmFjNlNMU3JiODcxdjBqTGI1WkdoZlh3OXpRRm42aUZCM1d4UHY3T2NVUG93N1Z4WTBFM0YwY3BRbWlHVw?oc=5",
+    "date": "2026-12-20",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 6,
+   "original": 5,
+   "evidence": 4,
+   "fit": 7
+  },
+  "editor_note": "No matching checked fact and weak demand signals make it hard to publish.",
+  "reason": "below 7: relevance 6, hook 6, original 5, evidence 4"
+ }
+]

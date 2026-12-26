@@ -2,11 +2,98 @@
  "date": "2026-12-26",
  "accounts": [
   "alanbecker",
-  "sketchplanations",
-  "calmsteps"
+  "sketchplanations"
  ],
- "measured": [],
- "why": [],
- "breakouts": [],
+ "measured": [
+  "breakouts: 4 Reels at 2.08-10.1x their account's usual views; compared with 13 ordinary Reels",
+  "25% of breakouts open with a question vs 0% of ordinary Reels",
+  "25% of breakouts have a number in the first line vs 0% of ordinary Reels",
+  "median caption words: 5.5 on breakouts vs 3 on ordinary Reels",
+  "engagement per view: 0.109 on breakouts vs 0.066 (1.7x)",
+  "most breakouts were posted on Mon (3 of 4)"
+ ],
+ "why": [
+  {
+   "what": "Breakout captions are significantly longer (5.5 words median) than ordinary ones (3 words median), allowing for more specific context or narrative setup.",
+   "why": "Viewers are more likely to stop scrolling when a caption provides enough semantic density to trigger curiosity or recognition, whereas ultra-short captions often fail to provide a 'reason to stay' without visual cues.",
+   "apply": "Expand captions from single-word labels to 5-6 word phrases that hint at a specific psychological scenario or contradiction, such as 'The micro-expression that reveals the lie' instead of just 'Lies'.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "25% of breakouts include a number in the first line, compared to 0% of ordinary reels.",
+   "why": "Numbers create a concrete anchor and imply a structured list or quantifiable insight, which reduces cognitive load and promises a clear, digestible payoff for the viewer.",
+   "apply": "Use numbered hooks to frame psychological concepts, such as '3 signs of covert narcissism' or 'The 2-second rule in dominance displays', to signal organized, actionable knowledge.",
+   "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "25% of breakouts open with a question, while none of the ordinary reels do.",
+   "why": "Questions activate the brain's 'information gap' theory, creating an immediate need for resolution that compels the viewer to watch the video to find the answer.",
+   "apply": "Frame captions as direct challenges or diagnostic questions, like 'Do you mirror your partner?' or 'Why does he interrupt you?', to engage the viewer's self-analysis instincts.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Breakout reels show 1.7x higher engagement per view (0.109 vs 0.066) than ordinary reels.",
+   "why": "Higher engagement signals to the algorithm that the content is resonating deeply, likely because the specific framing (questions/numbers) invites active participation (comments/shares) rather than passive consumption.",
+   "apply": "Design captions that invite debate or self-reflection, prompting viewers to comment on their own experiences with the described behavior, thereby boosting the engagement metric that drives further reach.",
+   "kind": "emotion",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "75% of breakout reels were posted on Mondays, compared to a lower distribution in ordinary reels.",
+   "why": "Monday posting aligns with the start of the work week, when audiences are more likely to seek professional or social strategy insights to navigate upcoming interpersonal interactions.",
+   "apply": "Prioritize posting high-value, analytical content about workplace dynamics or social status on Mondays to capture the audience's intent to improve their social performance for the week ahead.",
+   "kind": "timing",
+   "label": "AI ESTIMATE from captions + numbers"
+  }
+ ],
+ "breakouts": [
+  {
+   "creator": "alanbecker",
+   "views": 1156869,
+   "ratio": 10.1,
+   "account_median": 114578,
+   "likes": 86678,
+   "comments": 271,
+   "posted": "2026-12-18",
+   "url": "https://www.instagram.com/reel/DhFtEwgBp6h/",
+   "first_line": "Eggman Meets His Match"
+  },
+  {
+   "creator": "alanbecker",
+   "views": 626755,
+   "ratio": 5.47,
+   "account_median": 114578,
+   "likes": 72928,
+   "comments": 773,
+   "posted": "2026-12-07",
+   "url": "https://www.instagram.com/reel/DgqExfBBZhm/",
+   "first_line": "12"
+  },
+  {
+   "creator": "alanbecker",
+   "views": 510054,
+   "ratio": 4.45,
+   "account_median": 114578,
+   "likes": 67594,
+   "comments": 526,
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/reel/DgGJ4Q3BL0R/",
+   "first_line": "How To: Open A Door - An Actual Short"
+  },
+  {
+   "creator": "alanbecker",
+   "views": 237778,
+   "ratio": 2.08,
+   "account_median": 114578,
+   "likes": 22651,
+   "comments": 160,
+   "posted": "2026-11-16",
+   "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
+   "first_line": "Walk Cycles - An Actual Short"
+  }
+ ],
  "note": "MEASURED = computed from Instagram's numbers; 'why' = AI ESTIMATE (it cannot see the videos)."
 }

@@ -201,7 +201,7 @@
   "consistent": false,
   "score": 0,
   "seed": false,
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "totalenergies": {
   "reels": 17,
@@ -221,6 +221,58 @@
  },
  "milacron": {
   "checked": "2026-12-25",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "rectorseal": {
+  "reels": 9,
+  "median_views": 1081,
+  "best_views": 11488,
+  "engagement": 0.018,
+  "followers": 13005,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-26"
+ },
+ "scsglobal": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "intertapepolymer": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "novamont": {
+  "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "repsol": {
+  "reels": 21,
+  "median_views": 337931,
+  "best_views": 1092572,
+  "engagement": 0.0022,
+  "followers": 195770,
+  "in_niche": false,
+  "consistent": true,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-26"
+ },
+ "formosaplastics": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 6,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-26"
+ },
+ "ineosstyrolution": {
+  "checked": "2026-12-26",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

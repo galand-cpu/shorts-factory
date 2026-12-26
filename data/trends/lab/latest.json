@@ -1,6 +1,6 @@
 {
  "page": "lab",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "profile": {
   "niche": "psychology",
   "sub_niche": "whiteboard psychology explainers about habits, emotions, confidence and decisions",
@@ -32,7 +32,7 @@
    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18140486410655444",
@@ -45,7 +45,7 @@
    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18118377692075898",
@@ -58,7 +58,7 @@
    "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "17935316658385596",
@@ -71,7 +71,7 @@
    "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18121145071824100",
@@ -84,7 +84,7 @@
    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18192631339412471",
@@ -97,7 +97,7 @@
    "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "17932735890429370",
@@ -110,7 +110,7 @@
    "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18064739447789706",
@@ -123,7 +123,7 @@
    "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18095478044468440",
@@ -136,7 +136,7 @@
    "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18123131236962874",
@@ -149,19 +149,19 @@
    "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
-  "pattern: From [item A] to [item B], most people [action/state] daily.",
-  "pattern: [Provocative/unexpected statement or question] regarding [object or identity].",
-  "pattern: Which [everyday item] is actually the most [extreme/dangerous] in your [environment]?",
-  "pattern: [Topic] [does/doesn't do X] or the reality of [topic].",
+  "pattern: List of common examples followed by a surprising universal truth.",
+  "pattern: A hypothetical scenario leading into a curiosity-driven question.",
+  "pattern: A provocative or shocking claim regarding a common identity or object.",
+  "pattern: A direct question about a hidden danger or truth of a common item.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "accounts": [
    "kurzgesagt",
    "asapscience"
@@ -177,38 +177,38 @@
   ],
   "why": [
    {
-    "what": "Breakouts avoid starting the first line with a question.",
-    "why": "Declarative statements establish an immediate fact or premise, creating a curiosity gap that compels the viewer to see the evidence rather than asking them to perform the mental work of answering a question.",
-    "apply": "Start psychology explainers with a bold claim about a habit or emotion instead of asking the viewer if they experience it.",
+    "what": "Start the first line with a concrete number or statistic that quantifies the topic.",
+    "why": "Numbers create an instant sense of specificity and authority, triggering the brain's desire for concrete information and making the hook feel news‑worthy.",
+    "apply": "Begin our psychology reels with data‑driven statements like \"90% of people underestimate how habits shape decisions\" to draw viewers in immediately.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakouts incorporate specific numerical values in the opening line.",
-    "why": "Numbers provide concrete scale and a sense of authority, making the subject matter feel more tangible and surprising.",
-    "apply": "Use specific statistics or quantified psychological effects in the first sentence to anchor the topic in reality.",
+    "what": "Address the viewer directly with \"you\" in the opening line.",
+    "why": "Second‑person language personalizes the content, making the audience feel spoken to and increasing perceived relevance, which boosts click‑through.",
+    "apply": "Frame our captions as \"You can rewire confidence in just 5 minutes a day\" to make the viewer feel the advice is meant for them.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakouts frequently use second-person pronouns or inclusive collective terms.",
-    "why": "Directly addressing the viewer or grouping them into a collective experience increases personal relevance and relatability.",
-    "apply": "Frame insights on confidence and decisions as something 'you' or 'we' experience daily to increase personal stakes.",
-    "kind": "emotion",
+    "what": "Pose a curiosity‑driving question or paradox that challenges common assumptions.",
+    "why": "Questions create an information gap; the brain experiences a mild tension that it resolves by watching the video, leveraging the curiosity loop.",
+    "apply": "Use prompts like \"What if your emotions are actually shortcuts for better decisions?\" to spark intrigue before the explainer begins.",
+    "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakouts utilize significantly longer captions than ordinary posts.",
-    "why": "Extended text provides additional context and primes the viewer's interest, increasing the perceived value of the content before they watch.",
-    "apply": "Expand captions to provide a deeper theoretical explanation of the psychological mechanism being illustrated.",
-    "kind": "format",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Breakouts are consistently published on Sundays.",
-    "why": "Viewers may be more inclined to consume educational and reflective content during a day associated with leisure and preparation for the week.",
-    "apply": "Schedule the most complex whiteboard explainers for Sunday to align with a more reflective viewer mindset.",
+    "what": "Publish breakout‑type reels on Sundays.",
+    "why": "Sunday shows the highest breakout frequency, likely because users have more leisure time and the platform’s algorithm favors fresh content during peak weekend activity.",
+    "apply": "Schedule our highest‑potential psychology reels for Sunday evenings to capture the weekend audience surge.",
     "kind": "timing",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Write longer, information‑rich captions (≈35 words) that expand on the hook.",
+    "why": "Extended captions provide context, reinforce the hook, and increase dwell time, which the algorithm interprets as higher engagement value.",
+    "apply": "Add a concise but detailed caption that outlines the key psychological principle we’ll explore, staying around 30‑40 words.",
+    "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    }
   ],

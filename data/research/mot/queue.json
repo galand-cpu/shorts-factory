@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "id": "R5f63ccf6",
+  "date": "2026-12-26",
+  "title": "The Risk Tax",
+  "angle": "Frame the lack of risk as a hidden cost that prevents freedom.",
+  "hooks": [
+   "The biggest risk is taking none.",
+   "Freedom is paid for in discomfort."
+  ],
+  "story": "A figure stays inside a small, safe circle where it's raining; they take one terrifying step into the unknown, and the rain stops, revealing a vast landscape.",
+  "format": "Atmospheric animation focusing on the contrast between the 'safe' gray zone and the 'risky' colorful world.",
+  "audience": "Risk-averse individuals who feel trapped in their current situation.",
+  "lesson": "fear-along",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 8,
+   "evidence": 9,
+   "fit": 9
+  },
+  "sources": [
+   "https://www.youtube.com/watch?v=_KUWh6nx2ow",
+   "https://www.youtube.com/watch?v=OJBWUSpkjlk"
+  ]
+ }
+]

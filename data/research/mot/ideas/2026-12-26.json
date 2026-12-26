@@ -1,0 +1,318 @@
+[
+ {
+  "title": "The Motivation Lie",
+  "angle": "Contrast the temporary nature of motivation with the permanent nature of discipline to show why consistency wins.",
+  "why": "E8 and E3 emphasize that motivation fades while discipline wins, with E8 gaining over 10M views.",
+  "audience": "People who start projects with excitement but quit after a few weeks.",
+  "hooks": [
+   "Motivation lasts 24 hours. Discipline lasts a lifetime.",
+   "The most dangerous feeling is 'feeling motivated'."
+  ],
+  "story": "A stick figure is propelled by a giant rocket (motivation) that explodes quickly, leaving them stranded until they start walking step-by-step (discipline) to reach the goal.",
+  "format": "Wordless stick-figure animation with a contrasting sound design (loud explosion vs. steady heartbeat).",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "date": "2026-12-13",
+    "metrics_verified": {
+     "viewCount": 46263457,
+     "likeCount": 258666,
+     "commentCount": 2298
+    }
+   },
+   {
+    "id": "E8",
+    "source": "youtube",
+    "title": "Motivation vs. Discipline: Why 100% Fades & Consistency Wins #discipline #motivation #shorts",
+    "url": "https://www.youtube.com/watch?v=PcyNNoeJ_Os",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 10632276,
+     "likeCount": 44916,
+     "commentCount": 356
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 56895733,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 10,
+   "fit": 7
+  },
+  "editor_note": "Strong evidence and clear visual contrast, but the rocket explosion clashes with the page's quiet tone.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Crowd's Comfort",
+  "angle": "Challenge the safety of following the majority by framing it as a path to mediocrity.",
+  "why": "E12 and E14 both highlight the danger of blindly following the crowd, with E12 reaching 8M+ views.",
+  "audience": "Individuals feeling pressured to fit in or follow traditional, unfulfilling paths.",
+  "hooks": [
+   "The safest path is the most dangerous.",
+   "99% are walking toward a dead end."
+  ],
+  "story": "A massive line of stick figures walks off a cliff in unison; one figure stops, turns around, and finds a hidden staircase leading upward.",
+  "format": "Minimalist animation showing a sea of identical figures vs. one distinct individual.",
+  "evidence": [
+   {
+    "id": "E12",
+    "source": "youtube",
+    "title": "Don't Follow The Crowd #shorts #discipline #consistency #motivation #inspiration #foryou #mindset",
+    "url": "https://www.youtube.com/watch?v=5RD3SvHqHPw",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 8130479,
+     "likeCount": 56036,
+     "commentCount": 252
+    }
+   },
+   {
+    "id": "E14",
+    "source": "youtube",
+    "title": "Don't Blindly Follow the Crowd",
+    "url": "https://www.youtube.com/watch?v=wRMh-jqy6ws",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 6891485,
+     "likeCount": 55004,
+     "commentCount": 521
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 15021964,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 5,
+   "evidence": 8,
+   "fit": 8
+  },
+  "editor_note": "Classic metaphor that translates well to the format, though the crowd scene is a common trope.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "The Zero Rescue Policy",
+  "angle": "Shift the perspective from waiting for help to embracing radical self-reliance.",
+  "why": "E10 has nearly 10M views focusing on the theme 'Nobody Is Coming To Save You'.",
+  "audience": "People feeling stuck or waiting for the 'right opportunity' or person to help them.",
+  "hooks": [
+   "0% of your goals will be achieved for you.",
+   "Stop looking for a rescue team."
+  ],
+  "story": "A stick figure sits in a deep pit looking at the sky for a rope; after a long pause, they look at the walls and start carving their own steps to climb out.",
+  "format": "Slow-paced animation focusing on the transition from hope (looking up) to action (looking at the wall).",
+  "evidence": [
+   {
+    "id": "E10",
+    "source": "youtube",
+    "title": "Nobody Is Coming To Save You #discipline #motivation #inspiration #foryou #mindset #consistency",
+    "url": "https://www.youtube.com/watch?v=6wbR7bYPXtY",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 9761326,
+     "commentCount": 1325
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 9761326,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 9,
+   "original": 7,
+   "evidence": 8,
+   "fit": 9
+  },
+  "editor_note": "Perfect quiet format fit and sharp hook, but no checked fact matches the self-rescue lesson without stretching.",
+  "reason": "no checked fact fits it (the writers never make facts up)"
+ },
+ {
+  "title": "The Effort Equalizer",
+  "angle": "Demonstrate that relentless hard work can bridge the gap created by financial or social advantages.",
+  "why": "E2 has 65M views, proving the massive appeal of the 'Hard Work Beats Money' sentiment.",
+  "audience": "Underdogs and those who feel they lack the resources to succeed.",
+  "hooks": [
+   "A 10-year head start can be beaten.",
+   "Money buys the tool, but not the skill."
+  ],
+  "story": "One figure is given a golden elevator that breaks halfway up; another figure climbs a rugged ladder, passing the broken elevator to reach the top.",
+  "format": "Split-screen animation comparing the 'fast' path (money) vs. the 'steady' path (work).",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "Hard Work Beats Money",
+    "url": "https://www.youtube.com/watch?v=vS8BYQWDlJM",
+    "date": "2026-12-14",
+    "metrics_verified": {
+     "viewCount": 65032281,
+     "likeCount": 728560,
+     "commentCount": 6637
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 65032281,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 6,
+   "evidence": 10,
+   "fit": 4
+  },
+  "editor_note": "Huge evidence but breaks the one-person, one-object rule with two figures and two conveyances.",
+  "reason": "below 7: original 6, fit 4"
+ },
+ {
+  "title": "The Reaction Gap",
+  "angle": "Use Stoic principles to show that power lies in the space between a stimulus and a response.",
+  "why": "Wikipedia pageviews for Stoicism (E21) spiked massively to 13,333 views, showing a trend in interest.",
+  "audience": "People struggling with stress, anger, or emotional reactivity.",
+  "hooks": [
+   "1,000 problems, but only one reaction.",
+   "Your power isn't in the event, but in the pause."
+  ],
+  "story": "Various chaotic objects (arrows, storms) fly toward a stick figure; instead of reacting, the figure creates a small 'pause' bubble where they calmly choose how to move.",
+  "format": "High-contrast animation with chaotic movement outside the 'pause' bubble and stillness inside.",
+  "evidence": [
+   {
+    "id": "E21",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Stoicism",
+    "url": "https://en.wikipedia.org/wiki/Stoicism",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "views_last_7_days": 13333,
+     "daily_avg_before": 1883
+    }
+   },
+   {
+    "id": "E17",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Psychological resilience",
+    "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "views_last_7_days": 578,
+     "daily_avg_before": 103
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-26",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 8,
+   "evidence": 3,
+   "fit": 5
+  },
+  "editor_note": "Weak evidence caps the score and the abstract 'pause bubble' is too complex for the minimalist style.",
+  "reason": "below 7: evidence 3, fit 5"
+ },
+ {
+  "title": "The Risk Tax",
+  "angle": "Frame the lack of risk as a hidden cost that prevents freedom.",
+  "why": "E9 and E13 link risk and discipline directly to the reward of freedom.",
+  "audience": "Risk-averse individuals who feel trapped in their current situation.",
+  "hooks": [
+   "The biggest risk is taking none.",
+   "Freedom is paid for in discomfort."
+  ],
+  "story": "A figure stays inside a small, safe circle where it's raining; they take one terrifying step into the unknown, and the rain stops, revealing a vast landscape.",
+  "format": "Atmospheric animation focusing on the contrast between the 'safe' gray zone and the 'risky' colorful world.",
+  "evidence": [
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "No risk, no freedom",
+    "url": "https://www.youtube.com/watch?v=_KUWh6nx2ow",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 10320386,
+     "likeCount": 120021,
+     "commentCount": 655
+    }
+   },
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "Discipline Now, Freedom Later",
+    "url": "https://www.youtube.com/watch?v=OJBWUSpkjlk",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 8283071,
+     "likeCount": 168816,
+     "commentCount": 2112
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 18603457,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "auto_approved",
+  "date": "2026-12-26",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 8,
+   "evidence": 9,
+   "fit": 9
+  },
+  "editor_note": "Near-perfect format fit and strong evidence, though the lead hook is a well-worn phrase.",
+  "lesson": "fear-along",
+  "lesson_name": "Bring the fear along"
+ }
+]

@@ -1,6 +1,6 @@
 {
  "page": "tmrw",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "profile": {
   "niche": "science",
   "sub_niche": "cinematic animated explainers about future technology, space and science",
@@ -32,7 +32,7 @@
    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18140486410655444",
@@ -45,7 +45,7 @@
    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18118377692075898",
@@ -58,7 +58,7 @@
    "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "17935316658385596",
@@ -71,7 +71,7 @@
    "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18121145071824100",
@@ -84,7 +84,7 @@
    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18192631339412471",
@@ -97,7 +97,7 @@
    "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "17932735890429370",
@@ -110,7 +110,7 @@
    "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18064739447789706",
@@ -123,7 +123,7 @@
    "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18095478044468440",
@@ -136,7 +136,7 @@
    "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18123131236962874",
@@ -149,19 +149,19 @@
    "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
-  "pattern: From [Example A] to [Example B], the majority of people [routine habit].",
-  "pattern: What [familiar item] is actually [extreme or dangerous characteristic]?",
-  "pattern: [Misunderstood topic] does not actually [expected outcome] as generally believed.",
-  "pattern: How many [familiar components] can [subject] [function/survive] without?",
+  "pattern: Start with a common everyday item, then reveal a surprising hidden danger.",
+  "pattern: Pose a bold, controversial question, then promise an unexpected answer.",
+  "pattern: Compare two seemingly unrelated topics, then link them with a shocking similarity.",
+  "pattern: Ask a provocative 'what if' scenario, then tease a mind‑blowing explanation.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "accounts": [
    "kurzgesagt",
    "asapscience"
@@ -177,45 +177,38 @@
   ],
   "why": [
    {
-    "what": "Opening with declarative statements or scenarios instead of direct questions.",
-    "why": "Assertions create immediate intrigue and a sense of discovery without requiring the viewer to formulate an answer first.",
-    "apply": "Start future tech explainers with a bold claim about a coming change rather than asking if the viewer is ready for it.",
+    "what": "Open the reel with a concrete number or statistic in the first line.",
+    "why": "Numbers give specificity, trigger the brain's curiosity engine, and promise a quantifiable insight that viewers feel compelled to learn more about.",
+    "apply": "Begin our science explainers with a striking figure about the topic, e.g., \"By 2050, 30% of Earth's land will be covered by solar farms...\"",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Connecting complex scientific concepts to mundane, everyday objects or universal experiences.",
-    "why": "Relatability lowers the barrier to entry for complex topics by anchoring them in the viewer's known reality.",
-    "apply": "Link cosmic phenomena or advanced physics to common household items or daily human habits.",
-    "kind": "topic",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Integrating specific numerical values or large-scale quantities into the first line.",
-    "why": "Numbers provide a concrete sense of scale and precision, which triggers curiosity and establishes authority.",
-    "apply": "Use exact astronomical figures or projected future dates to frame the scope of a scientific discovery.",
+    "what": "Address the audience directly with \"you\" in the opening sentence.",
+    "why": "Personal pronouns create a sense of conversation, making the viewer feel spoken to and increasing perceived relevance.",
+    "apply": "Frame our hooks as personal challenges or benefits, such as \"What will you see when you travel to a moon made of diamond?\"",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Using second-person pronouns to directly address the viewer.",
-    "why": "Personalization transforms a general fact into a personal relevance, increasing the emotional stake for the viewer.",
-    "apply": "Describe how future space travel or technology will specifically alter the viewer's personal existence.",
-    "kind": "hook",
+    "what": "Use longer, 30‑40 word captions that expand on the hook.",
+    "why": "A richer caption promises depth, satisfies the viewer's desire for context, and improves perceived value, leading to higher click‑through rates.",
+    "apply": "Write captions that outline the key points of the explainer, tease surprising facts, and end with a subtle call‑to‑action, staying around 35 words.",
+    "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Publishing content on Sundays.",
-    "why": "Weekend viewers typically have more cognitive bandwidth and leisure time for educational or thought-provoking content.",
-    "apply": "Schedule the most complex cinematic explainers for Sunday releases to capture a more relaxed audience.",
+    "what": "Publish breakout‑type reels on Sundays.",
+    "why": "Audience leisure time peaks on weekends, especially Sunday, giving the algorithm more opportunity to surface the content to a relaxed, scroll‑heavy audience.",
+    "apply": "Schedule our highest‑potential reels for Sunday evenings, aligning release times with peak user activity in our target regions.",
     "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Increasing the word count and detail of the accompanying caption.",
-    "why": "More descriptive text provides better context and builds a narrative bridge that primes the viewer for the video's depth.",
-    "apply": "Write more comprehensive captions that set the stage for the scientific narrative before the video begins.",
-    "kind": "format",
+    "what": "Start with a declarative statement rather than a question.",
+    "why": "Statements convey confidence and intrigue without requiring the viewer to formulate an answer, reducing cognitive load and prompting immediate interest.",
+    "apply": "Craft opening lines that assert a surprising fact or claim, e.g., \"Most of the food you eat today is engineered in a lab,\" instead of asking a question.",
+    "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    }
   ],

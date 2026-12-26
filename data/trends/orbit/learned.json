@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "accounts": [
   "pocoyo",
   "cocomelon",
@@ -14,31 +14,38 @@
  ],
  "why": [
   {
-   "what": "Focusing on relatable life struggles or humorous frustrations rather than purely sentimental or routine themes.",
-   "why": "Content that mirrors real-world challenges or common human experiences attracts a much broader audience beyond the core niche.",
-   "apply": "Frame space missions as humorous attempts to overcome cosmic versions of everyday household or parenting struggles.",
+   "what": "Shift the focus from the child's experience to the shared humorous struggles and realities of the adult audience.",
+   "why": "Relatability; parents are the primary scrollers and connect deeply with content that validates their daily lived experiences.",
+   "apply": "Create scenarios where the space crew's scientific missions encounter chaotic or relatable mishaps that mirror parenting challenges.",
    "kind": "topic",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Using curiosity-driven prompts or mystery-based statements to open the content.",
-   "why": "It creates a psychological curiosity gap that compels the viewer to stay to find the resolution.",
-   "apply": "Present scientific phenomena or space discoveries as unexpected mysteries for the crew to investigate.",
+   "what": "Lead with short, provocative questions or statements that create an immediate information gap.",
+   "why": "Curiosity; viewers feel a psychological drive to see the resolution of a mystery or a specific situation.",
+   "apply": "Frame science concepts or space discoveries as unexpected mysteries that the crew must investigate.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Prioritizing high-intensity emotions like humor, exasperation, or intense excitement.",
-   "why": "Stronger emotional triggers help content break out of the existing follower circle to reach a wider, more diverse audience.",
-   "apply": "Emphasize the dramatic or comedic reactions of the crew to unexpected or chaotic events.",
+   "what": "Prioritize punchy, high-emotion text that leans into humor or shared frustration rather than generic sentiment.",
+   "why": "Emotion; strong, brief emotional cues trigger faster identification and wider sharing among peer groups.",
+   "apply": "Use the crew to react to scientific mishaps or mission chaos in a way that feels humorous and slightly irreverent.",
    "kind": "emotion",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Aligning content with seasonal transitions or specific weekly rhythms.",
-   "why": "Tapping into collective moods or seasonal anticipation increases the immediate relevance and shareability of the post.",
-   "apply": "Connect space science or crew activities to real-world seasonal changes or the buildup to major holidays.",
+   "what": "Align content themes with immediate environmental or seasonal shifts.",
+   "why": "Timing; content that reflects the current mood or weather of the viewer feels more relevant and immediate.",
+   "apply": "Connect space or science topics to current seasonal changes or common weather patterns.",
    "kind": "timing",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Use extremely concise and direct text to set the scene.",
+   "why": "Attention; minimal text reduces cognitive load and allows the viewer to immediately grasp the context.",
+   "apply": "Keep captions to a few impactful words that establish the tone of the animation instantly.",
+   "kind": "format",
    "label": "AI ESTIMATE from captions + numbers"
   }
  ],

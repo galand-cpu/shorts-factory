@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "meta": {
   "cpf": {
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 88,
+   "data_access_expires_in_days": 87,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -22,7 +22,7 @@
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 88,
+   "data_access_expires_in_days": 87,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -39,7 +39,7 @@
    "page_key": "valid",
    "problems": [],
    "expires_in_days": "never",
-   "data_access_expires_in_days": 88,
+   "data_access_expires_in_days": 87,
    "scopes": [
     "pages_show_list",
     "business_management",
@@ -83,5 +83,5 @@
   "tmrw: Meta Page key missing (save-meta-token.ps1)",
   "orbit: Meta Page key missing (save-meta-token.ps1)"
  ],
- "notified": "2026-12-25"
+ "notified": "2026-12-26"
 }

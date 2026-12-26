@@ -1,6 +1,6 @@
 {
  "page": "cpf",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "profile": {
   "niche": "manufacturing",
   "sub_niche": "polypropylene (PP), polyethylene (PE), FIBC bulk bags, industrial packaging, plastics manufacturing, procurement and commodity markets",
@@ -17,7 +17,7 @@
   {
    "audio_id": "1218989562110740",
    "key": "1218989562110740",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Si",
    "artist": "Damian Ferrari",
    "licensed": true,
@@ -29,12 +29,12 @@
    "competitor_reels": 0,
    "seconds": 182,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "996101066655996",
    "key": "996101066655996",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Sky",
    "artist": "Jordan Olmos",
    "licensed": true,
@@ -46,12 +46,12 @@
    "competitor_reels": 0,
    "seconds": 65,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "564171319633869",
    "key": "564171319633869",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Smiling",
    "artist": "half.cool",
    "licensed": true,
@@ -63,12 +63,12 @@
    "competitor_reels": 0,
    "seconds": 136,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "1300221620592366",
    "key": "1300221620592366",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Gökdelen",
    "artist": "SIRMA",
    "licensed": true,
@@ -80,12 +80,12 @@
    "competitor_reels": 0,
    "seconds": 194,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "639014834938286",
    "key": "639014834938286",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Bounce Around",
    "artist": "Trout Recording",
    "licensed": true,
@@ -97,12 +97,12 @@
    "competitor_reels": 0,
    "seconds": 174,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "1371422301150309",
    "key": "1371422301150309",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Ghosts",
    "artist": "Summer Islands",
    "licensed": true,
@@ -114,12 +114,12 @@
    "competitor_reels": 0,
    "seconds": 61,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "1443113689829167",
    "key": "1443113689829167",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Ancestors (feat. Noir)",
    "artist": "Ecklectic Music",
    "licensed": true,
@@ -131,12 +131,12 @@
    "competitor_reels": 0,
    "seconds": 193,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "4148441648622952",
    "key": "4148441648622952",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Before It All Falls Away",
    "artist": "Auralux",
    "licensed": true,
@@ -148,12 +148,12 @@
    "competitor_reels": 0,
    "seconds": 63,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "985220530440091",
    "key": "985220530440091",
-   "score": 2.8,
+   "score": 3.4,
    "title": "Bajo La Luna",
    "artist": "Clark",
    "licensed": true,
@@ -165,12 +165,12 @@
    "competitor_reels": 0,
    "seconds": 156,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   },
   {
    "audio_id": "1000697182046081",
    "key": "1000697182046081",
-   "score": 2.8,
+   "score": 3.4,
    "title": "I Wouldn't Go There",
    "artist": "Ruby Amanfu",
    "licensed": true,
@@ -182,7 +182,7 @@
    "competitor_reels": 0,
    "seconds": 177,
    "ads_eligible": null,
-   "movement": "new"
+   "movement": "steady"
   }
  ],
  "emerging": [],
@@ -191,7 +191,7 @@
  "best_reels": [],
  "formats": [],
  "learned": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "accounts": [],
   "measured": [],
   "why": [],

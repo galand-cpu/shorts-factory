@@ -1,6 +1,6 @@
 {
  "page": "orbit",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "profile": {
   "niche": "kids animation",
   "sub_niche": "3D cartoon for kids 3-10: a space crew, songs and simple science",
@@ -33,7 +33,7 @@
    "url": "https://www.instagram.com/reel/Dfz5Q8sDxdH/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "17895934500653944",
@@ -46,7 +46,7 @@
    "url": "https://www.instagram.com/reel/DgXyM7YhTa9/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18650682778021799",
@@ -59,7 +59,7 @@
    "url": "https://www.instagram.com/reel/DezGAaFBWoX/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18099343460539459",
@@ -72,7 +72,7 @@
    "url": "https://www.instagram.com/reel/DgIOg-vhwwO/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18118456673030879",
@@ -85,7 +85,7 @@
    "url": "https://www.instagram.com/reel/DgKzU2whPt0/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18200202457392918",
@@ -98,7 +98,7 @@
    "url": "https://www.instagram.com/reel/Dgc7xJlBJ4l/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18648859054027434",
@@ -111,7 +111,7 @@
    "url": "https://www.instagram.com/reel/DgXkTjQgDxL/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "17996331930066204",
@@ -124,7 +124,7 @@
    "url": "https://www.instagram.com/reel/DgQOLoqsCm7/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "18089709914651333",
@@ -137,7 +137,7 @@
    "url": "https://www.instagram.com/reel/DgpzwayhlKu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "17914875882598915",
@@ -150,19 +150,19 @@
    "url": "https://www.instagram.com/reel/DhGJtSGs7VH/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 0 open with a question, 0 with a number, 0 speak to 'you'",
-  "pattern: State a common problem, add a humorous emoji, promise an unexpected fix.",
-  "pattern: Ask a mysterious question, include a spooky emoji, tease a surprising answer.",
-  "pattern: Mention a beloved holiday tradition, use a heart emoji, invite viewers to share love.",
-  "pattern: Confess a parenting fail, add a laughing emoji, tag relatable hashtags for community.",
+  "pattern: Relatable struggle or pain point followed by a blunt emotional reaction.",
+  "pattern: A known character or person unable to handle a specific current situation.",
+  "pattern: A positive routine or tradition defined by its emotional value or longevity.",
+  "pattern: An intriguing question or simple observation about a specific scenario.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "accounts": [
    "pocoyo",
    "cocomelon",
@@ -177,31 +177,38 @@
   ],
   "why": [
    {
-    "what": "Focusing on relatable life struggles or humorous frustrations rather than purely sentimental or routine themes.",
-    "why": "Content that mirrors real-world challenges or common human experiences attracts a much broader audience beyond the core niche.",
-    "apply": "Frame space missions as humorous attempts to overcome cosmic versions of everyday household or parenting struggles.",
+    "what": "Shift the focus from the child's experience to the shared humorous struggles and realities of the adult audience.",
+    "why": "Relatability; parents are the primary scrollers and connect deeply with content that validates their daily lived experiences.",
+    "apply": "Create scenarios where the space crew's scientific missions encounter chaotic or relatable mishaps that mirror parenting challenges.",
     "kind": "topic",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Using curiosity-driven prompts or mystery-based statements to open the content.",
-    "why": "It creates a psychological curiosity gap that compels the viewer to stay to find the resolution.",
-    "apply": "Present scientific phenomena or space discoveries as unexpected mysteries for the crew to investigate.",
+    "what": "Lead with short, provocative questions or statements that create an immediate information gap.",
+    "why": "Curiosity; viewers feel a psychological drive to see the resolution of a mystery or a specific situation.",
+    "apply": "Frame science concepts or space discoveries as unexpected mysteries that the crew must investigate.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Prioritizing high-intensity emotions like humor, exasperation, or intense excitement.",
-    "why": "Stronger emotional triggers help content break out of the existing follower circle to reach a wider, more diverse audience.",
-    "apply": "Emphasize the dramatic or comedic reactions of the crew to unexpected or chaotic events.",
+    "what": "Prioritize punchy, high-emotion text that leans into humor or shared frustration rather than generic sentiment.",
+    "why": "Emotion; strong, brief emotional cues trigger faster identification and wider sharing among peer groups.",
+    "apply": "Use the crew to react to scientific mishaps or mission chaos in a way that feels humorous and slightly irreverent.",
     "kind": "emotion",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Aligning content with seasonal transitions or specific weekly rhythms.",
-    "why": "Tapping into collective moods or seasonal anticipation increases the immediate relevance and shareability of the post.",
-    "apply": "Connect space science or crew activities to real-world seasonal changes or the buildup to major holidays.",
+    "what": "Align content themes with immediate environmental or seasonal shifts.",
+    "why": "Timing; content that reflects the current mood or weather of the viewer feels more relevant and immediate.",
+    "apply": "Connect space or science topics to current seasonal changes or common weather patterns.",
     "kind": "timing",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Use extremely concise and direct text to set the scene.",
+    "why": "Attention; minimal text reduces cognitive load and allows the viewer to immediately grasp the context.",
+    "apply": "Keep captions to a few impactful words that establish the tone of the animation instantly.",
+    "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    }
   ],
