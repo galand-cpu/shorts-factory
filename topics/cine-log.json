@@ -1794,38 +1794,30 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "can-we-mine-asteroids-for-trillion-dollar-metals",
+"brand": "ntm",
+"slug": "why-you-love-your-worst-work",
 "cam": [
 "crash",
-"zoom_in",
+"truck",
 "orbit",
 "zoom_in",
+"truck",
+"pan",
 "orbit",
 "zoom_in",
-"orbit",
-"zoom_in",
-"orbit",
-"zoom_in",
-"orbit",
-"zoom_in",
-"pull_reveal",
-"dolly_out"
+"dolly_out",
+"pan"
 ],
 "tr": [
-"iris",
-"whip",
-"iris",
-"whip",
-"iris",
-"whip",
-"iris",
-"whip",
-"iris",
-"whip",
-"smash",
+"wipe",
+"cut",
+"wipe",
+"slide",
 "dissolve",
-"iris"
+"wipe",
+"cut",
+"dissolve",
+"cut"
 ]
 }
 ]

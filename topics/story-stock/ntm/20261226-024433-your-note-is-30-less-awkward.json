@@ -1,0 +1,238 @@
+{
+ "title": "Your Note Is 30% Less Awkward",
+ "description": "You think sending a thank-you note is socially risky, but the person receiving it is actually happier than you expect. Learn the thank-you gap and how to send notes without fear.",
+ "tags": [
+  "psychology",
+  "social anxiety",
+  "thank you note",
+  "elevator",
+  "behavioral science"
+ ],
+ "hook": "You overestimate awkwardness by 30%",
+ "plot": "A viewer in an elevator worries about sending a note, learns the thank-you gap exists, and finds a simple way to check the reality.",
+ "people": {
+  "a": {
+   "name": "Eli",
+   "voice": "ntm_him",
+   "hair": "short",
+   "hair_color": 1,
+   "skin": 2,
+   "top": "blue",
+   "outfit": "plain",
+   "glasses": false,
+   "beard": false
+  },
+  "b": {
+   "name": "Tara",
+   "voice": "ntm_her",
+   "hair": "long",
+   "hair_color": 3,
+   "skin": 2,
+   "top": "green",
+   "outfit": "plain",
+   "glasses": false,
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You think that note is 30% more awkward than it is.",
+   "how": "dryly",
+   "pause": 1.3,
+   "view": "quiz",
+   "items": [
+    "It's a disaster",
+    "It's fine"
+   ],
+   "big": "How awkward?",
+   "place": "elevator",
+   "pick": 0,
+   "faces": {}
+  },
+  {
+   "who": "a",
+   "text": "My hand is shaking. This is a social crime.",
+   "how": "whispering",
+   "pause": 0.6,
+   "view": "solo",
+   "items": [],
+   "place": "elevator",
+   "focus": "a",
+   "faces": {
+    "a": "panic"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "You are in an elevator, holding a tiny thank-you note.",
+   "how": "calmly",
+   "pause": 0.2,
+   "view": "wild",
+   "items": [
+    "Homo sapiens"
+   ],
+   "big": "Elevator Dweller",
+   "place": "elevator",
+   "alone": true,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "You predict the receiver will feel awkward. They actually feel happy.",
+   "how": "explanatory",
+   "pause": 0.6,
+   "view": "split",
+   "items": [
+    "You: Awkward",
+    "Them: Happy"
+   ],
+   "place": "elevator",
+   "place2": "office",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "This is the thank-you gap. We underestimate the joy we give.",
+   "how": "clearly",
+   "pause": 0.6,
+   "view": "title",
+   "items": [
+    "Note sent",
+    "Joy received"
+   ],
+   "big": "Thank-You Gap",
+   "place": "elevator",
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "I am preparing for a lawsuit. It is just paper.",
+   "how": "panicked",
+   "pause": 0.3,
+   "view": "brain",
+   "items": [],
+   "place": "control",
+   "hat": "judge",
+   "faces": {
+    "brain": "panic"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "In one study, senders rated the awkwardness much higher than receivers did.",
+   "how": "precise",
+   "pause": 0.6,
+   "view": "cards",
+   "items": [
+    "Sender guess",
+    "Receiver feel"
+   ],
+   "big": "30% Gap",
+   "place": "elevator",
+   "faces": {
+    "brain": "thinking"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "Your brain inflates social pain to protect you from rejection.",
+   "how": "gentle",
+   "pause": 0.6,
+   "view": "head",
+   "items": [
+    "Predict pain",
+    "Inflate fear"
+   ],
+   "place": "elevator",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "The receiver is just glad you noticed their help.",
+   "how": "warmly",
+   "pause": 0.6,
+   "view": "solo",
+   "items": [],
+   "place": "office",
+   "focus": "b",
+   "faces": {
+    "b": "happy"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "So send the note. Do not wait for permission.",
+   "how": "encouraging",
+   "pause": 0.6,
+   "view": "check",
+   "items": [
+    "ok: Send it",
+    "x: Overthink"
+   ],
+   "big": "Action",
+   "place": "elevator",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "If you worry, ask: \"Did that feel awkward?\" and listen.",
+   "how": "practical",
+   "pause": 0.6,
+   "view": "phone",
+   "items": [
+    "me: awkward?",
+    "them: no, nice"
+   ],
+   "big": "Tara",
+   "typing": false,
+   "place": "elevator",
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "I was right. It was a disaster. I survived.",
+   "how": "smug",
+   "pause": 0.3,
+   "view": "end",
+   "items": [],
+   "place": "control",
+   "prop": "trophy",
+   "hat": "crown",
+   "faces": {
+    "brain": "smug"
+   }
+  }
+ ],
+ "slug": "your-note-is-30-less-awkward",
+ "editor": {
+  "hook": 8,
+  "surprise": 7,
+  "fun": 8,
+  "clear": 7,
+  "pictures": 9,
+  "fix": "The script is too long for 30s. Cut the 'Elevator Dweller' and 'Lawsuit' segments to prioritize the 'Thank-You Gap' definition and the 'Brain's' punchline, ensuring the pacing doesn't feel rushed."
+ },
+ "brand": "ntm",
+ "music": "warm",
+ "theme": 2,
+ "ingredients": {
+  "format": "wild",
+  "lesson": "thank-you",
+  "shape": "TRIAL: the brain puts the hero on trial for something small; evidence, verdict, appeal.",
+  "opener": "start by describing what the viewer is doing right now",
+  "cast": "two roommates",
+  "place": "elevator"
+ },
+ "lesson": {
+  "id": "thank-you",
+  "name": "The thank-you gap",
+  "fact": "People underestimate how happy a thank-you note makes the person who gets it, and overestimate how awkward it feels.",
+  "source": "Kumar & Epley (2018)"
+ },
+ "summary": "A viewer in an elevator worries about sending a note, learns the thank-you gap exists, and finds a simple way to check the reality.",
+ "sources": [
+  "Kumar & Epley (2018)"
+ ],
+ "writer_tries": 3
+}
