@@ -1765,32 +1765,26 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-your-brain-loves-your-old-memories",
+"brand": "tmrw",
+"slug": "can-ai-spot-diseases-faster-than-doctors",
 "cam": [
 "crane_down",
-"truck",
 "zoom_in",
-"truck",
+"orbit",
+"zoom_in",
 "crash",
-"truck",
-"zoom_in",
-"truck",
 "zoom_in",
 "pull_reveal",
 "dolly_out"
 ],
 "tr": [
-"zoom",
-"wipe",
-"zoom",
-"smash",
-"zoom",
-"wipe",
-"zoom",
-"wipe",
+"iris",
+"whip",
+"iris",
+"flash",
+"iris",
 "dissolve",
-"zoom"
+"iris"
 ]
 }
 ]
