@@ -8,7 +8,7 @@
   "created": "2026-12-25T09:06:24",
   "given_script": true,
   "ideaId": "story-why-your-brain-jumps-to-the-worst",
-  "updated": "2026-12-25T09:26:33",
+  "updated": "2026-12-25T19:05:29",
   "title": "Why Your Brain Jumps to the Worst",
   "summary": "You wait for a reply in an elevator and your Brain invents a total disaster.",
   "sources": [
@@ -28,10 +28,76 @@
   "privacy": "private",
   "publish_at": "2026-12-26T00:00:00Z",
   "ig_due": "2026-12-26T00:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-26T00:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "51791757164"
+  "media_run": "51791757164",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "4222440554715903",
+        "title": "Christmas Cheer",
+        "artist": "Mandy Madison",
+        "url": "https://www.instagram.com/reels/audio/4222440554715903/",
+        "score": 2.8,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "2260124787862624",
+        "title": "Funny Screaming Santa Is Coming shorts",
+        "artist": "Con Ech Xanh",
+        "url": "https://www.instagram.com/reels/audio/2260124787862624/",
+        "score": 2.8,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "675991622951253",
+        "title": "Back In Black",
+        "artist": "AC/DC",
+        "url": "https://www.instagram.com/reels/audio/675991622951253/",
+        "score": 2.8,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "32 fitting tracks for a 48 s voice video, mood 'curious, calm, a little playful'"
+  },
+  "ig_media_id": "18120088976030587",
+  "ig_url": "https://www.instagram.com/reel/DhZBbeLPgst/",
+  "fb_video_id": "2360845158086871",
+  "fb_url": "https://www.facebook.com/reel/2360845158086871"
 }
