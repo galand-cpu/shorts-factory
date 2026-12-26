@@ -5318,5 +5318,99 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-26",
+"title": "You do not need to see the whole path",
+"slug": "you-do-not-need-to-see-the-whole-path",
+"plot": "stairs film: You wait for certainty. / Trust builds the floor. / The ground drops. / You choose to climb. / Who is behind you now?",
+"format": "film",
+"lesson": "no-map",
+"shape": "stairs",
+"opener": "dark",
+"cast": "he",
+"place": "stairs",
+"words_said": "You wait for certainty. / Trust builds the floor. / The ground drops. / You choose to climb. / Who is behind you now?",
+"names": [
+"He"
+],
+"plot_words": [
+"behind",
+"builds",
+"certainty",
+"choose",
+"climb",
+"drops",
+"film",
+"floor",
+"ground",
+"now",
+"stairs",
+"trust",
+"wait",
+"you"
+],
+"text_words": [
+"behind",
+"builds",
+"certainty",
+"choose",
+"climb",
+"drops",
+"floor",
+"ground",
+"now",
+"trust",
+"wait",
+"you"
+]
+},
+{
+"brand": "mot",
+"date": "2026-12-26",
+"title": "What happens when you pass the torch",
+"slug": "what-happens-when-you-pass-the-torch",
+"plot": "candle film: Your spark needs room. / Pass it on. / You lose nothing by giving. / Who lit your fire first?",
+"format": "film",
+"lesson": "share-light",
+"shape": "candle",
+"opener": "dark",
+"cast": "he",
+"place": "candle",
+"words_said": "Your spark needs room. / Pass it on. / You lose nothing by giving. / Who lit your fire first?",
+"names": [
+"He"
+],
+"plot_words": [
+"candle",
+"film",
+"fire",
+"first",
+"giving",
+"lit",
+"lose",
+"needs",
+"nothing",
+"pass",
+"room",
+"spark",
+"you",
+"your"
+],
+"text_words": [
+"fire",
+"first",
+"giving",
+"lit",
+"lose",
+"needs",
+"nothing",
+"pass",
+"room",
+"spark",
+"you",
+"your"
+]
 }
 ]

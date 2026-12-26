@@ -1,0 +1,60 @@
+{
+ "slug": "you-do-not-need-to-see-the-whole-path",
+ "title": "You do not need to see the whole path",
+ "plot": "stairs film: You wait for certainty. / Trust builds the floor. / The ground drops. / You choose to climb. / Who is behind you now?",
+ "summary": "You rarely see the whole way before you start. The next step usually appears after you take the one in front of you.",
+ "description": "A short piece about starting without a map and finding the way as you move.\n\nSave this for the day you need it.",
+ "tags": [
+  "path",
+  "dark",
+  "climb",
+  "start",
+  "trust"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You wait for certainty. / Trust builds the floor. / The ground drops. / You choose to climb. / Who is behind you now?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "stairs"
+ },
+ "words": {
+  "open": "You wait for certainty.",
+  "step": "Trust builds the floor.",
+  "fall": "The ground drops.",
+  "again": "You choose to climb.",
+  "end": "Who is behind you now?"
+ },
+ "sources": [],
+ "words_said": "You wait for certainty. / Trust builds the floor. / The ground drops. / You choose to climb. / Who is behind you now?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "no-map",
+  "shape": "stairs",
+  "opener": "dark",
+  "cast": "he",
+  "place": "stairs",
+  "words_said": "You wait for certainty. / Trust builds the floor. / The ground drops. / You choose to climb. / Who is behind you now?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 7,
+  "turn": 8,
+  "hook": 8,
+  "tension": 7,
+  "reply": 9
+ },
+ "below_a_plus": true
+}
