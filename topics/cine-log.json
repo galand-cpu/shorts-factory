@@ -1792,5 +1792,42 @@
 "dissolve",
 "whip"
 ]
+},
+{
+"brand": "lab",
+"slug": "are-they-into-you-4-secret-signs",
+"cam": [
+"crane_down",
+"truck",
+"zoom_in",
+"truck",
+"push_detail",
+"truck",
+"zoom_in",
+"truck",
+"zoom_in",
+"truck",
+"crash",
+"truck",
+"zoom_in",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"flash",
+"zoom",
+"wipe",
+"dissolve",
+"zoom"
+]
 }
 ]
