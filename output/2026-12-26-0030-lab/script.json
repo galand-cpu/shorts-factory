@@ -1,0 +1,266 @@
+{
+  "title": "Why Your Brain Loves Your Old Memories",
+  "lines": [
+    {
+      "text": "Why does a random old song make your chest ache with comfort?",
+      "view": "question",
+      "items": [
+        "Why do old songs hurt so good?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you feel nostalgic, your brain lights up like a pinball machine.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Dopamine lights up"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your default mode network kicks in, flooding you with warm dopamine.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "Default network active"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A 2013 study by Batcho showed this actually boosts your positive mood.",
+      "view": "stat",
+      "items": [
+        "2013",
+        "Batcho study on mood"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. It is not just about living in the past.",
+      "view": "scale",
+      "items": [
+        "Living in past",
+        "Building resilience",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sedikides found in 2015 that nostalgia lowers your daily loneliness.",
+      "view": "title",
+      "items": [
+        "Sedikides found in that nostalgia"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It instantly ramps up your self regard when you feel small.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I am actually strong"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind uses yesterday to protect you from the storms of today.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Mind protects you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So next time you miss the old days, let your mind wander there.",
+      "view": "title",
+      "items": [
+        "Wander back"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is not a weakness. It is a psychological recharge for your soul.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Soul recharge"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more psychology facts that explain how your mind works.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover the surprising neurological benefits of feeling nostalgic about your past. Learn how bittersweet memories protect your mental health.",
+  "tags": [
+    "psychology",
+    "nostalgia",
+    "brain",
+    "memories",
+    "emotions",
+    "science"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "what-happens-in-your-brain-during-nostalgia",
+  "pillar": "memory and the brain",
+  "slug": "why-your-brain-loves-your-old-memories",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "what-happens-in-your-brain-during-nostalgia",
+    "place": "memory and the brain",
+    "opener": "question",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
