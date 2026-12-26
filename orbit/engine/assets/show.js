@@ -270,7 +270,7 @@ export function init(canvas, W, H) {
   // the quiz picture on Bolt's screen: shapes, counting, colours, letters, numbers, Moon phases
   const qc = document.createElement('canvas'); qc.width = qc.height = 512; const qx = qc.getContext('2d'), quizTex = new THREE.CanvasTexture(qc); quizTex.colorSpace = THREE.SRGBColorSpace;
   const quizCard = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1.6), new THREE.MeshBasicMaterial({ map: quizTex, transparent: true, toneMapped: false })); scene.add(quizCard);
-  const COLS = { red: '#ff4d4d', blue: '#3d8bff', yellow: '#ffd23f', green: '#3fcf6a', orange: '#ff8a2a', purple: '#9b5cff', pink: '#ff8fd0', white: '#ffffff' };
+  const COLS = { red: '#ff4d4d', blue: '#3d8bff', yellow: '#ffd23f', green: '#3fcf6a', orange: '#ff8a2a', purple: '#9b5cff', pink: '#ff8fd0', white: '#ffffff', black: '#1b1b1f', brown: '#8b5a2b', gray: '#9aa3ad' };      // dark colours keep the white outline, so they show on the blue screen
   let quizDrawn = '';
   function drawQuiz(pic) {
     if (quizDrawn === pic) return; quizDrawn = pic; const [kind, val] = String(pic || 'shape:star').split(':'); const g = qx;

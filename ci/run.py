@@ -180,7 +180,9 @@ def checkpoint(job_id: str) -> bool:
 # two hours with the best median views are kept and the third slot tries an hour with the least data.
 DEFAULT_SLOTS = {"ntm": ["08:00", "13:00", "19:00"], "cpf": ["09:00", "12:00", "17:00"], "mot": ["07:00", "12:00", "18:00"], "lab": ["12:00", "19:00"], "tmrw": ["11:00", "20:00"]}      # 2 Shorts a day (owner, 2026-12-22); mot 3 a day (owner, 2026-12-23)
 LONG_SLOT = {"lab": ["10:00", "16:00"], "tmrw": ["09:00", "15:00"], "cpf": ["10:00"]}      # 2 long videos a day (owner, 2026-12-22)
-LONG_HOUR = {"lab": [2, 10], "tmrw": [4, 12], "cpf": [6]}      # the n-th long video of the day is made in the first run at or after its hour; never two in one run
+LONG_HOUR = {"lab": [4, 6], "tmrw": [4, 6], "cpf": [4]}      # the n-th long video is made in the first run at or after its hour, never two in one run.
+# 4 and 6 AM (owner 2026-12-25): every free AI has just reset (Gemini 3 AM Toronto, Groq/OpenRouter 7 PM), and long videos need the most
+# AI calls - on Dec 25 the noon/afternoon tries found every free AI used up. A failed one is retried in each later run.
 EXPLAIN = ("lab", "tmrw", "cpf")
 CPF_SEARCH = True      # CanPolymer search mode (owner, 2026-12-23): buyer-question explainers; 1 Short each weekday, long videos per longform.json
 CANDIDATES = {"ntm": ["07:00", "08:00", "10:00", "12:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
@@ -731,8 +733,13 @@ def produce_explain(brand: str) -> None:
             voice_lab.setup()
         except Exception as e:  # noqa: BLE001
             log(f"{brand.upper()}: acted voice could not be set up:", str(e)[:200])
+    make_long_if_due(brand)      # long video first while it is due: it needs the most AI and the most time
     if not (brand == "cpf" and datetime.now().weekday() >= 5):      # buyers are off at weekends: no CanPolymer Shorts Sat/Sun
         produce_shorts(brand)
+
+
+def make_long_if_due(brand: str) -> None:
+    from datetime import datetime
     f = ROOT / "brand" / "story" / "longform.json"
     day = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(brand, "")
     now = datetime.now()

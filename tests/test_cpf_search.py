@@ -34,7 +34,7 @@ assert cine.BRAND_TRANS["cpf"] and "flash" not in cine.BRAND_TRANS["cpf"]
 assert youtube.CATEGORY["cpf"] == "28" and pipeline.MAX_SECONDS["cpf"] == 90.0
 # schedule: 1 Short a day, long Mon/Wed/Fri, explainer route on, old stock retired
 from ci import run  # noqa: E402
-assert "cpf" in run.EXPLAIN and run.CPF_SEARCH and run.LONG_HOUR["cpf"] == [6] and run.LONG_SLOT["cpf"] == ["10:00"]
+assert "cpf" in run.EXPLAIN and run.CPF_SEARCH and run.LONG_HOUR["cpf"] == [4] and run.LONG_SLOT["cpf"] == ["10:00"]
 assert json.loads((ROOT / "brand/story/live.json").read_text())["cpf"] == 1
 day = json.loads((ROOT / "brand/story/longform.json").read_text())["cpf"]
 assert [x[:3] for x in day.split(",")] == ["mon", "wed", "fri"]

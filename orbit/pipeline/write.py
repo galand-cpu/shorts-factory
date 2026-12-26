@@ -8,6 +8,7 @@ needs GATEWAY_URL + GATEWAY_TOKEN (from the WORKER_ENV secret)."""
 import json
 import os
 import random
+import difflib
 import re
 import sys
 import time
@@ -70,7 +71,7 @@ RULES = """WRITING RULES:
 - Original: never copy another show's names, characters, songs or catchphrases.
 - Each line: "who", "text", "how" (how the voice actor says it: feeling + speed, max 10 words), optional "emo" (up, happy, curious, think, worry, sad, surprised), optional "act" (jump, cheer, wave, point, fall, plop, wobble, spin, hug, think, shrug, present, laugh, sneak), optional "cam" (close, two, wide).
 - Tumble's falls use act "fall" on his line (e.g. "Whoa, whoa, whoaaa!") and the next line is "I'm okay!" or the crew laughing (act "laugh").
-- Game scene: a question line by Bolt has "ask": true, "pic" = what his screen shows ("shape:circle|square|triangle|star|heart|rectangle|diamond|oval", "count:1-10", "color:red|blue|yellow|green|orange|purple|pink", "letter:A-Z", "number:0-9", "moon:full|half|crescent") and "question" (max 22 letters, e.g. "What shape is this?"); the NEXT line is who "crew" with "answer" = the answer in capitals (max 12 letters) and text saying it.
+- Game scene: a question line by Bolt has "ask": true, "pic" = what his screen shows ("shape:circle|square|triangle|star|heart|rectangle|diamond|oval", "count:1-10", "color:red|blue|yellow|green|orange|purple|pink|white|black|brown|gray", "letter:A-Z", "number:0-9", "moon:full|half|crescent") and "question" (max 22 letters, e.g. "What shape is this?"); the NEXT line is who "crew" with "answer" = the answer in capitals (max 12 letters) and text saying it.
 - The guest: invent a new friendly character (name one simple word, not a real or famous character), "kind" one of bug, bear, owl, alien, robot, a "color" (hex) that stands out clearly against the place (never white on snow, never sand-coloured on a beach), a "voice" (age, sound, personality, max 25 words, an invented voice, never a real person) and say what it is ("about").
 """
 
@@ -240,6 +241,9 @@ def _clean(s: dict, p: dict) -> dict:
         cast = [w for w in (who_is(c, g['name']) for c in sh.get('cast') or []) if w in names]
         for l in sh['lines']:
             l['who'] = who_is(l['who'], g['name'])
+            if l['who'] not in names | {'crew', 'narr'}:      # a typo ('narrarr', 'zoomy') is matched to the closest real speaker
+                close = difflib.get_close_matches(l['who'], sorted(names | {'crew', 'narr', 'narrator'}), n=1, cutoff=0.75)
+                l['who'] = ('narr' if close[0] == 'narrator' else close[0]) if close else l['who']
             if l['who'] not in names | {'crew', 'narr'}:
                 raise Bad(f"unknown speaker {l['who']!r} in scene {i + 1}")
             if l['who'] in names and l['who'] not in cast:
@@ -338,7 +342,7 @@ Score 1-10: story (a clear problem, tries, a satisfying fix, kids want to know w
     return "", ed
 
 
-PIC_RE = r'(shape:(circle|square|triangle|star|heart|rectangle|diamond|oval)|count:([1-9]|10)|color:(red|blue|yellow|green|orange|purple|pink)|letter:[A-Z]|number:[0-9]|moon:(full|half|crescent))'
+PIC_RE = r'(shape:(circle|square|triangle|star|heart|rectangle|diamond|oval)|count:([1-9]|10)|color:(red|blue|yellow|green|orange|purple|pink|white|black|brown|gray)|letter:[A-Z]|number:[0-9]|moon:(full|half|crescent))'
 NUM_WORDS = {"ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5, "SIX": 6, "SEVEN": 7, "EIGHT": 8, "NINE": 9, "TEN": 10}
 
 
@@ -349,15 +353,15 @@ def fix_pic(pic, answer) -> str:
     p = str(pic or "").strip().replace(" ", "")
     kind, _, val = p.partition(":")
     kind = {"colour": "color", "shapes": "shape", "dots": "count"}.get(kind.lower(), kind.lower())
-    val = val.upper() if kind == "letter" else val.lower()
+    val = val.upper() if kind == "letter" else val.lower().replace("grey", "gray")
     p = f"{kind}:{val}" if val else ""
     if re.fullmatch(PIC_RE, p):
         return p
     a = re.sub(r"[^A-Z0-9 ]", "", str(answer or "").upper()).strip()
     words = a.split()
     for w in words:
-        if w.lower() in ("red", "blue", "yellow", "green", "orange", "purple", "pink"):
-            return f"color:{w.lower()}"
+        if w.lower() in ("red", "blue", "yellow", "green", "orange", "purple", "pink", "white", "black", "brown", "gray", "grey"):
+            return f"color:{w.lower().replace('grey', 'gray')}"
         if w.lower() in ("circle", "square", "triangle", "star", "heart", "rectangle", "diamond", "oval"):
             return f"shape:{w.lower()}"
         if w.lower() in ("full", "half", "crescent") and "MOON" in words:
