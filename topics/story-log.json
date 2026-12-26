@@ -5104,5 +5104,105 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-26",
+"title": "Why setbacks aren't starting over",
+"slug": "why-setbacks-aren-t-starting-over",
+"plot": "stairs film: You fear losing everything. / You move blindly. / It feels like zero. / You keep your ground. / What is still under you?",
+"format": "film",
+"lesson": "fall-back",
+"shape": "stairs",
+"opener": "dark",
+"cast": "he",
+"place": "stairs",
+"words_said": "You fear losing everything. / You move blindly. / It feels like zero. / You keep your ground. / What is still under you?",
+"names": [
+"He"
+],
+"plot_words": [
+"blindly",
+"everything",
+"fear",
+"feels",
+"film",
+"ground",
+"keep",
+"like",
+"losing",
+"move",
+"stairs",
+"still",
+"under",
+"what",
+"you",
+"your",
+"zero"
+],
+"text_words": [
+"blindly",
+"everything",
+"fear",
+"feels",
+"ground",
+"keep",
+"like",
+"losing",
+"move",
+"still",
+"under",
+"what",
+"you",
+"your",
+"zero"
+]
+},
+{
+"brand": "mot",
+"date": "2026-12-26",
+"title": "What happens when you share what you have",
+"slug": "what-happens-when-you-share-what-you-have",
+"plot": "candle film: You hold something rare. / Hand it over. / It never costs you anything. / Who gets yours next?",
+"format": "film",
+"lesson": "pass-it-on",
+"shape": "candle",
+"opener": "dark",
+"cast": "he",
+"place": "candle",
+"words_said": "You hold something rare. / Hand it over. / It never costs you anything. / Who gets yours next?",
+"names": [
+"He"
+],
+"plot_words": [
+"anything",
+"candle",
+"costs",
+"film",
+"gets",
+"hand",
+"hold",
+"never",
+"next",
+"over",
+"rare",
+"something",
+"you",
+"yours"
+],
+"text_words": [
+"anything",
+"costs",
+"gets",
+"hand",
+"hold",
+"never",
+"next",
+"over",
+"rare",
+"something",
+"you",
+"yours"
+]
 }
 ]

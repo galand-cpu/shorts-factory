@@ -1,0 +1,59 @@
+{
+ "slug": "what-happens-when-you-share-what-you-have",
+ "title": "What happens when you share what you have",
+ "plot": "candle film: You hold something rare. / Hand it over. / It never costs you anything. / Who gets yours next?",
+ "summary": "What someone gave you, you can give to the next person. That is how small things reach thousands.",
+ "description": "A single spark moves down a long line until thousands are lit without losing anything in the start.\n\nSave this for the day you need it.",
+ "tags": [
+  "spark",
+  "light",
+  "pass",
+  "chain",
+  "give"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You hold something rare. / Hand it over. / It never costs you anything. / Who gets yours next?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "candle"
+ },
+ "words": {
+  "open": "You hold something rare.",
+  "share": "Hand it over.",
+  "smaller": "It never costs you anything.",
+  "end": "Who gets yours next?"
+ },
+ "sources": [],
+ "words_said": "You hold something rare. / Hand it over. / It never costs you anything. / Who gets yours next?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "pass-it-on",
+  "shape": "candle",
+  "opener": "dark",
+  "cast": "he",
+  "place": "candle",
+  "words_said": "You hold something rare. / Hand it over. / It never costs you anything. / Who gets yours next?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 7,
+  "turn": 8,
+  "hook": 8,
+  "tension": 8,
+  "reply": 9
+ },
+ "below_a_plus": true
+}
