@@ -5728,5 +5728,99 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-27",
+"title": "You cannot see the whole way before you start",
+"slug": "you-cannot-see-the-whole-way-before-you-start",
+"plot": "stairs film: You wait for clear proof. / The light only answers movement. / The floor drops. / You clear the gap. / Who is behind you now?",
+"format": "film",
+"lesson": "no-map",
+"shape": "stairs",
+"opener": "dark",
+"cast": "he",
+"place": "stairs",
+"words_said": "You wait for clear proof. / The light only answers movement. / The floor drops. / You clear the gap. / Who is behind you now?",
+"names": [
+"He"
+],
+"plot_words": [
+"answers",
+"behind",
+"clear",
+"drops",
+"film",
+"floor",
+"gap",
+"light",
+"movement",
+"now",
+"only",
+"proof",
+"stairs",
+"wait",
+"you"
+],
+"text_words": [
+"answers",
+"behind",
+"clear",
+"drops",
+"floor",
+"gap",
+"light",
+"movement",
+"now",
+"only",
+"proof",
+"wait",
+"you"
+]
+},
+{
+"brand": "mot",
+"date": "2026-12-27",
+"title": "What happens when you finally pass it on",
+"slug": "what-happens-when-you-finally-pass-it-on",
+"plot": "candle film: You are guarding yours. / Afraid it gets smaller. / You still have all of it. / Who are you saving it for?",
+"format": "film",
+"lesson": "share-light",
+"shape": "candle",
+"opener": "dark",
+"cast": "he",
+"place": "candle",
+"words_said": "You are guarding yours. / Afraid it gets smaller. / You still have all of it. / Who are you saving it for?",
+"names": [
+"He"
+],
+"plot_words": [
+"afraid",
+"all",
+"are",
+"candle",
+"film",
+"gets",
+"guarding",
+"have",
+"saving",
+"smaller",
+"still",
+"you",
+"yours"
+],
+"text_words": [
+"afraid",
+"all",
+"are",
+"gets",
+"guarding",
+"have",
+"saving",
+"smaller",
+"still",
+"you",
+"yours"
+]
 }
 ]
