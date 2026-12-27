@@ -1,0 +1,67 @@
+{
+ "slug": "the-hidden-price-of-playing-it-safe",
+ "title": "The hidden price of playing it safe",
+ "plot": "seed film: Your safety costs you freedom. / Too loud. / Still shaking. / The terrifying step changes the whole sky. / What if you walked?",
+ "summary": "Being brave does not mean feeling no fear. You can be nervous and take the step anyway.",
+ "description": "Staying comfortable can cost more than trying. Bravery is feeling the dread and moving anyway.\n\nSave this for the day you need it.",
+ "tags": [
+  "fear",
+  "risk",
+  "freedom",
+  "brave",
+  "growth"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your safety costs you freedom. / Too loud. / Still shaking. / The terrifying step changes the whole sky. / What if you walked?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "words": {
+  "open": "Your safety costs you freedom.",
+  "none1": "Too loud.",
+  "none2": "Still shaking.",
+  "under": "The terrifying step changes the whole sky.",
+  "end": "What if you walked?"
+ },
+ "sources": [],
+ "words_said": "Your safety costs you freedom. / Too loud. / Still shaking. / The terrifying step changes the whole sky. / What if you walked?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "fear-along",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "he",
+  "place": "seed",
+  "words_said": "Your safety costs you freedom. / Too loud. / Still shaking. / The terrifying step changes the whole sky. / What if you walked?",
+  "brief": "R5f63ccf6"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 8,
+  "tension": 9,
+  "reply": 8
+ },
+ "research": {
+  "idea": "The Risk Tax",
+  "sources": [
+   "https://www.youtube.com/watch?v=_KUWh6nx2ow",
+   "https://www.youtube.com/watch?v=OJBWUSpkjlk"
+  ]
+ }
+}

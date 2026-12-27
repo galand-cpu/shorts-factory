@@ -1,0 +1,59 @@
+{
+ "slug": "where-a-year-of-small-choices-actually-leads",
+ "title": "Where a year of small choices actually leads",
+ "plot": "split film: Your hours are identical. / Months pass with no reward. / Nobody claps for you here. / The compound interest arrives. / What will you repeat today?",
+ "summary": "Everyone gets the same 24 hours. What you repeat inside them decides where you are in a year.",
+ "description": "Two identical days repeat until one person changes the outcome in silence.\n\nSave this for the day you need it.",
+ "tags": [
+  "time",
+  "habit",
+  "focus",
+  "year",
+  "choice"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your hours are identical. / Months pass with no reward. / Nobody claps for you here. / The compound interest arrives. / What will you repeat today?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "split"
+ },
+ "words": {
+  "open": "Your hours are identical.",
+  "mid1": "Months pass with no reward.",
+  "mid2": "Nobody claps for you here.",
+  "pay": "The compound interest arrives.",
+  "end": "What will you repeat today?"
+ },
+ "sources": [],
+ "words_said": "Your hours are identical. / Months pass with no reward. / Nobody claps for you here. / The compound interest arrives. / What will you repeat today?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "same-day",
+  "shape": "split",
+  "opener": "dark",
+  "cast": "he",
+  "place": "split",
+  "words_said": "Your hours are identical. / Months pass with no reward. / Nobody claps for you here. / The compound interest arrives. / What will you repeat today?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 9,
+  "tension": 8,
+  "reply": 9
+ }
+}
