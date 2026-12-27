@@ -1,0 +1,1582 @@
+{
+  "title": "Why You Feel Like a Complete Fake",
+  "description": "Discover the psychology behind the impostor phenomenon and why high achievers constantly doubt their abilities. Learn how perfectionism and childhood environments shape these feelings of self-doubt. Uncover practical strategies to build genuine confidence and own your success.",
+  "tags": [
+    "psychology",
+    "impostor",
+    "confidence",
+    "success",
+    "perfectionism",
+    "habits",
+    "emotions",
+    "mind"
+  ],
+  "lines": [
+    {
+      "text": "Up to 82 percent of people feel like total frauds at some point in their careers.",
+      "view": "stat",
+      "items": [
+        "82%",
+        "people experience impostor symptoms"
+      ],
+      "chapter": "The Hidden Doubt",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You probably think you just got lucky.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "It was just luck."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even when solid proof surrounds you every single day.",
+      "view": "icon",
+      "items": [
+        "certificate",
+        "Proof of success"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why do high achievers constantly doubt their own abilities?",
+      "view": "question",
+      "items": [
+        "Why do you feel like a fake?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain plays strange tricks on your memory.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Faulty memory recall"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You remember every tiny mistake you ever made.",
+      "view": "icon",
+      "items": [
+        "search",
+        "Focus on mistakes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "While your actual achievements completely slip your mind.",
+      "view": "title",
+      "items": [
+        "Forgetting wins"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels like everyone else knows what they are doing.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Everyone knows more"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "While you are just winging it day after day.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Winging it daily"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about this nagging doubt.",
+      "view": "title",
+      "items": [
+        "The surprising catch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It usually hits the hardest when you care the most.",
+      "view": "person",
+      "items": [
+        "love",
+        "You care deeply"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Perfectionism sets an impossible standard for your work.",
+      "view": "scale",
+      "items": [
+        "Reality",
+        "Perfection",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Anything less than absolute perfection feels like total failure.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Impossible standards"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Roots often trace back to a hypercritical family environment.",
+      "view": "title",
+      "items": [
+        "Childhood roots"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Where love and approval felt conditional on your achievements.",
+      "view": "person",
+      "items": [
+        "sad",
+        "Conditional approval"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So you learned to attribute success to outside factors.",
+      "view": "icon",
+      "items": [
+        "magnet",
+        "Attributing to luck"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of owning your genuine competence and hard work.",
+      "view": "title",
+      "items": [
+        "Own your skills"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ready to see how childhood expectations shaped your mindset?",
+      "view": "question",
+      "items": [
+        "Ready for the next part?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might carry the weight of a hypercritical family environment.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Nothing ever felt good enough.",
+        "shield"
+      ],
+      "chapter": "Roots in Childhood",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Research by Sakulku in 2011 shows a strong link to adult impostor feelings.",
+      "view": "stat",
+      "items": [
+        "2011",
+        "Sakulku study on childhood"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Perfectionism takes root when praise feels tied only to flawless scores.",
+      "view": "title",
+      "items": [
+        "Perfectionism takes root when praise feels"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You learned early that a single mistake meant losing approval.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Fear of mistakes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine growing up on a tightrope where falling was never an option.",
+      "view": "scale",
+      "items": [
+        "Love",
+        "Perfection",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That hypervigilance follows you straight into your workplace today.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Childhood hypervigilance loop"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every minor flaw triggers old alarms in your nervous system.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Triggered alarms"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You start believing your achievements are just lucky accidents.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Was it just luck?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because when love was conditional, your baseline became impossible standards.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Impossible standards"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You protect yourself by lowering expectations before anyone else can.",
+      "view": "title",
+      "items": [
+        "Self protection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sakulku discovered that these early expectations build deep invisible walls.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Sakulku research"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Walls that keep you feeling like a fraud despite your hard work.",
+      "view": "person",
+      "items": [
+        "sad",
+        "Feeling like a fraud"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the real question about your early environment.",
+      "view": "question",
+      "items": [
+        "How does early perfectionism sabotage your adult self-image?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can trace this back and finally unlearn the pressure.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Tracing the roots"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we look at the competence trap that keeps this cycle spinning.",
+      "view": "timeline",
+      "items": [
+        "Past|Childhood pressure",
+        "Now|The competence trap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You achieve something massive, yet you immediately chalk it up to pure luck.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Was that just pure luck?"
+      ],
+      "chapter": "The Competence Trap",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single new win only relieves the dread for a brief moment.",
+      "view": "timeline",
+      "items": [
+        "Win",
+        "Relief",
+        "Dread Returns"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then the cycle starts spinning all over again in your mind.",
+      "view": "brain",
+      "items": [
+        "memory|reward",
+        "The endless loop"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You set impossibly high bars for yourself every single day.",
+      "view": "icon",
+      "items": [
+        "target",
+        "The impossible bar"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This turns every minor success into nothing more than a narrow escape.",
+      "view": "scale",
+      "items": [
+        "Success",
+        "Narrow escape",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You barely survive the test, so you assume you fooled everyone.",
+      "view": "person",
+      "items": [
+        "worried",
+        "They will find out"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the real catch about refusing to internalize praise.",
+      "view": "question",
+      "items": [
+        "Why reject real praise?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When genuine compliments arrive, your brain actively blocks them out.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Blocking out praise"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It treats positive feedback like a dangerous error instead of a reward.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Feedback rejected"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine running a marathon while ignoring every single cheering crowd.",
+      "view": "title",
+      "items": [
+        "Ignoring the crowd"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You just focus on how tired your legs feel right now.",
+      "view": "person",
+      "items": [
+        "sad",
+        "So exhausting"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is the competence trap keeping you stuck in survival mode.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "The trap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Up to 82 percent of people experience these exact impostor symptoms.",
+      "view": "stat",
+      "items": [
+        "82%",
+        "Experiencing symptoms"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are definitely not alone in feeling like a complete outsider.",
+      "view": "icon",
+      "items": [
+        "people",
+        "Shared experience"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we finally shift the lens to break this exhausting habit.",
+      "view": "steps",
+      "items": [
+        "search|Find pattern",
+        "arrow|Shift lens"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can finally shift the lens on how you see your own success every single day.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Reframing success"
+      ],
+      "chapter": "Shifting the Lens",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine treating your brain like a scientist rather than a harsh judge in a trial.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Testing ideas"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of demanding perfection, you start looking at every task as a simple experiment to run.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "New experiment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When an experiment fails, a scientist does not panic or call themselves a complete fraud.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Just data"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They simply look at the unexpected results and adjust their approach for the very next test.",
+      "view": "title",
+      "items": [
+        "They simply look at the unexpected"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Competence is never a static destination where you magically arrive and stay forever.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Journey"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is an ongoing journey of continuous learning, stumbling, and growing over many years.",
+      "view": "steps",
+      "items": [
+        "|Learning",
+        "|Stumbling",
+        "|Growing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can completely separate your deep intrinsic worth from external outcomes and productivity metrics.",
+      "view": "scale",
+      "items": [
+        "Worth",
+        "Output",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your value does not drop just because a single project did not go entirely to plan.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Protected worth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about a master musician who still practices scales every single morning before performing.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Daily practice"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They do not feel like impostors because they know mastery requires daily repetition and patience.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Time and patience"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You deserve to give yourself that exact same generous grace whenever self-doubt creeps in.",
+      "view": "title",
+      "items": [
+        "Self grace"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How can a simple mindset shift completely rewrite the internal narrative of self-doubt?",
+      "view": "question",
+      "items": [
+        "Rewrite your internal narrative today?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The answer hides in how you talk to yourself during moments of high pressure.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Self talk"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are about to discover the final secret to permanently owning your hard-earned achievements.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Final secret"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Get ready because the next chapter changes everything you thought you knew.",
+      "view": "title",
+      "items": [
+        "Next chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Acknowledging your actual contribution takes practice and deliberate self-compassion every single day.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Self-compassion"
+      ],
+      "chapter": "Owning Your Success",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You deserve to stand right in the room where your hard work brought you.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I earned my spot here",
+        "star"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What is the first small step you can take today to silence the inner critic?",
+      "view": "question",
+      "items": [
+        "What is your first step?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Start by writing down three wins every evening before you go to sleep.",
+      "view": "steps",
+      "items": [
+        "|Write wins",
+        "book|Review daily",
+        "check|Build trust"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain needs concrete proof because feelings of being a fake are just ghosts.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Concrete proof"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the real magic when you finally accept your own competence.",
+      "view": "title",
+      "items": [
+        "Real magic"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Confidence grows every time you refuse to shrink yourself to fit impostor molds.",
+      "view": "scale",
+      "items": [
+        "Self-doubt",
+        "True confidence",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You stop waiting for someone to tap your shoulder and expose your lack of skill.",
+      "view": "person",
+      "items": [
+        "calm",
+        "I belong in this room"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead you look at the mountain you climbed and smile at the view.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Climbed the mountain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your achievements belong to you and no amount of anxiety can change that fact.",
+      "view": "title",
+      "items": [
+        "Your achievements"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Keep pushing forward and remember you are much stronger than your doubts suggest.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Stay strong"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Own your success because you earned every single piece of it.",
+      "view": "title",
+      "items": [
+        "Own your success"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching and make sure to subscribe for more psychology insights.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "the-psychology-of-imposter-syndrome",
+  "pillar": "confidence",
+  "slug": "why-you-feel-like-a-complete-fake",
+  "marks": {
+    "hook": 9,
+    "clear": 9,
+    "true": 9,
+    "pictures": 8,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "the-psychology-of-imposter-syndrome",
+    "place": "confidence",
+    "opener": "stat",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}

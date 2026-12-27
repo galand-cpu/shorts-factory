@@ -348,5 +348,125 @@
   "pillar": "emotions",
   "form": "short long",
   "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "why-we-keep-buying-things-we-never-use",
+  "title": "Why do we keep buying things we never use?",
+  "angle": "The viewer will understand the cognitive illusion of future self-optimisation that drives unnecessary purchases.",
+  "facts": [
+   "Consumers consistently overpay for items intended for future use because they project their idealized self onto tomorrow (Odean, 1999)",
+   "The anticipation of ownership activates the brain's dopamine reward pathways far more than actual possession (Knutson et al., 2007)"
+  ],
+  "pillar": "decisions",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "what-happens-in-your-brain-when-you-experience-bor",
+  "title": "What happens in your brain when you experience boredom?",
+  "angle": "The viewer will learn how the brain's default mode network activates during under-stimulation to spark creative problem-solving.",
+  "facts": [
+   "Boredom activates the default mode network, which is essential for creative incubation and self-referential thought (Mann & Cadman, 2014)",
+   "Suppressed stimulation leads to a heightened state of mind-wandering, which helps humans plan for long-term future goals (Schooler et al., 2011)"
+  ],
+  "pillar": "memory and the brain",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "four-signs-someone-is-faking-a-smile",
+  "title": "4 signs that someone is secretly unhappy while smiling",
+  "angle": "The viewer will be able to distinguish between genuine and polite facial expressions by spotting micro-muscular contractions.",
+  "facts": [
+   "A genuine smile contracts the orbicularis oculi muscle around the eyes, which cannot be easily faked on command (Ekman, 1985)",
+   "Duchenne smiles last significantly longer and appear more symmetrically on the face than social smiles (Harkelt & Keltner, 2001)"
+  ],
+  "pillar": "emotions",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "the-psychology-of-becoming-a-fan",
+  "title": "The psychology of why we obsess over public figures",
+  "angle": "The viewer will understand parasocial relationship theory and why human brains treat media personalities like real social contacts.",
+  "facts": [
+   "The human brain uses the same neural circuitry for processing media figures as it does for real-life acquaintances (Giles, 2002)",
+   "Parasocial interaction activates reward centers in the brain that reduce feelings of loneliness (Schramm & Hartmann, 2008)"
+  ],
+  "pillar": "social life",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "why-nostalgia-is-actually-good-for-your-health",
+  "title": "Why nostalgia is actually good for your health",
+  "angle": "The viewer will learn how looking backward at positive memories physically buffers against stress and cold temperatures.",
+  "facts": [
+   "Inducing nostalgic reflection counterintuitively makes people perceive physical environments as warmer (Sedikides et al., 2015)",
+   "Nostalgia increases social connectedness and self-esteem, acting as a psychological immune system against existential dread (Routledge et al., 2011)"
+  ],
+  "pillar": "emotions",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "myth-vs-fact-multitasking",
+  "title": "Myth vs fact: Can humans actually multitask?",
+  "angle": "The viewer will discover why multitasking is a neurological myth and how task-switching damages productivity.",
+  "facts": [
+   "The prefrontal cortex cannot process two complex tasks simultaneously, instead rapidly switching between them at a high cognitive cost (Rubinstein et al., 2001)",
+   "Heavy media multitaskers perform significantly worse on simple memory and attention filter tests (Ophir, Nass, & Wagner, 2009)"
+  ],
+  "pillar": "memory and the brain",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "the-hidden-reason-you-sabotage-good-things",
+  "title": "The hidden reason you sabotage good things in life",
+  "angle": "The viewer will understand upper limit problems and why the fear of happiness causes people to self-destruct stable situations.",
+  "facts": [
+   "People with low baseline self-esteem unconsciously sabotage positive relationships to match their internal self-concept (Murray et al., 2002)",
+   "Unconscious psychological comfort zones make sudden success feel threatening to the nervous system (Hendricks, 2009)"
+  ],
+  "pillar": "habits",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "why-do-we-believe-we-are-above-average",
+  "title": "Why do we think we are better at everything than everyone else?",
+  "angle": "The viewer will uncover the illusion of superiority and how self-enhancement bias distorts self-perception.",
+  "facts": [
+   "An overwhelming majority of individuals rate their driving skills, intelligence, and ethics as well above the median average (Svenson, 1981)",
+   "Self-enhancement bias serves as a protective emotional buffer against depression and despair (Taylor & Brown, 1988)"
+  ],
+  "pillar": "confidence",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "what-happens-in-your-brain-during-a-gut-feeling",
+  "title": "What happens in your brain when you get a sudden gut feeling?",
+  "angle": "The viewer will learn the biological mechanism of somatic markers that allow the enteric nervous system to inform quick decisions.",
+  "facts": [
+   "The enteric nervous system in the gut contains over 100 million neurons that communicate directly with the brain via the vagus nerve (Gershon, 1998)",
+   "Somatic markers allow the body to register emotional reactions to choices milliseconds before conscious thought kicks in (Bechara et al., 1997)"
+  ],
+  "pillar": "decisions",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "why-conflict-strengthens-certain-bonds",
+  "title": "Why healthy friction makes relationships unbreakable",
+  "angle": "The viewer will understand the evolutionary necessity of resolving interpersonal conflict for long-term trust building.",
+  "facts": [
+   "Couples who actively engage in constructive conflict report higher long-term relationship satisfaction than those who avoid friction entirely (Gottman, 1994)",
+   "Successfully resolving a disagreement releases oxytocin, which deepens relational security and attachment (Ditzen et al., 2009)"
+  ],
+  "pillar": "relationships",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
  }
 ]
