@@ -1,0 +1,59 @@
+{
+ "slug": "waiting-for-the-map",
+ "title": "Waiting for the map",
+ "plot": "stairs film: You are waiting for permission. / The light only answers motion. / The floor drops out. / You are still here. / Who needs to see this?",
+ "summary": "You rarely see the whole way before you start. The next step usually appears after you take the one in front of you.",
+ "description": "The path only appears after you trust the empty air.\n\nSave this for the day you need it.",
+ "tags": [
+  "motion",
+  "darkness",
+  "light",
+  "climb",
+  "trust"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You are waiting for permission. / The light only answers motion. / The floor drops out. / You are still here. / Who needs to see this?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "stairs"
+ },
+ "words": {
+  "open": "You are waiting for permission.",
+  "step": "The light only answers motion.",
+  "fall": "The floor drops out.",
+  "again": "You are still here.",
+  "end": "Who needs to see this?"
+ },
+ "sources": [],
+ "words_said": "You are waiting for permission. / The light only answers motion. / The floor drops out. / You are still here. / Who needs to see this?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "no-map",
+  "shape": "stairs",
+  "opener": "dark",
+  "cast": "he",
+  "place": "stairs",
+  "words_said": "You are waiting for permission. / The light only answers motion. / The floor drops out. / You are still here. / Who needs to see this?"
+ },
+ "editor": {
+  "send": 9,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 9,
+  "tension": 8,
+  "reply": 9
+ }
+}

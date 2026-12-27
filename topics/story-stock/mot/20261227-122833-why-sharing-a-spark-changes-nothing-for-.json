@@ -1,0 +1,58 @@
+{
+ "slug": "why-sharing-a-spark-changes-nothing-for-you",
+ "title": "Why sharing a spark changes nothing for you",
+ "plot": "candle film: You are guarding yours. / Afraid it gets smaller. / You still have all of it. / Who made your room brighter today?",
+ "summary": "Helping someone does not make your own light smaller. Kindness spreads further than you can see.",
+ "description": "A dark room gets very bright when one person decides to trust the person next to them.\n\nSave this for the day you need it.",
+ "tags": [
+  "light",
+  "kindness",
+  "share",
+  "people",
+  "spark"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You are guarding yours. / Afraid it gets smaller. / You still have all of it. / Who made your room brighter today?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "candle"
+ },
+ "words": {
+  "open": "You are guarding yours.",
+  "share": "Afraid it gets smaller.",
+  "smaller": "You still have all of it.",
+  "end": "Who made your room brighter today?"
+ },
+ "sources": [],
+ "words_said": "You are guarding yours. / Afraid it gets smaller. / You still have all of it. / Who made your room brighter today?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "share-light",
+  "shape": "candle",
+  "opener": "dark",
+  "cast": "he",
+  "place": "candle",
+  "words_said": "You are guarding yours. / Afraid it gets smaller. / You still have all of it. / Who made your room brighter today?"
+ },
+ "editor": {
+  "send": 9,
+  "fits": 10,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 9,
+  "tension": 9,
+  "reply": 10
+ }
+}
