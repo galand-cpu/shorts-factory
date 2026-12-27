@@ -2279,32 +2279,32 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-losing-10-stings-twice-as-hard",
+"brand": "tmrw",
+"slug": "the-battery-that-changes-everything",
 "cam": [
 "crane_down",
-"crash",
 "push_detail",
-"dolly_in",
+"truck",
 "push_detail",
-"dolly_in",
+"truck",
 "push_detail",
-"zoom_in",
+"truck",
 "push_detail",
+"crane_up",
 "pull_reveal",
 "dolly_out"
 ],
 "tr": [
-"smash",
-"iris",
-"whip",
-"iris",
-"slide",
-"iris",
-"flash",
-"iris",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
 "dissolve",
-"iris"
+"zoom"
 ]
 }
 ]
