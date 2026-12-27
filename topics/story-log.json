@@ -6031,5 +6031,58 @@
 "your",
 "yours"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-27",
+"title": "When you cannot see the progress yet",
+"slug": "when-you-cannot-see-the-progress-yet",
+"plot": "seed film: You are planting in the dark. / No sign. / Still nothing. / The real growth is hidden from your eyes. / What is sinking deep?",
+"format": "film",
+"lesson": "roots-first",
+"shape": "seed",
+"opener": "dark",
+"cast": "he",
+"place": "seed",
+"words_said": "You are planting in the dark. / No sign. / Still nothing. / The real growth is hidden from your eyes. / What is sinking deep?",
+"names": [
+"He"
+],
+"plot_words": [
+"are",
+"dark",
+"deep",
+"eyes",
+"film",
+"growth",
+"hidden",
+"nothing",
+"planting",
+"real",
+"seed",
+"sign",
+"sinking",
+"still",
+"what",
+"you",
+"your"
+],
+"text_words": [
+"are",
+"dark",
+"deep",
+"eyes",
+"growth",
+"hidden",
+"nothing",
+"planting",
+"real",
+"sign",
+"sinking",
+"still",
+"what",
+"you",
+"your"
+]
 }
 ]

@@ -1,0 +1,59 @@
+{
+ "slug": "when-you-cannot-see-the-progress-yet",
+ "title": "When you cannot see the progress yet",
+ "plot": "seed film: You are planting in the dark. / No sign. / Still nothing. / The real growth is hidden from your eyes. / What is sinking deep?",
+ "summary": "Real progress often grows out of sight first. Not seeing results yet is not the same as nothing happening.",
+ "description": "A quiet look at how real depth happens before anything shows above ground.\n\nSave this for the day you need it.",
+ "tags": [
+  "growth",
+  "patience",
+  "depth",
+  "work",
+  "quiet"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You are planting in the dark. / No sign. / Still nothing. / The real growth is hidden from your eyes. / What is sinking deep?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "words": {
+  "open": "You are planting in the dark.",
+  "none1": "No sign.",
+  "none2": "Still nothing.",
+  "under": "The real growth is hidden from your eyes.",
+  "end": "What is sinking deep?"
+ },
+ "sources": [],
+ "words_said": "You are planting in the dark. / No sign. / Still nothing. / The real growth is hidden from your eyes. / What is sinking deep?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "roots-first",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "he",
+  "place": "seed",
+  "words_said": "You are planting in the dark. / No sign. / Still nothing. / The real growth is hidden from your eyes. / What is sinking deep?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 9,
+  "tension": 8,
+  "reply": 9
+ }
+}
