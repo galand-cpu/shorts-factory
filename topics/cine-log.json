@@ -2279,32 +2279,34 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "the-battery-that-changes-everything",
+"brand": "ntm",
+"slug": "the-93-lie-about-talking",
 "cam": [
 "crane_down",
-"push_detail",
+"tilt_up",
+"pan",
 "truck",
-"push_detail",
+"orbit",
 "truck",
-"push_detail",
+"orbit",
 "truck",
-"push_detail",
-"crane_up",
+"orbit",
+"zoom_in",
 "pull_reveal",
-"dolly_out"
+"handheld"
 ],
 "tr": [
-"wipe",
-"zoom",
-"wipe",
-"zoom",
-"wipe",
-"zoom",
-"wipe",
-"zoom",
+"iris",
 "dissolve",
-"zoom"
+"whip",
+"iris",
+"cut",
+"whip",
+"iris",
+"whip",
+"iris",
+"dissolve",
+"whip"
 ]
 }
 ]

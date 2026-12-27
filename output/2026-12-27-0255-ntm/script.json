@@ -1,0 +1,364 @@
+{
+  "title": "The 93% Lie About Talking",
+  "description": "The 93% body language stat comes from a tiny study of single words. Here is why your actual words still matter in real conversations.",
+  "tags": [
+    "psychology",
+    "communication",
+    "body language",
+    "myths",
+    "notice the mind"
+  ],
+  "hook": "Your words are 7%?",
+  "plot": "A viewer learns the 93% body language myth is based on a narrow study of feelings, not everyday talk.",
+  "people": {
+    "a": {
+      "name": "UserA",
+      "voice": "ntm_him",
+      "hair": "short",
+      "hair_color": 2,
+      "skin": 1,
+      "top": "blue",
+      "outfit": "hoodie",
+      "glasses": false,
+      "beard": false
+    },
+    "b": {
+      "name": "UserB",
+      "voice": "ntm_her",
+      "hair": "long",
+      "hair_color": 3,
+      "skin": 2,
+      "top": "pink",
+      "outfit": "plain",
+      "glasses": false,
+      "beard": false
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Do your words barely matter? The 93 percent myth says yes.",
+      "how": "dry, direct",
+      "pause": 0.6,
+      "view": "phone",
+      "place": "kitchen",
+      "items": [
+        "me: I am fine",
+        "them: You look angry"
+      ],
+      "big": "93% Myth",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "So I can just smile and lie?",
+      "how": "caught out",
+      "pause": 0.2,
+      "view": "two",
+      "place": "kitchen",
+      "faces": {
+        "a": "smug",
+        "b": "shocked"
+      },
+      "items": []
+    },
+    {
+      "who": "brain",
+      "text": "Yes! Let's delete the dictionary.",
+      "how": "relieved",
+      "pause": 0.1,
+      "view": "brain",
+      "place": "control",
+      "hat": "detective",
+      "faces": {
+        "brain": "happy"
+      },
+      "items": []
+    },
+    {
+      "who": "narr",
+      "text": "Researchers wondered if tone beats words.",
+      "how": "calm",
+      "pause": 0.3,
+      "view": "cards",
+      "place": "kitchen",
+      "items": [
+        "One study",
+        "Single words",
+        "Feelings only"
+      ],
+      "big": "Origin",
+      "faces": {
+        "brain": "bored"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "They had people say one feeling word with a conflicting face.",
+      "how": "explaining",
+      "pause": 0.3,
+      "view": "solo",
+      "place": "kitchen",
+      "focus": "a",
+      "faces": {
+        "a": "thinking"
+      },
+      "items": [
+        "Word: Sad",
+        "Face: Happy"
+      ],
+      "big": ""
+    },
+    {
+      "who": "narr",
+      "text": "They expected words to matter, but listeners trusted the face.",
+      "how": "steady",
+      "pause": 0.4,
+      "view": "head",
+      "place": "kitchen",
+      "items": [
+        "Hear word",
+        "See face",
+        "Trust face"
+      ],
+      "big": "",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Wait. Just one word? That's a lazy study.",
+      "how": "shocked, realizing",
+      "pause": 0.6,
+      "view": "brain",
+      "place": "control",
+      "hat": "detective",
+      "faces": {
+        "brain": "shocked"
+      },
+      "items": []
+    },
+    {
+      "who": "narr",
+      "text": "That worked for one word, not a real conversation.",
+      "how": "clarifying",
+      "pause": 0.5,
+      "view": "split",
+      "place": "kitchen",
+      "place2": "kitchen",
+      "items": [
+        "One word",
+        "Daily chat"
+      ],
+      "big": "Mismatch",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "That is the 93 percent myth. In real talk, words carry the meaning.",
+      "how": "grounding",
+      "pause": 0.3,
+      "view": "title",
+      "place": "kitchen",
+      "items": [
+        "Study: feelings only",
+        "Not normal talk"
+      ],
+      "big": "93% Myth",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Words provide the facts; tone just adds the flavor.",
+      "how": "firm",
+      "pause": 0.4,
+      "view": "check",
+      "place": "kitchen",
+      "items": [
+        "ok: words carry meaning",
+        "x: tone is everything"
+      ],
+      "big": "Reality",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "For one word, check tone. For a story, trust words.",
+      "how": "advising",
+      "pause": 1.3,
+      "view": "quiz",
+      "place": "kitchen",
+      "items": [
+        "One word",
+        "Complex talk"
+      ],
+      "big": "Ask yourself",
+      "pick": 0,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Fine. I'll keep the dictionary. I'm not reading it.",
+      "how": "defeated",
+      "pause": 0.1,
+      "view": "end",
+      "place": "kitchen",
+      "prop": "book",
+      "items": [],
+      "faces": {
+        "brain": "bored"
+      }
+    }
+  ],
+  "slug": "the-93-lie-about-talking",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 9,
+    "pictures": 9,
+    "fix": "1. Cut 'Researchers wondered if tone beats words' to increase pacing. 2. Replace the Brain's final joke with: 'Fine. I'll keep the dictionary. It's more than just 7% anyway' to reinforce the lesson."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 3,
+  "ingredients": {
+    "format": "study",
+    "lesson": "mehrabian-myth",
+    "shape": "EXPERIMENT: a famous experiment is replayed with ordinary people in a modern place.",
+    "opener": "start with a question the viewer answers in their head",
+    "cast": "teammates",
+    "place": "kitchen"
+  },
+  "lesson": {
+    "id": "mehrabian-myth",
+    "name": "The 93 percent myth",
+    "fact": "The famous claim that 93 percent of communication is body language and tone comes from small studies of single words about feelings. It does not mean words barely matter in normal talk.",
+    "source": "Mehrabian & Wiener 1967; Mehrabian & Ferris 1967",
+    "cat": "body"
+  },
+  "summary": "A viewer learns the 93% body language myth is based on a narrow study of feelings, not everyday talk.",
+  "sources": [
+    "Mehrabian & Wiener 1967; Mehrabian & Ferris 1967"
+  ],
+  "writer_tries": 4,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}
