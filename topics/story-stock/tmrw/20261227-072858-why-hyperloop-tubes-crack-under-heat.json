@@ -1,0 +1,139 @@
+{
+ "title": "Why Hyperloop Tubes Crack Under Heat",
+ "lines": [
+  {
+   "text": "You want to travel at one thousand kilometers per hour in a metal tube, but physics has other plans for you.",
+   "view": "title",
+   "items": [
+    "Hyperloop Reality Check",
+    "rocket"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Keeping a near-vacuum over hundreds of kilometers takes massive ongoing energy inputs every single day.",
+   "view": "globe",
+   "items": [
+    "Vacuum across long distances"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A tiny micro-puncture can ruin the whole system instantly if the seals fail.",
+   "view": "scale",
+   "items": [
+    "Air pressure",
+    "Vacuum state",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Weather changes hit exposed metal tubing hard as the sun beats down.",
+   "view": "road",
+   "items": [
+    "traffic",
+    "Metal tubes in the sun"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The MIT Hyperloop Team warned in 2020 that thermal expansion creates massive gaps.",
+   "view": "lab",
+   "items": [
+    "MIT 2020 thermal study"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "These metal shifts completely disrupt the tiny magnetic levitation tolerances you need.",
+   "view": "title",
+   "items": [
+    "These metal shifts completely disrupt the"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Engineers are working hard on complex joints to solve this thermal nightmare.",
+   "view": "robot",
+   "items": [
+    "work",
+    "Building new expansion joints"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch: every fix adds weight, cost, and new points of failure.",
+   "view": "question",
+   "items": [
+    "Can we really build it?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experts expect slow progress while we figure out if near-vacuum trains are truly worth it.",
+   "view": "stat",
+   "items": [
+    "2021",
+    "Research review ongoing"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Think about what it takes to build the future before you book a ticket.",
+   "view": "person",
+   "items": [
+    "thinking"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more daily technology breakthroughs.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover the hidden physics and engineering hurdles facing ultra-high-speed tube transport today. Learn why thermal expansion and vacuum maintenance make Hyperloop so difficult.",
+ "tags": [
+  "hyperloop",
+  "physics",
+  "engineering",
+  "technology",
+  "transport",
+  "future"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "hyperloop-feasibility",
+ "pillar": "transport",
+ "slug": "why-hyperloop-tubes-crack-under-heat",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "hyperloop-feasibility",
+  "place": "transport",
+  "opener": "title",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

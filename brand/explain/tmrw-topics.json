@@ -326,5 +326,101 @@
   "pillar": "medicine and the body",
   "form": "short long",
   "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "synthetic-biology-medicine",
+  "title": "How living drugs will change healthcare by 2035",
+  "angle": "Viewers will understand how engineered living cells are programmed to hunt down and destroy cancer inside the human body.",
+  "facts": [
+   "CAR-T cell therapy has successfully put certain leukemia patients into long-term remission (FDA, 2017).",
+   "Synthetic biologists are now programming bacteria to deliver targeted medicine directly to tumors (Nature Biotechnology, 2022)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "fusion-tokamak-magnets",
+  "title": "Inside the race to build high-temperature superconducting magnets",
+  "angle": "Viewers will grasp why breakthrough magnets are the missing puzzle piece for making nuclear fusion power stations a commercial reality.",
+  "facts": [
+   "Commonwealth Fusion Systems demonstrated a high-temperature superconducting electromagnet reaching a record-breaking 20 tesla field strength (CFS, 2021).",
+   "Stronger magnetic fields drastically reduce the required size of a tokamak fusion reactor (MIT, 2020)."
+  ],
+  "pillar": "energy",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "quantum-radar-tech",
+  "title": "What happens when quantum radar replaces traditional radar",
+  "angle": "Viewers will learn how quantum entanglement can be used to detect stealth objects that are completely invisible to conventional radar systems.",
+  "facts": [
+   "Researchers at the University of Waterloo successfully demonstrated quantum illumination radar prototypes (Physical Review Letters, 2020).",
+   "Quantum radar utilizes entangled photon pairs to expose targets while remaining resistant to electronic jamming (US Department of Defense, 2019)."
+  ],
+  "pillar": "everyday gadgets",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "autonomous-cargo-ships",
+  "title": "How autonomous cargo ships will change global trade by 2040",
+  "angle": "Viewers will see how crewless, AI-driven container vessels are set to revolutionize maritime logistics and port operations.",
+  "facts": [
+   "The Yara Birkeland, the world's first fully electric and autonomous container ship, began commercial operations in Norway (Yara, 2021).",
+   "Autonomous maritime navigation relies on sensor fusion combining radar, lidar, and high-definition thermal cameras (IMO, 2022)."
+  ],
+  "pillar": "transport",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "ai-code-generation",
+  "title": "The real reason AI coding assistants are changing software development",
+  "angle": "Viewers will understand how large language models are shifting a programmer's role from writing syntax to acting as system architects.",
+  "facts": [
+   "GitHub reported that developers using Copilot completed coding tasks up to 55 percent faster (GitHub, 2022).",
+   "Studies indicate that AI-generated code can occasionally introduce subtle security vulnerabilities if left unreviewed (Stanford University, 2023)."
+  ],
+  "pillar": "AI",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "soft-robotics-grippers",
+  "title": "What happens when robots get a sense of touch",
+  "angle": "Viewers will appreciate how soft, pneumatic materials and tactile sensor skins allow robots to handle delicate objects without crushing them.",
+  "facts": [
+   "Soft robotic grippers inspired by origami principles can lift objects ranging from an egg to a heavy water bottle (Harvard University, 2021).",
+   "Electronic skin prototypes can detect pressure variations faster than human mechanoreceptors (Nature Machine Intelligence, 2022)."
+  ],
+  "pillar": "robots",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "perovskite-solar-cells",
+  "title": "The battery and solar breakthrough of perovskite crystals",
+  "angle": "Viewers will learn how tandem solar cells combining silicon and perovskite are shattering traditional efficiency limits.",
+  "facts": [
+   "Researchers achieved over 33 percent energy conversion efficiency using perovskite-silicon tandem solar cells (HZB Berlin, 2023).",
+   "Perovskite materials can be manufactured using low-cost liquid solution processes rather than high-temperature melting (NREL, 2022)."
+  ],
+  "pillar": "energy",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "neural-prosthetics-vision",
+  "title": "How retinal implants will change blindness treatment by 2035",
+  "angle": "Viewers will explore how electronic microchip implants bypass damaged photoreceptors to restore rudimentary sight to the blind.",
+  "facts": [
+   "The Argus II retinal prosthesis system enabled blind patients to perceive shapes and movement using camera-equipped glasses (FDA, 2013).",
+   "Next-generation wireless subretinal implants use thousands of microscopic pixel sensors to stimulate remaining bipolar cells (Stanford University, 2020)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-27"
  }
 ]

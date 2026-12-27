@@ -1,0 +1,140 @@
+{
+ "title": "Can We Build a Star on Earth?",
+ "lines": [
+  {
+   "text": "In December 2022, a giant lab made fusion history.",
+   "view": "title",
+   "items": [
+    "Star on Earth",
+    "bolt"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You are watching scientists try to bottle the power of the Sun.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Can we actually do this?",
+    "sun"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Fusion joins light atoms together, creating intense heat.",
+   "view": "lab",
+   "items": [
+    "Heating atoms to extreme limits"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The US National Ignition Facility released more energy from fusion than the laser energy that hit the fuel.",
+   "view": "stat",
+   "items": [
+    "2022",
+    "Energy gain achieved"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That sounds like an instant victory for clean power.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Pure energy"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch that changes everything.",
+   "view": "question",
+   "items": [
+    "Where does the extra energy go?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The whole facility still used far more energy than it produced.",
+   "view": "scale",
+   "items": [
+    "Energy In",
+    "Energy Out",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Turning this physics into cheap electricity is still years away.",
+   "view": "globe",
+   "items": [
+    "Global power grid"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experts expect decades of testing before your home runs on fusion.",
+   "view": "timeline",
+   "items": [
+    "2022|First net gain",
+    "2050|Expected grids"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You might witness the birth of limitless energy in your lifetime.",
+   "view": "title",
+   "items": [
+    "You might witness the birth of"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more daily breakthroughs.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how scientists are trying to build a star on Earth through nuclear fusion. Learn the real physics behind the 2022 breakthrough and what stands in the way of clean energy.",
+ "tags": [
+  "fusion",
+  "science",
+  "energy",
+  "physics",
+  "sun",
+  "technology"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "fusion-power",
+ "pillar": "energy",
+ "slug": "can-we-build-a-star-on-earth",
+ "marks": {
+  "hook": 8,
+  "clear": 9,
+  "true": 10,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "fusion-power",
+  "place": "energy",
+  "opener": "title",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

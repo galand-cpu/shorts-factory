@@ -374,5 +374,21 @@
 "pillar": "medicine and the body",
 "form": "long",
 "title": "Controlling Computers With Your Mind Is Finally Real"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-27",
+"topic": "fusion-power",
+"pillar": "energy",
+"form": "short",
+"title": "Can We Build a Star on Earth?"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-27",
+"topic": "hyperloop-feasibility",
+"pillar": "transport",
+"form": "short",
+"title": "Why Hyperloop Tubes Crack Under Heat"
 }
 ]
