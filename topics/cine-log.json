@@ -2308,5 +2308,36 @@
 "dissolve",
 "whip"
 ]
+},
+{
+"brand": "ntm",
+"slug": "why-you-accidentally-kill-good-news",
+"cam": [
+"crash",
+"dolly_in",
+"push_detail",
+"drift",
+"crane_up",
+"push_detail",
+"dolly_in",
+"push_detail",
+"crane_up",
+"tilt_up",
+"dolly_out",
+"handheld"
+],
+"tr": [
+"dissolve",
+"wipe",
+"dissolve",
+"wipe",
+"slide",
+"wipe",
+"cut",
+"wipe",
+"slide",
+"dissolve",
+"slide"
+]
 }
 ]

@@ -1,0 +1,385 @@
+{
+  "title": "Why You Accidentally Kill Good News",
+  "description": "Answering a friend's good news with real curiosity and enthusiasm builds stronger relationships than a flat reply. Learn why your brain defaults to playing it safe and what to ask instead.",
+  "tags": [
+    "psychology",
+    "relationships",
+    "friendship",
+    "communication",
+    "social skills"
+  ],
+  "hook": "The Good News Trap",
+  "plot": "When a friend shares good news, your brain defaults to a polite flat reply instead of asking curious questions.",
+  "people": {
+    "a": {
+      "name": "Liam",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Maya",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "curly",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 3,
+      "top": "teal"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Why do you freeze at good news?",
+      "how": "curious, dry",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "Say nice",
+        "Ask questions"
+      ],
+      "big": "Friend gets promoted",
+      "pick": 0,
+      "place": "park",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "b",
+      "text": "I got the big promotion!",
+      "how": "thrilled, beaming",
+      "pause": 0.4,
+      "view": "phone",
+      "items": [
+        "Maya: I got the big promotion!"
+      ],
+      "big": "Maya",
+      "place": "park",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In half a second, your brain rushes inside.",
+      "how": "measured, slow",
+      "pause": 0.2,
+      "view": "head",
+      "items": [
+        "Threat scan",
+        "Safe option",
+        "Pick reply"
+      ],
+      "place": "park",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Abort emotion. Deploy maximum safety shield: just say nice.",
+      "how": "robotic, urgent",
+      "pause": 0.5,
+      "view": "brain",
+      "items": [],
+      "hat": "headset",
+      "place": "control",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "calm"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "That brief nod is called passive constructive responding.",
+      "how": "clear, educational",
+      "pause": 0.3,
+      "view": "title",
+      "items": [
+        "Friend shares joy",
+        "You say nice"
+      ],
+      "big": "Passive Constructive",
+      "place": "park",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Your mind defaults to polite silence, yet it quietly deflates their joy like a leaking balloon.",
+      "how": "gentle, observant",
+      "pause": 0.4,
+      "view": "split",
+      "items": [
+        "Polite nod",
+        "Shared joy"
+      ],
+      "faces": {
+        "a": "calm",
+        "b": "sad"
+      },
+      "place": "park",
+      "place2": "park",
+      "prop": "phone",
+      "typing": false
+    },
+    {
+      "who": "narr",
+      "text": "In studies, active constructive replies predict the strongest relationships.",
+      "how": "informative, steady",
+      "pause": 0.3,
+      "view": "cards",
+      "items": [
+        "Ask questions",
+        "Celebrate win",
+        "Show warmth"
+      ],
+      "big": "Closer",
+      "place": "park",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "thinking"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Responding with genuine energy lets your friend relive their win right beside you.",
+      "how": "warm, insightful",
+      "pause": 0.4,
+      "view": "dream",
+      "items": [
+        "Pure joy",
+        "Shared energy"
+      ],
+      "faces": {
+        "a": "happy",
+        "b": "happy"
+      },
+      "place": "park",
+      "prop": "phone",
+      "typing": false
+    },
+    {
+      "who": "narr",
+      "text": "A flat answer protects you, but curiosity connects you.",
+      "how": "direct, grounded",
+      "pause": 0.4,
+      "view": "check",
+      "items": [
+        "x: Oh cool",
+        "ok: Tell me more"
+      ],
+      "big": "Good News",
+      "place": "park",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "That is massive! How did it happen?",
+      "how": "genuinely excited",
+      "pause": 0.5,
+      "view": "solo",
+      "items": [],
+      "focus": "a",
+      "place": "park",
+      "prop": "phone",
+      "typing": true,
+      "faces": {
+        "a": "happy"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Next time someone shares a win, pause and ask one curious question.",
+      "how": "kind, practical",
+      "pause": 0.6,
+      "view": "clock",
+      "items": [],
+      "big": "One question",
+      "place": "park",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Firing the celebration cannons. We are going all out!",
+      "how": "delighted, triumphant",
+      "pause": 0.2,
+      "view": "end",
+      "items": [],
+      "prop": "cake",
+      "slow": true,
+      "typing": false,
+      "place": "park",
+      "faces": {}
+    }
+  ],
+  "slug": "why-you-accidentally-kill-good-news",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 7,
+    "pictures": 9,
+    "fix": "Start with a quick split-screen of friend’s excited text vs flat reply to boost hook. Change 'Abort emotion' line to 'Your brain defaults to safety, opting for a flat reply' for clarity."
+  },
+  "brand": "ntm",
+  "music": "tense",
+  "theme": 4,
+  "ingredients": {
+    "format": "inside",
+    "lesson": "good-news",
+    "shape": "DETECTIVE: the brain investigates a harmless clue and accuses the wrong person.",
+    "opener": "start with 'Why do you...?' about a secret habit",
+    "cast": "strangers in a queue",
+    "place": "park"
+  },
+  "lesson": {
+    "id": "good-news",
+    "name": "How you hear good news",
+    "fact": "Answering a friend's good news with real enthusiasm and questions strengthens the relationship more than a flat 'nice'.",
+    "source": "Gable et al. 2004, active-constructive responding",
+    "cat": "interpersonal"
+  },
+  "summary": "When a friend shares good news, your brain defaults to a polite flat reply instead of asking curious questions.",
+  "sources": [
+    "Gable et al. 2004, active-constructive responding"
+  ],
+  "writer_tries": 3,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "dolly_in",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
