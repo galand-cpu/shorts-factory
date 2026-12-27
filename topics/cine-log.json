@@ -2246,34 +2246,36 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-one-bad-night-ruins-your-mood",
+"brand": "tmrw",
+"slug": "the-secret-cost-of-smart-cities",
 "cam": [
 "crane_down",
+"truck",
 "push_detail",
-"dolly_in",
+"truck",
 "push_detail",
-"dolly_in",
+"truck",
+"crash",
+"truck",
 "push_detail",
-"dolly_in",
-"push_detail",
-"dolly_in",
-"push_detail",
+"dolly_out",
+"truck",
 "pull_reveal",
 "dolly_out"
 ],
 "tr": [
-"iris",
-"whip",
-"iris",
-"slide",
-"iris",
-"slide",
-"iris",
-"slide",
-"iris",
+"cut",
+"cut",
+"cut",
+"cut",
+"cut",
+"flash",
+"cut",
+"wipe",
+"cut",
+"cut",
 "dissolve",
-"iris"
+"zoom"
 ]
 }
 ]
