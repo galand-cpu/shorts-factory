@@ -2244,5 +2244,36 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-one-bad-night-ruins-your-mood",
+"cam": [
+"crane_down",
+"push_detail",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"iris",
+"whip",
+"iris",
+"slide",
+"iris",
+"slide",
+"iris",
+"slide",
+"iris",
+"dissolve",
+"iris"
+]
 }
 ]
