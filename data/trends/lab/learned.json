@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "accounts": [
   "kurzgesagt",
   "asapscience"
@@ -15,38 +15,38 @@
  ],
  "why": [
   {
-   "what": "Start the first line with a concrete number or statistic that quantifies the topic.",
-   "why": "Numbers create an instant sense of specificity and authority, triggering the brain's desire for concrete information and making the hook feel news‑worthy.",
-   "apply": "Begin our psychology reels with data‑driven statements like \"90% of people underestimate how habits shape decisions\" to draw viewers in immediately.",
+   "what": "Breakout posts entirely avoid opening with direct questions.",
+   "why": "Audience members experience interview fatigue from question-based hooks, whereas declarative statements immediately establish authority and invite passive consumption without requiring mental effort.",
+   "apply": "We must replace interrogative openings in our habit and confidence explainers with bold declarative statements of fact.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Address the viewer directly with \"you\" in the opening line.",
-   "why": "Second‑person language personalizes the content, making the audience feel spoken to and increasing perceived relevance, which boosts click‑through.",
-   "apply": "Frame our captions as \"You can rewire confidence in just 5 minutes a day\" to make the viewer feel the advice is meant for them.",
-   "kind": "hook",
+   "what": "A significant portion of top-performing hooks incorporate explicit numerical data.",
+   "why": "Numbers act as cognitive anchors that promise concrete, bounded information rather than vague generalities, satisfying the brain's desire for measurable truth.",
+   "apply": "Our whiteboard explainers on decision-making should introduce quantifiable metrics or statistics in the opening line.",
+   "kind": "topic",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Pose a curiosity‑driving question or paradox that challenges common assumptions.",
-   "why": "Questions create an information gap; the brain experiences a mild tension that it resolves by watching the video, leveraging the curiosity loop.",
-   "apply": "Use prompts like \"What if your emotions are actually shortcuts for better decisions?\" to spark intrigue before the explainer begins.",
-   "kind": "hook",
+   "what": "High-performing content consistently addresses the viewer directly in the opening phrase.",
+   "why": "Direct second-person pronouns trigger personal relevance and self-referential encoding, making the viewer feel directly targeted by the psychological insight.",
+   "apply": "We must frame our scripts around the individual viewer's internal experiences with emotions and habits.",
+   "kind": "emotion",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Publish breakout‑type reels on Sundays.",
-   "why": "Sunday shows the highest breakout frequency, likely because users have more leisure time and the platform’s algorithm favors fresh content during peak weekend activity.",
-   "apply": "Schedule our highest‑potential psychology reels for Sunday evenings to capture the weekend audience surge.",
-   "kind": "timing",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Write longer, information‑rich captions (≈35 words) that expand on the hook.",
-   "why": "Extended captions provide context, reinforce the hook, and increase dwell time, which the algorithm interprets as higher engagement value.",
-   "apply": "Add a concise but detailed caption that outlines the key psychological principle we’ll explore, staying around 30‑40 words.",
+   "what": "Breakout posts feature substantially longer captions compared to ordinary posts.",
+   "why": "Extended text provides additional context and depth, signaling high educational value and encouraging longer dwell times as readers process the extra details.",
+   "apply": "Our page should expand the descriptive text accompanying each psychology explainer to provide richer framing.",
    "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "The highest-tier content is published exclusively on Sundays.",
+   "why": "Weekend viewers possess elevated levels of discretionary leisure time, allowing them to engage deeply with thoughtful or complex educational material.",
+   "apply": "We need to schedule our most important psychological concept releases for Sunday publication slots.",
+   "kind": "timing",
    "label": "AI ESTIMATE from captions + numbers"
   }
  ],

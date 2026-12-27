@@ -166,5 +166,45 @@
  "socialpsychologyhq": {
   "checked": "2026-12-26",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "jordanbpeterson": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "robertgreene": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "andrew_huberman": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "vanessalivendrick": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "the_body_language_guy": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "charles_duhig": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "markmanson": {
+  "reels": 21,
+  "median_views": 4683,
+  "best_views": 152046,
+  "engagement": 0.0162,
+  "followers": 2470627,
+  "in_niche": true,
+  "consistent": false,
+  "score": 1873,
+  "seed": false,
+  "checked": "2026-12-27"
+ },
+ "chrisvoss": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

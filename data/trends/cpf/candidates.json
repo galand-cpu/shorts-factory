@@ -233,7 +233,7 @@
   "consistent": false,
   "score": 0,
   "seed": false,
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  "scsglobal": {
   "checked": "2026-12-26",
@@ -273,6 +273,50 @@
  },
  "ineosstyrolution": {
   "checked": "2026-12-26",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "global_industrial": {
+  "reels": 9,
+  "median_views": 178,
+  "best_views": 251,
+  "engagement": 0.0297,
+  "followers": 7848,
+  "in_niche": true,
+  "consistent": false,
+  "score": 71,
+  "seed": false,
+  "checked": "2026-12-27"
+ },
+ "uline": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "scapa_industrial": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "greiner_packaging": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "huhtamaki_official": {
+  "checked": "2026-12-27",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "aptar": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 2657,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-27"
+ },
+ "sealedair": {
+  "checked": "2026-12-27",
   "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

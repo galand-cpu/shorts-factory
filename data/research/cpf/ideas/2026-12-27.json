@@ -1,0 +1,178 @@
+[
+ {
+  "title": "The California 2027 Target Slip",
+  "angle": "Regulatory delays and what they mean for packaging buyers",
+  "why": "E37 shows industry groups stating California's 2027 plastic packaging targets will likely miss deadlines until 2030, which impacts compliance timelines for manufacturers.",
+  "audience": "Packaging procurement managers, compliance officers, and polymer buyers",
+  "hooks": [
+   "California just pushed its plastic packaging target out to 2030.",
+   "Your packaging compliance timeline just got three years longer."
+  ],
+  "story": "Break down why the 2027 targets are slipping to 2030 and what polymer buyers should do with this extra breathing room.",
+  "format": "Talking head with text overlay and news screenshots",
+  "evidence": [
+   {
+    "id": "E37",
+    "source": "google_news",
+    "title": "Industry group says California's 2027 plastic packaging target won't be met until 2030 - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUDNzcDFfMUFnaTBCNXUxamZvNWhiamdocEV1NjVUVlVzM0FodUJTbWFfc3l3SUVyRWN3VTRxYU92cGo5TEw2TlpMLUtTN3IxT2VGa0M3MXd5OTRUaHozdDlHVjZzTU1BSEVBSTJQSHA4RHNwWEEtSGplX2owTFNsUWRXRlVoZmN1VFkyem1hdFNrWE5j?oc=5",
+    "date": "2026-12-26",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E35",
+    "source": "google_news",
+    "title": "Packaging Insights reviews 2026: PPWR, California EPR, market pressures & innovations - Packaging Insights",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlU1VDhURnM0TngtOVlOMHIxQTEyT2x1bFozMHpxMXU4UFVyZ1E3eGpHRDh3aXd5WGFSbWRLaFE2RExKY0VoTFhkaXRtd3hHWUFiR01nbUR6UlpxbFJOM01MTkdIdUZBWFkzR0dnelNjS1ItNGlHem9nbm5UR2x2X3ZjVGxPZDl3c2c?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "cpf",
+  "marks": {
+   "relevance": 5,
+   "hook": 6,
+   "original": 5,
+   "evidence": 3,
+   "fit": 4
+  },
+  "editor_note": "Regulatory news lacks a concrete manufacturing polymer fact and is hard to visualize with factory machines.",
+  "reason": "below 7: relevance 5, hook 6, original 5, evidence 3, fit 4"
+ },
+ {
+  "title": "Recycling by Polymer Viscosity",
+  "angle": "The next technical frontier in automated plastic sorting",
+  "why": "E39 highlights recycling by polymer viscosity as the emerging next frontier in plastics sorting technology.",
+  "audience": "Recyclers, plastics engineers, and sustainability leads",
+  "hooks": [
+   "Stop sorting plastics by color. The new frontier is viscosity.",
+   "How do you sort mixed plastics? Look at the melt flow."
+  ],
+  "story": "Explain how sorting polymers based on their viscosity changes the quality and reliability of post-consumer recycled resin.",
+  "format": "Whiteboard breakdown and diagram",
+  "evidence": [
+   {
+    "id": "E39",
+    "source": "google_news",
+    "title": "Recycling by polymer viscosity: the next frontier in plastics sorting - Packaging Gateway",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON0VWMHFWektKTjdsTVVycC1hbnVHTF9hVFdxcm1OQXBNWVVHdzAwd2NSQnVrS2JKalVpbmZ3X0NyWFhqRjkyVy1LTm81NGZoWUpJdkx4RVdVMldqN0w3X1ZyellNdzlPdDRwOHdGdnVONHNGWXRUUzBpeVhTSklMMlpvekF0aGRabU81VkFRcnBGNGRHTzFSMVBpSTY4LTRuUFRhUnhLc3ZtMUpRWDN1cU1B?oc=5",
+    "date": "2026-12-24",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 7,
+   "evidence": 3,
+   "fit": 5
+  },
+  "editor_note": "Polymer viscosity sorting is interesting but does not closely map to any listed fact or standard factory explainer.",
+  "reason": "below 7: relevance 6, evidence 3, fit 5"
+ },
+ {
+  "title": "Peptide Drug Synthesis Resins",
+  "angle": "High-spec specialized carrier resin market demand",
+  "why": "E30 reports that solid phase carrier resin demand for peptide drug synthesis is rising toward 2035.",
+  "audience": "Chemical engineers, specialty polymer suppliers, and medical packaging experts",
+  "hooks": [
+   "The specialized polymer driving the next decade of peptide drug manufacturing.",
+   "Why pharmaceutical companies are buying up solid phase carrier resins."
+  ],
+  "story": "Explore the growth of solid phase carrier resins and the strict polymer specifications required for pharmaceutical applications.",
+  "format": "Fast-paced infographic style video",
+  "evidence": [
+   {
+    "id": "E30",
+    "source": "google_news",
+    "title": "Solid Phase Carrier Resin for Peptide Drug Synthesis Market Demand Rises Toward 2035 as Peptide Pipelines Expand - Index",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3ZHNDA4UU9wbndqaGlCdnZNb1VyTV91eTR2MGxfci13OW91eUtaYWRfYmNaNnEtbUxMRXJxU3VlN3lpN2FVT09TczZHWmdENWJPa2hhdWJlOXZnbXFPYl9vS1ZPNEpVVmVJTndadjdneVFqVDRQZ1dOUUw5MHNGM1JRUU1ibFhiODRrdG52aWpXMXpBNVEyV1Q4UjRaVi15ZEhvZzdmYXZlVzdXb3Y5UlN4cTNGMlpyZHNxbEpFZnd1WGhsamp1NzBKaDA4R3BPNlpfMmZYNW1EQQ?oc=5",
+    "date": "2026-12-26",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "cpf",
+  "marks": {
+   "relevance": 4,
+   "hook": 5,
+   "original": 6,
+   "evidence": 3,
+   "fit": 3
+  },
+  "editor_note": "Pharmaceutical carrier resins are too niche for general packaging and match no checked fact.",
+  "reason": "below 7: relevance 4, hook 5, original 6, evidence 3, fit 3"
+ },
+ {
+  "title": "Airtight Spray Bottles for Volatile Liquids",
+  "angle": "Engineering challenges in chemical packaging",
+  "why": "E16 from engineering stack exchange discusses designing airtight spray bottles for volatile liquids, touching on polymer barrier properties.",
+  "audience": "Packaging engineers, product developers, and chemical handlers",
+  "hooks": [
+   "Why standard spray bottles fail when storing volatile liquids.",
+   "The engineering challenge of making a truly airtight chemical bottle."
+  ],
+  "story": "Examine the vapor transmission rates and sealing mechanics required to keep volatile compounds from escaping consumer packaging.",
+  "format": "Macro shot demonstration with problem-solving breakdown",
+  "evidence": [
+   {
+    "id": "E16",
+    "source": "stackexchange:engineering",
+    "title": "Airtight spray bottle for a volatile liquid",
+    "url": "https://engineering.stackexchange.com/questions/66143/airtight-spray-bottle-for-a-volatile-liquid",
+    "date": "2026-11-01",
+    "metrics_verified": {
+     "views": 690,
+     "score": 7,
+     "answers": 2
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "stackexchange:engineering"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 7,
+   "evidence": 4,
+   "fit": 8
+  },
+  "editor_note": "Airtight spray bottle engineering fits the people-and-machines format well despite lacking an exact checked fact.",
+  "reason": "below 7: evidence 4"
+ }
+]

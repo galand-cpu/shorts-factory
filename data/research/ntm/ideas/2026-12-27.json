@@ -1,0 +1,227 @@
+[
+ {
+  "title": "Harvard's 7-Minute Test Proves You're Terrible at Reading People",
+  "angle": "Interpersonal psychology and behavioural analysis",
+  "why": "E49 shows viral momentum around Harvard's 7-minute reading test, revealing how overconfident people are in decoding body language.",
+  "audience": "Professionals and social observers wanting to genuinely understand nonverbal cues.",
+  "hooks": [
+   "Why do 99% of people fail Harvard's 7-minute test for reading body language?",
+   "Think you can spot a liar instantly? Harvard says your confidence is a trap."
+  ],
+  "story": "Break down how common micro-expression misinterpretations lead to social miscalculations, showing how to sharpen authentic observational accuracy.",
+  "format": "Talking head mixed with green-screen article highlights and body language breakdowns.",
+  "evidence": [
+   {
+    "id": "E49",
+    "source": "google_news",
+    "title": "Think You’re Good at Reading People? Harvard’s 7-Minute Test Says You’re Probably Wrong - Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQlJ2aFliT2dYc0RaM2FJNFNLVWRxdFRTR1JmUnRTY2tBZHFiODNQQ2tsUnJKSU1BQ0hhaWFia3phLWNsOHdJRGRQd1g2dUhNTlZFQXAwMDQ5bmR3bjhPVGhWMVZNQkdzR1lSVHZ6ZkQtMkNpS3VZdWhxZXBjMlN2TThMMUFEUHhlY1RNal8tbDJOWUhMNExfMHFVWU1WelUycVRRZW94VTRSQXp4WTBJOGpnOGNrN1NKYU5jcXNNd2pySS1qLWRIc3kzd21ySTNtRmlN?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E33",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Nonverbal communication",
+    "url": "https://en.wikipedia.org/wiki/Nonverbal_communication",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "views_last_7_days": 1010,
+     "daily_avg_before": 193
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 5,
+   "evidence": 4,
+   "fit": 6
+  },
+  "editor_note": "The evidence is weak, and the topic is crowded, but it can truthfully teach lie cues.",
+  "reason": "below 7: original 5, evidence 4, fit 6"
+ },
+ {
+  "title": "The Psychology of 'The Ick': Why Sudden Repulsion Hits Relationships",
+  "angle": "Evolutionary psychology and interpersonal triggers",
+  "why": "E41 highlights significant public and psychological interest in sudden relationship repulsion ('the ick'), connecting to subconscious survival mechanisms.",
+  "audience": "Daters and individuals analyzing modern relationship dynamics.",
+  "hooks": [
+   "What psychological switch flips inside your brain when you suddenly get 'the ick'?",
+   "Why does one minor awkward habit completely destroy your attraction in seconds?"
+  ],
+  "story": "Explore how evolutionary psychology interprets subconscious behavioural shifts as dealbreakers, protecting us from mismatched long-term partners.",
+  "format": "Fast-paced visual essay with text callouts and engaging b-roll.",
+  "evidence": [
+   {
+    "id": "E41",
+    "source": "google_news",
+    "title": "Is ‘the ick’ a fatal flaw or just a phase? What psychology says about sudden repulsion in relationships - The Conversati",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkdldFVZRk9XTUlaMG5rOElVbHE5cEdTaURKOHZyLTJlajVIZTg0TTN2djE0YlJwd2ttQTRkYjdfYnI5UlFaSThMTlh0QnhydFdLRlBLanVybUhtcEcxOGZrSnVNc2MwN3NDbURqc0Y0N1E3eUR0VnUzMTVaZWtXeVJ3Y1ZLOXNtUlR0Z3RPT0w5ZHFOdGI1MVNRbHJRXzFmRWJZTkdxTjRjbEw2RGI5bUJNbktOZXB3dHVNT0p4OFUtb1NfYmhZSlJ3NTdhc0xq?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E35",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Evolutionary psychology",
+    "url": "https://en.wikipedia.org/wiki/Evolutionary_psychology",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "views_last_7_days": 1092,
+     "daily_avg_before": 196
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 6,
+   "evidence": 4,
+   "fit": 6
+  },
+  "editor_note": "The ick is engaging, but no checked fact accurately covers sudden relationship repulsion.",
+  "reason": "below 7: original 6, evidence 4, fit 6"
+ },
+ {
+  "title": "High Self-Esteem and the Jealousy Trap in Low-Power Relationships",
+  "angle": "Social dominance and evolutionary psychology",
+  "why": "E39 covers new PsyPost research showing how high self-esteem offsets jealousy in low-power men, but creates a hidden catch for partners.",
+  "audience": "People studying power dynamics, status, and relationship psychology.",
+  "hooks": [
+   "Can high self-esteem completely protect you from jealousy in an uneven relationship?",
+   "What is the hidden psychological trap when a low-power partner tries to mask insecurity?"
+  ],
+  "story": "Examine how power asymmetries manipulate emotional stability, explaining the hidden psychological compromises occurring behind closed doors.",
+  "format": "Dynamic infographic reel with clear psychological term definitions.",
+  "evidence": [
+   {
+    "id": "E39",
+    "source": "google_news",
+    "title": "High self-esteem may offset jealousy in low-power men, but psychology research points to a catch for their partners - Ps",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSHNHbEhkckFjd2hJS0piWDgzazBBOEhXc1NNWmlUY19uZzdCMFk1TFQyVWRGZXdpcmRSYVlqaG9kbWNRVUowd1pSQWVrTWl4ZWdrUFZlNVdvZklTQ2MwUmk3UzBhSHVDMWFyZ2pyMGg5MnVJbVMtU0g4bDV6b2J0MExHN2FPUkFwOTJaVGdrOUpmQURtOGxZakd0b21wUjRRSGJBaWZmSGpCeWdQNTdkSmtDYXJUWUlzWG04bWVqWFpBRVBWUmxDcl8wYjNEV1NRcnQtc3Rn?oc=5",
+    "date": "2026-12-26",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E36",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Dominance hierarchy",
+    "url": "https://en.wikipedia.org/wiki/Dominance_hierarchy",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "views_last_7_days": 1263,
+     "daily_avg_before": 183
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 5,
+   "original": 6,
+   "evidence": 4,
+   "fit": 5
+  },
+  "editor_note": "Power asymmetry and jealousy are too complex for a brief stick figure video.",
+  "reason": "below 7: relevance 6, hook 5, original 6, evidence 4, fit 5"
+ },
+ {
+  "title": "AI is Exposing Where Your Eyes Betray Your True Thoughts",
+  "angle": "Nonverbal communication and behavioral technology",
+  "why": "E6 and E52 demonstrate massive engagement on AI emotion sorting and eye-tracking technology proving involuntary nonverbal slips.",
+  "audience": "Tech-savvy psychology enthusiasts interested in deception detection.",
+  "hooks": [
+   "Can artificial intelligence spot your hidden lies simply by tracking your eyes?",
+   "Why do your eyes always give away your true intentions before you speak?"
+  ],
+  "story": "Review how advanced computer vision maps micro-movements in human gazes, revealing the subconscious signals we can never hide.",
+  "format": "Demonstration style video integrating simulated eye-tracking overlays and psychological insights.",
+  "evidence": [
+   {
+    "id": "E6",
+    "source": "youtube",
+    "title": "This AI reveals where your eyes betray you 👁️⚡ #ai #psychology #shorts",
+    "url": "https://www.youtube.com/watch?v=KrF7252oLfs",
+    "date": "2026-12-19",
+    "metrics_verified": {
+     "viewCount": 914900,
+     "likeCount": 6570,
+     "commentCount": 335
+    }
+   },
+   {
+    "id": "E52",
+    "source": "google_news",
+    "title": "AI sorts emotions into groups and captures subtle differences, much like people do - Tech Xplore",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSVpTOHh4UldyMUdsV2QtMHhzRnF6Z2hiTVgxZzZJMl9fNE1IckVzZlZyREhKaHl5UEQ5T2hZX3pQTzc4U1RzVlRTQ1RFeUR5Y0xqVENGbmdwRVB4eWNEQ2Zac01jUC1BeTBGWXpNTHJyaE8tTVdaU1dPRmZCV3FTdg?oc=5",
+    "date": "2026-12-21",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E32",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Body language",
+    "url": "https://en.wikipedia.org/wiki/Body_language",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "views_last_7_days": 907,
+     "daily_avg_before": 147
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 914900,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 6,
+   "evidence": 9,
+   "fit": 4
+  },
+  "editor_note": "High verified demand is outweighed by claims about eye tracking that contradict established lie cue facts.",
+  "reason": "below 7: original 6, fit 4"
+ }
+]

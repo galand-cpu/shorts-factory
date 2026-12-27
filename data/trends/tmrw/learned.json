@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "accounts": [
   "kurzgesagt",
   "asapscience"
@@ -15,38 +15,38 @@
  ],
  "why": [
   {
-   "what": "Open the reel with a concrete number or statistic in the first line.",
-   "why": "Numbers give specificity, trigger the brain's curiosity engine, and promise a quantifiable insight that viewers feel compelled to learn more about.",
-   "apply": "Begin our science explainers with a striking figure about the topic, e.g., \"By 2050, 30% of Earth's land will be covered by solar farms...\"",
+   "what": "Breakout captions avoid interrogative hooks entirely, relying instead on declarative statements.",
+   "why": "Declarative sentences establish an immediate authoritative premise that demands attention, whereas questions can sometimes trigger user fatigue or feel like a predictable formula.",
+   "apply": "Our science page should start scripts with strong, surprising factual claims rather than asking direct questions to the audience.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Address the audience directly with \"you\" in the opening sentence.",
-   "why": "Personal pronouns create a sense of conversation, making the viewer feel spoken to and increasing perceived relevance.",
-   "apply": "Frame our hooks as personal challenges or benefits, such as \"What will you see when you travel to a moon made of diamond?\"",
-   "kind": "hook",
+   "what": "Top-performing content frequently incorporates explicit numerical values directly into the opening line.",
+   "why": "Numbers provide immediate cognitive grounding and scale, making abstract or complex concepts feel concrete and quantifiable from the very first second.",
+   "apply": "We must integrate specific quantities, totals, or data points into the opening hooks of our futuristic and space-themed explainers.",
+   "kind": "topic",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Use longer, 30‑40 word captions that expand on the hook.",
-   "why": "A richer caption promises depth, satisfies the viewer's desire for context, and improves perceived value, leading to higher click‑through rates.",
-   "apply": "Write captions that outline the key points of the explainer, tease surprising facts, and end with a subtle call‑to‑action, staying around 35 words.",
+   "what": "A high percentage of breakout hooks directly address the individual viewer by using second-person pronouns.",
+   "why": "Direct address creates instant personal relevance and intimacy, compelling the viewer to feel that the upcoming information directly impacts their daily life.",
+   "apply": "Our animated explainers should frame grand scientific topics around personal impact by speaking directly to the viewer early on.",
+   "kind": "emotion",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Breakout posts feature significantly longer descriptive text accompanying the video compared to ordinary uploads.",
+   "why": "Extended text builds anticipation, provides deeper context, and encourages viewers to spend more time engaging with the post metadata while the video loops.",
+   "apply": "We need to write more comprehensive, detailed captions that add layers of context and encourage extended dwell time on our futuristic content.",
    "kind": "format",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Publish breakout‑type reels on Sundays.",
-   "why": "Audience leisure time peaks on weekends, especially Sunday, giving the algorithm more opportunity to surface the content to a relaxed, scroll‑heavy audience.",
-   "apply": "Schedule our highest‑potential reels for Sunday evenings, aligning release times with peak user activity in our target regions.",
+   "what": "All breakout content in the dataset was published on a single specific day of the week.",
+   "why": "Audience scrolling habits and content consumption patterns peak on specific days when users have more leisure time to absorb complex educational material.",
+   "apply": "We must test concentrating our highest-tier space and technology explainers on Sunday publication slots to capture peak weekend traffic.",
    "kind": "timing",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Start with a declarative statement rather than a question.",
-   "why": "Statements convey confidence and intrigue without requiring the viewer to formulate an answer, reducing cognitive load and prompting immediate interest.",
-   "apply": "Craft opening lines that assert a surprising fact or claim, e.g., \"Most of the food you eat today is engineered in a lab,\" instead of asking a question.",
-   "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   }
  ],

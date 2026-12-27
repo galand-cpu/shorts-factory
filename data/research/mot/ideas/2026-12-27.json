@@ -1,0 +1,210 @@
+[
+ {
+  "title": "The Six-Week Habit Rewire",
+  "angle": "Overcoming chronic physical and psychological habits using fresh scientific timelines rather than vague willpower",
+  "why": "E34 shows massive recent interest in a simple 6-week method to break persistent habits like nail biting, while E18 shows over 1,150 Wikipedia views in a week for habit mechanics.",
+  "audience": "People struggling with stubborn daily habits and seeking structured, scientifically-backed self-improvement routines.",
+  "hooks": [
+   "It takes exactly 42 days to permanently overwrite a physical habit.",
+   "Why do your daily routines break down after week three?"
+  ],
+  "story": "A stick figure repeatedly falls into the same familiar trap every afternoon until they map out a six-week counter-routine, watching their automated path slowly redirect into a clean new trajectory.",
+  "format": "Wordless stick-figure animation with minimalist ambient sound design",
+  "evidence": [
+   {
+    "id": "E18",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Habit",
+    "url": "https://en.wikipedia.org/wiki/Habit",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "views_last_7_days": 1153,
+     "daily_avg_before": 133
+    }
+   },
+   {
+    "id": "E34",
+    "source": "google_news",
+    "title": "How to Break the Habit of Biting Your Nails: Scientists Have Found a Simple Method That Works in 6 Weeks - www.unian.inf",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUxraGlTQUZtYVVnVWZyZkVldnBVVXpmajFTclY4V2tUX0ZKWlRlUGhnVlJjSk9wVEozX0RUMXUxWWEwMkJsODlPanFYdEYzRXdLZTVEZ0tEdzJWbmEwdV8tQWprei1GdHEwZV9SX1ZnUXdLVkgxdVRXMVJ2eWV1ZEJpUWRNSGQ0ajVlVDVQRVhEWmNXVFNyd0pJWS1ZQQ?oc=5",
+    "date": "2026-12-27",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 6,
+   "original": 6,
+   "evidence": 5,
+   "fit": 7
+  },
+  "editor_note": "Fits the page well by showing a stick figure mapping a structured counter-routine for bad days.",
+  "reason": "below 7: hook 6, original 6, evidence 5"
+ },
+ {
+  "title": "The Quiet Comeback Algorithm",
+  "angle": "Analyzing how major brands and athletes recover from absolute zero using patient, systematic rebuilding",
+  "why": "E26 details Reebok's $3 billion comeback journey, and E23 highlights a dramatic athletic career comeback that generated massive sports news traction.",
+  "audience": "Professionals and creators experiencing a severe career slump or major setback who need inspiration on long-term resilience.",
+  "hooks": [
+   "100 percent of spectacular comebacks start with zero public applause.",
+   "What happens when a giant brand or a broken athlete has to restart from absolute scratch?"
+  ],
+  "story": "A lone stick figure sits in an empty grey room surrounded by broken pieces of an old structure, slowly stacking tiny grey blocks one by one until a towering new structure emerges.",
+  "format": "Wordless stick-figure animation focusing on heavy visual pacing and transformation",
+  "evidence": [
+   {
+    "id": "E23",
+    "source": "google_news",
+    "title": "Beau Greaves close to World Championship history after comeback: ‘I will never forget this feeling’ - The Athletic - The",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYjFVOU5MZjRfVGNmem9hTWxOU3VQcURla0NWcmZkWHBseG1MQTc2eVNFcjBmbENValBjUU9zVlhoUGRPU2haV3R0bnVibDBQWG9kaS1JMkdaQ2dSNWNydm9qY2hSOEotdF82clFhc3ZvWGh3blhUQm5zV2k1czVDMUtRNlE2QTZhMy1aSWpMb0xKcG5S?oc=5",
+    "date": "2026-12-20",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E26",
+    "source": "google_news",
+    "title": "From Olympic Spikes to a $3 Billion Giant and Back: The Comeback Story of Reebok - MarkHub24",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDFqWUwtMjZFczhLSTE1eVlheW1Bb3FhdmtzMzQ5aXAzNWV2S1lLYlRzREhLYi11aVBvYlAycldBcUdnSDlDR3RvVVE3RmlBUzZMU3RXcUFBNDg5OTJsbzB2czVBNXhYb1ludWtaVHBWM2lXOTY3WHgwcGl4aEFwNXItblZLMDVHTU9JcWxoN1hVVU5mcnNWR084ek83SlJORk9TNm9qZkRvcGF0d2c?oc=5",
+    "date": "2026-12-27",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 6,
+   "original": 5,
+   "evidence": 5,
+   "fit": 9
+  },
+  "editor_note": "Visually translates to early effort being invisible and the quiet rebuilding phase.",
+  "reason": "below 7: hook 6, original 5, evidence 5"
+ },
+ {
+  "title": "The Superager Time Dividend",
+  "angle": "Discovering the exact lifestyle habits that separate resilient individuals from everyone else over decades",
+  "why": "E31 highlights new scientific discoveries regarding lifestyle habits that set superagers apart, aligning directly with personal development and long-term discipline goals.",
+  "audience": "Health-conscious individuals and self-improvement enthusiasts aiming to optimize their daily consistency for long-term payoffs.",
+  "hooks": [
+   "Two daily habits separate the top one percent of resilient people from the rest.",
+   "Why do some people age through crises while others break under minor stress?"
+  ],
+  "story": "Two stick figures face identical heavy obstacles on a winding path; one panics and stops while the other maintains a microscopic daily routine, gracefully bypassing the obstacle years later.",
+  "format": "Wordless stick-figure animation highlighting contrast and long-term timeline shifts",
+  "evidence": [
+   {
+    "id": "E31",
+    "source": "google_news",
+    "title": "Scientists Discover 2 Lifestyle Habits That Set ‘Superagers’ Apart From Other Women Their Age - Prevention",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRkVQSjVMenJLaWNDN1BNQmdhemt0N0FNWlE1MDI3S0lKS3RDdHJtc05YczVKeWJQUi1wUFJsVm1HV0hBZHl6ZC1FaGV0V25yTUVfUlAzRTVXYnZVVm9CdXlTTU05RG4ydzNNVURCM1o3X0hWWFE?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E17",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Psychological resilience",
+    "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "views_last_7_days": 576,
+     "daily_avg_before": 102
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "mot",
+  "marks": {
+   "relevance": 6,
+   "hook": 5,
+   "original": 6,
+   "evidence": 5,
+   "fit": 6
+  },
+  "editor_note": "The multi-year, two-character scope strains the tight wordless format and the hook is too abstract for a scroll stop.",
+  "reason": "below 7: relevance 6, hook 5, original 6, evidence 5, fit 6"
+ },
+ {
+  "title": "The Procrastination Trap Door",
+  "angle": "Exposing the psychological mechanics of delay and how digital guilt loops hijack our focus",
+  "why": "E20 shows nearly 2,500 Wikipedia views for procrastination in a single week, proving high audience intent around overcoming task avoidance.",
+  "audience": "Students and remote workers battling chronic procrastination and looking for actionable discipline strategies.",
+  "hooks": [
+   "2,496 people searched for this exact procrastination trap today.",
+   "Why does waiting for the right mood guarantee you will never start?"
+  ],
+  "story": "A stick figure sits paralyzed in front of a giant blank canvas while a digital clock ticks backward, until they stand up and draw a single messy line, instantly shattering the paralysis.",
+  "format": "Wordless stick-figure animation with dramatic sound effects matching the character's actions",
+  "evidence": [
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "views_last_7_days": 2496,
+     "daily_avg_before": 418
+    }
+   },
+   {
+    "id": "E36",
+    "source": "google_news",
+    "title": "Why Everyone Is Ditching Their Phone for the First Hour of the Day? - Verywell Health",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2QtVGxjdjcxSDU0OFVTQWpXWlFtNUwwYV9lM08yeHRUdm9TdXR0VG0xLUZKelNibWQ4N0RWMTBMc3VqVTN6NWU5SlJadEd3a20yUUdMRTNybWcyblVHeUsySjV3WVUyN3ZQbHFKOVFjWnUzajlsa2dvX0VnSHR0cG9LVmd6RUpsM2tRZUpUcnE3TGt6MVBlYjNQLWIxVERCYldfZ0t2QXhyQQ?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-27",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 7,
+   "evidence": 5,
+   "fit": 10
+  },
+  "editor_note": "Perfect one-object, one-turn format fit and urgent relevance, though procrastination is a crowded niche.",
+  "reason": "below 7: evidence 5"
+ }
+]
