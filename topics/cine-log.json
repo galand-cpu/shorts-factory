@@ -2277,5 +2277,34 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-losing-10-stings-twice-as-hard",
+"cam": [
+"crane_down",
+"crash",
+"push_detail",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"zoom_in",
+"push_detail",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"smash",
+"iris",
+"whip",
+"iris",
+"slide",
+"iris",
+"flash",
+"iris",
+"dissolve",
+"iris"
+]
 }
 ]
