@@ -1,0 +1,1745 @@
+{
+  "title": "Why You Have Not Walked on the Moon Since 1972",
+  "description": "Discover the hidden race to build the first permanent human base on the Moon. Explore how scientists plan to harvest water ice in dark craters to survive. Learn what this means for the future of space exploration.",
+  "tags": [
+    "moon",
+    "space",
+    "artemis",
+    "nasa",
+    "science",
+    "future",
+    "rocket",
+    "orbit"
+  ],
+  "lines": [
+    {
+      "text": "Since 1972, you have not walked on another world.",
+      "view": "stat",
+      "items": [
+        "1972",
+        "Apollo 17 was your last visit"
+      ],
+      "chapter": "The Long Silence",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Apollo 17 left footprints in the grey dust, and then we turned back home.",
+      "view": "globe",
+      "items": [
+        "Earth in the dark distance"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For over fifty years, the lunar surface has stayed empty of human boots.",
+      "view": "title",
+      "items": [
+        "Empty moon glowing in space"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder why we spent half a century looking only at our own screens.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Where did we go?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Going back costs billions of dollars and risks human lives every single second.",
+      "view": "scale",
+      "items": [
+        "High cost",
+        "Human risk",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rockets are heavy, fuel is precious, and deep space is hostile to your cells.",
+      "view": "title",
+      "items": [
+        "Rockets are heavy, fuel is precious,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without air or water, visiting was always a brief and expensive camping trip.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Without air or water, visiting was"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. The silence is finally about to break.",
+      "view": "question",
+      "items": [
+        "What brings you back to the Moon?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Space agencies are building giant new rockets to cross the void once more.",
+      "view": "lab",
+      "items": [
+        "Heavy rocket launching into orbit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This time, you are not visiting just to plant a flag and leave.",
+      "view": "icon",
+      "items": [
+        "target",
+        "A permanent lunar habitat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect humanity to build a permanent base where astronauts can live.",
+      "view": "title",
+      "items": [
+        "Experts expect humanity to build a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your future self could watch supplies arrive from Earth on automated cargo ships.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Your future self could watch supplies"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Networks of sensors will monitor the base habitats against freezing temperatures.",
+      "view": "title",
+      "items": [
+        "Networks of sensors will monitor the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet staying alive up there requires finding resources right beneath your boots.",
+      "view": "lab",
+      "items": [
+        "Analyzing lunar soil samples"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Deep inside permanently shadowed craters, a hidden treasure is waiting for you.",
+      "view": "question",
+      "items": [
+        "What lies in the dark craters?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "NASA's Artemis program aims to bring you back to the lunar surface.",
+      "view": "globe",
+      "items": [
+        "Artemis program returns you to moon"
+      ],
+      "chapter": "The New Return",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This time, you are not just visiting for a few brief days.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Staying to build a permanent home"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Building a base means living in an environment without breathable air.",
+      "view": "title",
+      "items": [
+        "Building a base means living in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every drop of water must be recycled or mined locally.",
+      "view": "lab",
+      "items": [
+        "Purifying local resources in extreme conditions"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The last crewed Moon landing was Apollo 17 in 1972.",
+      "view": "stat",
+      "items": [
+        "1972",
+        "Last crewed Moon landing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That was over fifty years of silence in deep space.",
+      "view": "timeline",
+      "items": [
+        "1972|Apollo 17",
+        "Today|Artemis returns"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now, massive rockets will carry heavy construction gear directly to you.",
+      "view": "lab",
+      "items": [
+        "Heavy cargo ships arrive from Earth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Autonomous robots will assemble habitats before you ever step outside.",
+      "view": "title",
+      "items": [
+        "Autonomous robots will assemble habitats bef"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch: hauling water from Earth costs too much.",
+      "view": "scale",
+      "items": [
+        "Earth water cost",
+        "Lunar ice mining",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You need to find resources waiting right in the dark polar regions.",
+      "view": "globe",
+      "items": [
+        "Mapping dark craters at the south pole"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Permanently shadowed craters near the lunar south pole are thought to contain water ice.",
+      "view": "question",
+      "items": [
+        "Can ice unlock your survival?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sensors map the freezing terrain while you plan your first expedition.",
+      "view": "title",
+      "items": [
+        "Sensors map the freezing terrain while"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will you be the one to extract water from ancient moon dust?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Mining water ice on the Moon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your survival depends on turning hidden ice into drinking water and rocket fuel.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Powering survival on the Moon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step by step, the first permanent off world base takes shape.",
+      "view": "steps",
+      "items": [
+        "rocket|Launch",
+        "robot|Build",
+        "water|Extract"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Get ready to discover what lies inside the dark craters next.",
+      "view": "title",
+      "items": [
+        "Get ready to discover what lies"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You gaze toward the lunar south pole where eternal shadows hide deepest secrets.",
+      "view": "space",
+      "items": [
+        "moon",
+        "South pole shadows"
+      ],
+      "chapter": "The Dark Craters",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sunlight never reaches the floor of these ancient impact zones.",
+      "view": "globe",
+      "items": [
+        "Dark lunar craters"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Temperatures plummet to levels colder than deep space itself.",
+      "view": "scale",
+      "items": [
+        "Warm Earth",
+        "Lunar Crater",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But hidden inside this freezing darkness lies a game changing discovery.",
+      "view": "icon",
+      "items": [
+        "search",
+        "Hidden Ice"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists believe water ice rests undisturbed for billions of years.",
+      "view": "lab",
+      "items": [
+        "Ancient ice samples"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without sunlight to melt or vaporize it, the ice remains trapped.",
+      "view": "question",
+      "items": [
+        "What secrets hide in eternal shadow?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will need specialized rovers equipped with headlights to explore.",
+      "view": "title",
+      "items": [
+        "You will need specialized rovers equipped"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every meter forward demands extreme caution in pitch black conditions.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Navigating the dark",
+        "warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your sensors detect unusual density beneath the grey regolith layer.",
+      "view": "title",
+      "items": [
+        "Your sensors detect unusual density beneath"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could this ancient deposit supply an entire base of future explorers?",
+      "view": "question",
+      "items": [
+        "Enough water to survive?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts calculate massive reserves waiting for extraction.",
+      "view": "stat",
+      "items": [
+        "1972",
+        "Last crewed landing year"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Melting this ice gives you drinking water and breathable oxygen.",
+      "view": "steps",
+      "items": [
+        "|Collect ice",
+        "water|Melt safely",
+        "check|Supply base"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Split the molecules apart and you suddenly have hydrogen rocket fuel.",
+      "view": "icon",
+      "items": [
+        "rocket",
+        "Fuel from water ice"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The dark craters transform from obstacles into your greatest asset.",
+      "view": "title",
+      "items": [
+        "The dark craters transform from obstacles"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step into the cold to see how mining operations begin next.",
+      "view": "space",
+      "items": [
+        "moon",
+        "Mining the shadows"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Deep inside the eternal shadows of polar craters, you find something unexpected.",
+      "view": "title",
+      "items": [
+        "moon"
+      ],
+      "chapter": "Water on the Moon",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists believe massive deposits of water ice sit frozen in the dust.",
+      "view": "lab",
+      "items": [
+        "Analyzing ice core samples"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without this discovery, building a permanent moon base would remain nearly impossible.",
+      "view": "scale",
+      "items": [
+        "Heavy cargo",
+        "Local resources",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Bringing every single drop of water from Earth costs a fortune.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "High transport costs"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So finding local water changes the economics of space exploration overnight.",
+      "view": "globe",
+      "items": [
+        "Moon routes mapped"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can melt the captured ice for drinking and growing food.",
+      "view": "title",
+      "items": [
+        "You can melt the captured ice"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Chemical splitting of water molecules unlocks breathable oxygen for your habitat.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Chemical splitting of water molecules un"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even better, you can process hydrogen into powerful rocket fuel.",
+      "view": "title",
+      "items": [
+        "Even better, you can process hydrogen"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Suddenly, the Moon transforms from a dead rock into a gas station.",
+      "view": "space",
+      "items": [
+        "mars",
+        "A refueling stop in space"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rovers will soon drill into the permafrost to harvest these hidden treasures.",
+      "view": "title",
+      "items": [
+        "Rovers will soon drill into the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Autonomous machines work tirelessly in freezing darkness where sunlight never reaches.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Autonomous machines work tirelessly in f"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every ton of ice you mine cuts mission costs drastically.",
+      "view": "title",
+      "items": [
+        "Every ton of ice you mine"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect these automated operations to begin within the decade.",
+      "view": "timeline",
+      "items": [
+        "2025|Prospecting",
+        "2030|Mining begins"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will your future travels rely on water mined from ancient lunar craters?",
+      "view": "question",
+      "items": [
+        "Drinking moon water tomorrow?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step into the next chapter to see how settlers will survive the harsh nights.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Ready for the next step?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You face brutal freezing temperatures every single lunar night.",
+      "view": "space",
+      "items": [
+        "moon",
+        "Freezing cold nights await you."
+      ],
+      "chapter": "The Survival Challenge",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Survival on another world demands extreme engineering feats.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Extreme survival engineering"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Solar panels cannot generate power during long darkness.",
+      "view": "title",
+      "items": [
+        "No solar power at night"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Nuclear microreactors could provide the steady energy you need.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Nuclear energy solutions"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Heavy machinery must operate autonomously in harsh conditions.",
+      "view": "title",
+      "items": [
+        "Heavy machinery must operate autonomously in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remote operators guide rovers from millions of miles away.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Remote operators guide rovers from milli"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Radiation shields protect habitats from deadly cosmic rays.",
+      "view": "title",
+      "items": [
+        "Radiation shields protect habitats from dead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Regolith dust clings to every surface and ruins mechanical seals.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Dangerous abrasive dust"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You need airtight habitats built beneath thick layers of soil.",
+      "view": "cell",
+      "items": [
+        "Subsurface airtight habitats",
+        "Subsurface airtight habitats"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Life support systems recycle every drop of water you exhale.",
+      "view": "title",
+      "items": [
+        "Life support systems recycle every drop"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Plants grow inside pressurized greenhouses lit by artificial LEDs.",
+      "view": "lab",
+      "items": [
+        "Pressurized lunar greenhouses"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Supply ships from Earth take days to deliver urgent repairs.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Distant supply lines"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every settler must rely on local resources for daily survival.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Total self-reliance required"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect automated factories to manufacture spare parts locally.",
+      "view": "title",
+      "items": [
+        "Experts expect automated factories to manufa"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are you truly ready to call a crater your home?",
+      "view": "question",
+      "items": [
+        "Are you ready for the Moon?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You could watch the sunrise over a grey horizon every single morning.",
+      "view": "space",
+      "items": [
+        "moon",
+        "Sunrise over grey lunar horizon"
+      ],
+      "chapter": "Your Lunar Future",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your future home sits inside a crater shielded from harsh solar winds.",
+      "view": "title",
+      "items": [
+        "Your future home sits inside a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every drop of water you drink will come from melted ancient ice.",
+      "view": "lab",
+      "items": [
+        "Melted ancient ice turning to drinking water"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. The Moon is just our first practice ground.",
+      "view": "scale",
+      "items": [
+        "The Moon",
+        "Deep Space",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect lunar bases to test the technologies needed for Mars.",
+      "view": "globe",
+      "items": [
+        "Glowing routes from Earth to Mars"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might see humans launch deeper into the solar system in your lifetime.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Human mission launching to deep space"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about what this means for you and your place in the universe.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Wondering about humanity in the cosmos"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We are no longer just visitors leaving brief footprints in the dust.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Leaving permanent footprints"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You belong to a generation that makes life multi-planetary.",
+      "view": "globe",
+      "items": [
+        "Turning Earth with multi-planetary future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is a huge leap forward from Apollo 17 in 1972.",
+      "view": "timeline",
+      "items": [
+        "1972|Apollo landing",
+        "Future|Lunar base"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are you ready to witness the greatest expansion in human history?",
+      "view": "question",
+      "items": [
+        "Ready for humanity's cosmic expansion?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The cosmos is waiting for your generation to step outside.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Cosmos waiting for humanity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thank you for watching and remember to subscribe for tomorrow explained.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "moon-base",
+  "pillar": "space",
+  "slug": "why-you-have-not-walked-on-the-moon-since-1972",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 10,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "moon-base",
+    "place": "space",
+    "opener": "stat",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
