@@ -1,0 +1,204 @@
+{
+ "title": "Why Long Excuses Invite More Pushback",
+ "description": "Learn the assertiveness technique of the broken record. Stop giving pushy people long explanations to argue with.",
+ "tags": [
+  "psychology",
+  "assertiveness",
+  "boundaries",
+  "communication"
+ ],
+ "hook": "Stop giving people reasons to argue",
+ "plot": "A student tries to decline a favor with a long excuse, only to learn the broken record technique from therapy.",
+ "people": {
+  "a": {
+   "name": "You",
+   "voice": "ntm_him",
+   "hair": "short",
+   "hair_color": 2,
+   "outfit": "plain",
+   "skin": 1,
+   "top": "blue"
+  },
+  "b": {
+   "name": "Classmate",
+   "voice": "ntm_friend",
+   "hair": "curly",
+   "hair_color": 4,
+   "outfit": "hoodie",
+   "skin": 2,
+   "top": "green",
+   "beard": false
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Try saying no without a single excuse.",
+   "how": "firmly, quietly",
+   "pause": 1.3,
+   "view": "quiz",
+   "items": [
+    "give long reasons",
+    "repeat calm no"
+   ],
+   "big": "How do you decline a pushy favor?",
+   "place": "livingroom",
+   "prop": "book",
+   "typing": false,
+   "faces": {},
+   "pick": 0
+  },
+  {
+   "who": "narr",
+   "text": "When asked to lend notes, you invent three reasons why you cannot.",
+   "how": "calmly, dryly",
+   "pause": 0.2,
+   "view": "two",
+   "items": [],
+   "faces": {
+    "a": "worried",
+    "b": "smug"
+   },
+   "focus": "a",
+   "place": "classroom"
+  },
+  {
+   "who": "brain",
+   "text": "I am already inventing twelve fake excuses right now.",
+   "how": "panicked",
+   "pause": 0.1,
+   "view": "brain",
+   "items": [],
+   "faces": {
+    "brain": "panic"
+   },
+   "hat": "party",
+   "place": "control"
+  },
+  {
+   "who": "narr",
+   "text": "Long explanations give a pushy person more angles to argue with.",
+   "how": "matter-of-factly",
+   "pause": 0.3,
+   "view": "head",
+   "items": [
+    "excuse given",
+    "counter argument"
+   ],
+   "place": "classroom",
+   "prop": "book",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Therapists call the antidote the broken record technique.",
+   "how": "kindly",
+   "pause": 0.3,
+   "view": "title",
+   "items": [
+    "long reasons fail",
+    "calm repeat wins"
+   ],
+   "big": "Broken record technique",
+   "place": "control",
+   "prop": "book",
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Instead of debating, you simply repeat the same calm phrase.",
+   "how": "neutrally",
+   "pause": 0.3,
+   "view": "cards",
+   "items": [
+    "repeat same words",
+    "maintain calm tone"
+   ],
+   "big": "Assertive",
+   "place": "control",
+   "prop": "book",
+   "typing": false,
+   "faces": {
+    "brain": "shocked"
+   }
+  },
+  {
+   "who": "narr",
+   "text": "So let us check that moment again.",
+   "how": "softly",
+   "pause": 0.2,
+   "view": "quiz",
+   "items": [
+    "give long reasons",
+    "repeat calm no"
+   ],
+   "big": "How do you decline a pushy favor?",
+   "pick": 2,
+   "place": "control",
+   "prop": "book",
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "narr",
+   "text": "Keep your next refusal short, calm, and exact.",
+   "how": "encouragingly",
+   "pause": 0.3,
+   "view": "check",
+   "items": [
+    "ok: drop excuses",
+    "ok: repeat phrase"
+   ],
+   "big": "Clear boundaries",
+   "place": "control",
+   "prop": "book",
+   "typing": false,
+   "faces": {}
+  },
+  {
+   "who": "brain",
+   "text": "No notes today. Still no notes today. Repeat.",
+   "how": "cheerful",
+   "pause": 0.1,
+   "view": "end",
+   "items": [],
+   "prop": "book",
+   "slow": false,
+   "typing": false,
+   "place": "control",
+   "faces": {}
+  }
+ ],
+ "slug": "why-long-excuses-invite-more-pushback",
+ "editor": {
+  "hook": 8,
+  "surprise": 7,
+  "fun": 7,
+  "clear": 8,
+  "pictures": 7,
+  "fix": "Make the brain's panic line hit right after the first sentence to deepen the feeling of being caught. Ensure the broken record therapist tip has a punchier visual transition."
+ },
+ "brand": "ntm",
+ "music": "playful",
+ "theme": 1,
+ "ingredients": {
+  "format": "guess",
+  "lesson": "broken-record",
+  "shape": "GHOST: a memory from years ago keeps turning up in an everyday scene like an unwanted guest.",
+  "opener": "start with a true sentence that sounds wrong",
+  "cast": "neighbours",
+  "place": "classroom"
+ },
+ "lesson": {
+  "id": "broken-record",
+  "name": "Saying no without excuses",
+  "fact": "Long explanations give a pushy person more to argue with. A short, calm, repeated no is a common assertiveness technique taught by therapists.",
+  "source": "Assertiveness training; Smith 1975, When I Say No, I Feel Guilty",
+  "cat": "self-defense"
+ },
+ "summary": "A student tries to decline a favor with a long excuse, only to learn the broken record technique from therapy.",
+ "sources": [
+  "Assertiveness training; Smith 1975, When I Say No, I Feel Guilty"
+ ],
+ "writer_tries": 4
+}
