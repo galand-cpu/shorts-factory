@@ -1,0 +1,377 @@
+{
+  "title": "Why 1 Bad Word Ruins Your Entire Day",
+  "description": "Discover why bad moments stick longer than good ones and how to reset your focus.",
+  "tags": [
+    "negativity bias",
+    "psychology",
+    "mind",
+    "brain"
+  ],
+  "hook": "1 bad moment cancels 3 good ones",
+  "plot": "You spot 1 insult among 3 compliments on a crowded bus and your brain instantly panics.",
+  "people": {
+    "a": {
+      "name": "You",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Friend",
+      "voice": "ntm_friend",
+      "beard": false,
+      "glasses": false,
+      "hair": "messy",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "red"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Why do 3 nice smiles vanish when 1 person glares?",
+      "how": "curiously",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "3 nice smiles",
+        "1 rude stare"
+      ],
+      "big": "Spot the bad moment",
+      "faces": {
+        "a": "thinking"
+      },
+      "place": "livingroom",
+      "place2": "",
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "pick": 0
+    },
+    {
+      "who": "narr",
+      "text": "Most people guess the smiles matter most. Watch closely.",
+      "how": "suspensefully",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "3 nice smiles",
+        "1 rude stare"
+      ],
+      "big": "Guess the winner",
+      "pick": 0,
+      "place": "bus",
+      "place2": "",
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "You picked the rude stare. Your brain locked onto it.",
+      "how": "calmly",
+      "pause": 0.4,
+      "view": "quiz",
+      "items": [
+        "3 nice smiles",
+        "1 rude stare"
+      ],
+      "big": "Spot the bad moment",
+      "pick": 2,
+      "place": "bus",
+      "place2": "",
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "That is called the negativity bias.",
+      "how": "surely",
+      "pause": 0.5,
+      "view": "title",
+      "items": [
+        "1 bad detail",
+        "brain magnifies threat"
+      ],
+      "big": "Negativity bias",
+      "place": "bus",
+      "place2": "",
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Danger! Danger! One frown means total social collapse!",
+      "how": "panicking",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [
+        "threat alert",
+        "panic mode"
+      ],
+      "hat": "helmet",
+      "place": "control",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Bad moments hit harder because ancient ancestors survived by spotting threats first.",
+      "how": "simply",
+      "pause": 0.5,
+      "view": "head",
+      "items": [
+        "threat priority",
+        "survival instinct"
+      ],
+      "faces": {
+        "a": "worried"
+      },
+      "place": "control",
+      "place2": "",
+      "prop": "phone",
+      "slow": false,
+      "typing": false
+    },
+    {
+      "who": "narr",
+      "text": "In studies, people react much faster to angry faces than happy ones.",
+      "how": "evenly",
+      "pause": 0.4,
+      "view": "cards",
+      "items": [
+        "angry faces fast",
+        "happy faces slow"
+      ],
+      "big": "Threat priority",
+      "place": "control",
+      "place2": "",
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "thinking"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "Breaking news. One frown defeats three compliments.",
+      "how": "loudly",
+      "pause": 0.4,
+      "view": "news",
+      "items": [
+        "smiles ignored",
+        "frown wins"
+      ],
+      "big": "BAD NEWS WINS",
+      "place": "control",
+      "place2": "",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "So when one flaw ruins your mood, your brain is just doing its old job.",
+      "how": "kindly",
+      "pause": 0.5,
+      "view": "solo",
+      "items": [],
+      "focus": "a",
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "place": "control",
+      "faces": {
+        "a": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Write down 3 good parts of your day to force the scale to balance.",
+      "how": "softly",
+      "pause": 0.6,
+      "view": "check",
+      "items": [
+        "ok: notice bad",
+        "ok: list 3 goods"
+      ],
+      "big": "Balance the scale",
+      "place": "control",
+      "place2": "",
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Send this to someone who also ignores all compliments!",
+      "how": "cheerfully",
+      "pause": 0.2,
+      "view": "end",
+      "items": [],
+      "prop": "trophy",
+      "slow": false,
+      "typing": false,
+      "place": "control",
+      "faces": {}
+    }
+  ],
+  "slug": "why-1-bad-word-ruins-your-entire-day",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 9,
+    "pictures": 8,
+    "fix": "Make the quiz interactive by asking the viewer to choose in the first second before revealing the answer. Tighten the middle scientific explanation to maintain pacing."
+  },
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 0,
+  "ingredients": {
+    "format": "trick",
+    "lesson": "negativity",
+    "shape": "BET: two friends bet on how people will behave; the result surprises both.",
+    "opener": "start with the strangest part of the study",
+    "cast": "a couple on a third date",
+    "place": "bus"
+  },
+  "lesson": {
+    "id": "negativity",
+    "name": "Negativity bias",
+    "fact": "Bad moments usually hit harder and stick longer than good ones of the same size.",
+    "source": "Baumeister et al. (2001)",
+    "cat": "evolutionary"
+  },
+  "summary": "You spot 1 insult among 3 compliments on a crowded bus and your brain instantly panics.",
+  "sources": [
+    "Baumeister et al. (2001)"
+  ],
+  "writer_tries": 4,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "zoom",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}
