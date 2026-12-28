@@ -2777,34 +2777,28 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-you-can-skip-a-day-and-still-keep-your-habit",
+"brand": "ntm",
+"slug": "why-long-excuses-invite-more-pushback",
 "cam": [
 "pull_reveal",
 "push_detail",
-"dolly_in",
+"pan",
 "push_detail",
 "dolly_in",
-"push_detail",
-"dolly_in",
-"crash",
 "push_detail",
 "dolly_in",
 "dolly_out",
-"crane_up"
+"pan"
 ],
 "tr": [
-"iris",
-"slide",
-"iris",
-"slide",
-"iris",
+"cut",
 "whip",
-"smash",
-"iris",
-"slide",
-"dissolve",
-"iris"
+"zoom",
+"whip",
+"zoom",
+"whip",
+"zoom",
+"cut"
 ]
 }
 ]
