@@ -1,0 +1,70 @@
+{
+ "slug": "when-the-bridge-snaps-under-you",
+ "title": "When the bridge snaps under you",
+ "plot": "bridge film: Your gap is waiting. / You put it down. / It all fell. / You lay another. / Who is crossing because you stayed?",
+ "summary": "One piece breaking is not the end of the bridge. You lay another.",
+ "description": "A single plank falling does not mean the path is gone for good. You pick up the work again.\n\nSave this for the day you need it.",
+ "tags": [
+  "failure",
+  "bridge",
+  "grit",
+  "start",
+  "others"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "look": {
+  "pal": "teal",
+  "bg": "umber",
+  "fig": "he"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your gap is waiting. / You put it down. / It all fell. / You lay another. / Who is crossing because you stayed?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "bridge"
+ },
+ "words": {
+  "open": "Your gap is waiting.",
+  "lay": "You put it down.",
+  "break": "It all fell.",
+  "again": "You lay another.",
+  "end": "Who is crossing because you stayed?"
+ },
+ "sources": [],
+ "words_said": "Your gap is waiting. / You put it down. / It all fell. / You lay another. / Who is crossing because you stayed?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "broken-piece",
+  "shape": "bridge",
+  "opener": "dark",
+  "cast": "he",
+  "place": "bridge",
+  "look": {
+   "pal": "teal",
+   "bg": "umber",
+   "fig": "he"
+  },
+  "words_said": "Your gap is waiting. / You put it down. / It all fell. / You lay another. / Who is crossing because you stayed?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 7,
+  "turn": 8,
+  "hook": 8,
+  "tension": 7,
+  "reply": 9
+ },
+ "below_a_plus": true
+}

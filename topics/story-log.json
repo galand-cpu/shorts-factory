@@ -6165,5 +6165,59 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-28",
+"title": "When the bridge snaps under you",
+"slug": "when-the-bridge-snaps-under-you",
+"plot": "bridge film: Your gap is waiting. / You put it down. / It all fell. / You lay another. / Who is crossing because you stayed?",
+"format": "film",
+"lesson": "broken-piece",
+"shape": "bridge",
+"opener": "dark",
+"cast": "he",
+"place": "bridge",
+"look": {
+"pal": "teal",
+"bg": "umber",
+"fig": "he"
+},
+"words_said": "Your gap is waiting. / You put it down. / It all fell. / You lay another. / Who is crossing because you stayed?",
+"names": [
+"He"
+],
+"plot_words": [
+"all",
+"another",
+"because",
+"bridge",
+"crossing",
+"down",
+"fell",
+"film",
+"gap",
+"lay",
+"put",
+"stayed",
+"waiting",
+"you",
+"your"
+],
+"text_words": [
+"all",
+"another",
+"because",
+"crossing",
+"down",
+"fell",
+"gap",
+"lay",
+"put",
+"stayed",
+"waiting",
+"you",
+"your"
+]
 }
 ]
