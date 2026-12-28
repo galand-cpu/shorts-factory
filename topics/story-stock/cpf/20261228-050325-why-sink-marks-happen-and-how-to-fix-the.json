@@ -1,0 +1,150 @@
+{
+ "title": "Why sink marks happen and how to fix them",
+ "lines": [
+  {
+   "text": "Your parts have surface depressions right opposite the thick ribs.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Sink marks again?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Sink marks typically occur where cooling is delayed in thick sections.",
+   "view": "icon",
+   "items": [
+    "thermo",
+    "Delayed cooling"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Volumetric shrinkage pulls the outer skin inward as the core stays hot.",
+   "view": "chart",
+   "items": [
+    "Skin|50%",
+    "Core|50%"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Why does this happen in your mold?",
+   "view": "question",
+   "items": [
+    "Why do parts shrink?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Semi-crystalline resins need extra packing to fight this shrinkage.",
+   "view": "icon",
+   "items": [
+    "pellets",
+    "Resin shrinkage"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Increasing packing pressure helps compensate for volume loss during cooling.",
+   "view": "scale",
+   "items": [
+    "Low Pressure",
+    "High Pressure",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Holding time must match the solidification phase.",
+   "view": "icon",
+   "items": [
+    "clock",
+    "Holding time"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch on part design.",
+   "view": "title",
+   "items": [
+    "Design check"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Rib thickness should not exceed fifty to sixty percent of nominal wall.",
+   "view": "stat",
+   "items": [
+    "60%",
+    "Max rib thickness"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Check your ribs before you cut steel.",
+   "view": "icon",
+   "items": [
+    "molder",
+    "Check your ribs"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Thick ribs trap heat and cause surface defects every time.",
+   "view": "title",
+   "items": [
+    "Trapped heat"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more practical resin tips.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Learn why sink marks happen on thick rib sections and how to fix them with packing pressure. Discover how volumetric shrinkage causes surface depressions and how to adjust your molding process.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "molding",
+  "plastics",
+  "resin",
+  "manufacturing",
+  "engineering",
+  "quality"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "why-sink-marks-happen-and-how-to-fix-them",
+ "pillar": "defects and troubleshooting",
+ "slug": "why-sink-marks-happen-and-how-to-fix-them",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 9,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "why-sink-marks-happen-and-how-to-fix-them",
+  "place": "defects and troubleshooting",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}
