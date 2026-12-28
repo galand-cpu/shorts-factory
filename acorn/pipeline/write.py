@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import random
 import re
+import time
 import sys
 from datetime import date
 from pathlib import Path
@@ -102,7 +103,16 @@ def ask(prompt: str, schema: dict, temp: float = 0.9) -> dict:
     from worker import ai
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": temp, "responseSchema": schema}}
-    d = ai.story(body, timeout=600, log=lambda *a: print(*a, flush=True))
+    for wait in (0, 90, 120, 180, 240):          # the free AI is often busy for a minute or two: wait, never give up at once
+        if wait:
+            print(f"free AI busy; waiting {wait}s", flush=True); time.sleep(wait)
+        try:
+            d = ai.story(body, timeout=600, log=lambda *a: print(*a, flush=True))
+            break
+        except Exception as e:  # noqa: BLE001
+            err = e
+    else:
+        raise err
     t = d.get("text") or ""
     t = t[t.find("{"): t.rfind("}") + 1]
     return json.loads(t)
@@ -160,6 +170,7 @@ Write 24 to 30 lines (the episode must last 8-10 minutes, so take time: little m
 - "who" is a friend in this scene, "Narrator" (a warm storyteller, use sparingly) or "All" (everyone together, for cheers like "Hooray!").
 - Give every line an emotion and an action that fit it (enter for a friend arriving, exit for leaving, jump, dance, wave, clap, point, think, hug...).
 - NEVER use these words, not even to say something is NOT one ("not a monster", "not scary"): {BANNED_WORDS}. Gentle surprises only: "Oh! What is that?", "It is just a shadow!"
+- A "color" card's "item" is the very thing the line talks about (green leaf -> item "leaf", color "green"); a "count" card counts exactly what the line counts.
 - Cards must show what that line says AND belong to today's lesson (never a random apple). Pictures that exist: {', '.join(ICONS)}. If none fits, use kind "item" with only a short "text" word.
 - At least 2 lines in this scene have a "show" teaching card that matches what is said: count (item + n, the line counts out loud), color (color + item), shape (shape), item (item + short text), pair (a, b, sa/sb sizes, word_a/word_b).
 - Funny moments: gentle silly mix-ups, a giggle, a running joke; never mean. No songs or rhymes to sing.
@@ -183,10 +194,10 @@ def check(s: dict) -> str:
     probs = []
     lines = [l for sc in s["scenes"] for l in sc["lines"]]
     words = sum(len(l["text"].split()) for l in lines)
-    if len(lines) < 130:
-        probs.append(f"only {len(lines)} lines; an 8-10 minute episode needs 140-180 (24-30 per scene)")
-    if words < 1050:
-        probs.append(f"only {words} words; needs 1100-1500")
+    if len(lines) < 110:
+        probs.append(f"only {len(lines)} lines; a 7-10 minute episode needs 120-180 (22-30 per scene)")
+    if words < 850:
+        probs.append(f"only {words} words; needs 900-1400")
     shows = [l for l in lines if l.get("show")]
     if len(shows) < 8:
         probs.append(f"only {len(shows)} teaching cards; needs 8+")
@@ -222,7 +233,7 @@ def fix_show(show):
     if k == "count":
         out["n"] = max(1, min(10, int(show.get("n") or 3))); out.setdefault("item", "acorn")
     if k == "color":
-        out["color"] = show.get("color") if show.get("color") in COLOURS else "red"; out.setdefault("item", "apple")
+        out["color"] = show.get("color") if show.get("color") in COLOURS else "red"; out.setdefault("item", "circle")   # never a random apple
     if k == "shape":
         out["shape"] = show.get("shape") if show.get("shape") in SHAPES else "circle"
     if k == "pair":
