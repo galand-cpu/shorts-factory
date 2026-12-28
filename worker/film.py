@@ -91,26 +91,6 @@ def bridge() -> dict:
                       {"k": "end", "t": _r(arrive + .6), "d": 4.2, "say": "Now everyone can cross.", "gold": True}]}
 
 
-def boulder() -> dict:
-    K, R, x0 = .42, 170, 200
-    BX = [[0, x0], [1.6, x0], [5.5, 700], [7.3, 905], [7.5, 905], [8.3, 640], [9.3, 650], [13.4, 1720], [14.6, 1900]]
-    bx = lambda t: next((a[1] + (b[1] - a[1]) * ((t - a[0]) / (b[0] - a[0])) for a, b in zip(BX, BX[1:]) if a[0] <= t < b[0]), BX[-1][1])
-    W, last, t, sfx = [], None, 1.6, [("pad", 0, 14.6, [49, 73.4], 2, .4, .14)]
-    W.append([0, round((x0 - R - 60) / 95)])
-    while t < 14.6:
-        n = round((bx(t) - R - 60) / 95)
-        if n != W[-1][1]:
-            W.append([_r(t), n]); sfx += [("thud", t, 66, .09, .06), ("hit", t, .25, 60, 400, .05)]
-        t += .4
-    n = W[-1][1]
-    W += [[15.0, n + 1], [15.4, n + 2]]
-    sfx += [("sweep", 7.5, .8, 200, 2000, .1, False), ("thud", 8.3, 50, .3, .25), ("hit", 8.3, .3, 80, 900, .15)]
-    return {"scene": "boulder", "BX": BX, "W": W, "K": K, "R": R, "crest": 14.6, "final": 16.4, "total": 19.6, "pay": 14.6, "sfx": sfx,
-            "texts": [{"k": "open", "t": .15, "d": 2.1, "say": "It was heavier than him."}, {"k": "push", "t": 2.6, "d": 2.1, "say": "He pushed anyway."},
-                      {"k": "slip", "t": 8.0, "d": 1.6, "say": "It rolled back."}, {"k": "again", "t": 9.8, "d": 2.0, "say": "He leaned in again."},
-                      {"k": "end", "t": 15.3, "d": 4.0, "say": "Heavy means uphill.", "gold": True}]}
-
-
 def doors() -> dict:
     stride, K, W, sfx = 320 / 3, [2.0, 3.5, 4.8, 5.9, 6.8, 7.6, 8.3, 8.9], [[0, 0]], [("pad", 0, 12.9, [55, 65.4], 2, .3, .13)]
     for i, kt in enumerate(K):
@@ -213,23 +193,41 @@ def stones() -> dict:
                       {"k": "end", "t": 14.3, "d": 3.8, "say": "Every day counts.", "gold": True}]}
 
 
-def rock() -> dict:
-    S, C, t, g = [], [], 1.6, 1.0
-    for i in range(8):                            # slow, one by one
-        S.append(_r(t)); C.append(i + 1); t += g; g *= .86
-    for i in range(22):                           # faster and faster: the counter races to 99
-        S.append(_r(t)); C.append(round(8 + 91 * (i + 1) / 22)); t += max(.17, g); g *= .9
-    t = S[-1] + .9; S.append(_r(t)); C.append(100); t += 1.1; S.append(_r(t)); C.append(101)
-    crack, split = S[-1], _r(S[-1] + .9)
-    sfx = [("pad", 0, split, [55, 65.4], 2, .3, .12)]
-    for i, x in enumerate(S):
-        sfx += [("thud", x, 70, .22, .12), ("hit", x, .06, 1500, 7000, .12), ("bell", x, 2350 + 90 * (i % 3), .03, .15)]
-    sfx += [("hit", crack, .5, 200, 4000, .3), ("sweep", crack, .9, 400, 6000, .15, True)]
-    W = [[0, 0], [_r(split + 1.0), 1], [_r(split + 1.5), 2], [_r(split + 2.0), 3], [_r(split + 2.5), 4]]
-    return {"scene": "rock", "S": S, "C": C, "crack": crack, "split": split, "W": W, "final": _r(split + 1.8), "total": _r(split + 5.0), "pay": split, "sfx": sfx,
-            "texts": [{"k": "open", "t": .15, "d": 1.4, "say": "He hit the rock."}, {"k": "nothing", "t": 3.0, "d": 1.8, "say": "Nothing."},
-                      {"k": "ninety", "t": _r(S[24]), "d": 2.2, "say": "Ninety-nine times. Nothing."}, {"k": "last", "t": _r(crack - .2), "d": 1.6, "say": "One more."},
-                      {"k": "end", "t": _r(split + .6), "d": 4.2, "say": "It was every hit.", "gold": True}]}
+def kite() -> dict:
+    """Tries: the kite lifts and crashes, again and again; one time the wind holds it."""
+    tries = [(1.2, 3.9), (4.6, 7.0), (7.6, 8.5), (8.9, 9.7), (10.0, 10.7), (11.0, 11.6)]      # (start running, kite hits the ground)
+    win = 12.0
+    W, t, n, sfx = [[0, 0]], .0, 0, [("pad", 0, win + 1.5, [55, 82.4], 2, .4, .13)]
+    for a, b in tries + [(win, win + 3.2)]:
+        t = max(t, a)
+        g = .3 if b - a > 1.5 else .22
+        while t < b - .15:
+            n += 1; W.append([_r(t), n]); sfx.append(("thud", t, 68, .07, .05)); t += g
+        sfx.append(("sweep", a, min(1.6, b - a), 300, 3000, .06, True))
+    for a, b in tries:
+        sfx += [("thud", b, 55, .2, .2), ("hit", b, .08, 1500, 6000, .06)]
+    sfx.append(("sweep", win + .4, 2.4, 300, 7000, .14, True))
+    return {"scene": "kite", "W": W, "tries": tries, "win": win, "stop": _r(t), "final": _r(win + 4.4), "total": _r(win + 7.4), "pay": _r(win + 2.4), "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 1.8, "say": "He ran."}, {"k": "crash", "t": 4.0, "d": 1.6, "say": "It fell."},
+                      {"k": "again", "t": 7.8, "d": 2.4, "say": "Again. And again."}, {"k": "wind", "t": _r(win + .5), "d": 1.7, "say": "Then the wind held."},
+                      {"k": "end", "t": _r(win + 3.0), "d": 4.2, "say": "Keep running.", "gold": True}]}
+
+
+def plane() -> dict:
+    """He throws a paper plane; it dives into the ground. He folds another. The pile grows. The last one flies."""
+    T, t, g = [], 1.6, 1.5
+    for i in range(22):
+        T.append(_r(t)); t += g; g = max(.42, g * .86)
+    last = _r(t + .5)
+    sfx = [("pad", 0, last, [55, 65.4], 2, .3, .12)]
+    for i, x in enumerate(T):
+        fl = .55 + .02 * i
+        sfx += [("hit", x - .45, .3, 3000, 9000, .025), ("sweep", x, fl, 800, 4000, .05, True), ("hit", x + fl, .06, 2000, 6000, .07), ("thud", x + fl, 90, .05, .05)]
+    sfx += [("hit", last - .45, .3, 3000, 9000, .03), ("sweep", last, 3.0, 400, 7000, .12, True)]
+    return {"scene": "plane", "T": T, "last": last, "final": _r(last + 3.0), "total": _r(last + 6.2), "pay": _r(last + 1.4), "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 1.4, "say": "He threw it."}, {"k": "fall", "t": 2.4, "d": 1.6, "say": "It crashed."},
+                      {"k": "pile", "t": 7.5, "d": 2.4, "say": "He folded another one."}, {"k": "last", "t": _r(last - .4), "d": 1.6, "say": "And another."},
+                      {"k": "end", "t": _r(last + 1.8), "d": 4.2, "say": "It only has to fly once.", "gold": True}]}
 
 
 def events(f: dict) -> list:
@@ -311,8 +309,8 @@ def _room(dry, wet, n):
     return (y / np.abs(y).max() * .85).astype("float32")
 
 
-TIMELINES = {"stairs": stairs, "seed": seed, "candle": candle, "split": split, "bridge": bridge, "boulder": boulder, "doors": doors,
-             "rain": rain, "mountain": mountain, "run": run, "stones": stones, "rock": rock}
+TIMELINES = {"stairs": stairs, "seed": seed, "candle": candle, "split": split, "bridge": bridge, "kite": kite, "doors": doors,
+             "rain": rain, "mountain": mountain, "run": run, "stones": stones, "plane": plane}
 
 
 def _env(n, a, r):
@@ -474,10 +472,10 @@ SCENES = {
                "One plank breaks and falls into the dark; he lays another. He reaches the other side, and the camera pulls back on the whole glowing bridge with other people now crossing it. A counter counts the planks.",
                [("open", 5, "at the edge, before the first plank"), ("lay", 5, "the first plank goes down"), ("break", 4, "a plank breaks and falls"),
                 ("again", 4, "he lays another one"), ("end", 6, "the payoff over the whole bridge with others crossing")]),
-    "boulder": ("On a steep dark slope a white stick figure pushes a huge round boulder uphill. It rolls back and pushes him down a few meters; he braces and pushes again. "
-                "At the top the boulder rolls over the crest, sun rays light the sky and he stands up straight with his arms raised. A counter counts the meters.",
-                [("open", 5, "the boulder, before he pushes"), ("push", 4, "he starts pushing"), ("slip", 4, "it rolls back"),
-                 ("again", 5, "he leans in and pushes again"), ("end", 6, "the payoff at the top in the sunlight")]),
+    "kite": ("A white stick figure runs across a dark field pulling a kite on a string. It lifts, wobbles and crashes to the ground. He runs again; it crashes again. "
+             "Try after try, faster. Then the wind catches it: the kite climbs high, glowing, and he stands still holding the string. A counter counts the tries.",
+             [("open", 4, "he starts running with the kite"), ("crash", 3, "the kite crashes"), ("again", 5, "try after try"),
+              ("wind", 4, "the wind finally holds it"), ("end", 6, "the payoff: the kite glowing high")]),
     "doors": ("A long dark wall of closed doors. A white stick figure knocks on one door; nothing. He walks to the next and knocks; nothing. "
               "Faster and faster, door after door, a counter climbs. Finally one door opens and warm light floods out; he walks into it.",
               [("open", 4, "the first knock"), ("first", 3, "the first door stays shut"), ("many", 6, "door after door, faster"),
@@ -498,10 +496,10 @@ SCENES = {
                "Warm light switches on inside the little house; he walks into the glowing doorway and other people come close.",
                [("open", 4, "the first stone"), ("small", 5, "one stone looks like nothing"), ("days", 6, "the days speeding by, stone after stone"),
                 ("home", 4, "the house is finished"), ("end", 5, "the payoff: the lights on, others come close")]),
-    "rock": ("A white stick figure swings a hammer at a huge dark rock. Nothing happens. He hits it again and again, faster, while a counter climbs into the nineties; the rock shows nothing. "
-             "On one more hit glowing cracks race through it, it splits open, light pours out and he walks through.",
-             [("open", 4, "the first hit"), ("nothing", 3, "the first hits do nothing"), ("ninety", 5, "ninety-nine hits, still nothing"),
-              ("last", 3, "the hit that breaks it"), ("end", 6, "the payoff: walking through the light")])}
+    "plane": ("A white stick figure throws a paper plane; it nose-dives into the ground. He folds another and throws again; it crashes too. "
+              "The pile of crashed planes grows, faster and faster, a counter climbs. The last one glides, rises and flies away over the pile into the light, leaving a glowing trail.",
+              [("open", 4, "the first throw"), ("fall", 3, "it crashes"), ("pile", 6, "the pile of failed planes grows"),
+               ("last", 4, "the last throw"), ("end", 6, "the payoff: it flies away over the pile")])}
 
 
 def _l(i, fact):
@@ -528,9 +526,9 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
     "bridge": [_l("build-the-way", "Nobody hands you the way across. You build it one piece at a time."),
                _l("broken-piece", "One piece breaking is not the end of the bridge. You lay another."),
                _l("others-cross", "What you build for yourself often becomes the way for someone else.")],
-    "boulder": [_l("heavy-uphill", "If it feels heavy, you are probably going uphill."),
-                _l("slide-back", "Sliding back a little is part of almost every climb."),
-                _l("last-push", "The hardest push is often the last one before it gets easier.")],
+    "kite": [_l("into-the-wind", "Things rise against the wind, not with it."),
+             _l("crash-and-run", "Crashing is part of learning to fly something."),
+             _l("try-count", "Nobody remembers how many times it fell. They remember it flying.")],
     "doors": [_l("one-yes", "You only need one door to open."),
               _l("each-no", "Every closed door is one less door left to knock on."),
               _l("keep-knocking", "Many people stop knocking right before the door that would have opened.")],
@@ -546,9 +544,9 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
     "stones": [_l("one-a-day", "Big things are often small things done every day for a long time."),
                _l("small-counts", "Nothing you add every day is too small to count."),
                _l("shelter", "What you build slowly can end up sheltering more people than you.")],
-    "rock": [_l("every-hit", "The last try only works because of every try before it."),
-             _l("unseen-work", "Work can matter long before it shows."),
-             _l("one-more", "When nothing seems to happen, one more try can be the one.")]}
+    "plane": [_l("pile-of-tries", "Every failed try is part of the one that works."),
+              _l("adjust", "Each try teaches you something the last one could not."),
+              _l("fly-once", "It does not have to work every time. It has to work once.")]}
 
 # ---- the look: every film gets its own light colour, background and figure, never the same as the last ones
 PALS = ["gold", "ember", "teal", "rose", "ice", "emerald", "violet"]

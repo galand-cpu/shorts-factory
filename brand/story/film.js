@@ -212,22 +212,6 @@ FILM.bridge=t=>{const P=F.planks,N=F.n,R=PXb(N-1)+50,path=FLAT(60,1,100);
     for(const o of F.others){if(t<o[0][0])continue;const m=withPath(path,()=>walk(t,o));m.a=.32*io(seg(t,o[0][0],.6));man(m)}
     man(h)})};
 
-// ---- THE BOULDER: heavier than him, uphill, it rolls back, he leans in again
-FILM.boulder=t=>{const K=F.K,R=F.R,SL={x:u=>u*95,y:u=>-K*u*95,d:()=>1},TOP=1900;
-  const bx=q=>q<F.crest?kf(q,F.BX)[0]:TOP+760*Math.pow(q-F.crest,1.7),gy=x=>x<=TOP?-K*x:-K*TOP+.85*(x-TOP),bpos=q=>{const x=bx(q);return [x,gy(x)-R*(x<=TOP?1.09:1.3)]};
-  const [Bx,By]=bpos(t),ang=(Bx-200)/R,m=withPath(SL,()=>walk(t,F.W)),push=t<F.crest+.2?1:1-io(seg(t,F.crest+.2,.5)),slip=io(seg(t,7.5,.2))*(1-io(seg(t,8.3,.6)));
-  m.lean+=34*push+12*slip;m.nod+=10*push;m.A=m.A.map(a=>[lerp(a[0],80,push),lerp(a[1],12,push)]);armsUp(m,io(seg(t,F.W[F.W.length-1][0]+.3,.6)));
-  const [fx,fy]=chase(t,q=>{const p=bpos(Math.min(q,F.crest));return [p[0]-140,p[1]-120]}),wide=sm(seg(t,F.crest+.4,2.4)),sun=io(seg(t,F.crest,2.2));
-  const z=lerp(.82,.34,wide),cx=lerp(fx,1350,wide),cy=lerp(fy,-760,wide),shake=t>8.3?16*Math.exp(-(t-8.3)*8):0;
-  stage(t,{z,cx,cy,shake,warm:.55*sun,wy:520,count:[Math.max(0,Math.round((Math.min(Bx,TOP)-200)/14)),'METERS',sun,1],handle:F.final},()=>{
-    hold(()=>{c.globalCompositeOperation='lighter';halo(2350,-1400,1700,.6*sun);for(let i=0;i<12;i++){const a=Math.PI+.15+i*.24,w=.04;c.beginPath();c.moveTo(2350,-1400);c.lineTo(2350+Math.cos(a-w)*2600,-1400+Math.sin(a-w)*2600);c.lineTo(2350+Math.cos(a+w)*2600,-1400+Math.sin(a+w)*2600);c.fillStyle=`rgba(${ACC},${.07*sun})`;c.fill()}});
-    hold(()=>{const g=c.createLinearGradient(0,-800,0,1400);g.addColorStop(0,'#16161b');g.addColorStop(1,BG);c.fillStyle=g;c.beginPath();c.moveTo(-1600,672);c.lineTo(TOP,-K*TOP);c.lineTo(4400,gy(4400));c.lineTo(4400,3200);c.lineTo(-1600,3200);c.closePath();c.fill();
-      c.beginPath();c.moveTo(-1600,672);c.lineTo(TOP,-K*TOP);c.lineTo(4400,gy(4400));line('#5c5852',6)});
-    at(Bx,By,1,ang,()=>{const g=c.createRadialGradient(-50,-60,20,0,0,R);g.addColorStop(0,'#3d3d45');g.addColorStop(1,'#111115');c.beginPath();c.arc(0,0,R,0,7);c.fillStyle=g;c.fill();
-      for(let i=0;i<5;i++){const a=i*1.3;c.beginPath();c.moveTo(Math.cos(a)*R*.2,Math.sin(a)*R*.2);c.lineTo(Math.cos(a+.35)*R*.75,Math.sin(a+.35)*R*.75);line('#26262d',6)}});
-    hold(()=>{c.globalCompositeOperation='lighter';c.beginPath();c.arc(Bx,By,R-4,-2.5,-.5);line(`rgba(${ACC},${.2+.55*sun})`,7)});
-    man(m)})};
-
 // ---- THE DOORS: knock, nothing, the next one, faster; one opens
 FILM.doors=t=>{const path=FLAT(170,1,F.stride),DX=i=>300+i*320,h=withPath(path,()=>walk(t,F.W));
   let k=0,tap=0,kd=-1;F.K.forEach((kt,i)=>{const b=io(seg(t,kt-.3,.25))*(1-io(seg(t,kt+.45,.3)));if(b>k){k=b;kd=i<F.K.length-1?i:F.last;tap=t>=kt&&t<kt+.39?Math.abs(Math.sin((t-kt)*Math.PI/.13)):0}});
@@ -297,26 +281,45 @@ FILM.stones=t=>{const M=F.B.length,laid=F.T.filter(x=>t>=x).length,c1=FLAT(-700,
     else{if(t<3.0){const hd=hands(h)[0];rr(hd[0]-6,hd[1]-26,56,30,4,'#34343b')}man(h)}
     for(const o of F.others){if(t<o)continue;const W=[[o,0]];for(let i=1;i<8;i++)W.push([o+i*.42,i]);const m=withPath(FLAT(-1500,1,110),()=>walk(t,W));m.a=.34*io(seg(t,o,.6));man(m)}})};
 
-// ---- THE ROCK: he hits it, nothing, ninety-nine times nothing; one more and it splits
-const RX=330,SPL=[[RX+10,-840],[RX-30,-640],[RX+25,-450],[RX-15,-250],[RX+15,-80],[RX,0]];
-function rockHalf(left,seam=true){c.beginPath();if(left){c.moveTo(RX-300,0);for(const p of [[RX-322,-420],[RX-262,-762],[RX-60,-836]])c.lineTo(...p);for(const p of SPL)c.lineTo(...p)}
-  else{c.moveTo(...SPL[0]);for(const p of [[RX+80,-832],[RX+262,-770],[RX+302,-400],[RX+292,0]])c.lineTo(...p);for(const p of SPL.slice().reverse())c.lineTo(...p)}c.closePath();
-  const g=c.createLinearGradient(0,-840,0,0);g.addColorStop(0,'#2a2a31');g.addColorStop(1,'#111115');c.fillStyle=g;c.fill();if(seam)line('#33333b',5)}
-function swing(t){const S=F.S;if(t>F.crack+.25)return [[lerp(84,26,io(seg(t,F.crack+.25,.6))),lerp(36,18,io(seg(t,F.crack+.25,.6)))],[lerp(78,22,io(seg(t,F.crack+.25,.6))),lerp(32,14,io(seg(t,F.crack+.25,.6)))]];
-  let i=S.findIndex(s=>s>t);if(i<0)i=S.length-1;const nx=S[i],pv=i?S[i-1]:nx-1.2,g=nx-pv,amp=cl(g/.7,.45,1),q=(t-pv)/g;
-  const HIT=[[84,36],[78,32]],UP=[[lerp(40,-160,amp),lerp(30,-176,amp)],[lerp(36,-152,amp),lerp(26,-168,amp)]];
-  const k=q<.72?io(cl(q/.72)):1-Math.pow(cl((q-.72)/.28),2);return HIT.map((h,j)=>[lerp(h[0],UP[j][0],k),lerp(h[1],UP[j][1],k)])}
-FILM.rock=t=>{const n=F.S.filter(s=>s<=t).length,cnt=n?F.C[n-1]:0,k2=io(seg(t,F.split,1.1)),kc=io(seg(t,F.crack,.6));
-  let h;if(t<F.split+.9){const A=swing(t);h=pz(stand(-50,1,{A,lean:lerp(16,2,cl((A[0][0]-84)/-200)),nod:6}))}else{h=pz(withPath(FLAT(-50,1,95),()=>walk(t,F.W)));h.a=1-.3*io(seg(t,F.split+2.2,.8))}
-  stage(t,{z:lerp(.8,.6,k2),cx:lerp(110,200,k2),cy:-400,shake:t>F.crack?10*Math.exp(-(t-F.crack)*6):0,warm:.6*k2,wy:600,count:[cnt,cnt==1?'HIT':'HITS',k2,1],handle:F.final},()=>{
-    rr(-3000,-2,6000,4,2,'#2a2a2f');
-    if(k2>0)hold(()=>{c.globalCompositeOperation='lighter';halo(RX,-420,300+1400*k2,.85*k2);for(let i=0;i<10;i++){const a=-Math.PI/2+(i-4.5)*.22,w=.05;c.beginPath();c.moveTo(RX,-420);c.lineTo(RX+Math.cos(a-w)*2200,-420+Math.sin(a-w)*2200);c.lineTo(RX+Math.cos(a+w)*2200,-420+Math.sin(a+w)*2200);c.fillStyle=`rgba(${ACC},${.09*k2})`;c.fill()}});
-    if(k2<=0){rockHalf(true,false);rockHalf(false,false);c.beginPath();c.moveTo(RX-300,0);for(const p of [[RX-322,-420],[RX-262,-762],[RX-60,-836],SPL[0],[RX+80,-832],[RX+262,-770],[RX+302,-400],[RX+292,0]])c.lineTo(...p);line('#33333b',5)}
-    else{hold(()=>{c.translate(-250*k2,0);c.rotate(-.05*k2);rockHalf(true)});hold(()=>{c.translate(250*k2,0);c.rotate(.05*k2);rockHalf(false)})}
-    if(kc>0&&k2<1)for(const L of [[[50,-330],[140,-385],[230,-352],[RX-15,-250]],[[50,-330],[120,-262],[205,-196],[RX+15,-80]],SPL])glowLine(partial(L,kc),1-k2,6);
-    if(t<F.split+.9){const hd=hands(h)[0],a=rad(h.A[0][1]),d=[Math.sin(a),Math.cos(a)];c.beginPath();c.moveTo(...hd);c.lineTo(hd[0]+d[0]*135,hd[1]+d[1]*135);line('#8d8a84',10);
-      at(hd[0]+d[0]*140,hd[1]+d[1]*140,1,-a,()=>rr(-36,-16,72,32,6,'#b9b3a5'))}
-    for(let j=Math.max(0,n-3);j<n;j++)if(t-F.S[j]<1.3){sparks(50,-330,t-F.S[j],j);hold(()=>{c.globalCompositeOperation='lighter';halo(50,-330,160,.5*Math.exp(-(t-F.S[j])*6))})}
+// ---- THE KITE: it lifts and crashes, again and again; one time the wind holds it
+function kiteShape(gold,a){c.globalAlpha=a;c.beginPath();c.moveTo(0,-72);c.lineTo(50,0);c.lineTo(0,92);c.lineTo(-50,0);c.closePath();
+  if(gold){const g=c.createLinearGradient(0,-72,0,92);g.addColorStop(0,HOT);g.addColorStop(.4,GOLD);g.addColorStop(1,DEEP);c.fillStyle=g}else c.fillStyle='#d9d5cb';c.fill();
+  c.beginPath();c.moveTo(0,-72);c.lineTo(0,92);c.moveTo(-50,0);c.lineTo(50,0);line(gold?'rgba(255,255,255,.55)':'#a9a69f',3);c.globalAlpha=1}
+FILM.kite=t=>{const path=FLAT(0,1,120),hk=q=>withPath(path,()=>walk(q,F.W)),h=hk(t),win=t>=F.win,wk=cl((t-F.win)/3.2);
+  let tr=null;for(const p of F.tries)if(t>=p[0])tr=p;const done=F.tries.filter(p=>t>=p[0]).length+(win?1:0);
+  const hand=()=>{const x=hands(h);return x[1]};let kx,ky,rot,air;
+  if(win){const hx=hk(Math.min(t,F.stop)).x,e=out(wk);kx=hx-280-520*e+40*Math.sin(t*1.3);ky=-140-1450*e+50*Math.sin(t*1.7);rot=.25*Math.sin(t*2.2);air=1}
+  else if(tr){const [a,b]=tr,k=cl((t-a)/(b-a)),hx=hk(Math.min(t,b)).x;air=k<1?1:0;kx=hx-280-140*Math.sin(Math.PI*k);ky=-Math.max(0,760*Math.sin(Math.PI*Math.min(1,k))*(1-.25*k))-8;rot=k<1?.35*Math.sin(t*7)+(k>.7?(k-.7)*5:0):1.45}
+  else{kx=h.x-300;ky=-8;rot=1.45;air=0}
+  h.A[1]=[lerp(h.A[1][0],-50,air||(win?1:0)),lerp(h.A[1][1],-80,air||(win?1:0))];if(win&&t>F.stop){const e=io(seg(t,F.stop,.6));h.A[0]=[lerp(h.A[0][0],-20,e),lerp(h.A[0][1],-60,e)]}
+  const [fx]=chase(t,q=>[hk(q).x+60,0]),wide=sm(seg(t,F.win+.6,2.8)),z=lerp(.74,.42,wide),cy=lerp(-330,-980,wide),glow=io(seg(t,F.win+1.2,1.6));
+  stage(t,{z,cx:lerp(fx,fx-380,wide),cy,warm:.5*glow,wy:520,count:[done,done==1?'TRY':'TRIES',glow,1],handle:F.final},()=>{
+    rr(fx-3000,-2,6000,4,2,'#2a2a2f');for(let i=-8;i<9;i++){const gx=Math.floor(fx/140)*140+i*140;c.beginPath();c.moveTo(gx,0);c.lineTo(gx+8,-26-14*rnd(i+Math.floor(fx/140)));line('#25252b',4)}
+    for(const p of F.tries){if(t<p[1]||(tr&&tr[0]>p[0]&&false))continue}
+    const hd=hand();if(glow>0){const pts=[];for(let q=Math.max(F.win,t-1.6);q<=t;q+=.08){const e=out(cl((q-F.win)/3.2)),hx=hk(Math.min(q,F.stop)).x;pts.push([hx-280-520*e+40*Math.sin(q*1.3),-140-1450*e+50*Math.sin(q*1.7)+80])}glowLine(pts,glow*.8,7)}
+    c.beginPath();c.moveTo(...hd);c.quadraticCurveTo((hd[0]+kx)/2,Math.max(hd[1],ky)+60*(1-air*.6),kx,ky+80);line('rgba(220,214,200,.55)',2.5);
+    if(glow>0)hold(()=>{c.globalCompositeOperation='lighter';halo(kx,ky,420,.55*glow)});
+    for(let j=0;j<5;j++){const q=j/5;el(kx+12*Math.sin(t*5+j)-20*j*air,ky+92+34*j,9,6,glow>0?GOLD:'#a9a69f')}
+    at(kx,ky,1,rot,()=>kiteShape(glow>0,1));
+    man(h)})};
+
+// ---- THE PAPER PLANE: it dives into the ground, again and again; the pile grows; the last one flies
+const PLAN=(gold,a)=>{c.globalAlpha=a;c.beginPath();c.moveTo(38,0);c.lineTo(-28,-16);c.lineTo(-14,0);c.lineTo(-28,14);c.closePath();fill(gold?GOLD:'#e8e4da');c.beginPath();c.moveTo(38,0);c.lineTo(-14,0);line(gold?HOT:'#b9b3a5',2);c.globalAlpha=1};
+FILM.plane=t=>{const T=F.T,L=F.last,thr=[...T,L],tn=thr.filter(x=>t>=x).length,fly=t>=L,fk=io(seg(t,L+.3,1.6));
+  let A=[[8,18],[-8,6]];const nx=thr.find(x=>x>t+.0001),pv=[...thr].reverse().find(x=>x<=t);
+  if(nx!==undefined){const fold=io(seg(t,nx-.95,.3))*(1-io(seg(t,nx-.42,.12))),back=io(seg(t,nx-.42,.3));A=[[lerp(lerp(8,48,fold),-62,back),lerp(lerp(18,104,fold),-96,back)],[lerp(-8,44,fold),lerp(6,112,fold)]]}
+  if(pv!==undefined){const k=1-io(seg(t,pv+.05,.45));A[0]=[lerp(A[0][0],104,k),lerp(A[0][1],84,k)]}
+  const h=pz(stand(0,1,{A,lean:6,nod:fly?-8*fk:4}));
+  const px=t=>60+680*(t-L),py=t=>-330-140*(t-L)+46*Math.sin((t-L)*2.4),gx=fly?lerp(260,px(t)-80,fk):260;
+  stage(t,{z:lerp(.82,.52,fk),cx:gx,cy:lerp(-300,-440,fk),warm:.5*fk,wy:620,count:[tn,tn==1?'TRY':'TRIES',fk,1],handle:F.final},()=>{
+    rr(gx-3000,-2,7000,4,2,'#2a2a2f');
+    if(fk>0)hold(()=>{c.globalCompositeOperation='lighter';halo(px(t)+900,-1100,1800,.5*fk)});
+    T.forEach((x,i)=>{const q=t-x;if(q<0)return;const fl=.55+.02*i,d=240+i*26,e=cl(q/fl);
+      if(e<1){const X=60+d*e,Y=-330+330*e*e;at(X,Y,1,Math.atan2(660*e,d),()=>PLAN(false,1))}
+      else at(60+d+18*(rnd(i)-.5),-9-4*rnd(i+3),1,.45+.4*(rnd(i+7)-.5),()=>PLAN(false,.8))});
+    if(nx!==undefined&&t>nx-.95&&t<nx){const hd=hands(h)[0];at(hd[0]+10,hd[1]-6,.9,-.3,()=>PLAN(nx==L,.95))}
+    if(fly){const pts=[];for(let q=L;q<=t;q+=.06)pts.push([px(q),py(q)]);glowLine(pts,1,6);hold(()=>{c.globalCompositeOperation='lighter';halo(px(t),py(t),220,.6)});
+      at(px(t),py(t),1.15,-.18+.12*Math.cos((t-L)*2.4),()=>PLAN(true,1))}
     man(h)})};
 
 function scene(t){FILM[F.scene](t)}
