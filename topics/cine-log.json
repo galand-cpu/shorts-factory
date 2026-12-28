@@ -2751,30 +2751,26 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-you-lose-all-logic-in-an-argument",
+"brand": "tmrw",
+"slug": "how-ai-learns-millions-of-hidden-patterns",
 "cam": [
-"crane_down",
-"push_detail",
-"dolly_in",
-"push_detail",
-"dolly_in",
-"push_detail",
-"dolly_in",
-"push_detail",
 "crash",
+"zoom_in",
+"orbit",
+"zoom_in",
+"orbit",
+"handheld",
+"zoom_in",
 "pull_reveal",
 "dolly_out"
 ],
 "tr": [
-"slide",
 "iris",
-"slide",
+"whip",
 "iris",
-"slide",
+"whip",
+"smash",
 "iris",
-"slide",
-"flash",
 "dissolve",
 "iris"
 ]
