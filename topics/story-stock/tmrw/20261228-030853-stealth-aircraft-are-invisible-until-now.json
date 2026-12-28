@@ -1,0 +1,138 @@
+{
+ "title": "Stealth Aircraft Are Invisible. Until Now.",
+ "lines": [
+  {
+   "text": "Your eyes can't see stealth jets. But your radar might soon be able to.",
+   "view": "question",
+   "items": [
+    "Can we see the invisible?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Traditional radar bounces off metal. Stealth tech absorbs those waves.",
+   "view": "network",
+   "items": [
+    "Traditional radar bounces off metal. Stealth"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Quantum radar uses entangled photon pairs to find hidden targets.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Entangled photons detect targets"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Waterloo researchers proved this prototype works in 2020.",
+   "view": "lab",
+   "items": [
+    "Prototype tested in 2020"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It exposes targets while resisting electronic jamming attacks.",
+   "view": "title",
+   "items": [
+    "Resists electronic jamming"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "US Department of Defense confirmed its potential in 2019.",
+   "view": "stat",
+   "items": [
+    "2019",
+    "DoD confirmed potential"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch: it needs stable quantum links.",
+   "view": "robot",
+   "items": [
+    "think",
+    "Requires stable quantum links"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Today, it is still early and difficult to scale up.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Today, it is still early and"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experts expect it to change air defense in the next decade.",
+   "view": "timeline",
+   "items": [
+    "2020|Prototype",
+    "2030|Potential Deployment"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This means stealth tech might not stay hidden for long.",
+   "view": "title",
+   "items": [
+    "Stealth tech loses advantage"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more on how physics changes warfare.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Quantum radar could make stealth aircraft visible by using entangled photons. Learn how this new tech works and why it matters for the future.",
+ "tags": [
+  "quantum",
+  "radar",
+  "stealth",
+  "physics",
+  "defense",
+  "future"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "quantum-radar-tech",
+ "pillar": "everyday gadgets",
+ "slug": "stealth-aircraft-are-invisible-until-now",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 7,
+  "pictures": 10,
+  "payoff": 7
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "quantum-radar-tech",
+  "place": "everyday gadgets",
+  "opener": "question",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

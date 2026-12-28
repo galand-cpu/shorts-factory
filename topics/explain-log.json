@@ -406,5 +406,21 @@
 "pillar": "confidence",
 "form": "long",
 "title": "Why You Feel Like a Fraud Despite Your Success"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-28",
+"topic": "quantum-radar-tech",
+"pillar": "everyday gadgets",
+"form": "short",
+"title": "Stealth Aircraft Are Invisible. Until Now."
+},
+{
+"brand": "tmrw",
+"date": "2026-12-28",
+"topic": "underwater-data-centers",
+"pillar": "future cities",
+"form": "short",
+"title": "Why Data Centers Are Moving to the Ocean Floor"
 }
 ]
