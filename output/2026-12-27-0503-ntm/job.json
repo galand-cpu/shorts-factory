@@ -8,7 +8,7 @@
   "created": "2026-12-27T05:03:48",
   "given_script": true,
   "ideaId": "story-why-you-accidentally-kill-good-news",
-  "updated": "2026-12-27T19:07:56",
+  "updated": "2026-12-27T19:12:21",
   "title": "Why You Accidentally Kill Good News",
   "summary": "When a friend shares good news, your brain defaults to a polite flat reply instead of asking curious questions.",
   "sources": [
@@ -28,10 +28,10 @@
   "privacy": "private",
   "publish_at": "2026-12-28T00:00:00Z",
   "ig_due": "2026-12-28T00:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 1,
   "fb_due": "2026-12-28T00:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
   "media_run": "52087558804",
   "ig_audio_rec": {
@@ -95,5 +95,9 @@
       }
     ],
     "why": "32 fitting tracks for a 54 s voice video, mood 'curious, calm, a little playful'"
-  }
+  },
+  "ig_media_id": "18139628161739566",
+  "ig_url": "https://www.instagram.com/reel/DheL1fUTT1E/",
+  "fb_video_id": "1043820731483333",
+  "fb_url": "https://www.facebook.com/reel/1043820731483333"
 }
