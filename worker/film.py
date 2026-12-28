@@ -56,8 +56,187 @@ def split() -> dict:
                       {"k": "pay", "t": 12.5, "d": 1.8, "say": "Then everyone did.", "gold": True, "y": 170}, {"k": "end", "t": 14.9, "d": 3.4, "say": "Day 1 is today.", "gold": True, "y": 170}]}
 
 
+# ================= eight more films (owner 2026-12-27: "new content that doesn't repeat itself")
+# Each returns its own timeline, default words and "sfx": the sounds, timed to the same moments the picture uses.
+def _note(k):
+    return 110.0 * 2 ** (([0, 3, 5, 7, 10][k % 5] + 12 * (k // 5)) / 12)
+
+
+def _r(x):
+    return round(x, 3)
+
+
+def bridge() -> dict:
+    N, t, gap, planks, W, lays, sfx = 14, 2.6, 1.0, [], [[0, -1]], [], [("pad", 0, 0, [55, 82.4], 2, .4, .14)]
+    for i in range(N):
+        planks.append([_r(t), i]); lays.append(_r(t))
+        sfx += [("thud", t, 85, .22, .1), ("hit", t, .05, 600, 3500, .08), ("bell", t, _note(4 + i), .06, .4)]
+        if i == 6:                                   # this one breaks and falls into the dark; he lays another
+            planks[-1].append(_r(t + .55))
+            sfx += [("hit", t + .55, .12, 300, 2500, .15), ("sweep", t + .6, 1.0, 200, 1500, .08, False), ("thud", t + 1.9, 40, .12, .3)]
+            brk = _r(t + .6)
+            t += 1.7; planks.append([_r(t), i]); lays.append(_r(t))
+            sfx += [("thud", t, 85, .22, .1), ("hit", t, .05, 600, 3500, .08)]
+        W.append([_r(t + .3), i]); sfx.append(("thud", t + .3, 70, .07, .06))
+        t, gap = t + gap, max(.34, gap * .88)
+    t -= gap
+    W += [[_r(t + .65), N], [_r(t + 1.0), N + 1]]
+    arrive = _r(t + 1.05)
+    others = [[[_r(arrive + 1.0 + j * .75 + k * .42), k] for k in range(-3, N + 2)] for j in range(3)]
+    sfx[0] = ("pad", 0, arrive, [55, 82.4], 2, .4, .14)
+    return {"scene": "bridge", "planks": planks, "W": W, "lays": lays, "n": N, "arrive": arrive, "others": others, "brk": brk,
+            "final": _r(arrive + 1.8), "total": _r(arrive + 5.2), "pay": arrive, "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 2.2, "say": "There was no way across."}, {"k": "lay", "t": 2.8, "d": 2.0, "say": "So he made one."},
+                      {"k": "break", "t": brk + .1, "d": 1.6, "say": "Some pieces break."}, {"k": "again", "t": _r(brk + 1.9), "d": 1.8, "say": "He laid another."},
+                      {"k": "end", "t": _r(arrive + .6), "d": 4.2, "say": "Now everyone can cross.", "gold": True}]}
+
+
+def doors() -> dict:
+    stride, K, W, sfx = 320 / 3, [2.0, 3.5, 4.8, 5.9, 6.8, 7.6, 8.3, 8.9], [[0, 0]], [("pad", 0, 12.9, [55, 65.4], 2, .3, .13)]
+    for i, kt in enumerate(K):
+        sfx += [x for d in (0, .13, .26) for x in (("thud", kt + d, 140, .22, .07), ("hit", kt + d, .04, 300, 1600, .07))]
+        if i < len(K) - 1:
+            g = min(.32, (K[i + 1] - kt - .9) / 3)
+            for j in range(1, 4):
+                W.append([_r(kt + .55 + j * g), 3 * i + j])
+    t, n = 9.4, 3 * (len(K) - 1)
+    for i in range(8, 16):                        # door after door, faster: a few seconds of running
+        for j in range(1, 4):
+            n += 1; W.append([_r(t), n]); t += .12
+        sfx.append(("hit", t, .03, 2000, 6000, .05))
+    sfx.append(("sweep", 9.4, t - 9.4, 300, 4000, .06, True))
+    kt = _r(t + .35); sfx += [x for d in (0, .13, .26) for x in (("thud", kt + d, 140, .24, .07), ("hit", kt + d, .04, 300, 1600, .07))]
+    op = _r(kt + 1.2)
+    W += [[_r(op + 1.1), n + 1], [_r(op + 1.5), n + 2]]
+    return {"scene": "doors", "K": K + [kt], "W": W, "stride": stride, "last": 15, "open": op, "fast": [9.4, _r(t)],
+            "final": _r(op + 2.0), "total": _r(op + 5.4), "pay": op, "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 1.8, "say": "He knocked."}, {"k": "first", "t": 2.7, "d": 1.8, "say": "Nothing."},
+                      {"k": "many", "t": 5.0, "d": 2.2, "say": "So he knocked on the next one."}, {"k": "still", "t": _r(kt - .2), "d": 1.4, "say": "And the next."},
+                      {"k": "end", "t": _r(op + .5), "d": 4.4, "say": "It only takes one.", "gold": True}]}
+
+
+def rain() -> dict:
+    W, t, n, sfx = [[0, 0]], .4, 0, [("pad", 0, 11.8, [49, 58.3], 3, .5, .12)]
+    while t < 19:
+        n += 1; W.append([_r(t), n]); sfx += [("thud", t, 60, .06, .06), ("hit", t, .04, 800, 4000, .025 if t < 11 else .01)]; t += .62
+    r = lambda t: 1 if t < 9 else max(0, 1 - (t - 9) / 2.6)
+    x = 0.0
+    while x < 11.8:
+        sfx.append(("hit", x, .03, 3000, 9000, .018 * r(x))); x += .045
+    for th in (3.4, 7.1):
+        sfx += [("hit", th, 1.6, 30, 260, .35), ("thud", th + .05, 40, .4, .9)]
+    return {"scene": "rain", "W": W, "days": [[0, 1], [2.5, 1], [9, 39], [11.5, 40]], "thunder": [3.4, 7.1], "clear": 9.0, "sun": 11.8,
+            "walkers": [2.3, 4.8], "final": 13.6, "total": 17.4, "pay": 11.8, "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 2.2, "say": "It rained for weeks."}, {"k": "storm", "t": 3.6, "d": 1.9, "say": "He kept walking."},
+                      {"k": "others", "t": 5.6, "d": 2.2, "say": "Others turned back."}, {"k": "thin", "t": 9.3, "d": 2.0, "say": "Then it got lighter."},
+                      {"k": "end", "t": 12.4, "d": 4.6, "say": "Storms end. Keep walking.", "gold": True}]}
+
+
+def mountain() -> dict:
+    W, t, sfx = [[0, 0], [1.2, 0]], 1.2, [("sweep", x, 4.0, 200, 1200, .05, bool(i % 2)) for i, x in enumerate(range(0, 16, 4))]
+    for n in range(1, 21):
+        t += .3; W.append([_r(t), n]); sfx.append(("thud", t, 65, .07, .06))
+    rest = _r(t + .3); t += 1.9
+    for n in range(21, 45):
+        t += .27; W.append([_r(t), n]); sfx.append(("thud", t, 65, .07, .06))
+    top = _r(t)
+    sfx += [("pad", rest, 1.6, [41.2, 61.7], .5, .8, .12)]
+    return {"scene": "mountain", "W": W, "rest": rest, "top": top, "N": 44, "final": _r(top + 1.8), "total": _r(top + 5.2), "pay": _r(top + .2), "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 2.0, "say": "He couldn't see the top."}, {"k": "climb", "t": 2.6, "d": 2.2, "say": "Just the next step."},
+                      {"k": "rest", "t": _r(rest + .1), "d": 1.7, "say": "He stopped to breathe."}, {"k": "on", "t": _r(rest + 2.2), "d": 2.0, "say": "Then he kept going."},
+                      {"k": "end", "t": _r(top + .7), "d": 4.2, "say": "Look how far you came.", "gold": True}]}
+
+
+def run() -> dict:
+    Nf, W, sfx = 38, [[0, 0], [1.0, 0]], [("hit", 1.0, .08, 800, 8000, .3), ("thud", 1.0, 60, .3, .2), ("pad", 0, 13.2, [55, 73.4], 2, .3, .13)]
+    t = 1.0
+    for n in range(1, 8):
+        t += .3; W.append([_r(t), n]); sfx.append(("thud", t, 70, .08, .05))
+    fall, up = _r(t + .15), _r(t + 1.6)
+    sfx += [("thud", fall, 55, .35, .25), ("hit", fall, .25, 200, 2000, .12)] + [("thud", fall + .5 + .4 * i, 50, .15, .12) for i in range(3)]
+    t = up + .3
+    for n in range(8, Nf + 3):
+        W.append([_r(t), n]); sfx.append(("thud", t, 70, .08, .05)); t += .26
+    fin = next(w[0] for w in W if w[1] == Nf)
+    others = []
+    for j in range(5):
+        stop, Wo, tt = 6.2 + 1.3 * j, [[0, 0], [1.0, 0]], 1.0
+        k = 0
+        while tt + .3 < stop:
+            tt += .3; k += 1; Wo.append([_r(tt), k])
+        others.append({"W": Wo, "stop": _r(stop), "lane": j})
+    return {"scene": "run", "W": W, "fall": fall, "up": up, "Nf": Nf, "fin": fin, "others": others,
+            "final": _r(fin + 1.6), "total": _r(fin + 4.6), "pay": fin, "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 1.6, "say": "Everyone started fast."}, {"k": "fall", "t": _r(fall + .1), "d": 1.6, "say": "He fell first."},
+                      {"k": "up", "t": _r(up + .2), "d": 1.8, "say": "He got up."}, {"k": "pass", "t": 8.2, "d": 2.2, "say": "One by one, they stopped."},
+                      {"k": "end", "t": _r(fin + .5), "d": 4.0, "say": "Finish your race.", "gold": True}]}
+
+
+def stones() -> dict:
+    B = []
+    for r in range(9):
+        for c in range(10):
+            if (c in (4, 5) and r <= 4) or (r in (4, 5, 6) and c in (1, 2, 7, 8)):
+                continue
+            B.append([-300 + c * 60, -(r + 1) * 34])
+    M = len(B)
+    T = [3.0, 5.3] + [_r(5.8 + 6.6 * (k / (M - 3)) ** .7) for k in range(M - 2)]
+    sfx = [("pad", 0, 13.3, [55, 82.4], 2, .3, .12)]
+    for i, x in enumerate(T):
+        sfx += [("hit", x, .04, 1200, 5000, .07 if i < 2 else .035), ("thud", x, 95, .08 if i < 2 else .04, .06)]
+    W = [[0, 0], [.6, 0]] + [[_r(.6 + .45 * k), k] for k in range(1, 5)]
+    sfx += [("thud", 12.6, 50, .3, .3)]
+    return {"scene": "stones", "B": B, "T": T, "W": W, "roof": 12.6, "light": 13.3, "walkin": 13.9, "others": [14.4, 15.0],
+            "final": 15.0, "total": 18.2, "pay": 13.3, "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 2.2, "say": "One stone."}, {"k": "small", "t": 3.3, "d": 2.0, "say": "It didn't look like much."},
+                      {"k": "days", "t": 6.4, "d": 2.6, "say": "He carried one every day."}, {"k": "home", "t": 12.7, "d": 1.4, "say": "Then it was a home."},
+                      {"k": "end", "t": 14.3, "d": 3.8, "say": "Every day counts.", "gold": True}]}
+
+
+def kite() -> dict:
+    """Tries: the kite lifts and crashes, again and again; one time the wind holds it."""
+    tries = [(1.2, 3.9), (4.6, 7.0), (7.6, 8.5), (8.9, 9.7), (10.0, 10.7), (11.0, 11.6)]      # (start running, kite hits the ground)
+    win = 12.0
+    W, t, n, sfx = [[0, 0]], .0, 0, [("pad", 0, win + 1.5, [55, 82.4], 2, .4, .13)]
+    for a, b in tries + [(win, win + 3.2)]:
+        t = max(t, a)
+        g = .3 if b - a > 1.5 else .22
+        while t < b - .15:
+            n += 1; W.append([_r(t), n]); sfx.append(("thud", t, 68, .07, .05)); t += g
+        sfx.append(("sweep", a, min(1.6, b - a), 300, 3000, .06, True))
+    for a, b in tries:
+        sfx += [("thud", b, 55, .2, .2), ("hit", b, .08, 1500, 6000, .06)]
+    sfx.append(("sweep", win + .4, 2.4, 300, 7000, .14, True))
+    return {"scene": "kite", "W": W, "tries": tries, "win": win, "stop": _r(t), "final": _r(win + 4.4), "total": _r(win + 7.4), "pay": _r(win + 2.4), "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 1.8, "say": "He ran."}, {"k": "crash", "t": 4.0, "d": 1.6, "say": "It fell."},
+                      {"k": "again", "t": 7.8, "d": 2.4, "say": "Again. And again."}, {"k": "wind", "t": _r(win + .5), "d": 1.7, "say": "Then the wind held."},
+                      {"k": "end", "t": _r(win + 3.0), "d": 4.2, "say": "Keep running.", "gold": True}]}
+
+
+def plane() -> dict:
+    """He throws a paper plane; it dives into the ground. He folds another. The pile grows. The last one flies."""
+    T, t, g = [], 1.6, 1.5
+    for i in range(22):
+        T.append(_r(t)); t += g; g = max(.42, g * .86)
+    last = _r(t + .5)
+    sfx = [("pad", 0, last, [55, 65.4], 2, .3, .12)]
+    for i, x in enumerate(T):
+        fl = .55 + .02 * i
+        sfx += [("hit", x - .45, .3, 3000, 9000, .025), ("sweep", x, fl, 800, 4000, .05, True), ("hit", x + fl, .06, 2000, 6000, .07), ("thud", x + fl, 90, .05, .05)]
+    sfx += [("hit", last - .45, .3, 3000, 9000, .03), ("sweep", last, 3.0, 400, 7000, .12, True)]
+    return {"scene": "plane", "T": T, "last": last, "final": _r(last + 3.0), "total": _r(last + 6.2), "pay": _r(last + 1.4), "sfx": sfx,
+            "texts": [{"k": "open", "t": .15, "d": 1.4, "say": "He threw it."}, {"k": "fall", "t": 2.4, "d": 1.6, "say": "It crashed."},
+                      {"k": "pile", "t": 7.5, "d": 2.4, "say": "He folded another one."}, {"k": "last", "t": _r(last - .4), "d": 1.6, "say": "And another."},
+                      {"k": "end", "t": _r(last + 1.8), "d": 4.2, "say": "It only has to fly once.", "gold": True}]}
+
+
 def events(f: dict) -> list:
     """What you hear, as a list: (kind, time, ...). The same timeline drives the picture, so every sound lands on its movement."""
+    if "sfx" in f:      # the newer films carry their own sounds
+        E, end, tot = [tuple(x) for x in f["sfx"]], f["pay"], f["total"]
+        E += [("thud", end, 44, 1.0, .5), ("hit", end, .3, 80, 900, .3), ("pad", end, tot - end, [130.8, 196, 261.6, 329.6], 1.2, 1.6, .24), ("pad", end, tot - end, [65.4, 98], 1.2, 1.6, .26)]
+        E += [("bell", end + j * .05, q, .2, 1.5) for j, q in enumerate((261.6, 392, 523.3, 659.3, 784, 1046.5))]
+        return E
     E, sc, A = [], f["scene"], 110.0
     note = lambda k: A * 2 ** (([0, 3, 5, 7, 10][k % 5] + 12 * (k // 5)) / 12)
     end, tot = None, f["total"]
@@ -130,7 +309,8 @@ def _room(dry, wet, n):
     return (y / np.abs(y).max() * .85).astype("float32")
 
 
-TIMELINES = {"stairs": stairs, "seed": seed, "candle": candle, "split": split}
+TIMELINES = {"stairs": stairs, "seed": seed, "candle": candle, "split": split, "bridge": bridge, "kite": kite, "doors": doors,
+             "rain": rain, "mountain": mountain, "run": run, "stones": stones, "plane": plane}
 
 
 def _env(n, a, r):
@@ -217,6 +397,10 @@ def score(f: dict) -> np.ndarray:
 
 def prepare(s: dict) -> None:
     f = TIMELINES[s["film"]["scene"]]()
+    if not s.get("look"):      # a film written before looks existed: a look of its own, from its title
+        import zlib
+        s["look"] = pick_look([], zlib.crc32(str(s.get("slug") or s.get("title") or "").encode()))
+    f["look"] = s["look"]
     s["film"] = f
     s["texts"] = f.pop("texts", None) or TEXTS[f["scene"]](f)
     for x in s["texts"]:      # words written for this episode replace the film's own
@@ -283,7 +467,39 @@ SCENES = {
     "split": ("Split screen. Top: a white stick figure skips rope every day on a gold block that barely grows for months, then rises into a tall glowing pillar. "
               "Bottom: a figure on a couch scrolls a phone and slowly slumps. A day counter between them climbs to 365. At the end the gold light reaches the bottom figure, who puts the phone down and stands up.",
               [("open", 4, "both get the same day"), ("mid1", 5, "months in, no visible difference"), ("mid2", 5, "still nothing to see"),
-               ("pay", 4, "the moment everyone can see it"), ("end", 5, "kind, to the viewer: start")])}
+               ("pay", 4, "the moment everyone can see it"), ("end", 5, "kind, to the viewer: start")]),
+    "bridge": ("A white stick figure stands at the edge of a cliff with a deep dark gap ahead. He lays one glowing plank at a time and steps onto it. "
+               "One plank breaks and falls into the dark; he lays another. He reaches the other side, and the camera pulls back on the whole glowing bridge with other people now crossing it. A counter counts the planks.",
+               [("open", 5, "at the edge, before the first plank"), ("lay", 5, "the first plank goes down"), ("break", 4, "a plank breaks and falls"),
+                ("again", 4, "he lays another one"), ("end", 6, "the payoff over the whole bridge with others crossing")]),
+    "kite": ("A white stick figure runs across a dark field pulling a kite on a string. It lifts, wobbles and crashes to the ground. He runs again; it crashes again. "
+             "Try after try, faster. Then the wind catches it: the kite climbs high, glowing, and he stands still holding the string. A counter counts the tries.",
+             [("open", 4, "he starts running with the kite"), ("crash", 3, "the kite crashes"), ("again", 5, "try after try"),
+              ("wind", 4, "the wind finally holds it"), ("end", 6, "the payoff: the kite glowing high")]),
+    "doors": ("A long dark wall of closed doors. A white stick figure knocks on one door; nothing. He walks to the next and knocks; nothing. "
+              "Faster and faster, door after door, a counter climbs. Finally one door opens and warm light floods out; he walks into it.",
+              [("open", 4, "the first knock"), ("first", 3, "the first door stays shut"), ("many", 6, "door after door, faster"),
+               ("still", 4, "the last knock, almost giving up"), ("end", 6, "the payoff: one door opens")]),
+    "rain": ("Heavy rain, wind and lightning in the dark. A white stick figure walks with his head down; people with umbrellas walk past the other way. "
+             "A day counter climbs. The rain thins, the clouds part, warm light floods the ground and he lifts his head.",
+             [("open", 5, "walking in the rain"), ("storm", 5, "the worst of the storm, lightning"), ("others", 5, "others go the other way"),
+              ("thin", 4, "the rain starts to thin"), ("end", 6, "the payoff in the light")]),
+    "mountain": ("Night. A small white stick figure climbs a zigzag path up a huge dark mountain; every step leaves the path glowing behind him. A counter counts the meters. "
+                 "He stops, hands on knees, then keeps going. At the top the camera pulls back on the whole mountain with his glowing trail, and dawn lights the sky.",
+                 [("open", 5, "the start, top out of sight"), ("climb", 5, "climbing step by step"), ("rest", 4, "he stops, hands on knees"),
+                  ("on", 4, "he keeps going"), ("end", 6, "the payoff: the whole glowing trail at dawn")]),
+    "run": ("A race in the dark. A white stick figure trips at the start and falls to his knees while everyone runs ahead. He gets up and keeps running. "
+            "One by one the other runners stop and sit down along the track; he passes them and breaks the glowing finish tape. A counter counts the kilometres.",
+            [("open", 4, "the start, everyone fast"), ("fall", 4, "he falls at the start"), ("up", 4, "he gets up"),
+             ("pass", 6, "he passes the runners who stopped"), ("end", 5, "the payoff at the finish")]),
+    "stones": ("A white stick figure carries one stone in the dark and sets it down. A day counter speeds up as stones stack one at a time into walls, then a roof. "
+               "Warm light switches on inside the little house; he walks into the glowing doorway and other people come close.",
+               [("open", 4, "the first stone"), ("small", 5, "one stone looks like nothing"), ("days", 6, "the days speeding by, stone after stone"),
+                ("home", 4, "the house is finished"), ("end", 5, "the payoff: the lights on, others come close")]),
+    "plane": ("A white stick figure throws a paper plane; it nose-dives into the ground. He folds another and throws again; it crashes too. "
+              "The pile of crashed planes grows, faster and faster, a counter climbs. The last one glides, rises and flies away over the pile into the light, leaving a glowing trail.",
+              [("open", 4, "the first throw"), ("fall", 3, "it crashes"), ("pile", 6, "the pile of failed planes grows"),
+               ("last", 4, "the last throw"), ("end", 6, "the payoff: it flies away over the pile")])}
 
 
 def _l(i, fact):
@@ -306,7 +522,59 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
     "split": [_l("same-day", "Everyone gets the same 24 hours. What you repeat inside them decides where you are in a year."),
               _l("invisible-gains", "Daily progress is too small to see for a long time, then suddenly everyone can see it."),
               _l("start-today", "It is never too late to begin. The best day to start was a year ago; the second best is today."),
-              _l("trade-scroll", "Trading a little scrolling time for a little practice, every day, changes a whole year.")]}
+              _l("trade-scroll", "Trading a little scrolling time for a little practice, every day, changes a whole year.")],
+    "bridge": [_l("build-the-way", "Nobody hands you the way across. You build it one piece at a time."),
+               _l("broken-piece", "One piece breaking is not the end of the bridge. You lay another."),
+               _l("others-cross", "What you build for yourself often becomes the way for someone else.")],
+    "kite": [_l("into-the-wind", "Things rise against the wind, not with it."),
+             _l("crash-and-run", "Crashing is part of learning to fly something."),
+             _l("try-count", "Nobody remembers how many times it fell. They remember it flying.")],
+    "doors": [_l("one-yes", "You only need one door to open."),
+              _l("each-no", "Every closed door is one less door left to knock on."),
+              _l("keep-knocking", "Many people stop knocking right before the door that would have opened.")],
+    "rain": [_l("storms-pass", "Hard seasons end, even when it feels like they will not."),
+             _l("walk-anyway", "You do not have to feel ready to keep walking."),
+             _l("alone-stretch", "Some stretches you walk while others turn back, and that is okay.")],
+    "mountain": [_l("look-back", "Look back sometimes. You have climbed further than you think."),
+                 _l("rest-not-quit", "Resting is not the same as quitting."),
+                 _l("next-step-only", "You do not need to see the top. You need to see the next step.")],
+    "run": [_l("bad-start", "A bad start decides nothing about the finish."),
+            _l("finish-slow", "Finishing slowly beats stopping early."),
+            _l("own-race", "Other people stopping does not decide your race.")],
+    "stones": [_l("one-a-day", "Big things are often small things done every day for a long time."),
+               _l("small-counts", "Nothing you add every day is too small to count."),
+               _l("shelter", "What you build slowly can end up sheltering more people than you.")],
+    "plane": [_l("pile-of-tries", "Every failed try is part of the one that works."),
+              _l("adjust", "Each try teaches you something the last one could not."),
+              _l("fly-once", "It does not have to work every time. It has to work once.")]}
+
+# ---- the look: every film gets its own light colour, background and figure, never the same as the last ones
+PALS = ["gold", "ember", "teal", "rose", "ice", "emerald", "violet"]
+BGS = ["black", "navy", "plum", "umber", "forest"]
+FIGS = ["he", "she"]
+
+
+def pick_look(old: list, seed: int, scene: str = "") -> dict:
+    """old = earlier film log entries (newest last). The colour is not one of the last 4 films' nor the one this picture had
+    on its last 2 showings; the background is not the last 2 films'."""
+    import random
+    rng = random.Random(seed * 7919 + 13)
+    seen = [x.get("look") or {} for x in old[-4:]]
+    mine = [(x.get("look") or {}).get("pal") for x in old if scene and x.get("place") == scene][-2:]
+    used = {(x.get("place"), (x.get("look") or {}).get("pal"), (x.get("look") or {}).get("bg"), (x.get("look") or {}).get("fig")) for x in old}
+    for _ in range(40):           # never a picture + look combination that has already gone out
+        pal = rng.choice([p for p in PALS if p not in {l.get("pal") for l in seen} | set(mine)] or PALS)
+        bg = rng.choice([b for b in BGS if b not in {l.get("bg") for l in seen[-2:]}] or BGS)
+        fig = rng.choice(FIGS)
+        if (scene, pal, bg, fig) not in used:
+            break
+    return {"pal": pal, "bg": bg, "fig": fig}
+
+
+def as_she(text: str) -> str:
+    for a, b in (("He ", "She "), (" he ", " she "), (" his ", " her "), (" him ", " her "), (" him.", " her."), (" him,", " her,"), ("His ", "Her "), (" himself", " herself")):
+        text = text.replace(a, b)
+    return text
 
 
 def write(ask, tries: int = 5) -> dict:
@@ -317,7 +585,8 @@ def write(ask, tries: int = 5) -> dict:
     from . import writer
     old = [x for x in writer._log() if x["brand"] == "mot" and x.get("format") == "film"]
     last = {sc: max((i for i, x in enumerate(old) if x.get("shape") == sc), default=-1) for sc in SCENES}
-    scene = min(SCENES, key=lambda k: (last[k], k))      # the scene shown longest ago
+    oldest = sorted(SCENES, key=lambda k: (last[k], k))[:3]      # of the 3 films shown longest ago, a random one: no fixed order
+    scene = random.Random(len(old) * 31 + 7).choice(oldest) if all(last[k] >= 0 for k in oldest) else oldest[0]
     used = [x.get("lesson") for x in old[-30:]]
     lessons = [l for l in writer.LESSONS["mot"] if l["id"] not in used] or list(writer.LESSONS["mot"])
     own = [l for l in FITS[scene] if l["id"] not in used] or FITS[scene]
@@ -328,6 +597,9 @@ def write(ask, tries: int = 5) -> dict:
         pick = [bl] + [l for l in pick if l["id"] != bl["id"]][:5]
     said = {x.get("words_said", "") for x in old}
     pic, slots = SCENES[scene]
+    look = pick_look(old, len(old), scene)
+    if look["fig"] == "she":
+        pic = as_she(pic)
     STR = {"type": "STRING"}
     schema = {"type": "OBJECT", "required": ["lesson", "title", "description", "tags", "words"], "propertyOrdering": ["lesson", "words", "title", "description", "tags"],
               "properties": {"lesson": {"type": "STRING", "enum": [l["id"] for l in pick]}, "title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR},
@@ -383,10 +655,10 @@ OTHER RULES
         except (ValueError, KeyError, TypeError) as e:
             problems = str(e)[:300]
             continue
-        return _brief(_episode(r, w, pick, scene, marks), br)
+        return _brief(_episode(r, w, pick, scene, marks, look), br)
     if best:      # no draft reached A+; the best one 7+ still goes out (the channel never goes dark), marked in the log
         print(f"mot film: below A+ after {tries} tries, using the best {best[2]}", flush=True)
-        return {**_brief(_episode(best[0], best[1], pick, scene, best[2]), br), "below_a_plus": True}
+        return {**_brief(_episode(best[0], best[1], pick, scene, best[2], look), br), "below_a_plus": True}
     raise RuntimeError(f"no film words after {tries} tries: {problems}")
 
 
@@ -509,14 +781,15 @@ def _brief(ep: dict, br: dict | None) -> dict:
     return ep
 
 
-def _episode(r: dict, w: dict, pick: list, scene: str, marks: dict) -> dict:
+def _episode(r: dict, w: dict, pick: list, scene: str, marks: dict, look: dict | None = None) -> dict:
         lesson = next((l for l in pick if l["id"] == r["lesson"]), pick[0])
         words = " / ".join(w.values())
         slug = re.sub(r"[^a-z0-9]+", "-", r["title"].lower()).strip("-")[:60]
         return {"slug": slug, "title": r["title"].strip(), "plot": f"{scene} film: {words}", "summary": lesson["fact"], "description": r["description"].strip() + "\n\nSave this for the day you need it.",
-                "tags": [str(x).strip("#").lower() for x in r.get("tags", [])][:5] or ["motivation"], "brand": "mot", "hook": "", "people": {"a": {"name": "He"}},
+                "tags": [str(x).strip("#").lower() for x in r.get("tags", [])][:5] or ["motivation"], "brand": "mot", "hook": "", "people": {"a": {"name": "She" if (look or {}).get("fig") == "she" else "He"}}, "look": look or {},
                 "lines": [{"who": "narr", "text": words, "view": "film", "items": []}], "film": {"scene": scene}, "words": w, "sources": [], "words_said": words,
-                "ingredients": {"format": "film", "lesson": lesson["id"], "shape": scene, "opener": "dark", "cast": "he", "place": scene, "words_said": words}, "editor": marks}
+                "ingredients": {"format": "film", "lesson": lesson["id"], "shape": scene, "opener": "dark", "cast": (look or {}).get("fig", "he"), "place": scene,
+                                "look": look or {}, "words_said": words}, "editor": marks}
 
 
 # ------------------------------------------------------------------ quality gate on the FINISHED film (owner 2026-12-23: "add a quality measure")
