@@ -7,7 +7,7 @@
   "approve_code": "ABAAF4",
   "created": "2026-12-23T07:01:58",
   "given_script": false,
-  "updated": "2026-12-23T17:06:34",
+  "updated": "2026-12-28T00:44:54",
   "title": "HDPE Melt Flow for Blow Molding",
   "summary": "High-density polyethylene blow molding requires a low melt flow index to prevent parison sag.",
   "sources": [
@@ -94,5 +94,7 @@
   "ig_media_id": "17991988721886349",
   "ig_url": "https://www.instagram.com/reel/DhTqPu6qFaa/",
   "fb_video_id": "1903657870787497",
-  "fb_url": "https://www.facebook.com/reel/1903657870787497"
+  "fb_url": "https://www.facebook.com/reel/1903657870787497",
+  "views_72h": 23,
+  "slot": "17:00"
 }

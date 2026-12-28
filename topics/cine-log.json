@@ -2749,5 +2749,34 @@
 "zoom",
 "cut"
 ]
+},
+{
+"brand": "cpf",
+"slug": "how-to-read-a-resin-coa-and-why-it-differs-from-a-tds",
+"cam": [
+"crane_down",
+"crane_up",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"orbit",
+"crash",
+"crane_up",
+"zoom_in",
+"crane_up",
+"dolly_out"
+],
+"tr": [
+"wipe",
+"cut",
+"wipe",
+"cut",
+"wipe",
+"flash",
+"wipe",
+"cut",
+"dissolve",
+"iris"
+]
 }
 ]
