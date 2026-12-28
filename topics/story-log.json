@@ -6275,5 +6275,119 @@
 "which",
 "you"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-28",
+"title": "The math behind what flies",
+"slug": "the-math-behind-what-flies",
+"plot": "kite film: Your quiet work today. / Nobody sees this. / Every fall disappears. / The sky opens. / Who will remember the tries?",
+"format": "film",
+"lesson": "try-count",
+"shape": "kite",
+"opener": "dark",
+"cast": "she",
+"place": "kite",
+"look": {
+"pal": "ice",
+"bg": "plum",
+"fig": "she"
+},
+"words_said": "Your quiet work today. / Nobody sees this. / Every fall disappears. / The sky opens. / Who will remember the tries?",
+"names": [
+"She"
+],
+"plot_words": [
+"disappears",
+"every",
+"fall",
+"film",
+"kite",
+"nobody",
+"opens",
+"quiet",
+"remember",
+"sees",
+"sky",
+"today",
+"tries",
+"will",
+"work",
+"your"
+],
+"text_words": [
+"disappears",
+"every",
+"fall",
+"nobody",
+"opens",
+"quiet",
+"remember",
+"sees",
+"sky",
+"today",
+"tries",
+"will",
+"work",
+"your"
+]
+},
+{
+"brand": "mot",
+"date": "2026-12-28",
+"title": "When your legs just stop",
+"slug": "when-your-legs-just-stop",
+"plot": "mountain film: Your heavy day waits. / The hill stays steep. / Sit for a minute. / Your legs remember. / Who needs to see you rest?",
+"format": "film",
+"lesson": "rest-not-quit",
+"shape": "mountain",
+"opener": "dark",
+"cast": "she",
+"place": "mountain",
+"look": {
+"pal": "emerald",
+"bg": "umber",
+"fig": "she"
+},
+"words_said": "Your heavy day waits. / The hill stays steep. / Sit for a minute. / Your legs remember. / Who needs to see you rest?",
+"names": [
+"She"
+],
+"plot_words": [
+"day",
+"film",
+"heavy",
+"hill",
+"legs",
+"minute",
+"mountain",
+"needs",
+"remember",
+"rest",
+"see",
+"sit",
+"stays",
+"steep",
+"waits",
+"you",
+"your"
+],
+"text_words": [
+"day",
+"heavy",
+"hill",
+"legs",
+"minute",
+"needs",
+"remember",
+"rest",
+"see",
+"sit",
+"stays",
+"steep",
+"waits",
+"you",
+"your"
+]
 }
 ]

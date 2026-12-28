@@ -1,0 +1,70 @@
+{
+ "slug": "the-math-behind-what-flies",
+ "title": "The math behind what flies",
+ "plot": "kite film: Your quiet work today. / Nobody sees this. / Every fall disappears. / The sky opens. / Who will remember the tries?",
+ "summary": "Nobody remembers how many times it fell. They remember it flying.",
+ "description": "A quiet look at how the hardest attempts fade once the work finally catches the air.\n\nSave this for the day you need it.",
+ "tags": [
+  "effort",
+  "tries",
+  "flying",
+  "private",
+  "patience"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "ice",
+  "bg": "plum",
+  "fig": "she"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your quiet work today. / Nobody sees this. / Every fall disappears. / The sky opens. / Who will remember the tries?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "kite"
+ },
+ "words": {
+  "open": "Your quiet work today.",
+  "crash": "Nobody sees this.",
+  "again": "Every fall disappears.",
+  "wind": "The sky opens.",
+  "end": "Who will remember the tries?"
+ },
+ "sources": [],
+ "words_said": "Your quiet work today. / Nobody sees this. / Every fall disappears. / The sky opens. / Who will remember the tries?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "try-count",
+  "shape": "kite",
+  "opener": "dark",
+  "cast": "she",
+  "place": "kite",
+  "look": {
+   "pal": "ice",
+   "bg": "plum",
+   "fig": "she"
+  },
+  "words_said": "Your quiet work today. / Nobody sees this. / Every fall disappears. / The sky opens. / Who will remember the tries?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 8,
+  "fresh": 7,
+  "turn": 8,
+  "hook": 8,
+  "tension": 8,
+  "reply": 8
+ },
+ "below_a_plus": true
+}
