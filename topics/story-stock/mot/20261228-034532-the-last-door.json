@@ -1,0 +1,69 @@
+{
+ "slug": "the-last-door",
+ "title": "The last door",
+ "plot": "doors film: You know that door. / It stayed shut. / You tried dozens more. / Almost stopped. / Which knock let the light in?",
+ "summary": "Many people stop knocking right before the door that would have opened.",
+ "description": "A quiet look at how close you might be to the one that opens.\n\nSave this for the day you need it.",
+ "tags": [
+  "doors",
+  "knock",
+  "light",
+  "try",
+  "close"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "gold",
+  "bg": "navy",
+  "fig": "she"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You know that door. / It stayed shut. / You tried dozens more. / Almost stopped. / Which knock let the light in?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "doors"
+ },
+ "words": {
+  "open": "You know that door.",
+  "first": "It stayed shut.",
+  "many": "You tried dozens more.",
+  "still": "Almost stopped.",
+  "end": "Which knock let the light in?"
+ },
+ "sources": [],
+ "words_said": "You know that door. / It stayed shut. / You tried dozens more. / Almost stopped. / Which knock let the light in?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "keep-knocking",
+  "shape": "doors",
+  "opener": "dark",
+  "cast": "she",
+  "place": "doors",
+  "look": {
+   "pal": "gold",
+   "bg": "navy",
+   "fig": "she"
+  },
+  "words_said": "You know that door. / It stayed shut. / You tried dozens more. / Almost stopped. / Which knock let the light in?"
+ },
+ "editor": {
+  "send": 9,
+  "fits": 10,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 9,
+  "tension": 9,
+  "reply": 10
+ }
+}

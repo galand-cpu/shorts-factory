@@ -6219,5 +6219,61 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-28",
+"title": "The last door",
+"slug": "the-last-door",
+"plot": "doors film: You know that door. / It stayed shut. / You tried dozens more. / Almost stopped. / Which knock let the light in?",
+"format": "film",
+"lesson": "keep-knocking",
+"shape": "doors",
+"opener": "dark",
+"cast": "she",
+"place": "doors",
+"look": {
+"pal": "gold",
+"bg": "navy",
+"fig": "she"
+},
+"words_said": "You know that door. / It stayed shut. / You tried dozens more. / Almost stopped. / Which knock let the light in?",
+"names": [
+"She"
+],
+"plot_words": [
+"almost",
+"door",
+"doors",
+"dozens",
+"film",
+"knock",
+"know",
+"let",
+"light",
+"more",
+"shut",
+"stayed",
+"stopped",
+"tried",
+"which",
+"you"
+],
+"text_words": [
+"almost",
+"door",
+"dozens",
+"knock",
+"know",
+"let",
+"light",
+"more",
+"shut",
+"stayed",
+"stopped",
+"tried",
+"which",
+"you"
+]
 }
 ]
