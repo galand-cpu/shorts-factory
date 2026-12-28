@@ -3154,5 +3154,30 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "ntm",
+"slug": "why-you-spot-snakes-so-fast",
+"cam": [
+"crash",
+"truck",
+"crane_up",
+"truck",
+"handheld",
+"orbit",
+"truck",
+"pull_reveal",
+"handheld"
+],
+"tr": [
+"wipe",
+"slide",
+"wipe",
+"dissolve",
+"wipe",
+"slide",
+"iris",
+"dissolve"
+]
 }
 ]

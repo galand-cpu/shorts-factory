@@ -1,0 +1,313 @@
+{
+  "title": "Why You Spot Snakes So Fast",
+  "description": "Adults and young children find a snake in pictures faster than a flower. Discover why your brain evolved an ancient survival alarm.",
+  "tags": [
+    "psychology",
+    "science",
+    "notice the mind",
+    "evolution",
+    "attention"
+  ],
+  "hook": "Spotting snakes faster than flowers",
+  "plot": "You spot a snake in a picture before a flower because your brain is wired for ancient survival threats.",
+  "people": {
+    "a": {
+      "name": "Sam",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Alex",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": true,
+      "hair": "bun",
+      "hair_color": 4,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "green"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Spot a hidden snake here in under 1 second.",
+      "how": "calm, curious",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "snake",
+        "flower"
+      ],
+      "big": "Find the snake",
+      "pick": 0,
+      "place": "classroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Most people assume colorful flowers catch our eyes just as fast.",
+      "how": "dry",
+      "pause": 0.5,
+      "view": "two",
+      "items": [],
+      "faces": {
+        "a": "bored",
+        "b": "shocked"
+      },
+      "hat": "none",
+      "place": "classroom",
+      "slow": false,
+      "typing": false
+    },
+    {
+      "who": "narr",
+      "text": "That is called the snake detection effect.",
+      "how": "clear",
+      "pause": 0.3,
+      "view": "title",
+      "items": [
+        "snake found fast",
+        "old survival alarm"
+      ],
+      "big": "Snake Detection Effect",
+      "hat": "none",
+      "place": "classroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Adults and young children find a snake in pictures faster than a flower.",
+      "how": "steady",
+      "pause": 0.5,
+      "view": "cards",
+      "items": [
+        "snake found first",
+        "flower takes longer"
+      ],
+      "big": "Faster Target",
+      "hat": "none",
+      "place": "classroom",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "bored"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "I skipped the flower entirely. Too leafy.",
+      "how": "panicked",
+      "pause": 0.2,
+      "view": "brain",
+      "items": [],
+      "hat": "helmet",
+      "place": "control",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Researchers think this reflects an old survival alarm in our visual system.",
+      "how": "knowing",
+      "pause": 0.4,
+      "view": "head",
+      "items": [
+        "visual scan",
+        "threat alert"
+      ],
+      "hat": "none",
+      "place": "classroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Primate evolution favored brains that spotted hidden predators before anything else.",
+      "how": "thoughtful",
+      "pause": 0.4,
+      "view": "wild",
+      "items": [
+        "ancient forest alert"
+      ],
+      "big": "Primate Vision",
+      "hat": "none",
+      "place": "park",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "So when a twig on the path makes you jump, remember your ancient ancestors are driving.",
+      "how": "kind",
+      "pause": 0.5,
+      "view": "check",
+      "items": [
+        "ok: twig is safe",
+        "ok: brain did its job"
+      ],
+      "big": "False Alarm",
+      "hat": "none",
+      "place": "classroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "It was just a harmless stick. I am exhausted.",
+      "how": "relieved",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "hat": "none",
+      "place": "classroom",
+      "prop": "coffee",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    }
+  ],
+  "slug": "why-you-spot-snakes-so-fast",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 7,
+    "pictures": 8,
+    "fix": "Specify what to do about it in the end to satisfy the explainer requirement, and make the flower contrast come right after the snake challenge."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 3,
+  "ingredients": {
+    "format": "why",
+    "lesson": "snake-detection",
+    "shape": "HEIST: the hero and the brain plan something ordinary like a bank robbery; it goes wrong for a psychological reason.",
+    "opener": "start with what people believe about this",
+    "cast": "siblings",
+    "place": "shop"
+  },
+  "lesson": {
+    "id": "snake-detection",
+    "name": "Spotting snakes",
+    "fact": "Adults and even young children find a snake in a set of pictures faster than a flower or frog, which researchers think reflects an old survival alarm.",
+    "source": "LoBue & DeLoache 2008",
+    "cat": "evolutionary"
+  },
+  "summary": "You spot a snake in a picture before a flower because your brain is wired for ancient survival threats.",
+  "sources": [
+    "LoBue & DeLoache 2008"
+  ],
+  "writer_tries": 7,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "iris",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}
