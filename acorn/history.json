@@ -38,5 +38,25 @@
    "wrong": "",
    "fix": "Ensure all interactive viewer cards match the spoken narration precisely. Add one more repetition of the exact snow formation fact during the final scene to reinforce learning."
   }
+ },
+ {
+  "for": "2026-12-28 17",
+  "publish_at": "2026-12-28T22:00:00Z",
+  "youtube": "iV4CuIuTgnM",
+  "short": "IYU3bnu7sBc",
+  "short_at": "2026-12-29T00:00:00Z",
+  "title": "Otis and the Sunny Shadows",
+  "lesson": "shadows",
+  "lead": "Otis",
+  "place": "meadow",
+  "editor": {
+   "story": 9.0,
+   "fun": 9.0,
+   "kids": 10.0,
+   "learn": 9.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Remove card tags that mislabel items, such as labeling flowers or circles as acorns. Ensure card tags strictly match the surrounding spoken text."
+  }
  }
 ]
