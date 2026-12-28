@@ -6451,5 +6451,65 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-28",
+"title": "When the dark stays too long",
+"slug": "when-the-dark-stays-too-long",
+"plot": "rain film: Your own private winter. / Every reason to turn. / They all went back. / The grey lifts. / Did you almost stop?",
+"format": "film",
+"lesson": "storms-pass",
+"shape": "rain",
+"opener": "dark",
+"cast": "he",
+"place": "rain",
+"look": {
+"pal": "teal",
+"bg": "black",
+"fig": "he"
+},
+"words_said": "Your own private winter. / Every reason to turn. / They all went back. / The grey lifts. / Did you almost stop?",
+"names": [
+"He"
+],
+"plot_words": [
+"all",
+"almost",
+"back",
+"did",
+"every",
+"film",
+"grey",
+"lifts",
+"own",
+"private",
+"rain",
+"reason",
+"stop",
+"turn",
+"went",
+"winter",
+"you",
+"your"
+],
+"text_words": [
+"all",
+"almost",
+"back",
+"did",
+"every",
+"grey",
+"lifts",
+"own",
+"private",
+"reason",
+"stop",
+"turn",
+"went",
+"winter",
+"you",
+"your"
+]
 }
 ]
