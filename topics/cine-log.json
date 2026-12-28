@@ -2775,5 +2775,36 @@
 "iris",
 "dissolve"
 ]
+},
+{
+"brand": "tmrw",
+"slug": "why-quantum-computers-won-t-replace-your-laptop",
+"cam": [
+"crane_down",
+"orbit",
+"push_detail",
+"zoom_in",
+"crash",
+"zoom_in",
+"orbit",
+"push_detail",
+"zoom_in",
+"handheld",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"iris",
+"whip",
+"iris",
+"flash",
+"whip",
+"iris",
+"whip",
+"iris",
+"smash",
+"dissolve",
+"iris"
+]
 }
 ]
