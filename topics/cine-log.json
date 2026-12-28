@@ -2751,28 +2751,29 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "how-ai-learns-millions-of-hidden-patterns",
+"brand": "ntm",
+"slug": "the-3-second-favor-trick",
 "cam": [
 "crash",
-"zoom_in",
+"dolly_in",
+"drift",
 "orbit",
-"zoom_in",
-"orbit",
-"handheld",
-"zoom_in",
-"pull_reveal",
-"dolly_out"
+"drift",
+"truck",
+"crane_up",
+"crane_up",
+"dolly_out",
+"drift"
 ],
 "tr": [
 "iris",
-"whip",
-"iris",
-"whip",
-"smash",
-"iris",
+"slide",
+"wipe",
 "dissolve",
-"iris"
+"iris",
+"slide",
+"iris",
+"dissolve"
 ]
 }
 ]
