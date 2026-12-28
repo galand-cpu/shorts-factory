@@ -8,7 +8,7 @@
   "created": "2026-12-28T01:06:17",
   "given_script": true,
   "ideaId": "story-the-3-second-favor-trick",
-  "updated": "2026-12-28T01:27:06",
+  "updated": "2026-12-28T07:09:51",
   "title": "The 3-Second Favor Trick",
   "summary": "The viewer learns that performing a small favor for someone actually increases their liking of that person, a phenomenon called the Ben Franklin effect, demonstrated through restaurant and daily life examples.",
   "sources": [
@@ -28,10 +28,76 @@
   "privacy": "private",
   "publish_at": "2026-12-28T12:00:00Z",
   "ig_due": "2026-12-28T12:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-28T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "52232514479"
+  "media_run": "52232514479",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "4222440554715903",
+        "title": "Christmas Cheer",
+        "artist": "Mandy Madison",
+        "url": "https://www.instagram.com/reels/audio/4222440554715903/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "2260124787862624",
+        "title": "Funny Screaming Santa Is Coming shorts",
+        "artist": "Con Ech Xanh",
+        "url": "https://www.instagram.com/reels/audio/2260124787862624/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "675991622951253",
+        "title": "Back In Black",
+        "artist": "AC/DC",
+        "url": "https://www.instagram.com/reels/audio/675991622951253/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": true,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "33 fitting tracks for a 32 s voice video, mood 'curious, calm, a little playful'"
+  },
+  "ig_media_id": "18024349700952867",
+  "ig_url": "https://www.instagram.com/reel/Dhfd9F6NwX-/",
+  "fb_video_id": "3215440391977762",
+  "fb_url": "https://www.facebook.com/reel/3215440391977762"
 }
