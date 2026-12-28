@@ -1,0 +1,1495 @@
+{
+  "title": "Why AI Coding Assistants Are Rewriting Software Development",
+  "description": "Discover how artificial intelligence is transforming programmers into system architects. Learn how tools like Copilot accelerate development while introducing new challenges. Explore the future of writing code and building digital systems.",
+  "tags": [
+    "coding",
+    "artificial",
+    "intelligence",
+    "software",
+    "programming",
+    "github",
+    "copilot",
+    "future"
+  ],
+  "lines": [
+    {
+      "text": "You can now write code up to 55 percent faster using artificial intelligence assistants.",
+      "view": "stat",
+      "items": [
+        "55%",
+        "faster coding tasks reported"
+      ],
+      "chapter": "The 55 Percent Speed Shift",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "GitHub measured this exact speed shift across professional developers back in 2022.",
+      "view": "title",
+      "items": [
+        "GitHub measured this exact speed shift"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are watching the fundamental nature of building software transform right before your eyes.",
+      "view": "network",
+      "items": [
+        "Software engineering transforming now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your daily routine as a creator is no longer about remembering complex syntax rules.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Syntax is fading away"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, your role is rapidly shifting toward acting as the main system architect.",
+      "view": "hospital",
+      "items": [
+        "Directing complex logic flows"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feed the neural network a prompt, and watch entire functions generate instantly.",
+      "view": "lab",
+      "items": [
+        "Instant code generation in lab"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The machine handles the repetitive boilerplate while you focus on the big picture.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "Automation handles boilerplate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You design the blueprint of the application while artificial intelligence fills the gaps.",
+      "view": "title",
+      "items": [
+        "You design the blueprint of the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This massive acceleration completely changes what a single human engineer can achieve.",
+      "view": "scale",
+      "items": [
+        "Manual Coding",
+        "AI Assisted",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder if this speed increase removes the need for human programmers entirely.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Are humans still needed?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stanford University researchers discovered a critical catch hidden inside this generated code.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Hidden security risks discovered"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Unreviewed artificial intelligence outputs can occasionally introduce subtle security vulnerabilities into your projects.",
+      "view": "hospital",
+      "items": [
+        "Vulnerabilities hiding in the system"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You cannot simply trust every single line the algorithm produces without careful checks.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Verification remains essential"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your responsibility now includes rigorous security reviews alongside high-level system design.",
+      "view": "steps",
+      "items": [
+        "chip|Prompt AI",
+        "search|Review Code",
+        "check|Deploy Securely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You stand at the exact boundary between traditional programming and automated architecture.",
+      "view": "globe",
+      "items": [
+        "Global software evolution happening"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What does this unprecedented acceleration mean for the ultimate future of human developers?",
+      "view": "question",
+      "items": [
+        "What comes next for developers?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of remembering every single command, you now orchestrate massive digital systems.",
+      "view": "network",
+      "items": [
+        "orchestrating massive digital systems"
+      ],
+      "chapter": "From Typing to Architecture",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your keyboard is no longer a tool for manual syntax typing.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "no more manual typing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You guide the intelligence that builds the inner core.",
+      "view": "title",
+      "items": [
+        "You guide the intelligence that builds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "AI handles the tedious boilerplate code while you focus on the big picture design.",
+      "view": "robot",
+      "items": [
+        "work",
+        "handling tedious boilerplate code"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every repetitive loop and basic function is written instantly by algorithms.",
+      "view": "title",
+      "items": [
+        "Every repetitive loop and basic function"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This transforms programmers from simple builders into high level system architects.",
+      "view": "person",
+      "items": [
+        "confident",
+        "becoming system architects"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You design the structural blueprint instead of placing every individual brick.",
+      "view": "title",
+      "items": [
+        "You design the structural blueprint instead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Software creation moves from manual craftsmanship to strategic orchestration.",
+      "view": "timeline",
+      "items": [
+        "Past|Manual typing",
+        "Now|System architecture"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How reliable is the code that these artificial minds generate for us?",
+      "view": "question",
+      "items": [
+        "How reliable is AI code?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Studies indicate that AI-generated code can occasionally introduce subtle security vulnerabilities if left unreviewed.",
+      "view": "lab",
+      "items": [
+        "subtle security vulnerabilities found"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stanford University researchers discovered hidden flaws inside automated outputs.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "hidden flaws in output"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your watchful eye remains the ultimate defense against unseen digital errors.",
+      "view": "scale",
+      "items": [
+        "AI Generation",
+        "Human Review",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You direct the entire process from a place of deep technological understanding.",
+      "view": "globe",
+      "items": [
+        "directing global technology"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The entire landscape of modern software development is shifting beneath your feet.",
+      "view": "road",
+      "items": [
+        "self",
+        "landscape shifting rapidly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Prepare for the next evolution in human capability.",
+      "view": "steps",
+      "items": [
+        "chip|Logic",
+        "gear|Design",
+        "rocket|Future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stanford University studies from 2023 reveal a quiet danger hiding inside generated code.",
+      "view": "lab",
+      "items": [
+        "analyzing security flaws in code"
+      ],
+      "chapter": "The Hidden Vulnerability Risk",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might invite invisible bugs straight into your project without noticing them.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Where did this security flaw come from?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Automated assistants build solutions fast, but they miss deep structural logic flaws.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Writing syntax quickly without deep reasoning."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tiny vulnerabilities slip past standard tests and grow into massive security disasters.",
+      "view": "title",
+      "items": [
+        "Tiny vulnerabilities slip past standard test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Entire software architectures can collapse if left completely unreviewed by human experts.",
+      "view": "network",
+      "items": [
+        "system breaking down from bad code"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Speed always demands a hidden cost that you must actively catch and fix.",
+      "view": "scale",
+      "items": [
+        "High Speed",
+        "Hidden Risk",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your critical oversight protects the entire infrastructure from unexpected digital breaches.",
+      "view": "hospital",
+      "items": [
+        "monitoring vital system health closely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Trusting machines blindly invites disaster into the core of your digital products.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Blind Trust Risk"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single line requires your careful judgment to ensure absolute safety.",
+      "view": "title",
+      "items": [
+        "Every single line requires your careful"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You transform raw machine output into resilient systems built for the future.",
+      "view": "icon",
+      "items": [
+        "star",
+        "You transform raw machine output into"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can we truly trust automated tools to build critical systems of tomorrow?",
+      "view": "question",
+      "items": [
+        "Can we trust AI with critical systems?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The answers lie deeper inside the evolution of human and machine collaboration.",
+      "view": "title",
+      "items": [
+        "The answers lie deeper inside the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Get ready to discover how next-generation workflows will redefine your daily routine.",
+      "view": "road",
+      "items": [
+        "self",
+        "Scanning the next workflow evolution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Everyday development tasks now happen at unprecedented speeds across the global tech industry.",
+      "view": "title",
+      "items": [
+        "Everyday development tasks now happen at"
+      ],
+      "chapter": "Supercharging Daily Workflow",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can prototype entire applications in hours instead of weeks.",
+      "view": "network",
+      "items": [
+        "Rapid app prototyping in real time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Debugging transforms from a lonely hunt into a collaborative dialogue with an assistant.",
+      "view": "robot",
+      "items": [
+        "talk",
+        "Let us solve this bug together"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when every person can build complex software just by asking?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Building complex software with simple words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your daily routine shifts away from tedious syntax toward pure creative design.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Creative design over syntax"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Millions of developers experience this acceleration every single day.",
+      "view": "globe",
+      "items": [
+        "Developers accelerating workflows globally"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Code editors are no longer just text files.",
+      "view": "title",
+      "items": [
+        "Code editors are no longer just"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They act as intelligent partners anticipating your next logical move.",
+      "view": "robot",
+      "items": [
+        "think",
+        "I know what you need next"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You sketch an idea in plain English and watch the logic materialize instantly.",
+      "view": "network",
+      "items": [
+        "Logic materializing from simple text"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Complex algorithms compile seamlessly while you focus on the big picture.",
+      "view": "title",
+      "items": [
+        "Complex algorithms compile seamlessly while"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Projects that once took months now take mere afternoons to validate.",
+      "view": "scale",
+      "items": [
+        "Months of work",
+        "Mere afternoons",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You command a digital workforce capable of generating thousands of lines safely.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Generating lines of code safely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet this incredible velocity demands a completely new mindset from you.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Adapting to extreme workflow speed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Speed without rigorous oversight can lead to unexpected digital fractures.",
+      "view": "road",
+      "items": [
+        "self",
+        "Scanning for hidden structural flaws"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your responsibility expands from writing code to steering entire intelligent ecosystems.",
+      "view": "title",
+      "items": [
+        "Your responsibility expands from writing cod"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The next chapter reveals how the definition of a true programmer changes forever.",
+      "view": "globe",
+      "items": [
+        "The future definition of programming"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Software creation is no longer bound by how fast your fingers can type commands.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Code flows faster than ever before."
+      ],
+      "chapter": "The Ultimate Software Future",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your creativity and architectural vision are now the primary limits of what you can build.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Vision matters most now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Embrace this powerful shift to become a faster and more effective creator.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Building the future",
+        "star"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The future belongs to those who direct the machines rather than compete with them.",
+      "view": "network",
+      "items": [
+        "Directing the digital intelligence"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are stepping into a golden era of technological invention and immense possibility.",
+      "view": "globe",
+      "items": [
+        "Global software revolution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Complex systems that once took months of tedious labor now emerge in minutes.",
+      "view": "title",
+      "items": [
+        "Complex systems that once took months"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your role is that of a grand architect designing vast digital cities.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Your role is that of a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every powerful tool requires deep responsibility and sharp human oversight.",
+      "view": "scale",
+      "items": [
+        "Speed",
+        "Security",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Never let pure velocity blind you to potential structural flaws in your creations.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Stay vigilant always"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You hold the master keys to the next generation of software innovation.",
+      "view": "title",
+      "items": [
+        "Master keys of code"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Keep learning, keep adapting, and let artificial intelligence amplify your greatest ideas.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Amplifying human potential"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The horizon of what one person can accomplish expands beyond previous limits.",
+      "view": "title",
+      "items": [
+        "The horizon of what one person"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Software development is forever transformed into a pure exercise of human imagination.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Pure human imagination"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step forward and build something extraordinary.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Ready to build",
+        "check"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe for more journeys into tomorrow.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "ai-code-generation",
+  "pillar": "AI",
+  "slug": "why-ai-coding-assistants-are-rewriting-software-development",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 71,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "ai-code-generation",
+    "place": "AI",
+    "opener": "stat",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
