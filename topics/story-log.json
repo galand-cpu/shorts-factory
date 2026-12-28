@@ -6389,5 +6389,67 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-28",
+"title": "Why the trash can is full before the win",
+"slug": "why-the-trash-can-is-full-before-the-win",
+"plot": "plane film: Your turn now. / It went wrong. / Nobody counts the missed ones. / The next one. / Which try did you almost skip?",
+"format": "film",
+"lesson": "pile-of-tries",
+"shape": "plane",
+"opener": "dark",
+"cast": "she",
+"place": "plane",
+"look": {
+"pal": "rose",
+"bg": "forest",
+"fig": "she"
+},
+"words_said": "Your turn now. / It went wrong. / Nobody counts the missed ones. / The next one. / Which try did you almost skip?",
+"names": [
+"She"
+],
+"plot_words": [
+"almost",
+"counts",
+"did",
+"film",
+"missed",
+"next",
+"nobody",
+"now",
+"one",
+"ones",
+"plane",
+"skip",
+"try",
+"turn",
+"went",
+"which",
+"wrong",
+"you",
+"your"
+],
+"text_words": [
+"almost",
+"counts",
+"did",
+"missed",
+"next",
+"nobody",
+"now",
+"one",
+"ones",
+"skip",
+"try",
+"turn",
+"went",
+"which",
+"wrong",
+"you",
+"your"
+]
 }
 ]
