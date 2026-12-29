@@ -1,0 +1,154 @@
+{
+ "title": "Why 21 Days to Build a Habit Is a Lie",
+ "lines": [
+  {
+   "text": "You have probably heard that building a new habit takes twenty one days.",
+   "view": "title",
+   "items": [
+    "Twenty One Days Lie",
+    "calendar"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That popular myth is completely wrong.",
+   "view": "icon",
+   "items": [
+    "cross",
+    "Not true"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "In a real study of ninety six people, science checked how long change actually takes.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "How long does it take?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "On average, a new daily routine took sixty six days to become automatic.",
+   "view": "stat",
+   "items": [
+    "66 days",
+    "average time to form habit"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Some people needed just eighteen days, while others took two hundred fifty four days.",
+   "view": "chart",
+   "items": [
+    "Fast|18",
+    "Average|66",
+    "Slow|254"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That is a huge range.",
+   "view": "icon",
+   "items": [
+    "hourglass",
+    "Wide range"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So do not panic if your brain fights the process.",
+   "view": "brain",
+   "items": [
+    "front",
+    "Brain fighting change"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "What happens if you slip up and miss a single day?",
+   "view": "question",
+   "items": [
+    "Missed a day?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Good news: missing just one day did not meaningfully harm habit formation.",
+   "view": "icon",
+   "items": [
+    "check",
+    "No major harm"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Perfection is never required for true progress.",
+   "view": "scale",
+   "items": [
+    "Perfection",
+    "Progress",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Give yourself grace and keep going.",
+   "view": "person",
+   "items": [
+    "happy",
+    "I can do this"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology facts.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover the real science behind building daily habits and why missing a single day will not ruin your progress. Learn how long change actually takes in your brain.",
+ "tags": [
+  "habits",
+  "psychology",
+  "science",
+  "brain",
+  "routine",
+  "growth"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "habit-66-days",
+ "pillar": "habits",
+ "slug": "why-21-days-to-build-a-habit-is-a-lie",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 7
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "habit-66-days",
+  "place": "habits",
+  "opener": "title",
+  "cast": "lab"
+ },
+ "people": {}
+}

@@ -1,0 +1,153 @@
+{
+ "title": "Why You Are Obsessed With Celebrities",
+ "lines": [
+  {
+   "text": "You feel like you actually know that celebrity you follow online.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "We are basically friends"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You watch every video, buy their merch, and care about their drama.",
+   "view": "list",
+   "items": [
+    "film|Watch every new video",
+    "bag|Buy their brand merch",
+    "chat|Care about their drama"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your brain treats this media personality like a real-life acquaintance.",
+   "view": "brain",
+   "items": [
+    "memory",
+    "Same neural circuit"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Evolution built our minds for small tribes where everyone was known.",
+   "view": "icon",
+   "items": [
+    "globe",
+    "Ancient tribal minds"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "So when you see someone daily, your wiring assumes they are in your social circle.",
+   "view": "person",
+   "items": [
+    "happy",
+    "They are in my circle"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This creates a one-sided bond called a parasocial relationship.",
+   "view": "question",
+   "items": [
+    "What is parasocial?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch: your brain pays a hidden price for this fake friendship.",
+   "view": "icon",
+   "items": [
+    "warning",
+    "The hidden cost"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It tricks your reward centers into feeling less lonely.",
+   "view": "brain",
+   "items": [
+    "reward",
+    "Tricks reward center"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You get the comfort of connection without the messy effort of real socializing.",
+   "view": "scale",
+   "items": [
+    "Fake connection",
+    "Real socializing",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It feels good, but it can stop you from building actual local friendships.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Missing real bonds"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Next time you binge an influencer, remember what your brain is falling for.",
+   "view": "title",
+   "items": [
+    "Notice your brain"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology secrets that explain your daily habits.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover the fascinating psychology behind why we form intense attachments to public figures. Learn how your ancient brain mistakes screen time for real social connection.",
+ "tags": [
+  "psychology",
+  "celebrity",
+  "brain",
+  "habits",
+  "social",
+  "mind"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "the-psychology-of-becoming-a-fan",
+ "pillar": "social life",
+ "slug": "why-you-are-obsessed-with-celebrities",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "the-psychology-of-becoming-a-fan",
+  "place": "social life",
+  "opener": "person",
+  "cast": "lab"
+ },
+ "people": {}
+}
