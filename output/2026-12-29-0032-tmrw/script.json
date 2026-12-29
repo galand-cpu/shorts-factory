@@ -1,0 +1,256 @@
+{
+  "title": "Why Data Centers Are Moving to the Ocean Floor",
+  "lines": [
+    {
+      "text": "Your next video stream might travel through a server chilling in the deep blue sea.",
+      "view": "globe",
+      "items": [
+        "Ocean data centers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Microsoft dropped a steel capsule filled with computers right onto the cold ocean floor.",
+      "view": "city",
+      "items": [
+        "green",
+        "Subsea server capsule"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Project Natick proved that icy seawater cools the humming processors naturally and fast.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Natural cooling system"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Land servers burn millions of liters of fresh water daily just to fight dangerous heat.",
+      "view": "road",
+      "items": [
+        "self",
+        "Land servers burn millions of liters"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The ocean method cuts that thirsty freshwater consumption down completely to zero.",
+      "view": "lab",
+      "items": [
+        "Zero fresh water used"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the real shocker.",
+      "view": "question",
+      "items": [
+        "Unexpected test results"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That underwater unit showed a failure rate one-eighth that of normal land facilities.",
+      "view": "title",
+      "items": [
+        "That underwater unit showed a failure"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Nitrogen inside the sealed tube stopped oxygen from rusting the delicate metal parts.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Nitrogen inside the sealed tube stopped"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Coastal cities could soon get faster internet because servers sit right next door.",
+      "view": "city",
+      "items": [
+        "day",
+        "Near coastal cities"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The deep ocean turns out to be the ultimate home for modern digital life.",
+      "view": "title",
+      "items": [
+        "The deep ocean turns out to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more daily tech secrets.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover why tech giants are sinking massive data centers into the freezing ocean depths. Learn how subsea servers save fresh water and boost reliability.",
+  "tags": [
+    "technology",
+    "servers",
+    "ocean",
+    "microsoft",
+    "future",
+    "internet"
+  ],
+  "brand": "tmrw",
+  "explain": "short",
+  "topic": "underwater-data-centers",
+  "pillar": "future cities",
+  "slug": "why-data-centers-are-moving-to-the-ocean-floor",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "underwater-data-centers",
+    "place": "future cities",
+    "opener": "globe",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
