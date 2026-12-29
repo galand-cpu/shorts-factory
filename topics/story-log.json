@@ -6770,5 +6770,59 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-29",
+"title": "Scrolling vs Skipping | The 365-Day Shift",
+"slug": "scrolling-vs-skipping-the-365-day-shift",
+"plot": "split film: You have 365 days. / Progress feels invisible. / Most choose the scroll. / It finally shows. / When do you start?",
+"format": "film",
+"lesson": "trade-scroll",
+"shape": "split",
+"opener": "dark",
+"cast": "he",
+"place": "split",
+"look": {
+"pal": "ice",
+"bg": "plum",
+"fig": "he"
+},
+"words_said": "You have 365 days. / Progress feels invisible. / Most choose the scroll. / It finally shows. / When do you start?",
+"names": [
+"He"
+],
+"plot_words": [
+"choose",
+"days",
+"feels",
+"film",
+"finally",
+"have",
+"invisible",
+"most",
+"progress",
+"scroll",
+"shows",
+"split",
+"start",
+"when",
+"you"
+],
+"text_words": [
+"choose",
+"days",
+"feels",
+"finally",
+"have",
+"invisible",
+"most",
+"progress",
+"scroll",
+"shows",
+"start",
+"when",
+"you"
+]
 }
 ]
