@@ -1,0 +1,1840 @@
+{
+  "title": "Why Getting to Mars Is So Hard",
+  "description": "Discover the incredible dangers and engineering nightmares of traveling to the Red Planet. From brutal radiation to months of isolation, we explore why this journey pushes human limits. Find out what it will truly take to survive the trip.",
+  "tags": [
+    "mars",
+    "space",
+    "astronauts",
+    "radiation",
+    "rockets",
+    "science",
+    "survival",
+    "future"
+  ],
+  "lines": [
+    {
+      "text": "You are sitting inside a metal tube, flying toward another world.",
+      "view": "title",
+      "items": [
+        "Reaching the Red Planet",
+        "rocket"
+      ],
+      "chapter": "The Brutal Reality of Launch",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "With today's rockets, a trip to Mars takes roughly six to nine months.",
+      "view": "globe",
+      "items": [
+        "Months of deep space travel"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is a very long time to be away from home.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "So far away from Earth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You cannot just pack your bags and launch whenever you feel like it.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Timing is everything"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Mars and Earth line up for efficient launches about every 26 months.",
+      "view": "globe",
+      "items": [
+        "Planetary alignment window"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Miss that narrow window, and you are stuck waiting for a very long time.",
+      "view": "timeline",
+      "items": [
+        "Now|Launch window",
+        "26 months|Next alignment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about missing your ride home.",
+      "view": "question",
+      "items": [
+        "What happens if you miss the window?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If you miss the launch, your fuel runs out and your supplies dwindle.",
+      "view": "scale",
+      "items": [
+        "Supplies",
+        "Time",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect missions to calculate every single day with absolute precision.",
+      "view": "lab",
+      "items": [
+        "Calculating exact planetary trajectories"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The sheer distance changes everything you think you know about travel.",
+      "view": "stat",
+      "items": [
+        "26",
+        "Months between optimal launch windows"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are pushing the absolute limits of human endurance.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Can we survive the trip?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every rocket launch requires a massive amount of planning.",
+      "view": "steps",
+      "items": [
+        "gear|Compute orbit",
+        "fire|Ignite engines",
+        "rocket|Escape gravity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The void of space is unforgiving to even the smallest mistakes.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "No room for error"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You look out the tiny window at the pale blue dot behind you.",
+      "view": "lab",
+      "items": [
+        "Looking back at home"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ahead of you lies months of complete isolation in the dark.",
+      "view": "title",
+      "items": [
+        "The long journey ahead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Get ready, because the invisible danger of space is waiting for you next.",
+      "view": "icon",
+      "items": [
+        "arrow",
+        "Next: Radiation danger"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "As you leave Earth behind, a silent hazard begins to build outside your hull.",
+      "view": "globe",
+      "items": [
+        "Leaving Earth orbit"
+      ],
+      "chapter": "The Invisible Danger",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Radiation exposure on a Mars mission is one of the biggest health risks for astronauts.",
+      "view": "title",
+      "items": [
+        "Radiation exposure on a Mars mission"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Down here, our planet acts like a giant shield against deadly cosmic rays.",
+      "view": "globe",
+      "items": [
+        "Earth magnetic field protection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You take for granted the invisible bubble that keeps every living cell safe every day.",
+      "view": "title",
+      "items": [
+        "You take for granted the invisible"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step into deep space, and that protection vanishes completely.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Zero space protection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "High-energy particles stream through the void from distant exploding stars.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Cosmic rays in deep space"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When these invisible bullets hit your body, they pierce right through your skin and tissues.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Invisible radiation hits your body"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Zooming in close, you can see how cosmic rays damage DNA over long periods of time.",
+      "view": "title",
+      "items": [
+        "Zooming in close, you can see"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Cell repair mechanisms work overtime, but constant bombardment creates permanent mutations.",
+      "view": "lab",
+      "items": [
+        "Cellular damage under microscope"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Over months in transit, this cumulative damage raises the risk of severe illness.",
+      "view": "title",
+      "items": [
+        "Over months in transit, this cumulative"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are racing to design heavily shielded habitats for the long journey ahead.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Designing radiation shields"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Some labs test dense water walls and thick metal layers to absorb the incoming energy.",
+      "view": "lab",
+      "items": [
+        "Testing spacecraft shielding"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Others look at storm shelters right in the center of the ship where crews can hide.",
+      "view": "icon",
+      "items": [
+        "house",
+        "Central emergency storm shelter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will these clever engineering tricks be enough to keep your DNA intact?",
+      "view": "question",
+      "items": [
+        "Will radiation shields save the crew?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Find out how you survive months of total isolation in the next chapter.",
+      "view": "icon",
+      "items": [
+        "arrow",
+        "Next: Months of isolation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Living in a cramped metal tube for up to nine months tests the human mind.",
+      "view": "title",
+      "items": [
+        "Living in a cramped metal tube"
+      ],
+      "chapter": "Months of Total Isolation",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You share a tiny space with just a few other people.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "So little space to move"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every small noise and routine becomes a massive test of patience.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Patience wears thin very fast"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Communication delay with Earth grows to twenty minutes each way.",
+      "view": "title",
+      "items": [
+        "Twenty minutes for one message"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You cannot call home for quick advice when something breaks.",
+      "view": "question",
+      "items": [
+        "What happens when nobody answers you?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When help is millions of miles away, the crew must solve every crisis alone.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Millions of miles from home"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A sudden system failure means you rely entirely on each other.",
+      "view": "two",
+      "items": [
+        "worried",
+        "worried",
+        "We have to fix this now.",
+        "I am on it, stand back."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. Psychological screening attempts to predict who can handle the void.",
+      "view": "lab",
+      "items": [
+        "Screening minds before the launch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts test future astronauts for months in extreme isolation on Earth.",
+      "view": "title",
+      "items": [
+        "Experts test future astronauts for months"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They look for hidden stress signs that could ruin a mission.",
+      "view": "icon",
+      "items": [
+        "star",
+        "They look for hidden stress signs"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "One wrong personality mix can fracture the entire team dynamics.",
+      "view": "scale",
+      "items": [
+        "Good crew",
+        "Toxic crew",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You need iron nerves to stare into the endless black every single day.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Staring into the endless black void"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will your mind stay sharp when Earth is just a tiny blue dot?",
+      "view": "globe",
+      "items": [
+        "Earth fading into the distance"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Surviving the journey is only half the battle of reaching Mars.",
+      "view": "title",
+      "items": [
+        "Surviving the journey is only half"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, you have to figure out how to fuel the return home.",
+      "view": "space",
+      "items": [
+        "earth",
+        "How do you get back home?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Carrying all the return fuel from Earth is simply too heavy for current rockets.",
+      "view": "scale",
+      "items": [
+        "Fuel from Earth",
+        "Too Heavy",
+        "right"
+      ],
+      "chapter": "Fueling the Return Home",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You cannot lift a giant gas station into space all at once.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Weight limit reached"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts explore making rocket propellant directly from Martian resources.",
+      "view": "lab",
+      "items": [
+        "Making fuel on Mars"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Extracting water ice and carbon dioxide to brew fuel on another world.",
+      "view": "title",
+      "items": [
+        "Extracting water ice and carbon dioxide"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This clever chemical trick is called in situ resource utilization.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Smart science idea"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You pull hydrogen from underground ice and carbon from the thin air.",
+      "view": "title",
+      "items": [
+        "You pull hydrogen from underground ice"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then you mix them together to cook up methane fuel.",
+      "view": "lab",
+      "items": [
+        "Cooking rocket propellant"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch: automated chemistry plants must work perfectly alone.",
+      "view": "title",
+      "items": [
+        "But here is the catch: automated"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If the fuel factory breaks down on Mars, you are stranded forever.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Stranded on a red desert"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A successful round trip depends entirely on automated chemistry labs.",
+      "view": "lab",
+      "items": [
+        "Autonomous Mars factory"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Powering these robotic refineries requires huge solar arrays or nuclear reactors.",
+      "view": "globe",
+      "items": [
+        "Powering base camp"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every drop of propellant must be brewed before human crews even arrive.",
+      "view": "timeline",
+      "items": [
+        "24 months|Brewing fuel early",
+        "Landing|Crew arrives to full tanks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are building an interstellar gas station without any local mechanics.",
+      "view": "title",
+      "items": [
+        "You are building an interstellar gas"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could automated chemistry solve the biggest logistics puzzle in space history?",
+      "view": "question",
+      "items": [
+        "Can robots brew your return ticket"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, you have to survive the most terrifying drop in the solar system.",
+      "view": "space",
+      "items": [
+        "mars",
+        "The red planet waits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You survived the long dark voyage across the silent void of space.",
+      "view": "title",
+      "items": [
+        "mars"
+      ],
+      "chapter": "Landing on the Red Planet",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now you face the red planet rushing up to meet your metal hull.",
+      "view": "globe",
+      "items": [
+        "The red planet rushing up"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The thin Martian atmosphere is your absolute worst enemy.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Thin atmosphere danger"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is far too thick to completely ignore your blazing speed.",
+      "view": "title",
+      "items": [
+        "It is far too thick to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet it is also far too thin to brake your heavy lander easily.",
+      "view": "scale",
+      "items": [
+        "Too thick",
+        "Too thin",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Parachutes alone cannot save you from slamming into the rocky dust.",
+      "view": "icon",
+      "items": [
+        "cross",
+        "Parachutes not enough"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers rely on supersonic retro-propulsion to slow down the descent.",
+      "view": "title",
+      "items": [
+        "Engineers rely on supersonic retro-propulsio"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Giant thrusters blast fire against the oncoming supersonic wind.",
+      "view": "icon",
+      "items": [
+        "fire",
+        "Blasting supersonic wind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You enter the terrifying minutes of a completely automated descent.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Zero human control allowed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Radio signals take minutes to cross the vast distance back to Earth.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Minutes of delay"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Mission control can only watch and hope your onboard computer is smart.",
+      "view": "title",
+      "items": [
+        "Mission control can only watch and"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A single tiny glitch during landing means total mission failure.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Total mission failure"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Years of human dreams smashed across the crimson desert floor.",
+      "view": "title",
+      "items": [
+        "Years of human dreams smashed across"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But if the thrusters hold and the dust settles, you have arrived.",
+      "view": "icon",
+      "items": [
+        "check",
+        "Successful arrival"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You stand on an alien world, ready for the final chapter.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Standing on an alien world"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Reaching Mars is not just a technological test, but a mirror of our limits.",
+      "view": "globe",
+      "items": [
+        "Mirror of human limits"
+      ],
+      "chapter": "The Ultimate Takeaway",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every risk we overcome unlocks a deeper understanding of our own fragility.",
+      "view": "title",
+      "items": [
+        "Every risk we overcome unlocks a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect the first crewed mission to redefine what humanity can achieve.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Redefining what humanity achieves"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What you can do today is to follow the unfolding story of our future among the stars.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Follow the future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The cosmos is vast, cold, and entirely indifferent to our ambitions.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Vast cold cosmos"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet you look up at the night sky and feel a pull that refuses to fade.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "A pull to the stars",
+        "star"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That urge to cross the void is written deep inside our history.",
+      "view": "timeline",
+      "items": [
+        "Past|Ancient steps",
+        "Now|Modern rockets",
+        "Future|Deep space"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every tool we build is a stepping stone across the endless dark.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Stepping stone"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are living in the exact moment when the species learns to leave its cradle.",
+      "view": "globe",
+      "items": [
+        "Leaving our cradle"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The obstacles are brutal, but human curiosity has always been relentless.",
+      "view": "scale",
+      "items": [
+        "Brutal obstacles",
+        "Relentless curiosity",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When the first boot prints finally press into the Martian dust, everything changes.",
+      "view": "space",
+      "items": [
+        "mars",
+        "First boot prints"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will watch from home as history is rewritten in real time.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Watching history live"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Until then, keep looking up and questioning what is possible.",
+      "view": "title",
+      "items": [
+        "Keep looking up"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The journey has only just begun.",
+      "view": "icon",
+      "items": [
+        "star",
+        "The journey has only just begun"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe for more tomorrow explained.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "mars-trip",
+  "pillar": "space",
+  "slug": "why-getting-to-mars-is-so-hard",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "mars-trip",
+    "place": "space",
+    "opener": "title",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
