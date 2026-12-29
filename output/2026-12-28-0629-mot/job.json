@@ -8,7 +8,7 @@
   "created": "2026-12-28T06:29:12",
   "given_script": true,
   "ideaId": "story-the-math-behind-what-flies",
-  "updated": "2026-12-29T07:01:34",
+  "updated": "2026-12-29T07:14:36",
   "title": "The math behind what flies",
   "summary": "Nobody remembers how many times it fell. They remember it flying.",
   "sources": [],
@@ -29,7 +29,7 @@
   "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-29T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 1,
   "media_run": "52284638292",
   "ig_audio_rec": {
@@ -95,5 +95,7 @@
     "why": "20 fitting tracks for a 19 s wordless video, mood 'emotional, rising, hopeful'"
   },
   "ig_media_id": "18158933206533936",
-  "ig_url": "https://www.instagram.com/reel/DhiB1udAGdp/"
+  "ig_url": "https://www.instagram.com/reel/DhiB1udAGdp/",
+  "fb_video_id": "1203915302573789",
+  "fb_url": "https://www.facebook.com/reel/1203915302573789"
 }
