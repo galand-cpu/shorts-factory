@@ -16,8 +16,10 @@ from . import story
 ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "topics" / "story-log.json"
 LESSONS = json.loads((ROOT / "brand" / "story" / "lessons.json").read_text(encoding="utf-8"))
-# Owner 2026-12-26: Notice the Mind teaches only these seven areas (lessons carry a "cat"); older lessons stay in the file, unused
-NTM_CATS = {"body", "dark", "behavior", "interpersonal", "self-defense", "dominance", "evolutionary"}
+# Owner 2026-12-28: Notice the Mind teaches only these seven areas (lessons carry a "cat"), MAINLY dark psychology;
+# evolutionary psychology was dropped from the list (its lessons stay in the file, unused)
+NTM_CATS = {"social", "body", "dark", "behavior", "interpersonal", "self-defense", "dominance"}
+NTM_DARK_SHARE = (3, 5)      # at least 3 of every 5 Notice the Mind videos teach dark psychology
 LESSONS["ntm"] = [l for l in LESSONS["ntm"] if l.get("cat") in NTM_CATS]
 
 SHAPES = {
@@ -218,7 +220,7 @@ def _log() -> list:
 RESEARCH = ROOT / "data" / "research"
 
 
-def researched(brand: str, old: list[dict]) -> dict | None:
+def researched(brand: str, old: list[dict], only: set | None = None) -> dict | None:
     """The oldest idea from the daily research (worker/trends/research.py) that scored 7+/10, is tied to one of this
     brand's checked facts, was not used yet, and whose fact was not taught in the last 3 videos."""
     f = RESEARCH / brand / "queue.json"
@@ -228,18 +230,34 @@ def researched(brand: str, old: list[dict]) -> dict | None:
     recent = [x.get("lesson") for x in old[-3:]]
     ids = {l["id"] for l in LESSONS.get(brand, [])}
     for q in json.loads(f.read_text(encoding="utf-8")):
-        if q["id"] not in used and q["lesson"] in ids and q["lesson"] not in recent:
+        if q["id"] not in used and q["lesson"] in ids and q["lesson"] not in recent and (only is None or q["lesson"] in only):
             return q
     return None
 
 
 def _working(brand: str) -> str:
-    """What is doing well for the pages this brand learns from, and why (worker/trends/learn.py)."""
+    """What is doing well for the pages this brand learns from, and why (worker/trends/learn.py), plus the formats
+    behind the niche's 1M+ view videos (worker/trends/breakouts.py)."""
+    out = ""
     try:
         from .trends import learn
-        return learn.lessons_text(brand)
+        out = learn.lessons_text(brand)
     except Exception:  # noqa: BLE001 - a bonus, never a reason to fail
-        return ""
+        pass
+    try:
+        from .trends import breakouts
+        out += breakouts.text(brand)
+    except Exception:  # noqa: BLE001
+        pass
+    return out
+
+
+def too_close_to_breakout(brand: str, title: str) -> str | None:
+    try:
+        from .trends import breakouts
+        return breakouts.too_close(brand, title)
+    except Exception:  # noqa: BLE001
+        return None
 
 
 def brief_text(p: dict) -> str:
@@ -260,7 +278,13 @@ def pick(brand: str, seed: int | None = None) -> dict:
         pool = [o for o in options if (o["id"] if isinstance(o, dict) else o) not in recent] or list(options)
         return rng.choice(pool)
     L = LESSONS[brand]
-    br = researched(brand, old)
+    only = None
+    if brand == "ntm":      # mainly dark psychology: every 5 videos in a row hold at least 3 dark ones (the next one counts too)
+        dark = {l["id"] for l in L if l.get("cat") == "dark"}
+        k, n = NTM_DARK_SHARE
+        only = dark if sum(x.get("lesson") in dark for x in old[-(n - 1):]) < k else {l["id"] for l in L} - dark
+        L = [l for l in L if l["id"] in only] or L
+    br = researched(brand, old, only)
     lesson = next(l for l in L if l["id"] == br["lesson"]) if br else fresh(L, "lesson", max(1, len(L) - 4))
     return {**({"brief": br} if br else {}), "format": fresh(FORMATS[brand], "format", {"mot": 4, "ntm": 6}.get(brand, 7)), "lesson": lesson, "shape": fresh(SHAPES[brand], "shape", 8), "opener": fresh(OPENERS[brand], "opener", 5),
             "cast": fresh({"ntm": CAST_NTM, "cpf": CAST_CPF, "mot": CAST_MOT}[brand], "cast", 5), "place": fresh(HIDES if brand == "mot" else sorted(story.PLACES[brand] - {"control", "stage"}), "place", 3 if brand == "mot" else 5)}
@@ -429,6 +453,8 @@ def too_similar(s: dict, brand: str) -> str:
         b = len(me_t & ot) / max(1, len(me_t | ot)) if ot else 0
         if a > .6 or b > .38:
             return f"too close to the earlier episode '{x['title']}'"
+    if (near := too_close_to_breakout(brand, s.get("title", ""))):
+        return f"the title is too close to someone else's video '{near}'"
     return ""
 
 

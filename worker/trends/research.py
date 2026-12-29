@@ -366,8 +366,8 @@ FIT = {"ntm": "a 35-50 s narrated stick-figure explainer that teaches ONE real p
 def lessons_of(page: str) -> list[dict]:
     f = TRENDS.parents[1] / "brand" / "story" / "lessons.json"
     out = (_load(f, {}) or {}).get(page, [])
-    if page == "ntm":            # owner 2026-12-26: only the seven chosen areas (see worker/writer.py NTM_CATS)
-        out = [l for l in out if l.get("cat")]
+    if page == "ntm":            # owner 2026-12-28: only the seven chosen areas (the same set as worker/writer.py NTM_CATS)
+        out = [l for l in out if l.get("cat") in {"social", "body", "dark", "behavior", "interpersonal", "self-defense", "dominance"}]
     return out
 
 
@@ -442,7 +442,18 @@ def queue(page: str, approved: list[dict]) -> list[dict]:
 
 
 def run(page: str, prof: dict, ask=None, yt=None) -> dict:
+    if yt is None and prof.get("research", {}).get("youtube"):
+        try:
+            yt = youtube_client()      # one login for the daily search and the 1M+ study
+        except Exception:  # noqa: BLE001 - collect() reports the skip
+            yt = None
     ev, log = collect(page, prof, yt)
+    if yt is not None:      # the formats behind this niche's 1M+ view videos (worker/trends/breakouts.py), every few days
+        try:
+            from . import breakouts
+            log.extend(breakouts.run(page, prof, yt, ask))
+        except Exception as e:  # noqa: BLE001 - a bonus study; the daily research goes on
+            log.append(f"1M+ study failed: {type(e).__name__}: {str(e)[:120]}")
     _save(DATA / page / "evidence" / f"{today()}.json", ev)
     hist = topic_history(page, ev)
     ide = []
