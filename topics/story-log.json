@@ -6890,5 +6890,115 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-29",
+"title": "Quiet persistence vs loud plans",
+"slug": "quiet-persistence-vs-loud-plans",
+"plot": "stones film: You have 24 hours. / One stone means nothing. / The walls go up alone. / The roof is ready. / Who shares your warmth?",
+"format": "film",
+"lesson": "shelter",
+"shape": "stones",
+"opener": "dark",
+"cast": "he",
+"place": "stones",
+"look": {
+"pal": "ice",
+"bg": "plum",
+"fig": "he"
+},
+"words_said": "You have 24 hours. / One stone means nothing. / The walls go up alone. / The roof is ready. / Who shares your warmth?",
+"names": [
+"He"
+],
+"plot_words": [
+"alone",
+"film",
+"have",
+"hours",
+"means",
+"nothing",
+"one",
+"ready",
+"roof",
+"shares",
+"stone",
+"stones",
+"walls",
+"warmth",
+"you",
+"your"
+],
+"text_words": [
+"alone",
+"have",
+"hours",
+"means",
+"nothing",
+"one",
+"ready",
+"roof",
+"shares",
+"stone",
+"walls",
+"warmth",
+"you",
+"your"
+]
+},
+{
+"brand": "mot",
+"date": "2026-12-29",
+"title": "Who builds the path?",
+"slug": "who-builds-the-path",
+"plot": "stairs film: 99% of you wait here. / Most wait for a sign first. / The price of leading. / Failure is a map. / Who is following your light?",
+"format": "film",
+"lesson": "make-the-road",
+"shape": "stairs",
+"opener": "dark",
+"cast": "he",
+"place": "stairs",
+"look": {
+"pal": "emerald",
+"bg": "umber",
+"fig": "he"
+},
+"words_said": "99% of you wait here. / Most wait for a sign first. / The price of leading. / Failure is a map. / Who is following your light?",
+"names": [
+"He"
+],
+"plot_words": [
+"failure",
+"film",
+"first",
+"following",
+"here",
+"leading",
+"light",
+"map",
+"most",
+"price",
+"sign",
+"stairs",
+"wait",
+"you",
+"your"
+],
+"text_words": [
+"failure",
+"first",
+"following",
+"here",
+"leading",
+"light",
+"map",
+"most",
+"price",
+"sign",
+"wait",
+"you",
+"your"
+]
 }
 ]
