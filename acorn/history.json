@@ -58,5 +58,25 @@
    "wrong": "",
    "fix": "Remove card tags that mislabel items, such as labeling flowers or circles as acorns. Ensure card tags strictly match the surrounding spoken text."
   }
+ },
+ {
+  "for": "2026-12-29 07",
+  "publish_at": "2026-12-29T12:00:00Z",
+  "youtube": "W78yOMaVVB0",
+  "short": "oiMb5-8K_18",
+  "short_at": "2026-12-29T14:00:00Z",
+  "title": "Bramble's Bright and Sparkling Smile",
+  "lesson": "teeth",
+  "lead": "Bramble",
+  "place": "forest",
+  "editor": {
+   "story": 8.0,
+   "fun": 8.0,
+   "kids": 9.0,
+   "learn": 9.0,
+   "characters": 8.0,
+   "wrong": "",
+   "fix": "Remove the part where characters try to clean teeth by splashing pond water, as this is ineffective and might confuse young children about proper dental hygiene."
+  }
  }
 ]
