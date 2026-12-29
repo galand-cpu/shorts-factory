@@ -80,7 +80,7 @@
    "name": "Diffusion of responsibility",
    "fact": "When many people could help, each one can feel less responsible. Asking one specific person makes help more likely.",
    "source": "Darley & Latane (1968)",
-   "cat": "behavior"
+   "cat": "social"
   },
   {
    "id": "sunk-cost",
@@ -233,7 +233,7 @@
    "name": "Familiar feels good",
    "fact": "We tend to like things more simply because we have seen them before.",
    "source": "Zajonc (1968)",
-   "cat": "interpersonal"
+   "cat": "social"
   },
   {
    "id": "endowment",
@@ -539,6 +539,55 @@
    "fact": "Big eyes, round cheeks and a big forehead make faces look cute and make adults want to care for them, in babies, puppies and cartoons.",
    "source": "Lorenz 1943; Glocker et al. 2009",
    "cat": "evolutionary"
+  },
+  {
+   "id": "asch-lines",
+   "name": "Going along with the group",
+   "fact": "In Asch's line experiments, about three in four people gave a clearly wrong answer at least once, just because the rest of the group had said it first.",
+   "source": "Asch (1956), Psychological Monographs",
+   "cat": "social"
+  },
+  {
+   "id": "social-proof",
+   "name": "Social proof",
+   "fact": "When people are unsure what to do, they copy what others around them are doing and treat it as the right choice.",
+   "source": "Cialdini (1984), Influence",
+   "cat": "social"
+  },
+  {
+   "id": "group-polarization",
+   "name": "Groups get more extreme",
+   "fact": "After discussing an issue with like-minded people, a group tends to end up with a more extreme view than its members held on their own.",
+   "source": "Myers & Lamm (1976), Psychological Bulletin",
+   "cat": "social"
+  },
+  {
+   "id": "darvo",
+   "name": "DARVO",
+   "fact": "DARVO is a pattern where someone confronted about harm they caused Denies it, Attacks the person raising it, and Reverses Victim and Offender so they appear to be the one wronged.",
+   "source": "Freyd (1997), Feminism & Psychology",
+   "cat": "dark"
+  },
+  {
+   "id": "hot-and-cold",
+   "name": "Hot and cold",
+   "fact": "Rewards that come unpredictably build stronger, harder-to-break habits than steady ones; the same on-and-off pattern of affection is linked to strong attachment to an abusive partner.",
+   "source": "Ferster & Skinner (1957); Dutton & Painter (1981), Victimology",
+   "cat": "dark"
+  },
+  {
+   "id": "silent-treatment",
+   "name": "Why the silent treatment hurts",
+   "fact": "Being left out by others activates brain areas that are also involved in the distress of physical pain, which is why being ignored is used as punishment.",
+   "source": "Eisenberger, Lieberman & Williams (2003), Science",
+   "cat": "dark"
+  },
+  {
+   "id": "fear-then-relief",
+   "name": "Fear, then relief",
+   "fact": "A sudden scare followed quickly by relief makes people noticeably more likely to agree to a request made in that moment.",
+   "source": "Dolinski & Nawrat (1998), Journal of Experimental Social Psychology",
+   "cat": "dark"
   }
  ],
  "cpf": [

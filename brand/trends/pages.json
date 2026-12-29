@@ -5,7 +5,7 @@
       "name": "Notice the Mind",
       "handle": "noticethemind",
       "niche": "psychology",
-      "sub_niche": "body language and nonverbal communication, dark psychology awareness, human behaviour analysis, interpersonal psychology, psychological self-defense, social dominance and status, evolutionary psychology",
+      "sub_niche": "MAINLY dark psychology (manipulation, deception, recognizing psychological tactics), plus social psychology, body language and nonverbal communication, human behaviour analysis, interpersonal psychology, psychological self-defense, social dominance",
       "keywords": [
         "body language psychology",
         "dark psychology",
@@ -65,13 +65,13 @@
       "attach_music": true,
       "research": {
         "youtube": [
-          "body language psychology",
-          "dark psychology awareness",
+          "dark psychology",
           "manipulation tactics psychology",
-          "human behavior psychology",
-          "social dominance psychology",
-          "evolutionary psychology facts",
-          "how to spot manipulation"
+          "how to spot manipulation",
+          "dark psychology tricks",
+          "body language psychology",
+          "social psychology experiment",
+          "social dominance psychology"
         ],
         "stackexchange": [
           "psychology"
@@ -88,10 +88,12 @@
           "Body language",
           "Nonverbal communication",
           "Deception",
-          "Evolutionary psychology",
           "Dominance hierarchy",
           "Social influence",
-          "Persuasion"
+          "Persuasion",
+          "Conformity",
+          "Bystander effect",
+          "DARVO"
         ],
         "news": [
           "psychology study behavior",

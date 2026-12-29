@@ -631,7 +631,7 @@ OTHER RULES
 - The words together tell one small story with a turn; the last one lands the lesson in fresh words.
 - No slogans or cliches (never: never give up, believe in yourself, dream big, grind, hustle, one step at a time, comfort zone, journey, champion, you got this). No exclamation marks, emoji, hashtags or quotes from famous people.
 - Kind: never shame anyone. No promises that effort guarantees success.
-- "title": max 55 characters, curious and true, not the same as any line. "description": 1-2 plain sentences. "tags": 5 single words.""".replace("{first}", slots[0][0]).replace("{last}", slots[-1][0]) + (writer.brief_text({"brief": br}).replace("ONLY the checked fact above", "ONLY the lesson " + br["lesson"] + " (pick that lesson)") if br else "") + (f"\n\nYour last version was rejected: {problems}. Write a corrected version." if problems else "")
+- "title": max 55 characters, curious and true, not the same as any line. "description": 1-2 plain sentences. "tags": 5 single words.""".replace("{first}", slots[0][0]).replace("{last}", slots[-1][0]) + (writer.brief_text({"brief": br}).replace("ONLY the checked fact above", "ONLY the lesson " + br["lesson"] + " (pick that lesson)") if br else "") + writer._working("mot") + (f"\n\nYour last version was rejected: {problems}. Write a corrected version." if problems else "")
         try:
             r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .95 if not problems else .7}}))
             w = {k: re.sub(r"\s+", " ", str(r["words"].get(k, ""))).strip() for k, _, _ in slots}
@@ -644,6 +644,8 @@ OTHER RULES
                 bad.append("these exact words were used before")
             if len(str(r.get("title", ""))) > 60 or not r.get("title"):
                 bad.append("title too long or missing")
+            if (near := writer.too_close_to_breakout("mot", str(r.get("title", "")))):
+                bad.append(f"the title is too close to someone else's video '{near}': write your own")
             if bad:
                 problems = "; ".join(bad)
                 print(f"mot film try {n + 1}: {problems}", flush=True)
