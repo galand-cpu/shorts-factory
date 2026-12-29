@@ -3210,28 +3210,34 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "when-will-flying-taxis-be-real",
+"brand": "ntm",
+"slug": "why-you-stick-to-bad-deals",
 "cam": [
 "crane_down",
-"crane_up",
-"dolly_in",
-"crane_up",
+"zoom_in",
 "crash",
-"crane_up",
 "dolly_in",
-"pull_reveal",
-"dolly_out"
+"zoom_in",
+"drift",
+"dolly_in",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"dolly_out",
+"drift"
 ],
 "tr": [
-"whip",
-"cut",
-"whip",
+"iris",
 "smash",
 "whip",
 "iris",
-"dissolve",
-"iris"
+"zoom",
+"whip",
+"zoom",
+"iris",
+"zoom",
+"iris",
+"whip"
 ]
 }
 ]
