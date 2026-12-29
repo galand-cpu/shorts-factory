@@ -1,195 +1,206 @@
 [
  {
-  "title": "The Spy's 7-Second Compliance Trick",
-  "angle": "A former Secret Service agent's technique for getting strangers to comply, reframed as a self-defense lesson so viewers can spot and block it in daily interactions.",
-  "why": "E47 reports a former Secret Service agent revealing a spy trick for getting someone to do exactly what you want; E31 shows elevated Wikipedia traffic for Manipulation (psychology), indicating current audience interest in compliance tactics.",
-  "audience": "People concerned about interpersonal influence, sales encounters, and psychological self-defense in public or professional settings.",
+  "title": "The DARVO Maneuver",
+  "angle": "Explaining the specific psychological mechanism of Deny, Attack, and Reverse Victim and Offender to help viewers identify when they are being framed as the aggressor.",
+  "why": "E40 shows a massive spike in Wikipedia views (10,900 vs 1,800 avg) and E1 has over 1.1M views on the 'Victim becomes Villain' theme.",
+  "audience": "People in toxic relationships or workplace conflicts who feel confused after an argument.",
   "hooks": [
-   "A former Secret Service agent uses a seven-second phrase to make strangers obey.",
-   "Here is how to spot it before you say yes."
+   "3 steps they use to make you the villain.",
+   "Ever feel like you're apologizing for being hurt?"
   ],
-  "story": "The video breaks down the compliance mechanism moment by moment, then shows a simple verbal counter-move that restores the viewer's autonomy.",
-  "format": "Talking-head explanation with a reenactment of the spy encounter and on-screen text for the counter-move.",
+  "story": "A walk-through of a typical DARVO sequence: from the initial denial to the moment the manipulator claims they are the actual victim.",
+  "format": "Split-screen dialogue showing the 'Manipulator's Script' vs. the 'Actual Event'.",
   "evidence": [
    {
-    "id": "E47",
-    "source": "google_news",
-    "title": "Former Secret Service agent reveals 'spy trick' for getting someone to do exactly what you want - Upworthy",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaWZvNGNsOWE1ejlGWnlTSWYwaDZwRlRLM3pLakdoUUJhVHlZUEtZM1FtdXJSaUlYTTAya2FrMUYyWS1CN0t0MEgyNGY5bU1KS1JZTE9sZzkxSXh2RnY3c2UzZnNXZ0pfcTlheE80U0NOdVN1RGZ2ZGV1RW93Qkt2Zm1mRnNHWFF0dk1IZXZVVk15Qm13MnB3NmNRNXhKNHpaYS1zZDZXamI4UGJMb1lUNG1McWlWaXdwY0g0ZWJRNlA?oc=5",
-    "date": "2026-12-26",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E31",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Manipulation (psychology)",
-    "url": "https://en.wikipedia.org/wiki/Manipulation_(psychology)",
+    "id": "E1",
+    "source": "youtube",
+    "title": "When the Victim Becomes the Villain",
+    "url": "https://www.youtube.com/watch?v=yj6tKoFGe48",
     "date": "2026-12-27",
     "metrics_verified": {
-     "views_last_7_days": 2644,
-     "daily_avg_before": 405
+     "viewCount": 1198037,
+     "likeCount": 34021,
+     "commentCount": 650
     }
    },
+   {
+    "id": "E40",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: DARVO",
+    "url": "https://en.wikipedia.org/wiki/DARVO",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 10900,
+     "daily_avg_before": 1800
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1198037,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 10,
+   "fit": 10
+  },
+  "editor_note": "High demand and perfect fit for visual role-reversal storytelling.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Emotional Value Drain",
+  "angle": "Analyzing the 'Emotional Value Trap' where one person provides all the psychological support while the other only consumes it.",
+  "why": "E2 is a high-performer with 784k views, indicating strong interest in the concept of emotional value exchange.",
+  "audience": "Empathetic 'fixers' and people who feel exhausted in their relationships.",
+  "hooks": [
+   "The 1 trap that drains your emotional energy.",
+   "Stop paying an emotional price you can't afford."
+  ],
+  "story": "Comparing the 'investment' of a supportive partner against the 'withdrawal' of a psychological consumer.",
+  "format": "Visual metaphor using a battery or bank account animation to show emotional depletion.",
+  "evidence": [
    {
     "id": "E2",
     "source": "youtube",
-    "title": "How Manipulation Really Works",
-    "url": "https://www.youtube.com/watch?v=R2ElqvCKOJ8",
+    "title": "The Emotional Value Trap",
+    "url": "https://www.youtube.com/watch?v=qC1_DhNj1rU",
     "date": "2026-12-26",
     "metrics_verified": {
-     "viewCount": 95178,
-     "likeCount": 2864,
-     "commentCount": 19
+     "viewCount": 784255,
+     "likeCount": 35611,
+     "commentCount": 279
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 95178,
+   "verified_views_in_cited_videos": 784255,
    "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews",
     "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-28",
-  "page": "ntm"
- },
- {
-  "title": "You Are Worse at Reading People Than You Think",
-  "angle": "A confidence check on nonverbal reading ability, followed by one specific gesture that reliably signals deception when the subject believes they are unobserved.",
-  "why": "E41 reports Harvard research suggesting most people overestimate their ability to read others; E33 and E32 show spikes in Wikipedia traffic for nonverbal communication and body language.",
-  "audience": "Professionals and daters who rely on reading body language and want a reality check plus a practical tell.",
-  "hooks": [
-   "You are worse at reading people than you think.",
-   "Watch this hand when someone believes no one is looking."
-  ],
-  "story": "The piece contrasts viewers' confidence in reading people with research on actual accuracy, then isolates a single leakage gesture and demonstrates how to verify it without confrontation.",
-  "format": "POV street observation clips with a narrator and slow-motion gesture breakdowns.",
-  "evidence": [
-   {
-    "id": "E41",
-    "source": "google_news",
-    "title": "Think You’re Good at Reading People? Harvard’s 7-Minute Test Says You’re Probably Wrong - Inc.com",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQlJ2aFliT2dYc0RaM2FJNFNLVWRxdFRTR1JmUnRTY2tBZHFiODNQQ2tsUnJKSU1BQ0hhaWFia3phLWNsOHdJRGRQd1g2dUhNTlZFQXAwMDQ5bmR3bjhPVGhWMVZNQkdzR1lSVHZ6ZkQtMkNpS3VZdWhxZXBjMlN2TThMMUFEUHhlY1RNal8tbDJOWUhMNExfMHFVWU1WelUycVRRZW94VTRSQXp4WTBJOGpnOGNrN1NKYU5jcXNNd2pySS1qLWRIc3kzd21ySTNtRmlN?oc=5",
-    "date": "2026-12-22",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E33",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Nonverbal communication",
-    "url": "https://en.wikipedia.org/wiki/Nonverbal_communication",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 992,
-     "daily_avg_before": 193
-    }
-   },
-   {
-    "id": "E32",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Body language",
-    "url": "https://en.wikipedia.org/wiki/Body_language",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 924,
-     "daily_avg_before": 145
-    }
-   },
-   {
-    "id": "E34",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Deception",
-    "url": "https://en.wikipedia.org/wiki/Deception",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 1124,
-     "daily_avg_before": 171
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 0,
-   "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 5,
+   "evidence": 7,
+   "fit": 7
   },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "ntm"
+  "editor_note": "No checked fact covers one-sided emotional support.",
+  "reason": "below 7: original 5"
  },
  {
-  "title": "Eight Words That Reveal a Gaslighter",
-  "angle": "A specific short phrase used in toxic relationships to extract secrets and shift blame, paired with the exact neutral response that stops the tactic.",
-  "why": "E51 highlights an eight-word phrase psychologists flag as a major relationship red flag; E24 shows a sharp Wikipedia pageview spike for Gaslighting; E5 covers dark psychological tricks in toxic relationships.",
-  "audience": "People in romantic or family relationships who want to identify covert emotional manipulation early.",
+  "title": "The Forced Apology",
+  "angle": "Revealing the tactic of shifting blame so effectively that the person who was wronged ends up apologizing to the perpetrator.",
+  "why": "E9 specifically addresses the phenomenon of being made to apologize, showing it's a targeted point of pain for viewers.",
+  "audience": "Victims of gaslighting and emotional manipulation.",
   "hooks": [
-   "Eight words can tell you if someone is gaslighting you.",
-   "Say this back and the trap closes on them, not you."
+   "Why you're apologizing for their mistake.",
+   "The 1 tactic used to make you feel guilty for nothing."
   ],
-  "story": "The video plays out the phrase in a common scenario, explains why it works psychologically, and demonstrates a calm, scripted reply that disarms the speaker.",
-  "format": "Split-screen dramatization on the left, psychological breakdown and captioned reply on the right.",
+  "story": "A POV scenario where a clear mistake by one person is twisted into a critique of the other person's 'reaction' to that mistake.",
+  "format": "POV dialogue with text overlays highlighting the 'pivot' in the conversation.",
   "evidence": [
    {
-    "id": "E51",
-    "source": "google_news",
-    "title": "The 8-Word Phrase Psychologists Say Is a Major Red Flag in a Relationship - Parade Magazine",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTV9OQ1VVamdjZS1SOVpSdGZxdERQM0xlZkNCZWszNHd0X0tvbURnM2xQYTZia1o0Q0hyS2hEZ1JXcWEwRzZid0RMdGpxWTBteFp3SzJIVkhmVEM4TVh4UTB2ZUJmbFkzOE1Pc0hzMElGQWI0OWdoVWQ1TWo4MDRfRQ?oc=5",
-    "date": "2026-12-24",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E24",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Gaslighting",
-    "url": "https://en.wikipedia.org/wiki/Gaslighting",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 5428,
-     "daily_avg_before": 863
-    }
-   },
-   {
-    "id": "E5",
+    "id": "E9",
     "source": "youtube",
-    "title": "6 Dark Psychological Tricks Used In Toxic Relationships 💔 | #darkpsychology",
-    "url": "https://www.youtube.com/watch?v=4DEaFdvlIKs",
-    "date": "2026-12-10",
+    "title": "They make you apologize",
+    "url": "https://www.youtube.com/watch?v=DPM331MXK_M",
+    "date": "2026-12-23",
     "metrics_verified": {
-     "viewCount": 73911,
-     "likeCount": 2864,
-     "commentCount": 266
+     "viewCount": 74379,
+     "likeCount": 4079,
+     "commentCount": 94
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 73911,
+   "verified_views_in_cited_videos": 74379,
    "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews",
     "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-28",
-  "page": "ntm"
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 5,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "No checked fact specifically covers forced apologies.",
+  "reason": "below 7: original 5, evidence 6"
  },
  {
-  "title": "Outrank a Narcissist Without Saying a Word",
-  "angle": "High-status nonverbal signals drawn from dominance hierarchy research that neutralize narcissistic intimidation in the moment.",
-  "why": "E27 shows a large spike in Wikipedia views for Narcissistic personality disorder; E13 addresses taking power back without fighting; E36 documents interest in dominance hierarchy.",
-  "audience": "Employees, family members, or partners dealing with narcissistic dominance who want non-confrontational self-defense.",
+  "title": "The Dependence Hook",
+  "angle": "Breaking down how manipulators create emotional dependence by alternating between devaluation and intermittent reinforcement.",
+  "why": "E14 focuses on the specific mechanism of making someone emotionally dependent, a key pillar of dark psychology.",
+  "audience": "People struggling to leave a toxic relationship or feeling 'addicted' to a partner.",
   "hooks": [
-   "Stop fighting narcissists—outrank them silently.",
-   "Your posture can end their power play before it starts."
+   "2 ways they make you feel like you need them to survive.",
+   "The secret to how they isolate your mind."
   ],
-  "story": "The clip shows a typical dominance attempt, then replaces the viewer's reactive body language with a high-status stance that changes the social dynamic.",
-  "format": "Before-and-after posture comparison with voiceover and on-screen cue labels.",
+  "story": "Explaining the cycle of creating a 'void' in the victim's self-esteem and then positioning themselves as the only source of validation.",
+  "format": "Step-by-step instructional guide on the 'Dependence Loop'.",
+  "evidence": [
+   {
+    "id": "E14",
+    "source": "youtube",
+    "title": "How Manipulators Make You Emotionally Dependent on Them?",
+    "url": "https://www.youtube.com/watch?v=CCtSaY4VdrI",
+    "date": "2026-12-23",
+    "metrics_verified": {
+     "viewCount": 24545,
+     "commentCount": 3
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 24545,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 6,
+   "evidence": 5,
+   "fit": 8
+  },
+  "editor_note": "Matches unpredictable affection and trauma bonding.",
+  "reason": "below 7: original 6, evidence 5"
+ },
+ {
+  "title": "The Dark Triad Signal",
+  "angle": "Teaching viewers how to distinguish between someone who is simply 'difficult' and someone exhibiting Dark Triad traits (Narcissism, Machiavellianism, Psychopathy).",
+  "why": "Significant interest shown in Wikipedia views for Narcissistic Personality Disorder (E27) and the Dark Triad (E29).",
+  "audience": "Professionals and partners who suspect they are dealing with a high-conflict personality.",
+  "hooks": [
+   "3 signs you're dealing with the Dark Triad.",
+   "The difference between a jerk and a predator."
+  ],
+  "story": "Contrasting a normal person's reaction to a mistake with the cold, strategic response of a Dark Triad personality.",
+  "format": "Comparison list/chart with 'Normal' vs. 'Dark Triad' behavior patterns.",
   "evidence": [
    {
     "id": "E27",
@@ -203,54 +214,6 @@
     }
    },
    {
-    "id": "E13",
-    "source": "youtube",
-    "title": "5 ways to take your power back without fighting #shortsviral #darkpsychology",
-    "url": "https://www.youtube.com/watch?v=XkkudvDdIao",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "viewCount": 20669,
-     "likeCount": 1151,
-     "commentCount": 164
-    }
-   },
-   {
-    "id": "E36",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Dominance hierarchy",
-    "url": "https://en.wikipedia.org/wiki/Dominance_hierarchy",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 1257,
-     "daily_avg_before": 183
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 20669,
-   "cited_sources": [
-    "wikipedia_pageviews",
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "ntm"
- },
- {
-  "title": "A 16th-Century Power Play in Your Inbox",
-  "angle": "A historical dark-triad manipulation tactic translated into modern digital communication, with red flags to spot in emails and texts.",
-  "why": "E29 shows elevated traffic for the Dark triad; E16 covers historical Dark Triad; E6 details Machiavellianism as decoded power psychology.",
-  "audience": "Professionals and history-minded viewers interested in recognizing long-standing manipulation patterns in modern workplace messages.",
-  "hooks": [
-   "A sixteenth-century prince's playbook is sitting in your inbox.",
-   "Here is the line that gives it away."
-  ],
-  "story": "The video connects a documented historical manipulation pattern to a present-day message format, then walks through how to reply without falling into the trap.",
-  "format": "Visual timeline mixed with screen-recorded message examples and annotation.",
-  "evidence": [
-   {
     "id": "E29",
     "source": "wikipedia_pageviews",
     "title": "Wikipedia: Dark triad",
@@ -260,225 +223,94 @@
      "views_last_7_days": 5036,
      "daily_avg_before": 861
     }
-   },
-   {
-    "id": "E16",
-    "source": "stackexchange:psychology",
-    "title": "Historical Dark Triad",
-    "url": "https://psychology.stackexchange.com/questions/31302/historical-dark-triad",
-    "date": "2026-10-25",
-    "metrics_verified": {
-     "views": 50,
-     "score": 3,
-     "answers": 0
-    }
-   },
-   {
-    "id": "E6",
-    "source": "youtube",
-    "title": "\"What exactly is Machiavellianism? (The Dark Psychology of Power 🗿, Decoded Step-by-Step)\"",
-    "url": "https://www.youtube.com/watch?v=UwpmceIUeO0",
-    "date": "2026-12-11",
-    "metrics_verified": {
-     "viewCount": 74084,
-     "likeCount": 2036,
-     "commentCount": 482
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 74084,
-   "cited_sources": [
-    "stackexchange:psychology",
-    "wikipedia_pageviews",
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "ntm"
- },
- {
-  "title": "The Silent Confidence Killer in Meetings",
-  "angle": "A subtle behavior that undermines a person's standing in group settings, plus one question that immediately resets the power balance.",
-  "why": "E30 shows a spike in Impostor syndrome views; E8 covers a silent psychology trick that destroys confidence; E13 offers ways to take power back without fighting.",
-  "audience": "Early-career professionals and meeting participants who feel sidelined and want an immediate, non-aggressive counter-move.",
-  "hooks": [
-   "Someone is stealing your confidence in meetings without raising their voice.",
-   "Ask this one question and the dynamic flips."
-  ],
-  "story": "The video identifies the quiet confidence-eroding behavior, demonstrates its effect, then models the exact question that restores the speaker's position.",
-  "format": "Office reenactment with on-screen text highlighting the behavior and the counter-question.",
-  "evidence": [
-   {
-    "id": "E30",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Impostor syndrome",
-    "url": "https://en.wikipedia.org/wiki/Impostor_syndrome",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 7546,
-     "daily_avg_before": 1665
-    }
-   },
-   {
-    "id": "E8",
-    "source": "youtube",
-    "title": "The Silent Psychology Trick That Destroys Your Confidence",
-    "url": "https://www.youtube.com/watch?v=-1ObTs2oLgU",
-    "date": "2026-12-25",
-    "metrics_verified": {
-     "viewCount": 36832,
-     "commentCount": 12
-    }
-   },
-   {
-    "id": "E13",
-    "source": "youtube",
-    "title": "5 ways to take your power back without fighting #shortsviral #darkpsychology",
-    "url": "https://www.youtube.com/watch?v=XkkudvDdIao",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "viewCount": 20669,
-     "likeCount": 1151,
-     "commentCount": 164
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 57501,
-   "cited_sources": [
-    "wikipedia_pageviews",
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "ntm"
- },
- {
-  "title": "Government Mind-Tricks Used on You Daily",
-  "angle": "A state-level information manipulation tactic simplified into an everyday conversational red flag and a personal defense.",
-  "why": "E49 and E48 describe foreign information manipulation and tactics to get inside people's heads; E37 and E38 show Wikipedia interest in social influence and persuasion.",
-  "audience": "Viewers interested in media literacy, critical thinking, and recognizing large-scale persuasion techniques in personal interactions.",
-  "hooks": [
-   "Governments use this trick to change your mind—and so can manipulators.",
-   "Spot it in a conversation and you are immune."
-  ],
-  "story": "The piece maps one propaganda technique to a smaller-scale interpersonal version, then shows how to neutralize it with a single clarifying question.",
-  "format": "Motion-graphics explainer with news-style clip inserts and a roleplay resolution.",
-  "evidence": [
-   {
-    "id": "E49",
-    "source": "google_news",
-    "title": "China’s information manipulation hits Japan, Philippines, Taiwan, researchers say - Indo-Pacific Defense FORUM",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNlN4RlZWWHV2aG8wZWJWb0dpbFEySjBlVnk2eVlITGdRSmZIendwM3lOYUNpMkF6cE00a0FPaWhwc2xMMDBsQTF4MlVqY3NiZURGcmJWYU1aYVd1dnhJZlh4SzczZnNYNHVydHlaUklKSUxmMDgwWEQyRUVFTVRjQ3VLZE5FV3U4U2pNRkJ6LWs5cktCSnNXemcxT2phNWVJVFNMbTlGdEFUX1VZRkhHWnA2azc?oc=5",
-    "date": "2026-12-24",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E48",
-    "source": "google_news",
-    "title": "From Salisbury to fake transcripts: Russia's tactics to get inside our heads - Forces News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlJ3eFNWM3lHRk5OT2pMXzZJNm1FdlpJalp6LXFMLTM5Q2dxd2pSVEI2ZXo0OG1VNTVDMUpFUHgxci11NG5oWmFhZnVXVWdCUUdqQWV3UGRKbkN3OElUczVGNFdxYzVhZG9GazFPQkRxYzBPTGxUN0U3OXcyZTEyc0hmX3RCazdkZ3o0TU5oM2hZTGxCVWNEMmc5SQ?oc=5",
-    "date": "2026-12-22",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E38",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Persuasion",
-    "url": "https://en.wikipedia.org/wiki/Persuasion",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 604,
-     "daily_avg_before": 102
-    }
-   },
-   {
-    "id": "E37",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Social influence",
-    "url": "https://en.wikipedia.org/wiki/Social_influence",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 365,
-     "daily_avg_before": 69
-    }
    }
   ],
   "signal": {
    "verified_views_in_cited_videos": 0,
    "cited_sources": [
-    "google_news",
     "wikipedia_pageviews"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-28",
-  "page": "ntm"
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 4,
+   "evidence": 5,
+   "fit": 7
+  },
+  "editor_note": "Exact fact match, but zero verified video views.",
+  "reason": "below 7: original 4, evidence 5"
  },
  {
-  "title": "Spot the Favor Trap Before You Agree",
-  "angle": "The nonverbal prelude to a manipulative favor request and the refusal script that avoids obligation without damaging the relationship.",
-  "why": "E9 covers the dark psychology of favor manipulation; E33 shows interest in nonverbal communication; E3 describes tricks for reading people like Patrick Jane.",
-  "audience": "People who frequently do favors and later feel used, seeking a fast way to identify reciprocity manipulation.",
+  "title": "The Manipulator's Stop Sign",
+  "angle": "Providing a toolkit of psychological boundaries and specific phrases that force a manipulator to retreat.",
+  "why": "High engagement on videos promising 'tricks that make manipulators back off' (E4, E11, E12).",
+  "audience": "People who feel powerless in the face of dominant or manipulative personalities.",
   "hooks": [
-   "That small favor is a remote control for your decisions.",
-   "Watch the hands before the request is made."
+   "3 phrases that stop a manipulator instantly.",
+   "How to make a manipulator lose their power over you."
   ],
-  "story": "The video shows the body language that signals a favor trap is coming, then gives a polite but firm script to decline without guilt.",
-  "format": "Split-screen social scenario with slow-motion nonverbal cues and captioned refusal lines.",
+  "story": "Demonstrating a common manipulation attempt and showing the 'Wrong Response' (defensive) vs. the 'Right Response' (boundary-setting).",
+  "format": " 'Wrong Way vs. Right Way' roleplay demonstration.",
   "evidence": [
    {
-    "id": "E9",
+    "id": "E4",
     "source": "youtube",
-    "title": "The Dark Psychology of Favour Manipulation! #hindimotivation #humanpsychology #lifelesson",
-    "url": "https://www.youtube.com/watch?v=BbJtfWsjK1M",
-    "date": "2026-12-24",
+    "title": "5 Psychology Tricks That Make Manipulators Back Off Instantly",
+    "url": "https://www.youtube.com/watch?v=GbUD0rqaAPs",
+    "date": "2026-12-22",
     "metrics_verified": {
-     "viewCount": 28456,
-     "likeCount": 1395,
-     "commentCount": 11
+     "viewCount": 243251,
+     "likeCount": 7522,
+     "commentCount": 59
     }
    },
    {
-    "id": "E33",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Nonverbal communication",
-    "url": "https://en.wikipedia.org/wiki/Nonverbal_communication",
-    "date": "2026-12-27",
+    "id": "E11",
+    "source": "youtube",
+    "title": "5 Psychological Tricks Jo Aapko Manipulate Hone Se Bachayengi 🧠💔 #shorts #psychology #motivation",
+    "url": "https://www.youtube.com/watch?v=nEilDq0GVz8",
+    "date": "2026-12-08",
     "metrics_verified": {
-     "views_last_7_days": 992,
-     "daily_avg_before": 193
+     "viewCount": 24241,
+     "likeCount": 1229,
+     "commentCount": 10
     }
    },
    {
-    "id": "E3",
+    "id": "E12",
     "source": "youtube",
-    "title": "How To Read Anyone Like Patrick Jane 💀 | 5 Dark Psychology Tricks (Hindi)",
-    "url": "https://www.youtube.com/watch?v=xolAZh7VnVA",
-    "date": "2026-12-16",
+    "title": "8 Manipulation Tricks That Make You Mentally Strong 🧠😈 #shorts",
+    "url": "https://www.youtube.com/watch?v=4HFIzsj6-tM",
+    "date": "2026-12-11",
     "metrics_verified": {
-     "viewCount": 84563,
-     "likeCount": 1638,
-     "commentCount": 28
+     "viewCount": 48649,
+     "commentCount": 2
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 113019,
+   "verified_views_in_cited_videos": 316141,
    "cited_sources": [
-    "wikipedia_pageviews",
     "youtube"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-28",
-  "page": "ntm"
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 4,
+   "evidence": 8,
+   "fit": 9
+  },
+  "editor_note": "Strong demand and perfect wrong/right format.",
+  "reason": "below 7: original 4"
  }
 ]

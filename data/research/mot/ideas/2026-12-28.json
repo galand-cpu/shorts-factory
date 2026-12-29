@@ -1,119 +1,15 @@
 [
  {
-  "title": "The 2,488-Person Wake-Up Call",
-  "angle": "Use the recent spike in procrastination research as a social proof trigger to start a task immediately instead of waiting for motivation.",
-  "why": "Wikipedia pageviews for Procrastination jumped to 2,488 in the seven days ending 2026-12-27 from a daily average of 415, while New Year’s resolution content is trending in news (E28, E23), showing audiences are actively looking for ways to stop delaying.",
-  "audience": "Anyone postponing a New Year’s resolution or a daily habit until they 'feel ready'.",
+  "title": "The 12,794 View Betrayal",
+  "angle": "Contrasting the overwhelming public fascination with Stoicism against the personal, often invisible, struggle of applying it during a crisis.",
+  "why": "E21 shows Wikipedia's 'Stoicism' page hit 12,794 views in 7 days (a 6.7x spike from its 1,898 average), signaling a massive surge in interest. E31 and E33 provide real-world resilience stories that validate this trend.",
+  "audience": "People overwhelmed by modern stress seeking a philosophical framework for endurance.",
   "hooks": [
-   "2,488 people read about procrastination in the last seven days.",
-   "Most of them will still be waiting tomorrow."
+   "12,794 people just searched for peace.",
+   "The world wants Stoicism. You need it now."
   ],
-  "story": "A stick figure sits beside a growing pile of undone tasks, then moves one small object before the clock resets.",
-  "format": "Vertical stick-figure animation with a visible clock and a task counter that ticks up each second of delay.",
-  "evidence": [
-   {
-    "id": "E20",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Procrastination",
-    "url": "https://en.wikipedia.org/wiki/Procrastination",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 2488,
-     "daily_avg_before": 415
-    }
-   },
-   {
-    "id": "E28",
-    "source": "google_news",
-    "title": "60 New Year's Resolution Ideas to Start 2027 on the Right Foot - Good Housekeeping",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTlKVWNIajRZVTBmTWVHbW1qT3hkaVZ6bXRoenF2bnpHSEt1eEtBY2F6NnNJdEk0UUVCRUl1VHhjekRTMDQ2bzVSOEx1Q1VveXpXZjRYY3FFWkF2OXlZblIxLTBNbXU4bXBWTnc0RE9tNGExUnM2T0dvNW9wNGZiN1ZmTl9pOHdXQ0ZWcFJORmRqaERSVVhXXw?oc=5",
-    "date": "2026-12-22",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E23",
-    "source": "google_news",
-    "title": "5 ways to help children make and keep New Year’s resolutions - WAFB",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzRzVjlncDZmQkFjUlNGaUphazhtcXFGMS0wdXJDcThKYjc4bUhQNEJ4WlExOFExS0RSOFBneFpVUXRGcG5WZmdzMXdtcGl3WlNmeFdVX2N5SHdDZWVjckRmSkw1VTI2QUVkcTl5UkNjd09JazVKSUN5cC1TcTZoWWxSZGRJVUhsODdYRHR30gGiAUFVX3lxTE9oYW1GenNRVnpYWDFwZ2JBaHVBbFVjcUI0VndUbWtkZk8zNjNmaDdYMFVHWXhTWUsyaU9jM1lWeUxrbjNwakMyTlpOeF91b0J5UnBNMmYtbW9reGpyT3BOMFBpRlEzNi1EQkJuaTZSSWNReWFmSkg0aGoxNXN0TEYzOUR6YnIxdms4MzNIbFNrMlJicTBUb05vREpQc1I1djFIdw?oc=5",
-    "date": "2026-12-27",
-    "metrics_verified": {}
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 0,
-   "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "mot"
- },
- {
-  "title": "The Five-Minute Foundation",
-  "angle": "Present habit formation as a technical, time-boxed demonstration rather than a vague promise.",
-  "why": "Habit pageviews rose to 1,423 in seven days from a daily average of 132 (E18), and news coverage highlights a 5-minute habit for body and mind (E29) plus a 6-week method to break a biting habit (E25), proving short, precise routines are in demand.",
-  "audience": "People who want to build consistency but feel overwhelmed by long routines.",
-  "hooks": [
-   "1,423 views on the habit article this week—up from a daily average of 132.",
-   "Five minutes is all the habit needs to start."
-  ],
-  "story": "A stick figure performs one tiny action at the same time every day, and a wall slowly rises brick by brick around them.",
-  "format": "Vertical looping animation with a day counter and a single repeated motion synchronized to a ticking sound.",
-  "evidence": [
-   {
-    "id": "E18",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Habit",
-    "url": "https://en.wikipedia.org/wiki/Habit",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 1423,
-     "daily_avg_before": 132
-    }
-   },
-   {
-    "id": "E29",
-    "source": "google_news",
-    "title": "The 5-Minute Habit That Will Reenergize Your Body and Mind - The Art of Manliness",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMdkdfNkNqbFpUbDh2UTYzR2hOczFYWlVHb2RNWE9fYTNtbmQ1M0FMMjlZQmRXbC1ueEo5cjRqbHU3dGJQNU9tMVlYMF81dk1pa24weEZFcEU0VUFzSVdLQTZTUW5SUQ?oc=5",
-    "date": "2026-12-25",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E25",
-    "source": "google_news",
-    "title": "How to Break the Habit of Biting Your Nails: Scientists Have Found a Simple Method That Works in 6 Weeks - www.unian.inf",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUxraGlTQUZtYVVnVWZyZkVldnBVVXpmajFTclY4V2tUX0ZKWlRlUGhnVlJjSk9wVEozX0RUMXUxWWEwMkJsODlPanFYdEYzRXdLZTVEZ0tEdzJWbmEwdV8tQWprei1GdHEwZV9SX1ZnUXdLVkgxdVRXMVJ2eWV1ZEJpUWRNSGQ0ajVlVDVQRVhEWmNXVFNyd0pJWS1ZQQ?oc=5",
-    "date": "2026-12-27",
-    "metrics_verified": {}
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 0,
-   "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "mot"
- },
- {
-  "title": "The Stoic Filter",
-  "angle": "Frame resilience as choosing which external events to act on and which to ignore, using the current interest in Stoicism.",
-  "why": "Stoicism pageviews reached 12,794 in seven days against a prior daily average of 1,898 (E21), while resilience stories about a firefighter (E32) and a stroke survivor (E33) dominate news, indicating strong appetite for mental toughness frameworks.",
-  "audience": "People facing setbacks, criticism, or uncontrollable pressure who need a mental boundary.",
-  "hooks": [
-   "12,794 people read about Stoicism in seven days.",
-   "The obstacle is not the event. It’s your reply."
-  ],
-  "story": "A stick figure stands in a storm of falling objects and only catches the ones within reach, letting the rest pass by.",
-  "format": "Vertical minimalist animation with weather metaphors and a shield icon that appears only when the figure chooses to act.",
+  "story": "A stick figure is buried under a collapsing digital storm of notifications; as the chaos peaks, the figure dissolves into a calm, static stone statue, only to re-emerge walking calmly through the debris.",
+  "format": "Fast-paced chaotic animation transitioning to a slow, monochromatic stone-texture sequence.",
   "evidence": [
    {
     "id": "E21",
@@ -127,11 +23,11 @@
     }
    },
    {
-    "id": "E32",
+    "id": "E31",
     "source": "google_news",
-    "title": "Firefighter Brotherhood, Leadership, and Resilience: Anthony Gillan’s Story - Firefighter Nation",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjZ1RTZndERoTHRLMFZ3ZzAyUnBxdFFRUGlua1IzWldKVHJNRkNXX3hnZ3FoSGtHOVJMMUc2SXdfX0NENENQY0tPQjJJaS15NmUxbjcyZGtDXzRTWDBqZU5hWmpiVWtKUjZSU3VPRDY0eUNuSnlENWpqVHFVWmFUSFdhdHpOaFQ4bWEzVF9Da0MzMjJHcmFaRUFIOFNHZkFsTTBfb0hydVU1WHpacDUxekdyWGV3Z2xfVERjeFQwWFpaUnpVVlY3elFaS29sa3hkdEhDaW5hT0YyNGtpOXREMQ?oc=5",
-    "date": "2026-12-22",
+    "title": "Brandon Andress: ‘A Christmas Story’ … of hope and resilience - The Republic News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDg0LUM0dVdMWjBlbm5mcG1US19waU53dmtYSEllVzBtdm1IU1VCNFNUbjB1RmQ4S2RpZ0NZSXFxSy1tV29OWUcwa0tMQnhCR1p0c1BxY1FFb3NRcGhZeXlCeEtLb0Etb25WdGNGcngwZ0VEX0wzNk9aOWlFX1MzWGhuWThGZU9lMUN3NHdtLVBPSjBYSjBBWDdibFc?oc=5",
+    "date": "2026-12-26",
     "metrics_verified": {}
    },
    {
@@ -151,189 +47,30 @@
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-28",
-  "page": "mot"
- },
- {
-  "title": "The Confidence Count",
-  "angle": "Redefine confidence as accumulated repetitions rather than a feeling, tying into rising self-confidence lookups.",
-  "why": "Self-confidence pageviews increased from a daily average of 11 to 70 in the last seven days (E22), and confidence-focused motivational content drew 1.43 million views (E13) alongside refusal-to-give-up themes (E3), showing viewers want proof-based confidence building.",
-  "audience": "People who doubt their ability before starting a new skill or goal.",
-  "hooks": [
-   "Self-confidence pageviews jumped from 11 to 70 daily this week.",
-   "Confidence is not a feeling. It’s a count."
-  ],
-  "story": "A stick figure attempts the same jump repeatedly, fails silently, and the gap shrinks with every try until the landing is made.",
-  "format": "Vertical stick-figure animation with an on-screen attempt counter and soft failure sounds.",
-  "evidence": [
-   {
-    "id": "E22",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Self-confidence",
-    "url": "https://en.wikipedia.org/wiki/Self-confidence",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 70,
-     "daily_avg_before": 11
-    }
-   },
-   {
-    "id": "E13",
-    "source": "youtube",
-    "title": "#LifeLessons Confidence MotivationalStory SuccessMindset SelfGrowth EvolveEveryDay Adhi",
-    "url": "https://www.youtube.com/watch?v=WQflT3_j1Uw",
-    "date": "2026-12-23",
-    "metrics_verified": {
-     "viewCount": 1431091,
-     "likeCount": 30603,
-     "commentCount": 89
-    }
-   },
-   {
-    "id": "E3",
-    "source": "youtube",
-    "title": "Refuse To Give Up 💪💀 #motivation #inspiration #fyp #usa",
-    "url": "https://www.youtube.com/watch?v=2wVznBpZNas",
-    "date": "2026-12-24",
-    "metrics_verified": {
-     "viewCount": 4148661,
-     "commentCount": 81
-    }
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 5579752,
-   "cited_sources": [
-    "wikipedia_pageviews",
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  "page": "mot",
+  "marks": {
+   "relevance": 6,
+   "hook": 5,
+   "original": 6,
+   "evidence": 6,
+   "fit": 5
   },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "mot"
+  "editor_note": "Stoicism is too abstract for a wordless stick-film and no checked fact matches it.",
+  "reason": "below 7: relevance 6, hook 5, original 6, evidence 6, fit 5"
  },
  {
-  "title": "The Fifteen-Minute Wall",
-  "angle": "Position discipline as a non-negotiable 15-minute block that protects resolutions from fading.",
-  "why": "Self-discipline pageviews rose to 80 in seven days from a daily average of 10 (E16), and psychology news notes that 15 minutes may be the missing piece in New Year’s resolutions (E30), while superager research points to lifestyle habits (E24).",
-  "audience": "Resolution-makers who start strong in January but lose consistency by February.",
+  "title": "The 582-Word Shield",
+  "angle": "Defining psychological resilience not as bouncing back, but as the ability to absorb impact without breaking.",
+  "why": "E17 shows a 5.8x spike in searches for 'Psychological resilience' (582 views vs 100 avg). E34 and E37 emphasize real-life stories of staying power, aligning with the 'resilience' theme.",
+  "audience": "Individuals recovering from setbacks or high-pressure environments.",
   "hooks": [
-   "Self-discipline lookups are up 8x this week.",
-   "Fifteen minutes can separate a resolution from a relapse."
+   "582 people are learning how to break.",
+   "Resilience isn't bouncing. It's not breaking."
   ],
-  "story": "A stick figure protects a small flame for exactly fifteen minutes each day while the surrounding world grows darker.",
-  "format": "Vertical animation with a flame metaphor, a visible 15-minute timer, and day-by-day background darkening.",
-  "evidence": [
-   {
-    "id": "E16",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Self-discipline",
-    "url": "https://en.wikipedia.org/wiki/Self-discipline",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 80,
-     "daily_avg_before": 10
-    }
-   },
-   {
-    "id": "E30",
-    "source": "google_news",
-    "title": "The 15 Minutes Your New Year’s Resolution May Be Missing - Psychology Today",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSXdGVUpfd0pmdTVlS1cyWlExenlIQi1TQk40UUZUVTBhVkFfbFFnVzdQSGZOSEdZLXhiRHFxcE51RTVFamE5UnB3QXhWT0dKeFB4ZHdUbHV0VlU1anlZNXphVWtDdG5VVU13Z1dnTG52NG1KTjlsMEE2VlJhZUNKQ0hNYkNnYklTWEQ2c1BsY2N1QzMzRUJlU1pKN3k4di1MamFDZ0NJbnFudzVsUFFhOTZWbS0xX0ZjYXhwUXo5VWM2VEZH?oc=5",
-    "date": "2026-12-28",
-    "metrics_verified": {}
-   },
-   {
-    "id": "E24",
-    "source": "google_news",
-    "title": "Scientists Discover 2 Lifestyle Habits That Set ‘Superagers’ Apart From Other Women Their Age - Prevention",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRkVQSjVMenJLaWNDN1BNQmdhemt0N0FNWlE1MDI3S0lKS3RDdHJtc05YczVKeWJQUi1wUFJsVm1HV0hBZHl6ZC1FaGV0V25yTUVfUlAzRTVXYnZVVm9CdXlTTU05RG4ydzNNVURCM1o3X0hWWFE?oc=5",
-    "date": "2026-12-23",
-    "metrics_verified": {}
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 0,
-   "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "mot"
- },
- {
-  "title": "The Dark Growth",
-  "angle": "Show that progress happens invisibly before it becomes visible, using growth mindset interest and evergreen motivation views.",
-  "why": "Growth mindset pageviews were only 23 in seven days from a daily average of 3 (E19), yet broad motivation videos continue to pull millions of views (E1), and news lists small ways to improve 2027 (E27), suggesting audiences need reassurance that invisible effort matters.",
-  "audience": "People working hard without visible results and feeling tempted to quit.",
-  "hooks": [
-   "Only 23 people viewed the growth mindset article daily before this week.",
-   "You are growing in the dark right now."
-  ],
-  "story": "A stick figure waters a seed every day with no visible change until a sudden sprout breaks the soil surface.",
-  "format": "Vertical time-lapse style animation with a soil cross-section showing roots spreading underground.",
-  "evidence": [
-   {
-    "id": "E19",
-    "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Growth mindset",
-    "url": "https://en.wikipedia.org/wiki/Growth_mindset",
-    "date": "2026-12-27",
-    "metrics_verified": {
-     "views_last_7_days": 23,
-     "daily_avg_before": 3
-    }
-   },
-   {
-    "id": "E1",
-    "source": "youtube",
-    "title": "Tumhara waqt bhi aayega, bas khud par bharosa rakho. ❤️ #nevergiveup",
-    "url": "https://www.youtube.com/watch?v=jzKr0mZUdEI",
-    "date": "2026-12-22",
-    "metrics_verified": {
-     "viewCount": 6017101,
-     "likeCount": 44697,
-     "commentCount": 64
-    }
-   },
-   {
-    "id": "E27",
-    "source": "google_news",
-    "title": "17 small ways to have a better 2027 - Vox",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91eTBHelk2Q0JIWG11ZFNiNzZyZ3p6NmlhaWNCOTZUSS1HXzJwR3hjWXZFaHNoSmxfME5KdmxMNWV1bUlQLTVPdEZLcU80RkRxcnVWcDJPdS1SVVRtR19LQlRRVXZTRGhjeG1GYnV4a1U3MnEwTGdYdHZGaw?oc=5",
-    "date": "2026-12-23",
-    "metrics_verified": {}
-   }
-  ],
-  "signal": {
-   "verified_views_in_cited_videos": 6017101,
-   "cited_sources": [
-    "google_news",
-    "wikipedia_pageviews",
-    "youtube"
-   ],
-   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
-  },
-  "status": "proposed",
-  "date": "2026-12-28",
-  "page": "mot"
- },
- {
-  "title": "The Bridge Behind You",
-  "angle": "Define resilience as forward motion forced by the collapse of retreat options, supported by resilience content trends.",
-  "why": "Psychological resilience pageviews reached 582 in seven days versus a daily average of 100 (E17), and resilience media and communication habit stories are trending in news (E36, E37), showing resilience is a current cultural keyword.",
-  "audience": "People recovering from failure, loss, or a broken plan who feel they have no way back.",
-  "hooks": [
-   "582 views on psychological resilience in seven days—nearly six times normal.",
-   "Resilience is not surviving the storm. It’s showing up after it."
-  ],
-  "story": "A stick figure walks a path that collapses behind them with each step, making forward motion the only option.",
-  "format": "Vertical stick-figure animation with a crumbling bridge effect and no backward camera movement.",
+  "story": "A stick figure stands in a rainstorm of heavy objects; instead of crumbling, the figure's body becomes translucent and absorbs the impacts, emerging slightly larger but unharmed.",
+  "format": "High-contrast visual effect where impacts cause ripples rather than cracks.",
   "evidence": [
    {
     "id": "E17",
@@ -347,19 +84,19 @@
     }
    },
    {
-    "id": "E36",
+    "id": "E34",
     "source": "google_news",
-    "title": "Twelve Days of Resilience: 2026 Stories With Staying Power - Resilience Media",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTNRUnh0WE1kR3NuQVlkaUdDWVlHZ3VDTTVRLThVZ1pzZEpaS3gtODE1Wlc1SmxoNlBlSmRXVG5TMXJYaDdYcW9ybzdjbEF0a05wY2JEdjlLRngyR2EwdTZmT29VS2pXZkdmLUI0a1VsTTE0TjBEY0YtYkJSS3AtcUJCNE9wVE1pdk1HS2tR?oc=5",
-    "date": "2026-12-24",
+    "title": "Erin Mark Returns to Upstate Living to Share Her Inspiring Story of Resilience and Hope - NEWS10 ABC",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcjRrb1ZpSndRbU5OZVh2dlRKS1dzMi14X204UUFJMDVzV3dqaW1UYlgtSllHTFBKUl82elctYWFVSkZtOEZmMnM2QzRKS1hfZnUwZ21pMjZsZVVoZnROS0RqSDdrdzNfV2U3ZUs2cFYtZEhDdlBWQjU5U0Q5WE5WSUVINi1uMWpIU3VDZmdYTEl1S0RLV3h0SHctcTA0cGtiWFI3RlZLR2J6R1lOMnhFVUN4clIyU0tEVnAydTBLeV9ta0Zr0gHKAUFVX3lxTE9vZ3V4SG94NTdFNVFjcVdFUjk2NlAyRTBSbFNzNnlWTElTYTBUZTR1d1BJQXE4elR0RWl5QVBHdENMY3JKOEtKOElmVy1kcnBVSUZuSkI5QVZ2YlJlamtEZmZEb1RQS2tvVDY3M1JSbkp0N3F5TVZLYjBvT3FpQ2lvUlVJdmh0bHpRaDVwQlpkM0gwaHV5cldER0cweUtaUTFxMTFXNm1UYV9nbGFfLU8xbWhwX0x1M0NibWtxSDZMeEpQRTVIdXpvdWc?oc=5",
+    "date": "2026-12-28",
     "metrics_verified": {}
    },
    {
     "id": "E37",
     "source": "google_news",
-    "title": "The resilience habits that help comms pros grow their influence - Ragan Communications",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVnRUd1NmbzRqb01GSWE0ZkJYOFlBZ3kzNEZxSzFCWTNxci1vcHRoa2xYME9RMVV0Vlp2OGhhd2VhS0hWc2xOWGw2OGpuRVpvWXp2Sk9wVGNXdE1XTFRNQkY4WWxBU2duVEE?oc=5",
-    "date": "2026-12-23",
+    "title": "Twelve Days of Resilience: 2026 Stories With Staying Power - Resilience Media",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTNRUnh0WE1kR3NuQVlkaUdDWVlHZ3VDTTVRLThVZ1pzZEpaS3gtODE1Wlc1SmxoNlBlSmRXVG5TMXJYaDdYcW9ybzdjbEF0a05wY2JEdjlLRngyR2EwdTZmT29VS2pXZkdmLUI0a1VsTTE0TjBEY0YtYkJSS3AtcUJCNE9wVE1pdk1HS2tR?oc=5",
+    "date": "2026-12-24",
     "metrics_verified": {}
    }
   ],
@@ -371,68 +108,176 @@
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-28",
-  "page": "mot"
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 7,
+   "evidence": 6,
+   "fit": 9
+  },
+  "editor_note": "Strong visual metaphor for absorbing weight and becoming stronger.",
+  "reason": "below 7: evidence 6"
  },
  {
-  "title": "The Walker Who Won",
-  "angle": "Contrast short-term speed with long-term consistency, leveraging high-view speed content and discipline-vs-talent motivation.",
-  "why": "A speed-focused short earned 6,874,033 views (E4), while a discipline vs talent video drew 2,216,293 views (E11), and procrastination lookups spiked (E20), revealing an audience tension between quick wins and steady effort.",
-  "audience": "People who feel behind because others seem naturally faster or more talented.",
+  "title": "The 6-Week Nail Biter",
+  "angle": "Using the specific 6-week scientific window for habit change to frame the end of an old identity.",
+  "why": "E27 cites a specific 6-week timeframe for breaking a habit (nail biting). E18 shows a 10.9x spike in 'Habit' searches (1,423 views vs 132 avg), indicating high curiosity about how habits work.",
+  "audience": "People trying to quit specific, small physical habits.",
   "hooks": [
-   "6.8 million people watched a speed clip. Fewer watched discipline.",
-   "Talent starts fast. Discipline finishes."
+   "It takes 42 days to die.",
+   "6 weeks. That's all it takes."
   ],
-  "story": "Two stick figures race; one sprints then stops, while the other walks without stopping and crosses the finish line first.",
-  "format": "Vertical split-screen animation comparing a sprinter’s bursts with a walker’s steady pace, ending with the walker ahead.",
+  "story": "A stick figure obsessively picks at a corner of their own body; a calendar flips rapidly for 6 weeks, and on the 42nd day, the corner snaps off and flies away, leaving the figure whole.",
+  "format": "Close-up on the figure's hands with a rapid calendar flip transition.",
   "evidence": [
    {
-    "id": "E4",
-    "source": "youtube",
-    "title": "W Unc Speed 🥹❤️‍🩹",
-    "url": "https://www.youtube.com/watch?v=F5KEY7BlUG4",
+    "id": "E27",
+    "source": "google_news",
+    "title": "How to Break the Habit of Biting Your Nails: Scientists Have Found a Simple Method That Works in 6 Weeks - www.unian.inf",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUxraGlTQUZtYVVnVWZyZkVldnBVVXpmajFTclY4V2tUX0ZKWlRlUGhnVlJjSk9wVEozX0RUMXUxWWEwMkJsODlPanFYdEYzRXdLZTVEZ0tEdzJWbmEwdV8tQWprei1GdHEwZV9SX1ZnUXdLVkgxdVRXMVJ2eWV1ZEJpUWRNSGQ0ajVlVDVQRVhEWmNXVFNyd0pJWS1ZQQ?oc=5",
     "date": "2026-12-27",
-    "metrics_verified": {
-     "viewCount": 6874033,
-     "likeCount": 337549,
-     "commentCount": 1336
-    }
+    "metrics_verified": {}
    },
    {
-    "id": "E11",
-    "source": "youtube",
-    "title": "Motivation & Learning: Discipline vs Talent #shorts",
-    "url": "https://www.youtube.com/watch?v=sLyP5Y_DK6c",
-    "date": "2026-12-26",
-    "metrics_verified": {
-     "viewCount": 2216293,
-     "likeCount": 6116,
-     "commentCount": 13
-    }
-   },
-   {
-    "id": "E20",
+    "id": "E18",
     "source": "wikipedia_pageviews",
-    "title": "Wikipedia: Procrastination",
-    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "title": "Wikipedia: Habit",
+    "url": "https://en.wikipedia.org/wiki/Habit",
     "date": "2026-12-27",
     "metrics_verified": {
-     "views_last_7_days": 2488,
-     "daily_avg_before": 415
+     "views_last_7_days": 1423,
+     "daily_avg_before": 132
     }
    }
   ],
   "signal": {
-   "verified_views_in_cited_videos": 9090326,
+   "verified_views_in_cited_videos": 0,
    "cited_sources": [
-    "wikipedia_pageviews",
-    "youtube"
+    "google_news",
+    "wikipedia_pageviews"
    ],
    "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
   },
-  "status": "proposed",
+  "status": "rejected",
   "date": "2026-12-28",
-  "page": "mot"
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 9,
+   "original": 8,
+   "evidence": 5,
+   "fit": 4
+  },
+  "editor_note": "The imagery of picking at one's own body is too grotesque for the brand.",
+  "reason": "below 7: evidence 5, fit 4"
+ },
+ {
+  "title": "The 5-Minute Recharge",
+  "angle": "Challenging the idea that recovery requires hours by showing how a tiny, 5-minute window can restore energy.",
+  "why": "E30 highlights a '5-Minute Habit' for reenergizing. E28 provides research-backed ways to feel happier in everyday life, supporting the 'small wins' narrative.",
+  "audience": "Burned-out workers looking for quick, realistic breaks.",
+  "hooks": [
+   "You don't need a vacation.",
+   "5 minutes is enough to restart."
+  ],
+  "story": "A depleted, grey stick figure sits on a floor; a small clock appears, and as the 5-minute mark hits, a pulse of color and energy shoots through their veins, instantly revitalizing them.",
+  "format": "Split-screen: left side is grey/depleted, right side is color/vibrant, syncing on the 5-minute tick.",
+  "evidence": [
+   {
+    "id": "E30",
+    "source": "google_news",
+    "title": "The 5-Minute Habit That Will Reenergize Your Body and Mind - The Art of Manliness",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMdkdfNkNqbFpUbDh2UTYzR2hOczFYWlVHb2RNWE9fYTNtbmQ1M0FMMjlZQmRXbC1ueEo5cjRqbHU3dGJQNU9tMVlYMF81dk1pa24weEZFcEU0VUFzSVdLQTZTUW5SUQ?oc=5",
+    "date": "2026-12-25",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E28",
+    "source": "google_news",
+    "title": "4 Research-Backed Ways To Feel Happier in Everyday Life - Verywell Mind",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnBYMjFNak1iZG04end3aHc0bm5RTG1GSkFieXZISzNSa1JkNlN1cGZVb1Y3UXhnQ0thNWpOOEZlenVtMHJiQlFVaGFnVGZDeTdDRHVxWW5OaUQwTkh0WGRROEFQSUo4WnhqMTBRSVlnclFsQW9xQThCcENuYmFub1BR?oc=5",
+    "date": "2026-12-25",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 6,
+   "fit": 9
+  },
+  "editor_note": "Simple, effective visual transition that clearly teaches the value of rest.",
+  "reason": "below 7: original 6, evidence 6"
+ },
+ {
+  "title": "The 17 Tiny Steps",
+  "angle": "Deconstructing the 'New Year's Resolution' failure by focusing on the 17 small ways to actually make it stick.",
+  "why": "E26 lists '17 small ways to have a better 2027'. E29 and E25 focus on resolution ideas, but E26's 'small ways' angle offers a more realistic, less overwhelming approach for the current audience.",
+  "audience": "People who have failed at resolutions in the past.",
+  "hooks": [
+   "Stop making 1 big promise.",
+   "Just do 17 tiny things."
+  ],
+  "story": "A stick figure tries to lift a massive boulder labeled '2027' and fails; they then pick up 17 pebbles and stack them into a stable, small tower that stands firm.",
+  "format": "Physical comedy style animation focusing on the weight difference between the boulder and the pebbles.",
+  "evidence": [
+   {
+    "id": "E26",
+    "source": "google_news",
+    "title": "17 small ways to have a better 2027 - Vox",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91eTBHelk2Q0JIWG11ZFNiNzZyZ3p6NmlhaWNCOTZUSS1HXzJwR3hjWXZFaHNoSmxfME5KdmxMNWV1bUlQLTVPdEZLcU80RkRxcnVWcDJPdS1SVVRtR19LQlRRVXZTRGhjeG1GYnV4a1U3MnEwTGdYdHZGaw?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E29",
+    "source": "google_news",
+    "title": "60 New Year's Resolution Ideas to Start 2027 on the Right Foot - Good Housekeeping",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTlKVWNIajRZVTBmTWVHbW1qT3hkaVZ6bXRoenF2bnpHSEt1eEtBY2F6NnNJdEk0UUVCRUl1VHhjekRTMDQ2bzVSOEx1Q1VveXpXZjRYY3FFWkF2OXlZblIxLTBNbXU4bXBWTnc0RE9tNGExUnM2T0dvNW9wNGZiN1ZmTl9pOHdXQ0ZWcFJORmRqaERSVVhXXw?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E25",
+    "source": "google_news",
+    "title": "5 ways to help children make and keep New Year’s resolutions - WAFB",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzRzVjlncDZmQkFjUlNGaUphazhtcXFGMS0wdXJDcThKYjc4bUhQNEJ4WlExOFExS0RSOFBneFpVUXRGcG5WZmdzMXdtcGl3WlNmeFdVX2N5SHdDZWVjckRmSkw1VTI2QUVkcTl5UkNjd09JazVKSUN5cC1TcTZoWWxSZGRJVUhsODdYRHR30gGiAUFVX3lxTE9oYW1GenNRVnpYWDFwZ2JBaHVBbFVjcUI0VndUbWtkZk8zNjNmaDdYMFVHWXhTWUsyaU9jM1lWeUxrbjNwakMyTlpOeF91b0J5UnBNMmYtbW9reGpyT3BOMFBpRlEzNi1EQkJuaTZSSWNReWFmSkg0aGoxNXN0TEYzOUR6YnIxdms4MzNIbFNrMlJicTBUb05vREpQc1I1djFIdw?oc=5",
+    "date": "2026-12-27",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 6,
+   "fit": 10
+  },
+  "editor_note": "Perfect visual translation of the 'shrink the step' concept.",
+  "reason": "below 7: original 6, evidence 6"
  }
 ]

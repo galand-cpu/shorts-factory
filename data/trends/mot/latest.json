@@ -15,7 +15,7 @@
  "log": [
   "licensed music: 59 tracks known",
   "competitors: 65 Reels from 3 accounts",
-  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
+  "candidates skipped: Failed",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
@@ -327,10 +327,6 @@
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 1 with a number, 3 speak to 'you'",
-  "pattern: A specific large number linked to a surprising personal or universal fact.",
-  "pattern: A relatable emotional struggle followed by a direct piece of counter-intuitive advice.",
-  "pattern: A direct question asking the viewer about a specific personal resource or status.",
-  "pattern: A call to action to tag a person who fits a specific supportive role.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
@@ -349,37 +345,37 @@
   ],
   "why": [
    {
-    "what": "Incorporating precise numerical values in the opening line.",
-    "why": "Specificity triggers curiosity and creates a sense of factual authority or mystery that generic statements lack.",
-    "apply": "Use exact statistics or large numbers to quantify the odds of success or the scale of personal growth.",
+    "what": "Breakout captions frequently embed specific, high-magnitude numbers in the opening line, whereas ordinary captions contain none.",
+    "why": "Specificity creates a 'curiosity gap' and cognitive friction; the brain pauses to process the precise data point, signaling that the content offers a unique, quantifiable insight rather than generic advice.",
+    "apply": "Start stick-figure narratives with a concrete metric or count (e.g., 'Day 47 of failing' or '3 seconds to decide') to anchor the abstract concept of consistency in a tangible, surprising fact.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Using direct calls to action that prompt viewers to tag a supportive person.",
-    "why": "Leverages social gratitude and interpersonal relatability to increase shares and engagement.",
-    "apply": "Create prompts that encourage viewers to acknowledge someone who helped them build resilience or consistency.",
-    "kind": "emotion",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Opening with high-stakes statements regarding time or life's burdens.",
-    "why": "Creates immediate emotional tension and a sense of urgency that compels the viewer to keep watching.",
-    "apply": "Frame the necessity of discipline and self-improvement as a race against time or a solution to hardship.",
-    "kind": "topic",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Framing the content as a specific 'How To' or a technical demonstration.",
-    "why": "Promises a clear, attainable outcome and satisfies the viewer's curiosity about a basic process.",
-    "apply": "Present a mindset shift or a habit-building technique as a structured 'How To' guide for the mind.",
+    "what": "Breakout captions are significantly longer (median 7.5 words) compared to ordinary captions (median 4 words), allowing for more complex phrasing.",
+    "why": "Shorter captions often act as simple labels, while slightly longer captions can construct a mini-narrative or a conditional statement ('If X, then Y'), which invites the viewer to complete the thought and stay engaged.",
+    "apply": "Expand captions from single-phrase labels to two-clause structures that set up a premise and a consequence, giving the viewer a logical hook to follow before the video ends.",
     "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Scheduling high-impact content for the start of the work week.",
-    "why": "Aligns with the viewer's psychological cycle of resetting goals and seeking motivation for the week ahead.",
-    "apply": "Release the most intense films on discipline and resilience on Mondays to capture peak motivational intent.",
+    "what": "Breakout captions frequently use direct second-person address or imperative commands ('Tag the one...', 'Don't walk away').",
+    "why": "Direct address triggers social identity and immediate personal relevance; it transforms passive viewing into an active social ritual, increasing the likelihood of shares and comments as users seek to validate their own relationships or struggles.",
+    "apply": "Use imperative verbs that prompt specific social actions or self-reflection (e.g., 'Show this to your partner' or 'Stop blaming the clock') to convert viewers into participants.",
+    "kind": "emotion",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakout captions often frame the topic around a universal, high-stakes human condition or a specific relational dynamic rather than a generic self-improvement trope.",
+    "why": "Viewers are more likely to share content that validates a shared, often unspoken, emotional experience or a specific interpersonal bond, as it serves as a social currency for expressing feelings they cannot easily articulate themselves.",
+    "apply": "Focus stick-figure scenarios on specific, relatable micro-interactions (e.g., a friend waiting for you, a moment of hesitation) rather than broad concepts like 'success' or 'motivation' in isolation.",
+    "kind": "topic",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "A significant portion of breakout content was posted on Mondays.",
+    "why": "Mondays are associated with the 'fresh start' mindset and the anxiety of the work week; content that addresses discipline, resilience, or motivation resonates more deeply when the audience is psychologically primed to seek structure and hope.",
+    "apply": "Schedule high-stakes motivational or discipline-focused stick-figure shorts for Monday mornings to align with the audience's peak receptivity to new-year/new-week mentalities.",
     "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    }

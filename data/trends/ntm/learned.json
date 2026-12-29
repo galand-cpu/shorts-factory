@@ -14,38 +14,38 @@
  ],
  "why": [
   {
-   "what": "Framing the opening line as a tutorial or a specific utility.",
-   "why": "It triggers a desire for immediate acquisition of a new skill or a solution to a problem.",
-   "apply": "Present psychological defenses as actionable guides for specific social scenarios.",
+   "what": "Incorporating specific digits or numbers into the opening line.",
+   "why": "Numbers provide a concrete mental anchor and create a curiosity gap regarding a specific quantity or sequence.",
+   "apply": "Use numbered lists to categorize psychological tactics or signs of deception.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Incorporating isolated numbers into the initial text.",
-   "why": "Numbers create a curiosity gap or signal that the information is structured and easy to consume.",
-   "apply": "Use numerical counts to list red flags in body language or steps for behavioral analysis.",
-   "kind": "format",
+   "what": "Framing the content as a usable tool or a tutorial for the viewer.",
+   "why": "Viewers are more likely to engage with content that promises immediate utility or a social advantage.",
+   "apply": "Present psychological self-defense techniques as actionable guides to be used in real-world interactions.",
+   "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Positioning the caption around a confrontation or a challenge.",
-   "why": "It creates narrative tension and an emotional need to see the resolution of the conflict.",
-   "apply": "Contrast a dark psychology tactic with a psychological self-defense counter-move.",
+   "what": "Highlighting a direct confrontation or a clash between opposing forces.",
+   "why": "Conflict creates narrative tension and triggers a psychological need for resolution.",
+   "apply": "Contrast a common manipulation tactic with a powerful counter-strategy to show a psychological 'win'.",
    "kind": "story",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Using imperative verbs that promise a direct advantage to the viewer.",
-   "why": "It transforms the content from a passive observation into an active tool for the user's benefit.",
-   "apply": "Use command-based openings that tell the viewer to adopt a specific nonverbal cue to increase status.",
-   "kind": "hook",
+   "what": "Scheduling high-impact posts at the beginning of the work week.",
+   "why": "User behavior patterns suggest higher receptivity or engagement during the transition into the weekly routine.",
+   "apply": "Release the most provocative analysis of human behavior on Mondays to maximize reach.",
+   "kind": "timing",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Concentrating high-potential posts at the beginning of the work week.",
-   "why": "Leverages the psychological reset of a new week when users are more primed for self-improvement and social strategy.",
-   "apply": "Schedule the most actionable interpersonal psychology tips for Monday releases.",
-   "kind": "timing",
+   "what": "Increasing the descriptive depth of the first line slightly beyond a simple label.",
+   "why": "Providing a more complete thought better qualifies the value proposition, increasing the likelihood of a click.",
+   "apply": "Replace one-word titles with short, benefit-driven statements about social dominance or nonverbal communication.",
+   "kind": "format",
    "label": "AI ESTIMATE from captions + numbers"
   }
  ],

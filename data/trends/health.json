@@ -1,23 +1,6 @@
 {
  "date": "2026-12-28",
  "meta": {
-  "cpf": {
-   "page_key": "valid",
-   "problems": [],
-   "expires_in_days": "never",
-   "data_access_expires_in_days": 85,
-   "scopes": [
-    "pages_show_list",
-    "business_management",
-    "instagram_basic",
-    "instagram_manage_insights",
-    "instagram_content_publish",
-    "pages_read_engagement",
-    "pages_manage_posts",
-    "public_profile"
-   ],
-   "posting_key": "answers"
-  },
   "mot": {
    "page_key": "valid",
    "problems": [],
@@ -51,24 +34,6 @@
     "public_profile"
    ],
    "posting_key": "answers"
-  },
-  "lab": {
-   "page_key": "missing",
-   "problems": [
-    "Meta Page key missing (save-meta-token.ps1)"
-   ]
-  },
-  "tmrw": {
-   "page_key": "missing",
-   "problems": [
-    "Meta Page key missing (save-meta-token.ps1)"
-   ]
-  },
-  "orbit": {
-   "page_key": "missing",
-   "problems": [
-    "Meta Page key missing (save-meta-token.ps1)"
-   ]
   }
  },
  "youtube_logins": {
@@ -78,10 +43,5 @@
   "lab": "ok",
   "tmrw": "ok"
  },
- "problems": [
-  "lab: Meta Page key missing (save-meta-token.ps1)",
-  "tmrw: Meta Page key missing (save-meta-token.ps1)",
-  "orbit: Meta Page key missing (save-meta-token.ps1)"
- ],
- "notified": "2026-12-28"
+ "problems": []
 }

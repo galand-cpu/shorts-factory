@@ -246,5 +246,45 @@
  "nonverbal_communication_coach": {
   "checked": "2026-12-28",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "charlesdubois": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "thebodylanguageguy": {
+  "reels": 22,
+  "median_views": 13246,
+  "best_views": 256928,
+  "engagement": 0.0228,
+  "followers": 24232,
+  "in_niche": false,
+  "consistent": true,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-28"
+ },
+ "psychologyofhumanbehavior": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "darkpsychologyhub": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "manipulationanddeception": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "socialpsychologydaily": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "bodylanguagetraining": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "humanbehavioranalysis": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

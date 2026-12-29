@@ -10,8 +10,8 @@
   "seconds": 53,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 6017101,
-   "likeCount": 44697,
+   "viewCount": 6027075,
+   "likeCount": 44832,
    "commentCount": 64
   },
   "id": "E1",
@@ -28,7 +28,7 @@
   "seconds": 15,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 5422019,
+   "viewCount": 5422138,
    "commentCount": 31
   },
   "id": "E2",
@@ -45,7 +45,7 @@
   "seconds": 43,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 4148661,
+   "viewCount": 4175155,
    "commentCount": 81
   },
   "id": "E3",
@@ -62,9 +62,9 @@
   "seconds": 43,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 6874033,
-   "likeCount": 337549,
-   "commentCount": 1336
+   "viewCount": 7150634,
+   "likeCount": 351037,
+   "commentCount": 1388
   },
   "id": "E4",
   "fetched": "2026-12-28"
@@ -80,8 +80,8 @@
   "seconds": 6,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 5619266,
-   "likeCount": 51747,
+   "viewCount": 5619517,
+   "likeCount": 51750,
    "commentCount": 700
   },
   "id": "E5",
@@ -98,7 +98,7 @@
   "seconds": 6,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 4916967,
+   "viewCount": 4919217,
    "commentCount": 304
   },
   "id": "E6",
@@ -115,9 +115,9 @@
   "seconds": 53,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 2658150,
-   "likeCount": 37062,
-   "commentCount": 582
+   "viewCount": 2663057,
+   "likeCount": 37211,
+   "commentCount": 594
   },
   "id": "E7",
   "fetched": "2026-12-28"
@@ -133,7 +133,7 @@
   "seconds": 6,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 3975129,
+   "viewCount": 3975264,
    "commentCount": 353
   },
   "id": "E8",
@@ -150,9 +150,9 @@
   "seconds": 50,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 2079384,
-   "likeCount": 94438,
-   "commentCount": 1797
+   "viewCount": 2079844,
+   "likeCount": 94468,
+   "commentCount": 1796
   },
   "id": "E9",
   "fetched": "2026-12-28"
@@ -168,8 +168,8 @@
   "seconds": 6,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 3691369,
-   "likeCount": 2237,
+   "viewCount": 3692134,
+   "likeCount": 2238,
    "commentCount": 3
   },
   "id": "E10",
@@ -186,8 +186,8 @@
   "seconds": 16,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 2216293,
-   "likeCount": 6116,
+   "viewCount": 2224734,
+   "likeCount": 6143,
    "commentCount": 13
   },
   "id": "E11",
@@ -204,8 +204,8 @@
   "seconds": 16,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 2069718,
-   "likeCount": 61200,
+   "viewCount": 2071851,
+   "likeCount": 61265,
    "commentCount": 125
   },
   "id": "E12",
@@ -222,8 +222,8 @@
   "seconds": 45,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 1431091,
-   "likeCount": 30603,
+   "viewCount": 1432813,
+   "likeCount": 30701,
    "commentCount": 89
   },
   "id": "E13",
@@ -240,8 +240,8 @@
   "seconds": 6,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 3254171,
-   "likeCount": 14059,
+   "viewCount": 3256183,
+   "likeCount": 14073,
    "commentCount": 161
   },
   "id": "E14",
@@ -258,7 +258,7 @@
   "seconds": 6,
   "query": "confidence motivation",
   "metrics": {
-   "viewCount": 2907088,
+   "viewCount": 2907107,
    "likeCount": 4816,
    "commentCount": 108
   },
@@ -379,9 +379,9 @@
  },
  {
   "source": "google_news",
-  "title": "5 ways to help children make and keep New Year’s resolutions - WAFB",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzRzVjlncDZmQkFjUlNGaUphazhtcXFGMS0wdXJDcThKYjc4bUhQNEJ4WlExOFExS0RSOFBneFpVUXRGcG5WZmdzMXdtcGl3WlNmeFdVX2N5SHdDZWVjckRmSkw1VTI2QUVkcTl5UkNjd09JazVKSUN5cC1TcTZoWWxSZGRJVUhsODdYRHR30gGiAUFVX3lxTE9oYW1GenNRVnpYWDFwZ2JBaHVBbFVjcUI0VndUbWtkZk8zNjNmaDdYMFVHWXhTWUsyaU9jM1lWeUxrbjNwakMyTlpOeF91b0J5UnBNMmYtbW9reGpyT3BOMFBpRlEzNi1EQkJuaTZSSWNReWFmSkg0aGoxNXN0TEYzOUR6YnIxdms4MzNIbFNrMlJicTBUb05vREpQc1I1djFIdw?oc=5",
-  "date": "2026-12-27",
+  "title": "Fitness Trackers Can Help Build Healthy Habits, but They May Also Trigger Guilt and Anxiety in Some Users - Discover Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVJSZDU5a2ZXTmlSVksxUGlqQWpSUUJyc214anYwb21TbVkzem5EWXpMMGFadXItWUNzclgzU3JDZ2RQVGZka2N0RUJMb2p2U0xUbUo1eGtvbWZRMFJzaTlSRWxBTTB6Y0hlYWxQVURqSk5POHEyR0tZeGJJSUpzUTZSTllIdzFEeXhSQWZVZGlKUzd5UmJyRkNRTVVJSkhtMC1pNDlxN1ktM3JZVXVpeW1VakVMd3d2Ylladk1Zbk03MjY4R3NXS1RLTEphZlJFZXhiZE5SX1Q4VHc?oc=5",
+  "date": "2026-12-28",
   "metrics": {},
   "kind": "headline",
   "id": "E23",
@@ -399,22 +399,12 @@
  },
  {
   "source": "google_news",
-  "title": "How to Break the Habit of Biting Your Nails: Scientists Have Found a Simple Method That Works in 6 Weeks - www.unian.info",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUxraGlTQUZtYVVnVWZyZkVldnBVVXpmajFTclY4V2tUX0ZKWlRlUGhnVlJjSk9wVEozX0RUMXUxWWEwMkJsODlPanFYdEYzRXdLZTVEZ0tEdzJWbmEwdV8tQWprei1GdHEwZV9SX1ZnUXdLVkgxdVRXMVJ2eWV1ZEJpUWRNSGQ0ajVlVDVQRVhEWmNXVFNyd0pJWS1ZQQ?oc=5",
+  "title": "5 ways to help children make and keep New Year’s resolutions - WAFB",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzRzVjlncDZmQkFjUlNGaUphazhtcXFGMS0wdXJDcThKYjc4bUhQNEJ4WlExOFExS0RSOFBneFpVUXRGcG5WZmdzMXdtcGl3WlNmeFdVX2N5SHdDZWVjckRmSkw1VTI2QUVkcTl5UkNjd09JazVKSUN5cC1TcTZoWWxSZGRJVUhsODdYRHR30gGiAUFVX3lxTE9oYW1GenNRVnpYWDFwZ2JBaHVBbFVjcUI0VndUbWtkZk8zNjNmaDdYMFVHWXhTWUsyaU9jM1lWeUxrbjNwakMyTlpOeF91b0J5UnBNMmYtbW9reGpyT3BOMFBpRlEzNi1EQkJuaTZSSWNReWFmSkg0aGoxNXN0TEYzOUR6YnIxdms4MzNIbFNrMlJicTBUb05vREpQc1I1djFIdw?oc=5",
   "date": "2026-12-27",
   "metrics": {},
   "kind": "headline",
   "id": "E25",
-  "fetched": "2026-12-28"
- },
- {
-  "source": "google_news",
-  "title": "4 Research-Backed Ways To Feel Happier in Everyday Life - Verywell Mind",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnBYMjFNak1iZG04end3aHc0bm5RTG1GSkFieXZISzNSa1JkNlN1cGZVb1Y3UXhnQ0thNWpOOEZlenVtMHJiQlFVaGFnVGZDeTdDRHVxWW5OaUQwTkh0WGRROEFQSUo4WnhqMTBRSVlnclFsQW9xQThCcENuYmFub1BR?oc=5",
-  "date": "2026-12-25",
-  "metrics": {},
-  "kind": "headline",
-  "id": "E26",
   "fetched": "2026-12-28"
  },
  {
@@ -424,7 +414,27 @@
   "date": "2026-12-23",
   "metrics": {},
   "kind": "headline",
+  "id": "E26",
+  "fetched": "2026-12-28"
+ },
+ {
+  "source": "google_news",
+  "title": "How to Break the Habit of Biting Your Nails: Scientists Have Found a Simple Method That Works in 6 Weeks - www.unian.info",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUxraGlTQUZtYVVnVWZyZkVldnBVVXpmajFTclY4V2tUX0ZKWlRlUGhnVlJjSk9wVEozX0RUMXUxWWEwMkJsODlPanFYdEYzRXdLZTVEZ0tEdzJWbmEwdV8tQWprei1GdHEwZV9SX1ZnUXdLVkgxdVRXMVJ2eWV1ZEJpUWRNSGQ0ajVlVDVQRVhEWmNXVFNyd0pJWS1ZQQ?oc=5",
+  "date": "2026-12-27",
+  "metrics": {},
+  "kind": "headline",
   "id": "E27",
+  "fetched": "2026-12-28"
+ },
+ {
+  "source": "google_news",
+  "title": "4 Research-Backed Ways To Feel Happier in Everyday Life - Verywell Mind",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnBYMjFNak1iZG04end3aHc0bm5RTG1GSkFieXZISzNSa1JkNlN1cGZVb1Y3UXhnQ0thNWpOOEZlenVtMHJiQlFVaGFnVGZDeTdDRHVxWW5OaUQwTkh0WGRROEFQSUo4WnhqMTBRSVlnclFsQW9xQThCcENuYmFub1BR?oc=5",
+  "date": "2026-12-25",
+  "metrics": {},
+  "kind": "headline",
+  "id": "E28",
   "fetched": "2026-12-28"
  },
  {
@@ -434,7 +444,7 @@
   "date": "2026-12-22",
   "metrics": {},
   "kind": "headline",
-  "id": "E28",
+  "id": "E29",
   "fetched": "2026-12-28"
  },
  {
@@ -442,16 +452,6 @@
   "title": "The 5-Minute Habit That Will Reenergize Your Body and Mind - The Art of Manliness",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMdkdfNkNqbFpUbDh2UTYzR2hOczFYWlVHb2RNWE9fYTNtbmQ1M0FMMjlZQmRXbC1ueEo5cjRqbHU3dGJQNU9tMVlYMF81dk1pa24weEZFcEU0VUFzSVdLQTZTUW5SUQ?oc=5",
   "date": "2026-12-25",
-  "metrics": {},
-  "kind": "headline",
-  "id": "E29",
-  "fetched": "2026-12-28"
- },
- {
-  "source": "google_news",
-  "title": "The 15 Minutes Your New Year’s Resolution May Be Missing - Psychology Today",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSXdGVUpfd0pmdTVlS1cyWlExenlIQi1TQk40UUZUVTBhVkFfbFFnVzdQSGZOSEdZLXhiRHFxcE51RTVFamE5UnB3QXhWT0dKeFB4ZHdUbHV0VlU1anlZNXphVWtDdG5VVU13Z1dnTG52NG1KTjlsMEE2VlJhZUNKQ0hNYkNnYklTWEQ2c1BsY2N1QzMzRUJlU1pKN3k4di1MamFDZ0NJbnFudzVsUFFhOTZWbS0xX0ZjYXhwUXo5VWM2VEZH?oc=5",
-  "date": "2026-12-28",
   "metrics": {},
   "kind": "headline",
   "id": "E30",
@@ -509,9 +509,9 @@
  },
  {
   "source": "google_news",
-  "title": "Twelve Days of Resilience: 2026 Stories With Staying Power - Resilience Media",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTNRUnh0WE1kR3NuQVlkaUdDWVlHZ3VDTTVRLThVZ1pzZEpaS3gtODE1Wlc1SmxoNlBlSmRXVG5TMXJYaDdYcW9ybzdjbEF0a05wY2JEdjlLRngyR2EwdTZmT29VS2pXZkdmLUI0a1VsTTE0TjBEY0YtYkJSS3AtcUJCNE9wVE1pdk1HS2tR?oc=5",
-  "date": "2026-12-24",
+  "title": "UNDRR introduces practical tools to strengthen Egypt’s water infrastructure resilience and recovery readiness - UNDRR",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXy1SUmVneUo4YVlNaVppNDZ5SWNnWjFORFBETzRYbm5nZWlxd1VYNEtmXzUzeG4xTy00YkpEOW9BQUtOMGtkQ0ZYSEw1dXhhQURWQUV1UURlQ3ptamJvUENkWXoxSnZxV0VLUXdpMHpIa3NwV3NYbmVGZEduQ3B2djR0d3U2V0JwSmFMWTNFYUppb1ZOR2pkVUpnLUJzN2E3MjJIMUVuclFHVmxnNUM0dlZPYw?oc=5",
+  "date": "2026-12-27",
   "metrics": {},
   "kind": "headline",
   "id": "E36",
@@ -519,9 +519,9 @@
  },
  {
   "source": "google_news",
-  "title": "The resilience habits that help comms pros grow their influence - Ragan Communications",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVnRUd1NmbzRqb01GSWE0ZkJYOFlBZ3kzNEZxSzFCWTNxci1vcHRoa2xYME9RMVV0Vlp2OGhhd2VhS0hWc2xOWGw2OGpuRVpvWXp2Sk9wVGNXdE1XTFRNQkY4WWxBU2duVEE?oc=5",
-  "date": "2026-12-23",
+  "title": "Twelve Days of Resilience: 2026 Stories With Staying Power - Resilience Media",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTNRUnh0WE1kR3NuQVlkaUdDWVlHZ3VDTTVRLThVZ1pzZEpaS3gtODE1Wlc1SmxoNlBlSmRXVG5TMXJYaDdYcW9ybzdjbEF0a05wY2JEdjlLRngyR2EwdTZmT29VS2pXZkdmLUI0a1VsTTE0TjBEY0YtYkJSS3AtcUJCNE9wVE1pdk1HS2tR?oc=5",
+  "date": "2026-12-24",
   "metrics": {},
   "kind": "headline",
   "id": "E37",
@@ -529,9 +529,9 @@
  },
  {
   "source": "google_news",
-  "title": "Philip Morris: A Resilient Dividend Story Amid Inflation Risks In 2027 - Seeking Alpha",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdVNteEpwNzhFMGlqbjNfMkVFVzg2RVpVemZUWXNOZW5tR1VsWTNnVnB1b0VkLUxRalBsNjl3MXI3V0JMSVRRUjJpeXprVFdDaEFfZS16VXB6VWN2TWFyT2dBZGVNRE9vRDlySlpXWDdYdnhwZVdLUnM1SHVWcHUyYVRxcTRqT01PNGNVOHNkWl9RRWc2M1RmcE5idDl4NXJRc3I0WXMxd1pRbDlfc1g1MmpFUVRZLXdoQWtfS0JBOC1iQQ?oc=5",
-  "date": "2026-12-22",
+  "title": "The resilience habits that help comms pros grow their influence - Ragan Communications",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVnRUd1NmbzRqb01GSWE0ZkJYOFlBZ3kzNEZxSzFCWTNxci1vcHRoa2xYME9RMVV0Vlp2OGhhd2VhS0hWc2xOWGw2OGpuRVpvWXp2Sk9wVGNXdE1XTFRNQkY4WWxBU2duVEE?oc=5",
+  "date": "2026-12-23",
   "metrics": {},
   "kind": "headline",
   "id": "E38",
