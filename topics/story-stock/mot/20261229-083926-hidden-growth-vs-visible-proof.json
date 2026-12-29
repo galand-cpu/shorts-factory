@@ -1,0 +1,70 @@
+{
+ "slug": "hidden-growth-vs-visible-proof",
+ "title": "Hidden Growth vs Visible Proof",
+ "plot": "seed film: You planted it 300 days ago. / Still no green. / Everyone else left. / Deep underground, massive golden roots spread. / What are you hiding?",
+ "summary": "Real progress often grows out of sight first. Not seeing results yet is not the same as nothing happening.",
+ "description": "True progress happens beneath the surface long before anyone can see it.\n\nSave this for the day you need it.",
+ "tags": [
+  "patience",
+  "roots",
+  "growth",
+  "quiet",
+  "time"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "violet",
+  "bg": "black",
+  "fig": "she"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You planted it 300 days ago. / Still no green. / Everyone else left. / Deep underground, massive golden roots spread. / What are you hiding?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "words": {
+  "open": "You planted it 300 days ago.",
+  "none1": "Still no green.",
+  "none2": "Everyone else left.",
+  "under": "Deep underground, massive golden roots spread.",
+  "end": "What are you hiding?"
+ },
+ "sources": [],
+ "words_said": "You planted it 300 days ago. / Still no green. / Everyone else left. / Deep underground, massive golden roots spread. / What are you hiding?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "roots-first",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "she",
+  "place": "seed",
+  "look": {
+   "pal": "violet",
+   "bg": "black",
+   "fig": "she"
+  },
+  "words_said": "You planted it 300 days ago. / Still no green. / Everyone else left. / Deep underground, massive golden roots spread. / What are you hiding?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 7,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 7,
+  "tension": 8,
+  "reply": 9
+ },
+ "below_a_plus": true
+}

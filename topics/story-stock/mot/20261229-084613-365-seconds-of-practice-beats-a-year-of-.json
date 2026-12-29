@@ -1,0 +1,69 @@
+{
+ "slug": "365-seconds-of-practice-beats-a-year-of-scrolling",
+ "title": "365 seconds of practice beats a year of scrolling",
+ "plot": "split film: Your day, your choice. / Most nights you stay seated. / Progress hides behind the scroll. / Light finally reaches you. / Will you swap scroll now?",
+ "summary": "Trading a little scrolling time for a little practice, every day, changes a whole year.",
+ "description": "A tiny daily habit can turn a stagnant year into a bright breakthrough. Watch the light shift when you trade scrolling for movement.\n\nSave this for the day you need it.",
+ "tags": [
+  "habit",
+  "consistency",
+  "focus",
+  "change",
+  "growth"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "look": {
+  "pal": "ember",
+  "bg": "forest",
+  "fig": "he"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your day, your choice. / Most nights you stay seated. / Progress hides behind the scroll. / Light finally reaches you. / Will you swap scroll now?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "split"
+ },
+ "words": {
+  "open": "Your day, your choice.",
+  "mid1": "Most nights you stay seated.",
+  "mid2": "Progress hides behind the scroll.",
+  "pay": "Light finally reaches you.",
+  "end": "Will you swap scroll now?"
+ },
+ "sources": [],
+ "words_said": "Your day, your choice. / Most nights you stay seated. / Progress hides behind the scroll. / Light finally reaches you. / Will you swap scroll now?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "trade-scroll",
+  "shape": "split",
+  "opener": "dark",
+  "cast": "he",
+  "place": "split",
+  "look": {
+   "pal": "ember",
+   "bg": "forest",
+   "fig": "he"
+  },
+  "words_said": "Your day, your choice. / Most nights you stay seated. / Progress hides behind the scroll. / Light finally reaches you. / Will you swap scroll now?"
+ },
+ "editor": {
+  "send": 9,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 9,
+  "tension": 9,
+  "reply": 9
+ }
+}
