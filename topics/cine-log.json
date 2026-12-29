@@ -3208,5 +3208,38 @@
 "dissolve",
 "iris"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-you-suddenly-love-songs-you-hated",
+"cam": [
+"crane_down",
+"push_detail",
+"tilt_up",
+"push_detail",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"push_detail",
+"crash",
+"push_detail",
+"dolly_in",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"iris",
+"slide",
+"iris",
+"whip",
+"iris",
+"slide",
+"iris",
+"smash",
+"slide",
+"iris",
+"dissolve",
+"iris"
+]
 }
 ]
