@@ -1,0 +1,154 @@
+{
+ "title": "The Future of Heavy Lifting",
+ "lines": [
+  {
+   "text": "One heavy lift can cause lasting back pain.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Ouch!",
+    "warning"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Meet the robotic suits designed to carry your load.",
+   "view": "title",
+   "items": [
+    "Wearable Robot Suits",
+    "robot"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "These exoskeletons act like an external skeleton for your body.",
+   "view": "robot",
+   "items": [
+    "work",
+    "An external skeleton"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Passive models use springs to capture and release energy.",
+   "view": "steps",
+   "items": [
+    "gear|Store energy",
+    "gear|Release energy"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Workers strap these frames on to handle heavy tasks.",
+   "view": "robot",
+   "items": [
+    "work",
+    "Strap it on"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They turn grueling labor into something much lighter.",
+   "view": "person",
+   "items": [
+    "happy",
+    "This is easy!",
+    "check"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A 2021 study showed a 40 percent drop in back strain.",
+   "view": "stat",
+   "items": [
+    "40%",
+    "less muscle strain"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Hyundai already uses support vests on assembly lines.",
+   "view": "title",
+   "items": [
+    "Hyundai already uses support vests on"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch.",
+   "view": "question",
+   "items": [
+    "What is the downside?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Current models can feel bulky or restrict movement.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "It feels heavy",
+    "dumbbell"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experts expect future suits to be as light as clothing.",
+   "view": "robot",
+   "items": [
+    "work",
+    "Next-gen materials"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The future of work is wearable. Follow for more!",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how wearable robots are protecting workers. These exoskeletons change the way we work.",
+ "tags": [
+  "robot",
+  "future",
+  "tech",
+  "exoskeleton",
+  "industry",
+  "ai"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "exoskeletons-labor-force",
+ "pillar": "robots",
+ "slug": "the-future-of-heavy-lifting",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 7
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "exoskeletons-labor-force",
+  "place": "robots",
+  "opener": "person",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

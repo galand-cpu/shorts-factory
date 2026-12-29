@@ -494,5 +494,21 @@
 "pillar": "energy",
 "form": "long",
 "title": "The 20 Tesla Magnet Changing Clean Energy Forever"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-29",
+"topic": "autonomous-delivery-drones",
+"pillar": "transport",
+"form": "short",
+"title": "When Millions of Drones Fill Your Suburb"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-29",
+"topic": "exoskeletons-labor-force",
+"pillar": "robots",
+"form": "short",
+"title": "The Future of Heavy Lifting"
 }
 ]

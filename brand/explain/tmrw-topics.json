@@ -422,5 +422,89 @@
   "pillar": "medicine and the body",
   "form": "short long",
   "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "synthetic-biology-architecture",
+  "title": "What happens when buildings are made of living fungus?",
+  "angle": "Viewers will understand how mycelium bricks are grown and how they can replace concrete to reduce carbon emissions.",
+  "facts": [
+   "Mycelium composites have compressive strengths comparable to traditional building materials (Architectural Science Review, 2021).",
+   "Growing structural blocks from fungal roots consumes a fraction of the energy required to bake clay bricks (Nature Sustainability, 2022)."
+  ],
+  "pillar": "future cities",
+  "form": "short long",
+  "source": "ai research 2026-12-29"
+ },
+ {
+  "id": "nanobots-targeted-drug-delivery",
+  "title": "Inside the race to build medical nanobots",
+  "angle": "Viewers will understand how microscopic robots engineered from DNA origami can navigate the bloodstream to deliver drugs directly to cancer cells.",
+  "facts": [
+   "DNA origami allows scientists to fold genetic strands into precise nanoscale cages that open only in the presence of specific diseased cells (Science, 2021).",
+   "Targeted nanoparticle delivery significantly reduces the systemic toxicity associated with conventional chemotherapy (National Cancer Institute, 2022)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-29"
+ },
+ {
+  "id": "augmented-reality-contact-lenses",
+  "title": "The real reason smart contact lenses took so long to build",
+  "angle": "Viewers will understand the micro-display and wireless power challenges behind putting a computer screen directly on the eyeball.",
+  "facts": [
+   "Prototypes of smart contact lenses feature MicroLED displays smaller than a grain of sand (Mojo Vision, 2022).",
+   "Powering an in-eye display requires extremely safe, microscopic wireless radio-frequency receivers (IEEE Transactions on Biomedical Engineering, 2021)."
+  ],
+  "pillar": "everyday gadgets",
+  "form": "short long",
+  "source": "ai research 2026-12-29"
+ },
+ {
+  "id": "ai-climate-prediction",
+  "title": "How AI will change weather forecasting by 2030",
+  "angle": "Viewers will understand how machine learning models can predict global weather patterns in seconds instead of hours.",
+  "facts": [
+   "Google DeepMind's GraphCast model can forecast global weather conditions 10 days in advance in under a minute (Science, 2023).",
+   "AI weather models outperform traditional physics-based numerical prediction systems on over 90 percent of standard verification metrics (European Centre for Medium-Range Weather Forecasts, 2023)."
+  ],
+  "pillar": "AI",
+  "form": "short long",
+  "source": "ai research 2026-12-29"
+ },
+ {
+  "id": "autonomous-delivery-drones",
+  "title": "What happens when drone delivery takes over suburbs",
+  "angle": "Viewers will understand the acoustic, regulatory, and logistical hurdles of deploying millions of automated delivery drones.",
+  "facts": [
+   "Commercial drone delivery services have successfully completed hundreds of thousands of residential drop-offs (Alphabet's Wing, 2023).",
+   "Community noise pollution remains one of the primary regulatory barriers cited by aviation authorities (Federal Aviation Administration, 2022)."
+  ],
+  "pillar": "transport",
+  "form": "short long",
+  "source": "ai research 2026-12-29"
+ },
+ {
+  "id": "exoskeletons-labor-force",
+  "title": "Robot suits you can wear explained",
+  "angle": "Viewers will understand how motorized and passive exoskeletons reduce physical fatigue and injury for industrial workers.",
+  "facts": [
+   "Industrial exoskeletons can reduce lower-back muscle strain by up to 40 percent during heavy lifting tasks (Occupational Ergonomics, 2021).",
+   "Major automotive manufacturers have deployed upper-body support vests across multiple global assembly lines (Hyundai Motor Group, 2022)."
+  ],
+  "pillar": "robots",
+  "form": "short long",
+  "source": "ai research 2026-12-29"
+ },
+ {
+  "id": "synthetic-biology-meat",
+  "title": "Why lab-grown meat is harder than it looks",
+  "angle": "Viewers will understand the massive bioreactor scaling and nutrient medium costs that prevent cultivated meat from dominating supermarket shelves.",
+  "facts": [
+   "Producing cultivated meat at scale requires expensive medical-grade growth factors and amino acids (Good Food Institute, 2022).",
+   "Regulatory approval for human consumption has only been granted in a small number of global markets such as Singapore and the United States (USDA, 2023)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-29"
  }
 ]
