@@ -3239,5 +3239,32 @@
 "iris",
 "whip"
 ]
+},
+{
+"brand": "ntm",
+"slug": "3-signs-of-love-bombing-that-look-like-true-love",
+"cam": [
+"pull_reveal",
+"orbit",
+"push_detail",
+"orbit",
+"handheld",
+"orbit",
+"push_detail",
+"orbit",
+"dolly_out",
+"orbit"
+],
+"tr": [
+"wipe",
+"cut",
+"cut",
+"cut",
+"wipe",
+"cut",
+"cut",
+"dissolve",
+"cut"
+]
 }
 ]
