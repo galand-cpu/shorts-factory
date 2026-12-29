@@ -1,0 +1,1730 @@
+{
+  "title": "Why Your Brain Actually Loves Doing Absolutely Nothing",
+  "description": "Discover the hidden superpower of boredom and how doing nothing sparks your most creative ideas. Learn how the brain uses under-stimulation to build long-term future plans and solve complex problems. Watch until the end to master your downtime.",
+  "tags": [
+    "boredom",
+    "brain",
+    "creativity",
+    "psychology",
+    "mind",
+    "focus",
+    "thinking",
+    "science"
+  ],
+  "lines": [
+    {
+      "text": "You reach for your phone the exact second your mind starts to slow down.",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "reaching for phone",
+        "phone"
+      ],
+      "chapter": "The Trap of Constant Stimulation",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That tiny, quiet moment of stillness feels almost unbearable.",
+      "view": "question",
+      "items": [
+        "Why does silence feel so heavy?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is as if your brain is screaming for a distraction.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "screaming for input"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So you swipe, you scroll, and you tap through endless, shiny feeds.",
+      "view": "list",
+      "items": [
+        "phone|swiping",
+        "chat|scrolling",
+        "film|tapping"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are filling every single micro-second of silence with digital noise.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "endless noise"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But this constant stream of stimulation is actually starving your mind.",
+      "view": "person",
+      "items": [
+        "worried",
+        "starving"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is like feeding your brain nothing but mental junk food.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "low energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It might feel satisfying for a brief moment.",
+      "view": "person",
+      "items": [
+        "happy",
+        "scrolling"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But it leaves your mental energy completely and utterly depleted.",
+      "view": "scale",
+      "items": [
+        "junk food",
+        "real rest",
+        "real rest"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are trading deep, meaningful thought for shallow, mindless input.",
+      "view": "versus",
+      "items": [
+        "brain|deep thought",
+        "phone|shallow input"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By constantly avoiding the 'nothingness,' you are cutting off a vital resource.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "locked potential"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think back to the last time you just sat there.",
+      "view": "person",
+      "items": [
+        "calm",
+        "sitting still"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No music playing, no podcasts, and no mindless videos.",
+      "view": "list",
+      "items": [
+        "chat|no podcasts",
+        "film|no videos",
+        "phone|no scrolling"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Just you, staring at a blank, empty wall.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "staring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels awkward, doesn't it?",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "so awkward"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels like you are doing something wrong or wasting time.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "wasting time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But what if that uncomfortable emptiness is actually where the magic happens?",
+      "view": "brain",
+      "items": [
+        "front",
+        "creative spark"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To understand why, we need to look at what happens when you stop.",
+      "view": "question",
+      "items": [
+        "What happens when you stop?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When the outside world goes quiet, a hidden part of your brain wakes up.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "Default Mode Network"
+      ],
+      "chapter": "Awakening the Default Mode",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists call this the Default Mode Network.",
+      "view": "title",
+      "items": [
+        "Default Mode Network",
+        "brain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of it as your brain's 'idle' setting.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Idle Mode"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Most of the time, your brain is focused on a specific task.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I'm focusing!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Like scrolling through your phone or finishing a project.",
+      "view": "list",
+      "items": [
+        "phone|Scrolling",
+        "book|Studying"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In those moments, your mind is like a laser, focused on one spot.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Laser Focus"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But the second you get bored, that laser turns off.",
+      "view": "person",
+      "items": [
+        "calm",
+        "So boring..."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And suddenly, a whole network of neurons deep inside you lights up.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "Active DMN"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This isn't a 'shutdown' or a nap.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Not off!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It's more like a backstage engine that starts humming.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Backstage Engine"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "While you're staring at a blank wall, your brain is actually working overtime.",
+      "view": "two",
+      "items": [
+        "calm",
+        "thinking",
+        "Nothing to do",
+        "Wait, I have an idea!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It stops looking at the world and starts looking at you.",
+      "view": "versus",
+      "items": [
+        "globe|Outside",
+        "person|Inside"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It connects old memories, weird feelings, and random ideas.",
+      "view": "steps",
+      "items": [
+        "|Past",
+        "heart|Feeling",
+        "bulb|Idea"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is what experts call self-referential thought.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Self-reflection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Basically, your brain is having a private meeting with itself.",
+      "view": "two",
+      "items": [
+        "thinking",
+        "thinking",
+        "What do we think?",
+        "I'm not sure yet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So, if you feel restless and empty, don't fight it.",
+      "view": "person",
+      "items": [
+        "worried",
+        "I'm wasting time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain is just switching gears from doing to thinking.",
+      "view": "scale",
+      "items": [
+        "Focus",
+        "Wandering",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But what exactly is it doing in that backstage area?",
+      "view": "question",
+      "items": [
+        "What happens backstage?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That's where the real magic begins.",
+      "view": "icon",
+      "items": [
+        "star",
+        "The Magic"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Boredom flips a switch inside you, lighting the default mode network for you.",
+      "view": "brain",
+      "items": [
+        "default mode network|active"
+      ],
+      "chapter": "The Power of Creative Incubation",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That quiet hub is the brain’s secret creative lab that fuels imagination.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "It fuels imagination"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Mann and Cadman showed this idle state actually fuels idea incubation in everyday life.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Creative spark"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you’re stuck, the brain starts linking far‑away concepts across the mind.",
+      "view": "list",
+      "items": [
+        "brain|connects dots",
+        "clock|across the mind",
+        "rocket|launches ideas",
+        "target|future goals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That’s why your best ideas hide behind pure under‑stimulation when you think nothing.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Ideas hide when bored"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind wanders, stitching together memories like a collage and reshapes them.",
+      "view": "steps",
+      "items": [
+        "brain|Recall",
+        "magnet|Attract",
+        "bulb|Create"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Each stray thought is a clue you didn’t know you needed.",
+      "view": "question",
+      "items": [
+        "What clue is hiding now?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The longer the lull, the more distant neurons start chatting in your cortex.",
+      "view": "versus",
+      "items": [
+        "brain|quiet",
+        "brain|talk"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That chatter builds bridges between unrelated dots of thought.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Linking ideas"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Result? A fresh solution that active focus never reached for you.",
+      "view": "person",
+      "items": [
+        "calm",
+        "I just solved it!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of a problem you’ve been chewing on that’s been nagging.",
+      "view": "question",
+      "items": [
+        "Stuck on a problem?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now schedule a dull afternoon with zero screens to clear your head.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "No screens"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let boredom run its course and watch your brain remix the puzzle in unexpected ways.",
+      "view": "brain",
+      "items": [
+        "default mode network|remixing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might discover the answer was hiding in that idle moment all along.",
+      "view": "person",
+      "items": [
+        "calm",
+        "The answer was right there!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So, can a lazy day actually solve what active work can’t for you?",
+      "view": "question",
+      "items": [
+        "Can laziness beat hard work?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stay tuned, because next we’ll see how that quiet mind plans your future.",
+      "view": "title",
+      "items": [
+        "Wandering Into the Future",
+        "rocket"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When your phone sits silent, your mind begins to drift far away.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Your mind drifts away"
+      ],
+      "chapter": "Wandering Into the Future",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Suppressed stimulation leads directly to a heightened state of mind wandering.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Heightened mind wandering state"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Schooler and colleagues proved this drifting keeps your long-term goals alive.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Keeping goals alive"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your wandering thoughts map out tomorrow while you stare into empty space.",
+      "view": "icon",
+      "items": [
+        "cloud",
+        "Mapping out tomorrow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of your brain as a quiet planning room behind closed doors.",
+      "view": "title",
+      "items": [
+        "Quiet planning room"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "While you feel unproductive, neurons connect future desires with present memories.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Connecting future desires"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why is daydreaming secretly the ultimate form of future planning?",
+      "view": "question",
+      "items": [
+        "Why is daydreaming future planning?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because linear focus blocks the bigger picture from entering your awareness.",
+      "view": "scale",
+      "items": [
+        "Linear focus",
+        "Bigger picture",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without daily distractions, you finally give your internal compass true control.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Internal compass control"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every time you zone out, you build a mental bridge toward tomorrow.",
+      "view": "title",
+      "items": [
+        "Bridge toward tomorrow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might feel guilty for wasting hours staring at the living room ceiling.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Guilty for wasting hours"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But researchers see active cognitive construction happening beneath that sleepy surface.",
+      "view": "title",
+      "items": [
+        "But researchers see active cognitive constru"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This means your idle moments are actually your most strategic life rehearsals.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Strategic life rehearsals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You prepare for upcoming challenges without ever lifting a single finger.",
+      "view": "title",
+      "items": [
+        "Preparing without lifting a finger"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So what happens when you completely stop fighting the urge to wander?",
+      "view": "question",
+      "items": [
+        "Stop fighting the wander urge?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us uncover how the final piece of this puzzle protects your sanity.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Protects your sanity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Society tells you that empty time is just a massive waste of potential.",
+      "view": "person",
+      "items": [
+        "worried",
+        "I'm wasting time",
+        "clock"
+      ],
+      "chapter": "Harnessing the Quiet Power",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We are constantly told that if we aren’t \"doing,\" we are failing.",
+      "view": "versus",
+      "items": [
+        "check|Doing",
+        "cross|Failing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But your biology thinks the exact opposite of that.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "Biology knows"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Those quiet pauses? They are actually a vital survival mechanism.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Survival mechanism"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of it as a deep background system check for your mind.",
+      "view": "list",
+      "items": [
+        "gear|System check",
+        "battery|Recharging"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of running away from the silence, try leaning right into it.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Just listen"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Don't fear the \"nothingness\" of a long bus ride or a slow queue.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Waiting time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That's when your brain starts solving the problems you forgot you even had.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Solving problems"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It’s not laziness; it’s actually deep, subconscious maintenance for your psyche.",
+      "view": "list",
+      "items": [
+        "check|Mental upkeep",
+        "check|Internal update"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So, the next time you feel that sudden, frantic itch to check your phone...",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "phone"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "...take a breath and ask if you are just avoiding an idea.",
+      "view": "question",
+      "items": [
+        "Are you avoiding an idea?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How will you spend your next moment of absolute, quiet boredom?",
+      "view": "icon",
+      "items": [
+        "question",
+        "Your next move?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will you feed the endless scroll, or will you feed your soul?",
+      "view": "versus",
+      "items": [
+        "phone|Scrolling",
+        "bulb|Ideas"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Boredom isn't a void; it is a launchpad for your best self.",
+      "view": "icon",
+      "items": [
+        "rocket",
+        "Fuel for growth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching. Subscribe to The Mind Lab for more.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "what-happens-in-your-brain-when-you-experience-bor",
+  "pillar": "memory and the brain",
+  "slug": "why-your-brain-actually-loves-doing-absolutely-nothing",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "what-happens-in-your-brain-when-you-experience-bor",
+    "place": "memory and the brain",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
