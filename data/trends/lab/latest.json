@@ -1,6 +1,6 @@
 {
  "page": "lab",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "profile": {
   "niche": "psychology",
   "sub_niche": "whiteboard psychology explainers about habits, emotions, confidence and decisions",
@@ -32,7 +32,7 @@
    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18140486410655444",
@@ -45,7 +45,7 @@
    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18118377692075898",
@@ -58,7 +58,7 @@
    "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "17935316658385596",
@@ -71,7 +71,7 @@
    "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18121145071824100",
@@ -84,7 +84,7 @@
    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18192631339412471",
@@ -97,7 +97,7 @@
    "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "17932735890429370",
@@ -110,7 +110,7 @@
    "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18064739447789706",
@@ -123,7 +123,7 @@
    "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18095478044468440",
@@ -136,7 +136,7 @@
    "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18123131236962874",
@@ -149,19 +149,15 @@
    "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
-  "pattern: State a common everyday habit and reveal its surprising impact on the average person.",
-  "pattern: Pose a shocking or unusual question inviting the audience to test themselves.",
-  "pattern: Make a bold, controversial generalization about a specific group to spark debate.",
-  "pattern: Expose a hidden truth or danger behind a familiar household item.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "accounts": [
    "kurzgesagt",
    "asapscience"
@@ -175,43 +171,7 @@
    "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
    "most breakouts were posted on Sun (3 of 3)"
   ],
-  "why": [
-   {
-    "what": "Breakout posts entirely avoid opening with direct questions.",
-    "why": "Audience members experience interview fatigue from question-based hooks, whereas declarative statements immediately establish authority and invite passive consumption without requiring mental effort.",
-    "apply": "We must replace interrogative openings in our habit and confidence explainers with bold declarative statements of fact.",
-    "kind": "hook",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "A significant portion of top-performing hooks incorporate explicit numerical data.",
-    "why": "Numbers act as cognitive anchors that promise concrete, bounded information rather than vague generalities, satisfying the brain's desire for measurable truth.",
-    "apply": "Our whiteboard explainers on decision-making should introduce quantifiable metrics or statistics in the opening line.",
-    "kind": "topic",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "High-performing content consistently addresses the viewer directly in the opening phrase.",
-    "why": "Direct second-person pronouns trigger personal relevance and self-referential encoding, making the viewer feel directly targeted by the psychological insight.",
-    "apply": "We must frame our scripts around the individual viewer's internal experiences with emotions and habits.",
-    "kind": "emotion",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Breakout posts feature substantially longer captions compared to ordinary posts.",
-    "why": "Extended text provides additional context and depth, signaling high educational value and encouraging longer dwell times as readers process the extra details.",
-    "apply": "Our page should expand the descriptive text accompanying each psychology explainer to provide richer framing.",
-    "kind": "format",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "The highest-tier content is published exclusively on Sundays.",
-    "why": "Weekend viewers possess elevated levels of discretionary leisure time, allowing them to engage deeply with thoughtful or complex educational material.",
-    "apply": "We need to schedule our most important psychological concept releases for Sunday publication slots.",
-    "kind": "timing",
-    "label": "AI ESTIMATE from captions + numbers"
-   }
-  ],
+  "why": [],
   "breakouts": [
    {
     "creator": "kurzgesagt",

@@ -1,6 +1,6 @@
 {
  "page": "ntm",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "profile": {
   "niche": "psychology",
   "sub_niche": "body language and nonverbal communication, dark psychology awareness, human behaviour analysis, interpersonal psychology, psychological self-defense, social dominance and status, evolutionary psychology",
@@ -9,12 +9,13 @@
  },
  "competitors": [
   "alanbecker",
+  "charismaoncommand",
   "sketchplanations"
  ],
  "log": [
   "licensed music: 87 tracks known",
   "competitors: 24 Reels from 2 accounts",
-  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
+  "candidates: 8 suggested by AI and checked, 1 verified in niche and consistent",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
@@ -204,7 +205,7 @@
    "url": "https://www.instagram.com/reel/DhFtEwgBp6h/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18118136285151368",
@@ -217,7 +218,7 @@
    "url": "https://www.instagram.com/reel/DgqExfBBZhm/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18486245812113585",
@@ -230,7 +231,7 @@
    "url": "https://www.instagram.com/reel/DgGJ4Q3BL0R/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18120267715970529",
@@ -243,7 +244,7 @@
    "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "17981182434167439",
@@ -256,7 +257,7 @@
    "url": "https://www.instagram.com/reel/DhNbV4-BYei/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18057098663809815",
@@ -269,7 +270,7 @@
    "url": "https://www.instagram.com/reel/DgNDiFfBQ_F/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18141785662636593",
@@ -282,7 +283,7 @@
    "url": "https://www.instagram.com/reel/Dg8NoJqB_qW/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18094840034694529",
@@ -295,7 +296,7 @@
    "url": "https://www.instagram.com/reel/DhTPBTXhuSo/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "17925476307530869",
@@ -308,7 +309,7 @@
    "url": "https://www.instagram.com/reel/DgixUPBh13L/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   },
   {
    "id": "18114695102349942",
@@ -321,57 +322,64 @@
    "url": "https://www.instagram.com/reel/Df4dOLhtmaD/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-28"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 1 with a number, 1 speak to 'you'",
-  "pattern: A character or entity encounters a specific rival or counterpart in a dramatic context.",
-  "pattern: A standalone numerical figure or statistic presented without additional context or explanation.",
-  "pattern: An instructional guide detailing an absurdly basic everyday action using a formalized format.",
-  "pattern: A humorous declaration highlighting an unexpected social dynamic or situational outcome.",
+  "pattern: How to [Action] - [Format Qualifier]",
+  "pattern: [Character/Subject] [Unexpected Event or Conflict]",
+  "pattern: [Subject] [Modern Slang or Trait]",
+  "pattern: The [Descriptive Title or Archetype]",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "accounts": [
    "alanbecker",
-   "sketchplanations"
+   "sketchplanations",
+   "charismaoncommand"
   ],
   "measured": [
-   "breakouts: 4 Reels at 2.08-10.1x their account's usual views; compared with 13 ordinary Reels",
-   "25% of breakouts open with a question vs 0% of ordinary Reels",
-   "25% of breakouts have a number in the first line vs 0% of ordinary Reels",
-   "median caption words: 5.5 on breakouts vs 3 on ordinary Reels",
-   "engagement per view: 0.109 on breakouts vs 0.066 (1.7x)",
-   "most breakouts were posted on Mon (3 of 4)"
+   "breakouts: 5 Reels at 1.51-10.1x their account's usual views; compared with 17 ordinary Reels",
+   "20% of breakouts have a number in the first line vs 0% of ordinary Reels",
+   "median caption words: 6 on breakouts vs 4 on ordinary Reels",
+   "engagement per view: 0.097 on breakouts vs 0.064 (1.5x)",
+   "most breakouts were posted on Mon (3 of 5)"
   ],
   "why": [
    {
-    "what": "Opening with interrogative phrasing drives significantly higher view multipliers compared to declarative statements.",
-    "why": "Human psychology forces the brain to immediately seek closure upon hearing a question, compelling viewers to watch longer for the answer.",
-    "apply": "Start psychological self-defense videos with direct questions addressing vulnerable social behaviors.",
+    "what": "Framing the opening line as a tutorial or a specific utility.",
+    "why": "It triggers a desire for immediate acquisition of a new skill or a solution to a problem.",
+    "apply": "Present psychological defenses as actionable guides for specific social scenarios.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Integrating a digit within the initial hook correlates with multi-fold performance increases.",
-    "why": "Numbers act as cognitive anchors that promise structured, digestible information and trigger curiosity about the specific data point.",
-    "apply": "Frame titles around numbered psychological indicators, such as listing specific nonverbal signs of deceit.",
+    "what": "Incorporating isolated numbers into the initial text.",
+    "why": "Numbers create a curiosity gap or signal that the information is structured and easy to consume.",
+    "apply": "Use numerical counts to list red flags in body language or steps for behavioral analysis.",
     "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Providing slightly longer descriptive text in the primary hook yields substantially higher engagement ratios.",
-    "why": "Expanded framing sets a clearer context, allowing the audience to immediately assess personal relevance and emotional investment.",
-    "apply": "Craft detailed opening statements that explicitly connect human behavior analysis to everyday interpersonal struggles.",
-    "kind": "topic",
+    "what": "Positioning the caption around a confrontation or a challenge.",
+    "why": "It creates narrative tension and an emotional need to see the resolution of the conflict.",
+    "apply": "Contrast a dark psychology tactic with a psychological self-defense counter-move.",
+    "kind": "story",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Consistently publishing high-performing content structures on specific early-week days maximizes algorithmic reach.",
-    "why": "Predictable scheduling capitalizes on audience routine, capturing viewers when they actively seek engaging educational content.",
-    "apply": "Schedule our strongest dark psychology and social dominance status breakdowns specifically for Mondays.",
+    "what": "Using imperative verbs that promise a direct advantage to the viewer.",
+    "why": "It transforms the content from a passive observation into an active tool for the user's benefit.",
+    "apply": "Use command-based openings that tell the viewer to adopt a specific nonverbal cue to increase status.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Concentrating high-potential posts at the beginning of the work week.",
+    "why": "Leverages the psychological reset of a new week when users are more primed for self-improvement and social strategy.",
+    "apply": "Schedule the most actionable interpersonal psychology tips for Monday releases.",
     "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    }
@@ -420,6 +428,17 @@
     "posted": "2026-11-16",
     "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
     "first_line": "Walk Cycles - An Actual Short"
+   },
+   {
+    "creator": "charismaoncommand",
+    "views": 9805,
+    "ratio": 1.51,
+    "account_median": 6494,
+    "likes": 127,
+    "comments": 2,
+    "posted": "2026-11-10",
+    "url": "https://www.instagram.com/reel/Dfk00svNOhu/",
+    "first_line": "Steal this next time you want to ask someone out 👇"
    }
   ],
   "note": "MEASURED = computed from Instagram's numbers; 'why' = AI ESTIMATE (it cannot see the videos)."

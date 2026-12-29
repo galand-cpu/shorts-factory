@@ -206,5 +206,45 @@
  "chrisvoss": {
   "checked": "2026-12-27",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "thebehavioralarts": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "charismaoncommand": {
+  "reels": 22,
+  "median_views": 17529,
+  "best_views": 343840,
+  "engagement": 0.0269,
+  "followers": 61540,
+  "in_niche": true,
+  "consistent": true,
+  "score": 17529,
+  "seed": false,
+  "checked": "2026-12-28"
+ },
+ "joenavarro": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "healthygamergg": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "thepsychologyofinfluence": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "social_intelligence_coach": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "behavioral_analysis_pro": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "nonverbal_communication_coach": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

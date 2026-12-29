@@ -318,5 +318,45 @@
  "sealedair": {
   "checked": "2026-12-27",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "maag_group": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "wittmann_battenfeld": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "netstal_group": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "multivac": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "sig_group": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "tetrapak": {
+  "reels": 12,
+  "median_views": 2670,
+  "best_views": 80047,
+  "engagement": 0.029,
+  "followers": 23816,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-28"
+ },
+ "abb_robotics": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "kuka_robotics": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

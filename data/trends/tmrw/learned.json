@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "accounts": [
   "kurzgesagt",
   "asapscience"
@@ -13,43 +13,7 @@
   "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
   "most breakouts were posted on Sun (3 of 3)"
  ],
- "why": [
-  {
-   "what": "Breakout captions avoid interrogative hooks entirely, relying instead on declarative statements.",
-   "why": "Declarative sentences establish an immediate authoritative premise that demands attention, whereas questions can sometimes trigger user fatigue or feel like a predictable formula.",
-   "apply": "Our science page should start scripts with strong, surprising factual claims rather than asking direct questions to the audience.",
-   "kind": "hook",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Top-performing content frequently incorporates explicit numerical values directly into the opening line.",
-   "why": "Numbers provide immediate cognitive grounding and scale, making abstract or complex concepts feel concrete and quantifiable from the very first second.",
-   "apply": "We must integrate specific quantities, totals, or data points into the opening hooks of our futuristic and space-themed explainers.",
-   "kind": "topic",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "A high percentage of breakout hooks directly address the individual viewer by using second-person pronouns.",
-   "why": "Direct address creates instant personal relevance and intimacy, compelling the viewer to feel that the upcoming information directly impacts their daily life.",
-   "apply": "Our animated explainers should frame grand scientific topics around personal impact by speaking directly to the viewer early on.",
-   "kind": "emotion",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Breakout posts feature significantly longer descriptive text accompanying the video compared to ordinary uploads.",
-   "why": "Extended text builds anticipation, provides deeper context, and encourages viewers to spend more time engaging with the post metadata while the video loops.",
-   "apply": "We need to write more comprehensive, detailed captions that add layers of context and encourage extended dwell time on our futuristic content.",
-   "kind": "format",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "All breakout content in the dataset was published on a single specific day of the week.",
-   "why": "Audience scrolling habits and content consumption patterns peak on specific days when users have more leisure time to absorb complex educational material.",
-   "apply": "We must test concentrating our highest-tier space and technology explainers on Sunday publication slots to capture peak weekend traffic.",
-   "kind": "timing",
-   "label": "AI ESTIMATE from captions + numbers"
-  }
- ],
+ "why": [],
  "breakouts": [
   {
    "creator": "kurzgesagt",

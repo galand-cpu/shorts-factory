@@ -34,6 +34,12 @@
     "subscribers": 10100,
     "views": 1990142,
     "videos": 229
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 10300,
+    "views": 2012143,
+    "videos": 230
    }
   ]
  },
@@ -71,6 +77,12 @@
     "date": "2026-12-27",
     "subscribers": 1500000,
     "views": 186816319,
+    "videos": 1535
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 1500000,
+    "views": 186892003,
     "videos": 1535
    }
   ]
@@ -110,6 +122,12 @@
     "subscribers": 1020000,
     "views": 229904610,
     "videos": 1340
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 1020000,
+    "views": 229961290,
+    "videos": 1340
    }
   ]
  },
@@ -147,6 +165,12 @@
     "date": "2026-12-27",
     "subscribers": 1720,
     "views": 272357,
+    "videos": 34
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 1800,
+    "views": 255538,
     "videos": 34
    }
   ]
@@ -186,6 +210,12 @@
     "subscribers": 96800,
     "views": 13954351,
     "videos": 52
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 103000,
+    "views": 14740534,
+    "videos": 52
    }
   ]
  },
@@ -223,6 +253,12 @@
     "date": "2026-12-27",
     "subscribers": 8770,
     "views": 299784,
+    "videos": 32
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 8900,
+    "views": 301836,
     "videos": 32
    }
   ]
@@ -262,6 +298,12 @@
     "subscribers": 363,
     "views": 70372,
     "videos": 22
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 400,
+    "views": 78874,
+    "videos": 24
    }
   ]
  },
@@ -300,6 +342,12 @@
     "subscribers": 199,
     "views": 50476,
     "videos": 27
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 203,
+    "views": 54001,
+    "videos": 30
    }
   ]
  },
@@ -338,6 +386,12 @@
     "subscribers": 16900,
     "views": 1713870,
     "videos": 77
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 17200,
+    "views": 1740037,
+    "videos": 78
    }
   ]
  },
@@ -377,6 +431,12 @@
     "subscribers": 9240,
     "views": 9871232,
     "videos": 481
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 9330,
+    "views": 9949895,
+    "videos": 483
    }
   ]
  },
@@ -415,13 +475,20 @@
     "subscribers": 2980,
     "views": 2419496,
     "videos": 248
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 3020,
+    "views": 2445062,
+    "videos": 253
    }
   ]
  },
  "UCv2FNdTwdl6KaK3iDOwhC9g": {
   "name": "reboot memory",
   "hits": [
-   "https://www.youtube.com/watch?v=fYGlUAYUN5I"
+   "https://www.youtube.com/watch?v=fYGlUAYUN5I",
+   "https://www.youtube.com/watch?v=wT4SwwWkfmI"
   ],
   "history": [
    {
@@ -453,6 +520,12 @@
     "subscribers": 129000,
     "views": 31802249,
     "videos": 296
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 130000,
+    "views": 31911255,
+    "videos": 298
    }
   ]
  },
@@ -491,6 +564,12 @@
     "subscribers": 66400,
     "views": 4708521,
     "videos": 61
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 66400,
+    "views": 4708487,
+    "videos": 60
    }
   ]
  },
@@ -529,6 +608,12 @@
     "subscribers": 934,
     "views": 76048,
     "videos": 34
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 931,
+    "views": 78995,
+    "videos": 35
    }
   ]
  },
@@ -560,6 +645,12 @@
     "date": "2026-12-27",
     "subscribers": 28300,
     "views": 17791467,
+    "videos": 653
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 28400,
+    "views": 17905396,
     "videos": 653
    }
   ]
@@ -594,6 +685,12 @@
     "subscribers": 16900,
     "views": 11747980,
     "videos": 34
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 16900,
+    "views": 11776768,
+    "videos": 35
    }
   ]
  },
@@ -625,6 +722,12 @@
     "date": "2026-12-27",
     "subscribers": 52500,
     "views": 8282059,
+    "videos": 176
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 53900,
+    "views": 8522445,
     "videos": 176
    }
   ]
@@ -658,6 +761,12 @@
     "subscribers": 98300,
     "views": 15823635,
     "videos": 85
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 107000,
+    "views": 16848305,
+    "videos": 85
    }
   ]
  },
@@ -690,6 +799,12 @@
     "subscribers": 19500000,
     "views": 13971025178,
     "videos": 1130
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 19500000,
+    "views": 13974969595,
+    "videos": 1131
    }
   ]
  },
@@ -775,6 +890,12 @@
     "subscribers": 5750,
     "views": 4872400,
     "videos": 43
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 6010,
+    "views": 4984054,
+    "videos": 45
    }
   ]
  },
@@ -796,7 +917,8 @@
   "name": "Summarybysamir",
   "hits": [
    "https://www.youtube.com/watch?v=foOFGN7Aa0E",
-   "https://www.youtube.com/watch?v=f4fze1oKsTI"
+   "https://www.youtube.com/watch?v=f4fze1oKsTI",
+   "https://www.youtube.com/watch?v=R2ElqvCKOJ8"
   ],
   "history": [
    {
@@ -822,6 +944,12 @@
     "subscribers": 55700,
     "views": 28751766,
     "videos": 918
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 58500,
+    "views": 30717999,
+    "videos": 924
    }
   ]
  },
@@ -886,6 +1014,12 @@
     "subscribers": 166000,
     "views": 22085199,
     "videos": 250
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 166000,
+    "views": 22253216,
+    "videos": 250
    }
   ]
  },
@@ -894,7 +1028,8 @@
   "hits": [
    "https://www.youtube.com/watch?v=4ILtjTLamWk",
    "https://www.youtube.com/watch?v=CCtSaY4VdrI",
-   "https://www.youtube.com/watch?v=P9wlj_sit_8"
+   "https://www.youtube.com/watch?v=P9wlj_sit_8",
+   "https://www.youtube.com/watch?v=-1ObTs2oLgU"
   ],
   "history": [
    {
@@ -914,6 +1049,12 @@
     "subscribers": 3830,
     "views": 2084567,
     "videos": 147
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 4600,
+    "views": 2403833,
+    "videos": 153
    }
   ]
  },
@@ -941,6 +1082,12 @@
     "subscribers": 40900,
     "views": 56009383,
     "videos": 680
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 41100,
+    "views": 56489454,
+    "videos": 685
    }
   ]
  },
@@ -1131,6 +1278,12 @@
     "subscribers": 797000,
     "views": 125145501,
     "videos": 396
+   },
+   {
+    "date": "2026-12-28",
+    "subscribers": 797000,
+    "views": 125350407,
+    "videos": 397
    }
   ]
  },
@@ -1138,6 +1291,41 @@
   "name": "Psychological Move",
   "hits": [
    "https://www.youtube.com/watch?v=kY4694m8Bz0"
+  ],
+  "history": []
+ },
+ "UC03hAAeK_Epya267_W8DgoQ": {
+  "name": "Hi five Spotlight 🔥 ",
+  "hits": [
+   "https://www.youtube.com/watch?v=qu2MzcTdSxU"
+  ],
+  "history": []
+ },
+ "UCWYTy1AaYnxWXvJs37pH70Q": {
+  "name": "Dr Parveen Kumar",
+  "hits": [
+   "https://www.youtube.com/watch?v=BbJtfWsjK1M"
+  ],
+  "history": []
+ },
+ "UCHOoK82aUPhVNAJ0-_gxYdQ": {
+  "name": "DarkBodyCodes",
+  "hits": [
+   "https://www.youtube.com/watch?v=Iq3uS2rjUMA"
+  ],
+  "history": []
+ },
+ "UCSK9UQGWDVxgJeUjUkUaQtQ": {
+  "name": "Deep Sense",
+  "hits": [
+   "https://www.youtube.com/watch?v=2zxNAAKLmEA"
+  ],
+  "history": []
+ },
+ "UC_gZkGzd-d_cLZI9Aa_34Ww": {
+  "name": "OYEDARE",
+  "hits": [
+   "https://www.youtube.com/watch?v=XkkudvDdIao"
   ],
   "history": []
  }

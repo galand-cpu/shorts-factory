@@ -110,5 +110,45 @@
  "focus.visuals": {
   "checked": "2026-12-24",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "thevisualmindset": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "themotivationhub": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "themindsetcoach": {
+  "reels": 24,
+  "median_views": 715,
+  "best_views": 4625,
+  "engagement": 0.0158,
+  "followers": 43694,
+  "in_niche": true,
+  "consistent": false,
+  "score": 286,
+  "seed": false,
+  "checked": "2026-12-28"
+ },
+ "thegrowthlab": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "thedisciplineproject": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "theconfidenceclub": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "theresiliencehub": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "thehabitlab": {
+  "checked": "2026-12-28",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

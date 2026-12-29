@@ -1,0 +1,227 @@
+[
+ {
+  "title": "The Reliance Ripple: PVC Prices Tank",
+  "angle": "Analyzing how a major price cut by Reliance impacts the broader PVC and hardware market.",
+  "why": "E1 shows massive interest with over 11,000 views on news regarding Reliance's price reduction.",
+  "audience": "PVC pipe manufacturers, hardware retailers, and resin procurement officers.",
+  "hooks": [
+   "Reliance just slashed prices by 6,000!",
+   "Is your PVC stock about to lose value?"
+  ],
+  "story": "A breakdown of how a single manufacturer's price movement forces a market-wide reaction.",
+  "format": "News-style talking head with text overlays.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "😱Hardware दुकानदारों के लिए बड़ी खबर! 🔥Reliance ने घटाए ₹6,000!, PVC Pipe & Fitting के रेट गिरेंगे?",
+    "url": "https://www.youtube.com/watch?v=X5lbDXoqcs0",
+    "date": "2026-12-10",
+    "metrics_verified": {
+     "viewCount": 11907,
+     "likeCount": 315,
+     "commentCount": 28
+    }
+   },
+   {
+    "id": "E6",
+    "source": "youtube",
+    "title": "PVC Price Update India | Reliance Cut और Market Impact",
+    "url": "https://www.youtube.com/watch?v=rA0emVFvffw",
+    "date": "2026-12-05",
+    "metrics_verified": {
+     "viewCount": 608,
+     "likeCount": 8,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 12515,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 5,
+   "evidence": 9,
+   "fit": 4
+  },
+  "editor_note": "Strong evidence of demand but the content is market news, not a single technical factory fact suitable for the format.",
+  "reason": "below 7: original 5, fit 4"
+ },
+ {
+  "title": "California's Plastic Push: The Consumer Cost",
+  "angle": "Exploring the economic reality that plastic reduction mandates in California may increase costs for consumers.",
+  "why": "E31 highlights that California's push to reduce plastic packaging could come at a cost to consumers.",
+  "audience": "Consumer goods manufacturers and retail procurement managers.",
+  "hooks": [
+   "The hidden cost of California's plastic ban.",
+   "Will plastic reduction make your products more expensive?"
+  ],
+  "story": "Connecting environmental legislation directly to the end-consumer's wallet.",
+  "format": "Explainer with news headline overlays.",
+  "evidence": [
+   {
+    "id": "E31",
+    "source": "google_news",
+    "title": "California’s push to reduce plastic packaging could come at a cost to consumers in 2027 - Local News Matters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ29lRGxfNTQ3c3FpV1NFS09Sd2stQzZXNDg5Q0dkSWFFQzlBc04tWEFMdS0xSkxaWFdHQ2JEQklvR1A0SS1MS0FreWxtLU5lYUNwc3pNb1NubjRiV3RLTjBmUjRyZnlZeFhUNUUxSFY0Nmg0NDdFLVFlUHN1d0FsTlQ0ejEzMF8yemZ3U0psU0NBWWpCQjVScERjdzVMb1Bhb1l6LThqaG83TW9aM2tHYnpmMG9HcktCai0yOTdPSXBZVVhQMXc?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "cpf",
+  "marks": {
+   "relevance": 5,
+   "hook": 6,
+   "original": 5,
+   "evidence": 4,
+   "fit": 3
+  },
+  "editor_note": "Zero verified views and a consumer policy angle that does not fit the manufacturing explainer format.",
+  "reason": "below 7: relevance 5, hook 6, original 5, evidence 4, fit 3"
+ },
+ {
+  "title": "The Physics of Wind vs. Weight",
+  "angle": "The engineering necessity of calculating weight-to-wind ratios for outdoor industrial storage.",
+  "why": "E19 addresses the critical question of how much weight is needed to prevent items from blowing away in high winds.",
+  "audience": "Warehouse managers, FIBC designers, and logistics engineers.",
+  "hooks": [
+   "How heavy does a package need to be to survive a storm?",
+   "Don't let high winds ruin your inventory."
+  ],
+  "story": "Applying basic physics to prevent the loss of industrial assets in outdoor environments.",
+  "format": "Motion graphics/Physics demonstration.",
+  "evidence": [
+   {
+    "id": "E19",
+    "source": "stackexchange:engineering",
+    "title": "How heavy must something be to not blow away in high winds?",
+    "url": "https://engineering.stackexchange.com/questions/66134/how-heavy-must-something-be-to-not-blow-away-in-high-winds",
+    "date": "2026-10-26",
+    "metrics_verified": {
+     "views": 1226,
+     "score": 6,
+     "answers": 2
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "stackexchange:engineering"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 6,
+   "evidence": 4,
+   "fit": 6
+  },
+  "editor_note": "Visually interesting but lacks verified demand and does not map to any of the provided checked facts.",
+  "reason": "below 7: relevance 6, original 6, evidence 4, fit 6"
+ },
+ {
+  "title": "The Machinery Shift: Italian Exports Down",
+  "angle": "Examining the 7% decline in Italian plastics machinery exports to North America and what it signals for the market.",
+  "why": "E39 provides specific data on the decline of Italian machinery exports to the North American market.",
+  "audience": "Industrial plant owners, machinery distributors, and manufacturing investors.",
+  "hooks": [
+   "Why is Italian machinery export dropping?",
+   "A 7% shift in the plastics machinery market you need to know."
+  ],
+  "story": "Analyzing a specific trade trend to predict shifts in manufacturing equipment availability.",
+  "format": "Data-driven infographic style.",
+  "evidence": [
+   {
+    "id": "E39",
+    "source": "google_news",
+    "title": "Italian plastics machinery exports to North America fall 7% - Plastics News",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1E2cndvVDU1NmlLTUx4ZGpscUpmOC1NX2RheVUwTV9zTWdQNnVETWRXM3Mzd3VSOFlWZjdOU2d0RU1GbEoybXVONVc1S0N3SWUzN2tDUGw3bHM2MWQ3bm0xVGR3dHZwLVR4TXRhcl96R2hUaXRzT3dQR2xGYkFoMDBXTjdhTzFDNnB0N3FUcms3c3hkZUcxb3R3T3cyR1hFeFlGNzhQc2Zrb25oSHI4aEQ3SHM?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "cpf",
+  "marks": {
+   "relevance": 4,
+   "hook": 5,
+   "original": 5,
+   "evidence": 4,
+   "fit": 3
+  },
+  "editor_note": "Trade statistics are too abstract for a short factory explainer and lack verified demand.",
+  "reason": "below 7: relevance 4, hook 5, original 5, evidence 4, fit 3"
+ },
+ {
+  "title": "The Toy Industry's Tariff Reality Check",
+  "angle": "How trade tariffs ended the era of cheap plastic toys.",
+  "why": "E40 discusses how decades of cheap toys were disrupted by the introduction of tariffs.",
+  "audience": "Plastic toy manufacturers and global retail importers.",
+  "hooks": [
+   "Remember when toys were cheap?",
+   "The tariff reality that changed the toy industry forever."
+  ],
+  "story": "Tracing the link between trade policy and the rising cost of consumer plastic goods.",
+  "format": "Historical comparison/Economic analysis.",
+  "evidence": [
+   {
+    "id": "E40",
+    "source": "google_news",
+    "title": "For Decades, Toys Got Cheaper. Then Came the Tariffs. - Cato Institute",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV3VqUzEwQThPWUM5WHBFU2JHNnlCQlA2RHQ4YU1uVW9fNHBON3BUQlJqNXVYMHVxaTd5NUFlZFZZRnBEaVo2YmlKQ3lmS2RnTmw3d01qbmZZVm1oOVlEbWZjd1c0QW96SElWVGsxalBGdFlOZWFNelRRcjdpcWU1RVk1bFAxZlFuYUo1WnI3UVhheFVkcXIzWmwwTllGaWwyYkMxSnllX1g1ZWdZZFVsbDN0SVNRdEpWb0Jna3hvNXc4SWYxazFFNmRreEdTQ0lpM1FaRHhMUkhpRnJjOG9Sekc2d3F0VUt2S3dLT28tOVpUYlh2UWdSWFZITmhGVHI5VHVvbm9GUQ?oc=5",
+    "date": "2026-12-24",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-28",
+  "page": "cpf",
+  "marks": {
+   "relevance": 4,
+   "hook": 5,
+   "original": 4,
+   "evidence": 4,
+   "fit": 2
+  },
+  "editor_note": "Consumer-focused trade news that does not teach a specific technical fact about plastics or packaging.",
+  "reason": "below 7: relevance 4, hook 5, original 4, evidence 4, fit 2"
+ }
+]

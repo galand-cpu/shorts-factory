@@ -1,0 +1,438 @@
+[
+ {
+  "title": "The 2,488-Person Wake-Up Call",
+  "angle": "Use the recent spike in procrastination research as a social proof trigger to start a task immediately instead of waiting for motivation.",
+  "why": "Wikipedia pageviews for Procrastination jumped to 2,488 in the seven days ending 2026-12-27 from a daily average of 415, while New Year’s resolution content is trending in news (E28, E23), showing audiences are actively looking for ways to stop delaying.",
+  "audience": "Anyone postponing a New Year’s resolution or a daily habit until they 'feel ready'.",
+  "hooks": [
+   "2,488 people read about procrastination in the last seven days.",
+   "Most of them will still be waiting tomorrow."
+  ],
+  "story": "A stick figure sits beside a growing pile of undone tasks, then moves one small object before the clock resets.",
+  "format": "Vertical stick-figure animation with a visible clock and a task counter that ticks up each second of delay.",
+  "evidence": [
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 2488,
+     "daily_avg_before": 415
+    }
+   },
+   {
+    "id": "E28",
+    "source": "google_news",
+    "title": "60 New Year's Resolution Ideas to Start 2027 on the Right Foot - Good Housekeeping",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTlKVWNIajRZVTBmTWVHbW1qT3hkaVZ6bXRoenF2bnpHSEt1eEtBY2F6NnNJdEk0UUVCRUl1VHhjekRTMDQ2bzVSOEx1Q1VveXpXZjRYY3FFWkF2OXlZblIxLTBNbXU4bXBWTnc0RE9tNGExUnM2T0dvNW9wNGZiN1ZmTl9pOHdXQ0ZWcFJORmRqaERSVVhXXw?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E23",
+    "source": "google_news",
+    "title": "5 ways to help children make and keep New Year’s resolutions - WAFB",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzRzVjlncDZmQkFjUlNGaUphazhtcXFGMS0wdXJDcThKYjc4bUhQNEJ4WlExOFExS0RSOFBneFpVUXRGcG5WZmdzMXdtcGl3WlNmeFdVX2N5SHdDZWVjckRmSkw1VTI2QUVkcTl5UkNjd09JazVKSUN5cC1TcTZoWWxSZGRJVUhsODdYRHR30gGiAUFVX3lxTE9oYW1GenNRVnpYWDFwZ2JBaHVBbFVjcUI0VndUbWtkZk8zNjNmaDdYMFVHWXhTWUsyaU9jM1lWeUxrbjNwakMyTlpOeF91b0J5UnBNMmYtbW9reGpyT3BOMFBpRlEzNi1EQkJuaTZSSWNReWFmSkg0aGoxNXN0TEYzOUR6YnIxdms4MzNIbFNrMlJicTBUb05vREpQc1I1djFIdw?oc=5",
+    "date": "2026-12-27",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ },
+ {
+  "title": "The Five-Minute Foundation",
+  "angle": "Present habit formation as a technical, time-boxed demonstration rather than a vague promise.",
+  "why": "Habit pageviews rose to 1,423 in seven days from a daily average of 132 (E18), and news coverage highlights a 5-minute habit for body and mind (E29) plus a 6-week method to break a biting habit (E25), proving short, precise routines are in demand.",
+  "audience": "People who want to build consistency but feel overwhelmed by long routines.",
+  "hooks": [
+   "1,423 views on the habit article this week—up from a daily average of 132.",
+   "Five minutes is all the habit needs to start."
+  ],
+  "story": "A stick figure performs one tiny action at the same time every day, and a wall slowly rises brick by brick around them.",
+  "format": "Vertical looping animation with a day counter and a single repeated motion synchronized to a ticking sound.",
+  "evidence": [
+   {
+    "id": "E18",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Habit",
+    "url": "https://en.wikipedia.org/wiki/Habit",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 1423,
+     "daily_avg_before": 132
+    }
+   },
+   {
+    "id": "E29",
+    "source": "google_news",
+    "title": "The 5-Minute Habit That Will Reenergize Your Body and Mind - The Art of Manliness",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMdkdfNkNqbFpUbDh2UTYzR2hOczFYWlVHb2RNWE9fYTNtbmQ1M0FMMjlZQmRXbC1ueEo5cjRqbHU3dGJQNU9tMVlYMF81dk1pa24weEZFcEU0VUFzSVdLQTZTUW5SUQ?oc=5",
+    "date": "2026-12-25",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E25",
+    "source": "google_news",
+    "title": "How to Break the Habit of Biting Your Nails: Scientists Have Found a Simple Method That Works in 6 Weeks - www.unian.inf",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUxraGlTQUZtYVVnVWZyZkVldnBVVXpmajFTclY4V2tUX0ZKWlRlUGhnVlJjSk9wVEozX0RUMXUxWWEwMkJsODlPanFYdEYzRXdLZTVEZ0tEdzJWbmEwdV8tQWprei1GdHEwZV9SX1ZnUXdLVkgxdVRXMVJ2eWV1ZEJpUWRNSGQ0ajVlVDVQRVhEWmNXVFNyd0pJWS1ZQQ?oc=5",
+    "date": "2026-12-27",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ },
+ {
+  "title": "The Stoic Filter",
+  "angle": "Frame resilience as choosing which external events to act on and which to ignore, using the current interest in Stoicism.",
+  "why": "Stoicism pageviews reached 12,794 in seven days against a prior daily average of 1,898 (E21), while resilience stories about a firefighter (E32) and a stroke survivor (E33) dominate news, indicating strong appetite for mental toughness frameworks.",
+  "audience": "People facing setbacks, criticism, or uncontrollable pressure who need a mental boundary.",
+  "hooks": [
+   "12,794 people read about Stoicism in seven days.",
+   "The obstacle is not the event. It’s your reply."
+  ],
+  "story": "A stick figure stands in a storm of falling objects and only catches the ones within reach, letting the rest pass by.",
+  "format": "Vertical minimalist animation with weather metaphors and a shield icon that appears only when the figure chooses to act.",
+  "evidence": [
+   {
+    "id": "E21",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Stoicism",
+    "url": "https://en.wikipedia.org/wiki/Stoicism",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 12794,
+     "daily_avg_before": 1898
+    }
+   },
+   {
+    "id": "E32",
+    "source": "google_news",
+    "title": "Firefighter Brotherhood, Leadership, and Resilience: Anthony Gillan’s Story - Firefighter Nation",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjZ1RTZndERoTHRLMFZ3ZzAyUnBxdFFRUGlua1IzWldKVHJNRkNXX3hnZ3FoSGtHOVJMMUc2SXdfX0NENENQY0tPQjJJaS15NmUxbjcyZGtDXzRTWDBqZU5hWmpiVWtKUjZSU3VPRDY0eUNuSnlENWpqVHFVWmFUSFdhdHpOaFQ4bWEzVF9Da0MzMjJHcmFaRUFIOFNHZkFsTTBfb0hydVU1WHpacDUxekdyWGV3Z2xfVERjeFQwWFpaUnpVVlY3elFaS29sa3hkdEhDaW5hT0YyNGtpOXREMQ?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E33",
+    "source": "google_news",
+    "title": "Jennifer Goldman shares story of survival, resilience after devastating stroke - LI Press",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xZ2dVU2w1VnpobmM1NHZFQWt5WVEtd0xCUGtNNi1icGtlY3JmSm5ES19QUzRhT2IzRENZMnROYUlRalYyOXFvQWVTNEd3akNsTFJnaVRBcUgtT3dUU29ILTBXdlJ2aDRDa1lzWkxfV2xaMVVX?oc=5",
+    "date": "2026-12-28",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ },
+ {
+  "title": "The Confidence Count",
+  "angle": "Redefine confidence as accumulated repetitions rather than a feeling, tying into rising self-confidence lookups.",
+  "why": "Self-confidence pageviews increased from a daily average of 11 to 70 in the last seven days (E22), and confidence-focused motivational content drew 1.43 million views (E13) alongside refusal-to-give-up themes (E3), showing viewers want proof-based confidence building.",
+  "audience": "People who doubt their ability before starting a new skill or goal.",
+  "hooks": [
+   "Self-confidence pageviews jumped from 11 to 70 daily this week.",
+   "Confidence is not a feeling. It’s a count."
+  ],
+  "story": "A stick figure attempts the same jump repeatedly, fails silently, and the gap shrinks with every try until the landing is made.",
+  "format": "Vertical stick-figure animation with an on-screen attempt counter and soft failure sounds.",
+  "evidence": [
+   {
+    "id": "E22",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Self-confidence",
+    "url": "https://en.wikipedia.org/wiki/Self-confidence",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 70,
+     "daily_avg_before": 11
+    }
+   },
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "#LifeLessons Confidence MotivationalStory SuccessMindset SelfGrowth EvolveEveryDay Adhi",
+    "url": "https://www.youtube.com/watch?v=WQflT3_j1Uw",
+    "date": "2026-12-23",
+    "metrics_verified": {
+     "viewCount": 1431091,
+     "likeCount": 30603,
+     "commentCount": 89
+    }
+   },
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Refuse To Give Up 💪💀 #motivation #inspiration #fyp #usa",
+    "url": "https://www.youtube.com/watch?v=2wVznBpZNas",
+    "date": "2026-12-24",
+    "metrics_verified": {
+     "viewCount": 4148661,
+     "commentCount": 81
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 5579752,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ },
+ {
+  "title": "The Fifteen-Minute Wall",
+  "angle": "Position discipline as a non-negotiable 15-minute block that protects resolutions from fading.",
+  "why": "Self-discipline pageviews rose to 80 in seven days from a daily average of 10 (E16), and psychology news notes that 15 minutes may be the missing piece in New Year’s resolutions (E30), while superager research points to lifestyle habits (E24).",
+  "audience": "Resolution-makers who start strong in January but lose consistency by February.",
+  "hooks": [
+   "Self-discipline lookups are up 8x this week.",
+   "Fifteen minutes can separate a resolution from a relapse."
+  ],
+  "story": "A stick figure protects a small flame for exactly fifteen minutes each day while the surrounding world grows darker.",
+  "format": "Vertical animation with a flame metaphor, a visible 15-minute timer, and day-by-day background darkening.",
+  "evidence": [
+   {
+    "id": "E16",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Self-discipline",
+    "url": "https://en.wikipedia.org/wiki/Self-discipline",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 80,
+     "daily_avg_before": 10
+    }
+   },
+   {
+    "id": "E30",
+    "source": "google_news",
+    "title": "The 15 Minutes Your New Year’s Resolution May Be Missing - Psychology Today",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSXdGVUpfd0pmdTVlS1cyWlExenlIQi1TQk40UUZUVTBhVkFfbFFnVzdQSGZOSEdZLXhiRHFxcE51RTVFamE5UnB3QXhWT0dKeFB4ZHdUbHV0VlU1anlZNXphVWtDdG5VVU13Z1dnTG52NG1KTjlsMEE2VlJhZUNKQ0hNYkNnYklTWEQ2c1BsY2N1QzMzRUJlU1pKN3k4di1MamFDZ0NJbnFudzVsUFFhOTZWbS0xX0ZjYXhwUXo5VWM2VEZH?oc=5",
+    "date": "2026-12-28",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E24",
+    "source": "google_news",
+    "title": "Scientists Discover 2 Lifestyle Habits That Set ‘Superagers’ Apart From Other Women Their Age - Prevention",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRkVQSjVMenJLaWNDN1BNQmdhemt0N0FNWlE1MDI3S0lKS3RDdHJtc05YczVKeWJQUi1wUFJsVm1HV0hBZHl6ZC1FaGV0V25yTUVfUlAzRTVXYnZVVm9CdXlTTU05RG4ydzNNVURCM1o3X0hWWFE?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ },
+ {
+  "title": "The Dark Growth",
+  "angle": "Show that progress happens invisibly before it becomes visible, using growth mindset interest and evergreen motivation views.",
+  "why": "Growth mindset pageviews were only 23 in seven days from a daily average of 3 (E19), yet broad motivation videos continue to pull millions of views (E1), and news lists small ways to improve 2027 (E27), suggesting audiences need reassurance that invisible effort matters.",
+  "audience": "People working hard without visible results and feeling tempted to quit.",
+  "hooks": [
+   "Only 23 people viewed the growth mindset article daily before this week.",
+   "You are growing in the dark right now."
+  ],
+  "story": "A stick figure waters a seed every day with no visible change until a sudden sprout breaks the soil surface.",
+  "format": "Vertical time-lapse style animation with a soil cross-section showing roots spreading underground.",
+  "evidence": [
+   {
+    "id": "E19",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Growth mindset",
+    "url": "https://en.wikipedia.org/wiki/Growth_mindset",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 23,
+     "daily_avg_before": 3
+    }
+   },
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "Tumhara waqt bhi aayega, bas khud par bharosa rakho. ❤️ #nevergiveup",
+    "url": "https://www.youtube.com/watch?v=jzKr0mZUdEI",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 6017101,
+     "likeCount": 44697,
+     "commentCount": 64
+    }
+   },
+   {
+    "id": "E27",
+    "source": "google_news",
+    "title": "17 small ways to have a better 2027 - Vox",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91eTBHelk2Q0JIWG11ZFNiNzZyZ3p6NmlhaWNCOTZUSS1HXzJwR3hjWXZFaHNoSmxfME5KdmxMNWV1bUlQLTVPdEZLcU80RkRxcnVWcDJPdS1SVVRtR19LQlRRVXZTRGhjeG1GYnV4a1U3MnEwTGdYdHZGaw?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 6017101,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ },
+ {
+  "title": "The Bridge Behind You",
+  "angle": "Define resilience as forward motion forced by the collapse of retreat options, supported by resilience content trends.",
+  "why": "Psychological resilience pageviews reached 582 in seven days versus a daily average of 100 (E17), and resilience media and communication habit stories are trending in news (E36, E37), showing resilience is a current cultural keyword.",
+  "audience": "People recovering from failure, loss, or a broken plan who feel they have no way back.",
+  "hooks": [
+   "582 views on psychological resilience in seven days—nearly six times normal.",
+   "Resilience is not surviving the storm. It’s showing up after it."
+  ],
+  "story": "A stick figure walks a path that collapses behind them with each step, making forward motion the only option.",
+  "format": "Vertical stick-figure animation with a crumbling bridge effect and no backward camera movement.",
+  "evidence": [
+   {
+    "id": "E17",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Psychological resilience",
+    "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 582,
+     "daily_avg_before": 100
+    }
+   },
+   {
+    "id": "E36",
+    "source": "google_news",
+    "title": "Twelve Days of Resilience: 2026 Stories With Staying Power - Resilience Media",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTNRUnh0WE1kR3NuQVlkaUdDWVlHZ3VDTTVRLThVZ1pzZEpaS3gtODE1Wlc1SmxoNlBlSmRXVG5TMXJYaDdYcW9ybzdjbEF0a05wY2JEdjlLRngyR2EwdTZmT29VS2pXZkdmLUI0a1VsTTE0TjBEY0YtYkJSS3AtcUJCNE9wVE1pdk1HS2tR?oc=5",
+    "date": "2026-12-24",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E37",
+    "source": "google_news",
+    "title": "The resilience habits that help comms pros grow their influence - Ragan Communications",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVnRUd1NmbzRqb01GSWE0ZkJYOFlBZ3kzNEZxSzFCWTNxci1vcHRoa2xYME9RMVV0Vlp2OGhhd2VhS0hWc2xOWGw2OGpuRVpvWXp2Sk9wVGNXdE1XTFRNQkY4WWxBU2duVEE?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ },
+ {
+  "title": "The Walker Who Won",
+  "angle": "Contrast short-term speed with long-term consistency, leveraging high-view speed content and discipline-vs-talent motivation.",
+  "why": "A speed-focused short earned 6,874,033 views (E4), while a discipline vs talent video drew 2,216,293 views (E11), and procrastination lookups spiked (E20), revealing an audience tension between quick wins and steady effort.",
+  "audience": "People who feel behind because others seem naturally faster or more talented.",
+  "hooks": [
+   "6.8 million people watched a speed clip. Fewer watched discipline.",
+   "Talent starts fast. Discipline finishes."
+  ],
+  "story": "Two stick figures race; one sprints then stops, while the other walks without stopping and crosses the finish line first.",
+  "format": "Vertical split-screen animation comparing a sprinter’s bursts with a walker’s steady pace, ending with the walker ahead.",
+  "evidence": [
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "W Unc Speed 🥹❤️‍🩹",
+    "url": "https://www.youtube.com/watch?v=F5KEY7BlUG4",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "viewCount": 6874033,
+     "likeCount": 337549,
+     "commentCount": 1336
+    }
+   },
+   {
+    "id": "E11",
+    "source": "youtube",
+    "title": "Motivation & Learning: Discipline vs Talent #shorts",
+    "url": "https://www.youtube.com/watch?v=sLyP5Y_DK6c",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "viewCount": 2216293,
+     "likeCount": 6116,
+     "commentCount": 13
+    }
+   },
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "views_last_7_days": 2488,
+     "daily_avg_before": 415
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 9090326,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2026-12-28",
+  "page": "mot"
+ }
+]
