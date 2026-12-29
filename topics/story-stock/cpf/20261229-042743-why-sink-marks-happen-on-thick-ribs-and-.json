@@ -1,0 +1,180 @@
+{
+ "title": "Why sink marks happen on thick ribs and how to fix",
+ "lines": [
+  {
+   "text": "Sink marks on your parts cost you time and money.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Rejected lot"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Why do sink marks happen opposite thick sections?",
+   "view": "question",
+   "items": [
+    "Why do sink marks happen?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They occur where cooling is delayed in ribs and bosses.",
+   "view": "icon",
+   "items": [
+    "thermo",
+    "Delayed cooling zone"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Volumetric shrinkage pulls the outer wall inward.",
+   "view": "title",
+   "items": [
+    "Volumetric shrinkage"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Designing for Manufacturability notes this delay.",
+   "view": "stat",
+   "items": [
+    "2018",
+    "Reference study year"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Here is how to fix it on the molding floor.",
+   "view": "title",
+   "items": [
+    "Fix Sink Marks",
+    ""
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Increase your packing pressure during solidification.",
+   "view": "steps",
+   "items": [
+    "|Raise pressure",
+    "clock|Hold longer"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This compensates for resin shrinkage as it cools.",
+   "view": "icon",
+   "items": [
+    "molder",
+    "Solidification phase"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "RJG Inc confirms this method for semi-crystalline polymers.",
+   "view": "stat",
+   "items": [
+    "2020",
+    "Data source year"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch with rib design.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Check the geometry"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Rib thickness should stay thin.",
+   "view": "scale",
+   "items": [
+    "Nominal wall",
+    "Rib thickness",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Keep ribs under sixty percent of nominal wall.",
+   "view": "stat",
+   "items": [
+    "60%",
+    "Max rib ratio"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "BASF Design Guide recommends this limit.",
+   "view": "title",
+   "items": [
+    "Guide year"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Check your wall ratios before cutting new steel.",
+   "view": "icon",
+   "items": [
+    "certificate",
+    "Design rule"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more practical resin tips.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Sink marks happen on external surfaces opposite thick sections due to delayed cooling and volumetric shrinkage. You can prevent them by adjusting packing pressure and keeping rib thickness below sixty percent of the nominal wall.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "plastics",
+  "polymer",
+  "molding",
+  "injection",
+  "resin",
+  "manufacturing"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "why-sink-marks-happen-and-how-to-fix-them",
+ "pillar": "defects and troubleshooting",
+ "slug": "why-sink-marks-happen-on-thick-ribs-and-how-to-fix",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 9,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "why-sink-marks-happen-and-how-to-fix-them",
+  "place": "defects and troubleshooting",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}
