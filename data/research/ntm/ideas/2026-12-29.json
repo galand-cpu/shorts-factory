@@ -1,0 +1,258 @@
+[
+ {
+  "title": "3 Signs a Partner Is Using the DARVO Defense",
+  "angle": "Spotting the exact linguistic shift when toxic partners reverse victim and offender roles to escape accountability.",
+  "why": "E40 shows massive interest in DARVO with over 11,000 weekly views, making it a critical psychological self-defense topic right now.",
+  "audience": "People navigating complex interpersonal relationships and recovering from psychological manipulation.",
+  "hooks": [
+   "3 ways to tell if they are weaponizing DARVO to flip the blame onto you.",
+   "Never argue back until you spot this classic toxic reversal trick."
+  ],
+  "story": "Break down the mechanics of Deny, Attack, and Reverse Victim and Offender, showing how everyday arguments are systematically twisted into making the victim feel like the aggressor.",
+  "format": "Talking head paired with text overlays breaking down conversational patterns.",
+  "evidence": [
+   {
+    "id": "E40",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: DARVO",
+    "url": "https://en.wikipedia.org/wiki/DARVO",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 11381,
+     "daily_avg_before": 1804
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 6,
+   "evidence": 4,
+   "fit": 8
+  },
+  "editor_note": "DARVO is a directly matched concept with high relevance, but 0 verified views limit the evidence score.",
+  "reason": "below 7: original 6, evidence 4"
+ },
+ {
+  "title": "5 Secret Moves Machiavellians Use to Control Conversations",
+  "angle": "Uncovering the subtle behavioral dominance tactics employed by high-scoring Machiavellian personalities.",
+  "why": "E2 and E29 demonstrate high engagement around Dark Triad traits and Machiavellian behavior on YouTube and Wikipedia.",
+  "audience": "Professionals and social observers wanting to protect themselves from corporate and social manipulation.",
+  "hooks": [
+   "5 psychological tricks Machiavellians use to steer every room they enter.",
+   "Here is how a Machiavellian quietly takes total control of a conversation."
+  ],
+  "story": "Examine how strategic withholding of information and feigned vulnerability are leveraged by Machiavellian individuals to establish social dominance without raising alarms.",
+  "format": "Dynamic green screen commentary using psychological breakdown diagrams.",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "Jordan Peterson Exposes the Dark Side of Machiavellians🧠#JordanPeterson #Machiavellian#Manipulation",
+    "url": "https://www.youtube.com/watch?v=SR_O-vsh44Y",
+    "date": "2026-12-17",
+    "metrics_verified": {
+     "viewCount": 352539,
+     "likeCount": 10065,
+     "commentCount": 433
+    }
+   },
+   {
+    "id": "E29",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Dark triad",
+    "url": "https://en.wikipedia.org/wiki/Dark_triad",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 4993,
+     "daily_avg_before": 843
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 352539,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 5,
+   "evidence": 8,
+   "fit": 7
+  },
+  "editor_note": "Strong verified demand is present, but no single checked fact closely fits specific Machiavellian conversation moves.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "4 Tactics Secret Service Agents Use to Read Deception Instantly",
+  "angle": "Translating elite federal nonverbal profiling methods into everyday psychological self-defense tools.",
+  "why": "E41 highlights a viral surge in interest regarding professional spy and federal agent techniques for reading human behavior.",
+  "audience": "Curious learners and professionals looking to sharpen their interpersonal lie-detection skills.",
+  "hooks": [
+   "4 psychological maneuvers intelligence operatives use to catch a liar on the spot.",
+   "This secret service observation trick exposes hidden motives instantly."
+  ],
+  "story": "Walk through specific micro-behaviors and baseline shifts that elite investigators look for when someone is actively masking deceptive intent.",
+  "format": "Step-by-step breakdown using cinematic B-roll and clear graphical text callouts.",
+  "evidence": [
+   {
+    "id": "E41",
+    "source": "google_news",
+    "title": "Former Secret Service agent reveals 'spy trick' for getting someone to do exactly what you want - Upworthy",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaWZvNGNsOWE1ejlGWnlTSWYwaDZwRlRLM3pLakdoUUJhVHlZUEtZM1FtdXJSaUlYTTAya2FrMUYyWS1CN0t0MEgyNGY5bU1KS1JZTE9sZzkxSXh2RnY3c2UzZnNXZ0pfcTlheE80U0NOdVN1RGZ2ZGV1RW93Qkt2Zm1mRnNHWFF0dk1IZXZVVk15Qm13MnB3NmNRNXhKNHpaYS1zZDZXamI4UGJMb1lUNG1McWlWaXdwY0g0ZWJRNlA?oc=5",
+    "date": "2026-12-26",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 5,
+   "evidence": 4,
+   "fit": 5
+  },
+  "editor_note": "The claim of reading deception instantly contradicts scientific consensus and has zero verified views.",
+  "reason": "below 7: relevance 6, original 5, evidence 4, fit 5"
+ },
+ {
+  "title": "3 Narcissistic Traps That Look Like Pure Romance",
+  "angle": "Exposing how early-stage manipulation mimics genuine intimacy to bypass emotional defenses.",
+  "why": "E1, E3, and E27 indicate massive, sustained public demand for recognizing narcissistic personality patterns and toxic relationship red flags.",
+  "audience": "Daters and relationship seekers wanting to avoid early grooming and deceptive bonding phases.",
+  "hooks": [
+   "3 terrifying ways narcissists disguise manipulation as deep, instant love.",
+   "If they rush intimacy this fast, it is a textbook narcissistic trap."
+  ],
+  "story": "Contrast the markers of healthy relationship building with the hyper-accelerated mirroring and boundary-testing typical of narcissistic cycles.",
+  "format": "Fast-paced direct-to-camera storytelling with bold contrasting text annotations.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "Criminal Psychologist: Spot a Toxic or Violent Partner Early | Gaurav Gill | FO599 Raj Shamani",
+    "url": "https://www.youtube.com/watch?v=Z5QqBvkm9fw",
+    "date": "2026-12-10",
+    "metrics_verified": {
+     "viewCount": 1611773,
+     "likeCount": 12888,
+     "commentCount": 531
+    }
+   },
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Narcissistic Manipulation",
+    "url": "https://www.youtube.com/watch?v=4N2KN4x1Fx0",
+    "date": "2026-12-08",
+    "metrics_verified": {
+     "viewCount": 249781,
+     "likeCount": 16743,
+     "commentCount": 417
+    }
+   },
+   {
+    "id": "E27",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Narcissistic personality disorder",
+    "url": "https://en.wikipedia.org/wiki/Narcissistic_personality_disorder",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 20022,
+     "daily_avg_before": 1659
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1861554,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 9,
+   "fit": 8
+  },
+  "editor_note": "Massive verified demand and a direct match to the love-bombing fact make this a strong candidate.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "5 Immediate Mental Counter-Moves When a Manipulator Attacks",
+  "angle": "Empowering viewers with tactical, real-time psychological shields to neutralize pressure instantly.",
+  "why": "E4 shows strong viewer performance for actionable counter-moves that force manipulators to back off.",
+  "audience": "Anyone experiencing workplace or social bullying who needs instant conversational defense tools.",
+  "hooks": [
+   "5 psychological tricks that instantly shut down a manipulator's game.",
+   "Use this exact mental counter-move the next time someone tries to pressure you."
+  ],
+  "story": "Demonstrate how shifting from emotional defense to clinical observation completely disrupts a manipulator's playbook and forces them to retreat.",
+  "format": "Split-screen demonstration showing the wrong reaction versus the precise psychological counter-move.",
+  "evidence": [
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "5 Psychology Tricks That Make Manipulators Back Off Instantly",
+    "url": "https://www.youtube.com/watch?v=GbUD0rqaAPs",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 261759,
+     "likeCount": 8089,
+     "commentCount": 63
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 261759,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 6,
+   "evidence": 7,
+   "fit": 7
+  },
+  "editor_note": "Good engagement and actionability, but no checked fact accurately covers the precise tactical counter-move described.",
+  "reason": "below 7: original 6"
+ }
+]

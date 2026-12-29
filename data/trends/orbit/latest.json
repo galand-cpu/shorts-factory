@@ -1,6 +1,6 @@
 {
  "page": "orbit",
- "date": "2026-12-27",
+ "date": "2026-12-29",
  "profile": {
   "niche": "kids animation",
   "sub_niche": "3D cartoon for kids 3-10: a space crew, songs and simple science",
@@ -33,7 +33,7 @@
    "url": "https://www.instagram.com/reel/Dfz5Q8sDxdH/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "17895934500653944",
@@ -46,7 +46,7 @@
    "url": "https://www.instagram.com/reel/DgXyM7YhTa9/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "18650682778021799",
@@ -59,7 +59,7 @@
    "url": "https://www.instagram.com/reel/DezGAaFBWoX/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "18099343460539459",
@@ -72,7 +72,7 @@
    "url": "https://www.instagram.com/reel/DgIOg-vhwwO/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "18118456673030879",
@@ -85,7 +85,7 @@
    "url": "https://www.instagram.com/reel/DgKzU2whPt0/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "18200202457392918",
@@ -98,7 +98,7 @@
    "url": "https://www.instagram.com/reel/Dgc7xJlBJ4l/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "18648859054027434",
@@ -111,7 +111,7 @@
    "url": "https://www.instagram.com/reel/DgXkTjQgDxL/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "17996331930066204",
@@ -124,7 +124,7 @@
    "url": "https://www.instagram.com/reel/DgQOLoqsCm7/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "18089709914651333",
@@ -137,7 +137,7 @@
    "url": "https://www.instagram.com/reel/DgpzwayhlKu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   },
   {
    "id": "17914875882598915",
@@ -150,19 +150,19 @@
    "url": "https://www.instagram.com/reel/DhGJtSGs7VH/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-27"
+   "seen": "2026-12-29"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 0 open with a question, 0 with a number, 0 speak to 'you'",
-  "pattern: State a humorous opinion about a common relatable struggle.",
-  "pattern: Ask a casual question introducing an intriguing scenario or location.",
-  "pattern: Describe a sentimental family ritual that spans multiple generations.",
-  "pattern: Declare a definitive refusal to repeat a stressful holiday event.",
+  "pattern: A direct statement about [a negative sensation or difficult situation].",
+  "pattern: A dramatic declaration about [never repeating a specific event or action].",
+  "pattern: A description of [a repetitive cycle or recurring behavior].",
+  "pattern: An observation about [a positive concept or cultural element] and its [emotional impact].",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "accounts": [
    "pocoyo",
    "cocomelon",
@@ -177,37 +177,37 @@
   ],
   "why": [
    {
-    "what": "Top-performing hooks leverage direct expressions of physical discomfort or gloom rather than generic greetings.",
-    "why": "Phrases like dealing with cloudy days or body aches tap into universal sympathy and immediate emotional resonance, prompting viewers to stop scrolling.",
-    "apply": "Our space crew characters can open videos complaining about common minor grievances, such as spacesuit static or zero-gravity back stiffness.",
-    "kind": "emotion",
+    "what": "Focus on shared adult struggles rather than character-only narratives.",
+    "why": "Relatability triggers a sense of recognition that encourages parents to share the content.",
+    "apply": "Frame space or science mishaps as reflections of the daily chaos experienced by parents.",
+    "kind": "topic",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout captions maintain a concise length of around ten words, matching the ordinary posts.",
-    "why": "Brief text prevents cognitive overload, allowing the audience to immediately grasp the premise without reading fatigue.",
-    "apply": "Keep all initial on-screen text for our simple science facts and songs short, punchy, and instantly readable.",
-    "kind": "format",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "High-performing content frequently utilizes direct rhetorical questions as the opening text element.",
-    "why": "Questions instantly engage the viewer's brain by forcing an internal attempt to answer, driving higher curiosity.",
-    "apply": "Start our short clips by asking viewers a relatable question about space or everyday phenomena before introducing a simple scientific answer.",
+    "what": "Use short, provocative questions or mystery-driven statements.",
+    "why": "It creates a curiosity gap that compels the viewer to watch to find the answer.",
+    "apply": "Present scientific phenomena as unexpected mysteries or unanswered questions.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "The breakouts rely heavily on adult-centric parenting exhaustion tropes adapted for family audiences.",
-    "why": "Parents manage these accounts and share content that validates their daily struggles, creating massive viral sharing loops.",
-    "apply": "Feature humorous moments among our space crew about the exhausting routine of maintaining a spaceship, appealing directly to supervising parents.",
-    "kind": "story",
+    "what": "Connect character experiences to universal human moods through humor.",
+    "why": "Humor about shared frustrations creates an instant emotional bond with the viewer.",
+    "apply": "Show the space crew experiencing common human moods like fatigue or seasonal excitement.",
+    "kind": "emotion",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "A noticeable concentration of breakout uploads occurs specifically at the beginning of the work week on Mondays.",
-    "why": "Audiences experience peak fatigue and desire lighthearted entertainment at the start of the standard weekly grind.",
-    "apply": "Schedule our highest-potential space crew science shorts and catchy songs to drop on Monday mornings when scrolling is elevated.",
+    "what": "Prioritize extreme brevity in text and slightly higher hashtag density.",
+    "why": "Minimalist text reduces cognitive load while more hashtags increase discovery.",
+    "apply": "Keep captions under 10 words and use a higher number of niche-specific hashtags.",
+    "kind": "format",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Align content themes with the specific energy of the day or season.",
+    "why": "Content feels more relevant when it matches the viewer's current temporal state.",
+    "apply": "Match space-themed discovery content to high-energy days and calm science content to others.",
     "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    }

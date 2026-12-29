@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "accounts": [
   "alanbecker",
   "sketchplanations",
@@ -14,38 +14,31 @@
  ],
  "why": [
   {
-   "what": "Incorporating specific digits or numbers into the opening line.",
-   "why": "Numbers provide a concrete mental anchor and create a curiosity gap regarding a specific quantity or sequence.",
-   "apply": "Use numbered lists to categorize psychological tactics or signs of deception.",
+   "what": "Breakout captions incorporate numeric digits in their opening lines while ordinary ones do not.",
+   "why": "Numbers act as immediate cognitive anchors that trigger a strong curiosity gap and promise structured, digestible information.",
+   "apply": "Start psychological breakdown reels with explicit step counts or quantified rules to drive initial hook retention.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Framing the content as a usable tool or a tutorial for the viewer.",
-   "why": "Viewers are more likely to engage with content that promises immediate utility or a social advantage.",
-   "apply": "Present psychological self-defense techniques as actionable guides to be used in real-world interactions.",
-   "kind": "hook",
+   "what": "Breakout posts achieve significantly higher engagement per view compared to ordinary posts.",
+   "why": "Higher engagement signals that the content provokes active discussion, strong agreement, or the urge to share hidden insights.",
+   "apply": "End dark psychology scripts with polarizing scenarios that compel viewers to debate tactics in the comments.",
+   "kind": "emotion",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Highlighting a direct confrontation or a clash between opposing forces.",
-   "why": "Conflict creates narrative tension and triggers a psychological need for resolution.",
-   "apply": "Contrast a common manipulation tactic with a powerful counter-strategy to show a psychological 'win'.",
-   "kind": "story",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Scheduling high-impact posts at the beginning of the work week.",
-   "why": "User behavior patterns suggest higher receptivity or engagement during the transition into the weekly routine.",
-   "apply": "Release the most provocative analysis of human behavior on Mondays to maximize reach.",
-   "kind": "timing",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Increasing the descriptive depth of the first line slightly beyond a simple label.",
-   "why": "Providing a more complete thought better qualifies the value proposition, increasing the likelihood of a click.",
-   "apply": "Replace one-word titles with short, benefit-driven statements about social dominance or nonverbal communication.",
+   "what": "Breakout captions feature a slightly higher median word count than ordinary posts.",
+   "why": "Slightly longer setup allows for a more compelling hook context that primes the audience before the core delivery.",
+   "apply": "Write comprehensive, curiosity-inducing opening hooks that clearly frame the manipulative tactic being exposed.",
    "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Breakout videos heavily cluster on specific days of the week such as Mondays.",
+   "why": "Posting during peak psychological windows catches users when they seek structured behavioral advice to navigate the week.",
+   "apply": "Schedule core psychological self-defense content early in the week when audience receptivity to strategic advice peaks.",
+   "kind": "timing",
    "label": "AI ESTIMATE from captions + numbers"
   }
  ],

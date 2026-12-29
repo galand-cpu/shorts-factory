@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "accounts": [
   "kurzgesagt",
   "asapscience"
@@ -13,7 +13,43 @@
   "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
   "most breakouts were posted on Sun (3 of 3)"
  ],
- "why": [],
+ "why": [
+  {
+   "what": "Use second-person pronouns to address the viewer directly in the opening line.",
+   "why": "It creates immediate personal relevance, making the viewer feel the information is specifically applicable to them.",
+   "apply": "Frame psychological insights about habits or emotions as direct observations of the viewer's own life.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Incorporate specific numbers or quantities into the first sentence.",
+   "why": "Quantifiable data provides a sense of scale and concrete reality that stimulates intellectual curiosity.",
+   "apply": "Use specific figures or counts when discussing psychological trends or decision-making patterns.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Utilize longer, more descriptive opening statements rather than short, punchy phrases.",
+   "why": "A more detailed setup provides a narrative foundation that makes the subsequent explanation feel more grounded.",
+   "apply": "Start our whiteboard explainers with a descriptive sentence that sets the scene for the psychological concept.",
+   "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Schedule high-impact content for Sunday releases.",
+   "why": "This timing likely aligns with when viewers are in a more receptive or reflective state of mind.",
+   "apply": "Plan our most significant psychological deep-dives for Sunday posting.",
+   "kind": "timing",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Connect abstract concepts to common, everyday items or experiences.",
+   "why": "It reduces cognitive load by grounding complex ideas in the viewer's immediate, familiar reality.",
+   "apply": "Link cognitive biases or emotions to common daily routines or household objects.",
+   "kind": "topic",
+   "label": "AI ESTIMATE from captions + numbers"
+  }
+ ],
  "breakouts": [
   {
    "creator": "kurzgesagt",

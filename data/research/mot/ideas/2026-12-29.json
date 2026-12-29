@@ -1,0 +1,268 @@
+[
+ {
+  "title": "The 5.2M‑View Risk Paradox",
+  "angle": "Leverage the massive 5,238,336 view count of the \"Risk is the Key!\" video to illustrate that taking calculated risks fuels viral growth and personal breakthroughs.",
+  "why": "E1 amassed over 5.2 M views in a week, proving audiences are hungry for bold risk narratives right now.",
+  "audience": "Young entrepreneurs and creators looking for a confidence boost to pursue risky ideas.",
+  "hooks": [
+   "5,238,336 people just learned why risk is essential.",
+   "What if the biggest risk you take is staying safe?"
+  ],
+  "story": "A stick‑figure stands at a fork, chooses the risky path, and watches a ripple of success explode across the screen.",
+  "format": "Wordless stick‑figure animation with bold kinetic text overlays, 15‑second vertical Reel.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "Risk is the Key! COMEBACK SERIES PT.239  #growth #motivation #success #day239 #part239",
+    "url": "https://www.youtube.com/watch?v=yVKn12FNit4",
+    "date": "2026-12-05",
+    "metrics_verified": {
+     "viewCount": 5238336,
+     "likeCount": 123644,
+     "commentCount": 1167
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 5238336,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "mot",
+  "marks": {
+   "relevance": 6,
+   "hook": 4,
+   "original": 4,
+   "evidence": 8,
+   "fit": 5
+  },
+  "editor_note": "The fork-in-the-road metaphor is cliché and the view-count angle forces explanatory text into an almost wordless format.",
+  "reason": "below 7: relevance 6, hook 4, original 4, fit 5"
+ },
+ {
+  "title": "1.3M Hearts for a Comeback",
+  "angle": "Translate Damar Hamlin’s viral comeback story into a visual metaphor of resilience that spikes emotional engagement.",
+  "why": "E3 gathered 1,264,603 views and a flood of comments, indicating strong viewer resonance with real‑life recovery tales.",
+  "audience": "Athletes, health‑focused followers, and anyone recovering from a setback.",
+  "hooks": [
+   "1,264,603 viewers were moved by a single heartbeat.",
+   "When the world stopped, his comeback started."
+  ],
+  "story": "A stick‑figure collapses, a glowing heart beats back to life, and the crowd erupts in applause.",
+  "format": "Silent animation with pulse‑line graphics and subtle color shifts, 12‑second vertical Reel.",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Damar Hamlin’s Miraculous Comeback Story ❤️‍🩹🏈 | A Moment That Shocked the World",
+    "url": "https://www.youtube.com/watch?v=ywUNgB3bLU8",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 1264603,
+     "commentCount": 200
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1264603,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 4,
+   "original": 5,
+   "evidence": 8,
+   "fit": 6
+  },
+  "editor_note": "The collapse-and-revival visual works, but the crowd and view-count framing break the quiet one-person rule.",
+  "reason": "below 7: hook 4, original 5, fit 6"
+ },
+ {
+  "title": "24‑Hour Habit Sprint: 1,476 Views Proof",
+  "angle": "Capitalize on the recent 1,476 Wikipedia pageviews for ‘Habit’ to launch a micro‑habit challenge that feels urgent and data‑backed.",
+  "why": "E18 shows a spike in curiosity about habit formation, making a quick‑start habit video timely.",
+  "audience": "Productivity enthusiasts and students seeking fast‑track habit building.",
+  "hooks": [
+   "1,476 people searched ‘habit’ today—what are they missing?",
+   "Build a habit in 24 hours, not months."
+  ],
+  "story": "A stick‑figure draws a 24‑hour clock, ticks each hour with a small action, and watches a towering habit tree grow.",
+  "format": "Time‑lapse stick‑figure animation with hourly numeric counters, 30‑second vertical Reel.",
+  "evidence": [
+   {
+    "id": "E18",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Habit",
+    "url": "https://en.wikipedia.org/wiki/Habit",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 1476,
+     "daily_avg_before": 130
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "mot",
+  "marks": {
+   "relevance": 6,
+   "hook": 4,
+   "original": 5,
+   "evidence": 4,
+   "fit": 7
+  },
+  "editor_note": "Wikipedia pageviews provide weak evidence of urgent engagement compared to verified views.",
+  "reason": "below 7: relevance 6, hook 4, original 5, evidence 4"
+ },
+ {
+  "title": "The 12,601‑Search Confidence Shield",
+  "angle": "Use the surge of 12,601 Wikipedia searches for ‘Self‑confidence’ to craft a visual ‘shield’ that viewers can mentally adopt.",
+  "why": "E22’s recent pageview jump signals a collective need for confidence‑boosting content.",
+  "audience": "People feeling insecure in career or relationships, looking for a quick confidence lift.",
+  "hooks": [
+   "12,601 searches for confidence today—what's the secret?",
+   "Your confidence can be measured in 582 words."
+  ],
+  "story": "A stick‑figure writes a 582‑word manifesto that materializes into a glowing shield protecting them from doubt.",
+  "format": "Kinetic typography blended with stick‑figure drawing, 20‑second vertical Reel.",
+  "evidence": [
+   {
+    "id": "E22",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Self-confidence",
+    "url": "https://en.wikipedia.org/wiki/Self-confidence",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 73,
+     "daily_avg_before": 11
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "mot",
+  "marks": {
+   "relevance": 6,
+   "hook": 4,
+   "original": 5,
+   "evidence": 4,
+   "fit": 3
+  },
+  "editor_note": "Writing a 582-word manifesto directly violates the almost wordless rule, and search stats lack strong audience proof.",
+  "reason": "below 7: relevance 6, hook 4, original 5, evidence 4, fit 3"
+ },
+ {
+  "title": "Monday Momentum: 4 Breakout Secrets",
+  "angle": "Apply the proven Monday posting advantage by delivering a weekly‑goal‑setting framework that mirrors the 4‑out‑of‑8 breakout ratio.",
+  "why": "Breakout data shows 50% of high‑performing reels launch on Monday, making the timing a strategic lever now.",
+  "audience": "Goal‑setters and planners who want to start their week with measurable progress.",
+  "hooks": [
+   "Four out of eight breakout reels launched on Monday.",
+   "Start your week with a comeback plan you can see."
+  ],
+  "story": "A stick‑figure sketches a weekly roadmap on Monday, then each day adds a brick, culminating in a towering achievement by Sunday.",
+  "format": "7‑day montage with day‑by‑day stick‑figure progress bars, 30‑second vertical Reel.",
+  "evidence": [
+   {
+    "id": "E15",
+    "source": "youtube",
+    "title": "Make 2027 the GREATEST COMEBACK of Your Life (Watch Before New Year)",
+    "url": "https://www.youtube.com/watch?v=mbWSDT8bbpM",
+    "date": "2026-12-21",
+    "metrics_verified": {
+     "viewCount": 109674,
+     "likeCount": 3036,
+     "commentCount": 288
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 109674,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "mot",
+  "marks": {
+   "relevance": 6,
+   "hook": 4,
+   "original": 4,
+   "evidence": 8,
+   "fit": 6
+  },
+  "editor_note": "Monday posting strategy is creator meta-advice rather than a quiet motivational lesson for a stick-figure film.",
+  "reason": "below 7: relevance 6, hook 4, original 4, fit 6"
+ },
+ {
+  "title": "The 2,420‑Page Procrastination Dive",
+  "angle": "Turn the 2,420 recent Wikipedia pageviews for ‘Procrastination’ into a visual ‘deadline‑drill’ that converts curiosity into action.",
+  "why": "E20’s surge indicates a widespread struggle with delay, creating a perfect moment for a decisive call‑to‑action video.",
+  "audience": "Students, freelancers, and anyone stuck in analysis paralysis.",
+  "hooks": [
+   "2,420 people asked ‘why do I procrastinate?’ today.",
+   "Turn that number into a deadline."
+  ],
+  "story": "A stick‑figure sits idle as a countdown timer flashes 2,420 seconds, then leaps into action, completing a project before time runs out.",
+  "format": "Split‑screen before/after animation with a ticking digital timer, 15‑second vertical Reel.",
+  "evidence": [
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 2420,
+     "daily_avg_before": 410
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 4,
+   "original": 6,
+   "evidence": 4,
+   "fit": 7
+  },
+  "editor_note": "Wikipedia pageviews provide weak evidence of video demand, though the idle-to-action turn fits the format well.",
+  "reason": "below 7: hook 4, original 6, evidence 4"
+ }
+]

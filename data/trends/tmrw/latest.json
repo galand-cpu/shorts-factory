@@ -1,6 +1,6 @@
 {
  "page": "tmrw",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "profile": {
   "niche": "science",
   "sub_niche": "cinematic animated explainers about future technology, space and science",
@@ -32,7 +32,7 @@
    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18140486410655444",
@@ -45,7 +45,7 @@
    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18118377692075898",
@@ -58,7 +58,7 @@
    "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "17935316658385596",
@@ -71,7 +71,7 @@
    "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18121145071824100",
@@ -84,7 +84,7 @@
    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18192631339412471",
@@ -97,7 +97,7 @@
    "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "17932735890429370",
@@ -110,7 +110,7 @@
    "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18064739447789706",
@@ -123,7 +123,7 @@
    "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18095478044468440",
@@ -136,7 +136,7 @@
    "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18123131236962874",
@@ -149,15 +149,19 @@
    "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
+  "pattern: From [Example A] to [Example B], most people [common habit].",
+  "pattern: Which [common item] is the most [extreme or dangerous]?",
+  "pattern: The reality of [topic] and why [common misconception] is false.",
+  "pattern: Why [subject] [action], how it [process], and why [difficulty] exists.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "accounts": [
    "kurzgesagt",
    "asapscience"
@@ -171,7 +175,43 @@
    "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
    "most breakouts were posted on Sun (3 of 3)"
   ],
-  "why": [],
+  "why": [
+   {
+    "what": "Breakout captions avoid opening with direct questions and instead rely on declarative statements.",
+    "why": "Declarative opening lines act as authoritative assertions that trigger immediate curiosity and anticipation of proof, whereas questions can sometimes prompt viewers to scroll away if they do not feel like answering.",
+    "apply": "For our cinematic science explainers, we should open voiceovers and captions with bold statements about futuristic concepts rather than interrogative prompts.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Top-performing content incorporates specific numbers prominently in the opening line.",
+    "why": "Quantifiable figures provide a tangible anchor that makes abstract scale or magnitude instantly graspable, satisfying the brain's desire for concrete data.",
+    "apply": "We can ground our space and technology animations by featuring exact numerical metrics right at the beginning of the caption and script.",
+    "kind": "topic",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakout posts maintain a strong focus on the individual viewer using direct address pronouns early in the text.",
+    "why": "Personalized phrasing increases self-relevance, compelling the audience to mentally place themselves into the scenario and care more about the outcome.",
+    "apply": "Our scripts about future science should consistently tie cosmic or technological phenomena back to how they directly impact the individual watcher.",
+    "kind": "emotion",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Outperforming reels feature significantly longer captions with more substantive text.",
+    "why": "Extended text builds a deeper contextual framework and primes the viewer for a more thorough exploration of the subject matter before watching.",
+    "apply": "We must write more comprehensive, detailed caption descriptions that build anticipation and set up the intellectual stakes for our animated shorts.",
+    "kind": "format",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "The most successful posts were exclusively published on Sundays.",
+    "why": "Weekend scheduling aligns with moments of higher leisure time and contemplation, when audiences are more receptive to absorbing complex scientific ideas.",
+    "apply": "We should concentrate our highest-effort futuristic science releases on Sunday slots to capitalize on peak audience availability for thoughtful content.",
+    "kind": "timing",
+    "label": "AI ESTIMATE from captions + numbers"
+   }
+  ],
   "breakouts": [
    {
     "creator": "kurzgesagt",

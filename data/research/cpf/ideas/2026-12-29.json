@@ -1,0 +1,225 @@
+[
+ {
+  "title": "Aging Blow Molding Machinery",
+  "angle": "Industrial maintenance vs capital expenditure",
+  "why": "Relevant now because recent industry reports show aging equipment is driving blow molding machinery sales heading into 2027.",
+  "audience": "Plastics processors, plant managers, and equipment buyers",
+  "hooks": [
+   "Is your 10-year-old blow molding machine quietly bleeding money?",
+   "Why 2027 is shaping up to be the year of plant upgrades."
+  ],
+  "story": "Explain how aging factory hardware leads to efficiency drops and downtime, prompting processors to evaluate new blow molding investments despite capital hurdles.",
+  "format": "Talking head with b-roll of factory machinery",
+  "evidence": [
+   {
+    "id": "E30",
+    "source": "google_news",
+    "title": "Aging equipment could drive blow molding machinery sales in 2027 - Plastics News",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNldxbWZCSW5ENFFILXFaQjEzT21SLVFXUHc3MDdveWcwQmRVX01wT0oyWVhVeW5ESEFUdC1fZlkzWHBjMlg1X29XcTZNeVlWTmxuOFp4aXZIUkYtWmFmUUFoVXNjZkRLcFBvdlY1RktSNUFKbWRUNGJoNHZOQjFOYnVhcVBPcUJ0WlVVTGFSWFc4QQ?oc=5",
+    "date": "2026-12-23",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "cpf",
+  "marks": {
+   "relevance": 5,
+   "hook": 6,
+   "original": 5,
+   "evidence": 3,
+   "fit": 4
+  },
+  "editor_note": "Topic is relevant but lacks a concrete polymer fact and has weak evidence, so it scores low on evidence and fit.",
+  "reason": "below 7: relevance 5, hook 6, original 5, evidence 3, fit 4"
+ },
+ {
+  "title": "The Business Case for Recycled Plastic",
+  "angle": "Economics of sustainable polymer adoption",
+  "why": "Relevant now as business cases for recycled plastic are reaching a tipping point where ignoring them is no longer financially viable.",
+  "audience": "Procurement managers, sustainability directors, and brand owners",
+  "hooks": [
+   "Stop treating recycled plastic like a PR exercise.",
+   "Why recycled polymer economics just changed the game."
+  ],
+  "story": "Break down how shifting market pressures and improving tech make recycled plastic financially compelling for large-scale manufacturing rather than just a compliance checkbox.",
+  "format": "Data breakdown infographic video",
+  "evidence": [
+   {
+    "id": "E34",
+    "source": "google_news",
+    "title": "SMX: The Business Case for Recycled Plastic Is Becoming Too Compelling to Ignore - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmMxUUtQLTNkbkVCOVU2UFJiRHhGekRHNTlwU2VoaUItNEJBVGMtY292SkVLVFlOMmVvTUdoUUtoSlh0Z3hTUXNpWTJFUnhvMnZHZ04tdFlVRktPZlQ5TDkwNW5HdUJUaDBzQ1V3bWVTa2tJVmtuaUtFWlluZWM1YVczbktKM0FrVVBwSlNBME9wV2ZYMWM0QUw0Y2FkX0Nh?oc=5",
+    "date": "2026-12-22",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 6,
+   "evidence": 3,
+   "fit": 7
+  },
+  "editor_note": "Business case ties to recycled content verification, but evidence is weak, so it gets low evidence despite good relevance and fit.",
+  "reason": "below 7: relevance 6, original 6, evidence 3"
+ },
+ {
+  "title": "Airtight Volatile Liquid Packaging",
+  "angle": "Engineering solutions for leak-proof containment",
+  "why": "Relevant now because engineers are actively seeking technical solutions to secure volatile liquids in spray bottles without pressure failure.",
+  "audience": "Packaging engineers, product designers, and quality control leads",
+  "hooks": [
+   "How do you keep a volatile liquid from eating through its container?",
+   "The engineering secret to a truly airtight spray bottle."
+  ],
+  "story": "Examine the design and material selection challenges involved in building airtight spray bottles for volatile liquids, preventing leakage and structural degradation.",
+  "format": "Mechanism breakdown animation or whiteboard walkthrough",
+  "evidence": [
+   {
+    "id": "E16",
+    "source": "stackexchange:engineering",
+    "title": "Airtight spray bottle for a volatile liquid",
+    "url": "https://engineering.stackexchange.com/questions/66143/airtight-spray-bottle-for-a-volatile-liquid",
+    "date": "2026-11-01",
+    "metrics_verified": {
+     "views": 693,
+     "score": 7,
+     "answers": 2
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "stackexchange:engineering"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 7,
+   "evidence": 4,
+   "fit": 8
+  },
+  "editor_note": "Strong visual hook and fit, but no checked fact matches airtight volatile liquid packaging, so lesson is none.",
+  "reason": "below 7: evidence 4"
+ },
+ {
+  "title": "The Polyethylene Wikipedia Traffic Surge",
+  "angle": "Spike in digital interest for baseline polymers",
+  "why": "Relevant now because Wikipedia pageview metrics show thousands of daily searches for polyethylene, signaling surging engineering and educational curiosity.",
+  "audience": "Students, polymer researchers, and market analysts",
+  "hooks": [
+   "Why is everyone suddenly looking up Polyethylene online?",
+   "The most searched polymer this week might surprise you."
+  ],
+  "story": "Analyze the sudden surge in online interest for PE and what it tells us about broader industrial interest in baseline thermoplastics.",
+  "format": "Trend analysis video with screen shares of search data",
+  "evidence": [
+   {
+    "id": "E25",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polyethylene",
+    "url": "https://en.wikipedia.org/wiki/Polyethylene",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 2164,
+     "daily_avg_before": 413
+    }
+   },
+   {
+    "id": "E27",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: High-density polyethylene",
+    "url": "https://en.wikipedia.org/wiki/High-density_polyethylene",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "views_last_7_days": 995,
+     "daily_avg_before": 192
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "cpf",
+  "marks": {
+   "relevance": 3,
+   "hook": 5,
+   "original": 4,
+   "evidence": 4,
+   "fit": 2
+  },
+  "editor_note": "Meta trend lacks relevance and fit for a short factory explainer, resulting in low scores.",
+  "reason": "below 7: relevance 3, hook 5, original 4, evidence 4, fit 2"
+ },
+ {
+  "title": "The Regulatory Divide in Polymers",
+  "angle": "Compliance challenges across global supply chains",
+  "why": "Relevant now due to industry warnings about a widening regulatory divide affecting polymer supply chains.",
+  "audience": "Compliance officers, resin suppliers, and import/export managers",
+  "hooks": [
+   "The regulatory gap in the polymer world is about to snap.",
+   "Are your resin suppliers ready for the widening compliance divide?"
+  ],
+  "story": "Discuss how divergent regulations across regions create compliance hurdles for resin suppliers and manufacturers moving materials globally.",
+  "format": "News commentary style video",
+  "evidence": [
+   {
+    "id": "E31",
+    "source": "google_news",
+    "title": "M. Holland’s Thelen Warns of Widening Regulatory Divide - PlasticsToday",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMFlJSDl5MXoyR1FzbU4xbXgzLUpVendvcXJ1dnJKekNiWFpyWTRncjNsSmR1S0F4VWlfeVVxNE9vR2Y1LWZxM3o4LXpOWVRpZlFDcm00NVVBNEgySzhxZFNlcTBwdlhKbDdONHlzSXh4bGZHa0dzaXlSRFNZWjQwSmw3SkJjM3NDZjBzN3JrM1Jra21LMkRBR09xQnFtMGZoMGtlZA?oc=5",
+    "date": "2026-12-25",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-29",
+  "page": "cpf",
+  "marks": {
+   "relevance": 4,
+   "hook": 4,
+   "original": 4,
+   "evidence": 3,
+   "fit": 2
+  },
+  "editor_note": "Regulatory split is abstract and poorly evidenced, with limited fit and no specific fact to teach.",
+  "reason": "below 7: relevance 4, hook 4, original 4, evidence 3, fit 2"
+ }
+]

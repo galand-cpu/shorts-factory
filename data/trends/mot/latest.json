@@ -1,6 +1,6 @@
 {
  "page": "mot",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "profile": {
   "niche": "motivation",
   "sub_niche": "motivation, discipline, confidence, consistency, resilience, self-improvement and personal development (almost wordless stick-figure films)",
@@ -15,7 +15,6 @@
  "log": [
   "licensed music: 59 tracks known",
   "competitors: 65 Reels from 3 accounts",
-  "candidates skipped: Failed",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
@@ -205,7 +204,7 @@
    "url": "https://www.instagram.com/reel/Df6d-qJoO8R/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18655088005050619",
@@ -218,7 +217,7 @@
    "url": "https://www.instagram.com/reel/DgrXdO7oZ9y/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18130825822657856",
@@ -231,7 +230,7 @@
    "url": "https://www.instagram.com/reel/DgErhXUIVXy/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18101260196425366",
@@ -244,7 +243,7 @@
    "url": "https://www.instagram.com/reel/Df1ZX0Ko6O6/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18142566043758305",
@@ -257,7 +256,7 @@
    "url": "https://www.instagram.com/reel/DgHRXGhI725/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18124067507054250",
@@ -270,7 +269,7 @@
    "url": "https://www.instagram.com/reel/DhFtEwgBp6h/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18118136285151368",
@@ -283,7 +282,7 @@
    "url": "https://www.instagram.com/reel/DgqExfBBZhm/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18486245812113585",
@@ -296,7 +295,7 @@
    "url": "https://www.instagram.com/reel/DgGJ4Q3BL0R/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "18120267715970529",
@@ -309,7 +308,7 @@
    "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   },
   {
    "id": "17981182434167439",
@@ -322,15 +321,19 @@
    "url": "https://www.instagram.com/reel/DhNbV4-BYei/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 1 with a number, 3 speak to 'you'",
+  "pattern: State a surprising statistic about a specific cumulative process involving ancestors or participants",
+  "pattern: Direct command regarding emotional resilience followed by a negative imperative action",
+  "pattern: Call to action identifying a companion who provided critical support during a struggle",
+  "pattern: Ask a direct question to the viewer about their personal financial streams",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "accounts": [
    "moonshotmotion",
    "__blueflames",
@@ -345,38 +348,38 @@
   ],
   "why": [
    {
-    "what": "Breakout captions frequently embed specific, high-magnitude numbers in the opening line, whereas ordinary captions contain none.",
-    "why": "Specificity creates a 'curiosity gap' and cognitive friction; the brain pauses to process the precise data point, signaling that the content offers a unique, quantifiable insight rather than generic advice.",
-    "apply": "Start stick-figure narratives with a concrete metric or count (e.g., 'Day 47 of failing' or '3 seconds to decide') to anchor the abstract concept of consistency in a tangible, surprising fact.",
+    "what": "A quarter of the breakout posts integrate specific statistical numbers directly into their opening lines, whereas ordinary posts feature zero numbers.",
+    "why": "Concrete data combined with vast scale triggers instant cognitive dissonance and intense curiosity, forcing viewers to stop scrolling to process the magnitude of the figure.",
+    "apply": "Open our stick-figure motivation films with shocking, mathematically precise statistics regarding time, probability, or human history to grab immediate attention.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout captions are significantly longer (median 7.5 words) compared to ordinary captions (median 4 words), allowing for more complex phrasing.",
-    "why": "Shorter captions often act as simple labels, while slightly longer captions can construct a mini-narrative or a conditional statement ('If X, then Y'), which invites the viewer to complete the thought and stay engaged.",
-    "apply": "Expand captions from single-phrase labels to two-clause structures that set up a premise and a consequence, giving the viewer a logical hook to follow before the video ends.",
+    "what": "The breakout captions are nearly twice as long on median as the ordinary post captions.",
+    "why": "Longer text prompts viewers to spend more time reading while the video loops, which boosts algorithmic signal through increased watch time and engagement depth.",
+    "apply": "Write slightly more detailed, thought-provoking context in our post captions to keep users reading while the wordless animation replays in the background.",
     "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout captions frequently use direct second-person address or imperative commands ('Tag the one...', 'Don't walk away').",
-    "why": "Direct address triggers social identity and immediate personal relevance; it transforms passive viewing into an active social ritual, increasing the likelihood of shares and comments as users seek to validate their own relationships or struggles.",
-    "apply": "Use imperative verbs that prompt specific social actions or self-reflection (e.g., 'Show this to your partner' or 'Stop blaming the clock') to convert viewers into participants.",
+    "what": "High-performing content over-indexes heavily on being published on Mondays.",
+    "why": "Audiences experience a collective psychological reset at the start of the workweek, making them significantly more receptive to motivational and self-improvement messaging.",
+    "apply": "Schedule our core self-discipline and resilience stick-figure releases specifically for Monday mornings when viewer intent for personal development peaks.",
+    "kind": "timing",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakout opening lines focus on existential lineage and collective human interconnectedness rather than standard individual advice.",
+    "why": "Broad, philosophical concepts addressing deep-seated origins create profound emotional resonance and shared identity among diverse audience segments.",
+    "apply": "Structure our narrative themes around universal human origins and shared endurance rather than isolated productivity tips.",
     "kind": "emotion",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout captions often frame the topic around a universal, high-stakes human condition or a specific relational dynamic rather than a generic self-improvement trope.",
-    "why": "Viewers are more likely to share content that validates a shared, often unspoken, emotional experience or a specific interpersonal bond, as it serves as a social currency for expressing feelings they cannot easily articulate themselves.",
-    "apply": "Focus stick-figure scenarios on specific, relatable micro-interactions (e.g., a friend waiting for you, a moment of hesitation) rather than broad concepts like 'success' or 'motivation' in isolation.",
+    "what": "The top-performing content achieves exponential view multipliers up to hundreds of times the baseline median through distinct structural framing.",
+    "why": "Outlier hooks successfully bypass feed fatigue by introducing an unconventional premise that feels entirely distinct from standard niche tropes.",
+    "apply": "Test radical, unconventional framing for our confidence and consistency videos instead of relying on standard motivational clichés.",
     "kind": "topic",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "A significant portion of breakout content was posted on Mondays.",
-    "why": "Mondays are associated with the 'fresh start' mindset and the anxiety of the work week; content that addresses discipline, resilience, or motivation resonates more deeply when the audience is psychologically primed to seek structure and hope.",
-    "apply": "Schedule high-stakes motivational or discipline-focused stick-figure shorts for Monday mornings to align with the audience's peak receptivity to new-year/new-week mentalities.",
-    "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    }
   ],

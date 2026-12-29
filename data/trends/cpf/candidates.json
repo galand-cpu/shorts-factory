@@ -358,5 +358,37 @@
  "kuka_robotics": {
   "checked": "2026-12-28",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "shubham_fibc": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "gopala_fibc": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "fibc_bags_exporter": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "bulk_bags_manufacturer": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "pp_woven_sack_machine": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "industrial_packaging_expert": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "plastic_extrusion_tech": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "polymer_processing_hub": {
+  "checked": "2026-12-29",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }
