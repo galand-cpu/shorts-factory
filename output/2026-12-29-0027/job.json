@@ -8,7 +8,7 @@
   "created": "2026-12-29T00:27:20",
   "given_script": true,
   "ideaId": "story-ldpe-vs-hdpe-for-blown-film-key-processing-differences",
-  "updated": "2026-12-29T00:34:23",
+  "updated": "2026-12-29T07:13:35",
   "title": "LDPE vs HDPE for Blown Film: Key Processing Differences",
   "summary": "",
   "sources": [],
@@ -27,10 +27,76 @@
   "privacy": "private",
   "publish_at": "2026-12-29T12:00:00Z",
   "ig_due": "2026-12-29T12:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2026-12-29T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
-  "media_run": "52455974585"
+  "media_run": "52455974585",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "1218989562110740",
+        "title": "Si",
+        "artist": "Damian Ferrari",
+        "url": "https://www.instagram.com/reels/audio/1218989562110740/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "996101066655996",
+        "title": "Sky",
+        "artist": "Jordan Olmos",
+        "url": "https://www.instagram.com/reels/audio/996101066655996/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "564171319633869",
+        "title": "Smiling",
+        "artist": "half.cool",
+        "url": "https://www.instagram.com/reels/audio/564171319633869/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "21 fitting tracks for a 48 s voice video, mood 'focused, documentary, quiet tension'"
+  },
+  "ig_media_id": "18111092276366791",
+  "ig_url": "https://www.instagram.com/reel/DhiDK6FtSYs/",
+  "fb_video_id": "1492727903031511",
+  "fb_url": "https://www.facebook.com/reel/1492727903031511"
 }
