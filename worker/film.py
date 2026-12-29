@@ -2,7 +2,9 @@
 No voice. Every sound is made in this file, so it is free to use and lands exactly on the movement."""
 from __future__ import annotations
 import json
+import random
 import re
+import time
 import numpy as np
 
 SR = 48000
@@ -490,8 +492,8 @@ SCENES = {
                   ("on", 4, "he keeps going"), ("end", 6, "the payoff: the whole glowing trail at dawn")]),
     "run": ("A race in the dark. A white stick figure trips at the start and falls to his knees while everyone runs ahead. He gets up and keeps running. "
             "One by one the other runners stop and sit down along the track; he passes them and breaks the glowing finish tape. A counter counts the kilometres.",
-            [("open", 4, "the start, everyone fast"), ("fall", 4, "he falls at the start"), ("up", 4, "he gets up"),
-             ("pass", 6, "he passes the runners who stopped"), ("end", 5, "the payoff at the finish")]),
+            [("open", 5, "the start, everyone fast"), ("fall", 5, "he falls at the start"), ("up", 5, "he gets up"),
+             ("pass", 6, "he passes the runners who stopped"), ("end", 6, "the payoff at the finish")]),
     "stones": ("A white stick figure carries one stone in the dark and sets it down. A day counter speeds up as stones stack one at a time into walls, then a roof. "
                "Warm light switches on inside the little house; he walks into the glowing doorway and other people come close.",
                [("open", 4, "the first stone"), ("small", 5, "one stone looks like nothing"), ("days", 6, "the days speeding by, stone after stone"),
@@ -586,7 +588,8 @@ def write(ask, tries: int = 5) -> dict:
     old = [x for x in writer._log() if x["brand"] == "mot" and x.get("format") == "film"]
     last = {sc: max((i for i, x in enumerate(old) if x.get("shape") == sc), default=-1) for sc in SCENES}
     oldest = sorted(SCENES, key=lambda k: (last[k], k))[:3]      # of the 3 films shown longest ago, a random one: no fixed order
-    scene = random.Random(len(old) * 31 + 7).choice(oldest) if all(last[k] >= 0 for k in oldest) else oldest[0]
+    # the pick changes every hour: one film the AI keeps failing can no longer block the pile (bug 2026-12-28: "run" failed 5 tries, was picked again every run)
+    scene = random.Random(len(old) * 31 + int(time.time() // 3600)).choice(oldest) if old else oldest[0]
     used = [x.get("lesson") for x in old[-30:]]
     lessons = [l for l in writer.LESSONS["mot"] if l["id"] not in used] or list(writer.LESSONS["mot"])
     own = [l for l in FITS[scene] if l["id"] not in used] or FITS[scene]
