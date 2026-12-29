@@ -3179,5 +3179,32 @@
 "iris",
 "dissolve"
 ]
+},
+{
+"brand": "cpf",
+"slug": "ldpe-vs-hdpe-for-blown-film-key-processing-differences",
+"cam": [
+"crane_down",
+"crane_up",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"crash",
+"crane_up",
+"zoom_in",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"wipe",
+"cut",
+"wipe",
+"cut",
+"flash",
+"wipe",
+"cut",
+"dissolve",
+"iris"
+]
 }
 ]
