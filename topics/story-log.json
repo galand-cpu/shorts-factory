@@ -7205,5 +7205,57 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-29",
+"title": "A single spark grows",
+"slug": "a-single-spark-grows",
+"plot": "candle film: You hold 1 spark today. / Pass it on. / Your flame stays the same. / Who needs your light next?",
+"format": "film",
+"lesson": "share-light",
+"shape": "candle",
+"opener": "dark",
+"cast": "she",
+"place": "candle",
+"look": {
+"pal": "violet",
+"bg": "black",
+"fig": "she"
+},
+"words_said": "You hold 1 spark today. / Pass it on. / Your flame stays the same. / Who needs your light next?",
+"names": [
+"She"
+],
+"plot_words": [
+"candle",
+"film",
+"flame",
+"hold",
+"light",
+"needs",
+"next",
+"pass",
+"same",
+"spark",
+"stays",
+"today",
+"you",
+"your"
+],
+"text_words": [
+"flame",
+"hold",
+"light",
+"needs",
+"next",
+"pass",
+"same",
+"spark",
+"stays",
+"today",
+"you",
+"your"
+]
 }
 ]

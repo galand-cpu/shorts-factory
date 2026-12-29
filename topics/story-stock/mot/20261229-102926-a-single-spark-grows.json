@@ -1,0 +1,68 @@
+{
+ "slug": "a-single-spark-grows",
+ "title": "A single spark grows",
+ "plot": "candle film: You hold 1 spark today. / Pass it on. / Your flame stays the same. / Who needs your light next?",
+ "summary": "Helping someone does not make your own light smaller. Kindness spreads further than you can see.",
+ "description": "Sharing what you have does not diminish your own worth.\n\nSave this for the day you need it.",
+ "tags": [
+  "kindness",
+  "sharing",
+  "light",
+  "spark",
+  "giving"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "violet",
+  "bg": "black",
+  "fig": "she"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You hold 1 spark today. / Pass it on. / Your flame stays the same. / Who needs your light next?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "candle"
+ },
+ "words": {
+  "open": "You hold 1 spark today.",
+  "share": "Pass it on.",
+  "smaller": "Your flame stays the same.",
+  "end": "Who needs your light next?"
+ },
+ "sources": [],
+ "words_said": "You hold 1 spark today. / Pass it on. / Your flame stays the same. / Who needs your light next?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "share-light",
+  "shape": "candle",
+  "opener": "dark",
+  "cast": "she",
+  "place": "candle",
+  "look": {
+   "pal": "violet",
+   "bg": "black",
+   "fig": "she"
+  },
+  "words_said": "You hold 1 spark today. / Pass it on. / Your flame stays the same. / Who needs your light next?"
+ },
+ "editor": {
+  "send": 9,
+  "fits": 8,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 9,
+  "tension": 8,
+  "reply": 9
+ }
+}
