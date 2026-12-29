@@ -8,7 +8,7 @@
   "created": "2026-12-29T00:28:59",
   "given_script": true,
   "ideaId": "story-when-the-dark-stays-too-long",
-  "updated": "2026-12-29T12:03:51",
+  "updated": "2026-12-29T12:11:33",
   "title": "When the dark stays too long",
   "summary": "Hard seasons end, even when it feels like they will not.",
   "sources": [],
@@ -26,10 +26,10 @@
   "privacy": "private",
   "publish_at": "2026-12-29T17:00:00Z",
   "ig_due": "2026-12-29T17:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 1,
   "fb_due": "2026-12-29T17:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
   "media_run": "52455974585",
   "ig_audio_rec": {
@@ -93,5 +93,9 @@
       }
     ],
     "why": "20 fitting tracks for a 17 s wordless video, mood 'emotional, rising, hopeful'"
-  }
+  },
+  "ig_media_id": "18105569210386334",
+  "ig_url": "https://www.instagram.com/reel/DhilRWONJ1k/",
+  "fb_video_id": "2226860321238164",
+  "fb_url": "https://www.facebook.com/reel/2226860321238164"
 }
