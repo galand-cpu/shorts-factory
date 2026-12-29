@@ -3617,5 +3617,34 @@
 "dissolve",
 "iris"
 ]
+},
+{
+"brand": "ntm",
+"slug": "why-they-make-you-doubt-your-eyes",
+"cam": [
+"crane_down",
+"orbit",
+"push_detail",
+"pan",
+"orbit",
+"push_detail",
+"orbit",
+"tilt_up",
+"orbit",
+"pull_reveal",
+"pan"
+],
+"tr": [
+"cut",
+"cut",
+"slide",
+"wipe",
+"cut",
+"cut",
+"cut",
+"cut",
+"dissolve",
+"cut"
+]
 }
 ]
