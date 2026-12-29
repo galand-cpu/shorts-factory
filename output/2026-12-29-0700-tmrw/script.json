@@ -1,0 +1,1962 @@
+{
+  "title": "The 20 Tesla Magnet Changing Clean Energy Forever",
+  "description": "Discover how breakthrough high-temperature superconducting magnets are finally making limitless fusion power a commercial reality for our future. Explore the engineering race inside modern laboratories to build the ultimate magnetic bottle for plasma. Learn what this massive technological leap means for global energy networks and daily life.",
+  "tags": [
+    "fusion",
+    "energy",
+    "magnet",
+    "science",
+    "physics",
+    "plasma",
+    "future",
+    "power"
+  ],
+  "lines": [
+    {
+      "text": "You want limitless clean energy without the radioactive waste.",
+      "view": "question",
+      "items": [
+        "Limitless clean energy"
+      ],
+      "chapter": "The Missing Puzzle Piece",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But recreating the power of a star on Earth is incredibly difficult.",
+      "view": "globe",
+      "items": [
+        "Earth",
+        "A star on Earth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We use massive, complex machines called tokamaks to contain it.",
+      "view": "lab",
+      "items": [
+        "A fusion reactor"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Inside these machines, the plasma is hotter than the Earth.",
+      "view": "city",
+      "items": [
+        "night",
+        "Inside these machines, the plasma is"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is a swirling, violent soup of pure, intense energy.",
+      "view": "icon",
+      "items": [
+        "star",
+        "It is a swirling, violent soup"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If that plasma touches the machine walls, it melts everything.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "It's too hot!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To prevent a meltdown, we need a perfect magnetic bottle.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Magnetic containment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But for decades, our magnetic bottles were simply not strong enough.",
+      "view": "scale",
+      "items": [
+        "Weak magnets",
+        "Hot plasma",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is finally changing right now.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "A breakthrough"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Commonwealth Fusion Systems just reached a massive scientific milestone.",
+      "view": "lab",
+      "items": [
+        "A record-breaking test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They demonstrated a record-breaking 20 tesla magnetic field.",
+      "view": "stat",
+      "items": [
+        "20 tesla",
+        "Record-breaking field"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This isn't just a minor technical improvement or a lucky guess.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Huge leap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This massive leap changes the entire game for energy.",
+      "view": "city",
+      "items": [
+        "green",
+        "Clean power"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stronger fields allow us to build much smaller, more efficient reactors.",
+      "view": "versus",
+      "items": [
+        "|Giant reactor",
+        "|Compact reactor"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It could change the way our entire world functions.",
+      "view": "globe",
+      "items": [
+        "The future of energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is the missing puzzle piece for commercial fusion power.",
+      "view": "icon",
+      "items": [
+        "target",
+        "The fusion goal"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But how do these advanced magnets actually work?",
+      "view": "question",
+      "items": [
+        "How do they work?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Nuclear fusion mimics the sun inside a metal chamber right now.",
+      "view": "title",
+      "items": [
+        "Nuclear fusion mimics the sun inside"
+      ],
+      "chapter": "Inside the Magnetic Bottle",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You create a star right here on your home planet.",
+      "view": "globe",
+      "items": [
+        "Clean energy future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Inside that chamber, plasma reaches millions of degrees of heat.",
+      "view": "lab",
+      "items": [
+        "Extreme heat chamber"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That scorching heat melts ordinary materials instantly on contact.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Melts instantly",
+        "fire"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So how do you hold a star without touching it?",
+      "view": "question",
+      "items": [
+        "How to hold a star?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You use invisible magnetic fields to build an unbreakable cage.",
+      "view": "title",
+      "items": [
+        "You use invisible magnetic fields to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These powerful invisible walls keep the hot plasma suspended safely.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Safe magnetic walls"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The plasma never touches the metal walls of the machine.",
+      "view": "scale",
+      "items": [
+        "Plasma",
+        "Metal wall",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch with traditional magnetic bottles.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "The magnetic bottleneck",
+        "warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Older magnets lose energy to electrical resistance as they run.",
+      "view": "city",
+      "items": [
+        "night",
+        "Older magnets lose energy to electrical"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They demand enormous amounts of power just to stay cool.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Massive power drain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You need a completely new kind of electromagnet to win.",
+      "view": "title",
+      "items": [
+        "You need a completely new kind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers turned to high temperature superconductors for the answer.",
+      "view": "lab",
+      "items": [
+        "Superconducting research lab"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Electricity flows through these special materials with zero resistance.",
+      "view": "globe",
+      "items": [
+        "Electricity flows through these special mate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Commonwealth Fusion Systems demonstrated a high temperature superconducting electromagnet.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "CFS breakthrough test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This amazing coil reached a record breaking 20 tesla field strength.",
+      "view": "stat",
+      "items": [
+        "20 tesla",
+        "Record magnetic field strength"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is intense enough to lift a heavy military tank easily.",
+      "view": "icon",
+      "items": [
+        "target",
+        "20 tesla force"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You now have a magnetic bottle that never fails.",
+      "view": "title",
+      "items": [
+        "Unbreakable magnetic bottle"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when you shrink this magnetic bottle down?",
+      "view": "question",
+      "items": [
+        "Shrinking the power plant"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional copper electromagnets waste massive amounts of electrical energy as heat.",
+      "view": "scale",
+      "items": [
+        "copper wire",
+        "wasted heat",
+        "right"
+      ],
+      "chapter": "The Superconducting Breakthrough",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single watt lost as warmth is power you cannot use to shape plasma.",
+      "view": "icon",
+      "items": [
+        "fire",
+        "lost energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "High-temperature superconductors change the rules completely for your clean energy future.",
+      "view": "title",
+      "items": [
+        "High-temperature superconductors change the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These advanced materials carry extreme electrical currents with absolute zero resistance.",
+      "view": "cell",
+      "items": [
+        "These advanced materials carry extreme e",
+        "These advanced materials carry extreme e"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No friction means no heat loss to fight against inside the coil.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "zero heat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Commonwealth Fusion Systems demonstrated a 20 tesla field strength in 2021.",
+      "view": "stat",
+      "items": [
+        "20 tesla",
+        "record magnetic field strength"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is enough magnetic muscle to trap burning star fuel securely.",
+      "view": "icon",
+      "items": [
+        "star",
+        "trapped plasma"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder why scaling up this technology is harder than it looks.",
+      "view": "question",
+      "items": [
+        "Why is scaling up so hard?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Manufacturing miles of brittle ceramic tape without a single flaw takes engineering miracles.",
+      "view": "lab",
+      "items": [
+        "brittle ceramic tape flaws"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your fusion machine needs cooling systems colder than deep empty space.",
+      "view": "title",
+      "items": [
+        "Your fusion machine needs cooling systems"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers must keep these superconductors near absolute zero while handling enormous mechanical stress.",
+      "view": "icon",
+      "items": [
+        "target",
+        "extreme stress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every joint and weld is a point of potential failure under pressure.",
+      "view": "title",
+      "items": [
+        "joint failure risk"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet researchers solve new manufacturing puzzles every single month.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "solving the puzzle"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are watching a materials science revolution happen in real time.",
+      "view": "title",
+      "items": [
+        "You are watching a materials science"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, you will see how these magnets make fusion reactors small enough to build anywhere.",
+      "view": "city",
+      "items": [
+        "green",
+        "small fusion reactors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stronger magnetic fields drastically reduce the required size of a tokamak fusion reactor according to MIT in 2020.",
+      "view": "scale",
+      "items": [
+        "Huge reactor",
+        "Compact reactor",
+        "right"
+      ],
+      "chapter": "Shrinking the Power Plant",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Smaller reactors cost less to build and deploy much faster.",
+      "view": "city",
+      "items": [
+        "green",
+        "Compact clean fusion plant"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can engineers manufacture miles of tape-like superconducting wire reliably?",
+      "view": "question",
+      "items": [
+        "Can we build enough wire?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when the magnetic bottle gets too small to handle?",
+      "view": "title",
+      "items": [
+        "Can the magnetic trap hold?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are shrinking a machine hotter than the sun into something you can fit inside a warehouse.",
+      "view": "globe",
+      "items": [
+        "Global clean power grid"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every millimeter matters when you trap burning plasma with invisible force.",
+      "view": "title",
+      "items": [
+        "Every millimeter matters when you trap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers calculate exact limits to see how far the boundaries push.",
+      "view": "stat",
+      "items": [
+        "2020",
+        "MIT reactor study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You watch the dimensions drop while the power output stays massive.",
+      "view": "title",
+      "items": [
+        "You watch the dimensions drop while"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A tiny vessel holds the energy of a star without melting the walls.",
+      "view": "cell",
+      "items": [
+        "A tiny vessel holds the energy",
+        "A tiny vessel holds the energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This radical shrinkage turns fusion from an impossible physics dream into a practical construction project.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "Practical engineering shift"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can picture these compact plants replacing coal stations near major cities.",
+      "view": "city",
+      "items": [
+        "day",
+        "Fusion plant in city"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Materials face unprecedented stress tests inside the core every single day.",
+      "view": "lab",
+      "items": [
+        "Extreme stress testing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You wonder if industrial supply chains can scale up fast enough.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Can supply chains keep up?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The race is no longer about proving physics works.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Physics proven"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is about manufacturing thousands of miles of high temperature tape.",
+      "view": "steps",
+      "items": [
+        "gear|Melt",
+        "magnet|Wind",
+        "bolt|Test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are witnessing the transition from laboratory curiosity to heavy industry.",
+      "view": "title",
+      "items": [
+        "You are witnessing the transition from"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, you will see how private companies plan to switch on the first commercial pilot plants.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Next, you will see how private"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Private startups and global labs are racing to build the first net-positive fusion reactor today.",
+      "view": "lab",
+      "items": [
+        "Racing to build net-positive reactors"
+      ],
+      "chapter": "The Race to Commercial Power",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are watching billions of dollars flood into magnetic confinement physics.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Billions flooding into fusion physics"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Supply chains for rare materials present unexpected manufacturing bottlenecks across every continent.",
+      "view": "globe",
+      "items": [
+        "Rare material manufacturing bottlenecks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every kilometer of superconducting tape must pass strict quality tests before winding.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Strict quality control tests"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect pilot plants to test grid integration within this decade.",
+      "view": "title",
+      "items": [
+        "Experts expect pilot plants to test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How will cheap fusion electricity reshape our global cities when it finally arrives?",
+      "view": "city",
+      "items": [
+        "green",
+        "Fusion reshaping global cities"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine running every home and factory on limitless zero-carbon power.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Limitless zero carbon power"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. Building these machines requires unprecedented industrial scale.",
+      "view": "scale",
+      "items": [
+        "Laboratory scale",
+        "Industrial scale",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder if traditional power grids can even handle such concentrated energy.",
+      "view": "question",
+      "items": [
+        "Can grids handle fusion power?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are already redesigning high voltage transmission lines for future plants.",
+      "view": "title",
+      "items": [
+        "Engineers are already redesigning high volta"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Artificial intelligence helps optimize the magnetic fields in real time to prevent plasma disruptions.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Artificial intelligence helps optimize t"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Robots weld massive steel vacuum chambers that must withstand extreme operational stress.",
+      "view": "title",
+      "items": [
+        "Robots weld massive steel vacuum chambers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are witnessing heavy industry transforming before your eyes into clean tech.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Industry transforming into clean tech"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The timeline is aggressive because humanity urgently needs new energy solutions.",
+      "view": "timeline",
+      "items": [
+        "2024|Startups race",
+        "2030|Pilot tests",
+        "2040|Grid power"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, you will discover how the final piece of the puzzle locks into place.",
+      "view": "icon",
+      "items": [
+        "target",
+        "The final puzzle piece"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Fusion power eliminates carbon emissions and long-lived radioactive waste entirely.",
+      "view": "globe",
+      "items": [
+        "clean planet without carbon emissions"
+      ],
+      "chapter": "A New Energy Era",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine a world where power plants leave behind zero toxic residue.",
+      "view": "icon",
+      "items": [
+        "leaf",
+        "zero toxic waste left behind"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your future home could run on energy generated by miniature star chambers.",
+      "view": "city",
+      "items": [
+        "green",
+        "powered by miniature star chambers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder how humanity managed to bottle the very power of the sun.",
+      "view": "title",
+      "items": [
+        "You might wonder how humanity managed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The 20 tesla magnet proved that the impossible is now engineering reality.",
+      "view": "lab",
+      "items": [
+        "proving the impossible is reality"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Commonwealth Fusion Systems showed us that extreme magnetic fields are fully achievable.",
+      "view": "title",
+      "items": [
+        "Commonwealth Fusion Systems showed us that"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are moving from theoretical physics straight into heavy industrial construction.",
+      "view": "cell",
+      "items": [
+        "Engineers are moving from theoretical ph",
+        "Engineers are moving from theoretical ph"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every breakthrough brings commercial clean energy closer to our daily lives.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Clean energy coming to daily life"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will see fossil fuels phase out as reliable fusion grids emerge.",
+      "view": "title",
+      "items": [
+        "You will see fossil fuels phase"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect the first commercial plants to alter our global infrastructure completely.",
+      "view": "globe",
+      "items": [
+        "altering global infrastructure completely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What part will you play in the clean energy revolution?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Your role in the energy revolution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The race is no longer about if we can do it, but how fast.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "The race for speed in fusion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Superconducting magnets unlocked the door to limitless power.",
+      "view": "title",
+      "items": [
+        "Superconducting magnets unlocked the door to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are witnessing the birth of a brand new energy era.",
+      "view": "icon",
+      "items": [
+        "star",
+        "bolt"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thank you for watching and remember to subscribe for more future technology.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "fusion-tokamak-magnets",
+  "pillar": "energy",
+  "slug": "the-20-tesla-magnet-changing-clean-energy-forever",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "fusion-tokamak-magnets",
+    "place": "energy",
+    "opener": "question",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
