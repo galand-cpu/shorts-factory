@@ -1,0 +1,47 @@
+{
+ "measured": {
+  "brand": "acorn",
+  "lufs": -17.3,
+  "true_peak": -1.8,
+  "loudness_range": 4.5,
+  "silence_s": 0,
+  "duration": 533.71,
+  "shots": 61,
+  "avg_shot_s": 8.75,
+  "brightness": 187.8,
+  "contrast": 46.6,
+  "colourfulness": 52.5,
+  "motion": 9.04,
+  "still_share": 0.0,
+  "black_share": 0.0,
+  "words": 1193,
+  "wpm": 135.3,
+  "first_word_s": 0.46,
+  "hook_heard": "Acorn lane pals, Hazel and the helping paws.",
+  "talk_share": 0.99,
+  "cuts_per_min": 6.7,
+  "missing": []
+ },
+ "scores": {
+  "audio": 7,
+  "pacing": 10,
+  "visual": 10,
+  "voice": 10,
+  "music": 10,
+  "hook": 8.0,
+  "story": 8.5,
+  "originality": 8.0
+ },
+ "why": {
+  "audio": "-17.3 LUFS, peak -1.8 dBFS (target -16..-13 LUFS, peak <= -1)",
+  "pacing": "6.7 cuts/min, average shot 8.75 s",
+  "visual": "contrast 46.6, colourfulness 52.5, still frames 0.0, black frames 0.0",
+  "voice": "135.3 words/min, first word at 0.46 s",
+  "music": "0% of the video is near-silent (music/sound bed coverage)",
+  "hook": "from the 7/10 editor's marks: fun 8.0",
+  "story": "from the 7/10 editor's marks: story 8.0, learn 9.0",
+  "originality": "from the 7/10 editor's marks: characters 8.0"
+ },
+ "overall": 8.9,
+ "no_evidence": []
+}
