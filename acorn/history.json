@@ -182,5 +182,25 @@
    "wrong": "",
    "fix": "Ensure Puddle learns to share slightly earlier in the story to keep the mood warm and positive. Keep all character interactions gentle and entirely non-confrontational for the youngest viewers."
   }
+ },
+ {
+  "for": "2026-12-30 12",
+  "publish_at": "2026-12-30T17:00:00Z",
+  "youtube": "3ympYt3zX8A",
+  "short": "UaxK8ZnauEg",
+  "short_at": "2026-12-30T19:00:00Z",
+  "title": "Hazel and the Helping Paws",
+  "lesson": "helping",
+  "lead": "Hazel",
+  "place": "forest",
+  "editor": {
+   "story": 8.0,
+   "fun": 8.0,
+   "kids": 9.0,
+   "learn": 9.0,
+   "characters": 8.0,
+   "wrong": "",
+   "fix": "Ensure all interactive counting prompts match the exact number of visual items mentioned in the text to avoid confusion. Keep the dialogue short and sweet for very young viewers."
+  }
  }
 ]
