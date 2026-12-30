@@ -107,7 +107,7 @@ def ask(prompt: str, schema: dict, temp: float = 0.9) -> dict:
         if wait:
             print(f"free AI busy; waiting {wait}s", flush=True); time.sleep(wait)
         try:
-            d = ai.story(body, timeout=600, log=lambda *a: print(*a, flush=True))
+            d = ai.story(body, timeout=1000, log=lambda *a: print(*a, flush=True))      # 600 s let a stuck gateway use it all, so Groq/OpenRouter never got a turn (2026-12-30)
             break
         except Exception as e:  # noqa: BLE001
             err = e
