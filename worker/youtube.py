@@ -146,6 +146,20 @@ def cancel_scheduled(video_id: str, brand: str) -> dict:
     return {"youtube_id": video_id, "privacy": "private", "cancelled": True}
 
 
+def move_scheduled(video_id: str, brand: str, publish_at: str) -> dict:
+    """Give a scheduled (still private) video a new publish time, e.g. "2026-12-31T00:00:00Z". It stays private until then."""
+    from googleapiclient.discovery import build
+    yt = build("youtube", "v3", credentials=_creds(brand), cache_discovery=False)
+    cur = yt.videos().list(part="status", id=video_id).execute().get("items", [])
+    if not cur:
+        raise ValueError(f"video {video_id} not found on the {brand} channel")
+    status = {k: v for k, v in cur[0]["status"].items() if k in ("embeddable", "license",
+              "publicStatsViewable", "selfDeclaredMadeForKids")}
+    status.update(privacyStatus="private", publishAt=publish_at)
+    yt.videos().update(part="status", body={"id": video_id, "status": status}).execute()
+    return {"youtube_id": video_id, "privacy": "private", "publish_at": publish_at}
+
+
 def set_public(video_id: str, brand: str) -> dict:
     """Make an uploaded private video public now (CanPolymer approval)."""
     from googleapiclient.discovery import build
