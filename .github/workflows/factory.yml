@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        brand: ${{ fromJSON((inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce')) == 'produce' && (inputs.only_brand && format('["{0}"]', inputs.only_brand) || '["ntm","cpf","mot","lab","tmrw"]') || '[""]') }}
+        brand: ${{ fromJSON((inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce')) == 'produce' && (inputs.only_brand && format('["{0}"]', inputs.only_brand) || '["lab","tmrw","cpf","ntm","mot"]') || '[""]') }}
     concurrency:
       group: factory-${{ (inputs.task || (github.event.schedule == '*/10 * * * *' && 'poll' || 'produce')) }}${{ matrix.brand && format('-{0}', matrix.brand) || '' }}
       cancel-in-progress: false

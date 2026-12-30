@@ -80,7 +80,8 @@ def retry_after_a_rejected_try():
 def failed_long_video_is_retried():
     src = (ROOT / "ci" / "run.py").read_text(encoding="utf-8")
     block = src[src.index("def produce_explain"):src.index("def produce_story")]
-    assert 'j.get("form") == "long"' in block and 'j.get("status") in ("ready", "published")' in block
+    done = src[src.index("def long_done"):src.index("def longs_owed")]      # the count moved into long_done() (2026-12-30)
+    assert 'j.get("form") == "long"' in done and 'j.get("status") in ("ready", "published")' in done and "long_done(brand)" in block
     assert "produce_shorts(brand)" in block and "time_for_more()" in block
 
 
@@ -112,7 +113,7 @@ def workflow_runs_channels_side_by_side():
     import yaml
     wf = (ROOT / ".github" / "workflows" / "factory.yml").read_text(encoding="utf-8")
     job = yaml.safe_load(wf)["jobs"]["run"]
-    assert '["ntm","cpf","mot","lab","tmrw"]' in job["strategy"]["matrix"]["brand"]
+    assert '["lab","tmrw","cpf","ntm","mot"]' in job["strategy"]["matrix"]["brand"]
     assert job["strategy"]["fail-fast"] is False                       # one channel failing never stops the others
     assert "matrix.brand" in job["concurrency"]["group"]               # each channel has its own queue
     assert "matrix.brand" in job["env"]["ONLY_BRAND"]
