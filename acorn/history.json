@@ -142,5 +142,25 @@
    "9zKsgoV-nFM",
    "aE3dejtueLc"
   ]
+ },
+ {
+  "for": "2026-12-30 17",
+  "publish_at": "2026-12-30T22:00:00Z",
+  "youtube": "JPNnQY4e0c8",
+  "short": "ZbfAWX5-RQ8",
+  "short_at": "2026-12-31T00:00:00Z",
+  "title": "Otis and the Sleeping Seed",
+  "lesson": "seed-grow",
+  "lead": "Otis",
+  "place": "lane",
+  "editor": {
+   "story": 9.0,
+   "fun": 9.0,
+   "kids": 10.0,
+   "learn": 10.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Ensure all interactive counting cards consistently match the items mentioned in the dialogue."
+  }
  }
 ]
