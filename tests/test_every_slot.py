@@ -113,7 +113,7 @@ def workflow_runs_channels_side_by_side():
     import yaml
     wf = (ROOT / ".github" / "workflows" / "factory.yml").read_text(encoding="utf-8")
     job = yaml.safe_load(wf)["jobs"]["run"]
-    assert '["ntm","cpf","mot","lab","tmrw"]' in job["strategy"]["matrix"]["brand"]
+    assert '["lab","tmrw","cpf","ntm","mot"]' in job["strategy"]["matrix"]["brand"]
     assert job["strategy"]["fail-fast"] is False                       # one channel failing never stops the others
     assert "matrix.brand" in job["concurrency"]["group"]               # each channel has its own queue
     assert "matrix.brand" in job["env"]["ONLY_BRAND"]
