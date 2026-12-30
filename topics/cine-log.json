@@ -3805,5 +3805,34 @@
 "dissolve",
 "cut"
 ]
+},
+{
+"brand": "tmrw",
+"slug": "stealth-aircraft-are-invisible-until-now",
+"cam": [
+"crane_down",
+"zoom_in",
+"orbit",
+"push_detail",
+"zoom_in",
+"orbit",
+"crash",
+"zoom_in",
+"orbit",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"flash",
+"zoom",
+"wipe",
+"dissolve",
+"zoom"
+]
 }
 ]
