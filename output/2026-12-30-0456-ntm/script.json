@@ -1,0 +1,295 @@
+{
+  "title": "Why Being Ignored Literally Hurts",
+  "description": "Discover why the silent treatment triggers actual physical pain in the brain and how to handle it.",
+  "tags": [
+    "psychology",
+    "silent treatment",
+    "pain",
+    "neuroscience"
+  ],
+  "hook": "Silence feels like a physical punch",
+  "plot": "A student sends a text, gets left on read, and feels a spike of physical pain because the brain processes social exclusion in the same pathways as bodily injury.",
+  "people": {
+    "a": {
+      "name": "Eli",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "hoodie",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Zoe",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "bun",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "red"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Your brain feels a cold text as a burn.",
+      "how": "calmly, sharply",
+      "pause": 0.4,
+      "view": "title",
+      "items": [
+        "ignored text",
+        "real injury"
+      ],
+      "big": "Social Pain",
+      "place": "classroom",
+      "place2": "classroom",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "You stare at your phone waiting for a reply while sitting alone.",
+      "how": "flatly",
+      "pause": 0.5,
+      "view": "phone",
+      "items": [
+        "me: did you get my note?",
+        "seen 2 hours ago"
+      ],
+      "big": "Zoe",
+      "typing": false,
+      "place": "classroom",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Ouch. She blocked our entire existence.",
+      "how": "loudly",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [],
+      "hat": "headset",
+      "place": "control",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "calm"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Most people assume emotional hurts stay entirely in the mind.",
+      "how": "kindly",
+      "pause": 0.6,
+      "view": "solo",
+      "items": [],
+      "focus": "a",
+      "pick": 0,
+      "prop": "phone",
+      "slow": false,
+      "typing": false,
+      "place": "control",
+      "faces": {
+        "a": "bored"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Being left out activates the exact same brain region as a burn.",
+      "how": "seriously",
+      "pause": 0.6,
+      "view": "head",
+      "items": [
+        "anterior cingulate cortex",
+        "pain overlap"
+      ],
+      "typing": false,
+      "place": "control",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In a brain scan study, rejected players felt true neural distress.",
+      "how": "evenly",
+      "pause": 0.5,
+      "view": "cards",
+      "items": [
+        "cyberball game",
+        "fMRI scan"
+      ],
+      "big": "Shared Pain",
+      "typing": false,
+      "place": "control",
+      "faces": {
+        "brain": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Evolution wired us this way because prehistoric isolation meant certain death.",
+      "how": "warmly",
+      "pause": 0.4,
+      "view": "walk",
+      "items": [],
+      "alone": true,
+      "typing": false,
+      "place": "control",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "When someone ignores you, name the pain out loud to shrink the spike.",
+      "how": "gently",
+      "pause": 0.4,
+      "view": "check",
+      "items": [
+        "ok: notice the ache",
+        "ok: call it rejection",
+        "x: panic"
+      ],
+      "big": "Action Steps",
+      "typing": false,
+      "place": "control",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Next time, just send a GIF of a crying puppy.",
+      "how": "brightly",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "prop": "phone",
+      "typing": false,
+      "place": "control",
+      "faces": {}
+    }
+  ],
+  "slug": "why-being-ignored-literally-hurts",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 7,
+    "fix": "Make the opening hook punchier by showing the exact text message instead of just a title card. Tighten the middle lines so the transition from the brain scan to the evolutionary reason flows faster."
+  },
+  "brand": "ntm",
+  "music": "tense",
+  "theme": 4,
+  "ingredients": {
+    "format": "inside",
+    "lesson": "silent-treatment",
+    "shape": "BET: two friends bet on how people will behave; the result surprises both.",
+    "opener": "start with a true sentence that sounds wrong",
+    "cast": "a boss and an employee",
+    "place": "classroom"
+  },
+  "lesson": {
+    "id": "silent-treatment",
+    "name": "Why the silent treatment hurts",
+    "fact": "Being left out by others activates brain areas that are also involved in the distress of physical pain, which is why being ignored is used as punishment.",
+    "source": "Eisenberger, Lieberman & Williams (2003), Science",
+    "cat": "dark"
+  },
+  "summary": "A student sends a text, gets left on read, and feels a spike of physical pain because the brain processes social exclusion in the same pathways as bodily injury.",
+  "sources": [
+    "Eisenberger, Lieberman & Williams (2003), Science"
+  ],
+  "writer_tries": 9,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}

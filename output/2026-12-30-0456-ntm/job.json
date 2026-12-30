@@ -1,0 +1,49 @@
+{
+  "job_id": "2026-12-30-0456-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "E5FD8B",
+  "created": "2026-12-30T04:56:59",
+  "given_script": true,
+  "ideaId": "story-why-being-ignored-literally-hurts",
+  "updated": "2026-12-30T05:14:11",
+  "title": "Why Being Ignored Literally Hurts",
+  "summary": "A student sends a text, gets left on read, and feels a spike of physical pain because the brain processes social exclusion in the same pathways as bodily injury.",
+  "sources": [
+    "Eisenberger, Lieberman & Williams (2003), Science"
+  ],
+  "slug": "why-being-ignored-literally-hurts",
+  "voice_engine": "qwen",
+  "shots": 9,
+  "shot_change": 35.8,
+  "kind": "story",
+  "plot": "A student sends a text, gets left on read, and feels a spike of physical pain because the brain processes social exclusion in the same pathways as bodily injury.",
+  "duration_s": 40.5,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.6,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.5
+    }
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "wqlMu2LgFUQ",
+  "youtube_url": "https://youtube.com/shorts/wqlMu2LgFUQ",
+  "privacy": "private",
+  "publish_at": "2026-12-30T18:00:00Z",
+  "ig_due": "2026-12-30T18:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-30T18:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52710856520"
+}
