@@ -30,12 +30,15 @@ def _data() -> Path:
     from . import research
     return research.DATA
 MILLION = 1_000_000
+THRESHOLD = {"cpf": 250_000}      # industrial videos rarely pass 1M: CanPolymer's library starts at 250K views
 EVERY_DAYS = 3          # a page is re-studied every 3 days (each search costs 100 of the project's free 10,000 daily units)
 PER_RUN = 3             # searches per study; the page's queries are taken in turn so all of them get used
 EXTRA_UNITS = 400       # on top of the daily research cap (worker/trends/research.py), still far below the free quota
 QUERIES = {
     "mot": ["stick figure motivation animation", "motivational animation short", "never give up animation", "discipline motivation animation",
             "minimalist motivation short film", "self improvement animation"],
+    "cpf": ["plastic injection molding process", "how plastic pellets are made", "plastic resin manufacturing", "plastic recycling factory",
+            "blow molding machine", "polypropylene production", "plastic extrusion process"],
     "ntm": ["dark psychology", "dark psychology tricks", "manipulation tactics", "how to spot a manipulator", "psychology facts manipulation",
             "body language psychology", "social psychology experiment", "dark psychology animation"],
 }
@@ -68,7 +71,7 @@ def measure(lib: list[dict], under: list[dict]) -> list[str]:
     """Plain measured differences between million-view videos and the same searches' videos under 1M."""
     if not lib:
         return []
-    out = [f"{len(lib)} videos with 1M+ views (median {statistics.median(v['views'] for v in lib):,.0f}); compared with {len(under)} under 1M from the same searches"]
+    out = [f"{len(lib)} top videos (median {statistics.median(v['views'] for v in lib):,.0f}); compared with {len(under)} under 1M from the same searches"]
     secs = [v["seconds"] for v in lib if v.get("seconds")]
     if secs:
         out.append(f"length: median {statistics.median(secs):.0f} s on 1M+ videos; {sum(s <= 60 for s in secs)} of {len(secs)} are 60 s or shorter"
@@ -105,7 +108,8 @@ def _search(yt, research, q: str) -> list[dict]:
         secs = (int(m.group(1) or 0) * 3600 + int(m.group(2) or 0) * 60 + int(m.group(3) or 0)) if m else 0
         out.append({"url": f"https://www.youtube.com/watch?v={x['id']}", "title": sn["title"], "creator": sn["channelTitle"], "channel_id": sn["channelId"],
                     "date": sn["publishedAt"][:10], "seconds": secs, "views": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0)),
-                    "comments": int(st.get("commentCount", 0)), "query": q, "seen": date.today().isoformat()})
+                    "comments": int(st.get("commentCount", 0)), "query": q, "seen": date.today().isoformat(),
+                    "thumb": ((sn.get("thumbnails") or {}).get("high") or (sn.get("thumbnails") or {}).get("medium") or {}).get("url")})
     return out
 
 
@@ -136,40 +140,148 @@ Never suggest copying a title, script, character, footage or music."""}]}],
     return out
 
 
+def refresh(yt, research, lib: list[dict]) -> dict:
+    """Daily, cheap (1 unit per 50 videos/channels): new view counts for the library and the creators' subscriber counts."""
+    today = date.today().isoformat()
+    for i in range(0, min(len(lib), 100), 50):
+        part = lib[i:i + 50]
+        if research._units() + 1 > research.YT_UNITS_PER_DAY + EXTRA_UNITS:
+            break
+        got = yt.videos().list(part="statistics", id=",".join(v["url"].split("v=")[1] for v in part)).execute()
+        research._units(1)
+        by = {x["id"]: x.get("statistics", {}) for x in got.get("items", [])}
+        for v in part:
+            st = by.get(v["url"].split("v=")[1])
+            if st:
+                v.update(views=int(st.get("viewCount", v["views"])), likes=int(st.get("likeCount", v.get("likes", 0))), comments=int(st.get("commentCount", v.get("comments", 0))))
+                v["snaps"] = [x for x in v.get("snaps", []) if x["d"] != today][-29:] + [{"d": today, "v": v["views"]}]
+    subs = {}
+    ch = sorted({v["channel_id"] for v in lib})[:100]
+    for i in range(0, len(ch), 50):
+        if research._units() + 1 > research.YT_UNITS_PER_DAY + EXTRA_UNITS:
+            break
+        r = yt.channels().list(part="statistics", id=",".join(ch[i:i + 50])).execute()
+        research._units(1)
+        for x in r.get("items", []):
+            st = x.get("statistics", {})
+            if not st.get("hiddenSubscriberCount"):
+                subs[x["id"]] = int(st.get("subscriberCount", 0))
+    return subs
+
+
+def signals(v: dict, subs: dict) -> dict:
+    age = max(1, (date.today() - date.fromisoformat(v["date"])).days)
+    sn = v.get("snaps", [])
+    recent = None
+    if len(sn) >= 2:
+        d = (date.fromisoformat(sn[-1]["d"]) - date.fromisoformat(sn[0]["d"])).days
+        recent = round((sn[-1]["v"] - sn[0]["v"]) / d) if d else None
+    s = subs.get(v["channel_id"]) or v.get("subs")
+    return {"age_days": age, "views_per_day": round(v["views"] / age), "recent_per_day": recent,
+            "engagement": round((v.get("likes", 0) + v.get("comments", 0)) / max(1, v["views"]), 4),
+            "subs": s, "views_per_sub": round(v["views"] / s, 1) if s else None}
+
+
+def rankings(lib: list[dict]) -> dict:
+    """Separate lists, because the most-viewed video is not automatically the best evidence."""
+    def top(key, rows, n=10):
+        rows = [v for v in rows if v["sig"].get(key) is not None]
+        return [{"url": v["url"], "title": v["title"], "creator": v["creator"], "value": v["sig"][key]} for v in sorted(rows, key=lambda v: -v["sig"][key])[:n]]
+    return {"lifetime_views": [{"url": v["url"], "title": v["title"], "creator": v["creator"], "value": v["views"]} for v in lib[:10]],
+            "fastest_now": top("recent_per_day", lib) or top("views_per_day", lib),
+            "views_per_day": top("views_per_day", lib),
+            "engagement": top("engagement", lib),
+            "beats_audience_size": top("views_per_sub", lib),
+            "small_creators": top("views_per_sub", [v for v in lib if (v["sig"].get("subs") or 10**9) < 100_000])}
+
+
+def thumbs(lib: list[dict], n: int = 10) -> list[str]:
+    """OpenCV numbers on the public thumbnails of the top videos (measured, nothing copied or kept)."""
+    import cv2
+    import numpy as np
+    import requests
+    rows = []
+    for v in lib[:n]:
+        if not v.get("thumb"):
+            continue
+        try:
+            img = cv2.imdecode(np.frombuffer(requests.get(v["thumb"], timeout=15).content, np.uint8), cv2.IMREAD_COLOR)
+        except Exception:  # noqa: BLE001
+            continue
+        if img is None:
+            continue
+        g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+        b, gg, r = [img[..., k].astype("float32") for k in range(3)]
+        rg, yb = np.abs(r - gg), np.abs(0.5 * (r + gg) - b)
+        faces = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml").detectMultiScale(g, 1.1, 5, minSize=(30, 30))
+        rows.append({"bright": float(g.mean()), "colour": float(np.sqrt(rg.std() ** 2 + yb.std() ** 2) + .3 * np.sqrt(rg.mean() ** 2 + yb.mean() ** 2)),
+                     "face": len(faces) > 0, "edges": float((cv2.Canny(g, 100, 200) > 0).mean())})
+    if not rows:
+        return []
+    m = lambda k: sum(x[k] for x in rows) / len(rows)  # noqa: E731
+    return [f"thumbnails of the top {len(rows)} videos (OpenCV): brightness {m('bright'):.0f}/255, colourfulness {m('colour'):.0f}, "
+            f"a detectable face in {sum(x['face'] for x in rows)} of {len(rows)}, edge density {m('edges'):.2f} (higher = more text/detail)"]
+
+
 def run(page: str, prof: dict, yt, ask=None, force: bool = False) -> list[str]:
-    """Study the page's million-view niche videos if the last study is EVERY_DAYS old. Returns log lines."""
+    """Every day: refresh the library's numbers and rankings (cheap). Every EVERY_DAYS: new searches + new recipes."""
     from . import research
     if page not in QUERIES:
         return []
     f = _data() / page / "breakouts.json"
     old = _load(f, {})
-    if not force and old.get("date") and (date.today() - date.fromisoformat(old["date"])).days < EVERY_DAYS:
-        return [f"1M+ study: last done {old['date']}, next in {EVERY_DAYS - (date.today() - date.fromisoformat(old['date'])).days} day(s)"]
+    bar = THRESHOLD.get(page, MILLION)
+    due = force or not old.get("date") or (date.today() - date.fromisoformat(old["date"])).days >= EVERY_DAYS
     qs = QUERIES[page]
     start = int(old.get("next_query", 0)) % len(qs)
     lib = {v["url"]: v for v in old.get("library", [])}
     under = {v["url"]: v for v in old.get("under", [])}
     log = []
-    for q in [qs[(start + i) % len(qs)] for i in range(PER_RUN)]:
-        try:
-            got = _search(yt, research, q)
-        except research.Skip as e:
-            log.append(f"1M+ study: {e}")
-            break
-        for v in got:
-            (lib if v["views"] >= MILLION else under)[v["url"]] = v
-        log.append(f"1M+ study '{q}': {sum(v['views'] >= MILLION for v in got)} of {len(got)} videos have 1M+ views")
+    if due:
+        for q in [qs[(start + i) % len(qs)] for i in range(PER_RUN)]:
+            try:
+                got = _search(yt, research, q)
+            except research.Skip as e:
+                log.append(f"top-video study: {e}")
+                break
+            for v in got:
+                v = {**lib.get(v["url"], {}), **under.get(v["url"], {}), **v}
+                (lib if v["views"] >= bar else under)[v["url"]] = v
+            log.append(f"top-video study '{q}': {sum(v['views'] >= bar for v in got)} of {len(got)} videos have {bar:,}+ views")
+    for e in _load(sorted((_data() / page / "evidence").glob("*.json"))[-1], []) if (_data() / page / "evidence").exists() and list((_data() / page / "evidence").glob("*.json")) else []:
+        if e.get("source") == "youtube" and e.get("url") not in lib and e.get("metrics", {}).get("viewCount", bar) < bar:
+            under[e["url"]] = {"url": e["url"], "title": e["title"], "creator": e.get("creator", ""), "channel_id": e.get("channel_id", ""), "date": e.get("date") or date.today().isoformat(),
+                               "seconds": e.get("seconds", 0), "views": e["metrics"]["viewCount"], "likes": e["metrics"].get("likeCount", 0), "comments": e["metrics"].get("commentCount", 0)}
     lib_l = sorted(lib.values(), key=lambda v: -v["views"])[:80]
     under_l = sorted(under.values(), key=lambda v: -v["views"])[:120]
-    measured = measure(lib_l, under_l)
-    rec = old.get("recipes", [])
     try:
-        rec = recipes(page, prof, lib_l, measured, ask) or rec
-    except Exception as e:  # noqa: BLE001 - the measured numbers are still saved; last recipes stay
-        log.append(f"1M+ study: recipes not updated ({type(e).__name__}: {str(e)[:100]})")
-    _save(f, {"date": date.today().isoformat(), "next_query": (start + PER_RUN) % len(qs), "measured": measured, "recipes": rec,
+        subs = refresh(yt, research, lib_l)
+    except Exception as e:  # noqa: BLE001 - yesterday's numbers stay
+        subs = {}
+        log.append(f"top-video refresh failed: {type(e).__name__}: {str(e)[:100]}")
+    for v in lib_l:
+        if subs.get(v["channel_id"]):
+            v["subs"] = subs[v["channel_id"]]
+        v["sig"] = signals(v, subs)
+    ranks = rankings(lib_l)
+    measured = measure(lib_l, under_l)
+    if due:
+        try:
+            measured += thumbs(lib_l)
+        except Exception as e:  # noqa: BLE001
+            log.append(f"thumbnail check skipped: {type(e).__name__}")
+    else:
+        measured += [m for m in old.get("measured", []) if m.startswith("thumbnails")]
+    rec = old.get("recipes", [])
+    if due:
+        try:
+            rec = recipes(page, prof, lib_l, measured, ask) or rec
+        except Exception as e:  # noqa: BLE001 - the measured numbers are still saved; last recipes stay
+            log.append(f"top-video study: recipes not updated ({type(e).__name__}: {str(e)[:100]})")
+    _save(f, {"date": date.today().isoformat() if due else old.get("date"), "refreshed": date.today().isoformat(), "threshold": bar,
+              "next_query": (start + PER_RUN) % len(qs) if due else start, "measured": measured, "recipes": rec, "rankings": ranks,
               "library": lib_l, "under": under_l, "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"})
-    log.append(f"1M+ study: {len(lib_l)} million-view videos in the library, {len(rec)} recipes")
+    log.append(f"top-video study: {len(lib_l)} videos with {bar:,}+ views ranked 6 ways, {len(rec)} recipes" + ("" if due else " (numbers refreshed; new searches every 3 days)"))
     return log
 
 

@@ -249,6 +249,11 @@ def _working(brand: str) -> str:
         out += breakouts.text(brand)
     except Exception:  # noqa: BLE001
         pass
+    try:
+        from .learning import profile
+        out += profile.text(brand)
+    except Exception:  # noqa: BLE001
+        pass
     return out
 
 
@@ -442,6 +447,28 @@ def _words(s: str) -> set[str]:
     return {w for w in re.findall(r"[a-z']{3,}", s.lower()) if w not in stop}
 
 
+def hook_of(s: dict) -> str:
+    """The opening the viewer hears or reads first: the hook field, else the first line."""
+    if isinstance(s.get("words"), dict) and s["words"]:      # an Unstoppable Steps film: its first caption
+        return str(next(iter(s["words"].values())))
+    return str(s.get("hook") or (s.get("lines") or [{}])[0].get("text", ""))
+
+
+def same_opening(brand: str, hook: str, title: str = "") -> str:
+    """Owner 2026-12-29: never the same opening hook or title again, even in other words (word overlap with every
+    earlier video of the channel). Techniques may repeat; the content may not."""
+    h, t = _words(hook), _words(title)
+    for x in _log()[-300:]:
+        if x["brand"] != brand:
+            continue
+        oh, ot = set(x.get("hook_words", [])), set(x.get("title_words", []))
+        if len(h) >= 3 and oh and len(h & oh) / len(h | oh) >= .6:
+            return f"the opening is too close to the earlier video '{x['title']}'"
+        if len(t) >= 3 and ot and len(t & ot) / len(t | ot) >= .7:
+            return f"the title is too close to the earlier video '{x['title']}'"
+    return ""
+
+
 def too_similar(s: dict, brand: str) -> str:
     """Different plot every time: compare the plot and the dialogue with everything made before."""
     me_p, me_t = _words(s.get("plot", "")), _words(" ".join(l["text"] for l in s["lines"]))
@@ -455,7 +482,7 @@ def too_similar(s: dict, brand: str) -> str:
             return f"too close to the earlier episode '{x['title']}'"
     if (near := too_close_to_breakout(brand, s.get("title", ""))):
         return f"the title is too close to someone else's video '{near}'"
-    return ""
+    return same_opening(brand, hook_of(s), s.get("title", ""))
 
 
 def _finish(s: dict, brand: str, p: dict, tries: int) -> dict:
@@ -772,5 +799,6 @@ def most_different(files: list, recent: list[dict]) -> Path:
 def remember(s: dict) -> None:
     log = _log()
     log.append({"brand": s["brand"], "date": date.today().isoformat(), "title": s["title"], "slug": s["slug"], "plot": s.get("plot", ""), **s["ingredients"],
-                "names": [v.get("name", "") for v in s["people"].values()], "plot_words": sorted(_words(s.get("plot", ""))), "text_words": sorted(_words(" ".join(l["text"] for l in s["lines"])))})
+                "names": [v.get("name", "") for v in s["people"].values()], "plot_words": sorted(_words(s.get("plot", ""))), "text_words": sorted(_words(" ".join(l["text"] for l in s["lines"]))),
+                "hook_words": sorted(_words(hook_of(s))), "title_words": sorted(_words(s.get("title", "")))})
     LOG.write_text(json.dumps(log[-400:], indent=0), encoding="utf-8")
