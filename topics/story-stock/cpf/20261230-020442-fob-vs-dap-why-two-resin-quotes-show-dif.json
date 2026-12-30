@@ -1,0 +1,157 @@
+{
+ "title": "FOB vs DAP: Why Two Resin Quotes Show Different Prices",
+ "lines": [
+  {
+   "text": "Your resin quote is $0.15/kg higher—what’s the actual reason today?",
+   "view": "question",
+   "items": [
+    "Why price higher?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "First, read the Incoterm printed on the quotation sheet carefully.",
+   "view": "icon",
+   "items": [
+    "truck",
+    "Incoterm"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "FOB means seller’s cost ends when cargo is loaded on the vessel.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Seller stops at vessel",
+    ""
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "DAP requires seller to deliver resin to your plant; you pay duties.",
+   "view": "list",
+   "items": [
+    "truck|Seller delivers to plant",
+    "scale|Buyer pays duties"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Rule of thumb: match the Incoterm before you compare prices.",
+   "view": "title",
+   "items": [
+    "Match Incoterm first"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Checklist: who pays freight, who covers insurance, who handles duties.",
+   "view": "steps",
+   "items": [
+    "|Freight",
+    "shield|Insurance",
+    "scale|Duties"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "FOB vs DAP side by side: freight on buyer versus delivery cost on seller.",
+   "view": "versus",
+   "items": [
+    "|FOB",
+    "truck|DAP"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Freight is often the biggest expense, so FOB looks cheaper at first.",
+   "view": "scale",
+   "items": [
+    "Freight (buyer)",
+    "Duties (seller)",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Ignoring Incoterm means comparing a price that includes shipping with one that doesn’t.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Comparing with and without shipping",
+    "bag"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A FOB quote arrives; you then add freight, insurance and inland haulage.",
+   "view": "timeline",
+   "items": [
+    "Quote|FOB arrives",
+    "Add|Freight cost"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Buyer often assumes ‘all‑in price’, but under FOB seller only covers resin.",
+   "view": "two",
+   "items": [
+    "shocked",
+    "calm",
+    "Price includes everything?",
+    "Only resin cost"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Add the Incoterm checklist to every order to avoid surprise costs.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "A quick guide to reading Incoterms on resin quotes so you can compare prices fairly. Learn the checklist that prevents hidden freight and duty costs.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "fob",
+  "dap",
+  "incoterms",
+  "resin",
+  "pricing",
+  "checklist"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "incoterms-freight-quotes",
+ "pillar": "buying and pricing",
+ "slug": "fob-vs-dap-why-two-resin-quotes-show-different-prices",
+ "marks": {
+  "hook": 8,
+  "clear": 7,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "incoterms-freight-quotes",
+  "place": "buying and pricing",
+  "opener": "question",
+  "cast": "cpf"
+ },
+ "people": {}
+}
