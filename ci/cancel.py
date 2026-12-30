@@ -13,16 +13,29 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 
+def _extra_logins() -> None:
+    """Same as ci/run.py: the newer channels' logins travel inside worker.env (YT_TOKEN_<BRAND>_B64). Kept here so this
+    small workflow needs no factory packages."""
+    import base64
+    env = ROOT / "config" / "secrets" / "worker.env"
+    if not env.exists():
+        return
+    for ln in env.read_text(encoding="utf-8").splitlines():
+        for brand in ("mot", "lab", "tmrw"):
+            out = ROOT / "config" / "secrets" / f"youtube-token-{brand}.json"
+            if ln.startswith(f"YT_TOKEN_{brand.upper()}_B64=") and not out.exists():
+                out.write_bytes(base64.b64decode(ln.split("=", 1)[1].strip()))
+
+
 def _mark_job(vid: str) -> None:
-    from worker import pipeline
-    for p in pipeline.OUTPUT.glob("*/job.json"):
-        j = pipeline.load_job(p.parent.name)
-        if j and j.get("youtube_id") == vid:
+    for p in (ROOT / "output").glob("*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        if j.get("youtube_id") == vid:
             j.update(privacy="private", publish_at="", cancelled=True)
             for k in ("ig_status", "fb_status"):
                 if j.get(k) == "waiting":
                     j[k] = "cancelled"
-            pipeline.save_job(j)
+            p.write_text(json.dumps(j, indent=2), encoding="utf-8")
 
 
 def _mark_kids(brand: str, vid: str) -> None:
@@ -54,8 +67,7 @@ def cancel(brand: str, vid: str) -> str:
 
 
 if __name__ == "__main__":
-    from ci import run
-    run._extra_logins()
+    _extra_logins()
     bad = 0
     for arg in " ".join(sys.argv[1:]).replace(",", " ").split():
         brand, _, vid = arg.partition(":")
