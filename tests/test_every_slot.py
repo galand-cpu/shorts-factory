@@ -80,7 +80,8 @@ def retry_after_a_rejected_try():
 def failed_long_video_is_retried():
     src = (ROOT / "ci" / "run.py").read_text(encoding="utf-8")
     block = src[src.index("def produce_explain"):src.index("def produce_story")]
-    assert 'j.get("form") == "long"' in block and 'j.get("status") in ("ready", "published")' in block
+    done = src[src.index("def long_done"):src.index("def longs_owed")]      # the count moved into long_done() (2026-12-30)
+    assert 'j.get("form") == "long"' in done and 'j.get("status") in ("ready", "published")' in done and "long_done(brand)" in block
     assert "produce_shorts(brand)" in block and "time_for_more()" in block
 
 

@@ -309,6 +309,37 @@ def refill_cpf() -> int:
 
 
 DECK_DONE = set()      # channels whose deck was already topped up in this run
+STOCK_FLOOR = 3        # owner 2026-12-30: while long videos are owed, other stocks only top up below this
+
+
+def long_done(brand: str) -> int:
+    from datetime import date
+    return sum(1 for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json")
+               if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long"
+               and j.get("status") in ("ready", "published") and not j.get("cancelled"))
+
+
+def longs_owed(hour: int | None = None) -> list[str]:
+    """Channels whose long video for today is due (its LONG_HOUR has come) but not made yet. Owner 2026-12-30: long
+    videos get the free AI first - every free AI was used up by the Shorts' script stocks before they could write."""
+    from datetime import datetime
+    f = ROOT / "brand" / "story" / "longform.json"
+    plan = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    now = datetime.now()
+    h = now.hour if hour is None else hour
+    out = []
+    for b, day in plan.items():
+        if b not in LONG_HOUR or not day:
+            continue
+        if day != "daily" and now.strftime("%a").lower()[:3] not in [d.strip()[:3] for d in day.split(",")]:
+            continue
+        if long_done(b) < sum(1 for x in LONG_HOUR[b] if h >= x):
+            out.append(b)
+    return out
+
+
+def deck_size(brand: str) -> int:
+    return len(list((STORY_STOCK / brand).glob("*.json")))
 
 
 def fill_ntm_deck() -> None:
@@ -316,8 +347,22 @@ def fill_ntm_deck() -> None:
     allowance (it resets at 3 AM Toronto). The first run after the reset writes up to 3 scripts, later runs 1.
     Only scripts that passed the A+ editor go on the deck; each slot posts the one least like recent videos (owner, 2026-12-22)."""
     h = int(time.strftime("%H"))
+    per_run = 4 if 3 <= h < 6 else 2      # every run writes, all day (owner, 2026-12-23: post 3 a day)
+    owed, have = longs_owed(), deck_size("ntm")
     try:
-        n = refill_stories("ntm", target=STOCK_TARGET, per_run=4 if 3 <= h < 6 else 2)      # every run writes, all day (owner, 2026-12-23: post 3 a day)
+        day_done = api("GET", "/auto/today", params={"brand": "ntm", "max": 3}).get("done")
+    except Exception:  # noqa: BLE001
+        day_done = False
+    if day_done:      # owner 2026-12-30: today's 3 are scheduled - a small top-up only, so the long videos get the free AI
+        per_run = 1 if have < STOCK_FLOOR and not owed else 0
+    elif owed and have >= 1:      # a script is ready for this slot: leave the free AI to the long videos this run
+        per_run = 0
+    if per_run == 0:
+        log(f"NTM deck: {have}/{STOCK_TARGET} ready; not topped up this run (long videos first: {', '.join(owed) or 'none owed'}; NTM done today: {day_done})")
+        DECK_DONE.add("ntm")
+        return
+    try:
+        n = refill_stories("ntm", target=STOCK_TARGET, per_run=per_run)
         log(f"NTM deck: {n}/{STOCK_TARGET} A+ scripts ready")
     except Exception as e:  # noqa: BLE001 - the slot itself still tries to write
         log("NTM deck not topped up:", str(e)[:300])
@@ -329,6 +374,10 @@ def refill_stock(only: str = "") -> None:
     live = ROOT / "brand" / "story" / "live.json"
     for brand, n in (json.loads(live.read_text(encoding="utf-8")) if live.exists() else {}).items():
         if n and (not only or only == brand) and brand not in DECK_DONE:
+            owed = [b for b in longs_owed() if b != brand]
+            if owed and deck_size(brand) >= STOCK_FLOOR:      # owner 2026-12-30: long videos get the free AI first
+                log(f"{brand.upper()} story stock: {deck_size(brand)} ready; topped up later (long videos first: {', '.join(owed)})")
+                continue
             refill_stories(brand, target=8 if brand == "mot" else 5)      # mot posts 3 a day (owner, 2026-12-23): 8 in stock = over 2 days of cover
     low = []
     for brand, fn, label in (() if CPF_SEARCH else (("cpf", refill_cpf, "CanPolymer"),)):      # NTM's old-style stockpile is retired; CanPolymer's too in search mode
@@ -812,9 +861,7 @@ def make_long_if_due(brand: str) -> None:
     now = datetime.now()
     if not day or (day != "daily" and now.strftime("%a").lower()[:3] not in [d.strip()[:3] for d in day.split(",")]):      # "daily", "sat" or "mon,wed,fri"
         return
-    done = sum(1 for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json")
-               if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long"
-               and j.get("status") in ("ready", "published") and not j.get("cancelled"))      # a failed long video is tried again in the next run (bug: it used to count as made)
+    done = long_done(brand)      # a failed long video is tried again in the next run (bug: it used to count as made)
     hours = LONG_HOUR[brand]
     if done >= len(hours) or now.hour < hours[done] or not time_for_more():      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
         return
