@@ -1,0 +1,1647 @@
+{
+  "title": "Why You Love Things You Built Yourself",
+  "description": "Discover the surprising psychology behind why we treasure our own imperfect creations above all else. Explore the fascinating science of the IKEA effect and how effort shapes value. Learn how to harness this mental quirk to boost your own confidence and appreciation.",
+  "tags": [
+    "psychology",
+    "habits",
+    "emotions",
+    "confidence",
+    "relationships",
+    "decisions",
+    "mind",
+    "science"
+  ],
+  "lines": [
+    {
+      "text": "You proudly show off a crooked shelf you spent all weekend building.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Look what I made!"
+      ],
+      "chapter": "The Wobbly Table Mystery",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your friend comes over and sees a clumsy disaster.",
+      "view": "two",
+      "items": [
+        "happy",
+        "shocked",
+        "I built this!",
+        "That leg is falling off."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why does your brain fall completely in love with your own messy labor?",
+      "view": "question",
+      "items": [
+        "Why love your messy labor?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels personal, like a tiny piece of your soul is in the wood.",
+      "view": "icon",
+      "items": [
+        "heart",
+        "Emotional attachment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We assume quality is what matters most in the things around us.",
+      "view": "scale",
+      "items": [
+        "Quality",
+        "Effort",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If it looks professional, it must be valuable.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Perceived value"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet you refuse to throw away that terrible bookshelf.",
+      "view": "person",
+      "items": [
+        "calm",
+        "I am keeping it."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind plays a fascinating trick every single time you sweat for something.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Dopamine from effort"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers noticed people were willing to pay more for furniture they assembled themselves.",
+      "view": "stat",
+      "items": [
+        "2012",
+        "Norton Mochon Ariely study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even origami folded with amateur hands beat out identical pre built items.",
+      "view": "versus",
+      "items": [
+        "|Your origami",
+        "gift|Store bought"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This strange psychological twist is known as the IKEA effect.",
+      "view": "title",
+      "items": [
+        "The IKEA Effect",
+        "bulb"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Labor builds a bridge straight into your sense of ownership.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Deep ownership"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every screw you turn adds value inside your own perception.",
+      "view": "title",
+      "items": [
+        "Every screw you turn adds value"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about how far this illusion goes.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "The catch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It only works if you actually finish the grueling task.",
+      "view": "steps",
+      "items": [
+        "|Start",
+        "fire|Struggle",
+        "check|Finish"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If you quit halfway, the magic completely vanishes into frustration.",
+      "view": "person",
+      "items": [
+        "sad",
+        "Giving up early"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we will look at the exact 2012 experiment that proved this.",
+      "view": "timeline",
+      "items": [
+        "2012|The lab test",
+        "Now|Your habits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Back in 2012, researchers decided to put your DIY obsession to a strict scientific test.",
+      "view": "title",
+      "items": [
+        "2012|The experiment begins"
+      ],
+      "chapter": "The 2012 Origami Experiment",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists Norton, Mochon, and Ariely wanted to see what happens when you build something yourself.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Testing the IKEA effect"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They gathered participants and gave them flat-pack furniture and paper to fold into origami.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Building blocks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Some people assembled the items with their own hands while others just looked at finished ones.",
+      "view": "two",
+      "items": [
+        "happy",
+        "calm",
+        "I built this myself",
+        "It looks okay"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then came the ultimate bidding auction to see how much cold cash everyone would hand over.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "Bidding time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The results revealed something hilarious about your brain and the value you assign to objects.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Value perception"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People were consistently willing to pay way more for the furniture they assembled themselves.",
+      "view": "scale",
+      "items": [
+        "Pre-built",
+        "Self-assembled",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They valued their own clumsy origami creations almost as much as expert professional designs.",
+      "view": "title",
+      "items": [
+        "They valued their own clumsy origami"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even when the self-made table was noticeably wobbly, the builder thought it was a masterpiece.",
+      "view": "person",
+      "items": [
+        "happy",
+        "My wobbly masterpiece!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This unexpected quirk in human psychology was officially named the IKEA effect.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "The IKEA effect"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your effort acts like an emotional glue that binds your self-worth directly to the object.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Emotional attachment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you sweat over a project, your brain counts that labor as an investment of your soul.",
+      "view": "icon",
+      "items": [
+        "fire",
+        "Sweat equity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is a neat mental shortcut that makes you proud of your own unique capabilities.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I am capable"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about this illusion: it only triggers when you actually cross the finish line.",
+      "view": "question",
+      "items": [
+        "Did you actually finish it?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we will look at why abandoning your half-built projects leaves you feeling totally empty.",
+      "view": "steps",
+      "items": [
+        "target|Quit halfway",
+        "warning|Total frustration"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your muscles working signals the brain that something valuable is happening.",
+      "view": "brain",
+      "items": [
+        "front|reward",
+        "Your effort lights reward"
+      ],
+      "chapter": "Sweat and Emotional Equity",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Dopamine spikes as if you just won a tiny lottery.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "tiny win"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That chemical rush makes the finished piece feel richer than it really is.",
+      "view": "person",
+      "items": [
+        "happy",
+        "I love what I made"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even a wobbly table looks like a masterpiece when you built it.",
+      "view": "icon",
+      "items": [
+        "star",
+        "DIY pride"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Science calls this the IKEA effect – you overvalue self‑assembled stuff.",
+      "view": "title",
+      "items": [
+        "Science calls this the IKEA effect"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why? Your brain treats effort like a deposit into an emotional bank.",
+      "view": "brain",
+      "items": [
+        "back|memory",
+        "Effort = emotional deposit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every screw tightened adds a few cents of self‑esteem.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "self‑esteem boost"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But the trick only works when you actually finish the job.",
+      "view": "steps",
+      "items": [
+        "|Start",
+        "|Work",
+        "check|Finish"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If you quit halfway, the brain feels the deposit was never made.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Half‑done projects feel empty"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That’s why abandoned projects sit in the closet, gathering dust and regret.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Regret"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Finishing gives a tiny victory signal to your identity.",
+      "view": "brain",
+      "items": [
+        "front|reward",
+        "Victory signal"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your self‑image upgrades from ‘I’m trying’ to ‘I did it’.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I did it!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even if the shelf wobbles, you’ll still brag about building it.",
+      "view": "two",
+      "items": [
+        "happy",
+        "calm",
+        "I built it!",
+        "Nice job!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The danger? You might keep polishing mediocre work just to protect that feeling.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Overvalue mediocrity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soon you’ll ignore real quality and chase the warm glow of effort.",
+      "view": "brain",
+      "items": [
+        "back|amygdala",
+        "Effort glow bias"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To keep balance, ask yourself: does the result serve a purpose?",
+      "view": "question",
+      "items": [
+        "Does it serve a purpose?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ready to see how finishing projects can boost your confidence? Stay tuned.",
+      "view": "title",
+      "items": [
+        "Next: confidence boost",
+        "target"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your friends see a crooked shelf that wobbles every time you put a mug down.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "It looks totally fine to me."
+      ],
+      "chapter": "The Perfection Trap",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They only see the awkward angle and the chipped paint on the side.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Hidden flaws"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They miss the hidden blood, sweat, and tears you poured into building it.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Effort memory"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is the gap between your internal effort and external polish.",
+      "view": "scale",
+      "items": [
+        "Your effort",
+        "Their view",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To you, every scratch tells a story of late nights and stubborn problem-solving.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Late nights"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To everyone else, it is just a slightly weird piece of furniture.",
+      "view": "person",
+      "items": [
+        "sad",
+        "They do not get it."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can you ever convince anyone else that your ugly lamp is a masterpiece?",
+      "view": "question",
+      "items": [
+        "Is your ugly lamp art?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Probably not, because they did not feel the pain of sanding the wood.",
+      "view": "icon",
+      "items": [
+        "dumbbell",
+        "The hard work"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are blinded by your own sweat equity while they judge the cold reality.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Bias"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This trap makes us defend terrible ideas just because we struggled to make them.",
+      "view": "versus",
+      "items": [
+        "shield|Your defense",
+        "eye|Real quality"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We confuse personal exhaustion with objective brilliance.",
+      "view": "title",
+      "items": [
+        "We confuse personal exhaustion with objectiv"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step back and ask if the final product actually stands on its own.",
+      "view": "steps",
+      "items": [
+        "search|Step back",
+        "check|Judge result"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If you strip away the effort, does the creation still bring genuine value?",
+      "view": "icon",
+      "items": [
+        "target",
+        "True value"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, let us look at how building your own confidence changes everything.",
+      "view": "title",
+      "items": [
+        "Next chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can deliberately hack your self-esteem by making things with your own two hands.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "boost your confidence"
+      ],
+      "chapter": "Building Your Own Confidence",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every time you build something from scratch, you invest a piece of your own mental energy into the outcome.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "mental energy boost"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Buying everything ready-made might save you time, but it accidentally robs your brain of deep satisfaction.",
+      "view": "scale",
+      "items": [
+        "buying ready",
+        "building yourself",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the last time you assembled a bookshelf or baked a somewhat lopsided cake.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Remembering the messy project"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It probably was not perfect, yet you felt absurdly proud of the final result anyway.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Proud of messy work"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That warm feeling is emotional equity working hard inside your busy mind.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Emotional equity reward"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Turn your next messy project into a lasting mental reward by embracing the flaws along the way.",
+      "view": "steps",
+      "items": [
+        "target|Start the project",
+        "|Build with effort",
+        "star|Enjoy the reward"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stop buying shortcuts for everything in your life just to achieve instant perfection.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Avoid cheap shortcuts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you put genuine sweat into a task, your self-worth climbs right along with it.",
+      "view": "title",
+      "items": [
+        "When you put genuine sweat into"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain loves to reward the physical proof of your own capability.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Brain loves proof"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So do not be afraid to struggle a little bit with your next creative challenge.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Ready for a challenge"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The harder the climb, the sweeter the mental victory tends to feel.",
+      "view": "icon",
+      "items": [
+        "fire",
+        "Sweet victory"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Build things, make mistakes, and watch your personal confidence grow steadily.",
+      "view": "steps",
+      "items": [
+        "|Build",
+        "warning|Mistakes",
+        "chart|Growth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are literally constructing a stronger version of your own identity.",
+      "view": "icon",
+      "items": [
+        "dna",
+        "Stronger identity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Effort is the secret ingredient that turns ordinary objects into personal treasures.",
+      "view": "title",
+      "items": [
+        "Effort makes treasures"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Value what you make because your own hard work made it truly matter.",
+      "view": "icon",
+      "items": [
+        "heart",
+        "Hard work matters"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remember that your sweat is your superpower.",
+      "view": "title",
+      "items": [
+        "Sweat is power"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe for more psychology of everyday life.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "ikea-effect",
+  "pillar": "decisions",
+  "slug": "why-you-love-things-you-built-yourself",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "ikea-effect",
+    "place": "decisions",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "pull_reveal",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
