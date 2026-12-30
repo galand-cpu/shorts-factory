@@ -102,7 +102,7 @@ jobs:
       - name: Short (vertical, cut from this episode)
         id: short
         continue-on-error: true
-        run: python -m acorn.pipeline.short ep && python -m acorn.pipeline.upload ep ${{ matrix.s.slot }} "${{ matrix.s.for }}" --qa --short
+        run: python -m acorn.pipeline.short ep && python -m acorn.pipeline.upload ep ${{ matrix.s.slot }} "${{ matrix.s.for }}" --qa --short && python -m worker.learning.av ep/short.mp4 ep/script.json acorn ep/av-short.json      # graded too: a failed Short is not posted
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "acorn-slot-${{ matrix.s.slot }}", path: "ep/*.mp4\nep/*.json\nep/*.jpg", retention-days: 7 }

@@ -647,8 +647,8 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
             raise RuntimeError(f"MOT film rejected by the quality check: {str(e)[:400]}")
         log(f"MOT film passed the quality check: {qa}")
     hear(pipeline.job_dir(job["job_id"]) / "final.mp4", ROOT / "output" / job["job_id"] / "earshot.json", brand)
-    r = learn_from(job, brand)
-    if r and not r["look_sound"]["passed"]:      # owner 2026-12-30: graded on how it looks and sounds; a failed one is not posted, it is remade
+    r = learn_from(job, brand) or {"look_sound": {"passed": False, "summary": "look and sound NOT GRADED - FAILED: the measurement crashed (see log)"}}
+    if not r["look_sound"]["passed"]:      # owner 2026-12-30: graded on how it looks and sounds; a failed one is not posted, it is remade
         job = pipeline.load_job(job["job_id"]) or job
         job.update(status="rejected", step="look and sound grade", reject_reason=r["look_sound"]["summary"][:400])
         pipeline.save_job(job)
@@ -678,7 +678,7 @@ def learn_from(job: dict, brand: str) -> dict | None:
         log(f"GRADE {brand}: {r['look_sound']['summary']}")
         return r
     except Exception as e:  # noqa: BLE001 - a broken measuring tool never blocks a video; it is reported
-        log("learning measurement skipped (video not graded):", type(e).__name__, str(e)[:200])
+        log("measurement FAILED (the video is not posted, it is remade):", type(e).__name__, str(e)[:200])
         return None
 
 

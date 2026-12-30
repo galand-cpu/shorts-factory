@@ -178,14 +178,20 @@ def grade(r: dict) -> dict:
     """Owner 2026-12-30: "i also what the videos to be grade on how they look and sound". Pass = the look-and-sound
     average is 7/10 or more AND none of: sound far too quiet/loud or clipping, black or washed-out picture, long
     silent gaps, a voice far too fast or slow. Pacing counts in the average but never fails a video alone (a style
-    choice; the learning engine tunes it). Nothing measured (a tool broke) = not graded, reported, never guessed."""
+    choice; the learning engine tunes it). A check that could not run (a tool broke) is a FAIL, never a pass: no
+    video goes out without every one of its checks (owner 2026-12-30: "make it impossible ... worse than 7/10")."""
     s, why = r.get("scores") or {}, r.get("why") or {}
+    brand = (r.get("measured") or {}).get("brand", "")
+    need = [k for k in LOOK_SOUND if k != "voice" or brand in VOICED]
     got = {k: s[k] for k in LOOK_SOUND if isinstance(s.get(k), (int, float))}
+    unmeasured = [k for k in need if k not in got]      # owner 2026-12-30: "make it impossible" - a video that cannot be fully checked is not posted
     if not got:
         miss = ", ".join((r.get("measured") or {}).get("missing") or []) or "no measurement"
-        return {"grade": None, "passed": True, "faults": [], "parts": {}, "summary": f"not graded ({miss[:200]})"}
+        return {"grade": None, "passed": False, "faults": [f"could not be measured: {miss[:200]}"], "parts": {},
+                "summary": f"look and sound NOT GRADED - FAILED: could not be measured ({miss[:200]})"}
     g = round(sum(got.values()) / len(got), 1)
     faults = [f"{k} {got[k]}/10: {why.get(k, '')}" for k, lim in FAULT_AT.items() if k in got and got[k] <= lim]
+    faults += [f"{k} could not be measured" for k in unmeasured]
     ok = g >= PASS_MARK and not faults
     return {"grade": g, "passed": ok, "faults": faults, "parts": got,
             "summary": f"look and sound {g}/10 ({', '.join(f'{k} {v}' for k, v in got.items())})" + ("" if ok else " - FAILED: " + ("; ".join(faults) or f"below {PASS_MARK}/10"))}

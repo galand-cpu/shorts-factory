@@ -10,6 +10,9 @@ on:
     branches: [little-orbit-auto]
     paths: ["orbit/episode.json"]
   workflow_dispatch:
+    inputs:
+      slot: { description: "first (3:05 AM: episode + 2 Shorts) or second (11:05 AM: episode only)", required: false, default: "first" }
+      attempt: { description: "remake round (set automatically; stops after 3)", required: false, default: "1" }
   schedule:
     - cron: "5 8 * * *"      # 3:05 AM Toronto, right after the free Gemini allowance resets: episode (5 PM) + 2 Shorts
     - cron: "5 16 * * *"     # 11:05 AM Toronto: a second long episode only (goes up 10 AM next day), no Shorts
@@ -157,7 +160,7 @@ jobs:
 
   shorts:
     needs: build
-    if: ${{ github.event.schedule != '5 16 * * *' }}      # the second daily run makes a long episode only
+    if: ${{ github.event.schedule != '5 16 * * *' && inputs.slot != 'second' }}      # the second daily run makes a long episode only
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
@@ -207,8 +210,16 @@ jobs:
       - name: Little Orbit login (never printed)
         env: { YT_TOKEN_ORBIT: "${{ secrets.YT_TOKEN_ORBIT }}" }
         run: mkdir -p config/secrets && printf '%s' "$YT_TOKEN_ORBIT" > config/secrets/youtube-token-orbit.json
+      - name: Look and sound grade (7/10; a failed episode is not posted, it is remade; a failed Short is left out)
+        timeout-minutes: 30
+        run: |
+          pip install -q numpy opencv-python-headless scenedetect faster-whisper > /dev/null
+          python -m worker.learning.av ep/final.mp4 ep/script.json orbit ep/av.json
+          for f in $(find shorts -name 'short-*.mp4' 2>/dev/null); do
+            python -m worker.learning.av "$f" ep/script.json orbit "${f%.mp4}.av.json" || { echo "Short $f failed its grade: not posted"; rm -f "$f"; }
+          done
       - run: python -m orbit.pipeline.upload ep shorts
-        env: { ORBIT_SLOT: "${{ github.event.schedule == '5 16 * * *' && 'second' || 'first' }}" }
+        env: { ORBIT_SLOT: "${{ (github.event.schedule == '5 16 * * *' || inputs.slot == 'second') && 'second' || 'first' }}" }
       - name: Remember this episode so the next ones are different
         run: |
           python - <<'PY'
@@ -237,3 +248,18 @@ jobs:
             git push -q origin HEAD:main && break
             sleep $((RANDOM % 20 + 5))
           done
+
+  remake:
+    # Owner 2026-12-30: "add the remake to little orbit too". Any failed step (writing, voices, render, the
+    # look-and-sound grade or upload) starts the same slot again at once, up to 3 rounds.
+    needs: [write, guest-voice, lines, build, piece, finish, upload]
+    if: ${{ always() && contains(needs.*.result, 'failure') && (inputs.attempt || '1') != '3' }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          NEXT: ${{ (inputs.attempt || '1') == '1' && '2' || '3' }}
+          SLOT: ${{ (github.event.schedule == '5 16 * * *' || inputs.slot == 'second') && 'second' || 'first' }}
+        run: gh workflow run orbit-episode.yml -R "$GITHUB_REPOSITORY" --ref main -f slot="$SLOT" -f attempt="$NEXT" && echo "remake round $NEXT ($SLOT slot) started"
