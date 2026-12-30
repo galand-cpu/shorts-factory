@@ -8,7 +8,7 @@
   "created": "2026-12-30T00:56:37",
   "given_script": true,
   "ideaId": "story-why-spilling-coffee-makes-you-likable",
-  "updated": "2026-12-30T07:17:07",
+  "updated": "2026-12-30T07:24:32",
   "title": "Why Spilling Coffee Makes You Likable",
   "summary": "A narrator explains how a small blunder by a competent person increases likability by making them feel human, using a nature documentary style.",
   "sources": [
@@ -40,10 +40,10 @@
   "privacy": "private",
   "publish_at": "2026-12-30T12:00:00Z",
   "ig_due": "2026-12-30T12:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 1,
   "fb_due": "2026-12-30T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
   "media_run": "52687561092",
   "ig_audio_rec": {
@@ -107,5 +107,9 @@
       }
     ],
     "why": "32 fitting tracks for a 53 s voice video, mood 'curious, calm, a little playful'"
-  }
+  },
+  "ig_media_id": "17982020640178753",
+  "ig_url": "https://www.instagram.com/reel/DhkpLKSRq40/",
+  "fb_video_id": "1196553262916992",
+  "fb_url": "https://www.facebook.com/reel/1196553262916992"
 }

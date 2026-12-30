@@ -8,7 +8,7 @@
   "created": "2026-12-30T00:36:55",
   "given_script": true,
   "ideaId": "story-how-to-store-polyethylene-resin-and-prevent-degradation",
-  "updated": "2026-12-30T07:08:47",
+  "updated": "2026-12-30T07:22:13",
   "title": "How to Store Polyethylene Resin and Prevent Degradation",
   "summary": "",
   "sources": [],
@@ -27,11 +27,11 @@
   "privacy": "private",
   "publish_at": "2026-12-30T12:00:00Z",
   "ig_due": "2026-12-30T12:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 1,
   "fb_due": "2026-12-30T12:00:00Z",
   "fb_status": "waiting",
-  "fb_tries": 0,
+  "fb_tries": 1,
   "media_run": "52687561092",
   "ig_audio_rec": {
     "options": [
@@ -94,5 +94,7 @@
       }
     ],
     "why": "21 fitting tracks for a 58 s voice video, mood 'focused, documentary, quiet tension'"
-  }
+  },
+  "ig_media_id": "18666174535013354",
+  "ig_url": "https://www.instagram.com/reel/Dhko-mExBw3/"
 }
