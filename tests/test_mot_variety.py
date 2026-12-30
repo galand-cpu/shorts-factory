@@ -1,5 +1,5 @@
 """Offline: Unstoppable Steps never posts the same-looking film again (owner 2026-12-27: "new content that doesn't repeat itself").
-A month of films (3 a day) uses all 12 pictures, never repeats a picture within 3 days, never repeats a colour within 4 films,
+A month of films (3 a day) uses every one-person picture (owner 2026-12-29: one person only), never repeats a picture within 7 films, never repeats a colour within 4 films,
 and never sends the same picture + look twice. Every film has a timeline, sounds and a picture."""
 import json
 import re
@@ -46,9 +46,9 @@ for _ in range(90):
     ep = film.write(ask)
     writer.remember(ep)
     seq.append((ep["film"]["scene"], ep["look"]["pal"], ep["look"]["bg"], ep["look"]["fig"]))
-assert len({x[0] for x in seq}) == len(film.SCENES)
+assert {x[0] for x in seq} == set(film.SCENES) - film.NOT_SOLO, "every one-person film is used, never candle/split/run"
 for i, (sc, pal, _, _) in enumerate(seq):
-    assert sc not in [x[0] for x in seq[max(0, i - 9):i]], f"picture {sc} again after less than 10 films"
+    assert sc not in [x[0] for x in seq[max(0, i - 6):i]], f"picture {sc} again after less than 7 films"
     assert pal not in [x[1] for x in seq[max(0, i - 4):i]], f"colour {pal} again within 4 films"
 assert len(set(seq)) == len(seq), "the same picture + look went out twice"
 assert {x[3] for x in seq} == {"he", "she"}
@@ -57,3 +57,9 @@ s = {"slug": "what-one-tiny-flame-can-do", "film": {"scene": "candle"}, "words":
 film.prepare(s)
 assert s["film"]["look"]["pal"] in film.PALS
 print("mot variety ok")
+
+for sc, key in film.SOLO_DROP.items():
+    assert film.TIMELINES[sc]()[key] == [], f"{sc} still draws other people"
+for sc in set(film.SCENES) - film.NOT_SOLO:
+    assert "other people" not in film.SCENES[sc][0] and "others" not in " ".join(w for _, _, w in film.SCENES[sc][1]), sc
+print("mot one person only ok")

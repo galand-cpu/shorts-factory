@@ -647,7 +647,26 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
             raise RuntimeError(f"MOT film rejected by the quality check: {str(e)[:400]}")
         log(f"MOT film passed the quality check: {qa}")
     hear(pipeline.job_dir(job["job_id"]) / "final.mp4", ROOT / "output" / job["job_id"] / "earshot.json", brand)
+    learn_from(job, brand)
     return job
+
+
+def learn_from(job: dict, brand: str) -> None:
+    """Measure + score the finished video for the daily learning cycle (worker/learning). A report, never a blocker."""
+    try:
+        from worker.learning import av, voice as voice_reg
+        d = pipeline.job_dir(job["job_id"])
+        t0 = time.time()
+        r = av.inspect(d / "final.mp4", d / "script.json", brand, ROOT / "output" / job["job_id"] / "av.json")
+        job = pipeline.load_job(job["job_id"]) or job
+        job["av"] = {"overall": r["overall"], "scores": r["scores"]}
+        if brand in voice_reg.DEFAULTS:
+            job["voice_role"] = voice_reg.used(job, brand)
+        pipeline.save_job(job)
+        log(f"LEARN {brand} ({time.time() - t0:.0f} s): production score {r['overall']}/10 " + ", ".join(f"{k} {v}" for k, v in r["scores"].items())
+            + (f"; not measured: {', '.join(r['measured']['missing'])[:200]}" if r["measured"].get("missing") else ""))
+    except Exception as e:  # noqa: BLE001
+        log("learning measurement skipped:", type(e).__name__, str(e)[:200])
 
 
 def story_turn(brand: str) -> bool:

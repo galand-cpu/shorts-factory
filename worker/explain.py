@@ -137,11 +137,19 @@ def topics(brand: str) -> list[dict]:
 
 
 def _working(brand: str) -> str:
+    out = ""
     try:
         from .trends import learn
-        return learn.lessons_text(brand) + "\n"
+        out = learn.lessons_text(brand) + "\n"
     except Exception:  # noqa: BLE001
-        return ""
+        pass
+    try:      # the niche's top videos + the channel's learned production profile (worker/learning)
+        from .trends import breakouts
+        from .learning import profile
+        out += breakouts.text(brand) + profile.text(brand)
+    except Exception:  # noqa: BLE001
+        pass
+    return out
 
 
 def pick_topic(brand: str, form: str) -> dict:
@@ -569,9 +577,11 @@ def _narrate(s: dict, brand: str, vd: Path) -> str:
                 return "qwen:" + v
         except Exception as e:  # noqa: BLE001 - Kokoro takes over
             print(f"{brand}: acted voice failed, using Kokoro: {str(e)[-200:]}", flush=True)
-    story.VOICES[f"{brand}_narrator"] = BRANDS[brand]["kokoro"]
+    from .learning import voice as voice_reg
+    kv = voice_reg.kokoro(brand, BRANDS[brand]["kokoro"]) if brand in voice_reg.DEFAULTS else BRANDS[brand]["kokoro"]      # the channel's fixed voice
+    story.VOICES[f"{brand}_narrator"] = kv
     story._kokoro([{"id": f"{i:02d}", "say": t, "voice": f"{brand}_narrator"} for i, t in enumerate(lines)], vd)
-    return "kokoro"
+    return f"kokoro:{kv[0]}"
 
 
 def make(s: dict, brand: str, d: Path) -> dict:

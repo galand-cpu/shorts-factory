@@ -257,7 +257,12 @@ def _qwen(jobs: list[dict], d: Path) -> None:
 def make_voices(s: dict, brand: str, d: Path) -> str:
     d.mkdir(parents=True, exist_ok=True)
     jobs = [{"id": f"{i:02d}", "say": spoken(l["text"]), "voice": cast(s, brand, l["who"]), "how": l.get("how", "")} for i, l in enumerate(s["lines"])]
-    engine = os.environ.get("STORY_VOICE", "qwen")
+    try:
+        from .learning import voice as voice_reg
+        default = voice_reg.engine(brand) if brand in voice_reg.DEFAULTS else "qwen"      # the channel's fixed primary voice
+    except Exception:  # noqa: BLE001
+        default = "qwen"
+    engine = os.environ.get("STORY_VOICE", default)
     if engine == "qwen":
         try:
             _qwen(jobs, d)

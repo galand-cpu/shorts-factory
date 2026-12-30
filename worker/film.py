@@ -232,6 +232,20 @@ def plane() -> dict:
                       {"k": "end", "t": _r(last + 1.8), "d": 4.2, "say": "It only has to fly once.", "gold": True}]}
 
 
+# ---- owner 2026-12-29, STRICT: one person only, no dialogue, no spoken narration
+NOT_SOLO = {"candle", "split", "run"}           # a second person is the story: kept in the file, never picked
+SOLO_DROP = {"stairs": "others", "bridge": "others", "stones": "others", "rain": "walkers"}      # extras removed from the picture
+
+
+def _solo(name: str, fn):
+    def make():
+        f = fn()
+        if name in SOLO_DROP:
+            f[SOLO_DROP[name]] = []
+        return f
+    return make
+
+
 def events(f: dict) -> list:
     """What you hear, as a list: (kind, time, ...). The same timeline drives the picture, so every sound lands on its movement."""
     if "sfx" in f:      # the newer films carry their own sounds
@@ -313,6 +327,7 @@ def _room(dry, wet, n):
 
 TIMELINES = {"stairs": stairs, "seed": seed, "candle": candle, "split": split, "bridge": bridge, "kite": kite, "doors": doors,
              "rain": rain, "mountain": mountain, "run": run, "stones": stones, "plane": plane}
+TIMELINES = {k: _solo(k, f) for k, f in TIMELINES.items()}      # one person only
 
 
 def _env(n, a, r):
@@ -455,9 +470,9 @@ def make(s: dict, brand: str, d) -> dict:
 # Each film is a scene that is animated the same way; the AI writes new on-screen words for it from a different lesson each time.
 SCENES = {
     "stairs": ("A white stick figure stands on one slab in total darkness with no path ahead. He steps into nothing and a golden step appears under his foot. He climbs faster and faster. "
-               "One step breaks and he falls. He gets up and leaps the gap. The camera pulls back on a huge golden zigzag staircase, and other people are now climbing it. A counter counts his steps.",
+               "One step breaks and he falls. He gets up and leaps the gap. The camera pulls back on a huge golden zigzag staircase. He stands alone at the top. A counter counts his steps.",
                [("open", 5, "before he moves: the problem, plainly"), ("step", 6, "the moment he steps into nothing"), ("fall", 4, "a step breaks and he falls"),
-                ("again", 4, "he gets up and climbs on"), ("end", 6, "the payoff over the whole golden staircase with others on it")]),
+                ("again", 4, "he gets up and climbs on"), ("end", 6, "the payoff over the whole golden staircase he built")]),
     "seed": ("A white stick figure kneels in the dark and waters a seed. A day counter climbs into the hundreds and nothing grows; two people walk past. He sits down, tired. "
              "The camera dives under the ground: huge golden roots have grown all along. A golden tree bursts up and he stands with his arms up.",
              [("open", 6, "he waters it, day 1"), ("none1", 3, "nothing happens"), ("none2", 3, "still nothing, months later"),
@@ -471,9 +486,9 @@ SCENES = {
               [("open", 4, "both get the same day"), ("mid1", 5, "months in, no visible difference"), ("mid2", 5, "still nothing to see"),
                ("pay", 4, "the moment everyone can see it"), ("end", 5, "kind, to the viewer: start")]),
     "bridge": ("A white stick figure stands at the edge of a cliff with a deep dark gap ahead. He lays one glowing plank at a time and steps onto it. "
-               "One plank breaks and falls into the dark; he lays another. He reaches the other side, and the camera pulls back on the whole glowing bridge with other people now crossing it. A counter counts the planks.",
+               "One plank breaks and falls into the dark; he lays another. He reaches the other side, and the camera pulls back on the whole glowing bridge behind him. A counter counts the planks.",
                [("open", 5, "at the edge, before the first plank"), ("lay", 5, "the first plank goes down"), ("break", 4, "a plank breaks and falls"),
-                ("again", 4, "he lays another one"), ("end", 6, "the payoff over the whole bridge with others crossing")]),
+                ("again", 4, "he lays another one"), ("end", 6, "the payoff over the whole bridge he built")]),
     "kite": ("A white stick figure runs across a dark field pulling a kite on a string. It lifts, wobbles and crashes to the ground. He runs again; it crashes again. "
              "Try after try, faster. Then the wind catches it: the kite climbs high, glowing, and he stands still holding the string. A counter counts the tries.",
              [("open", 4, "he starts running with the kite"), ("crash", 3, "the kite crashes"), ("again", 5, "try after try"),
@@ -482,9 +497,9 @@ SCENES = {
               "Faster and faster, door after door, a counter climbs. Finally one door opens and warm light floods out; he walks into it.",
               [("open", 4, "the first knock"), ("first", 3, "the first door stays shut"), ("many", 6, "door after door, faster"),
                ("still", 4, "the last knock, almost giving up"), ("end", 6, "the payoff: one door opens")]),
-    "rain": ("Heavy rain, wind and lightning in the dark. A white stick figure walks with his head down; people with umbrellas walk past the other way. "
+    "rain": ("Heavy rain, wind and lightning in the dark. A white stick figure walks alone with his head down against the wind. "
              "A day counter climbs. The rain thins, the clouds part, warm light floods the ground and he lifts his head.",
-             [("open", 5, "walking in the rain"), ("storm", 5, "the worst of the storm, lightning"), ("others", 5, "others go the other way"),
+             [("open", 5, "walking in the rain"), ("storm", 5, "the worst of the storm, lightning"), ("others", 5, "the longest, loneliest stretch"),
               ("thin", 4, "the rain starts to thin"), ("end", 6, "the payoff in the light")]),
     "mountain": ("Night. A small white stick figure climbs a zigzag path up a huge dark mountain; every step leaves the path glowing behind him. A counter counts the meters. "
                  "He stops, hands on knees, then keeps going. At the top the camera pulls back on the whole mountain with his glowing trail, and dawn lights the sky.",
@@ -495,9 +510,9 @@ SCENES = {
             [("open", 5, "the start, everyone fast"), ("fall", 5, "he falls at the start"), ("up", 5, "he gets up"),
              ("pass", 6, "he passes the runners who stopped"), ("end", 6, "the payoff at the finish")]),
     "stones": ("A white stick figure carries one stone in the dark and sets it down. A day counter speeds up as stones stack one at a time into walls, then a roof. "
-               "Warm light switches on inside the little house; he walks into the glowing doorway and other people come close.",
+               "Warm light switches on inside the little house and he walks into the glowing doorway.",
                [("open", 4, "the first stone"), ("small", 5, "one stone looks like nothing"), ("days", 6, "the days speeding by, stone after stone"),
-                ("home", 4, "the house is finished"), ("end", 5, "the payoff: the lights on, others come close")]),
+                ("home", 4, "the house is finished"), ("end", 5, "the payoff: the lights on, he walks in")]),
     "plane": ("A white stick figure throws a paper plane; it nose-dives into the ground. He folds another and throws again; it crashes too. "
               "The pile of crashed planes grows, faster and faster, a counter climbs. The last one glides, rises and flies away over the pile into the light, leaving a glowing trail.",
               [("open", 4, "the first throw"), ("fall", 3, "it crashes"), ("pile", 6, "the pile of failed planes grows"),
@@ -511,7 +526,7 @@ def _l(i, fact):
 FITS = {      # themes each picture shows honestly, on top of the channel's general lessons
     "stairs": [_l("no-map", "You rarely see the whole way before you start. The next step usually appears after you take the one in front of you."),
                _l("fall-back", "Falling back a few steps is not starting over. Everything you already climbed is still under you."),
-               _l("make-the-road", "The road you build by going first becomes easier for the people behind you."),
+               _l("make-the-road", "Going first means building the road while you walk it."),
                _l("courage-first", "Courage usually comes after the step, not before it.")],
     "seed": [_l("roots-first", "Real progress often grows out of sight first. Not seeing results yet is not the same as nothing happening."),
              _l("water-daily", "Small care repeated every day adds up to things one big effort never could."),
@@ -527,7 +542,7 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
               _l("trade-scroll", "Trading a little scrolling time for a little practice, every day, changes a whole year.")],
     "bridge": [_l("build-the-way", "Nobody hands you the way across. You build it one piece at a time."),
                _l("broken-piece", "One piece breaking is not the end of the bridge. You lay another."),
-               _l("others-cross", "What you build for yourself often becomes the way for someone else.")],
+               _l("look-back-bridge", "Look back at what you built. Every piece was laid by you.")],
     "kite": [_l("into-the-wind", "Things rise against the wind, not with it."),
              _l("crash-and-run", "Crashing is part of learning to fly something."),
              _l("try-count", "Nobody remembers how many times it fell. They remember it flying.")],
@@ -536,7 +551,7 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
               _l("keep-knocking", "Many people stop knocking right before the door that would have opened.")],
     "rain": [_l("storms-pass", "Hard seasons end, even when it feels like they will not."),
              _l("walk-anyway", "You do not have to feel ready to keep walking."),
-             _l("alone-stretch", "Some stretches you walk while others turn back, and that is okay.")],
+             _l("alone-stretch", "Some stretches you walk alone, and that is okay.")],
     "mountain": [_l("look-back", "Look back sometimes. You have climbed further than you think."),
                  _l("rest-not-quit", "Resting is not the same as quitting."),
                  _l("next-step-only", "You do not need to see the top. You need to see the next step.")],
@@ -545,7 +560,7 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
             _l("own-race", "Other people stopping does not decide your race.")],
     "stones": [_l("one-a-day", "Big things are often small things done every day for a long time."),
                _l("small-counts", "Nothing you add every day is too small to count."),
-               _l("shelter", "What you build slowly can end up sheltering more people than you.")],
+               _l("shelter", "What you build slowly becomes the place that holds you.")],
     "plane": [_l("pile-of-tries", "Every failed try is part of the one that works."),
               _l("adjust", "Each try teaches you something the last one could not."),
               _l("fly-once", "It does not have to work every time. It has to work once.")]}
@@ -586,8 +601,9 @@ def write(ask, tries: int = 5) -> dict:
     import re
     from . import writer
     old = [x for x in writer._log() if x["brand"] == "mot" and x.get("format") == "film"]
-    last = {sc: max((i for i, x in enumerate(old) if x.get("shape") == sc), default=-1) for sc in SCENES}
-    oldest = sorted(SCENES, key=lambda k: (last[k], k))[:3]      # of the 3 films shown longest ago, a random one: no fixed order
+    pool = [sc for sc in SCENES if sc not in NOT_SOLO]      # one person only (owner 2026-12-29)
+    last = {sc: max((i for i, x in enumerate(old) if x.get("shape") == sc), default=-1) for sc in pool}
+    oldest = sorted(pool, key=lambda k: (last[k], k))[:3]      # of the 3 films shown longest ago, a random one: no fixed order
     # the pick changes every hour: one film the AI keeps failing can no longer block the pile (bug 2026-12-28: "run" failed 5 tries, was picked again every run)
     scene = random.Random(len(old) * 31 + int(time.time() // 3600)).choice(oldest) if old else oldest[0]
     used = [x.get("lesson") for x in old[-30:]]
@@ -644,6 +660,8 @@ OTHER RULES
                 bad.append("these exact words were used before")
             if len(str(r.get("title", ""))) > 60 or not r.get("title"):
                 bad.append("title too long or missing")
+            if (same := writer.same_opening("mot", w[slots[0][0]], str(r.get("title", "")))):
+                bad.append(same + ": write a new opening and title")
             if (near := writer.too_close_to_breakout("mot", str(r.get("title", "")))):
                 bad.append(f"the title is too close to someone else's video '{near}': write your own")
             if bad:

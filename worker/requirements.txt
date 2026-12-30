@@ -11,3 +11,6 @@ soundfile==0.14.0
 num2words==0.5.14
 numpy>=1.26
 pillow>=10
+opencv-python-headless>=4.9      # worker/learning: own-video measurement (Apache-2.0)
+scenedetect>=0.6.4               # cut detection (BSD-3)
+faster-whisper>=1.0              # speech rate + first words of our own videos (MIT)

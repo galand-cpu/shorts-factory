@@ -50,7 +50,7 @@ jobs:
           rm -rf config/secrets
           git config user.name "factory-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/trends data/research brand/trends
+          git add -A data/trends data/research data/learning brand/trends
           git diff --cached --quiet && exit 0
           git commit -q -m "trends: daily research ${{ github.run_id }}"
           for i in 1 2 3 4 5; do
