@@ -677,7 +677,7 @@ def story_turn(brand: str) -> bool:
     made = 0
     for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"):
         j = json.loads(p.read_text(encoding="utf-8"))
-        made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published")
+        made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published") and not j.get("cancelled")      # a cancelled video never posts (owner 2026-12-30)
     return made < want
 
 
@@ -694,7 +694,7 @@ def shorts_owed(brand: str) -> int:
     made = 0
     for p in (ROOT / "output").glob(f"{date.today().isoformat()}-*/job.json"):
         j = json.loads(p.read_text(encoding="utf-8"))
-        made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published")
+        made += j.get("brand") == brand and j.get("kind") in ("story", "explain") and j.get("form") != "long" and j.get("status") in ("ready", "published") and not j.get("cancelled")      # a cancelled video never posts (owner 2026-12-30)
     return max(0, want - made)
 
 
