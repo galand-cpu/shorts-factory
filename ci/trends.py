@@ -27,7 +27,7 @@ if __name__ == "__main__":
     engine.run_all(ask=ask, only=sys.argv[1:] or None)
     try:      # the daily learning cycle: niche top videos + our own results -> profiles, voices, report (worker/learning)
         from worker.learning import daily
-        daily.run_all(tuple(b for b in (sys.argv[1:] or daily.BRANDS) if b in daily.BRANDS) or daily.BRANDS)
+        daily.run_all(tuple(b for b in (sys.argv[1:] or daily.BRANDS) if b in daily.BRANDS) or daily.BRANDS, ask=ask)
     except Exception as e:  # noqa: BLE001
         print("daily learning failed:", type(e).__name__, str(e)[:300])
     print(f"trend research done in {time.time() - t:.0f} s (cost $0)")

@@ -150,7 +150,18 @@ A simple story a 3-year-old can follow: a small everyday problem, the friends tr
 everyone feels proud. Gentle, warm, funny; no danger, no meanness, no scary moments. The lesson is said clearly and repeated 3+ times in different ways.
 Use exactly 6 scenes in different places or times (sets: {', '.join(SETS)}). 2 to 4 friends per scene. Each "what" = 2-3 sentences of what happens.
 Title: short, fun, for parents' search (max 6 words). It must be different from these earlier episodes: {'; '.join(t for t in p['recent_titles'] if t) or 'none yet'}.
-{note}"""
+{_learned()}{note}"""
+
+
+def _learned() -> str:
+    """The channel's learned production profile + the niche's top-video formats (worker/learning, daily)."""
+    try:
+        sys.path.insert(0, str(ROOT))
+        from worker.learning import profile
+        from worker.trends import breakouts
+        return breakouts.text("acorn") + profile.text("acorn")
+    except Exception:  # noqa: BLE001
+        return ""
 
 
 def scene_prompt(p: dict, plan: dict, i: int, done: list) -> str:

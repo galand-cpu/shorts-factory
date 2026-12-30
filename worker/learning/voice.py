@@ -27,6 +27,14 @@ DEFAULTS = {
     "cpf": {"primary": {"engine": "kokoro", "id": "am_onyx", "speed": 0.98, "style": "deep, steady American man; professional industrial narration", "licence": KOKORO},
             "backup": {"engine": "kokoro", "id": "bm_george", "speed": 1.0, "style": "British man, clear and even", "licence": KOKORO}},
     "mot": {"primary": None, "backup": None, "rule": "no voice, no dialogue, no narration (owner's strict rule)"},
+    "lab": {"primary": {"engine": "qwen", "id": "lab_narr_a", "style": "warm, friendly woman (owner's pick 2026-12-23, sample 30)",
+                        "licence": "Qwen3-TTS-12Hz-1.7B; licence NOT yet verified here - check its Hugging Face model card. Designed voice, not cloned"},
+            "backup": {"engine": "kokoro", "id": "af_heart", "speed": 1.0, "style": "warm American woman", "licence": KOKORO}},
+    "tmrw": {"primary": {"engine": "qwen", "id": "tmrw_narr_a", "style": "curious, optimistic man (owner's pick 2026-12-23, sample 37)",
+                         "licence": "Qwen3-TTS-12Hz-1.7B; licence NOT yet verified here - check its Hugging Face model card. Designed voice, not cloned"},
+             "backup": {"engine": "kokoro", "id": "am_michael", "speed": 1.0, "style": "clear American man", "licence": KOKORO}},
+    "orbit": {"primary": None, "backup": None, "rule": "fixed character voices from the crew bible; never switched by the learning engine"},
+    "acorn": {"primary": None, "backup": None, "rule": "fixed character voices for each animal friend; never switched by the learning engine"},
 }
 
 
@@ -78,7 +86,7 @@ def evaluate(brand: str, jobs: list[dict]) -> dict:
     """Compare primary vs backup on our own results; switch only on the evidence rule above."""
     d = load(brand)
     if not d.get("primary"):
-        return {"brand": brand, "decision": "no voice on this channel by rule", "changed": False}
+        return {"brand": brand, "decision": d.get("rule") and f"kept by rule: {d['rule']}" or "no voice on this channel by rule", "changed": False}
     views = {"primary": [], "backup": []}
     vscore = {"primary": [], "backup": []}
     for j in jobs:

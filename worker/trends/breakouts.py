@@ -33,12 +33,20 @@ MILLION = 1_000_000
 THRESHOLD = {"cpf": 250_000}      # industrial videos rarely pass 1M: CanPolymer's library starts at 250K views
 EVERY_DAYS = 3          # a page is re-studied every 3 days (each search costs 100 of the project's free 10,000 daily units)
 PER_RUN = 3             # searches per study; the page's queries are taken in turn so all of them get used
-EXTRA_UNITS = 400       # on top of the daily research cap (worker/trends/research.py), still far below the free quota
+EXTRA_UNITS = 900       # on top of the daily research cap (worker/trends/research.py), still far below the free quota
 QUERIES = {
     "mot": ["stick figure motivation animation", "motivational animation short", "never give up animation", "discipline motivation animation",
             "minimalist motivation short film", "self improvement animation"],
     "cpf": ["plastic injection molding process", "how plastic pellets are made", "plastic resin manufacturing", "plastic recycling factory",
             "blow molding machine", "polypropylene production", "plastic extrusion process"],
+    "lab": ["science explained animation", "how the brain works animation", "weird science facts", "biology explained animation",
+            "physics explained simply", "science experiment explained"],
+    "tmrw": ["future technology explained", "how ai works explained", "future of space travel", "technology that will change the world",
+             "future cities explained", "new energy technology explained"],
+    "orbit": ["space cartoon for kids", "kids space adventure animation", "3d cartoon for kids learning", "solar system song for kids",
+              "rocket cartoon for kids", "planets for kids animation"],
+    "acorn": ["preschool cartoon animals", "toddler learning cartoon", "gentle cartoon for toddlers", "animal friends cartoon for kids",
+              "learning videos for toddlers", "nursery cartoon episode"],
     "ntm": ["dark psychology", "dark psychology tricks", "manipulation tactics", "how to spot a manipulator", "psychology facts manipulation",
             "body language psychology", "social psychology experiment", "dark psychology animation"],
 }
@@ -223,7 +231,7 @@ def thumbs(lib: list[dict], n: int = 10) -> list[str]:
             f"a detectable face in {sum(x['face'] for x in rows)} of {len(rows)}, edge density {m('edges'):.2f} (higher = more text/detail)"]
 
 
-def run(page: str, prof: dict, yt, ask=None, force: bool = False) -> list[str]:
+def run(page: str, prof: dict, yt, ask=None, force: bool = False, search: bool = True) -> list[str]:
     """Every day: refresh the library's numbers and rankings (cheap). Every EVERY_DAYS: new searches + new recipes."""
     from . import research
     if page not in QUERIES:
@@ -231,7 +239,7 @@ def run(page: str, prof: dict, yt, ask=None, force: bool = False) -> list[str]:
     f = _data() / page / "breakouts.json"
     old = _load(f, {})
     bar = THRESHOLD.get(page, MILLION)
-    due = force or not old.get("date") or (date.today() - date.fromisoformat(old["date"])).days >= EVERY_DAYS
+    due = search and (force or not old.get("date") or (date.today() - date.fromisoformat(old["date"])).days >= EVERY_DAYS)
     qs = QUERIES[page]
     start = int(old.get("next_query", 0)) % len(qs)
     lib = {v["url"]: v for v in old.get("library", [])}

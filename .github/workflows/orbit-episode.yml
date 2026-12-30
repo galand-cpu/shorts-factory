@@ -216,8 +216,24 @@ jobs:
           ep = json.load(open('ep/script.json', encoding='utf-8')); up = json.load(open('ep/uploaded.json'))
           h = pathlib.Path('orbit/history.json'); log = json.loads(h.read_text(encoding='utf-8')) if h.exists() else []
           log.append({"date": datetime.date.today().isoformat(), "title": ep['title'], "idea": ep['idea'], "place": ep['place'], "lead": ep['lead'],
-                      "guest": ep['guest']['name'], "gag": ep.get('gag', ''), "editor": ep.get('editor'), "youtube": {k: v['id'] for k, v in up.items()}})
+                      "guest": ep['guest']['name'], "gag": ep.get('gag', ''), "editor": ep.get('editor'), "youtube": {k: v['id'] for k, v in up.items()},
+                      "publish": {k: v.get('publish_at') for k, v in up.items()}})
           h.write_text(json.dumps(log, indent=1, ensure_ascii=False), encoding='utf-8')
           PY
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add orbit/history.json && git commit -q -m "Little Orbit: episode log" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
+      - name: Measure the episode for the daily learning (never blocks)
+        if: always() && hashFiles('ep/uploaded.json') != ''
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          pip install -q numpy opencv-python-headless scenedetect faster-whisper > /dev/null
+          python -m worker.learning.record orbit ep/final.mp4 ep/script.json "$(jq -r .episode.id ep/uploaded.json)"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git stash push -q -u -- data/learning 2>/dev/null || true
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git checkout -q -B learn-log origin/main && git stash apply -q 2>/dev/null || true
+            git add data/learning && git commit -q -m "Little Orbit: episode measured for learning" || exit 0
+            git push -q origin HEAD:main && break
+            sleep $((RANDOM % 20 + 5))
+          done
