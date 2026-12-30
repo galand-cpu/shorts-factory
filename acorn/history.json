@@ -162,5 +162,25 @@
    "wrong": "",
    "fix": "Ensure all interactive counting cards consistently match the items mentioned in the dialogue."
   }
+ },
+ {
+  "for": "2026-12-30 07",
+  "publish_at": "2026-12-30T12:00:00Z",
+  "youtube": "O3bVIkYbSKk",
+  "short": "DkP9byoH3aM",
+  "short_at": "2026-12-30T14:00:00Z",
+  "title": "Puddle and the Toy Train",
+  "lesson": "sharing",
+  "lead": "Puddle",
+  "place": "forest",
+  "editor": {
+   "story": 9.0,
+   "fun": 9.0,
+   "kids": 9.0,
+   "learn": 9.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Ensure Puddle learns to share slightly earlier in the story to keep the mood warm and positive. Keep all character interactions gentle and entirely non-confrontational for the youngest viewers."
+  }
  }
 ]
