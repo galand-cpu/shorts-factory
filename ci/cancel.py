@@ -1,7 +1,8 @@
 """Cancel scheduled (not yet public) videos so they stay PRIVATE - nothing is deleted, and each one can be made public
 again in YouTube Studio. The freed slot is remade by the next run of that channel.
 Run by .github/workflows/cancel-videos.yml:  python -m ci.cancel ntm:VIDEOID acorn:VIDEOID ...
-A video that is already public is refused (owner 2026-12-30: scrap only the unpublished ones)."""
+A video that is already public is refused (owner 2026-12-30: scrap only the unpublished ones).
+Move instead of cancel:  python -m ci.cancel --at 2026-12-31T00:00:00Z ntm:VIDEOID   (owner 2026-12-30: "move it to 7 pm tonight")."""
 from __future__ import annotations
 
 import json
@@ -48,6 +49,41 @@ def _mark_kids(brand: str, vid: str) -> None:
     f.write_text(json.dumps(log, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
+def _move_job(vid: str, at: str) -> None:
+    from zoneinfo import ZoneInfo
+    for p in (ROOT / "output").glob("*/job.json"):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        if j.get("youtube_id") == vid:
+            j["publish_at"] = at
+            for k in ("ig_due", "fb_due"):      # Instagram/Facebook follow the YouTube time
+                if j.get(k):
+                    j[k] = at
+            if j.get("slot"):      # the posting-time learner credits the views to the new hour
+                j["slot"] = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Toronto")).strftime("%H:00")
+            p.write_text(json.dumps(j, indent=2), encoding="utf-8")
+
+
+def move(brand: str, vid: str, at: str) -> str:
+    from googleapiclient.discovery import build
+    from worker import youtube
+    when = datetime.fromisoformat(at.replace("Z", "+00:00"))
+    if when <= datetime.now(timezone.utc):
+        return f"{brand} {vid}: new time {at} is in the past - nothing done"
+    yt = build("youtube", "v3", credentials=youtube._creds(brand), cache_discovery=False)
+    cur = yt.videos().list(part="status,snippet", id=vid).execute().get("items", [])
+    if not cur:
+        return f"{brand} {vid}: not found on this channel - nothing done"
+    st = cur[0]["status"]
+    if st.get("privacyStatus") == "public":
+        return f"{brand} {vid}: already PUBLIC - left alone"
+    if not st.get("publishAt"):
+        return f"{brand} {vid}: not scheduled (cancelled or never scheduled) - left alone"
+    youtube.move_scheduled(vid, brand, at)
+    if brand not in ("acorn", "orbit"):
+        _move_job(vid, at)
+    return f"{brand} {vid}: moved from {st['publishAt']} to {at} ('{cur[0]['snippet']['title'][:60]}')"
+
+
 def cancel(brand: str, vid: str) -> str:
     from googleapiclient.discovery import build
     from worker import youtube
@@ -68,11 +104,13 @@ def cancel(brand: str, vid: str) -> str:
 
 if __name__ == "__main__":
     _extra_logins()
-    bad = 0
-    for arg in " ".join(sys.argv[1:]).replace(",", " ").split():
+    bad, args, at = 0, sys.argv[1:], ""
+    if args[:1] == ["--at"]:
+        at, args = args[1], args[2:]
+    for arg in " ".join(args).replace(",", " ").split():
         brand, _, vid = arg.partition(":")
         try:
-            print(cancel(brand.strip(), vid.strip()), flush=True)
+            print(move(brand.strip(), vid.strip(), at) if at else cancel(brand.strip(), vid.strip()), flush=True)
         except Exception as e:  # noqa: BLE001
             bad += 1
             print(f"{brand} {vid}: FAILED {type(e).__name__}: {str(e)[:200]}", flush=True)

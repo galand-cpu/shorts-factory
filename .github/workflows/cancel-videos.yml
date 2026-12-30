@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       videos: { description: "brand:videoId pairs separated by spaces", required: true }
+      move_to: { description: "optional: MOVE instead of cancel, to this UTC time, e.g. 2026-12-31T00:00:00Z", required: false, default: "" }
 
 permissions:
   contents: write
@@ -37,8 +38,8 @@ jobs:
           printf '%s' "$YT_TOKEN_NTM" > config/secrets/youtube-token-ntm.json
           printf '%s' "$YT_TOKEN_ACORN" > config/secrets/youtube-token-acorn.json
           printf '%s' "$YT_TOKEN_ORBIT" > config/secrets/youtube-token-orbit.json
-      - run: python -m ci.cancel ${{ inputs.videos }}
-        env: { GITHUB_ACTIONS: "true" }
+      - run: python -m ci.cancel ${MOVE_TO:+--at "$MOVE_TO"} $VIDEOS
+        env: { GITHUB_ACTIONS: "true", VIDEOS: "${{ inputs.videos }}", MOVE_TO: "${{ inputs.move_to }}" }
       - name: Save the records
         if: always()
         run: |
