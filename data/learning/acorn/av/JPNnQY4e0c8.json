@@ -1,0 +1,47 @@
+{
+ "measured": {
+  "brand": "acorn",
+  "lufs": -17.2,
+  "true_peak": -1.9,
+  "loudness_range": 4.9,
+  "silence_s": 0,
+  "duration": 569.46,
+  "shots": 33,
+  "avg_shot_s": 17.26,
+  "brightness": 175.2,
+  "contrast": 43.3,
+  "colourfulness": 55.4,
+  "motion": 7.7,
+  "still_share": 0.0,
+  "black_share": 0.0,
+  "words": 1356,
+  "wpm": 144.0,
+  "first_word_s": 0.46,
+  "hook_heard": "Acorn lane pals, Otis and the sleeping seed.",
+  "talk_share": 0.99,
+  "cuts_per_min": 3.4,
+  "missing": []
+ },
+ "scores": {
+  "audio": 7,
+  "pacing": 7,
+  "visual": 10,
+  "voice": 10,
+  "music": 10,
+  "hook": 9.0,
+  "story": 9.5,
+  "originality": 9.0
+ },
+ "why": {
+  "audio": "-17.2 LUFS, peak -1.9 dBFS (target -16..-13 LUFS, peak <= -1)",
+  "pacing": "3.4 cuts/min, average shot 17.26 s",
+  "visual": "contrast 43.3, colourfulness 55.4, still frames 0.0, black frames 0.0",
+  "voice": "144.0 words/min, first word at 0.46 s",
+  "music": "0% of the video is near-silent (music/sound bed coverage)",
+  "hook": "from the 7/10 editor's marks: fun 9.0",
+  "story": "from the 7/10 editor's marks: story 9.0, learn 10.0",
+  "originality": "from the 7/10 editor's marks: characters 9.0"
+ },
+ "overall": 8.9,
+ "no_evidence": []
+}
