@@ -25,7 +25,8 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 # Autopilot brands also need to edit their own videos (cancel a scheduled publish).
 BRAND_SCOPES = {"cpf": SCOPES + ["https://www.googleapis.com/auth/youtube"], "ntm": SCOPES + ["https://www.googleapis.com/auth/youtube"],
                 "mot": SCOPES + ["https://www.googleapis.com/auth/youtube"], "lab": SCOPES + ["https://www.googleapis.com/auth/youtube"],
-                "tmrw": SCOPES + ["https://www.googleapis.com/auth/youtube"]}
+                "tmrw": SCOPES + ["https://www.googleapis.com/auth/youtube"],
+                "acorn": SCOPES + ["https://www.googleapis.com/auth/youtube"], "orbit": SCOPES + ["https://www.googleapis.com/auth/youtube"]}
 CATEGORY = {"lab": "27", "tmrw": "28", "cpf": "28"}      # Education; Science & Technology
 
 
