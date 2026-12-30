@@ -124,3 +124,18 @@ jobs:
             git push -q origin HEAD:main && break
             sleep $((RANDOM % 20 + 5))
           done
+      - name: Measure the episode for the daily learning (never blocks)
+        if: always() && steps.up.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          pip install -q numpy opencv-python-headless scenedetect faster-whisper > /dev/null
+          python -m worker.learning.record acorn ep/episode.mp4 ep/script.json "$(python3 -c "import json;print(json.load(open('ep/uploaded.json'))['id'])")"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git stash push -q -u -- data/learning 2>/dev/null || true
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git checkout -q -B learn-log origin/main && git stash apply -q 2>/dev/null || true
+            git add data/learning && git commit -q -m "Acorn Lane Pals: episode measured for learning" || exit 0
+            git push -q origin HEAD:main && break
+            sleep $((RANDOM % 20 + 5))
+          done

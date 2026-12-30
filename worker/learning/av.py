@@ -15,7 +15,7 @@ import re
 import subprocess
 from pathlib import Path
 
-VOICED = {"ntm", "cpf", "lab", "tmrw"}          # Unstoppable Steps has no voice by rule (one person, no narration)
+VOICED = {"ntm", "cpf", "lab", "tmrw", "orbit", "acorn"}          # Unstoppable Steps has no voice by rule (one person, no narration)
 _ASR = None
 
 
@@ -151,13 +151,14 @@ def score(m: dict, script: dict | None = None, brand: str = "") -> dict:
         s["visual"] = vis
         why["visual"] = f"contrast {m['contrast']}, colourfulness {m.get('colourfulness')}, still frames {m.get('still_share')}, black frames {m.get('black_share')}"
     if brand in VOICED and m.get("wpm"):
-        s["voice"] = min(_band(m["wpm"], (140, 185), (120, 205)), 10 if (m.get("first_word_s") or 0) <= 1.0 else 6)
+        good, ok = ((100, 150), (80, 170)) if brand in ("orbit", "acorn") else ((140, 185), (120, 205))      # kids shows speak slower
+        s["voice"] = min(_band(m["wpm"], good, ok), 10 if (m.get("first_word_s") or 0) <= (15.0 if brand in ("orbit", "acorn") else 1.0) else 6)
         why["voice"] = f"{m['wpm']} words/min, first word at {m.get('first_word_s')} s"
     if m.get("silence_s") is not None and m.get("duration"):
         share = m["silence_s"] / m["duration"]
         s["music"] = 10 if share < .05 else 7 if share < .15 else 4
         why["music"] = f"{share:.0%} of the video is near-silent (music/sound bed coverage)"
-    for dim, keys in (("hook", ("hook", "send")), ("story", ("turn", "story", "fits", "teaches")), ("originality", ("fresh",))):
+    for dim, keys in (("hook", ("hook", "send", "fun")), ("story", ("turn", "story", "fits", "teaches", "learn")), ("originality", ("fresh", "characters"))):
         vals = [ed[k] for k in keys if isinstance(ed.get(k), (int, float))]
         if vals:
             s[dim] = round(sum(vals) / len(vals), 1)

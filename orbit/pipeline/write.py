@@ -145,9 +145,16 @@ def _working() -> str:
     try:
         sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
         from worker.trends import learn
-        return learn.lessons_text("orbit")
+        out = learn.lessons_text("orbit")
     except Exception:  # noqa: BLE001
-        return ""
+        out = ""
+    try:      # the channel's learned production profile + the niche's top-video formats (worker/learning, daily)
+        from worker.learning import profile
+        from worker.trends import breakouts
+        out += breakouts.text("orbit") + profile.text("orbit")
+    except Exception:  # noqa: BLE001
+        pass
+    return out
 
 
 def plan_prompt(p: dict, note: str = "") -> str:

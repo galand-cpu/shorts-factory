@@ -25,8 +25,24 @@ sys.path.insert(0, str(ROOT))
 from worker.learning import profile, voice  # noqa: E402
 
 DATA = ROOT / "data" / "learning"
-BRANDS = ("ntm", "mot", "cpf")
-NAMES = {"ntm": "Notice the Mind", "mot": "Unstoppable Steps", "cpf": "CanPolymer"}
+BRANDS = ("ntm", "mot", "cpf", "lab", "tmrw", "orbit", "acorn")
+NAMES = {"ntm": "Notice the Mind", "mot": "Unstoppable Steps", "cpf": "CanPolymer", "lab": "The Mind Lab", "tmrw": "Tomorrow Explained",
+         "orbit": "Little Orbit", "acorn": "Acorn Lane Pals"}
+KIDS = {"orbit", "acorn"}        # made in their own workflows; their records are orbit/history.json and acorn/history.json
+STUDY_HERE = ("lab", "tmrw", "orbit", "acorn")      # their top-video study runs here (the others run it inside the daily research)
+NEW_STUDIES_PER_DAY = 2        # full searches (300 free units each) for at most 2 of them a day; the rest only refresh (1-4 units)
+
+
+def due_studies() -> set:
+    """The (at most) NEW_STUDIES_PER_DAY channels whose top-video study is oldest, so the shared free quota stays small."""
+    from worker.trends import breakouts
+    age = {}
+    for b in STUDY_HERE:
+        d = _load(ROOT / "data" / "research" / b / "breakouts.json", {}).get("date")
+        days = (date.today() - date.fromisoformat(d)).days if d else 999
+        if days >= breakouts.EVERY_DAYS:
+            age[b] = days
+    return set(sorted(age, key=lambda b: -age[b])[:NEW_STUDIES_PER_DAY])
 MIN_OWN = 6            # own videos with 72-hour views needed before "what worked for us" rules
 LIFT = 1.3             # the better half must get 1.3x the views
 MOOD = {"tense": "Suspense", "warm": "Emotional", "playful": "Curiosity", "calm": "Calm", "dramatic": "Dramatic", "cinematic": "Cinematic",
@@ -40,7 +56,27 @@ def _load(f: Path, default):
         return default
 
 
+def kids_videos(brand: str) -> list[dict]:
+    out = []
+    for h in _load(ROOT / brand / "history.json", []):
+        if brand == "acorn":
+            pairs = [("episode", h.get("youtube"), h.get("publish_at")), ("short", h.get("short"), h.get("short_at"))]
+        else:
+            pairs = [(k, v, (h.get("publish") or {}).get(k)) for k, v in (h.get("youtube") or {}).items()]
+        for kind, vid, at in pairs:
+            if not vid:
+                continue
+            j = {"youtube_id": vid, "publish_at": at, "title": h.get("title", ""), "kind": kind, "music": "playful"}
+            av = _load(DATA / brand / "av" / f"{vid}.json", None)
+            if av:
+                j["av"] = av
+            out.append(j)
+    return out
+
+
 def own_videos(brand: str) -> list[dict]:
+    if brand in KIDS:
+        return kids_videos(brand)
     out = []
     for p in sorted((ROOT / "output").glob(f"*-{brand}/job.json")):
         j = _load(p, {})
@@ -189,7 +225,16 @@ def creators_new(brand: str, top: dict) -> list[str]:
     return new
 
 
-def cycle(brand: str, yt=None) -> dict:
+def cycle(brand: str, yt=None, ask=None, study: bool = False) -> dict:
+    if brand in STUDY_HERE:
+        try:
+            from worker.trends import breakouts, research
+            have = (ROOT / "data" / "research" / brand / "breakouts.json").exists()
+            lines = breakouts.run(brand, {}, yt or research.youtube_client(), ask, search=study) if (study or have) else ["top-video study: waiting for its turn (2 new channels a day)"]
+            for line in lines:
+                print(f"learning {brand}: {line}", flush=True)
+        except Exception as e:  # noqa: BLE001 - yesterday's study stays
+            print(f"learning {brand}: top-video study skipped ({type(e).__name__}: {str(e)[:120]})", flush=True)
     mine = own_videos(brand)
     try:
         fetch_views(brand, mine, yt)
@@ -240,6 +285,11 @@ def report(results: list[dict]) -> Path:
         L += ["", "**Rules applied to upcoming videos:**"] + [f"- {x['rule']} _(evidence: {x['evidence']})_" for x in p["learned"]] + \
              (["- none learned yet"] if not p["learned"] else [])
         L += ["", "**Tested next:** rules added today are checked against our 72-hour views once 6+ new videos have them; a rule the data stops supporting is retired.", ""]
+    L += ["## When today's changes take effect (Toronto time)",
+          "- This report and the profiles are saved at about 6:45 AM, right after the daily research.",
+          "- Notice the Mind, Unstoppable Steps, CanPolymer, The Mind Lab, Tomorrow Explained: from the 8:23 AM factory run onward (every 2 hours).",
+          "- Little Orbit: from the 11:05 AM episode run. Acorn Lane Pals: from the 7:40 PM run (tomorrow's three episodes).",
+          "- Videos already made or scheduled are never changed; new rules show on videos written after the report.", ""]
     L += ["## Limits (honest)",
           "- Other creators' videos are not downloaded, so their voices, music and animation are not analysed frame by frame or by ear (YouTube/Instagram forbid it). "
           "What is measured for them: views, growth, engagement, audience size, length, titles and public thumbnails.",
@@ -251,11 +301,15 @@ def report(results: list[dict]) -> Path:
     return f
 
 
-def run_all(brands=BRANDS) -> Path:
+def run_all(brands=BRANDS, ask=None) -> Path:
     res = []
+    try:
+        study = due_studies()
+    except Exception:  # noqa: BLE001
+        study = set()
     for b in brands:
         try:
-            res.append(cycle(b))
+            res.append(cycle(b, ask=ask, study=b in study))
         except Exception as e:  # noqa: BLE001 - one channel failing never stops the others
             print(f"learning {b} failed: {type(e).__name__}: {e}", flush=True)
     f = report(res)

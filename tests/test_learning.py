@@ -5,6 +5,7 @@ import json
 import subprocess
 import sys
 import tempfile
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -71,5 +72,36 @@ assert not writer.same_opening("mot", "Why do liars smile right after they lie t
 f = daily.report([{"brand": "mot", "top": {}, "profile": profile.load("mot"), "own": 0, "measured": 0, "with_views": 0, "scores": {}, "voice": voice.evaluate("mot", []),
                    "music": [], "new_creators": [], "changes": []}])
 t = f.read_text(encoding="utf-8")
-assert "## Unstoppable Steps" in t and "## Limits (honest)" in t and "no voice on this channel by rule" in t
+assert "## Unstoppable Steps" in t and "## Limits (honest)" in t and "kept by rule: no voice" in t
 print("learning engine ok")
+
+# 7. every channel is in the learning cycle; kids casts and Unstoppable Steps never get a voice switch
+assert set(daily.BRANDS) == {"ntm", "mot", "cpf", "lab", "tmrw", "orbit", "acorn"}
+for b in daily.BRANDS:
+    assert profile.FIXED.get(b), f"{b} has the owner's fixed rules"
+assert voice.load("lab")["primary"]["id"] == "lab_narr_a" and voice.load("tmrw")["backup"]["id"] == "am_michael"
+assert "kept by rule" in voice.evaluate("acorn", [])["decision"] and voice.evaluate("orbit", [])["changed"] is False
+from worker.trends import breakouts  # noqa: E402
+assert all(b in breakouts.QUERIES for b in daily.BRANDS)
+assert av.score({"wpm": 120, "first_word_s": 2.0}, {}, "acorn")["scores"]["voice"] == 10, "kids shows speak slower"
+assert av.score({"wpm": 120, "first_word_s": 2.0}, {}, "ntm")["scores"]["voice"] < 10
+
+# 8. kids records come from the shows' own logs, with their measured scores
+root = tmp / "repo"
+(root / "acorn").mkdir(parents=True)
+(root / "acorn" / "history.json").write_text(json.dumps([{"youtube": "A1", "publish_at": "2026-12-01T12:00:00Z", "short": "S1", "short_at": "2026-12-01T14:00:00Z", "title": "Ep"}]))
+(root / "orbit").mkdir()
+(root / "orbit" / "history.json").write_text(json.dumps([{"title": "Ob", "youtube": {"episode": "O1", "game": "O2"}, "publish": {"episode": "2026-12-02T22:00:00Z"}}]))
+(daily.DATA / "acorn" / "av").mkdir(parents=True)
+(daily.DATA / "acorn" / "av" / "A1.json").write_text(json.dumps({"overall": 8.1, "scores": {"audio": 10}, "measured": {}}))
+daily.ROOT = root
+k = daily.own_videos("acorn")
+assert [x["youtube_id"] for x in k] == ["A1", "S1"] and k[0]["av"]["overall"] == 8.1
+assert [x["youtube_id"] for x in daily.own_videos("orbit")] == ["O1", "O2"]
+
+# 9. at most 2 new-channel studies a day, oldest first
+(root / "data" / "research" / "lab").mkdir(parents=True)
+(root / "data" / "research" / "lab" / "breakouts.json").write_text(json.dumps({"date": date.today().isoformat()}))
+d = daily.due_studies()
+assert len(d) == 2 and "lab" not in d
+print("all channels ok")
