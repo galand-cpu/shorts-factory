@@ -197,6 +197,15 @@ def grade(r: dict) -> dict:
             "summary": f"look and sound {g}/10 ({', '.join(f'{k} {v}' for k, v in got.items())})" + ("" if ok else " - FAILED: " + ("; ".join(faults) or f"below {PASS_MARK}/10"))}
 
 
+def passed_file(f: Path) -> tuple[bool, str]:
+    """For the uploaders: was this video's saved grade a pass? No grade file = not graded = not uploaded."""
+    try:
+        ls = json.loads(Path(f).read_text(encoding="utf-8")).get("look_sound") or {}
+    except Exception:  # noqa: BLE001
+        return False, f"no look-and-sound grade found ({Path(f).name})"
+    return bool(ls.get("passed")), ls.get("summary", "")
+
+
 def inspect(video: Path, script_path: Path | None, brand: str, out: Path) -> dict:
     """Measure + score one finished video and save av.json beside it."""
     m = measure(video, brand)
