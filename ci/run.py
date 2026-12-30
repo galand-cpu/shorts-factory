@@ -650,6 +650,29 @@ def set_aside_off_topic(stock: list[Path]) -> list[Path]:
     return out
 
 
+def set_aside_not_solo(stock: list[Path]) -> list[Path]:
+    """Owner 2026-12-29 (Unstoppable Steps): one person only. Films stocked before that rule can still show a second
+    person (split, candle, run); they are kept in topics/retired/mot-not-solo (never deleted) and never posted.
+    Found 2026-12-30: 'Scrolling vs Skipping' (split screen, a second figure) went out from the old stock."""
+    from worker import film
+    keep = ROOT / "topics" / "retired" / "mot-not-solo"
+    out = []
+    for f in stock:
+        try:
+            x = json.loads(f.read_text(encoding="utf-8"))
+            i = x.get("ingredients") or {}
+            scene = i.get("place") or i.get("shape") or x.get("scene") or ""
+        except Exception:  # noqa: BLE001 - an unreadable file is left alone
+            out.append(f); continue
+        if scene in film.NOT_SOLO:
+            keep.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(f), str(keep / f.name))
+            log(f"MOT film {f.name} set aside (scene '{scene}' has a second person; one person only)")
+        else:
+            out.append(f)
+    return out
+
+
 def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     """Write, voice, render and check one episode. Returns the finished job; nothing is uploaded here."""
     from ci import voice_lab
@@ -657,6 +680,8 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
     stock = sorted((STORY_STOCK / brand).glob("*.json"))
     if brand == "ntm":
         stock = set_aside_off_topic(stock)
+    if brand == "mot":
+        stock = set_aside_not_solo(stock)
     if ready:
         s = ready
     elif stock and fmt != "long":      # the pile holds Shorts only; a long video is always written fresh (bug 2026-12-22: a 33 s Short went out as the long video), so an AI outage today doesn't matter; the one least like the last videos goes first
