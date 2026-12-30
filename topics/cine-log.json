@@ -3778,34 +3778,34 @@
 ]
 },
 {
-"brand": "cpf",
-"slug": "how-to-store-polyethylene-resin-and-prevent-degradation",
+"brand": "lab",
+"slug": "why-21-days-to-build-a-habit-is-a-lie",
 "cam": [
-"crane_down",
-"crane_up",
-"zoom_in",
 "crash",
-"crane_up",
+"dolly_in",
+"push_detail",
+"dolly_in",
 "zoom_in",
-"crane_up",
+"dolly_in",
 "zoom_in",
-"crane_up",
+"tilt_up",
+"dolly_in",
 "zoom_in",
-"dolly_out",
-"crane_up"
+"pull_reveal",
+"dolly_out"
 ],
 "tr": [
 "wipe",
-"cut",
-"smash",
+"whip",
 "wipe",
-"cut",
+"whip",
 "wipe",
-"cut",
+"whip",
+"zoom",
 "wipe",
-"cut",
+"whip",
 "dissolve",
-"iris"
+"zoom"
 ]
 }
 ]
