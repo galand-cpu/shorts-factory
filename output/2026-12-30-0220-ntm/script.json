@@ -1,0 +1,366 @@
+{
+  "title": "45 Questions To Make Strangers Like You",
+  "description": "Small talk keeps distance. Personal questions build closeness. Learn the specific exchange strategy from Ziegler and Aron that transforms strangers into friends in under an hour.",
+  "tags": [
+    "psychology",
+    "social skills",
+    "arson36",
+    "intimacy",
+    "close talk"
+  ],
+  "hook": "45 Questions Turn Strangers Into Friends",
+  "plot": "You sit on a bus and wonder if two strangers making small talk will click, only to learn that mutual self-disclosure via 45 specific questions creates rapid intimacy better than chat.",
+  "people": {
+    "a": {
+      "name": "You",
+      "voice": "ntm_him",
+      "hair": "short",
+      "hair_color": 0,
+      "skin": 2,
+      "top": "blue",
+      "outfit": "hoodie",
+      "glasses": false,
+      "beard": false
+    },
+    "b": {
+      "name": "Stranger",
+      "voice": "ntm_her",
+      "hair": "bun",
+      "hair_color": 1,
+      "skin": 3,
+      "top": "orange",
+      "outfit": "plain",
+      "glasses": true,
+      "beard": false
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "When you sit next to a stranger, two options exist.",
+      "how": "calm, observational",
+      "pause": 1.3,
+      "view": "quiz",
+      "place": "bus",
+      "items": [
+        "Make small talk",
+        "Ask personal questions"
+      ],
+      "big": "Closeness by questions?",
+      "faces": {},
+      "pick": 0
+    },
+    {
+      "who": "narr",
+      "text": "Choose. Which creates real closeness fast?",
+      "how": "neutral, inviting",
+      "pause": 1.3,
+      "view": "quiz",
+      "place": "bus",
+      "items": [
+        "Make small talk",
+        "Ask personal questions"
+      ],
+      "big": "Closeness by questions?",
+      "pick": 0,
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Weather? Traffic? Definitely small talk.",
+      "how": "confident, defensive",
+      "pause": 0.4,
+      "view": "two",
+      "place": "bus",
+      "faces": {
+        "a": "smug",
+        "b": "bored"
+      },
+      "items": []
+    },
+    {
+      "who": "narr",
+      "text": "Most pick small talk. But that keeps distance safe.",
+      "how": "dry, correcting",
+      "pause": 0.5,
+      "view": "quiz",
+      "place": "bus",
+      "items": [
+        "Make small talk",
+        "Ask personal questions"
+      ],
+      "big": "Closeness by questions?",
+      "pick": 2,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In one study, pairs did 45 mutual self-disclosure questions.",
+      "how": "factual, steady",
+      "pause": 0.5,
+      "view": "cards",
+      "place": "bus",
+      "items": [
+        "45 questions",
+        "Turns taken",
+        "Personal topics"
+      ],
+      "big": "Study",
+      "faces": {
+        "brain": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Questions start light. They end with deep fears.",
+      "how": "informative, gentle",
+      "pause": 0.4,
+      "view": "head",
+      "place": "control",
+      "items": [
+        "Opinions",
+        "Fears",
+        "Regrets"
+      ],
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Minds mirror each other. Empathy builds through shared vulnerability.",
+      "how": "warm, explanatory",
+      "pause": 0.5,
+      "view": "head",
+      "place": "control",
+      "items": [
+        "Mirror",
+        "Empathy",
+        "Trust"
+      ],
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Whoa. Vulnerability is the cheat code.",
+      "how": "excited, dramatic",
+      "pause": 0.3,
+      "view": "brain",
+      "place": "control",
+      "faces": {
+        "brain": "smug"
+      },
+      "hat": "crown",
+      "items": []
+    },
+    {
+      "who": "narr",
+      "text": "After 45 minutes, they felt closer than the small talk pairs.",
+      "how": "conclusive, clear",
+      "pause": 0.6,
+      "view": "cards",
+      "place": "bus",
+      "items": [
+        "45 mins",
+        "Deep talk",
+        "High bond"
+      ],
+      "big": "Result",
+      "faces": {
+        "brain": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "So next bus ride, skip the weather forecast.",
+      "how": "advisory, gentle",
+      "pause": 0.3,
+      "view": "split",
+      "place": "bus",
+      "place2": "bus",
+      "items": [
+        "Weather",
+        "History"
+      ],
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Ask one question that requires a real answer.",
+      "how": "direct, kind",
+      "pause": 0.4,
+      "view": "check",
+      "place": "bus",
+      "big": "Action",
+      "items": [
+        "x: How was your day",
+        "ok: What scares you most"
+      ],
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I am now terrified of humans.",
+      "how": "panicked, funny",
+      "pause": 0.8,
+      "view": "end",
+      "place": "bus",
+      "prop": "phone",
+      "faces": {},
+      "items": []
+    }
+  ],
+  "slug": "45-questions-to-make-strangers-like-you",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 7,
+    "pictures": 8,
+    "fix": "Add a line naming the phenomenon (e.g., “the 45‑question self‑disclosure effect”) and tighten the opening to a single punchy sentence that states the result instantly."
+  },
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 3,
+  "ingredients": {
+    "format": "guess",
+    "lesson": "36-questions",
+    "shape": "DETECTIVE: the brain investigates a harmless clue and accuses the wrong person.",
+    "opener": "start with 'When you...' and a moment everybody knows",
+    "cast": "a couple on a third date",
+    "place": "bus"
+  },
+  "lesson": {
+    "id": "36-questions",
+    "name": "Closeness by questions",
+    "fact": "Strangers who took turns answering gradually more personal questions felt much closer after 45 minutes than pairs who made small talk.",
+    "source": "Aron et al. 1997",
+    "cat": "interpersonal"
+  },
+  "summary": "You sit on a bus and wonder if two strangers making small talk will click, only to learn that mutual self-disclosure via 45 specific questions creates rapid intimacy better than chat.",
+  "sources": [
+    "Aron et al. 1997"
+  ],
+  "writer_tries": 1,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    }
+  ]
+}

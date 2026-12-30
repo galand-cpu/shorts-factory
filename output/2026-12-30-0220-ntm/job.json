@@ -1,0 +1,49 @@
+{
+  "job_id": "2026-12-30-0220-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "D6FADA",
+  "created": "2026-12-30T02:20:13",
+  "given_script": true,
+  "ideaId": "story-45-questions-to-make-strangers-like-you",
+  "updated": "2026-12-30T02:46:10",
+  "title": "45 Questions To Make Strangers Like You",
+  "summary": "You sit on a bus and wonder if two strangers making small talk will click, only to learn that mutual self-disclosure via 45 specific questions creates rapid intimacy better than chat.",
+  "sources": [
+    "Aron et al. 1997"
+  ],
+  "slug": "45-questions-to-make-strangers-like-you",
+  "voice_engine": "qwen",
+  "shots": 12,
+  "shot_change": 33.4,
+  "kind": "story",
+  "plot": "You sit on a bus and wonder if two strangers making small talk will click, only to learn that mutual self-disclosure via 45 specific questions creates rapid intimacy better than chat.",
+  "duration_s": 51.0,
+  "lufs": -14.1,
+  "av": {
+    "overall": 8.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 7,
+      "music": 10,
+      "hook": 8.0
+    }
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "R8EkDsVdl5U",
+  "youtube_url": "https://youtube.com/shorts/R8EkDsVdl5U",
+  "privacy": "private",
+  "publish_at": "2026-12-30T13:00:00Z",
+  "ig_due": "2026-12-30T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-30T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52691474331"
+}

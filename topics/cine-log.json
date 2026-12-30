@@ -3807,36 +3807,32 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-you-really-procrastinate-it-s-not-time-management",
+"brand": "ntm",
+"slug": "45-questions-to-make-strangers-like-you",
 "cam": [
+"crane_down",
+"crane_down",
+"handheld",
+"crane_up",
+"truck",
+"crane_up",
+"crane_up",
+"truck",
+"dolly_in",
+"crane_up",
 "pull_reveal",
-"dolly_in",
-"push_detail",
-"dolly_in",
-"crash",
-"dolly_in",
-"zoom_in",
-"dolly_in",
-"push_detail",
-"dolly_in",
-"push_detail",
-"dolly_out",
-"crane_up"
+"drift"
 ],
 "tr": [
+"slide",
 "wipe",
-"whip",
+"zoom",
+"slide",
+"zoom",
 "wipe",
-"flash",
-"wipe",
-"whip",
-"wipe",
-"whip",
-"wipe",
-"whip",
+"slide",
 "dissolve",
-"zoom"
+"slide"
 ]
 }
 ]
