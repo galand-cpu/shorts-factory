@@ -78,9 +78,9 @@ def own_videos(brand: str) -> list[dict]:
     if brand in KIDS:
         return kids_videos(brand)
     out = []
-    for p in sorted((ROOT / "output").glob(f"*-{brand}/job.json")):
+    for p in sorted((ROOT / "output").glob("*/job.json")):      # by the brand inside the job: CanPolymer's folders have no -cpf suffix
         j = _load(p, {})
-        if not j.get("youtube_id") or j.get("cancelled") or j.get("status") == "rejected":
+        if j.get("brand") != brand or not j.get("youtube_id") or j.get("cancelled") or j.get("status") == "rejected":
             continue
         av = _load(p.parent / "av.json", None)
         sc = _load(p.parent / "script.json", {})
@@ -95,6 +95,8 @@ def own_videos(brand: str) -> list[dict]:
 def _music_of(brand: str, sc: dict) -> str:
     if brand == "mot":
         return "film"
+    if sc.get("music"):          # the explainers (lab, tmrw, cpf) save their mood in the script
+        return sc["music"]
     try:
         from worker import writer
         f = next((x for x in writer.FORMATS.get(brand, []) if x["id"] == (sc.get("ingredients") or {}).get("format")), None)
