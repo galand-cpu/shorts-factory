@@ -26,12 +26,13 @@
   "youtube_id": "WO8f3GSs6s4",
   "youtube_url": "https://youtube.com/shorts/WO8f3GSs6s4",
   "privacy": "private",
-  "publish_at": "2026-12-30T13:00:00Z",
+  "publish_at": "",
   "ig_due": "2026-12-30T13:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "cancelled",
   "ig_tries": 0,
   "fb_due": "2026-12-30T13:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "cancelled",
   "fb_tries": 0,
-  "media_run": "52529854122"
+  "media_run": "52529854122",
+  "cancelled": true
 }

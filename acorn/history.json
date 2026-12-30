@@ -137,6 +137,10 @@
    "characters": 8.0,
    "wrong": "",
    "fix": "Remove the 'crack' card; it implies a scary sound. Change 'blue striped wings' to 'colorful wings' to avoid specific visual mismatch."
-  }
+  },
+  "cancelled": [
+   "9zKsgoV-nFM",
+   "aE3dejtueLc"
+  ]
  }
 ]
