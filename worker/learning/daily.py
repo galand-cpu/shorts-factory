@@ -194,12 +194,24 @@ def weaknesses(brand: str, mine: list[dict]) -> tuple[list[dict], dict]:
             if v is not None:
                 dims.setdefault(k, []).append(v)
     avg = {k: round(statistics.mean(v), 1) for k, v in dims.items()}
-    fixes = {"audio": "master to -16..-13 LUFS with the true peak at or below -1 dBFS", "pacing": "change the shot or camera more often",
-             "visual": "raise contrast and avoid long still or black stretches", "voice": "keep narration at 140-185 words/min and start speaking within the first second",
-             "music": "keep a music or sound bed under the whole video", "hook": "open with a sharper first line about the viewer", "story": "build a clearer turn",
-             "originality": "use a fresher angle"}
-    rules = [{"kind": "fix", "rule": f"Fix {k}: it has averaged {v}/10 on our last {len(dims[k])} videos - {fixes.get(k, 'improve it')}.", "evidence": "worker/learning/av.py scores"}
-             for k, v in sorted(avg.items(), key=lambda x: x[1]) if v < 7][:2]
+    for a in recent:      # the owner's three bars (2026-12-30): script, visuals, sound - each 7/10 or more on every video
+        for k, v in ((a.get("look_sound") or {}).get("bars") or {}).items():
+            dims.setdefault("bar:" + k, []).append(v)
+    avg = {k: round(statistics.mean(v), 1) for k, v in dims.items()}
+    fixes = {"audio": "master to -16..-13 LUFS with the true peak at or below -1 dBFS",
+             "pacing": "give every line its own new picture and change the shot or camera at least every 2-3 seconds",
+             "visual": "raise contrast, fill the frame and never hold a still or black picture for long",
+             "voice": "keep narration at 140-185 words/min (kids shows 100-150) and start speaking within the first second",
+             "music": "keep a music or sound bed under the whole video, with no silent gaps",
+             "hook": "open with a sharper first line about the viewer", "story": "build a clearer turn", "originality": "use a fresher angle",
+             "bar:script": "the editor's lowest mark decides it - fix that mark first: a sharper hook, one clear surprising idea, a real turn and an ending people reply to"}
+    # owner: "the goal is for every video to be an 11/10" - anything under 9 gets a fix; under 7 is urgent (it would fail)
+    rules = [{"kind": "fix", "rule": (f"URGENT - fix {k}: {v}/10 on our last {len(dims[k])} videos is under the 7/10 minimum; {fixes.get(k, 'improve it')}." if v < 7 else
+                                      f"Raise {k} towards 10+: {v}/10 on our last {len(dims[k])} videos; {fixes.get(k, 'improve it')}."),
+              "evidence": "worker/learning/av.py scores"}
+             for k, v in sorted(avg.items(), key=lambda x: x[1]) if (k == "bar:script" or not k.startswith("bar:")) and v < 9][:3]
+    for r in rules:
+        r["rule"] = r["rule"].replace("bar:script", "the script")
     return rules, avg
 
 

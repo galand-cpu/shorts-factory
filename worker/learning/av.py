@@ -50,6 +50,11 @@ def scenes(video: Path) -> dict:
     return {"shots": max(1, len(sl)), "avg_shot_s": round(sum(lens) / len(lens), 2) if lens else None}
 
 
+CHANGE_AT = 12      # mean pixel change (0-255) that makes a new picture. Checked 2026-12-30 against contact sheets: the Mind
+                    # Lab Short changes picture every ~3 s on one paper background - 0 hard cuts, 18.7 changes/min at 12 (the
+                    # strictest of 4/6/8/12 tried, so the score is not inflated)
+
+
 def frames(video: Path, every_s: float = 0.5) -> dict:
     import cv2
     import numpy as np
@@ -57,6 +62,7 @@ def frames(video: Path, every_s: float = 0.5) -> dict:
     fps = cap.get(cv2.CAP_PROP_FPS) or 30
     step = max(1, int(fps * every_s))
     bright, contrast, colour, motion, black, prev, i = [], [], [], [], 0, None, 0
+    ref, changes = None, 0      # new pictures, including ones animated in on the same background (no hard cut)
     while True:
         ok = cap.grab()
         if not ok:
@@ -76,6 +82,10 @@ def frames(video: Path, every_s: float = 0.5) -> dict:
             if prev is not None:
                 motion.append(float(np.abs(g - prev).mean()))
             prev = g
+            if ref is None:
+                ref = g
+            elif float(np.abs(g - ref).mean()) > CHANGE_AT:
+                changes, ref = changes + 1, g
         i += 1
     cap.release()
     if not bright:
@@ -83,7 +93,8 @@ def frames(video: Path, every_s: float = 0.5) -> dict:
     n = len(bright)
     return {"brightness": round(float(np.mean(bright)), 1) if bright else None, "contrast": round(float(np.mean(contrast)), 1) if contrast else None,
             "colourfulness": round(float(np.mean(colour)), 1) if colour else None, "motion": round(float(np.mean(motion)), 2) if motion else None,
-            "still_share": round(sum(m < 0.4 for m in motion) / max(1, len(motion)), 2) if motion else None, "black_share": round(black / n, 2)}
+            "still_share": round(sum(m < 0.4 for m in motion) / max(1, len(motion)), 2) if motion else None, "black_share": round(black / n, 2),
+            "changes_per_min": round(changes / (n * every_s) * 60, 1)}
 
 
 def speech(video: Path) -> dict:
@@ -143,9 +154,10 @@ def score(m: dict, script: dict | None = None, brand: str = "") -> dict:
     if brand == "mot" and m.get("still_share") is not None:      # one continuous camera by design: pacing = movement, not cuts
         s["pacing"] = 10 if m["still_share"] < .25 else 7 if m["still_share"] < .45 else 4
         why["pacing"] = f"continuous camera; {m['still_share']:.0%} of moments are nearly still (motion {m.get('motion')})"
-    elif m.get("cuts_per_min") is not None:
-        s["pacing"] = _band(m["cuts_per_min"], (4, 14) if long else (6, 30), (2, 20) if long else (3, 40))
-        why["pacing"] = f"{m['cuts_per_min']} cuts/min, average shot {m.get('avg_shot_s')} s"
+    elif m.get("cuts_per_min") is not None or m.get("changes_per_min") is not None:
+        rate = max(m.get("cuts_per_min") or 0, m.get("changes_per_min") or 0)      # hard cuts or pictures animated in
+        s["pacing"] = _band(rate, (4, 14) if long else (6, 30), (2, 20) if long else (3, 40))
+        why["pacing"] = f"{rate} new pictures/min ({m.get('cuts_per_min')} hard cuts/min, {m.get('changes_per_min')} picture changes/min)"
     if m.get("contrast") is not None:
         vis = min(_band(m["contrast"], (35, 90), (22, 110)), 10 if (m.get("black_share") or 0) < .15 else 5,
                   10 if (m.get("still_share") or 0) < .5 else 6)
@@ -174,6 +186,18 @@ PASS_MARK = 7.0                                                    # the same 7/
 FAULT_AT = {"audio": 4, "visual": 5, "music": 4, "voice": 4}       # at or below = a real fault, whatever the average
 
 
+VISUALS, SOUND = ("visual", "pacing"), ("audio", "music", "voice")      # the owner's three bars: script, visuals, sound
+
+
+def script_mark(script: dict | None) -> float | None:
+    """The script's mark from the 7/10 editor that approved it: its LOWEST mark (a single number for the explainers)."""
+    ed = (script or {}).get("editor")
+    if isinstance(ed, (int, float)):
+        return float(ed)
+    vals = [v for v in (ed or {}).values() if isinstance(v, (int, float))] if isinstance(ed, dict) else []
+    return float(min(vals)) if vals else None
+
+
 def grade(r: dict) -> dict:
     """Owner 2026-12-30: "i also what the videos to be grade on how they look and sound". Pass = the look-and-sound
     average is 7/10 or more AND none of: sound far too quiet/loud or clipping, black or washed-out picture, long
@@ -189,12 +213,22 @@ def grade(r: dict) -> dict:
         miss = ", ".join((r.get("measured") or {}).get("missing") or []) or "no measurement"
         return {"grade": None, "passed": False, "faults": [f"could not be measured: {miss[:200]}"], "parts": {},
                 "summary": f"look and sound NOT GRADED - FAILED: could not be measured ({miss[:200]})"}
-    g = round(sum(got.values()) / len(got), 1)
     faults = [f"{k} {got[k]}/10: {why.get(k, '')}" for k, lim in FAULT_AT.items() if k in got and got[k] <= lim]
     faults += [f"{k} could not be measured" for k in unmeasured]
-    ok = g >= PASS_MARK and not faults
-    return {"grade": g, "passed": ok, "faults": faults, "parts": got,
-            "summary": f"look and sound {g}/10 ({', '.join(f'{k} {v}' for k, v in got.items())})" + ("" if ok else " - FAILED: " + ("; ".join(faults) or f"below {PASS_MARK}/10"))}
+    # owner 2026-12-30: "i need both scripted and visuals and sound to be at least a 7/10" - three bars, each on its own
+    bars = {"visuals": [got[k] for k in VISUALS if k in got], "sound": [got[k] for k in SOUND if k in got]}
+    bars = {k: round(sum(v) / len(v), 1) for k, v in bars.items() if v}
+    if r.get("script") is not None:
+        bars = {"script": round(float(r["script"]), 1), **bars}
+    elif "script" in r:      # every channel's editor marks its scripts: no mark means it was never checked
+        faults.append("script has no editor mark")
+    faults += [f"{k} could not be measured" for k in ("visuals", "sound") if k not in bars]
+    faults += [f"{k} {v}/10 is below {PASS_MARK}/10" for k, v in bars.items() if v < PASS_MARK]
+    g = round(sum(bars.values()) / len(bars), 1) if bars else round(sum(got.values()) / len(got), 1)
+    ok = not faults
+    detail = ", ".join(f"{k} {v}" for k, v in got.items())
+    return {"grade": g, "passed": ok, "faults": faults, "parts": got, "bars": bars,
+            "summary": " | ".join(f"{k} {v}/10" for k, v in bars.items()) + f" ({detail})" + ("" if ok else " - FAILED: " + "; ".join(faults))}
 
 
 def passed_file(f: Path) -> tuple[bool, str]:
@@ -210,7 +244,7 @@ def inspect(video: Path, script_path: Path | None, brand: str, out: Path) -> dic
     """Measure + score one finished video and save av.json beside it."""
     m = measure(video, brand)
     sc = json.loads(script_path.read_text(encoding="utf-8")) if script_path and script_path.exists() else {}
-    r = {"measured": m, **score(m, sc, brand)}
+    r = {"measured": m, **score(m, sc, brand), "script": script_mark(sc)}
     r["look_sound"] = grade(r)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(r, indent=1), encoding="utf-8")

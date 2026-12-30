@@ -90,7 +90,10 @@ def revert(brand: str, version: int) -> dict:
     return p
 
 
-AIM = ("\nQUALITY TARGET: 7/10 is only the floor - anything below it is thrown away and remade. Do not aim for 7. "
+AIM = ("\nQUALITY BARS (checked automatically on every video): the SCRIPT, the VISUALS and the SOUND must each score at "
+       "least 7/10 or the video is thrown away and remade. Visuals = a clear, full picture that changes with every line; "
+       "sound = clean, even loudness, music under the whole video, a voice at a natural pace.\n"
+       "QUALITY TARGET: 7/10 is only the floor. Do not aim for 7. "
        "Aim for 11/10: the most surprising, clearest, best-looking and best-sounding video in this niche, one a viewer "
        "sends to a friend. Every line earns its place; every picture shows exactly what is said.\n")      # owner 2026-12-30: "strive to make 11/10 videos"
 
