@@ -1,0 +1,190 @@
+[
+ {
+  "title": "The Zero Negotiation Rule",
+  "angle": "Why treating daily choices as non-negotiable outperforms relying on motivation every single time.",
+  "why": "E2 achieved 61,552,982 views and 903,981 likes, proving massive global demand for uncompromising discipline.",
+  "audience": "Professionals and creators struggling with consistency and daily execution.",
+  "hooks": [
+   "903,981 people liked this truth: discipline doesn't negotiate with your feelings.",
+   "Your alarm went off. You debated. That is where you lost."
+  ],
+  "story": "A stick figure sits in bed staring at a ringing alarm clock, attempts to bargain with the clock face, and ultimately gets yanked out of bed by an invisible force labeled 'Non-Negotiable', illustrating the moment motivation dies and pure discipline takes over.",
+  "format": "Wordless stick-figure animation short",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "Discipline Doesn't Negotiate",
+    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
+    "date": "2026-12-08",
+    "metrics_verified": {
+     "viewCount": 61552982,
+     "likeCount": 903981,
+     "commentCount": 10067
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 61552982,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-30",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 6,
+   "original": 6,
+   "evidence": 8,
+   "fit": 6
+  },
+  "editor_note": "Strong proven demand, but the labeled invisible force and meta view-count hooks clash with the page's wordless format.",
+  "reason": "below 7: hook 6, original 6, fit 6"
+ },
+ {
+  "title": "The Cave Escape Math",
+  "angle": "Examining the exact traits required to dig your way out when everything caves in around you.",
+  "why": "E4 brought in 56,623,793 views, showing that psychological breakdowns of motivation versus obsession versus discipline perform exceptionally well.",
+  "audience": "Individuals facing heavy burnout or long-term stagnation who need a stark mental framework shift.",
+  "hooks": [
+   "56 million views proved one thing: motivation doesn't dig you out of the cave.",
+   "Three mindsets trapped in the dark. Only one of them picks up the shovel."
+  ],
+  "story": "Three stick figures sit trapped inside a dark bear cave; two wait for external rescue or inspiration while the third silently, mechanically digs a tunnel through solid rock until daylight breaks.",
+  "format": "Minimalist animated vertical short",
+  "evidence": [
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
+    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
+    "date": "2026-12-13",
+    "metrics_verified": {
+     "viewCount": 56623793,
+     "likeCount": 342907,
+     "commentCount": 2621
+    }
+   },
+   {
+    "id": "E11",
+    "source": "youtube",
+    "title": "Discipline VS Motivation VS Obsession: Who Digs Out Of The Polar Bear Cave First 🐻‍❄️ #discipline",
+    "url": "https://www.youtube.com/watch?v=4CtfvWWdB7E",
+    "date": "2026-12-17",
+    "metrics_verified": {
+     "viewCount": 20386893,
+     "likeCount": 128477,
+     "commentCount": 707
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 77010686,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-30",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 6,
+   "original": 6,
+   "evidence": 8,
+   "fit": 4
+  },
+  "editor_note": "High demand but breaks the one-person constraint and no checked fact matches the cave-escape angle without stretching.",
+  "reason": "below 7: hook 6, original 6, fit 4"
+ },
+ {
+  "title": "The Hard Work Multiplier",
+  "angle": "Why raw, relentless effort consistently outperforms inherited capital or unearned privilege.",
+  "why": "E3 accumulated 66,903,266 views and 749,578 likes, highlighting intense resonance around the theme that hard work beats money.",
+  "audience": "Underdogs and ambitious builders starting with zero resources.",
+  "hooks": [
+   "749,578 people saved this reality check: hard work beats money every single time.",
+   "You can buy every shortcut, but you cannot buy the hours in the trench."
+  ],
+  "story": "A stick figure with massive financial backing watches a poorly equipped stick figure lay bricks one by one through a freezing night, eventually building a fortress that stands long after the wealthy figure's cash pile blows away in the wind.",
+  "format": "Wordless visual metaphor short",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Hard Work Beats Money",
+    "url": "https://www.youtube.com/watch?v=vS8BYQWDlJM",
+    "date": "2026-12-14",
+    "metrics_verified": {
+     "viewCount": 66903266,
+     "likeCount": 749578,
+     "commentCount": 6944
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 66903266,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-30",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 6,
+   "original": 6,
+   "evidence": 8,
+   "fit": 4
+  },
+  "editor_note": "Proven topic but the two-character, multi-object story directly contradicts the page's one-person and one-object format.",
+  "reason": "below 7: hook 6, original 6, fit 4"
+ },
+ {
+  "title": "The Marathon Clock",
+  "angle": "Why external excuses and nicknames mean nothing when facing objective, unyielding metrics.",
+  "why": "E25 highlights the core truth that performance clocks do not care about identity or past reputation, driving strong engagement on self-accountability.",
+  "audience": "Athletes, runners, and high-performers seeking pure performance humility.",
+  "hooks": [
+   "The marathon clock doesn't care about your nickname or your excuses.",
+   "You can explain your failure to people, but the stopwatch only records the truth."
+  ],
+  "story": "A stick figure runner approaches a massive digital timer flashing a brutal finish time, stops making excuses to imaginary onlookers, and bows their head to run harder toward the next checkpoint.",
+  "format": "High-contrast animated visual short",
+  "evidence": [
+   {
+    "id": "E25",
+    "source": "google_news",
+    "title": "The Marathon Clock Doesn't Know Your Nickname. It Only Knows How Fast You Ran. - Vocal",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVFQZWNkTmRzU004eFRuZUVabzdzR2d5Rkk4Z09JWW1wYjF6UldRbmFPUW5UeGtEUlp6V2hPZTdQME9fUHlfbUhjR1pIa3JkbVhUdjdQUG9Wcm95VG9BNU1Xb0ZERFJDczI2Q2h3am9sT1I0VEZ2VHozZ1FtOHF2ZFQwS3NOcEp4T3JCQlJJRDJnUmtVdkh2aE4yRHNyRVVFa3NjaEtB?oc=5",
+    "date": "2026-12-30",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-30",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 6,
+   "evidence": 4,
+   "fit": 8
+  },
+  "editor_note": "Zero verified views strictly caps the evidence score at six according to the prompt's instructions.",
+  "reason": "below 7: original 6, evidence 4"
+ }
+]

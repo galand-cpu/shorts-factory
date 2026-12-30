@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "accounts": [
   "kurzgesagt",
   "asapscience"
@@ -15,37 +15,44 @@
  ],
  "why": [
   {
-   "what": "Breakout captions avoid opening with direct questions and instead rely on declarative statements.",
-   "why": "Declarative opening lines act as authoritative assertions that trigger immediate curiosity and anticipation of proof, whereas questions can sometimes prompt viewers to scroll away if they do not feel like answering.",
-   "apply": "For our cinematic science explainers, we should open voiceovers and captions with bold statements about futuristic concepts rather than interrogative prompts.",
+   "what": "Breakout captions avoid opening with direct interrogatives, while ordinary ones frequently use direct questions.",
+   "why": "Declarative statements create immediate certainty and authority, compelling viewers to listen for the resolution rather than pausing to mentally answer a query.",
+   "apply": "Our science page should start scripts with definitive factual statements about future technology instead of asking questions.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Top-performing content incorporates specific numbers prominently in the opening line.",
-   "why": "Quantifiable figures provide a tangible anchor that makes abstract scale or magnitude instantly graspable, satisfying the brain's desire for concrete data.",
-   "apply": "We can ground our space and technology animations by featuring exact numerical metrics right at the beginning of the caption and script.",
+   "what": "High-performing posts prominently feature specific numerical figures in their opening lines.",
+   "why": "Numbers provide instant cognitive anchors and scale, triggering curiosity through concrete metrics before abstract concepts are introduced.",
+   "apply": "We must incorporate exact statistical data or planetary scales into the first sentence of our cinematic space videos.",
    "kind": "topic",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Breakout posts maintain a strong focus on the individual viewer using direct address pronouns early in the text.",
-   "why": "Personalized phrasing increases self-relevance, compelling the audience to mentally place themselves into the scenario and care more about the outcome.",
-   "apply": "Our scripts about future science should consistently tie cosmic or technological phenomena back to how they directly impact the individual watcher.",
+   "what": "Breakout openings consistently utilize direct second-person pronouns to address the audience personally.",
+   "why": "Direct address fosters immediate personal relevance and emotional investment, making macroscopic science feel intimately tied to the viewer's daily existence.",
+   "apply": "Our voiceovers should directly connect futuristic technological scenarios to the individual viewer's everyday life.",
    "kind": "emotion",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Outperforming reels feature significantly longer captions with more substantive text.",
-   "why": "Extended text builds a deeper contextual framework and primes the viewer for a more thorough exploration of the subject matter before watching.",
-   "apply": "We must write more comprehensive, detailed caption descriptions that build anticipation and set up the intellectual stakes for our animated shorts.",
+   "what": "Successful hooks ground their premise in ubiquitous, mundane items or collective human experiences before pivoting to complex topics.",
+   "why": "Connecting extraordinary scientific concepts to ordinary household elements creates a shocking contrast that elevates perceived value and surprise.",
+   "apply": "We can contrast mundane consumer goods with advanced interstellar engineering concepts in our narrative hooks.",
+   "kind": "story",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "The top-tier content utilized substantially longer caption text compared to the ordinary baseline.",
+   "why": "Extended descriptive text encourages dwell time and platform algorithmic retention while users read alongside the narrative progression.",
+   "apply": "Our page should write comprehensive, context-rich captions that elaborate on the theoretical implications of our animated explainers.",
    "kind": "format",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "The most successful posts were exclusively published on Sundays.",
-   "why": "Weekend scheduling aligns with moments of higher leisure time and contemplation, when audiences are more receptive to absorbing complex scientific ideas.",
-   "apply": "We should concentrate our highest-effort futuristic science releases on Sunday slots to capitalize on peak audience availability for thoughtful content.",
+   "what": "All breakout items were concentrated on a single specific day of the week.",
+   "why": "Audience consumption patterns peak during specific leisure windows when viewers possess higher cognitive bandwidth for complex scientific topics.",
+   "apply": "We should schedule our highest-budget cinematic space animations specifically for Sunday publishing slots.",
    "kind": "timing",
    "label": "AI ESTIMATE from captions + numbers"
   }

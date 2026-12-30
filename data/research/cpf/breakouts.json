@@ -1,0 +1,2427 @@
+{
+ "date": "2026-12-30",
+ "refreshed": "2026-12-30",
+ "threshold": 250000,
+ "next_query": 3,
+ "measured": [
+  "57 top videos (median 2,079,609); compared with 26 under 1M from the same searches",
+  "length: median 44 s on 1M+ videos; 34 of 57 are 60 s or shorter (under 1M: median 24 s)",
+  "a number in the title: 19% of 1M+ vs 12% under 1M",
+  "a question in the title: 5% of 1M+ vs 12% under 1M",
+  "\"you/your\" in the title: 0% of 1M+ vs 0% under 1M",
+  "the title starts with \"why/how\": 30% of 1M+ vs 27% under 1M",
+  "a word in CAPITALS: 9% of 1M+ vs 23% under 1M",
+  "title words: median 10 on 1M+ vs 7 under 1M",
+  "SERIES: Smartest Workers has 5 million-view videos in the library (a repeatable format), e.g. Recycling Waste Plastic to Make White Pellets | Recycling Waste Plastic to Make White Pellets | How Do We Make Black Plastic Pellets? A Factory Tour",
+  "SERIES: Factory Future has 3 million-view videos in the library (a repeatable format), e.g. How Waste Plastic Is Recycled Into Blue Plastic Granules | C | How Plastic Granules Are Made from Recycled Plastic Waste |  | How Green Plastic Granules Are Made | Complete Plastic Dana ",
+  "SERIES: Low Budget Process has 3 million-view videos in the library (a repeatable format), e.g. How Plastic Pellets Are Made | Waste Plastic Recycling Proce | Recycling Waste Plastic to Make Red Pellets | Recycling Waste Plastic to Make White Pellets"
+ ],
+ "recipes": [
+  {
+   "format": "The Transformation Series: 'How [Material] is Recycled into [Product]' or 'How [Product] is Made'. Target length: 44-60 seconds.",
+   "why": "30% of 1M+ view videos start with 'How', and the data shows a preference for longer videos (median 44s) compared to under-1M videos.",
+   "apply": "CanPolymer can create a series titled 'How PE Waste is Recycled into Industrial Granules' or 'How Polypropylene Pellets are Made'.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=16LnsHirmi8",
+    "https://www.youtube.com/watch?v=x9wViLaDR_Y"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The Color-Specific Pellet Series: 'Recycling Waste [Material] to Make [Color] Pellets'. Target length: Under 60 seconds.",
+   "why": "This is a proven repeatable format used by high-performing channels like 'Smartest Workers' and 'Low Budget Process'.",
+   "apply": "CanPolymer can produce a series such as 'Recycling Waste PP to Make Blue Pellets' or 'Recycling Waste Polyethylene to Make Black Pellets'.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=XRTuwCEvHN0",
+    "https://www.youtube.com/watch?v=wxU1zm2r3XA"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The Industrial Process Reveal: '[Product] Manufacturing Process' or '[Product]: The Making Unveiled'. Target length: 44-60 seconds.",
+   "why": "Descriptive, process-oriented titles are common in the million-view category for manufacturing content.",
+   "apply": "CanPolymer can use this for 'FIBC Bulk Bag Manufacturing Process' or 'Polyethylene Film Extrusion: The Making Unveiled'.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
+    "https://www.youtube.com/watch?v=dpEfobFnFAQ"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The Strategic Decision Hook: 'Why [Action/Decision]' or 'How [Action/Decision]'. Target length: 44 seconds.",
+   "why": "30% of 1M+ videos utilize a 'Why' or 'How' opening to drive interest.",
+   "apply": "CanPolymer can use this for 'Why I switched from virgin to recycled Polypropylene' or 'How to choose the right PE grade for packaging'.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=J00qybe5lpM",
+    "https://www.youtube.com/watch?v=5_9qWuKdKVM"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  }
+ ],
+ "rankings": {
+  "lifetime_views": [
+   {
+    "url": "https://www.youtube.com/watch?v=XRTuwCEvHN0",
+    "title": "Recycling Waste Plastic to Make White Pellets",
+    "creator": "Smartest Workers",
+    "value": 113525483
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
+    "title": "Car suspension rubbers: the making unveiled!",
+    "creator": "Fast workers",
+    "value": 76495560
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
+    "title": "How to Recycle Plastic Bottles at HOME",
+    "creator": "Brothers Make",
+    "value": 39553135
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
+    "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
+    "creator": "3DPANY",
+    "value": 22628904
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UMo-VLz-OCQ",
+    "title": "Recycling Waste Plastic to Make White Pellets",
+    "creator": "Smartest Workers",
+    "value": 17704006
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zcxlOeRcEDw",
+    "title": "Injection Molding of Super Large Fan Wheel",
+    "creator": "Spark Mould",
+    "value": 16248852
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
+    "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
+    "creator": " tech sourav",
+    "value": 15164052
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XH9sQx-cwEI",
+    "title": "This Silicone Mold Look So Human😳😏",
+    "creator": "Discovery Pill",
+    "value": 12961633
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=mKmHEp8EgnA",
+    "title": "Resin bangle #resin #resinartist #resincrafts #resindemolding #bangles #savan #green #shirtvideo",
+    "creator": "Miss RR",
+    "value": 12363182
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=16LnsHirmi8",
+    "title": "How Waste Plastic Is Recycled Into Blue Plastic Granules | Complete Factory Process",
+    "creator": "Factory Future",
+    "value": 11759626
+   }
+  ],
+  "fastest_now": [
+   {
+    "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
+    "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
+    "creator": " tech sourav",
+    "value": 236938
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=O00jv99vOpc",
+    "title": "From Waste Plastic To New Products! Discover The Amazing Recycling Process! ♻️🔥",
+    "creator": "Discover Bangla",
+    "value": 214314
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XRTuwCEvHN0",
+    "title": "Recycling Waste Plastic to Make White Pellets",
+    "creator": "Smartest Workers",
+    "value": 179062
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
+    "title": "Car suspension rubbers: the making unveiled!",
+    "creator": "Fast workers",
+    "value": 123181
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wxU1zm2r3XA",
+    "title": "Recycling Waste Plastic to Make Red Pellets",
+    "creator": "Low Budget Process",
+    "value": 118736
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NUSJDuiYCCQ",
+    "title": "How Plastic Pellets Are Made | Waste Plastic Recycling Process In Factory",
+    "creator": "Low Budget Process",
+    "value": 109453
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
+    "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
+    "creator": "Hello Raw",
+    "value": 92034
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
+    "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
+    "creator": "3DPANY",
+    "value": 80530
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YLtXdo8_w5U",
+    "title": "🇮🇳 Tiranga Colour Plastic Sui Injection Moulding Processing #independenceday # #indianflag #art",
+    "creator": "AI GYAN HINDI CHENAL ",
+    "value": 77325
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
+    "title": "How to Recycle Plastic Bottles at HOME",
+    "creator": "Brothers Make",
+    "value": 75627
+   }
+  ],
+  "views_per_day": [
+   {
+    "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
+    "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
+    "creator": " tech sourav",
+    "value": 236938
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=O00jv99vOpc",
+    "title": "From Waste Plastic To New Products! Discover The Amazing Recycling Process! ♻️🔥",
+    "creator": "Discover Bangla",
+    "value": 214314
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XRTuwCEvHN0",
+    "title": "Recycling Waste Plastic to Make White Pellets",
+    "creator": "Smartest Workers",
+    "value": 179062
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
+    "title": "Car suspension rubbers: the making unveiled!",
+    "creator": "Fast workers",
+    "value": 123181
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wxU1zm2r3XA",
+    "title": "Recycling Waste Plastic to Make Red Pellets",
+    "creator": "Low Budget Process",
+    "value": 118736
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NUSJDuiYCCQ",
+    "title": "How Plastic Pellets Are Made | Waste Plastic Recycling Process In Factory",
+    "creator": "Low Budget Process",
+    "value": 109453
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
+    "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
+    "creator": "Hello Raw",
+    "value": 92034
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
+    "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
+    "creator": "3DPANY",
+    "value": 80530
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YLtXdo8_w5U",
+    "title": "🇮🇳 Tiranga Colour Plastic Sui Injection Moulding Processing #independenceday # #indianflag #art",
+    "creator": "AI GYAN HINDI CHENAL ",
+    "value": 77325
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
+    "title": "How to Recycle Plastic Bottles at HOME",
+    "creator": "Brothers Make",
+    "value": 75627
+   }
+  ],
+  "engagement": [
+   {
+    "url": "https://www.youtube.com/watch?v=BZW7cEhpRRk",
+    "title": "How sugarcane waste is replacing plastic for food packaging in India - CHUK",
+    "creator": "gen.E",
+    "value": 0.0515
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Xh016tPp1w4",
+    "title": "99% लोग नहीं जानते प्लास्टिक कैसे बनता है! 😱 कच्चे तेल से Plastic बनने का पूरा Process",
+    "creator": "PROCESS BHARAT",
+    "value": 0.0397
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NT5_SvleZZc",
+    "title": "A company from Kerala made India's 1st 100% biodegradable plastic bottle - Greenbio Products",
+    "creator": "gen.E",
+    "value": 0.0323
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bycVtx07f0w",
+    "title": "The Surprising Science of Plastics",
+    "creator": "The Efficient Engineer",
+    "value": 0.0264
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
+    "title": "How to Recycle Plastic Bottles at HOME",
+    "creator": "Brothers Make",
+    "value": 0.0218
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kQqG15ffer8",
+    "title": "12” Quran Rehal Making || Quran Stand || Silk effect in resin",
+    "creator": "Naqsh By Awais",
+    "value": 0.0213
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=U8VhwEHWg3w",
+    "title": "Normal Scale → Beautiful Resin Art 😍✨ | DIY Resin Scale Making | Dory Creation #ResinArt #shorts",
+    "creator": "Dory Creation",
+    "value": 0.0203
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=p_wmUxAYZx0",
+    "title": "पालीथीन कैसे बनती है | factory stories with AI | How Polyethylene Is Made # manufacturing",
+    "creator": "Factory Stories with AI",
+    "value": 0.0194
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KHGUSoRNsvc",
+    "title": "Making bulk order resin keychain #resin #resinart #resinkeychain #keychain #resinartist #resincrafts",
+    "creator": "BlueRay Crafts ",
+    "value": 0.0186
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
+    "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
+    "creator": "3DPANY",
+    "value": 0.0169
+   }
+  ],
+  "beats_audience_size": [
+   {
+    "url": "https://www.youtube.com/watch?v=HQXv-Ml0EXE",
+    "title": "Automatic Plastic Injection Molding Machine – Full Production Process!",
+    "creator": "OpenCreating Tech",
+    "value": 1819.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
+    "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
+    "creator": " tech sourav",
+    "value": 1131.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0yJM16wXB5M",
+    "title": "Incredible Process of Recycling Waste Polythene Bags into New Plastic Chairs | Amazing Process",
+    "creator": "AmazingProcess",
+    "value": 1085.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
+    "title": "Car suspension rubbers: the making unveiled!",
+    "creator": "Fast workers",
+    "value": 742.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zcxlOeRcEDw",
+    "title": "Injection Molding of Super Large Fan Wheel",
+    "creator": "Spark Mould",
+    "value": 679.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
+    "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
+    "creator": "Hello Raw",
+    "value": 393.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XH9sQx-cwEI",
+    "title": "This Silicone Mold Look So Human😳😏",
+    "creator": "Discovery Pill",
+    "value": 361.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qJjntfhy4wI",
+    "title": "How are Tricolour Needle Cases manufactured from plastic? 😱",
+    "creator": "PARO YT ",
+    "value": 322.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
+    "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
+    "creator": "3DPANY",
+    "value": 311.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dKr1T1RzkUo",
+    "title": "How LEGO Bricks are made in Factory!",
+    "creator": "ManuFactory",
+    "value": 241.3
+   }
+  ],
+  "small_creators": [
+   {
+    "url": "https://www.youtube.com/watch?v=HQXv-Ml0EXE",
+    "title": "Automatic Plastic Injection Molding Machine – Full Production Process!",
+    "creator": "OpenCreating Tech",
+    "value": 1819.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
+    "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
+    "creator": " tech sourav",
+    "value": 1131.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0yJM16wXB5M",
+    "title": "Incredible Process of Recycling Waste Polythene Bags into New Plastic Chairs | Amazing Process",
+    "creator": "AmazingProcess",
+    "value": 1085.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zcxlOeRcEDw",
+    "title": "Injection Molding of Super Large Fan Wheel",
+    "creator": "Spark Mould",
+    "value": 679.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
+    "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
+    "creator": "Hello Raw",
+    "value": 393.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XH9sQx-cwEI",
+    "title": "This Silicone Mold Look So Human😳😏",
+    "creator": "Discovery Pill",
+    "value": 361.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qJjntfhy4wI",
+    "title": "How are Tricolour Needle Cases manufactured from plastic? 😱",
+    "creator": "PARO YT ",
+    "value": 322.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
+    "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
+    "creator": "3DPANY",
+    "value": 311.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dKr1T1RzkUo",
+    "title": "How LEGO Bricks are made in Factory!",
+    "creator": "ManuFactory",
+    "value": 241.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KHGUSoRNsvc",
+    "title": "Making bulk order resin keychain #resin #resinart #resinkeychain #keychain #resinartist #resincrafts",
+    "creator": "BlueRay Crafts ",
+    "value": 226.7
+   }
+  ]
+ },
+ "library": [
+  {
+   "url": "https://www.youtube.com/watch?v=XRTuwCEvHN0",
+   "title": "Recycling Waste Plastic to Make White Pellets",
+   "creator": "Smartest Workers",
+   "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
+   "date": "2025-04-05",
+   "seconds": 39,
+   "views": 113525483,
+   "likes": 490549,
+   "comments": 1637,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/XRTuwCEvHN0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 113525483
+    }
+   ],
+   "subs": 3540000,
+   "sig": {
+    "age_days": 634,
+    "views_per_day": 179062,
+    "recent_per_day": null,
+    "engagement": 0.0043,
+    "subs": 3540000,
+    "views_per_sub": 32.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
+   "title": "Car suspension rubbers: the making unveiled!",
+   "creator": "Fast workers",
+   "channel_id": "UC-0r9uBP7sdcPACK9f-eJqw",
+   "date": "2025-04-18",
+   "seconds": 29,
+   "views": 76495560,
+   "likes": 711444,
+   "comments": 1432,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/h4vfQ2AhS6Y/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 76495560
+    }
+   ],
+   "subs": 103000,
+   "sig": {
+    "age_days": 621,
+    "views_per_day": 123181,
+    "recent_per_day": null,
+    "engagement": 0.0093,
+    "subs": 103000,
+    "views_per_sub": 742.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
+   "title": "How to Recycle Plastic Bottles at HOME",
+   "creator": "Brothers Make",
+   "channel_id": "UC0A0TIq-WDyKZcGcOt5WpPA",
+   "date": "2025-07-25",
+   "seconds": 81,
+   "views": 39553135,
+   "likes": 856956,
+   "comments": 5052,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/bFfUXrAPWdo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 39553135
+    }
+   ],
+   "subs": 670000,
+   "sig": {
+    "age_days": 523,
+    "views_per_day": 75627,
+    "recent_per_day": null,
+    "engagement": 0.0218,
+    "subs": 670000,
+    "views_per_sub": 59.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
+   "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
+   "creator": "3DPANY",
+   "channel_id": "UCieIp_wHCFxOCcrOlJAIp5A",
+   "date": "2026-03-24",
+   "seconds": 57,
+   "views": 22628904,
+   "likes": 379220,
+   "comments": 2394,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/2oQWLiyBDyA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 22628904
+    }
+   ],
+   "subs": 72600,
+   "sig": {
+    "age_days": 281,
+    "views_per_day": 80530,
+    "recent_per_day": null,
+    "engagement": 0.0169,
+    "subs": 72600,
+    "views_per_sub": 311.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=UMo-VLz-OCQ",
+   "title": "Recycling Waste Plastic to Make White Pellets",
+   "creator": "Smartest Workers",
+   "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
+   "date": "2025-07-12",
+   "seconds": 58,
+   "views": 17704006,
+   "likes": 208001,
+   "comments": 2302,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/UMo-VLz-OCQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 17704006
+    }
+   ],
+   "subs": 3540000,
+   "sig": {
+    "age_days": 536,
+    "views_per_day": 33030,
+    "recent_per_day": null,
+    "engagement": 0.0119,
+    "subs": 3540000,
+    "views_per_sub": 5.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zcxlOeRcEDw",
+   "title": "Injection Molding of Super Large Fan Wheel",
+   "creator": "Spark Mould",
+   "channel_id": "UCpK-zL_QpR9lKsC_y_B7Hqg",
+   "date": "2025-04-30",
+   "seconds": 19,
+   "views": 16248852,
+   "likes": 38365,
+   "comments": 315,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/zcxlOeRcEDw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 16248852
+    }
+   ],
+   "subs": 23900,
+   "sig": {
+    "age_days": 609,
+    "views_per_day": 26681,
+    "recent_per_day": null,
+    "engagement": 0.0024,
+    "subs": 23900,
+    "views_per_sub": 679.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
+   "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
+   "creator": " tech sourav",
+   "channel_id": "UCnBeiHHD1re3RMv-ynMZlvA",
+   "date": "2026-10-27",
+   "seconds": 11,
+   "views": 15164052,
+   "likes": 110300,
+   "comments": 90,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/dpEfobFnFAQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 15164052
+    }
+   ],
+   "subs": 13400,
+   "sig": {
+    "age_days": 64,
+    "views_per_day": 236938,
+    "recent_per_day": null,
+    "engagement": 0.0073,
+    "subs": 13400,
+    "views_per_sub": 1131.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XH9sQx-cwEI",
+   "title": "This Silicone Mold Look So Human😳😏",
+   "creator": "Discovery Pill",
+   "channel_id": "UCh8d7bK8wnhXTpbmq4mangw",
+   "date": "2026-07-07",
+   "seconds": 14,
+   "views": 12961633,
+   "likes": 148253,
+   "comments": 3832,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/XH9sQx-cwEI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12961633
+    }
+   ],
+   "subs": 35900,
+   "sig": {
+    "age_days": 176,
+    "views_per_day": 73646,
+    "recent_per_day": null,
+    "engagement": 0.0117,
+    "subs": 35900,
+    "views_per_sub": 361.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mKmHEp8EgnA",
+   "title": "Resin bangle #resin #resinartist #resincrafts #resindemolding #bangles #savan #green #shirtvideo",
+   "creator": "Miss RR",
+   "channel_id": "UCvNeX65dV0PpzpzpBcfzL1A",
+   "date": "2025-07-11",
+   "seconds": 101,
+   "views": 12363182,
+   "likes": 197675,
+   "comments": 1639,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/mKmHEp8EgnA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12363182
+    }
+   ],
+   "subs": 1280000,
+   "sig": {
+    "age_days": 537,
+    "views_per_day": 23023,
+    "recent_per_day": null,
+    "engagement": 0.0161,
+    "subs": 1280000,
+    "views_per_sub": 9.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=16LnsHirmi8",
+   "title": "How Waste Plastic Is Recycled Into Blue Plastic Granules | Complete Factory Process",
+   "creator": "Factory Future",
+   "channel_id": "UC3vkqEBsON5uf_d5lJ2NJMg",
+   "date": "2026-03-12",
+   "seconds": 61,
+   "views": 11759626,
+   "likes": 62512,
+   "comments": 517,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/16LnsHirmi8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 11759626
+    }
+   ],
+   "subs": 1010000,
+   "sig": {
+    "age_days": 293,
+    "views_per_day": 40135,
+    "recent_per_day": null,
+    "engagement": 0.0054,
+    "subs": 1010000,
+    "views_per_sub": 11.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0yJM16wXB5M",
+   "title": "Incredible Process of Recycling Waste Polythene Bags into New Plastic Chairs | Amazing Process",
+   "creator": "AmazingProcess",
+   "channel_id": "UC1XkELGXEJtadvrkcYhjNzQ",
+   "date": "2026-07-19",
+   "seconds": 803,
+   "views": 10959225,
+   "likes": 16157,
+   "comments": 833,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0yJM16wXB5M/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 10959225
+    }
+   ],
+   "subs": 10100,
+   "sig": {
+    "age_days": 164,
+    "views_per_day": 66825,
+    "recent_per_day": null,
+    "engagement": 0.0016,
+    "subs": 10100,
+    "views_per_sub": 1085.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Af1vYGfxUPo",
+   "title": "How Plastic Granules Are Made from Recycled Plastic Waste | Plastic Recycling Process 2026 😱",
+   "creator": "Factory Future",
+   "channel_id": "UC3vkqEBsON5uf_d5lJ2NJMg",
+   "date": "2026-05-10",
+   "seconds": 61,
+   "views": 10104856,
+   "likes": 80430,
+   "comments": 701,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Af1vYGfxUPo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 10104856
+    }
+   ],
+   "subs": 1010000,
+   "sig": {
+    "age_days": 234,
+    "views_per_day": 43183,
+    "recent_per_day": null,
+    "engagement": 0.008,
+    "subs": 1010000,
+    "views_per_sub": 10.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
+   "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
+   "creator": "Hello Raw",
+   "channel_id": "UCtxZok3jXEYidir1U-RQD_Q",
+   "date": "2026-10-03",
+   "seconds": 28,
+   "views": 8099029,
+   "likes": 40642,
+   "comments": 22,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/YVjUZR-HaPk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 8099029
+    }
+   ],
+   "subs": 20600,
+   "sig": {
+    "age_days": 88,
+    "views_per_day": 92034,
+    "recent_per_day": null,
+    "engagement": 0.005,
+    "subs": 20600,
+    "views_per_sub": 393.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YLtXdo8_w5U",
+   "title": "🇮🇳 Tiranga Colour Plastic Sui Injection Moulding Processing #independenceday # #indianflag #art",
+   "creator": "AI GYAN HINDI CHENAL ",
+   "channel_id": "UC_GpNzKJj16eWt91mauAC8g",
+   "date": "2026-09-17",
+   "seconds": 11,
+   "views": 8041767,
+   "likes": 64145,
+   "comments": 36,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/YLtXdo8_w5U/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 8041767
+    }
+   ],
+   "subs": 64200,
+   "sig": {
+    "age_days": 104,
+    "views_per_day": 77325,
+    "recent_per_day": null,
+    "engagement": 0.008,
+    "subs": 64200,
+    "views_per_sub": 125.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bYHx9bpwoq4",
+   "title": "Incredible Process of Recycling Plastic Scrap to Make New Plastic Plates",
+   "creator": "Amazing Global Skills",
+   "channel_id": "UC7KXkK_Nnmwed1WDQlFTuHQ",
+   "date": "2025-02-08",
+   "seconds": 1210,
+   "views": 7528954,
+   "likes": 25735,
+   "comments": 2348,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/bYHx9bpwoq4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 7528954
+    }
+   ],
+   "subs": 94700,
+   "sig": {
+    "age_days": 690,
+    "views_per_day": 10912,
+    "recent_per_day": null,
+    "engagement": 0.0037,
+    "subs": 94700,
+    "views_per_sub": 79.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=82PC-HDpax0",
+   "title": "How Tricolour Needle Cases Are Made from Plastic? 🇮🇳 |#viral #shortsfeed #shortvideo #india",
+   "creator": "FF MXC",
+   "channel_id": "UCFAiJzRAe7Dp195KqP7VzpA",
+   "date": "2026-10-10",
+   "seconds": 17,
+   "views": 5174270,
+   "likes": 0,
+   "comments": 73,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/82PC-HDpax0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5174270
+    }
+   ],
+   "subs": 65300,
+   "sig": {
+    "age_days": 81,
+    "views_per_day": 63880,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 65300,
+    "views_per_sub": 79.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HQXv-Ml0EXE",
+   "title": "Automatic Plastic Injection Molding Machine – Full Production Process!",
+   "creator": "OpenCreating Tech",
+   "channel_id": "UCg0KT0hFLInf4X0v8PfzLAA",
+   "date": "2025-07-15",
+   "seconds": 8,
+   "views": 4822405,
+   "likes": 5623,
+   "comments": 65,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/HQXv-Ml0EXE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4822405
+    }
+   ],
+   "subs": 2650,
+   "sig": {
+    "age_days": 533,
+    "views_per_day": 9048,
+    "recent_per_day": null,
+    "engagement": 0.0012,
+    "subs": 2650,
+    "views_per_sub": 1819.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0zWQ9utE7PM",
+   "title": "\"Unbelievable! Plastic Chairs Made from Corn Flour Packaging Waste!\"",
+   "creator": "Amazing Technology",
+   "channel_id": "UCnlqg-fSQZWgb4pNwUksLEw",
+   "date": "2025-07-31",
+   "seconds": 1296,
+   "views": 4130618,
+   "likes": 14390,
+   "comments": 1071,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0zWQ9utE7PM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4130618
+    }
+   ],
+   "subs": 560000,
+   "sig": {
+    "age_days": 517,
+    "views_per_day": 7990,
+    "recent_per_day": null,
+    "engagement": 0.0037,
+    "subs": 560000,
+    "views_per_sub": 7.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DBnfhXnLUmU",
+   "title": "Crocs Slipper Manufacturing Process – Start to Finish (Factory Tour)",
+   "creator": "Tastie",
+   "channel_id": "UCN8BM0DFXrRKscb-C5oAZ9g",
+   "date": "2025-03-05",
+   "seconds": 417,
+   "views": 3797264,
+   "likes": 10436,
+   "comments": 319,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/DBnfhXnLUmU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3797264
+    }
+   ],
+   "subs": 2080000,
+   "sig": {
+    "age_days": 665,
+    "views_per_day": 5710,
+    "recent_per_day": null,
+    "engagement": 0.0028,
+    "subs": 2080000,
+    "views_per_sub": 1.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YSs18CiNek4",
+   "title": "SLA 3D-printed mold for silicone casting, produced on a Formlabs Form 4L.",
+   "creator": "Formlabs",
+   "channel_id": "UCCV8IMXXyCjBj-KW7ScvxdA",
+   "date": "2026-02-05",
+   "seconds": 44,
+   "views": 3783403,
+   "likes": 39390,
+   "comments": 222,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/YSs18CiNek4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3783403
+    }
+   ],
+   "subs": 188000,
+   "sig": {
+    "age_days": 328,
+    "views_per_day": 11535,
+    "recent_per_day": null,
+    "engagement": 0.0105,
+    "subs": 188000,
+    "views_per_sub": 20.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=x9wViLaDR_Y",
+   "title": "How Plastic Chairs Are Made from Recycled Plastic Polythene Bags | Amazing Manufacturing Process",
+   "creator": "Amazing Global Skills",
+   "channel_id": "UC7KXkK_Nnmwed1WDQlFTuHQ",
+   "date": "2025-11-29",
+   "seconds": 1120,
+   "views": 3436385,
+   "likes": 11993,
+   "comments": 1171,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/x9wViLaDR_Y/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3436385
+    }
+   ],
+   "subs": 94700,
+   "sig": {
+    "age_days": 396,
+    "views_per_day": 8678,
+    "recent_per_day": null,
+    "engagement": 0.0038,
+    "subs": 94700,
+    "views_per_sub": 36.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=O00jv99vOpc",
+   "title": "From Waste Plastic To New Products! Discover The Amazing Recycling Process! ♻️🔥",
+   "creator": "Discover Bangla",
+   "channel_id": "UCAAs54-6s48chi1w8ZM_0YQ",
+   "date": "2026-12-16",
+   "seconds": 179,
+   "views": 3000396,
+   "likes": 16866,
+   "comments": 51,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/O00jv99vOpc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3000396
+    }
+   ],
+   "subs": 339000,
+   "sig": {
+    "age_days": 14,
+    "views_per_day": 214314,
+    "recent_per_day": null,
+    "engagement": 0.0056,
+    "subs": 339000,
+    "views_per_sub": 8.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xW-vUH0hd1g",
+   "title": "We 3D Printed a Mould and Injected a Squad of Miniatures! ♻️🖨️⚔️",
+   "creator": "Sustainable Design Studio",
+   "channel_id": "UCX7Mvnv00tQ79-jyJQClsiA",
+   "date": "2026-10-20",
+   "seconds": 27,
+   "views": 2652404,
+   "likes": 24836,
+   "comments": 260,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/xW-vUH0hd1g/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2652404
+    }
+   ],
+   "subs": 31200,
+   "sig": {
+    "age_days": 71,
+    "views_per_day": 37358,
+    "recent_per_day": null,
+    "engagement": 0.0095,
+    "subs": 31200,
+    "views_per_sub": 85.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0naFbdOu-LE",
+   "title": "How to Make a Tricolour Premium Plastic Mini Tractor 🚜🇮🇳 | Amazing Factory Manufacturing Process | F",
+   "creator": "Amazing AI World ",
+   "channel_id": "UCYrL8W8LGKeWydqtdP19YiQ",
+   "date": "2026-11-06",
+   "seconds": 11,
+   "views": 2607032,
+   "likes": 19150,
+   "comments": 14,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0naFbdOu-LE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2607032
+    }
+   ],
+   "subs": 29300,
+   "sig": {
+    "age_days": 54,
+    "views_per_day": 48278,
+    "recent_per_day": null,
+    "engagement": 0.0074,
+    "subs": 29300,
+    "views_per_sub": 89.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdJP6r3_fes",
+   "title": "From Plastic Tub to Designer Resin Sink 🤯",
+   "creator": "GEN FutureX",
+   "channel_id": "UCQLg42ny1mmQE33fep1S6Tg",
+   "date": "2026-08-17",
+   "seconds": 37,
+   "views": 2569635,
+   "likes": 41147,
+   "comments": 615,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/SdJP6r3_fes/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2569635
+    }
+   ],
+   "subs": 105000,
+   "sig": {
+    "age_days": 135,
+    "views_per_day": 19034,
+    "recent_per_day": null,
+    "engagement": 0.0163,
+    "subs": 105000,
+    "views_per_sub": 24.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LETamSmrGrE",
+   "title": "घर से शुरू करें ये कमाल का बिजनेस✅ये मशीन से ₹5 में बनाकर ₹200 में बेचे🔥High profit business ideas",
+   "creator": "Manufacturer's Guide",
+   "channel_id": "UCztcqaBRULVNDp_fsOsqcQw",
+   "date": "2026-06-20",
+   "seconds": 678,
+   "views": 2285038,
+   "likes": 14750,
+   "comments": 453,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/LETamSmrGrE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2285038
+    }
+   ],
+   "subs": 3340000,
+   "sig": {
+    "age_days": 193,
+    "views_per_day": 11840,
+    "recent_per_day": null,
+    "engagement": 0.0067,
+    "subs": 3340000,
+    "views_per_sub": 0.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=J00qybe5lpM",
+   "title": "Why I stopped 3D printing and started injection moulding products",
+   "creator": "Buildy Bryce",
+   "channel_id": "UCo4lhdBH3sFwkTjIHyfNmYw",
+   "date": "2026-10-11",
+   "seconds": 50,
+   "views": 2119483,
+   "likes": 20885,
+   "comments": 836,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/J00qybe5lpM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2119483
+    }
+   ],
+   "subs": 135000,
+   "sig": {
+    "age_days": 80,
+    "views_per_day": 26494,
+    "recent_per_day": null,
+    "engagement": 0.0102,
+    "subs": 135000,
+    "views_per_sub": 15.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FY2Shkv0wSI",
+   "title": "How Do We Make Black Plastic Pellets? A Factory Tour",
+   "creator": "Smartest Workers",
+   "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
+   "date": "2025-01-09",
+   "seconds": 52,
+   "views": 2081659,
+   "likes": 18437,
+   "comments": 38,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FY2Shkv0wSI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2081659
+    }
+   ],
+   "subs": 3540000,
+   "sig": {
+    "age_days": 720,
+    "views_per_day": 2891,
+    "recent_per_day": null,
+    "engagement": 0.0089,
+    "subs": 3540000,
+    "views_per_sub": 0.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NUSJDuiYCCQ",
+   "title": "How Plastic Pellets Are Made | Waste Plastic Recycling Process In Factory",
+   "creator": "Low Budget Process",
+   "channel_id": "UCO6uvyZG80KPYC-lgkl1AIg",
+   "date": "2026-12-11",
+   "seconds": 22,
+   "views": 2079609,
+   "likes": 6740,
+   "comments": 2,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/NUSJDuiYCCQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2079609
+    }
+   ],
+   "subs": 137000,
+   "sig": {
+    "age_days": 19,
+    "views_per_day": 109453,
+    "recent_per_day": null,
+    "engagement": 0.0032,
+    "subs": 137000,
+    "views_per_sub": 15.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qJjntfhy4wI",
+   "title": "How are Tricolour Needle Cases manufactured from plastic? 😱",
+   "creator": "PARO YT ",
+   "channel_id": "UC493vTKz5-7F5Tp3Z5ZZngA",
+   "date": "2026-11-18",
+   "seconds": 10,
+   "views": 2037423,
+   "likes": 12295,
+   "comments": 7,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/qJjntfhy4wI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2037423
+    }
+   ],
+   "subs": 6310,
+   "sig": {
+    "age_days": 42,
+    "views_per_day": 48510,
+    "recent_per_day": null,
+    "engagement": 0.006,
+    "subs": 6310,
+    "views_per_sub": 322.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wxU1zm2r3XA",
+   "title": "Recycling Waste Plastic to Make Red Pellets",
+   "creator": "Low Budget Process",
+   "channel_id": "UCO6uvyZG80KPYC-lgkl1AIg",
+   "date": "2026-12-14",
+   "seconds": 44,
+   "views": 1899778,
+   "likes": 10305,
+   "comments": 39,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/wxU1zm2r3XA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1899778
+    }
+   ],
+   "subs": 137000,
+   "sig": {
+    "age_days": 16,
+    "views_per_day": 118736,
+    "recent_per_day": null,
+    "engagement": 0.0054,
+    "subs": 137000,
+    "views_per_sub": 13.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NT5_SvleZZc",
+   "title": "A company from Kerala made India's 1st 100% biodegradable plastic bottle - Greenbio Products",
+   "creator": "gen.E",
+   "channel_id": "UCv0ZVHNQmQF1M681j6kK-Hw",
+   "date": "2026-02-11",
+   "seconds": 86,
+   "views": 1774059,
+   "likes": 56274,
+   "comments": 992,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/NT5_SvleZZc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1774059
+    }
+   ],
+   "subs": 517000,
+   "sig": {
+    "age_days": 322,
+    "views_per_day": 5510,
+    "recent_per_day": null,
+    "engagement": 0.0323,
+    "subs": 517000,
+    "views_per_sub": 3.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5_9qWuKdKVM",
+   "title": "Red Plastic Pellets Manufacturing | How Raw Plastic Granules Are Made in a Factory",
+   "creator": "madethisway",
+   "channel_id": "UCEieaVFr_BjgSrGDxaZzjQA",
+   "date": "2026-12-02",
+   "seconds": 41,
+   "views": 1717081,
+   "likes": 7112,
+   "comments": 6,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/5_9qWuKdKVM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1717081
+    }
+   ],
+   "subs": 7920,
+   "sig": {
+    "age_days": 28,
+    "views_per_day": 61324,
+    "recent_per_day": null,
+    "engagement": 0.0041,
+    "subs": 7920,
+    "views_per_sub": 216.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FC95aBqvQYY",
+   "title": "How Recycled Plastic Bags Become Plastic Chairs",
+   "creator": "Torque Garage ",
+   "channel_id": "UCgmU3l7YvjVClxrtZucYXJQ",
+   "date": "2026-12-06",
+   "seconds": 180,
+   "views": 1714641,
+   "likes": 17310,
+   "comments": 76,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FC95aBqvQYY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1714641
+    }
+   ],
+   "subs": 247000,
+   "sig": {
+    "age_days": 24,
+    "views_per_day": 71443,
+    "recent_per_day": null,
+    "engagement": 0.0101,
+    "subs": 247000,
+    "views_per_sub": 6.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VGvxNmZ4ygI",
+   "title": "🇮🇳🚩 Hanuman Ji Gota Manufacturing Process#shorts #bharat #madeinindia #factoryprocess",
+   "creator": "DARK MXD",
+   "channel_id": "UCYJ9XuJrX-bUCwsHLAtBqsg",
+   "date": "2026-11-06",
+   "seconds": 11,
+   "views": 1689752,
+   "likes": 0,
+   "comments": 10,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/VGvxNmZ4ygI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1689752
+    }
+   ],
+   "subs": 59500,
+   "sig": {
+    "age_days": 54,
+    "views_per_day": 31292,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 59500,
+    "views_per_sub": 28.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xcJPfvGbf2o",
+   "title": "Earned $500 in 3 Days! Cloning Parts Using Silicone Molds",
+   "creator": "Do as I Do",
+   "channel_id": "UCrVG8C1fybm_wPrUJ-VC2ZQ",
+   "date": "2026-07-19",
+   "seconds": 483,
+   "views": 1537788,
+   "likes": 9979,
+   "comments": 259,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/xcJPfvGbf2o/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1537788
+    }
+   ],
+   "subs": 102000,
+   "sig": {
+    "age_days": 164,
+    "views_per_day": 9377,
+    "recent_per_day": null,
+    "engagement": 0.0067,
+    "subs": 102000,
+    "views_per_sub": 15.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QB0dzUKNP80",
+   "title": "Recycling Waste Plastic to Make White Pellets",
+   "creator": "Low Budget Process",
+   "channel_id": "UCO6uvyZG80KPYC-lgkl1AIg",
+   "date": "2026-12-10",
+   "seconds": 20,
+   "views": 1349595,
+   "likes": 2643,
+   "comments": 2,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/QB0dzUKNP80/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1349595
+    }
+   ],
+   "subs": 137000,
+   "sig": {
+    "age_days": 20,
+    "views_per_day": 67480,
+    "recent_per_day": null,
+    "engagement": 0.002,
+    "subs": 137000,
+    "views_per_sub": 9.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=azeOx5zz7vo",
+   "title": "♻️ Recycled Plastic Melting Into A Geometric Mold ! #upcycling #plasticrecycling #asmr #diy #maker",
+   "creator": "Creative Ai ",
+   "channel_id": "UCzo1LuLdb9HXn5EQgK4rLNA",
+   "date": "2026-10-09",
+   "seconds": 11,
+   "views": 1252178,
+   "likes": 0,
+   "comments": 22,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/azeOx5zz7vo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1252178
+    }
+   ],
+   "subs": 34600,
+   "sig": {
+    "age_days": 82,
+    "views_per_day": 15270,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 34600,
+    "views_per_sub": 36.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dKr1T1RzkUo",
+   "title": "How LEGO Bricks are made in Factory!",
+   "creator": "ManuFactory",
+   "channel_id": "UChsseIeJ__fBxbkG9iImR5A",
+   "date": "2025-01-28",
+   "seconds": 508,
+   "views": 1090515,
+   "likes": 7900,
+   "comments": 281,
+   "query": "plastic injection molding process",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/dKr1T1RzkUo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1090515
+    }
+   ],
+   "subs": 4520,
+   "sig": {
+    "age_days": 701,
+    "views_per_day": 1556,
+    "recent_per_day": null,
+    "engagement": 0.0075,
+    "subs": 4520,
+    "views_per_sub": 241.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=eOufMwTDzq0",
+   "title": "Recycling Waste Plastic to Make White Pellets",
+   "creator": "Smartest Workers",
+   "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
+   "date": "2025-08-29",
+   "seconds": 39,
+   "views": 1036273,
+   "likes": 6474,
+   "comments": 22,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/eOufMwTDzq0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1036273
+    }
+   ],
+   "subs": 3540000,
+   "sig": {
+    "age_days": 488,
+    "views_per_day": 2124,
+    "recent_per_day": null,
+    "engagement": 0.0063,
+    "subs": 3540000,
+    "views_per_sub": 0.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=O64GMSxj644",
+   "title": "Pakistan’s Amazing Plastic Drum Recycling Factory 🏭♻️ #shortvideo",
+   "creator": "Kamdev Explainer",
+   "channel_id": "UCHUz01yQkErB5fDU5T2MDiA",
+   "date": "2026-07-31",
+   "seconds": 35,
+   "views": 987950,
+   "likes": 3338,
+   "comments": 1,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/O64GMSxj644/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 987950
+    }
+   ],
+   "subs": 124000,
+   "sig": {
+    "age_days": 152,
+    "views_per_day": 6500,
+    "recent_per_day": null,
+    "engagement": 0.0034,
+    "subs": 124000,
+    "views_per_sub": 8.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=loz9_jdrC2g",
+   "title": "Recycling Waste Plastic to Make White Pellets",
+   "creator": "Manufacturing Spot",
+   "channel_id": "UC8JvtqIEgpcfECHOSFi2bLQ",
+   "date": "2026-11-29",
+   "seconds": 25,
+   "views": 946692,
+   "likes": 2058,
+   "comments": 3,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/loz9_jdrC2g/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 946692
+    }
+   ],
+   "subs": 57800,
+   "sig": {
+    "age_days": 31,
+    "views_per_day": 30538,
+    "recent_per_day": null,
+    "engagement": 0.0022,
+    "subs": 57800,
+    "views_per_sub": 16.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IS0meDXqqOs",
+   "title": "How This Boat Hull Is Built Using Soil, Fiberglass, and Resin",
+   "creator": "MRA Narrate",
+   "channel_id": "UCE-aMu0mP9-UW1JLoSpihxw",
+   "date": "2026-03-28",
+   "seconds": 21,
+   "views": 942132,
+   "likes": 0,
+   "comments": 36,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/IS0meDXqqOs/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 942132
+    }
+   ],
+   "subs": 35300,
+   "sig": {
+    "age_days": 277,
+    "views_per_day": 3401,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 35300,
+    "views_per_sub": 26.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4hNY_zcV588",
+   "title": "Making a Stunning Epoxy Resin Rose Table Using Recycled Plastic DIY!#resinart, #upcycling,",
+   "creator": "JoJo Space Revival",
+   "channel_id": "UCsbzWWh8Vsoy9zqYZsDgXeg",
+   "date": "2026-10-12",
+   "seconds": 11,
+   "views": 874395,
+   "likes": 4417,
+   "comments": 15,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/4hNY_zcV588/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 874395
+    }
+   ],
+   "subs": 72100,
+   "sig": {
+    "age_days": 79,
+    "views_per_day": 11068,
+    "recent_per_day": null,
+    "engagement": 0.0051,
+    "subs": 72100,
+    "views_per_sub": 12.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MZOHSAhLP_g",
+   "title": "How Green Plastic Granules Are Made | Complete Plastic Dana Manufacturing Process",
+   "creator": "Factory Future",
+   "channel_id": "UC3vkqEBsON5uf_d5lJ2NJMg",
+   "date": "2026-08-09",
+   "seconds": 61,
+   "views": 847672,
+   "likes": 7978,
+   "comments": 26,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/MZOHSAhLP_g/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 847672
+    }
+   ],
+   "subs": 1010000,
+   "sig": {
+    "age_days": 143,
+    "views_per_day": 5928,
+    "recent_per_day": null,
+    "engagement": 0.0094,
+    "subs": 1010000,
+    "views_per_sub": 0.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KHGUSoRNsvc",
+   "title": "Making bulk order resin keychain #resin #resinart #resinkeychain #keychain #resinartist #resincrafts",
+   "creator": "BlueRay Crafts ",
+   "channel_id": "UCbioeb8kk_M5P9ctkTYvPAg",
+   "date": "2025-01-19",
+   "seconds": 41,
+   "views": 761621,
+   "likes": 13917,
+   "comments": 226,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/KHGUSoRNsvc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 761621
+    }
+   ],
+   "subs": 3360,
+   "sig": {
+    "age_days": 710,
+    "views_per_day": 1073,
+    "recent_per_day": null,
+    "engagement": 0.0186,
+    "subs": 3360,
+    "views_per_sub": 226.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6xj3BHsVWA8",
+   "title": "I Turned Plastic Bottle Caps Into a $2,000 Resin Table 😱#resintable #epoxyresin",
+   "creator": "JoJo Space Revival",
+   "channel_id": "UCsbzWWh8Vsoy9zqYZsDgXeg",
+   "date": "2026-11-12",
+   "seconds": 11,
+   "views": 761408,
+   "likes": 2438,
+   "comments": 3,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/6xj3BHsVWA8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 761408
+    }
+   ],
+   "subs": 72100,
+   "sig": {
+    "age_days": 48,
+    "views_per_day": 15863,
+    "recent_per_day": null,
+    "engagement": 0.0032,
+    "subs": 72100,
+    "views_per_sub": 10.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GD52Dt4hAgM",
+   "title": "How Plastic Pellets Are Made | Waste Plastic Recycling Process In Factory",
+   "creator": "Manufacturing Spot",
+   "channel_id": "UC8JvtqIEgpcfECHOSFi2bLQ",
+   "date": "2026-11-30",
+   "seconds": 26,
+   "views": 757473,
+   "likes": 1614,
+   "comments": 2,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/GD52Dt4hAgM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 757473
+    }
+   ],
+   "subs": 57800,
+   "sig": {
+    "age_days": 30,
+    "views_per_day": 25249,
+    "recent_per_day": null,
+    "engagement": 0.0021,
+    "subs": 57800,
+    "views_per_sub": 13.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kQqG15ffer8",
+   "title": "12” Quran Rehal Making || Quran Stand || Silk effect in resin",
+   "creator": "Naqsh By Awais",
+   "channel_id": "UCzP68GW3GZoC6KsEOkG5JtQ",
+   "date": "2025-07-14",
+   "seconds": 39,
+   "views": 732567,
+   "likes": 15507,
+   "comments": 66,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/kQqG15ffer8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 732567
+    }
+   ],
+   "subs": 48100,
+   "sig": {
+    "age_days": 534,
+    "views_per_day": 1372,
+    "recent_per_day": null,
+    "engagement": 0.0213,
+    "subs": 48100,
+    "views_per_sub": 15.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ScBhy3xcsbQ",
+   "title": "🎨 Making a Mini Koi Pond from Recycled Plastic ! #upcycling #miniatureart #asmrcrafts #diyprojects",
+   "creator": "Creative Ai ",
+   "channel_id": "UCzo1LuLdb9HXn5EQgK4rLNA",
+   "date": "2026-10-23",
+   "seconds": 11,
+   "views": 706777,
+   "likes": 0,
+   "comments": 5,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/ScBhy3xcsbQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 706777
+    }
+   ],
+   "subs": 34600,
+   "sig": {
+    "age_days": 68,
+    "views_per_day": 10394,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 34600,
+    "views_per_sub": 20.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FkrQjNXMkLw",
+   "title": "How White Plastic Pellets Are Made",
+   "creator": "Smartest Workers",
+   "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
+   "date": "2026-06-10",
+   "seconds": 67,
+   "views": 699402,
+   "likes": 4668,
+   "comments": 18,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FkrQjNXMkLw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 699402
+    }
+   ],
+   "subs": 3540000,
+   "sig": {
+    "age_days": 203,
+    "views_per_day": 3445,
+    "recent_per_day": null,
+    "engagement": 0.0067,
+    "subs": 3540000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BZW7cEhpRRk",
+   "title": "How sugarcane waste is replacing plastic for food packaging in India - CHUK",
+   "creator": "gen.E",
+   "channel_id": "UCv0ZVHNQmQF1M681j6kK-Hw",
+   "date": "2025-08-22",
+   "seconds": 75,
+   "views": 516493,
+   "likes": 26216,
+   "comments": 384,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/BZW7cEhpRRk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 516493
+    }
+   ],
+   "subs": 517000,
+   "sig": {
+    "age_days": 495,
+    "views_per_day": 1043,
+    "recent_per_day": null,
+    "engagement": 0.0515,
+    "subs": 517000,
+    "views_per_sub": 1.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=p_wmUxAYZx0",
+   "title": "पालीथीन कैसे बनती है | factory stories with AI | How Polyethylene Is Made # manufacturing",
+   "creator": "Factory Stories with AI",
+   "channel_id": "UCfJzEdeCKhODAixaj62NL2A",
+   "date": "2026-08-20",
+   "seconds": 169,
+   "views": 508305,
+   "likes": 9809,
+   "comments": 53,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/p_wmUxAYZx0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 508305
+    }
+   ],
+   "subs": 131000,
+   "sig": {
+    "age_days": 132,
+    "views_per_day": 3851,
+    "recent_per_day": null,
+    "engagement": 0.0194,
+    "subs": 131000,
+    "views_per_sub": 3.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8hLlbk0fFQM",
+   "title": "The complete process of making polyethylene from plastic pellets in a factory.#shortsfeed #ytshorts",
+   "creator": "Ajker news",
+   "channel_id": "UCTu1tHt5GHrN0V985kVfoBA",
+   "date": "2026-03-04",
+   "seconds": 179,
+   "views": 431922,
+   "likes": 4121,
+   "comments": 23,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/8hLlbk0fFQM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 431922
+    }
+   ],
+   "subs": 2540000,
+   "sig": {
+    "age_days": 301,
+    "views_per_day": 1435,
+    "recent_per_day": null,
+    "engagement": 0.0096,
+    "subs": 2540000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Xh016tPp1w4",
+   "title": "99% लोग नहीं जानते प्लास्टिक कैसे बनता है! 😱 कच्चे तेल से Plastic बनने का पूरा Process",
+   "creator": "PROCESS BHARAT",
+   "channel_id": "UCPljsEQi2I0A-6z1t9LBRqQ",
+   "date": "2026-08-21",
+   "seconds": 175,
+   "views": 378092,
+   "likes": 14936,
+   "comments": 93,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Xh016tPp1w4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 378092
+    }
+   ],
+   "subs": 278000,
+   "sig": {
+    "age_days": 131,
+    "views_per_day": 2886,
+    "recent_per_day": null,
+    "engagement": 0.0397,
+    "subs": 278000,
+    "views_per_sub": 1.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=U8VhwEHWg3w",
+   "title": "Normal Scale → Beautiful Resin Art 😍✨ | DIY Resin Scale Making | Dory Creation #ResinArt #shorts",
+   "creator": "Dory Creation",
+   "channel_id": "UCUor5LTOaHUS6F7q17lNi4w",
+   "date": "2026-10-08",
+   "seconds": 172,
+   "views": 347577,
+   "likes": 6993,
+   "comments": 76,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/U8VhwEHWg3w/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 347577
+    }
+   ],
+   "subs": 549000,
+   "sig": {
+    "age_days": 83,
+    "views_per_day": 4188,
+    "recent_per_day": null,
+    "engagement": 0.0203,
+    "subs": 549000,
+    "views_per_sub": 0.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bycVtx07f0w",
+   "title": "The Surprising Science of Plastics",
+   "creator": "The Efficient Engineer",
+   "channel_id": "UCXAS_Ekkq0iFJ9dSUIkcAkw",
+   "date": "2025-04-08",
+   "seconds": 1557,
+   "views": 253683,
+   "likes": 6536,
+   "comments": 173,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/bycVtx07f0w/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 253683
+    }
+   ],
+   "subs": 1530000,
+   "sig": {
+    "age_days": 631,
+    "views_per_day": 402,
+    "recent_per_day": null,
+    "engagement": 0.0264,
+    "subs": 1530000,
+    "views_per_sub": 0.2
+   }
+  }
+ ],
+ "under": [
+  {
+   "url": "https://www.youtube.com/watch?v=gRdviFTViSM",
+   "title": "Plastic Recycling Granules Plant [Scrap to Plastic Granules Making Process] HDPE|PP|LD Plastic Scrap",
+   "creator": "Nilkanth Engitech Pvt. Ltd.",
+   "channel_id": "UCxdu7it0eywUeqLgyXLzPgQ",
+   "date": "2025-05-26",
+   "seconds": 231,
+   "views": 247140,
+   "likes": 2404,
+   "comments": 38,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/gRdviFTViSM/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-rT6AI_9Rz4",
+   "title": "Making Pressed Flower Resin Tiles From Plastic Bottles | DIY Botanical Kitchen",
+   "creator": "Mr.Limitless",
+   "channel_id": "UC3uCgj3u2TUNqej3udQi6yQ",
+   "date": "2026-08-22",
+   "seconds": 21,
+   "views": 234682,
+   "likes": 0,
+   "comments": 1,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/-rT6AI_9Rz4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=aGKS2vsYZIk",
+   "title": "Tirupati Balaji Resin Murti Manufacturer In Delhi • Noida TwiiMart 9310847474",
+   "creator": "TwiiMart",
+   "channel_id": "UCwm1vk89oWd40Xfde4HvpJg",
+   "date": "2025-07-25",
+   "seconds": 24,
+   "views": 208148,
+   "likes": 2437,
+   "comments": 194,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/aGKS2vsYZIk/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o3ei7uS2uD4",
+   "title": "🔫 How Electric Water Guns Are Made",
+   "creator": "Viral Factory AI",
+   "channel_id": "UCH_zjI6sA0A4Vv6ieFBEOCg",
+   "date": "2026-12-28",
+   "seconds": 11,
+   "views": 207112,
+   "likes": 849,
+   "comments": 3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gvzEpNRLSi8",
+   "title": "How Car Dashboards Are Made from Melted Plastic Pellets | Amazing Factory Process",
+   "creator": "Skills Unit",
+   "channel_id": "UCXtu0Zsbo8y9c4zFox1Hguw",
+   "date": "2026-07-14",
+   "seconds": 734,
+   "views": 197947,
+   "likes": 1066,
+   "comments": 61,
+   "query": "how plastic pellets are made",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/gvzEpNRLSi8/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=siGdQlfg7Ws",
+   "title": "⚙️ Behind The Scenes: Making Tiranga Resin Idols",
+   "creator": "secne story ",
+   "channel_id": "UCpBxdSosRqC85vdkjkfQi3g",
+   "date": "2026-12-20",
+   "seconds": 11,
+   "views": 138026,
+   "likes": 1405,
+   "comments": 2,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/siGdQlfg7Ws/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3XWiKWR2AXY",
+   "title": "🌸 Upcycling Plastic Caps Into A Custom Resin Table",
+   "creator": "Hafiz Mohsin",
+   "channel_id": "UCJS1RYEpxDHZQoolumsjpiw",
+   "date": "2026-12-17",
+   "seconds": 10,
+   "views": 131358,
+   "likes": 766,
+   "comments": 4,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/3XWiKWR2AXY/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IerQ6_ajvBY",
+   "title": "Wait... Resin 3D Prints are Suddenly Functional?",
+   "creator": "The Next Layer",
+   "channel_id": "UCB5Nin2VBUeNLqamqEVh-2A",
+   "date": "2025-10-23",
+   "seconds": 1283,
+   "views": 129185,
+   "likes": 2016,
+   "comments": 357,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/IerQ6_ajvBY/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wM14zIs7INc",
+   "title": "⚙️ How Injection Molding Creates Motorcycle Parts",
+   "creator": "sahil youtuber kGN",
+   "channel_id": "UCvyJdnFZQLqB5HdQcfM46Sg",
+   "date": "2026-12-11",
+   "seconds": 11,
+   "views": 121258,
+   "likes": 310,
+   "comments": 4
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HuhZ20M8Mbw",
+   "title": "Recycling Waste Plastic to Make Red Pellets",
+   "creator": "Manufacturing Spot",
+   "channel_id": "UC8JvtqIEgpcfECHOSFi2bLQ",
+   "date": "2026-12-12",
+   "seconds": 30,
+   "views": 114698,
+   "likes": 372,
+   "comments": 1,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/HuhZ20M8Mbw/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NrzpP_YeRTU",
+   "title": "Amazing plastic bucket molding inside a factory die!",
+   "creator": "Crafts Zone",
+   "channel_id": "UCtTTcG6hEi-sSCE7Xrg6Jxw",
+   "date": "2026-12-20",
+   "seconds": 39,
+   "views": 84852,
+   "likes": 603,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TrA1tis_bBw",
+   "title": "Ganesh Resin statue factory#customization  #ganesh  #ornaments #statue #factory #sculpture #resin",
+   "creator": "Cai Yan",
+   "channel_id": "UCmVXIJNbUXxC_v4OkX91arg",
+   "date": "2025-03-10",
+   "seconds": 15,
+   "views": 71546,
+   "likes": 405,
+   "comments": 22,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/TrA1tis_bBw/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JUJNlzsGtU8",
+   "title": "Melted Bottle Caps Turned Into STUNNING Emerald Green Floral Resin Coasters! ✨",
+   "creator": "Vision Créative Hub",
+   "channel_id": "UCKGTqtMfJceeObnSF4N6q6g",
+   "date": "2026-12-16",
+   "seconds": 31,
+   "views": 64849,
+   "likes": 569,
+   "comments": 7,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/JUJNlzsGtU8/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_3s1n4ryC_Y",
+   "title": "できたての梱包材を、すぐに出荷しない理由",
+   "creator": "TTM_jp",
+   "channel_id": "UCFOc6aGTDlraKNdDrkjjNBw",
+   "date": "2026-12-24",
+   "seconds": 25,
+   "views": 57209,
+   "likes": 167,
+   "comments": 5,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/_3s1n4ryC_Y/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=G6_T9xqPqpo",
+   "title": "⚙️ Precision Injection Molding: Tricolor Plastic Prods",
+   "creator": "Rohit Meena",
+   "channel_id": "UCpesuExKPNLCV6zasFMhCqg",
+   "date": "2026-12-17",
+   "seconds": 11,
+   "views": 56408,
+   "likes": 326,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7HOjv6UK2rU",
+   "title": "Pocket Nameplate & NCC Badge Making | Sublimation Printing + UV Resin Demo",
+   "creator": "Copstyle com",
+   "channel_id": "UC6v-Hk2-oL0CjfCKcRUhHSw",
+   "date": "2025-03-10",
+   "seconds": 987,
+   "views": 56152,
+   "likes": 767,
+   "comments": 0,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/7HOjv6UK2rU/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RErdpa3Mjrw",
+   "title": "Agricultural Plastic Shovel Injection Molding",
+   "creator": "Alpine mold",
+   "channel_id": "UCLAmIC0XGX06Ib1CyNh7yjg",
+   "date": "2026-12-14",
+   "seconds": 15,
+   "views": 52693,
+   "likes": 338,
+   "comments": 3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3q8Hko9I7lI",
+   "title": "Making silicone molds for resin #MoldMaking #Miniatures",
+   "creator": "Harnett Studio",
+   "channel_id": "UC61ZXZLRRJwBQSUc5vTkFFQ",
+   "date": "2025-05-05",
+   "seconds": 83,
+   "views": 45099,
+   "likes": 0,
+   "comments": 39,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/3q8Hko9I7lI/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9drB5zBXaIM",
+   "title": "⚙️ How Industrial Injection Molding Creates Products",
+   "creator": "Manufacturing with AI",
+   "channel_id": "UCReL4UnmRhgrcYDO2ov7Wug",
+   "date": "2026-12-09",
+   "seconds": 11,
+   "views": 41324,
+   "likes": 252,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zIoEklpRJzE",
+   "title": "⚙️ How Plastic Injection Molding Works",
+   "creator": "sahil youtuber kGN",
+   "channel_id": "UCvyJdnFZQLqB5HdQcfM46Sg",
+   "date": "2026-12-17",
+   "seconds": 11,
+   "views": 39359,
+   "likes": 132,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=piuylOviYCs",
+   "title": "FDM vs RESIN vs ALUMINUM MOLDS",
+   "creator": "Action BOX",
+   "channel_id": "UCHrFvnP1EEEZHNam_Nk_5rQ",
+   "date": "2026-02-25",
+   "seconds": 70,
+   "views": 38088,
+   "likes": 952,
+   "comments": 38,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/piuylOviYCs/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cw5zz14b1eM",
+   "title": "CNC machining what price they offer #moldmaker #cnc #factory #cncmchining #injectionmolding",
+   "creator": "Masato Tanaka",
+   "channel_id": "UCln_m__tRcDPiCpnCBAFhog",
+   "date": "2026-12-23",
+   "seconds": 37,
+   "views": 37314,
+   "likes": 435,
+   "comments": 46
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=f6rMd8GhIaw",
+   "title": "⚙️ How Injection Molding Creates Plastic Stationery",
+   "creator": "AI Bharat Stories",
+   "channel_id": "UCV30iHsXX_0dwEzKHI6mA1g",
+   "date": "2026-12-16",
+   "seconds": 11,
+   "views": 34314,
+   "likes": 236,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ug6tEemEChY",
+   "title": "⚙️ How Injection Molding Works: A 3D Breakdown #engineering #automobile #automobile #automotive",
+   "creator": "​MECHANIX 3D",
+   "channel_id": "UCia6BBQclshobutoPy1Da_Q",
+   "date": "2026-12-27",
+   "seconds": 11,
+   "views": 33870,
+   "likes": 65,
+   "comments": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Wo-fXHDk_yA",
+   "title": "Poly VS Epoxy Resin - Which is better?",
+   "creator": "Zak Beard Surfboards",
+   "channel_id": "UCS1-F51mFedrG-QXxxeuWow",
+   "date": "2025-09-30",
+   "seconds": 294,
+   "views": 33505,
+   "likes": 403,
+   "comments": 36,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Wo-fXHDk_yA/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yPlnFrXmhF0",
+   "title": "Epoxy Resin Manufacturing Plant: कैसे शुरू करें? पूरी जानकारी | Booming Chemical Business",
+   "creator": "Entrepreneur India",
+   "channel_id": "UCZ_ze60L9PratISNxDwFEVg",
+   "date": "2024-12-31",
+   "seconds": 410,
+   "views": 22477,
+   "likes": 395,
+   "comments": 33,
+   "query": "plastic resin manufacturing",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/yPlnFrXmhF0/hqdefault.jpg"
+  }
+ ],
+ "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"
+}

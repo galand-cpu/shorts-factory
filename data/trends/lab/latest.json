@@ -1,6 +1,6 @@
 {
  "page": "lab",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "profile": {
   "niche": "psychology",
   "sub_niche": "whiteboard psychology explainers about habits, emotions, confidence and decisions",
@@ -32,7 +32,7 @@
    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18140486410655444",
@@ -45,7 +45,7 @@
    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18118377692075898",
@@ -58,7 +58,7 @@
    "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "17935316658385596",
@@ -71,7 +71,7 @@
    "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18121145071824100",
@@ -84,7 +84,7 @@
    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18192631339412471",
@@ -97,7 +97,7 @@
    "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "17932735890429370",
@@ -110,7 +110,7 @@
    "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18064739447789706",
@@ -123,7 +123,7 @@
    "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18095478044468440",
@@ -136,7 +136,7 @@
    "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18123131236962874",
@@ -149,19 +149,19 @@
    "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
-  "pattern: List common examples then state a surprising universal truth.",
-  "pattern: Pose a hypothetical scenario that ends with a curiosity-driven question.",
-  "pattern: Identify a common item and ask about its most extreme quality.",
-  "pattern: Make a bold, provocative claim about a relatable person or topic.",
+  "pattern: State a shocking or concerning fact about an everyday item or habit.",
+  "pattern: Ask a provocative or controversial question about human anatomy or traits.",
+  "pattern: Challenge the audience with a direct question regarding their identity or categorization.",
+  "pattern: Explain the complex mechanics and harsh reality behind a widely discussed substance or topic.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "accounts": [
    "kurzgesagt",
    "asapscience"
@@ -177,38 +177,38 @@
   ],
   "why": [
    {
-    "what": "Use second-person pronouns to address the viewer directly in the opening line.",
-    "why": "It creates immediate personal relevance, making the viewer feel the information is specifically applicable to them.",
-    "apply": "Frame psychological insights about habits or emotions as direct observations of the viewer's own life.",
+    "what": "Breakout hooks rely on universal factual statements rather than direct questions.",
+    "why": "Viewers experience lower friction when presented with a relatable premise rather than being put on the spot by an interrogation.",
+    "apply": "Start our whiteboard explainers on habits or decisions with broad everyday realities instead of asking the audience questions.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Incorporate specific numbers or quantities into the first sentence.",
-    "why": "Quantifiable data provides a sense of scale and concrete reality that stimulates intellectual curiosity.",
-    "apply": "Use specific figures or counts when discussing psychological trends or decision-making patterns.",
-    "kind": "hook",
+    "what": "Inclusion of specific aggregate numbers inside the opening line drives high outlier performance.",
+    "why": "Quantifiable figures create an immediate sense of scale and precision that triggers cognitive curiosity and promises a definitive answer.",
+    "apply": "Incorporate compelling statistics or counts relating to human emotions and behavior into the first sentence of our scripts.",
+    "kind": "topic",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Utilize longer, more descriptive opening statements rather than short, punchy phrases.",
-    "why": "A more detailed setup provides a narrative foundation that makes the subsequent explanation feel more grounded.",
-    "apply": "Start our whiteboard explainers with a descriptive sentence that sets the scene for the psychological concept.",
+    "what": "Top-performing content frequently addresses the individual viewer directly in the initial hook.",
+    "why": "Personal pronouns establish an immediate psychological connection and make the broad psychological concept feel intensely personal.",
+    "apply": "Address the watcher directly within the first spoken line of our whiteboard videos about confidence and personal growth.",
+    "kind": "emotion",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Breakout captions are significantly more detailed and descriptive than ordinary ones.",
+    "why": "Longer introductory text provides deeper context upfront, priming the audience to invest more attention before the video even begins.",
+    "apply": "Expand the depth and context of our text captions to set stronger expectations for the psychological insights that follow.",
     "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Schedule high-impact content for Sunday releases.",
-    "why": "This timing likely aligns with when viewers are in a more receptive or reflective state of mind.",
-    "apply": "Plan our most significant psychological deep-dives for Sunday posting.",
+    "what": "All analyzed breakout posts were published exclusively on Sundays.",
+    "why": "Users tend to have higher availability and greater inclination for reflective, educational content at the end of the weekend.",
+    "apply": "Schedule our core psychology explainer videos to drop consistently on Sunday evenings when audiences seek reflective content.",
     "kind": "timing",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Connect abstract concepts to common, everyday items or experiences.",
-    "why": "It reduces cognitive load by grounding complex ideas in the viewer's immediate, familiar reality.",
-    "apply": "Link cognitive biases or emotions to common daily routines or household objects.",
-    "kind": "topic",
     "label": "AI ESTIMATE from captions + numbers"
    }
   ],

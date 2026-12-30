@@ -1,0 +1,18 @@
+{
+ "primary": {
+  "engine": "kokoro",
+  "id": "am_onyx",
+  "speed": 0.98,
+  "style": "deep, steady American man; professional industrial narration",
+  "licence": "Kokoro-82M voices, Apache-2.0 (free for commercial use)"
+ },
+ "backup": {
+  "engine": "kokoro",
+  "id": "bm_george",
+  "speed": 1.0,
+  "style": "British man, clear and even",
+  "licence": "Kokoro-82M voices, Apache-2.0 (free for commercial use)"
+ },
+ "since": "2026-12-30",
+ "history": []
+}

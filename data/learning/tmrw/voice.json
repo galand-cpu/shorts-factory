@@ -1,0 +1,17 @@
+{
+ "primary": {
+  "engine": "qwen",
+  "id": "tmrw_narr_a",
+  "style": "curious, optimistic man (owner's pick 2026-12-23, sample 37)",
+  "licence": "Qwen3-TTS-12Hz-1.7B; licence NOT yet verified here - check its Hugging Face model card. Designed voice, not cloned"
+ },
+ "backup": {
+  "engine": "kokoro",
+  "id": "am_michael",
+  "speed": 1.0,
+  "style": "clear American man",
+  "licence": "Kokoro-82M voices, Apache-2.0 (free for commercial use)"
+ },
+ "since": "2026-12-30",
+ "history": []
+}

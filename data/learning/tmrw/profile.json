@@ -1,0 +1,30 @@
+{
+ "brand": "tmrw",
+ "version": 1,
+ "date": "2026-12-30",
+ "fixed": [
+  "Explain one real future technology or trend per video: what exists today vs what is still a forecast, clearly labelled.",
+  "Curious, optimistic narrator (the owner's chosen voice); never present predictions as facts."
+ ],
+ "learned": [
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The Why/How Exploratory Short (Our page tmrw will produce snappy under-60-second shorts addressing scientific and technological curiosities, beginning our titles explicitly with 'Why' or 'How' to drive immediate algorithmic curiosity.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
+   "added": "2026-12-30",
+   "confirmed": "2026-12-30"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The Definitive Deep-Dive Series (tmrw will launch a recurring thematic series focusing on emerging futuristic infrastructure, maintaining consistent formatting across installments while covering entirely new technical subjects.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 4 top videos",
+   "added": "2026-12-30",
+   "confirmed": "2026-12-30"
+  }
+ ],
+ "changes": [
+  "added: Format proven in the niche: The Why/How Exploratory Short (Our page tmrw will produce snappy under-60-second shorts addressing scientific and technological curiosities, beginning our titles explicitly with 'Why' or 'How' to drive immediate algorithmic curiosity.) (because AI ESTIMATE from titles + measured numbers; cites 3 top videos)",
+  "added: Format proven in the niche: The Definitive Deep-Dive Series (tmrw will launch a recurring thematic series focusing on emerging futuristic infrastructure, maintaining consistent formatting across installments while covering entirely new technical subjects.) (because AI ESTIMATE from titles + measured numbers; cites 4 top videos)"
+ ],
+ "reason": "daily learning 2026-12-30"
+}

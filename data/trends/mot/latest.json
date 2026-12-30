@@ -1,6 +1,6 @@
 {
  "page": "mot",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "profile": {
   "niche": "motivation",
   "sub_niche": "motivation, discipline, confidence, consistency, resilience, self-improvement and personal development (almost wordless stick-figure films)",
@@ -204,7 +204,7 @@
    "url": "https://www.instagram.com/reel/Df6d-qJoO8R/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18655088005050619",
@@ -217,7 +217,7 @@
    "url": "https://www.instagram.com/reel/DgrXdO7oZ9y/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18130825822657856",
@@ -230,7 +230,7 @@
    "url": "https://www.instagram.com/reel/DgErhXUIVXy/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18101260196425366",
@@ -243,7 +243,7 @@
    "url": "https://www.instagram.com/reel/Df1ZX0Ko6O6/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18142566043758305",
@@ -256,7 +256,7 @@
    "url": "https://www.instagram.com/reel/DgHRXGhI725/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18124067507054250",
@@ -269,7 +269,7 @@
    "url": "https://www.instagram.com/reel/DhFtEwgBp6h/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18118136285151368",
@@ -282,7 +282,7 @@
    "url": "https://www.instagram.com/reel/DgqExfBBZhm/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18486245812113585",
@@ -295,7 +295,7 @@
    "url": "https://www.instagram.com/reel/DgGJ4Q3BL0R/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18120267715970529",
@@ -308,7 +308,7 @@
    "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "17981182434167439",
@@ -321,19 +321,19 @@
    "url": "https://www.instagram.com/reel/DhNbV4-BYei/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 1 with a number, 3 speak to 'you'",
-  "pattern: State a surprising statistic about a specific cumulative process involving ancestors or participants",
-  "pattern: Direct command regarding emotional resilience followed by a negative imperative action",
-  "pattern: Call to action identifying a companion who provided critical support during a struggle",
-  "pattern: Ask a direct question to the viewer about their personal financial streams",
+  "pattern: State a surprising statistical or historical fact involving a huge number or generational scale",
+  "pattern: Command the viewer to take an action regarding a specific person in their life",
+  "pattern: Ask a direct question challenging the viewer's current financial or personal situation",
+  "pattern: Give a short procedural title or instruction followed by a creative descriptive label",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "accounts": [
    "moonshotmotion",
    "__blueflames",
@@ -348,37 +348,37 @@
   ],
   "why": [
    {
-    "what": "A quarter of the breakout posts integrate specific statistical numbers directly into their opening lines, whereas ordinary posts feature zero numbers.",
-    "why": "Concrete data combined with vast scale triggers instant cognitive dissonance and intense curiosity, forcing viewers to stop scrolling to process the magnitude of the figure.",
-    "apply": "Open our stick-figure motivation films with shocking, mathematically precise statistics regarding time, probability, or human history to grab immediate attention.",
+    "what": "Breakouts incorporate specific large statistical quantities right in their opening text hooks.",
+    "why": "Exact high numbers create an immediate cognitive gap and intense curiosity, forcing the viewer to pause and calculate the grand scale.",
+    "apply": "Begin scripts with surprising quantitative metrics about human history, time elapsed, or cumulative odds instead of vague philosophical statements.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "The breakout captions are nearly twice as long on median as the ordinary post captions.",
-    "why": "Longer text prompts viewers to spend more time reading while the video loops, which boosts algorithmic signal through increased watch time and engagement depth.",
-    "apply": "Write slightly more detailed, thought-provoking context in our post captions to keep users reading while the wordless animation replays in the background.",
+    "what": "Breakout captions feature a noticeably higher median word count compared to ordinary posts.",
+    "why": "Slightly longer text setups provide essential context and emotional priming before the animation even registers, driving higher initial algorithmic retention.",
+    "apply": "Draft slightly more descriptive and contextualizing introductory text overlays rather than ultra-short punchlines.",
     "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "High-performing content over-indexes heavily on being published on Mondays.",
-    "why": "Audiences experience a collective psychological reset at the start of the workweek, making them significantly more receptive to motivational and self-improvement messaging.",
-    "apply": "Schedule our core self-discipline and resilience stick-figure releases specifically for Monday mornings when viewer intent for personal development peaks.",
+    "what": "A significant share of breakout posts are published specifically on Mondays.",
+    "why": "Audiences actively seek motivation, discipline, and personal reset content at the very start of the work week when aspiration is highest.",
+    "apply": "Schedule our strongest resilience and discipline concepts specifically for Monday morning publication slots.",
     "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout opening lines focus on existential lineage and collective human interconnectedness rather than standard individual advice.",
-    "why": "Broad, philosophical concepts addressing deep-seated origins create profound emotional resonance and shared identity among diverse audience segments.",
-    "apply": "Structure our narrative themes around universal human origins and shared endurance rather than isolated productivity tips.",
+    "what": "Top-performing hooks leverage existential framing regarding shared human origin and vast ancestry.",
+    "why": "Placing the individual viewer inside a vast generational lineage triggers deep feelings of belonging, purpose, and emotional weight.",
+    "apply": "Frame personal self-improvement topics around long-term legacy, generational continuity, and collective human struggle.",
     "kind": "emotion",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "The top-performing content achieves exponential view multipliers up to hundreds of times the baseline median through distinct structural framing.",
-    "why": "Outlier hooks successfully bypass feed fatigue by introducing an unconventional premise that feels entirely distinct from standard niche tropes.",
-    "apply": "Test radical, unconventional framing for our confidence and consistency videos instead of relying on standard motivational clichés.",
+    "what": "Breakout opening lines prompt direct interpersonal connection and mutual acknowledgment.",
+    "why": "Directing the audience to think about specific peers activates social accountability and drives share behavior through tagging loops.",
+    "apply": "Construct scenarios that make the viewer immediately think of a specific partner, mentor, or rival in their own life.",
     "kind": "topic",
     "label": "AI ESTIMATE from captions + numbers"
    }

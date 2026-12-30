@@ -1,0 +1,17 @@
+{
+ "primary": {
+  "engine": "qwen",
+  "id": "lab_narr_a",
+  "style": "warm, friendly woman (owner's pick 2026-12-23, sample 30)",
+  "licence": "Qwen3-TTS-12Hz-1.7B; licence NOT yet verified here - check its Hugging Face model card. Designed voice, not cloned"
+ },
+ "backup": {
+  "engine": "kokoro",
+  "id": "af_heart",
+  "speed": 1.0,
+  "style": "warm American woman",
+  "licence": "Kokoro-82M voices, Apache-2.0 (free for commercial use)"
+ },
+ "since": "2026-12-30",
+ "history": []
+}

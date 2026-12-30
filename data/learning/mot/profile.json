@@ -1,0 +1,31 @@
+{
+ "brand": "mot",
+ "version": 1,
+ "date": "2026-12-30",
+ "fixed": [
+  "STRICT: one person only, no dialogue, no spoken narration, no voice of any kind.",
+  "Cinematic wordless short film: camera movement, light and one visual symbol carry the story; emotional music; a visual payoff at the end.",
+  "Short on-screen captions only, following the owner's three caption rules."
+ ],
+ "learned": [
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The Conceptual Comparison Series. Structure: A comparison of three or more abstract virtues or states. Length: 30-60 seconds. Title pattern: [Concept A] vs [Concept B] vs [Concept C]. (Create a series for Unstoppable Steps titled 'Resilience vs Consistency vs Discipline' using stick figures to demonstrate how each concept handles a specific challenge.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 2 top videos",
+   "added": "2026-12-30",
+   "confirmed": "2026-12-30"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The Dual-Statement Maxim. Structure: Two short, punchy, related truths or a command followed by a consequence. Length: Under 60 seconds. Title pattern: [Short Statement] | [Impactful Truth]. (Produce a short stick-figure film with the title 'Stay Consistent | Results Take Time' to illustrate the value of persistence.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 2 top videos",
+   "added": "2026-12-30",
+   "confirmed": "2026-12-30"
+  }
+ ],
+ "changes": [
+  "added: Format proven in the niche: The Conceptual Comparison Series. Structure: A comparison of three or more abstract virtues or states. Length: 30-60 seconds. Title pattern: [Concept A] vs [Concept B] vs [Concept C]. (Create a series for Unstoppable Steps titled 'Resilience vs Consistency vs Discipline' using stick figures to demonstrate how each concept handles a specific challenge.) (because AI ESTIMATE from titles + measured numbers; cites 2 top videos)",
+  "added: Format proven in the niche: The Dual-Statement Maxim. Structure: Two short, punchy, related truths or a command followed by a consequence. Length: Under 60 seconds. Title pattern: [Short Statement] | [Impactful Truth]. (Produce a short stick-figure film with the title 'Stay Consistent | Results Take Time' to illustrate the value of persistence.) (because AI ESTIMATE from titles + measured numbers; cites 2 top videos)"
+ ],
+ "reason": "daily learning 2026-12-30"
+}

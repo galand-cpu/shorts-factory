@@ -1,14 +1,16 @@
 {
  "date": "2026-12-28",
+ "refreshed": "2026-12-30",
+ "threshold": 1000000,
  "next_query": 3,
  "measured": [
-  "63 videos with 1M+ views (median 12,419,889); compared with 1 under 1M from the same searches",
-  "length: median 46 s on 1M+ videos; 42 of 63 are 60 s or shorter (under 1M: median 282 s)",
-  "a number in the title: 6% of 1M+ vs 100% under 1M",
+  "63 top videos (median 12,995,021); compared with 12 under 1M from the same searches",
+  "length: median 46 s on 1M+ videos; 42 of 63 are 60 s or shorter (under 1M: median 131 s)",
+  "a number in the title: 6% of 1M+ vs 58% under 1M",
   "a question in the title: 6% of 1M+ vs 0% under 1M",
-  "\"you/your\" in the title: 17% of 1M+ vs 0% under 1M",
-  "the title starts with \"why/how\": 0% of 1M+ vs 100% under 1M",
-  "a word in CAPITALS: 6% of 1M+ vs 100% under 1M",
+  "\"you/your\" in the title: 17% of 1M+ vs 8% under 1M",
+  "the title starts with \"why/how\": 0% of 1M+ vs 8% under 1M",
+  "a word in CAPITALS: 6% of 1M+ vs 50% under 1M",
   "title words: median 9 on 1M+ vs 9 under 1M",
   "SERIES: Simply Animated has 5 million-view videos in the library (a repeatable format), e.g. Discipline Doesn't Negotiate | Work smart over hard | Make it happen, prove it to yourself",
   "SERIES: MindFrame Animation  has 4 million-view videos in the library (a repeatable format), e.g. Motivation vs Discipline vs Obsession: 365 Days on One Bar🩸  | Motivation vs Discipline vs Obsession vs Anger: The Mine 🩸 # | He Wasn't Better. He Just Started Again."
@@ -55,6 +57,380 @@
    "label": "AI ESTIMATE from titles + measured numbers"
   }
  ],
+ "rankings": {
+  "lifetime_views": [
+   {
+    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
+    "title": "Comfort Grows Weak Roots",
+    "creator": "Never Draw Back",
+    "value": 70384516
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
+    "title": "Discipline Doesn't Negotiate",
+    "creator": "Simply Animated",
+    "value": 61552982
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
+    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
+    "creator": "DeepThought Animation",
+    "value": 56623793
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
+    "title": "Same Class, Same Age, Different Destinies.😳 #motivation #inspiration #explorepage #shortsfeed",
+    "creator": "EllevnX ",
+    "value": 53784006
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rjou6-OISP4",
+    "title": "When artists stop being relatable  #shorts #funny #animations #art #rapper",
+    "creator": "vfunkerv",
+    "value": 51216566
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 48795187
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nZH-1mOFd-8",
+    "title": "I Believe in Myself with Baby DB | D Billions Kids Songs",
+    "creator": "D Billions",
+    "value": 42097677
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jL9-mTsGsJE",
+    "title": "Work smart over hard",
+    "creator": "Simply Animated",
+    "value": 38599413
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MBghiGJ6Gso",
+    "title": "Motivation vs Discipline vs Obsession: 365 Days on One Bar🩸 #animation #discipline #motivation",
+    "creator": "MindFrame Animation ",
+    "value": 36903170
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
+    "title": "Be Kind For No Reason",
+    "creator": "MandorixEditz",
+    "value": 39187152
+   }
+  ],
+  "fastest_now": [
+   {
+    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
+    "title": "Comfort Grows Weak Roots",
+    "creator": "Never Draw Back",
+    "value": 8798064
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
+    "title": "Everyone Was Smiling… Until One Mask Broke 🎭💔 #animation #shorts",
+    "creator": "Nobody told you this",
+    "value": 8575423
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
+    "title": "Be Kind For No Reason",
+    "creator": "MandorixEditz",
+    "value": 5598165
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
+    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
+    "creator": "DeepThought Animation",
+    "value": 3330811
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
+    "title": "Who are you smiling for? #shorts #motivation #animation #stickman",
+    "creator": "Alteron",
+    "value": 3310375
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=5eMe-rxFWL4",
+    "title": "Mom Holds Your Hand. Dad Holds...",
+    "creator": "Past Present Future Loop",
+    "value": 2972341
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 2870305
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
+    "title": "Discipline Doesn't Negotiate",
+    "creator": "Simply Animated",
+    "value": 2797863
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
+    "title": "Every Failure Lifted Him Higher 🔥",
+    "creator": "Lafta",
+    "value": 2544304
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gUIBFW6Y7u0",
+    "title": "He Jumped Off The Last Train 🧣 #motivation",
+    "creator": "The Red Scarf",
+    "value": 2218655
+   }
+  ],
+  "views_per_day": [
+   {
+    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
+    "title": "Comfort Grows Weak Roots",
+    "creator": "Never Draw Back",
+    "value": 8798064
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
+    "title": "Everyone Was Smiling… Until One Mask Broke 🎭💔 #animation #shorts",
+    "creator": "Nobody told you this",
+    "value": 8575423
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
+    "title": "Be Kind For No Reason",
+    "creator": "MandorixEditz",
+    "value": 5598165
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
+    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
+    "creator": "DeepThought Animation",
+    "value": 3330811
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
+    "title": "Who are you smiling for? #shorts #motivation #animation #stickman",
+    "creator": "Alteron",
+    "value": 3310375
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=5eMe-rxFWL4",
+    "title": "Mom Holds Your Hand. Dad Holds...",
+    "creator": "Past Present Future Loop",
+    "value": 2972341
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 2870305
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
+    "title": "Discipline Doesn't Negotiate",
+    "creator": "Simply Animated",
+    "value": 2797863
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
+    "title": "Every Failure Lifted Him Higher 🔥",
+    "creator": "Lafta",
+    "value": 2544304
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gUIBFW6Y7u0",
+    "title": "He Jumped Off The Last Train 🧣 #motivation",
+    "creator": "The Red Scarf",
+    "value": 2218655
+   }
+  ],
+  "engagement": [
+   {
+    "url": "https://www.youtube.com/watch?v=Io1ZL0rc2Ac",
+    "title": "Brawl Stars x @ElectricCallboy - HYPERCHARGED (Damian Official Music Video)",
+    "creator": "Brawl Stars",
+    "value": 0.1614
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=F8zqVO8UqTM",
+    "title": "[Animation] I’ll Start Tomorrow...",
+    "creator": "SkyeWei",
+    "value": 0.0765
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WRipbDa6fm4",
+    "title": "When Cartoons Explained Failure Better Than School Ever Did.",
+    "creator": "250K",
+    "value": 0.0467
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=eioYulMp_5k",
+    "title": "Animated Short: Never Gonna Give You Up 丨Honkai: Star Rail",
+    "creator": "HoYoFair",
+    "value": 0.0425
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TQPDSKH5YGM",
+    "title": "Never give pizza to your Human",
+    "creator": "codebruh",
+    "value": 0.0391
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FT_ln0RZ5T8",
+    "title": "When Cartoon Characters Tried To tell Us Something...",
+    "creator": "Psychic Wisdom",
+    "value": 0.0351
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Sm0A1IQZNY",
+    "title": "Nobody Cares, Work Harder.",
+    "creator": "The Growth Paradox",
+    "value": 0.0326
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xJ5ro2-OiBY",
+    "title": "Never Give your Puppy a Crate that's Too Big",
+    "creator": "KeyZy",
+    "value": 0.0318
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UOvvGCUyjJo",
+    "title": "Never back dnd players into a corner #animation #comedy #dnd #ttrpg | audio by @zachthebold",
+    "creator": "TheFangedToad",
+    "value": 0.0308
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6aS449B2B3E",
+    "title": "My submission for Jakeneutron JaxToy Animation Contest 🕺🐧#JaxToyXPPen #shorts",
+    "creator": "MrFrosty",
+    "value": 0.0297
+   }
+  ],
+  "beats_audience_size": [
+   {
+    "url": "https://www.youtube.com/watch?v=GzXwYbm_WxY",
+    "title": "Who do you want to be the last one standing?",
+    "creator": "Chuột Đồng",
+    "value": 4222.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QO5hi2CY7hA",
+    "title": "Done is better than perfect. #shorts",
+    "creator": "Two Within",
+    "value": 3690.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=A5bmUijGxFU",
+    "title": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
+    "creator": "SmartMind Studio",
+    "value": 2413.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WW1e8kfe15s",
+    "title": "lessons most people learn too late. 🔥",
+    "creator": "Stix Story",
+    "value": 2170.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 1876.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Hkh2dDCDxiQ",
+    "title": "He Saved Everyone. Nobody Saved Him #motivation #shorts",
+    "creator": "Wisdom Verse",
+    "value": 1645.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
+    "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
+    "creator": "Dozen Sticks",
+    "value": 1504.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7y8h3HoLoYI",
+    "title": "#nevergiveup #motivation #comeback #success #shorts",
+    "creator": "Red Scarf Visuals",
+    "value": 1282.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
+    "title": "Comfort Grows Weak Roots",
+    "creator": "Never Draw Back",
+    "value": 1272.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
+    "title": "Same Class, Same Age, Different Destinies.😳 #motivation #inspiration #explorepage #shortsfeed",
+    "creator": "EllevnX ",
+    "value": 1093.2
+   }
+  ],
+  "small_creators": [
+   {
+    "url": "https://www.youtube.com/watch?v=GzXwYbm_WxY",
+    "title": "Who do you want to be the last one standing?",
+    "creator": "Chuột Đồng",
+    "value": 4222.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QO5hi2CY7hA",
+    "title": "Done is better than perfect. #shorts",
+    "creator": "Two Within",
+    "value": 3690.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=A5bmUijGxFU",
+    "title": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
+    "creator": "SmartMind Studio",
+    "value": 2413.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WW1e8kfe15s",
+    "title": "lessons most people learn too late. 🔥",
+    "creator": "Stix Story",
+    "value": 2170.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 1876.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Hkh2dDCDxiQ",
+    "title": "He Saved Everyone. Nobody Saved Him #motivation #shorts",
+    "creator": "Wisdom Verse",
+    "value": 1645.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
+    "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
+    "creator": "Dozen Sticks",
+    "value": 1504.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7y8h3HoLoYI",
+    "title": "#nevergiveup #motivation #comeback #success #shorts",
+    "creator": "Red Scarf Visuals",
+    "value": 1282.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
+    "title": "Comfort Grows Weak Roots",
+    "creator": "Never Draw Back",
+    "value": 1272.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
+    "title": "Same Class, Same Age, Different Destinies.😳 #motivation #inspiration #explorepage #shortsfeed",
+    "creator": "EllevnX ",
+    "value": 1093.2
+   }
+  ]
+ },
  "library": [
   {
    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
@@ -63,11 +439,26 @@
    "channel_id": "UCL_wW0SR8VFmaTkq3-xUdwQ",
    "date": "2026-12-22",
    "seconds": 51,
-   "views": 67452660,
-   "likes": 709345,
-   "comments": 1219,
+   "views": 70384516,
+   "likes": 735784,
+   "comments": 1280,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 70384516
+    }
+   ],
+   "subs": 55300,
+   "sig": {
+    "age_days": 8,
+    "views_per_day": 8798064,
+    "recent_per_day": null,
+    "engagement": 0.0105,
+    "subs": 55300,
+    "views_per_sub": 1272.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
@@ -76,11 +467,26 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-08",
    "seconds": 37,
-   "views": 61259273,
-   "likes": 900703,
-   "comments": 10037,
+   "views": 61552982,
+   "likes": 903981,
+   "comments": 10067,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 61552982
+    }
+   ],
+   "subs": 699000,
+   "sig": {
+    "age_days": 22,
+    "views_per_day": 2797863,
+    "recent_per_day": null,
+    "engagement": 0.0148,
+    "subs": 699000,
+    "views_per_sub": 88.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
@@ -89,11 +495,26 @@
    "channel_id": "UC7BEmuXZn_Y3GHzdfhVP_7Q",
    "date": "2026-12-13",
    "seconds": 36,
-   "views": 56608959,
-   "likes": 342843,
-   "comments": 2624,
+   "views": 56623793,
+   "likes": 342907,
+   "comments": 2621,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 56623793
+    }
+   ],
+   "subs": 65500,
+   "sig": {
+    "age_days": 17,
+    "views_per_day": 3330811,
+    "recent_per_day": null,
+    "engagement": 0.0061,
+    "subs": 65500,
+    "views_per_sub": 864.5
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
@@ -102,11 +523,26 @@
    "channel_id": "UCH9vhJgNz6hA-OJO_vRaWsw",
    "date": "2025-07-04",
    "seconds": 5,
-   "views": 53783904,
+   "views": 53784006,
    "likes": 0,
-   "comments": 2690,
+   "comments": 2687,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 53784006
+    }
+   ],
+   "subs": 49200,
+   "sig": {
+    "age_days": 544,
+    "views_per_day": 98868,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 49200,
+    "views_per_sub": 1093.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=rjou6-OISP4",
@@ -115,11 +551,26 @@
    "channel_id": "UCJYbKCSTv0Z14UDqNjLLYyw",
    "date": "2025-03-08",
    "seconds": 36,
-   "views": 51178950,
-   "likes": 1487697,
-   "comments": 8086,
+   "views": 51216566,
+   "likes": 1488426,
+   "comments": 8091,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 51216566
+    }
+   ],
+   "subs": 404000,
+   "sig": {
+    "age_days": 662,
+    "views_per_day": 77366,
+    "recent_per_day": null,
+    "engagement": 0.0292,
+    "subs": 404000,
+    "views_per_sub": 126.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
@@ -128,11 +579,26 @@
    "channel_id": "UCdjvVX9jsjAe0NzoNiN2frA",
    "date": "2026-12-13",
    "seconds": 22,
-   "views": 47595533,
-   "likes": 268709,
-   "comments": 2459,
+   "views": 48795187,
+   "likes": 278910,
+   "comments": 2580,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 48795187
+    }
+   ],
+   "subs": 26000,
+   "sig": {
+    "age_days": 17,
+    "views_per_day": 2870305,
+    "recent_per_day": null,
+    "engagement": 0.0058,
+    "subs": 26000,
+    "views_per_sub": 1876.7
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=nZH-1mOFd-8",
@@ -141,11 +607,26 @@
    "channel_id": "UCi3onjs7UU2Z64i3RrVci-Q",
    "date": "2026-10-17",
    "seconds": 189,
-   "views": 41314084,
-   "likes": 20498,
+   "views": 42097677,
+   "likes": 20798,
    "comments": 0,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 42097677
+    }
+   ],
+   "subs": 37900000,
+   "sig": {
+    "age_days": 74,
+    "views_per_day": 568888,
+    "recent_per_day": null,
+    "engagement": 0.0005,
+    "subs": 37900000,
+    "views_per_sub": 1.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=jL9-mTsGsJE",
@@ -154,11 +635,26 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-08-04",
    "seconds": 34,
-   "views": 38594117,
-   "likes": 433160,
-   "comments": 1348,
+   "views": 38599413,
+   "likes": 433247,
+   "comments": 1350,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 38599413
+    }
+   ],
+   "subs": 699000,
+   "sig": {
+    "age_days": 148,
+    "views_per_day": 260807,
+    "recent_per_day": null,
+    "engagement": 0.0113,
+    "subs": 699000,
+    "views_per_sub": 55.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=MBghiGJ6Gso",
@@ -167,11 +663,26 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-10",
    "seconds": 50,
-   "views": 36780313,
-   "likes": 524924,
-   "comments": 15449,
+   "views": 36903170,
+   "likes": 526051,
+   "comments": 15493,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 36903170
+    }
+   ],
+   "subs": 153000,
+   "sig": {
+    "age_days": 50,
+    "views_per_day": 738063,
+    "recent_per_day": null,
+    "engagement": 0.0147,
+    "subs": 153000,
+    "views_per_sub": 241.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
@@ -180,11 +691,26 @@
    "channel_id": "UCtleKsw6xHW6Qy1eeTiG1Cg",
    "date": "2026-12-23",
    "seconds": 58,
-   "views": 35712994,
-   "likes": 835230,
-   "comments": 12805,
+   "views": 39187152,
+   "likes": 899539,
+   "comments": 13944,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 39187152
+    }
+   ],
+   "subs": 196000,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 5598165,
+    "recent_per_day": null,
+    "engagement": 0.0233,
+    "subs": 196000,
+    "views_per_sub": 199.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
@@ -193,11 +719,26 @@
    "channel_id": "UC4s28Km3knZMwJqdNePEBTA",
    "date": "2026-12-26",
    "seconds": 60,
-   "views": 31700012,
-   "likes": 331894,
-   "comments": 1034,
+   "views": 34301693,
+   "likes": 357491,
+   "comments": 1102,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 34301693
+    }
+   ],
+   "subs": 63500,
+   "sig": {
+    "age_days": 4,
+    "views_per_day": 8575423,
+    "recent_per_day": null,
+    "engagement": 0.0105,
+    "subs": 63500,
+    "views_per_sub": 540.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=65JbnU2wZbQ",
@@ -206,11 +747,26 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-10-24",
    "seconds": 34,
-   "views": 31442842,
-   "likes": 274279,
+   "views": 31446637,
+   "likes": 274341,
    "comments": 482,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 31446637
+    }
+   ],
+   "subs": 699000,
+   "sig": {
+    "age_days": 67,
+    "views_per_day": 469353,
+    "recent_per_day": null,
+    "engagement": 0.0087,
+    "subs": 699000,
+    "views_per_sub": 45.0
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=oKhoUx_J-KQ",
@@ -219,11 +775,26 @@
    "channel_id": "UCmXpXR0zU07wz9m6RIBVZxg",
    "date": "2026-12-02",
    "seconds": 36,
-   "views": 30991161,
-   "likes": 300021,
-   "comments": 3451,
+   "views": 31001691,
+   "likes": 300083,
+   "comments": 3449,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 31001691
+    }
+   ],
+   "subs": 71600,
+   "sig": {
+    "age_days": 28,
+    "views_per_day": 1107203,
+    "recent_per_day": null,
+    "engagement": 0.0098,
+    "subs": 71600,
+    "views_per_sub": 433.0
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=bcJZ7HANeNY",
@@ -232,11 +803,26 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-15",
    "seconds": 32,
-   "views": 26891241,
-   "likes": 391234,
-   "comments": 15913,
+   "views": 26912365,
+   "likes": 391426,
+   "comments": 15912,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 26912365
+    }
+   ],
+   "subs": 153000,
+   "sig": {
+    "age_days": 45,
+    "views_per_day": 598053,
+    "recent_per_day": null,
+    "engagement": 0.0151,
+    "subs": 153000,
+    "views_per_sub": 175.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
@@ -245,11 +831,26 @@
    "channel_id": "UCNT91goU-DeQ7Cj5pFxFu6w",
    "date": "2026-12-22",
    "seconds": 47,
-   "views": 26076136,
-   "likes": 185351,
-   "comments": 893,
+   "views": 26482997,
+   "likes": 187941,
+   "comments": 897,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 26482997
+    }
+   ],
+   "subs": 42700,
+   "sig": {
+    "age_days": 8,
+    "views_per_day": 3310375,
+    "recent_per_day": null,
+    "engagement": 0.0071,
+    "subs": 42700,
+    "views_per_sub": 620.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=fHyQSQd6fQ4",
@@ -258,11 +859,26 @@
    "channel_id": "UClAGMt7guAFHHGIVCUin_ew",
    "date": "2025-09-12",
    "seconds": 14,
-   "views": 20817369,
-   "likes": 411888,
-   "comments": 2772,
+   "views": 20836118,
+   "likes": 412177,
+   "comments": 2773,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 20836118
+    }
+   ],
+   "subs": 219000,
+   "sig": {
+    "age_days": 474,
+    "views_per_day": 43958,
+    "recent_per_day": null,
+    "engagement": 0.0199,
+    "subs": 219000,
+    "views_per_sub": 95.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=43xn-EuORK8",
@@ -271,11 +887,26 @@
    "channel_id": "UC_qM1cdfoJBou0W2Q-rs2jg",
    "date": "2025-08-02",
    "seconds": 60,
-   "views": 20485363,
-   "likes": 408002,
-   "comments": 2087,
+   "views": 20489735,
+   "likes": 408057,
+   "comments": 2088,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 20489735
+    }
+   ],
+   "subs": 5580000,
+   "sig": {
+    "age_days": 515,
+    "views_per_day": 39786,
+    "recent_per_day": null,
+    "engagement": 0.02,
+    "subs": 5580000,
+    "views_per_sub": 3.7
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=Io1ZL0rc2Ac",
@@ -284,11 +915,26 @@
    "channel_id": "UCooVYzDxdwTtGYAkcPmOgOw",
    "date": "2026-04-16",
    "seconds": 186,
-   "views": 20422261,
-   "likes": 3113100,
-   "comments": 184931,
+   "views": 20435625,
+   "likes": 3112881,
+   "comments": 184907,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 20435625
+    }
+   ],
+   "subs": 26800000,
+   "sig": {
+    "age_days": 258,
+    "views_per_day": 79208,
+    "recent_per_day": null,
+    "engagement": 0.1614,
+    "subs": 26800000,
+    "views_per_sub": 0.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=jrdV4d0hoes",
@@ -297,11 +943,26 @@
    "channel_id": "UC3vW_aywhflXvE2Gss_VsEQ",
    "date": "2026-12-05",
    "seconds": 55,
-   "views": 19700445,
+   "views": 19789032,
    "likes": 0,
-   "comments": 1439,
+   "comments": 1448,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 19789032
+    }
+   ],
+   "subs": 107000,
+   "sig": {
+    "age_days": 25,
+    "views_per_day": 791561,
+    "recent_per_day": null,
+    "engagement": 0.0001,
+    "subs": 107000,
+    "views_per_sub": 184.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=gUIBFW6Y7u0",
@@ -310,11 +971,26 @@
    "channel_id": "UCUtdRqy8kepkjTjvD2MQ08g",
    "date": "2026-12-21",
    "seconds": 44,
-   "views": 19652398,
-   "likes": 162604,
-   "comments": 810,
+   "views": 19967898,
+   "likes": 164907,
+   "comments": 820,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 19967898
+    }
+   ],
+   "subs": 27200,
+   "sig": {
+    "age_days": 9,
+    "views_per_day": 2218655,
+    "recent_per_day": null,
+    "engagement": 0.0083,
+    "subs": 27200,
+    "views_per_sub": 734.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=UOvvGCUyjJo",
@@ -323,11 +999,26 @@
    "channel_id": "UC8m9fY_UuKj0khJt60ucm7Q",
    "date": "2025-09-29",
    "seconds": 30,
-   "views": 18410131,
-   "likes": 561472,
-   "comments": 5764,
+   "views": 18414861,
+   "likes": 561550,
+   "comments": 5767,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 18414861
+    }
+   ],
+   "subs": 76300,
+   "sig": {
+    "age_days": 457,
+    "views_per_day": 40295,
+    "recent_per_day": null,
+    "engagement": 0.0308,
+    "subs": 76300,
+    "views_per_sub": 241.3
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=TQPDSKH5YGM",
@@ -336,11 +1027,26 @@
    "channel_id": "UCakZfXo-I41ai4Bnl_LaCtw",
    "date": "2026-12-04",
    "seconds": 109,
-   "views": 17423688,
-   "likes": 667982,
-   "comments": 12889,
+   "views": 17625173,
+   "likes": 675466,
+   "comments": 12979,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 17625173
+    }
+   ],
+   "subs": 294000,
+   "sig": {
+    "age_days": 26,
+    "views_per_day": 677891,
+    "recent_per_day": null,
+    "engagement": 0.0391,
+    "subs": 294000,
+    "views_per_sub": 59.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=5eMe-rxFWL4",
@@ -349,11 +1055,26 @@
    "channel_id": "UC8sxJJ9XlyesaiPmKJA1L4g",
    "date": "2026-12-24",
    "seconds": 38,
-   "views": 17198262,
-   "likes": 285787,
-   "comments": 1833,
+   "views": 17834044,
+   "likes": 297501,
+   "comments": 1927,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 17834044
+    }
+   ],
+   "subs": 21300,
+   "sig": {
+    "age_days": 6,
+    "views_per_day": 2972341,
+    "recent_per_day": null,
+    "engagement": 0.0168,
+    "subs": 21300,
+    "views_per_sub": 837.3
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=ZQUp7KUFhRg",
@@ -362,11 +1083,26 @@
    "channel_id": "UC80VcwWDczkcdtNCnbMkTRA",
    "date": "2026-11-06",
    "seconds": 14,
-   "views": 16205015,
-   "likes": 172576,
-   "comments": 1508,
+   "views": 16207812,
+   "likes": 172607,
+   "comments": 1510,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 16207812
+    }
+   ],
+   "subs": 70600,
+   "sig": {
+    "age_days": 54,
+    "views_per_day": 300145,
+    "recent_per_day": null,
+    "engagement": 0.0107,
+    "subs": 70600,
+    "views_per_sub": 229.6
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=B4EPW7JUMTM",
@@ -375,11 +1111,26 @@
    "channel_id": "UCss1HdV4LelR3oVzp-l6tzw",
    "date": "2025-11-21",
    "seconds": 786,
-   "views": 15681230,
-   "likes": 151174,
-   "comments": 3313,
+   "views": 15779646,
+   "likes": 151332,
+   "comments": 3314,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 15779646
+    }
+   ],
+   "subs": 31800,
+   "sig": {
+    "age_days": 404,
+    "views_per_day": 39059,
+    "recent_per_day": null,
+    "engagement": 0.0098,
+    "subs": 31800,
+    "views_per_sub": 496.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=xBqCZDzFmog",
@@ -388,11 +1139,26 @@
    "channel_id": "UCMKdyq9EClsea-Uzgbpp1LA",
    "date": "2026-11-16",
    "seconds": 45,
-   "views": 15043923,
-   "likes": 172187,
-   "comments": 2213,
+   "views": 15051642,
+   "likes": 172281,
+   "comments": 2214,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 15051642
+    }
+   ],
+   "subs": 31300,
+   "sig": {
+    "age_days": 44,
+    "views_per_day": 342083,
+    "recent_per_day": null,
+    "engagement": 0.0116,
+    "subs": 31300,
+    "views_per_sub": 480.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=jpj3u8o8pv0",
@@ -401,11 +1167,26 @@
    "channel_id": "UCQS7hQPXKmFokIHCVFpUDJA",
    "date": "2026-10-31",
    "seconds": 26,
-   "views": 14278519,
-   "likes": 120853,
-   "comments": 747,
+   "views": 14286754,
+   "likes": 120949,
+   "comments": 749,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 14286754
+    }
+   ],
+   "subs": 42500,
+   "sig": {
+    "age_days": 60,
+    "views_per_day": 238113,
+    "recent_per_day": null,
+    "engagement": 0.0085,
+    "subs": 42500,
+    "views_per_sub": 336.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=PLfveHG66m8",
@@ -414,11 +1195,26 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-13",
    "seconds": 42,
-   "views": 14014661,
-   "likes": 165238,
-   "comments": 1191,
+   "views": 14226501,
+   "likes": 167344,
+   "comments": 1204,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 14226501
+    }
+   ],
+   "subs": 699000,
+   "sig": {
+    "age_days": 17,
+    "views_per_day": 836853,
+    "recent_per_day": null,
+    "engagement": 0.0118,
+    "subs": 699000,
+    "views_per_sub": 20.4
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=nNotjVE5Fes",
@@ -427,11 +1223,26 @@
    "channel_id": "UCAOtE1V7Ots4DjM8JLlrYgg",
    "date": "2025-09-26",
    "seconds": 7279,
-   "views": 13256915,
+   "views": 13266646,
    "likes": 14913,
    "comments": 0,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 13266646
+    }
+   ],
+   "subs": 45300000,
+   "sig": {
+    "age_days": 460,
+    "views_per_day": 28841,
+    "recent_per_day": null,
+    "engagement": 0.0011,
+    "subs": 45300000,
+    "views_per_sub": 0.3
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=6aS449B2B3E",
@@ -440,11 +1251,26 @@
    "channel_id": "UCk0NIyT3T9Puh9jC6tEgDbQ",
    "date": "2025-09-02",
    "seconds": 19,
-   "views": 13237497,
-   "likes": 384847,
-   "comments": 8552,
+   "views": 13239511,
+   "likes": 384863,
+   "comments": 8549,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 13239511
+    }
+   ],
+   "subs": 443000,
+   "sig": {
+    "age_days": 484,
+    "views_per_day": 27354,
+    "recent_per_day": null,
+    "engagement": 0.0297,
+    "subs": 443000,
+    "views_per_sub": 29.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=QilBgtBCvIo",
@@ -453,11 +1279,26 @@
    "channel_id": "UCvyhFIvRjESBZ-DEyGrzsYg",
    "date": "2026-09-06",
    "seconds": 280,
-   "views": 12866760,
-   "likes": 20069,
+   "views": 12995021,
+   "likes": 20289,
    "comments": 0,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12995021
+    }
+   ],
+   "subs": 33200,
+   "sig": {
+    "age_days": 115,
+    "views_per_day": 113000,
+    "recent_per_day": null,
+    "engagement": 0.0016,
+    "subs": 33200,
+    "views_per_sub": 391.4
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=gOFdeyq2BTM",
@@ -466,11 +1307,26 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-12-19",
    "seconds": 35,
-   "views": 12419889,
-   "likes": 93001,
-   "comments": 699,
+   "views": 12513416,
+   "likes": 93718,
+   "comments": 709,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12513416
+    }
+   ],
+   "subs": 153000,
+   "sig": {
+    "age_days": 11,
+    "views_per_day": 1137583,
+    "recent_per_day": null,
+    "engagement": 0.0075,
+    "subs": 153000,
+    "views_per_sub": 81.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=my4jB005--o",
@@ -479,11 +1335,26 @@
    "channel_id": "UCzrp2MsFNzcRBc5Iy_tQ2Gw",
    "date": "2025-03-11",
    "seconds": 8,
-   "views": 12313860,
+   "views": 12314834,
    "likes": 0,
    "comments": 1116,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12314834
+    }
+   ],
+   "subs": 114000,
+   "sig": {
+    "age_days": 659,
+    "views_per_day": 18687,
+    "recent_per_day": null,
+    "engagement": 0.0001,
+    "subs": 114000,
+    "views_per_sub": 108.0
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=mzgyP6oBjAw",
@@ -492,11 +1363,26 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-16",
    "seconds": 40,
-   "views": 12066641,
-   "likes": 126103,
-   "comments": 942,
+   "views": 12457270,
+   "likes": 130350,
+   "comments": 986,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12457270
+    }
+   ],
+   "subs": 699000,
+   "sig": {
+    "age_days": 14,
+    "views_per_day": 889805,
+    "recent_per_day": null,
+    "engagement": 0.0105,
+    "subs": 699000,
+    "views_per_sub": 17.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=57SoAE4AjBE",
@@ -505,11 +1391,26 @@
    "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
    "date": "2026-12-24",
    "seconds": 63,
-   "views": 11782690,
-   "likes": 100249,
-   "comments": 236,
+   "views": 13134281,
+   "likes": 113783,
+   "comments": 269,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 13134281
+    }
+   ],
+   "subs": 51800,
+   "sig": {
+    "age_days": 6,
+    "views_per_day": 2189047,
+    "recent_per_day": null,
+    "engagement": 0.0087,
+    "subs": 51800,
+    "views_per_sub": 253.6
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
@@ -518,11 +1419,26 @@
    "channel_id": "UC1ZOGjRy8X7ZSP-BHHNxwFg",
    "date": "2026-12-23",
    "seconds": 58,
-   "views": 11652063,
+   "views": 11888870,
    "likes": 0,
-   "comments": 123,
+   "comments": 127,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 11888870
+    }
+   ],
+   "subs": 7900,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 1698410,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 7900,
+    "views_per_sub": 1504.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=QO5hi2CY7hA",
@@ -531,11 +1447,26 @@
    "channel_id": "UC8oNm70OiXXs5g6tZk3m2jg",
    "date": "2026-12-23",
    "seconds": 37,
-   "views": 11563316,
-   "likes": 47734,
-   "comments": 177,
+   "views": 12325006,
+   "likes": 50960,
+   "comments": 185,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12325006
+    }
+   ],
+   "subs": 3340,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 1760715,
+    "recent_per_day": null,
+    "engagement": 0.0041,
+    "subs": 3340,
+    "views_per_sub": 3690.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=KJgZsW-fDOQ",
@@ -544,11 +1475,26 @@
    "channel_id": "UCJ70wprIz3KCmz5bSyz-GxA",
    "date": "2026-11-18",
    "seconds": 62,
-   "views": 11497760,
-   "likes": 284336,
-   "comments": 2565,
+   "views": 11866360,
+   "likes": 292834,
+   "comments": 2643,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 11866360
+    }
+   ],
+   "subs": 912000,
+   "sig": {
+    "age_days": 42,
+    "views_per_day": 282532,
+    "recent_per_day": null,
+    "engagement": 0.0249,
+    "subs": 912000,
+    "views_per_sub": 13.0
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
@@ -557,11 +1503,26 @@
    "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
    "date": "2026-12-25",
    "seconds": 61,
-   "views": 10544161,
-   "likes": 88006,
-   "comments": 156,
+   "views": 12721522,
+   "likes": 106399,
+   "comments": 202,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12721522
+    }
+   ],
+   "subs": 51800,
+   "sig": {
+    "age_days": 5,
+    "views_per_day": 2544304,
+    "recent_per_day": null,
+    "engagement": 0.0084,
+    "subs": 51800,
+    "views_per_sub": 245.6
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=HKLYXHDv1Gg",
@@ -570,11 +1531,26 @@
    "channel_id": "UC8Wuq1IOdd6lvOJ5FrgoqoQ",
    "date": "2026-12-23",
    "seconds": 38,
-   "views": 10039942,
-   "likes": 203782,
-   "comments": 2355,
+   "views": 10264314,
+   "likes": 207433,
+   "comments": 2401,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 10264314
+    }
+   ],
+   "subs": 110000,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 1466331,
+    "recent_per_day": null,
+    "engagement": 0.0204,
+    "subs": 110000,
+    "views_per_sub": 93.3
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=F8zqVO8UqTM",
@@ -583,11 +1559,26 @@
    "channel_id": "UCsOav-uzO3ENpoft3VnDIeQ",
    "date": "2026-03-29",
    "seconds": 265,
-   "views": 9946455,
-   "likes": 747166,
-   "comments": 15417,
+   "views": 9968246,
+   "likes": 747517,
+   "comments": 15421,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9968246
+    }
+   ],
+   "subs": 1150000,
+   "sig": {
+    "age_days": 276,
+    "views_per_day": 36117,
+    "recent_per_day": null,
+    "engagement": 0.0765,
+    "subs": 1150000,
+    "views_per_sub": 8.7
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=N7HzlDfGfCA",
@@ -596,11 +1587,26 @@
    "channel_id": "UC1kuPkP0SvBKzt2LADuzSfw",
    "date": "2026-12-25",
    "seconds": 61,
-   "views": 9552040,
-   "likes": 73708,
+   "views": 9588514,
+   "likes": 74066,
    "comments": 251,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9588514
+    }
+   ],
+   "subs": 17000,
+   "sig": {
+    "age_days": 5,
+    "views_per_day": 1917703,
+    "recent_per_day": null,
+    "engagement": 0.0078,
+    "subs": 17000,
+    "views_per_sub": 564.0
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=WW1e8kfe15s",
@@ -609,11 +1615,26 @@
    "channel_id": "UCTAelqAgoraAuJEPT2BCiAQ",
    "date": "2026-12-10",
    "seconds": 31,
-   "views": 9287865,
-   "likes": 44272,
+   "views": 9288528,
+   "likes": 44270,
    "comments": 86,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9288528
+    }
+   ],
+   "subs": 4280,
+   "sig": {
+    "age_days": 20,
+    "views_per_day": 464426,
+    "recent_per_day": null,
+    "engagement": 0.0048,
+    "subs": 4280,
+    "views_per_sub": 2170.2
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=Hkh2dDCDxiQ",
@@ -622,11 +1643,26 @@
    "channel_id": "UCFKmmZI53tGtO9GBOg3aTcQ",
    "date": "2026-12-24",
    "seconds": 34,
-   "views": 9241673,
-   "likes": 38423,
+   "views": 9249568,
+   "likes": 38446,
    "comments": 73,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9249568
+    }
+   ],
+   "subs": 5620,
+   "sig": {
+    "age_days": 6,
+    "views_per_day": 1541595,
+    "recent_per_day": null,
+    "engagement": 0.0042,
+    "subs": 5620,
+    "views_per_sub": 1645.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=A5bmUijGxFU",
@@ -635,11 +1671,26 @@
    "channel_id": "UCRebdHSR0v4fLqEz9PkbIAw",
    "date": "2026-12-23",
    "seconds": 40,
-   "views": 9172593,
-   "likes": 34669,
+   "views": 9485506,
+   "likes": 35501,
    "comments": 33,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9485506
+    }
+   ],
+   "subs": 3930,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 1355072,
+    "recent_per_day": null,
+    "engagement": 0.0037,
+    "subs": 3930,
+    "views_per_sub": 2413.6
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=CDxV0pwinxo",
@@ -648,11 +1699,26 @@
    "channel_id": "UCMpR6KFywYkwlbXgzsbjGfg",
    "date": "2026-12-20",
    "seconds": 43,
-   "views": 8538707,
-   "likes": 65572,
+   "views": 8550097,
+   "likes": 65645,
    "comments": 154,
    "query": "stick figure motivation animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 8550097
+    }
+   ],
+   "subs": 9990,
+   "sig": {
+    "age_days": 10,
+    "views_per_day": 855010,
+    "recent_per_day": null,
+    "engagement": 0.0077,
+    "subs": 9990,
+    "views_per_sub": 855.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=8Sm0A1IQZNY",
@@ -661,11 +1727,26 @@
    "channel_id": "UCn5TuJCCsQo1RtWARgoWsbw",
    "date": "2025-01-24",
    "seconds": 5063,
-   "views": 7188845,
-   "likes": 229999,
-   "comments": 4475,
+   "views": 7197718,
+   "likes": 230127,
+   "comments": 4473,
    "query": "motivational animation short",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 7197718
+    }
+   ],
+   "subs": 294000,
+   "sig": {
+    "age_days": 705,
+    "views_per_day": 10210,
+    "recent_per_day": null,
+    "engagement": 0.0326,
+    "subs": 294000,
+    "views_per_sub": 24.5
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=vYbzo3eqQOY",
@@ -674,11 +1755,26 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-17",
    "seconds": 46,
-   "views": 6848714,
-   "likes": 119776,
-   "comments": 2367,
+   "views": 6856554,
+   "likes": 119931,
+   "comments": 2372,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6856554
+    }
+   ],
+   "subs": 153000,
+   "sig": {
+    "age_days": 43,
+    "views_per_day": 159455,
+    "recent_per_day": null,
+    "engagement": 0.0178,
+    "subs": 153000,
+    "views_per_sub": 44.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=fiYRQ8ciHjk",
@@ -687,11 +1783,26 @@
    "channel_id": "UC6pGDc4bFGD1_36IKv3FnYg",
    "date": "2025-04-16",
    "seconds": 97,
-   "views": 6712277,
-   "likes": 70282,
+   "views": 6715636,
+   "likes": 70296,
    "comments": 1545,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6715636
+    }
+   ],
+   "subs": 9610000,
+   "sig": {
+    "age_days": 623,
+    "views_per_day": 10780,
+    "recent_per_day": null,
+    "engagement": 0.0107,
+    "subs": 9610000,
+    "views_per_sub": 0.7
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=RiiigrWVhlo",
@@ -700,11 +1811,26 @@
    "channel_id": "UCAs1Iid9NLPxkQYdk0jyU3Q",
    "date": "2025-06-30",
    "seconds": 22,
-   "views": 5500001,
-   "likes": 145593,
+   "views": 5500468,
+   "likes": 145602,
    "comments": 3950,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5500468
+    }
+   ],
+   "subs": 11500,
+   "sig": {
+    "age_days": 548,
+    "views_per_day": 10037,
+    "recent_per_day": null,
+    "engagement": 0.0272,
+    "subs": 11500,
+    "views_per_sub": 478.3
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=xJ5ro2-OiBY",
@@ -713,11 +1839,26 @@
    "channel_id": "UCHJUxszT9SNH8503Ag554hA",
    "date": "2026-12-06",
    "seconds": 141,
-   "views": 5132199,
-   "likes": 161701,
+   "views": 5134931,
+   "likes": 161775,
    "comments": 1513,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5134931
+    }
+   ],
+   "subs": 10200,
+   "sig": {
+    "age_days": 24,
+    "views_per_day": 213955,
+    "recent_per_day": null,
+    "engagement": 0.0318,
+    "subs": 10200,
+    "views_per_sub": 503.4
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=7y8h3HoLoYI",
@@ -726,11 +1867,26 @@
    "channel_id": "UCrECpkS7cLG2EuP1lD4AXZw",
    "date": "2026-12-21",
    "seconds": 39,
-   "views": 4313512,
+   "views": 4743716,
    "likes": 0,
-   "comments": 9,
+   "comments": 13,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4743716
+    }
+   ],
+   "subs": 3700,
+   "sig": {
+    "age_days": 9,
+    "views_per_day": 527080,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 3700,
+    "views_per_sub": 1282.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=5-fuhh4er1s",
@@ -739,11 +1895,26 @@
    "channel_id": "UChFs0d8syPIK6x8q4C6BrJw",
    "date": "2025-03-11",
    "seconds": 26,
-   "views": 4266623,
-   "likes": 111923,
-   "comments": 1173,
+   "views": 4279426,
+   "likes": 112041,
+   "comments": 1175,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4279426
+    }
+   ],
+   "subs": 11300000,
+   "sig": {
+    "age_days": 659,
+    "views_per_day": 6494,
+    "recent_per_day": null,
+    "engagement": 0.0265,
+    "subs": 11300000,
+    "views_per_sub": 0.4
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=GzXwYbm_WxY",
@@ -752,11 +1923,26 @@
    "channel_id": "UCHoPpVyYMZrzeFfpwuPiXTw",
    "date": "2026-12-21",
    "seconds": 22,
-   "views": 3995048,
-   "likes": 11090,
-   "comments": 11,
+   "views": 4517611,
+   "likes": 12464,
+   "comments": 12,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4517611
+    }
+   ],
+   "subs": 1070,
+   "sig": {
+    "age_days": 9,
+    "views_per_day": 501957,
+    "recent_per_day": null,
+    "engagement": 0.0028,
+    "subs": 1070,
+    "views_per_sub": 4222.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=77IFBiEmGMA",
@@ -765,11 +1951,26 @@
    "channel_id": "UCYU6HcVhxWi2MZ2qWgElhGg",
    "date": "2026-10-26",
    "seconds": 598,
-   "views": 3812158,
-   "likes": 8677,
+   "views": 3862342,
+   "likes": 8761,
    "comments": 0,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3862342
+    }
+   ],
+   "subs": 234000,
+   "sig": {
+    "age_days": 65,
+    "views_per_day": 59421,
+    "recent_per_day": null,
+    "engagement": 0.0023,
+    "subs": 234000,
+    "views_per_sub": 16.5
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=FT_ln0RZ5T8",
@@ -778,11 +1979,26 @@
    "channel_id": "UCCFv4Ys2sNUSE4K2UjaJFEg",
    "date": "2025-03-01",
    "seconds": 1059,
-   "views": 3759166,
+   "views": 3760067,
    "likes": 129647,
    "comments": 2368,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3760067
+    }
+   ],
+   "subs": 19200,
+   "sig": {
+    "age_days": 669,
+    "views_per_day": 5620,
+    "recent_per_day": null,
+    "engagement": 0.0351,
+    "subs": 19200,
+    "views_per_sub": 195.8
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=LlLLk7dJA3c",
@@ -791,11 +2007,26 @@
    "channel_id": "UCL_wW0SR8VFmaTkq3-xUdwQ",
    "date": "2026-12-23",
    "seconds": 47,
-   "views": 3608333,
-   "likes": 29031,
-   "comments": 119,
+   "views": 3808053,
+   "likes": 30416,
+   "comments": 124,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3808053
+    }
+   ],
+   "subs": 55300,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 544008,
+    "recent_per_day": null,
+    "engagement": 0.008,
+    "subs": 55300,
+    "views_per_sub": 68.9
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=TrizwEkTIRc",
@@ -804,11 +2035,26 @@
    "channel_id": "UCzZiparM1drXqoWp7bhIpZw",
    "date": "2025-02-05",
    "seconds": 430,
-   "views": 3576619,
-   "likes": 12253,
+   "views": 3587906,
+   "likes": 12280,
    "comments": 0,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3587906
+    }
+   ],
+   "subs": 309000,
+   "sig": {
+    "age_days": 693,
+    "views_per_day": 5177,
+    "recent_per_day": null,
+    "engagement": 0.0034,
+    "subs": 309000,
+    "views_per_sub": 11.6
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=eioYulMp_5k",
@@ -817,11 +2063,26 @@
    "channel_id": "UCb7ve-ncnLh41F4sYpFTcXA",
    "date": "2026-04-01",
    "seconds": 66,
-   "views": 3414583,
-   "likes": 142456,
+   "views": 3418861,
+   "likes": 142504,
    "comments": 2853,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3418861
+    }
+   ],
+   "subs": 803000,
+   "sig": {
+    "age_days": 273,
+    "views_per_day": 12523,
+    "recent_per_day": null,
+    "engagement": 0.0425,
+    "subs": 803000,
+    "views_per_sub": 4.3
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=Nw3khhbWRmE",
@@ -830,11 +2091,26 @@
    "channel_id": "UC281fR3Rg1O08xpxArdbdew",
    "date": "2025-11-19",
    "seconds": 252,
-   "views": 3007928,
-   "likes": 29390,
+   "views": 3017259,
+   "likes": 29464,
    "comments": 88,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3017259
+    }
+   ],
+   "subs": 14200,
+   "sig": {
+    "age_days": 406,
+    "views_per_day": 7432,
+    "recent_per_day": null,
+    "engagement": 0.0098,
+    "subs": 14200,
+    "views_per_sub": 212.5
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=PE-nOhc2rb4",
@@ -843,11 +2119,26 @@
    "channel_id": "UC1kuPkP0SvBKzt2LADuzSfw",
    "date": "2026-12-23",
    "seconds": 57,
-   "views": 2941594,
-   "likes": 27818,
-   "comments": 34,
+   "views": 3232181,
+   "likes": 30114,
+   "comments": 36,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3232181
+    }
+   ],
+   "subs": 17000,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 461740,
+    "recent_per_day": null,
+    "engagement": 0.0093,
+    "subs": 17000,
+    "views_per_sub": 190.1
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=TssI3lDvOp8",
@@ -856,11 +2147,26 @@
    "channel_id": "UCvyhFIvRjESBZ-DEyGrzsYg",
    "date": "2026-10-25",
    "seconds": 326,
-   "views": 1627637,
-   "likes": 3171,
+   "views": 1748683,
+   "likes": 3397,
    "comments": 0,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1748683
+    }
+   ],
+   "subs": 33200,
+   "sig": {
+    "age_days": 66,
+    "views_per_day": 26495,
+    "recent_per_day": null,
+    "engagement": 0.0019,
+    "subs": 33200,
+    "views_per_sub": 52.7
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=WRipbDa6fm4",
@@ -869,11 +2175,26 @@
    "channel_id": "UC7546GNKxqe8SjLWvag3qlA",
    "date": "2026-01-19",
    "seconds": 845,
-   "views": 1418702,
-   "likes": 65400,
+   "views": 1421039,
+   "likes": 65433,
    "comments": 884,
    "query": "never give up animation",
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1421039
+    }
+   ],
+   "subs": 26700,
+   "sig": {
+    "age_days": 345,
+    "views_per_day": 4119,
+    "recent_per_day": null,
+    "engagement": 0.0467,
+    "subs": 26700,
+    "views_per_sub": 53.2
+   }
   }
  ],
  "under": [
@@ -889,6 +2210,127 @@
    "comments": 1106,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Q4P86dy7EJ4",
+   "title": "Marc Márquez: The Man Who Never Gave Up 🥺 | Greatest MotoGP Comeback Story",
+   "creator": "Sumit Sharma",
+   "channel_id": "UCC5GqbFnNokZue1cUW2FPgw",
+   "date": "2026-11-30",
+   "seconds": 105,
+   "views": 775605,
+   "likes": 24602,
+   "comments": 163
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dLLXqx77UV8",
+   "title": "Sindhu Never Gave Up! 💪 2028 కోసం మరో పోరాటం #motivation",
+   "creator": "Telugu files ",
+   "channel_id": "UClTsBAuEFQvQfVBFbOUD6Jg",
+   "date": "2026-12-21",
+   "seconds": 46,
+   "views": 672745,
+   "likes": 8759,
+   "comments": 38
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ifjwe_PFsA8",
+   "title": "02 महीने पागल बनकर पढ़ना होगा तुझे🔥| STUDY MOTIVATION",
+   "creator": "PW Emotion",
+   "channel_id": "UCAN1RgmZv2GZ4dLTQP7qe2Q",
+   "date": "2026-12-03",
+   "seconds": 489,
+   "views": 664669,
+   "likes": 18807,
+   "comments": 2166
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kHDYtTKyoVg",
+   "title": "🏆 ஏழைக் குதிரையின் உண்மையான POWER! 🐎🔥 | Sheru Bhai – The Ultimate Comeback",
+   "creator": "The Ai World ",
+   "channel_id": "UCRn6pOLJiq7uHt8lTxDqUgQ",
+   "date": "2026-11-30",
+   "seconds": 151,
+   "views": 626888,
+   "likes": 15634,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9c9VzmNQ2f8",
+   "title": "ठण्ड में पढ़कर COMEBACK करना है तो सुनो🔥| Study Motivation",
+   "creator": "PW Emotion",
+   "channel_id": "UCAN1RgmZv2GZ4dLTQP7qe2Q",
+   "date": "2026-12-08",
+   "seconds": 495,
+   "views": 547881,
+   "likes": 13822,
+   "comments": 2774
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hjmVzAV9lRE",
+   "title": "The ultimate comeback in the history #motivation #story #shorts #shortsfeed",
+   "creator": "Shorts feed",
+   "channel_id": "UCzlDEbeYmUKgnEgABZf3noQ",
+   "date": "2026-12-21",
+   "seconds": 60,
+   "views": 535295,
+   "likes": 6777,
+   "comments": 4
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DNulngIdMIo",
+   "title": "29 Dec se Boards mein COMEBACK🔥 (not for losers)",
+   "creator": "Pravish Pandey",
+   "channel_id": "UCgRDA_yBUVbiWQZvkoBfmFw",
+   "date": "2026-12-08",
+   "seconds": 581,
+   "views": 442847,
+   "likes": 9639,
+   "comments": 3636
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KjKJdJi1ynE",
+   "title": "जेल से लेकर Oscar और Doctor Doom तक: Robert Downey Jr. का सबसे बड़ा Comeback! 🔥😱 #robertdowneyjr",
+   "creator": "TALES OF REALITY ",
+   "channel_id": "UCW_n9pAjbDn_Z27OaowRevQ",
+   "date": "2026-12-16",
+   "seconds": 86,
+   "views": 388075,
+   "likes": 11799,
+   "comments": 57
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mbWSDT8bbpM",
+   "title": "Make 2027 the GREATEST COMEBACK of Your Life (Watch Before New Year)",
+   "creator": "Rewirs",
+   "channel_id": "UCht20FQcvP8KATxdKAxJL8A",
+   "date": "2026-12-21",
+   "seconds": 640,
+   "views": 109674,
+   "likes": 3036,
+   "comments": 288
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=E4JmkZCVeVQ",
+   "title": "4 Mahine Ki Umar Mein Maut Ko Haraya — Neymar Jr. Ki Kahani! 🇧🇷⚽ | #shorts",
+   "creator": "Aditya Fables | Kahaniya",
+   "channel_id": "UCorwhO0wO_mOjR3DQrRPzxA",
+   "date": "2026-12-25",
+   "seconds": 46,
+   "views": 92758,
+   "likes": 0,
+   "comments": 13
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=pvuyM7u2Vi0",
+   "title": "2.500 Liegestütze für ein Comeback – doch Cruz gab nicht auf! 💪😤 #edit #movie #fyp #story #foryou",
+   "creator": "Cakan Putiw",
+   "channel_id": "UCTFxjC7nBdj3ZGnmorpeqLQ",
+   "date": "2026-12-19",
+   "seconds": 111,
+   "views": 74979,
+   "likes": 854,
+   "comments": 3
   }
  ],
  "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"

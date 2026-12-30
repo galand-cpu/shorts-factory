@@ -390,5 +390,53 @@
  "polymer_processing_hub": {
   "checked": "2026-12-29",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "repurposedmaterials": {
+  "reels": 1,
+  "median_views": 1012,
+  "best_views": 1012,
+  "engagement": 0.0109,
+  "followers": 2352,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-30"
+ },
+ "the_recycling_partnership": {
+  "checked": "2026-12-30",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "howitsmade": {
+  "checked": "2026-12-30",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "engineering_channel": {
+  "checked": "2026-12-30",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "machineryworld": {
+  "checked": "2026-12-30",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "manufacturing_daily": {
+  "checked": "2026-12-30",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "industrial_design": {
+  "reels": 21,
+  "median_views": 307,
+  "best_views": 2103,
+  "engagement": 0.149,
+  "followers": 1150,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-30"
+ },
+ "factory_best": {
+  "checked": "2026-12-30",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

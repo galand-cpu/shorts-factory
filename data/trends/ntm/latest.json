@@ -1,6 +1,6 @@
 {
  "page": "ntm",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "profile": {
   "niche": "psychology",
   "sub_niche": "MAINLY dark psychology (manipulation, deception, recognizing psychological tactics), plus social psychology, body language and nonverbal communication, human behaviour analysis, interpersonal psychology, psychological self-defense, social dominance",
@@ -204,7 +204,7 @@
    "url": "https://www.instagram.com/reel/DhFtEwgBp6h/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18118136285151368",
@@ -217,7 +217,7 @@
    "url": "https://www.instagram.com/reel/DgqExfBBZhm/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18486245812113585",
@@ -230,7 +230,7 @@
    "url": "https://www.instagram.com/reel/DgGJ4Q3BL0R/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18120267715970529",
@@ -243,7 +243,7 @@
    "url": "https://www.instagram.com/reel/Df0BcjnScPT/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "17981182434167439",
@@ -256,7 +256,7 @@
    "url": "https://www.instagram.com/reel/DhNbV4-BYei/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18057098663809815",
@@ -269,7 +269,7 @@
    "url": "https://www.instagram.com/reel/DgNDiFfBQ_F/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18141785662636593",
@@ -282,7 +282,7 @@
    "url": "https://www.instagram.com/reel/Dg8NoJqB_qW/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18094840034694529",
@@ -295,7 +295,7 @@
    "url": "https://www.instagram.com/reel/DhTPBTXhuSo/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "17925476307530869",
@@ -308,7 +308,7 @@
    "url": "https://www.instagram.com/reel/DgixUPBh13L/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "id": "18114695102349942",
@@ -321,19 +321,19 @@
    "url": "https://www.instagram.com/reel/Df4dOLhtmaD/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 2 open with a question, 1 with a number, 1 speak to 'you'",
-  "pattern: A surprising showdown reveals hidden strengths in an unlikely hero",
-  "pattern: Step‑by‑step guide shows a simple trick that solves everyday problems",
-  "pattern: A quirky challenge turns ordinary moments into an unforgettable adventure",
-  "pattern: Unexpected twist forces characters to confront their deepest fears and choices",
+  "pattern: A character title format introducing a specific encounter or matchup.",
+  "pattern: A single standalone numerical value presented without context.",
+  "pattern: A satirical tutorial format teaching an extremely basic or absurd action.",
+  "pattern: A brief expression of gratitude or appreciation as a title.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "accounts": [
    "alanbecker",
    "sketchplanations",
@@ -348,30 +348,30 @@
   ],
   "why": [
    {
-    "what": "Breakout captions incorporate numeric digits in their opening lines while ordinary ones do not.",
-    "why": "Numbers act as immediate cognitive anchors that trigger a strong curiosity gap and promise structured, digestible information.",
-    "apply": "Start psychological breakdown reels with explicit step counts or quantified rules to drive initial hook retention.",
+    "what": "Using high-leverage opening hooks that incorporate specific numeric values drives massive view multipliers compared to generic statements.",
+    "why": "Numbers trigger an immediate curiosity gap and promise a structured, digestible piece of information, lowering the cognitive barrier to watching.",
+    "apply": "Start dark psychology scripts with precise metrics, such as naming exact behavioral steps or tactical percentages instead of broad warnings.",
     "kind": "hook",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout posts achieve significantly higher engagement per view compared to ordinary posts.",
-    "why": "Higher engagement signals that the content provokes active discussion, strong agreement, or the urge to share hidden insights.",
-    "apply": "End dark psychology scripts with polarizing scenarios that compel viewers to debate tactics in the comments.",
+    "what": "Breakout content achieves a significantly higher engagement rate per view, converting passive watchers into active participants.",
+    "why": "Viewers are more compelled to comment and share when a premise directly challenges their worldview or offers actionable social dominance methods.",
+    "apply": "Design the final seconds of psychological self-defense videos to provoke an immediate discussion, prompting users to debate manipulation tactics in the comments.",
     "kind": "emotion",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout captions feature a slightly higher median word count than ordinary posts.",
-    "why": "Slightly longer setup allows for a more compelling hook context that primes the audience before the core delivery.",
-    "apply": "Write comprehensive, curiosity-inducing opening hooks that clearly frame the manipulative tactic being exposed.",
+    "what": "Slightly longer captions correlate strongly with breakout performance compared to minimal, single-word ordinary titles.",
+    "why": "Elaborated context hooks the viewer's intellectual curiosity before the video even starts playing, reinforcing the value proposition.",
+    "apply": "Write multi-line captions that introduce a subtle dark psychology concept or ask a provocative behavioral question to prime the audience.",
     "kind": "format",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout videos heavily cluster on specific days of the week such as Mondays.",
-    "why": "Posting during peak psychological windows catches users when they seek structured behavioral advice to navigate the week.",
-    "apply": "Schedule core psychological self-defense content early in the week when audience receptivity to strategic advice peaks.",
+    "what": "Strategic scheduling around high-performing days like Monday concentrates breakout potential.",
+    "why": "Audiences seeking interpersonal strategy and social dominance are more receptive at the start of the workweek when navigating fresh social dynamics.",
+    "apply": "Publish core interpersonal psychology and deception-recognition breakdowns on Mondays to capture peak professional and social anxiety.",
     "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    }

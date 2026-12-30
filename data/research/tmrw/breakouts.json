@@ -1,0 +1,2399 @@
+{
+ "date": "2026-12-30",
+ "refreshed": "2026-12-30",
+ "threshold": 1000000,
+ "next_query": 3,
+ "measured": [
+  "62 top videos (median 5,434,579); compared with 12 under 1M from the same searches",
+  "length: median 608 s on 1M+ videos; 19 of 62 are 60 s or shorter (under 1M: median 958 s)",
+  "a number in the title: 16% of 1M+ vs 33% under 1M",
+  "a question in the title: 8% of 1M+ vs 17% under 1M",
+  "\"you/your\" in the title: 8% of 1M+ vs 0% under 1M",
+  "the title starts with \"why/how\": 26% of 1M+ vs 0% under 1M",
+  "a word in CAPITALS: 32% of 1M+ vs 25% under 1M",
+  "title words: median 9 on 1M+ vs 10 under 1M",
+  "SERIES: The Space Race has 7 million-view videos in the library (a repeatable format), e.g. How SpaceX Will Build a City on Mars | How Starlink Actually Works | How NASA Will Build A City On The Moon",
+  "SERIES: Cleo Abram has 4 million-view videos in the library (a repeatable format), e.g. Artemis II Is HOME! Here’s What They Did. | Microsoft's New Quantum Chip, Explained | New NVIDIA and Disney Robot Explained"
+ ],
+ "recipes": [
+  {
+   "format": "The Why/How Exploratory Short",
+   "why": "Data shows that 26 percent of 1 million-plus view videos start their titles with 'why' or 'how', and short formats under 60 seconds perform exceptionally well in capturing high volumes of traffic.",
+   "apply": "Our page tmrw will produce snappy under-60-second shorts addressing scientific and technological curiosities, beginning our titles explicitly with 'Why' or 'How' to drive immediate algorithmic curiosity.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=nFRYgfitomc",
+    "https://www.youtube.com/watch?v=ar4bhD5Y910",
+    "https://www.youtube.com/watch?v=0aq0fR7Dcy0"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The Definitive Deep-Dive Series",
+   "why": "Repeatable series libraries like The Space Race and Cleo Abram prove that structured, topic-focused explorations successfully cross the 1 million view threshold multiple times.",
+   "apply": "tmrw will launch a recurring thematic series focusing on emerging futuristic infrastructure, maintaining consistent formatting across installments while covering entirely new technical subjects.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=-_L5ZN-VnD0",
+    "https://www.youtube.com/watch?v=DW-aL_MiUz4",
+    "https://www.youtube.com/watch?v=qtTA9-ZJuro",
+    "https://www.youtube.com/watch?v=q_bYWLdtLIo"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The Direct Second-Person Hook",
+   "why": "Titles incorporating 'you' or 'your' represent 8 percent of the successful 1 million-plus view library while being entirely absent in the under-1M comparison group, proving direct audience address correlates with higher views.",
+   "apply": "tmrw will craft titles that directly involve the viewer's daily reality or future choices, framing complex concepts around what 'you' will experience.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=rVlmbhwn0RM",
+    "https://www.youtube.com/watch?v=5KmopXwjXik",
+    "https://www.youtube.com/watch?v=uAi6aZjU0Yw"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  }
+ ],
+ "rankings": {
+  "lifetime_views": [
+   {
+    "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
+    "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
+    "creator": "What If Arcade",
+    "value": 31667209
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
+    "title": "AI Just Crossed the Terrifying Line - Now What?",
+    "creator": "Kurzgesagt – In a Nutshell",
+    "value": 25532317
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FLcrvMfHUJM",
+    "title": "MIT Explains the 12 Possible Endings for AI",
+    "creator": "Species | Documenting AGI",
+    "value": 19085182
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
+    "title": "Fiber Optics are so much cooler than I thought",
+    "creator": "Veritasium",
+    "value": 18798824
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
+    "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
+    "creator": "MindKnowledgePower",
+    "value": 18660603
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nFRYgfitomc",
+    "title": "How Does An AI Like ChatGPT Learn 😮",
+    "creator": "Zack D. Films",
+    "value": 18398584
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ar4bhD5Y910",
+    "title": "Here Is How Neural Network Work... | #neuralnetworks #chatgpt #usa #newyork #physics #demo #science",
+    "creator": "Awareness",
+    "value": 17760771
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oBzVREBxCpw",
+    "title": "🚀 India's Toll Revolution is Here! | MLFF Explained #shorts",
+    "creator": "Shubham Paliwal",
+    "value": 17361956
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
+    "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
+    "creator": "WhisperVerse",
+    "value": 16488362
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1fneo2gHJAY",
+    "title": "This Is How AI Data Centers Keep Servers Cool Using Immersion Cooling Technology 🤯💧",
+    "creator": "Techie Sapien",
+    "value": 16054352
+   }
+  ],
+  "fastest_now": [
+   {
+    "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
+    "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
+    "creator": "WhisperVerse",
+    "value": 687015
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
+    "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
+    "creator": "What If Arcade",
+    "value": 465694
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z-HYbC9sfGQ",
+    "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
+    "creator": "VisionX Lab",
+    "value": 342046
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
+    "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
+    "creator": "MindKnowledgePower",
+    "value": 305912
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
+    "title": "AI Just Crossed the Terrifying Line - Now What?",
+    "creator": "Kurzgesagt – In a Nutshell",
+    "value": 296887
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nVRrtW7EsqY",
+    "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+    "creator": "FactTechz",
+    "value": 238721
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
+    "title": "Fiber Optics are so much cooler than I thought",
+    "creator": "Veritasium",
+    "value": 237960
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TjPPIf-M6KE",
+    "title": "Sam Altman On AI Revolution, Superintelligence & Future Of Humanity | FO583 Raj Shamani",
+    "creator": "Raj Shamani",
+    "value": 95729
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1fneo2gHJAY",
+    "title": "This Is How AI Data Centers Keep Servers Cool Using Immersion Cooling Technology 🤯💧",
+    "creator": "Techie Sapien",
+    "value": 85852
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Cyl3X88KEgg",
+    "title": "Why Humanity Will Never Leave The Solar System",
+    "creator": "Kurzgesagt – In a Nutshell",
+    "value": 83530
+   }
+  ],
+  "views_per_day": [
+   {
+    "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
+    "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
+    "creator": "WhisperVerse",
+    "value": 687015
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
+    "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
+    "creator": "What If Arcade",
+    "value": 465694
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z-HYbC9sfGQ",
+    "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
+    "creator": "VisionX Lab",
+    "value": 342046
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
+    "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
+    "creator": "MindKnowledgePower",
+    "value": 305912
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
+    "title": "AI Just Crossed the Terrifying Line - Now What?",
+    "creator": "Kurzgesagt – In a Nutshell",
+    "value": 296887
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nVRrtW7EsqY",
+    "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+    "creator": "FactTechz",
+    "value": 238721
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
+    "title": "Fiber Optics are so much cooler than I thought",
+    "creator": "Veritasium",
+    "value": 237960
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TjPPIf-M6KE",
+    "title": "Sam Altman On AI Revolution, Superintelligence & Future Of Humanity | FO583 Raj Shamani",
+    "creator": "Raj Shamani",
+    "value": 95729
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1fneo2gHJAY",
+    "title": "This Is How AI Data Centers Keep Servers Cool Using Immersion Cooling Technology 🤯💧",
+    "creator": "Techie Sapien",
+    "value": 85852
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Cyl3X88KEgg",
+    "title": "Why Humanity Will Never Leave The Solar System",
+    "creator": "Kurzgesagt – In a Nutshell",
+    "value": 83530
+   }
+  ],
+  "engagement": [
+   {
+    "url": "https://www.youtube.com/watch?v=uWObkOV71ZI",
+    "title": "New NVIDIA and Disney Robot Explained",
+    "creator": "Cleo Abram",
+    "value": 0.068
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=q_bYWLdtLIo",
+    "title": "Microsoft's New Quantum Chip, Explained",
+    "creator": "Cleo Abram",
+    "value": 0.0555
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0aq0fR7Dcy0",
+    "title": "Why Is Nasa Going To Moon Again",
+    "creator": "Facts' Mine",
+    "value": 0.0548
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3S67RytbPM8",
+    "title": "SpaceX Is Building The First Gas Station In Space",
+    "creator": "Cleo Abram",
+    "value": 0.0464
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nFRYgfitomc",
+    "title": "How Does An AI Like ChatGPT Learn 😮",
+    "creator": "Zack D. Films",
+    "value": 0.0462
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uAi6aZjU0Yw",
+    "title": "What auto-tune actually does to your voice. #musictheory #music #autotune #singing #jacobcollier",
+    "creator": "MichaelsMusicMind",
+    "value": 0.0444
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TrwST7qDyPA",
+    "title": "How the internet actually works",
+    "creator": "Broch Builds",
+    "value": 0.0424
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uGDlp9v8-Hg",
+    "title": "Hey Chatgpt.. Stop DESTROYING The Planet - Fresh WATER & AI Issue! #shorts",
+    "creator": "FactTechz",
+    "value": 0.0418
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qtTA9-ZJuro",
+    "title": "Artemis II Is HOME! Here’s What They Did.",
+    "creator": "Cleo Abram",
+    "value": 0.0367
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rVlmbhwn0RM",
+    "title": "Why you should be polite to AI",
+    "creator": "Hannah Fry",
+    "value": 0.0355
+   }
+  ],
+  "beats_audience_size": [
+   {
+    "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
+    "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
+    "creator": "What If Arcade",
+    "value": 2169.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ar4bhD5Y910",
+    "title": "Here Is How Neural Network Work... | #neuralnetworks #chatgpt #usa #newyork #physics #demo #science",
+    "creator": "Awareness",
+    "value": 1233.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oBzVREBxCpw",
+    "title": "🚀 India's Toll Revolution is Here! | MLFF Explained #shorts",
+    "creator": "Shubham Paliwal",
+    "value": 868.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
+    "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
+    "creator": "WhisperVerse",
+    "value": 742.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=M6lmEG5XUr0",
+    "title": "BYD Car में Drone! 😱 Future Technology Explained #automobile #indiancars #autonewsindia",
+    "creator": "Motor Journey",
+    "value": 602.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TrwST7qDyPA",
+    "title": "How the internet actually works",
+    "creator": "Broch Builds",
+    "value": 434.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AfknJaZbDXk",
+    "title": "Why We Can Travel to the Future But Not the Past #timetravel #astrophysics #briancox",
+    "creator": "THE IDEA BEHIND",
+    "value": 370.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
+    "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
+    "creator": "MindKnowledgePower",
+    "value": 134.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uAi6aZjU0Yw",
+    "title": "What auto-tune actually does to your voice. #musictheory #music #autotune #singing #jacobcollier",
+    "creator": "MichaelsMusicMind",
+    "value": 125.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0V0mXmBom1U",
+    "title": "POV: The future of spacecraft started with a piece of paper. 📄🚀",
+    "creator": "space 385",
+    "value": 97.1
+   }
+  ],
+  "small_creators": [
+   {
+    "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
+    "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
+    "creator": "What If Arcade",
+    "value": 2169.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ar4bhD5Y910",
+    "title": "Here Is How Neural Network Work... | #neuralnetworks #chatgpt #usa #newyork #physics #demo #science",
+    "creator": "Awareness",
+    "value": 1233.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oBzVREBxCpw",
+    "title": "🚀 India's Toll Revolution is Here! | MLFF Explained #shorts",
+    "creator": "Shubham Paliwal",
+    "value": 868.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
+    "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
+    "creator": "WhisperVerse",
+    "value": 742.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=M6lmEG5XUr0",
+    "title": "BYD Car में Drone! 😱 Future Technology Explained #automobile #indiancars #autonewsindia",
+    "creator": "Motor Journey",
+    "value": 602.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TrwST7qDyPA",
+    "title": "How the internet actually works",
+    "creator": "Broch Builds",
+    "value": 434.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AfknJaZbDXk",
+    "title": "Why We Can Travel to the Future But Not the Past #timetravel #astrophysics #briancox",
+    "creator": "THE IDEA BEHIND",
+    "value": 370.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uAi6aZjU0Yw",
+    "title": "What auto-tune actually does to your voice. #musictheory #music #autotune #singing #jacobcollier",
+    "creator": "MichaelsMusicMind",
+    "value": 125.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0V0mXmBom1U",
+    "title": "POV: The future of spacecraft started with a piece of paper. 📄🚀",
+    "creator": "space 385",
+    "value": 97.1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nBdjwRmJRbU",
+    "title": "Artemis II Explained | 2026 Mission to the Moon",
+    "creator": "Digital Astronaut",
+    "value": 78.2
+   }
+  ]
+ },
+ "library": [
+  {
+   "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
+   "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
+   "creator": "What If Arcade",
+   "channel_id": "UCp1MAJ17Yv6LPg_APGxpXiA",
+   "date": "2026-10-23",
+   "seconds": 50,
+   "views": 31667209,
+   "likes": 477367,
+   "comments": 933,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/TD3_Na5fmIw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 31667209
+    }
+   ],
+   "subs": 14600,
+   "sig": {
+    "age_days": 68,
+    "views_per_day": 465694,
+    "recent_per_day": null,
+    "engagement": 0.0151,
+    "subs": 14600,
+    "views_per_sub": 2169.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
+   "title": "AI Just Crossed the Terrifying Line - Now What?",
+   "creator": "Kurzgesagt – In a Nutshell",
+   "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+   "date": "2026-10-05",
+   "seconds": 1304,
+   "views": 25532317,
+   "likes": 544127,
+   "comments": 41307,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/ujkD4SxPKOI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 25532317
+    }
+   ],
+   "subs": 25900000,
+   "sig": {
+    "age_days": 86,
+    "views_per_day": 296887,
+    "recent_per_day": null,
+    "engagement": 0.0229,
+    "subs": 25900000,
+    "views_per_sub": 1.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FLcrvMfHUJM",
+   "title": "MIT Explains the 12 Possible Endings for AI",
+   "creator": "Species | Documenting AGI",
+   "channel_id": "UCEENWVBdvDy-QWfuQoXC9HQ",
+   "date": "2026-03-29",
+   "seconds": 2145,
+   "views": 19085182,
+   "likes": 218931,
+   "comments": 28704,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FLcrvMfHUJM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 19085182
+    }
+   ],
+   "subs": 483000,
+   "sig": {
+    "age_days": 276,
+    "views_per_day": 69149,
+    "recent_per_day": null,
+    "engagement": 0.013,
+    "subs": 483000,
+    "views_per_sub": 39.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
+   "title": "Fiber Optics are so much cooler than I thought",
+   "creator": "Veritasium",
+   "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+   "date": "2026-10-12",
+   "seconds": 2072,
+   "views": 18798824,
+   "likes": 178518,
+   "comments": 6629,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/NiCgcUTL9_Q/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 18798824
+    }
+   ],
+   "subs": 21500000,
+   "sig": {
+    "age_days": 79,
+    "views_per_day": 237960,
+    "recent_per_day": null,
+    "engagement": 0.0098,
+    "subs": 21500000,
+    "views_per_sub": 0.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
+   "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
+   "creator": "MindKnowledgePower",
+   "channel_id": "UCAjJcMWAUU7_JruoenmhZMA",
+   "date": "2026-10-30",
+   "seconds": 42,
+   "views": 18660603,
+   "likes": 626917,
+   "comments": 6582,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0BUdGmL7O_A/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 18660603
+    }
+   ],
+   "subs": 139000,
+   "sig": {
+    "age_days": 61,
+    "views_per_day": 305912,
+    "recent_per_day": null,
+    "engagement": 0.0339,
+    "subs": 139000,
+    "views_per_sub": 134.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nFRYgfitomc",
+   "title": "How Does An AI Like ChatGPT Learn 😮",
+   "creator": "Zack D. Films",
+   "channel_id": "UCvz84_Q0BbvZThy75mbd-Dg",
+   "date": "2026-04-08",
+   "seconds": 65,
+   "views": 18398584,
+   "likes": 843515,
+   "comments": 5806,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/nFRYgfitomc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 18398584
+    }
+   ],
+   "subs": 30100000,
+   "sig": {
+    "age_days": 266,
+    "views_per_day": 69168,
+    "recent_per_day": null,
+    "engagement": 0.0462,
+    "subs": 30100000,
+    "views_per_sub": 0.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ar4bhD5Y910",
+   "title": "Here Is How Neural Network Work... | #neuralnetworks #chatgpt #usa #newyork #physics #demo #science",
+   "creator": "Awareness",
+   "channel_id": "UCUenus90Ceeb470466CjnCg",
+   "date": "2025-04-05",
+   "seconds": 24,
+   "views": 17760771,
+   "likes": 364864,
+   "comments": 935,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/ar4bhD5Y910/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 17760771
+    }
+   ],
+   "subs": 14400,
+   "sig": {
+    "age_days": 634,
+    "views_per_day": 28014,
+    "recent_per_day": null,
+    "engagement": 0.0206,
+    "subs": 14400,
+    "views_per_sub": 1233.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oBzVREBxCpw",
+   "title": "🚀 India's Toll Revolution is Here! | MLFF Explained #shorts",
+   "creator": "Shubham Paliwal",
+   "channel_id": "UC1W9xTt8lY6yDX4DISqknXg",
+   "date": "2026-06-03",
+   "seconds": 79,
+   "views": 17361956,
+   "likes": 337777,
+   "comments": 3718,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/oBzVREBxCpw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 17361956
+    }
+   ],
+   "subs": 20000,
+   "sig": {
+    "age_days": 210,
+    "views_per_day": 82676,
+    "recent_per_day": null,
+    "engagement": 0.0197,
+    "subs": 20000,
+    "views_per_sub": 868.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
+   "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
+   "creator": "WhisperVerse",
+   "channel_id": "UCliIawJxnPyQ8ywsoGfpwQw",
+   "date": "2026-12-06",
+   "seconds": 15,
+   "views": 16488362,
+   "likes": 116586,
+   "comments": 5402,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/33CBdtQI1s8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 16488362
+    }
+   ],
+   "subs": 22200,
+   "sig": {
+    "age_days": 24,
+    "views_per_day": 687015,
+    "recent_per_day": null,
+    "engagement": 0.0074,
+    "subs": 22200,
+    "views_per_sub": 742.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1fneo2gHJAY",
+   "title": "This Is How AI Data Centers Keep Servers Cool Using Immersion Cooling Technology 🤯💧",
+   "creator": "Techie Sapien",
+   "channel_id": "UCwP0VxmVBPPWO9GiMJKn3Vg",
+   "date": "2026-06-26",
+   "seconds": 8,
+   "views": 16054352,
+   "likes": 131738,
+   "comments": 2269,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/1fneo2gHJAY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 16054352
+    }
+   ],
+   "subs": 189000,
+   "sig": {
+    "age_days": 187,
+    "views_per_day": 85852,
+    "recent_per_day": null,
+    "engagement": 0.0083,
+    "subs": 189000,
+    "views_per_sub": 84.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Z-HYbC9sfGQ",
+   "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
+   "creator": "VisionX Lab",
+   "channel_id": "UCVCa-_J1CLBzpT52EwuZ3yQ",
+   "date": "2026-11-17",
+   "seconds": 67,
+   "views": 14707958,
+   "likes": 285100,
+   "comments": 11992,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Z-HYbC9sfGQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 14707958
+    }
+   ],
+   "subs": 238000,
+   "sig": {
+    "age_days": 43,
+    "views_per_day": 342046,
+    "recent_per_day": null,
+    "engagement": 0.0202,
+    "subs": 238000,
+    "views_per_sub": 61.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Cyl3X88KEgg",
+   "title": "Why Humanity Will Never Leave The Solar System",
+   "creator": "Kurzgesagt – In a Nutshell",
+   "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+   "date": "2026-08-04",
+   "seconds": 764,
+   "views": 12362450,
+   "likes": 243300,
+   "comments": 17557,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Cyl3X88KEgg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12362450
+    }
+   ],
+   "subs": 25900000,
+   "sig": {
+    "age_days": 148,
+    "views_per_day": 83530,
+    "recent_per_day": null,
+    "engagement": 0.0211,
+    "subs": 25900000,
+    "views_per_sub": 0.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+   "title": "Deep Dive into LLMs like ChatGPT",
+   "creator": "Andrej Karpathy",
+   "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
+   "date": "2025-02-05",
+   "seconds": 12684,
+   "views": 12142685,
+   "likes": 149460,
+   "comments": 4714,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12142685
+    }
+   ],
+   "subs": 1830000,
+   "sig": {
+    "age_days": 693,
+    "views_per_day": 17522,
+    "recent_per_day": null,
+    "engagement": 0.0127,
+    "subs": 1830000,
+    "views_per_sub": 6.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1UufaK3pQMg",
+   "title": "AI2027: Is this how AI might destroy humanity? - BBC World Service",
+   "creator": "BBC World Service",
+   "channel_id": "UCQXHTFnQYFTqN0MqmNh9EIA",
+   "date": "2025-08-01",
+   "seconds": 489,
+   "views": 11699565,
+   "likes": 24705,
+   "comments": 6416,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/1UufaK3pQMg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 11699565
+    }
+   ],
+   "subs": 2320000,
+   "sig": {
+    "age_days": 516,
+    "views_per_day": 22674,
+    "recent_per_day": null,
+    "engagement": 0.0027,
+    "subs": 2320000,
+    "views_per_sub": 5.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=P_fHJIYENdI",
+   "title": "AlphaFold - The Most Useful Thing AI Has Ever Done",
+   "creator": "Veritasium",
+   "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+   "date": "2025-02-10",
+   "seconds": 1492,
+   "views": 11134140,
+   "likes": 325418,
+   "comments": 12933,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/P_fHJIYENdI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 11134140
+    }
+   ],
+   "subs": 21500000,
+   "sig": {
+    "age_days": 688,
+    "views_per_day": 16183,
+    "recent_per_day": null,
+    "engagement": 0.0304,
+    "subs": 21500000,
+    "views_per_sub": 0.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fSbm5LCJspk",
+   "title": "Shocking Discoveries Voyager Made at the Edge of the Solar System",
+   "creator": "Destiny",
+   "channel_id": "UCIFtADcWrOApqrsinzPoOfA",
+   "date": "2025-01-25",
+   "seconds": 2755,
+   "views": 11023537,
+   "likes": 97606,
+   "comments": 6329,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/fSbm5LCJspk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 11023537
+    }
+   ],
+   "subs": 2010000,
+   "sig": {
+    "age_days": 704,
+    "views_per_day": 15658,
+    "recent_per_day": null,
+    "engagement": 0.0094,
+    "subs": 2010000,
+    "views_per_sub": 5.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wXcMRM2glkQ",
+   "title": "The Secret Rocket Process That Takes SpaceX Starship to Space! | Hot Staging Explained 🚀",
+   "creator": "Unsolved Science",
+   "channel_id": "UCn87__GHqCVrGbMQlxvLM0Q",
+   "date": "2025-08-20",
+   "seconds": 53,
+   "views": 10844632,
+   "likes": 242899,
+   "comments": 305,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/wXcMRM2glkQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 10844632
+    }
+   ],
+   "subs": 908000,
+   "sig": {
+    "age_days": 497,
+    "views_per_day": 21820,
+    "recent_per_day": null,
+    "engagement": 0.0224,
+    "subs": 908000,
+    "views_per_sub": 11.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rVlmbhwn0RM",
+   "title": "Why you should be polite to AI",
+   "creator": "Hannah Fry",
+   "channel_id": "UCsX5upzW0Tk2riDY1WB887w",
+   "date": "2025-03-26",
+   "seconds": 115,
+   "views": 9423010,
+   "likes": 322346,
+   "comments": 12086,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/rVlmbhwn0RM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9423010
+    }
+   ],
+   "subs": 1550000,
+   "sig": {
+    "age_days": 644,
+    "views_per_day": 14632,
+    "recent_per_day": null,
+    "engagement": 0.0355,
+    "subs": 1550000,
+    "views_per_sub": 6.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0aq0fR7Dcy0",
+   "title": "Why Is Nasa Going To Moon Again",
+   "creator": "Facts' Mine",
+   "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
+   "date": "2025-03-26",
+   "seconds": 37,
+   "views": 9320419,
+   "likes": 510268,
+   "comments": 933,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0aq0fR7Dcy0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9320419
+    }
+   ],
+   "subs": 19500000,
+   "sig": {
+    "age_days": 644,
+    "views_per_day": 14473,
+    "recent_per_day": null,
+    "engagement": 0.0548,
+    "subs": 19500000,
+    "views_per_sub": 0.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nVRrtW7EsqY",
+   "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+   "creator": "FactTechz",
+   "channel_id": "UCGdPm5Aq081vVD7ih9jZf6Q",
+   "date": "2026-11-22",
+   "seconds": 52,
+   "views": 9071385,
+   "likes": 278876,
+   "comments": 713,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/nVRrtW7EsqY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 9071385
+    }
+   ],
+   "subs": 21800000,
+   "sig": {
+    "age_days": 38,
+    "views_per_day": 238721,
+    "recent_per_day": null,
+    "engagement": 0.0308,
+    "subs": 21800000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5KmopXwjXik",
+   "title": "Godfather of AI WARNS: \"You Have No Idea What's Coming\"",
+   "creator": "The Diary Of A CEO Clips",
+   "channel_id": "UCnjgxChqYYnyoqO4k_Q1d6Q",
+   "date": "2025-09-27",
+   "seconds": 1257,
+   "views": 8648209,
+   "likes": 113951,
+   "comments": 17835,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/5KmopXwjXik/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 8648209
+    }
+   ],
+   "subs": 3120000,
+   "sig": {
+    "age_days": 459,
+    "views_per_day": 18841,
+    "recent_per_day": null,
+    "engagement": 0.0152,
+    "subs": 3120000,
+    "views_per_sub": 2.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Z1DAfKfVfPQ",
+   "title": "Earth vs Futuristic Time Travel 💀🤯 #Shorts #Science #Space #Astronomy #Earth",
+   "creator": "Science Of Infinity",
+   "channel_id": "UCKWe3mXbIf4KtETT2mvUBdg",
+   "date": "2026-01-14",
+   "seconds": 31,
+   "views": 8060430,
+   "likes": 141756,
+   "comments": 2713,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Z1DAfKfVfPQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 8060430
+    }
+   ],
+   "subs": 1590000,
+   "sig": {
+    "age_days": 350,
+    "views_per_day": 23030,
+    "recent_per_day": null,
+    "engagement": 0.0179,
+    "subs": 1590000,
+    "views_per_sub": 5.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PenTzO3t2T8",
+   "title": "My Blue Origin Flight to Space!",
+   "creator": "Emily Calandrelli",
+   "channel_id": "UCj7mQxv2dAm6mhyx8-kb5Xw",
+   "date": "2025-02-06",
+   "seconds": 963,
+   "views": 7383510,
+   "likes": 99006,
+   "comments": 7946,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/PenTzO3t2T8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 7383510
+    }
+   ],
+   "subs": 293000,
+   "sig": {
+    "age_days": 692,
+    "views_per_day": 10670,
+    "recent_per_day": null,
+    "engagement": 0.0145,
+    "subs": 293000,
+    "views_per_sub": 25.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qtTA9-ZJuro",
+   "title": "Artemis II Is HOME! Here’s What They Did.",
+   "creator": "Cleo Abram",
+   "channel_id": "UC415bOPUcGSamy543abLmRA",
+   "date": "2026-04-11",
+   "seconds": 61,
+   "views": 7301816,
+   "likes": 265412,
+   "comments": 2581,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/qtTA9-ZJuro/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 7301816
+    }
+   ],
+   "subs": 9470000,
+   "sig": {
+    "age_days": 263,
+    "views_per_day": 27764,
+    "recent_per_day": null,
+    "engagement": 0.0367,
+    "subs": 9470000,
+    "views_per_sub": 0.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=q_bYWLdtLIo",
+   "title": "Microsoft's New Quantum Chip, Explained",
+   "creator": "Cleo Abram",
+   "channel_id": "UC415bOPUcGSamy543abLmRA",
+   "date": "2025-03-11",
+   "seconds": 57,
+   "views": 6829809,
+   "likes": 376066,
+   "comments": 2859,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/q_bYWLdtLIo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6829809
+    }
+   ],
+   "subs": 9470000,
+   "sig": {
+    "age_days": 659,
+    "views_per_day": 10364,
+    "recent_per_day": null,
+    "engagement": 0.0555,
+    "subs": 9470000,
+    "views_per_sub": 0.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0V0mXmBom1U",
+   "title": "POV: The future of spacecraft started with a piece of paper. 📄🚀",
+   "creator": "space 385",
+   "channel_id": "UCXzdClnk--DiuRuDU8KpEwQ",
+   "date": "2026-07-16",
+   "seconds": 21,
+   "views": 6513713,
+   "likes": 75641,
+   "comments": 341,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0V0mXmBom1U/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6513713
+    }
+   ],
+   "subs": 67100,
+   "sig": {
+    "age_days": 167,
+    "views_per_day": 39004,
+    "recent_per_day": null,
+    "engagement": 0.0117,
+    "subs": 67100,
+    "views_per_sub": 97.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D1eL1EnxXXQ",
+   "title": "AI Complete OneShot Course for Beginners | Learn AI & ML Fundamentals from Scratch",
+   "creator": "Apna College",
+   "channel_id": "UCBwmMxybNva6P_5VmxjzwqA",
+   "date": "2025-10-13",
+   "seconds": 3985,
+   "views": 6347555,
+   "likes": 127675,
+   "comments": 2779,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/D1eL1EnxXXQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6347555
+    }
+   ],
+   "subs": 8040000,
+   "sig": {
+    "age_days": 443,
+    "views_per_day": 14329,
+    "recent_per_day": null,
+    "engagement": 0.0206,
+    "subs": 8040000,
+    "views_per_sub": 0.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uAi6aZjU0Yw",
+   "title": "What auto-tune actually does to your voice. #musictheory #music #autotune #singing #jacobcollier",
+   "creator": "MichaelsMusicMind",
+   "channel_id": "UCN9B4503-Z7WWPOCm9BEaqQ",
+   "date": "2026-10-13",
+   "seconds": 106,
+   "views": 6201993,
+   "likes": 273910,
+   "comments": 1725,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/uAi6aZjU0Yw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6201993
+    }
+   ],
+   "subs": 49500,
+   "sig": {
+    "age_days": 78,
+    "views_per_day": 79513,
+    "recent_per_day": null,
+    "engagement": 0.0444,
+    "subs": 49500,
+    "views_per_sub": 125.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AfknJaZbDXk",
+   "title": "Why We Can Travel to the Future But Not the Past #timetravel #astrophysics #briancox",
+   "creator": "THE IDEA BEHIND",
+   "channel_id": "UCupcdA-jWcBg4Gw2WjjckVQ",
+   "date": "2026-09-24",
+   "seconds": 168,
+   "views": 6109597,
+   "likes": 80611,
+   "comments": 8717,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/AfknJaZbDXk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6109597
+    }
+   ],
+   "subs": 16500,
+   "sig": {
+    "age_days": 97,
+    "views_per_day": 62986,
+    "recent_per_day": null,
+    "engagement": 0.0146,
+    "subs": 16500,
+    "views_per_sub": 370.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+   "title": "AI Agents, Clearly Explained",
+   "creator": "Jeff Su",
+   "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+   "date": "2025-04-08",
+   "seconds": 609,
+   "views": 6073943,
+   "likes": 120880,
+   "comments": 3168,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6073943
+    }
+   ],
+   "subs": 1990000,
+   "sig": {
+    "age_days": 631,
+    "views_per_day": 9626,
+    "recent_per_day": null,
+    "engagement": 0.0204,
+    "subs": 1990000,
+    "views_per_sub": 3.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TjPPIf-M6KE",
+   "title": "Sam Altman On AI Revolution, Superintelligence & Future Of Humanity | FO583 Raj Shamani",
+   "creator": "Raj Shamani",
+   "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
+   "date": "2026-11-03",
+   "seconds": 4081,
+   "views": 5456569,
+   "likes": 80692,
+   "comments": 5477,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/TjPPIf-M6KE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5456569
+    }
+   ],
+   "subs": 23900000,
+   "sig": {
+    "age_days": 57,
+    "views_per_day": 95729,
+    "recent_per_day": null,
+    "engagement": 0.0158,
+    "subs": 23900000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-_L5ZN-VnD0",
+   "title": "How SpaceX Will Build a City on Mars",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2026-01-10",
+   "seconds": 992,
+   "views": 5412589,
+   "likes": 55930,
+   "comments": 9760,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/-_L5ZN-VnD0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5412589
+    }
+   ],
+   "subs": 975000,
+   "sig": {
+    "age_days": 354,
+    "views_per_day": 15290,
+    "recent_per_day": null,
+    "engagement": 0.0121,
+    "subs": 975000,
+    "views_per_sub": 5.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DW-aL_MiUz4",
+   "title": "How Starlink Actually Works",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2026-09-12",
+   "seconds": 1116,
+   "views": 5410497,
+   "likes": 32100,
+   "comments": 1648,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/DW-aL_MiUz4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5410497
+    }
+   ],
+   "subs": 975000,
+   "sig": {
+    "age_days": 109,
+    "views_per_day": 49638,
+    "recent_per_day": null,
+    "engagement": 0.0062,
+    "subs": 975000,
+    "views_per_sub": 5.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xsA8S_B8a1Q",
+   "title": "How a Dialysis Catheter Works",
+   "creator": "The Brain Maze",
+   "channel_id": "UC_2XL2lThI85UYxtLSwk18w",
+   "date": "2026-09-26",
+   "seconds": 54,
+   "views": 5028304,
+   "likes": 72700,
+   "comments": 240,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/xsA8S_B8a1Q/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5028304
+    }
+   ],
+   "subs": 489000,
+   "sig": {
+    "age_days": 95,
+    "views_per_day": 52930,
+    "recent_per_day": null,
+    "engagement": 0.0145,
+    "subs": 489000,
+    "views_per_sub": 10.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0-FUhQKe-eU",
+   "title": "Start Earning Money With AI - Free Tools & Business Ideas | Vaibhav Sisinty | FO376 Raj Shamani",
+   "creator": "Raj Shamani",
+   "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
+   "date": "2025-07-03",
+   "seconds": 4975,
+   "views": 4923891,
+   "likes": 107477,
+   "comments": 4051,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0-FUhQKe-eU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4923891
+    }
+   ],
+   "subs": 23900000,
+   "sig": {
+    "age_days": 545,
+    "views_per_day": 9035,
+    "recent_per_day": null,
+    "engagement": 0.0227,
+    "subs": 23900000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WC61hEFt7uk",
+   "title": "Time Travel Possible? 🤔 #space #shorts #universe #solarsystem  #physics",
+   "creator": "Galactic Mysteries ",
+   "channel_id": "UCA2OY1sigEKf-sTJIsssY_A",
+   "date": "2026-09-14",
+   "seconds": 22,
+   "views": 4907648,
+   "likes": 84238,
+   "comments": 1334,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/WC61hEFt7uk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4907648
+    }
+   ],
+   "subs": 226000,
+   "sig": {
+    "age_days": 107,
+    "views_per_day": 45866,
+    "recent_per_day": null,
+    "engagement": 0.0174,
+    "subs": 226000,
+    "views_per_sub": 21.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9oJySubZRSA",
+   "title": "The Ultimate Beginner’s Guide to Claude AI",
+   "creator": "Metics Media",
+   "channel_id": "UCuwpzP90g1LuGk6JUNms_AQ",
+   "date": "2026-08-10",
+   "seconds": 3649,
+   "views": 4840219,
+   "likes": 69956,
+   "comments": 943,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/9oJySubZRSA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4840219
+    }
+   ],
+   "subs": 821000,
+   "sig": {
+    "age_days": 142,
+    "views_per_day": 34086,
+    "recent_per_day": null,
+    "engagement": 0.0146,
+    "subs": 821000,
+    "views_per_sub": 5.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TrwST7qDyPA",
+   "title": "How the internet actually works",
+   "creator": "Broch Builds",
+   "channel_id": "UCbS84ob_SGok1rUdDE-QjqA",
+   "date": "2026-10-12",
+   "seconds": 127,
+   "views": 4819061,
+   "likes": 200499,
+   "comments": 3823,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/TrwST7qDyPA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4819061
+    }
+   ],
+   "subs": 11100,
+   "sig": {
+    "age_days": 79,
+    "views_per_day": 61001,
+    "recent_per_day": null,
+    "engagement": 0.0424,
+    "subs": 11100,
+    "views_per_sub": 434.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=u9Ji_p0ODKk",
+   "title": "China Just Shocked the World With What They’re Building!",
+   "creator": "DeCode",
+   "channel_id": "UCNtkMAk_Uhd2jJ9P8NWTL5w",
+   "date": "2025-10-19",
+   "seconds": 1105,
+   "views": 4789276,
+   "likes": 50409,
+   "comments": 8680,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/u9Ji_p0ODKk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4789276
+    }
+   ],
+   "subs": 72100,
+   "sig": {
+    "age_days": 437,
+    "views_per_day": 10959,
+    "recent_per_day": null,
+    "engagement": 0.0123,
+    "subs": 72100,
+    "views_per_sub": 66.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=l6ZcFa8pybE",
+   "title": "Is AI Hiding Its Full Power? With Geoffrey Hinton",
+   "creator": "StarTalk",
+   "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+   "date": "2026-02-28",
+   "seconds": 5613,
+   "views": 4737394,
+   "likes": 79632,
+   "comments": 9011,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/l6ZcFa8pybE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4737394
+    }
+   ],
+   "subs": 6100000,
+   "sig": {
+    "age_days": 305,
+    "views_per_day": 15532,
+    "recent_per_day": null,
+    "engagement": 0.0187,
+    "subs": 6100000,
+    "views_per_sub": 0.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FS_hLDTDI1w",
+   "title": "No, AI Isn’t Conscious; It’s Actually Much Worse | AI Scientist",
+   "creator": "Decoded Genius Clips",
+   "channel_id": "UCVTaRlWRR96slkfLafeU_4Q",
+   "date": "2026-07-01",
+   "seconds": 1122,
+   "views": 4481447,
+   "likes": 62594,
+   "comments": 14474,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FS_hLDTDI1w/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4481447
+    }
+   ],
+   "subs": 74200,
+   "sig": {
+    "age_days": 182,
+    "views_per_day": 24623,
+    "recent_per_day": null,
+    "engagement": 0.0172,
+    "subs": 74200,
+    "views_per_sub": 60.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nBdjwRmJRbU",
+   "title": "Artemis II Explained | 2026 Mission to the Moon",
+   "creator": "Digital Astronaut",
+   "channel_id": "UCL3mqmVRwHyaYc0RrwjmC-A",
+   "date": "2026-01-12",
+   "seconds": 607,
+   "views": 4278098,
+   "likes": 64474,
+   "comments": 4832,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/nBdjwRmJRbU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4278098
+    }
+   ],
+   "subs": 54700,
+   "sig": {
+    "age_days": 352,
+    "views_per_day": 12154,
+    "recent_per_day": null,
+    "engagement": 0.0162,
+    "subs": 54700,
+    "views_per_sub": 78.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=aBUniZHgCnE",
+   "title": "Anthropic's Chloe Lubinski explains how AI works (in 14 minutes)",
+   "creator": "Alliance for Responsible Citizenship",
+   "channel_id": "UCRUdudcEw4Uenxz-MAG7rGA",
+   "date": "2026-06-24",
+   "seconds": 874,
+   "views": 4268046,
+   "likes": 48529,
+   "comments": 2352,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/aBUniZHgCnE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4268046
+    }
+   ],
+   "subs": 528000,
+   "sig": {
+    "age_days": 189,
+    "views_per_day": 22582,
+    "recent_per_day": null,
+    "engagement": 0.0119,
+    "subs": 528000,
+    "views_per_sub": 8.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ATgwz_hS3Qg",
+   "title": "How NASA Will Build A City On The Moon",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2025-09-06",
+   "seconds": 882,
+   "views": 4217135,
+   "likes": 47308,
+   "comments": 5101,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/ATgwz_hS3Qg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4217135
+    }
+   ],
+   "subs": 975000,
+   "sig": {
+    "age_days": 480,
+    "views_per_day": 8786,
+    "recent_per_day": null,
+    "engagement": 0.0124,
+    "subs": 975000,
+    "views_per_sub": 4.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cfaZZPjA3g0",
+   "title": "How AI Became More Expensive Than The Workers It Replaced",
+   "creator": "Economy Media",
+   "channel_id": "UCc8q4B1bj-668LMHyNXnTxQ",
+   "date": "2026-07-02",
+   "seconds": 676,
+   "views": 4132236,
+   "likes": 52918,
+   "comments": 4563,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/cfaZZPjA3g0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4132236
+    }
+   ],
+   "subs": 142000,
+   "sig": {
+    "age_days": 181,
+    "views_per_day": 22830,
+    "recent_per_day": null,
+    "engagement": 0.0139,
+    "subs": 142000,
+    "views_per_sub": 29.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zNv7o8wEJdc",
+   "title": "How NASA Will Build The Artemis Moon Base",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2026-04-04",
+   "seconds": 842,
+   "views": 4068610,
+   "likes": 64845,
+   "comments": 6664,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/zNv7o8wEJdc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4068610
+    }
+   ],
+   "subs": 975000,
+   "sig": {
+    "age_days": 270,
+    "views_per_day": 15069,
+    "recent_per_day": null,
+    "engagement": 0.0176,
+    "subs": 975000,
+    "views_per_sub": 4.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FmKe7MyPNx8",
+   "title": "First Computer to QUANTUM COMPUTERS - Full Technology Evolution Explained",
+   "creator": "GetsetflySCIENCE by Gaurav Thakur",
+   "channel_id": "UC00ifCvU8YOOzbL3RdiSTDw",
+   "date": "2025-01-14",
+   "seconds": 1600,
+   "views": 4022906,
+   "likes": 79845,
+   "comments": 3039,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FmKe7MyPNx8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4022906
+    }
+   ],
+   "subs": 9910000,
+   "sig": {
+    "age_days": 715,
+    "views_per_day": 5626,
+    "recent_per_day": null,
+    "engagement": 0.0206,
+    "subs": 9910000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=z7do1hhb6fE",
+   "title": "DeepSeek, TikTok, Temu: How China is taking the lead in tech - BBC World Service",
+   "creator": "BBC World Service",
+   "channel_id": "UCQXHTFnQYFTqN0MqmNh9EIA",
+   "date": "2025-02-07",
+   "seconds": 427,
+   "views": 3993521,
+   "likes": 36297,
+   "comments": 8707,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/z7do1hhb6fE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3993521
+    }
+   ],
+   "subs": 2320000,
+   "sig": {
+    "age_days": 691,
+    "views_per_day": 5779,
+    "recent_per_day": null,
+    "engagement": 0.0113,
+    "subs": 2320000,
+    "views_per_sub": 1.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XC3dwEVxYEM",
+   "title": "What Life Inside The SpaceX Starship Will Be Like!",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2025-05-31",
+   "seconds": 805,
+   "views": 3841877,
+   "likes": 38138,
+   "comments": 5596,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/XC3dwEVxYEM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3841877
+    }
+   ],
+   "subs": 975000,
+   "sig": {
+    "age_days": 578,
+    "views_per_day": 6647,
+    "recent_per_day": null,
+    "engagement": 0.0114,
+    "subs": 975000,
+    "views_per_sub": 3.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0Tch0N5nsRU",
+   "title": "You’re not behind (yet): How to learn AI in 18 minutes",
+   "creator": "Dan Martell",
+   "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+   "date": "2026-03-05",
+   "seconds": 1069,
+   "views": 3834707,
+   "likes": 95679,
+   "comments": 2275,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0Tch0N5nsRU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3834707
+    }
+   ],
+   "subs": 3220000,
+   "sig": {
+    "age_days": 300,
+    "views_per_day": 12782,
+    "recent_per_day": null,
+    "engagement": 0.0255,
+    "subs": 3220000,
+    "views_per_sub": 1.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uGDlp9v8-Hg",
+   "title": "Hey Chatgpt.. Stop DESTROYING The Planet - Fresh WATER & AI Issue! #shorts",
+   "creator": "FactTechz",
+   "channel_id": "UCGdPm5Aq081vVD7ih9jZf6Q",
+   "date": "2026-09-09",
+   "seconds": 56,
+   "views": 3692124,
+   "likes": 153448,
+   "comments": 1057,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/uGDlp9v8-Hg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3692124
+    }
+   ],
+   "subs": 21800000,
+   "sig": {
+    "age_days": 112,
+    "views_per_day": 32965,
+    "recent_per_day": null,
+    "engagement": 0.0418,
+    "subs": 21800000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uWObkOV71ZI",
+   "title": "New NVIDIA and Disney Robot Explained",
+   "creator": "Cleo Abram",
+   "channel_id": "UC415bOPUcGSamy543abLmRA",
+   "date": "2025-03-10",
+   "seconds": 42,
+   "views": 3511231,
+   "likes": 236908,
+   "comments": 2019,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/uWObkOV71ZI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3511231
+    }
+   ],
+   "subs": 9470000,
+   "sig": {
+    "age_days": 660,
+    "views_per_day": 5320,
+    "recent_per_day": null,
+    "engagement": 0.068,
+    "subs": 9470000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qQAM7FvLVio",
+   "title": "Why is everyone going to this hole in the Moon",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2026-10-10",
+   "seconds": 1233,
+   "views": 3271516,
+   "likes": 19415,
+   "comments": 4046,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/qQAM7FvLVio/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3271516
+    }
+   ],
+   "subs": 975000,
+   "sig": {
+    "age_days": 81,
+    "views_per_day": 40389,
+    "recent_per_day": null,
+    "engagement": 0.0072,
+    "subs": 975000,
+    "views_per_sub": 3.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ke6XX8FHOHM",
+   "title": "Artemis II to the Moon: Launch to Splashdown (NASA Mission Animation)",
+   "creator": "NASA",
+   "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "date": "2025-02-10",
+   "seconds": 465,
+   "views": 2973842,
+   "likes": 37613,
+   "comments": 0,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Ke6XX8FHOHM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2973842
+    }
+   ],
+   "subs": 15200000,
+   "sig": {
+    "age_days": 688,
+    "views_per_day": 4322,
+    "recent_per_day": null,
+    "engagement": 0.0126,
+    "subs": 15200000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3S67RytbPM8",
+   "title": "SpaceX Is Building The First Gas Station In Space",
+   "creator": "Cleo Abram",
+   "channel_id": "UC415bOPUcGSamy543abLmRA",
+   "date": "2026-03-26",
+   "seconds": 46,
+   "views": 2554435,
+   "likes": 116997,
+   "comments": 1538,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/3S67RytbPM8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2554435
+    }
+   ],
+   "subs": 9470000,
+   "sig": {
+    "age_days": 279,
+    "views_per_day": 9156,
+    "recent_per_day": null,
+    "engagement": 0.0464,
+    "subs": 9470000,
+    "views_per_sub": 0.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hh7wfElw4g0",
+   "title": "VOYAGER 1: The Story of the Next 10 Trillion Years | 4K",
+   "creator": "NullSpace",
+   "channel_id": "UCmHWbnzyRvVvkrSXFdZp7tg",
+   "date": "2026-04-12",
+   "seconds": 1367,
+   "views": 2534098,
+   "likes": 35857,
+   "comments": 2511,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/hh7wfElw4g0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2534098
+    }
+   ],
+   "subs": 55300,
+   "sig": {
+    "age_days": 262,
+    "views_per_day": 9672,
+    "recent_per_day": null,
+    "engagement": 0.0151,
+    "subs": 55300,
+    "views_per_sub": 45.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cy_H2BeE_Nk",
+   "title": "The Space Race Never Ended",
+   "creator": "StarTalk",
+   "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+   "date": "2025-09-25",
+   "seconds": 871,
+   "views": 2268813,
+   "likes": 49414,
+   "comments": 4134,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/cy_H2BeE_Nk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 2268813
+    }
+   ],
+   "subs": 6100000,
+   "sig": {
+    "age_days": 461,
+    "views_per_day": 4922,
+    "recent_per_day": null,
+    "engagement": 0.0236,
+    "subs": 6100000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5fEFuo5wuZo",
+   "title": "How SpaceX Will Build a City on The Moon",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2026-03-07",
+   "seconds": 823,
+   "views": 1861423,
+   "likes": 23796,
+   "comments": 3161,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/5fEFuo5wuZo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1861423
+    }
+   ],
+   "subs": 975000,
+   "sig": {
+    "age_days": 298,
+    "views_per_day": 6246,
+    "recent_per_day": null,
+    "engagement": 0.0145,
+    "subs": 975000,
+    "views_per_sub": 1.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zLF-kT-DwuA",
+   "title": "Every DLSS Explained in 60 seconds",
+   "creator": "Linus Tech Tips",
+   "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+   "date": "2026-03-19",
+   "seconds": 57,
+   "views": 1659962,
+   "likes": 38215,
+   "comments": 823,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/zLF-kT-DwuA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1659962
+    }
+   ],
+   "subs": 17000000,
+   "sig": {
+    "age_days": 286,
+    "views_per_day": 5804,
+    "recent_per_day": null,
+    "engagement": 0.0235,
+    "subs": 17000000,
+    "views_per_sub": 0.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xIaQua2C5PA",
+   "title": "The Future of Defense: Coil Gun Technology Explained | learnerbytes",
+   "creator": "Learner Bytes",
+   "channel_id": "UCAfoYnm5IX2ddpCOswmpI9w",
+   "date": "2025-05-28",
+   "seconds": 18,
+   "views": 1605215,
+   "likes": 27177,
+   "comments": 37,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/xIaQua2C5PA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1605215
+    }
+   ],
+   "subs": 528000,
+   "sig": {
+    "age_days": 581,
+    "views_per_day": 2763,
+    "recent_per_day": null,
+    "engagement": 0.017,
+    "subs": 528000,
+    "views_per_sub": 3.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=M6lmEG5XUr0",
+   "title": "BYD Car में Drone! 😱 Future Technology Explained #automobile #indiancars #autonewsindia",
+   "creator": "Motor Journey",
+   "channel_id": "UCcryWpSyxoMqQRHu2JRnSiQ",
+   "date": "2026-02-10",
+   "seconds": 54,
+   "views": 1578404,
+   "likes": 0,
+   "comments": 253,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/M6lmEG5XUr0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1578404
+    }
+   ],
+   "subs": 2620,
+   "sig": {
+    "age_days": 323,
+    "views_per_day": 4887,
+    "recent_per_day": null,
+    "engagement": 0.0002,
+    "subs": 2620,
+    "views_per_sub": 602.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ZIADXUaLNqk",
+   "title": "Scientific Miracles in the Quran | Modern Science & Technology Explained by Dr. Zakir Naik",
+   "creator": "Al Falah",
+   "channel_id": "UCGrsRSfhLjQuEZdfdHHzHsQ",
+   "date": "2025-02-25",
+   "seconds": 3067,
+   "views": 1109623,
+   "likes": 18346,
+   "comments": 471,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/ZIADXUaLNqk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1109623
+    }
+   ],
+   "subs": 438000,
+   "sig": {
+    "age_days": 673,
+    "views_per_day": 1649,
+    "recent_per_day": null,
+    "engagement": 0.017,
+    "subs": 438000,
+    "views_per_sub": 2.5
+   }
+  }
+ ],
+ "under": [
+  {
+   "url": "https://www.youtube.com/watch?v=Otim2mDjsYM",
+   "title": "Top 17 New Technology Trends That Will Define 2026",
+   "creator": "AI Uncovered",
+   "channel_id": "UCUTF61UNExRdjmoK5mXwWfQ",
+   "date": "2025-07-30",
+   "seconds": 730,
+   "views": 882880,
+   "likes": 8777,
+   "comments": 766,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/Otim2mDjsYM/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bhH_hihtLmQ",
+   "title": "OLED vs True RGB TV’s - Sony is NEW King of TVs",
+   "creator": "Esportscenter",
+   "channel_id": "UC0BXq7U8tsgIh04Ke6fADjA",
+   "date": "2026-05-27",
+   "seconds": 50,
+   "views": 565510,
+   "likes": 6235,
+   "comments": 319,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/bhH_hihtLmQ/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kE-IJLXd4ZI",
+   "title": "The World In 2030: Top 20 Future Technologies",
+   "creator": "Future Business Tech",
+   "channel_id": "UCGBO6EahCqQSyXIws1MQdDg",
+   "date": "2025-06-21",
+   "seconds": 2188,
+   "views": 523065,
+   "likes": 5319,
+   "comments": 533,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/kE-IJLXd4ZI/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zAmZ7tS2Cdk",
+   "title": "The World In 2040: Top 20 Future Technologies",
+   "creator": "Future Business Tech",
+   "channel_id": "UCGBO6EahCqQSyXIws1MQdDg",
+   "date": "2025-07-27",
+   "seconds": 2227,
+   "views": 491706,
+   "likes": 3569,
+   "comments": 347,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/zAmZ7tS2Cdk/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ug_Hmh77Qnk",
+   "title": "Fuze Movie Explained In Kannada | Heist Thriller Technology Netflix and Prime Video Movie",
+   "creator": "Mystery explainer kannada",
+   "channel_id": "UC5CbB7rMn1GTYWssomu5Nuw",
+   "date": "2026-08-30",
+   "seconds": 1186,
+   "views": 407814,
+   "likes": 4890,
+   "comments": 111,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/ug_Hmh77Qnk/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MmYPKFUxASI",
+   "title": "After APOCALYPSE, RICH Left the POOR Outside the WALL to Rot ( New Sci-fi Series Explained In Hindi",
+   "creator": "GBro Explained",
+   "channel_id": "UCesRJ5xzI3oTTBjE2xBfSLQ",
+   "date": "2026-12-23",
+   "seconds": 2623,
+   "views": 397404,
+   "likes": 2617,
+   "comments": 70,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/MmYPKFUxASI/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ZNY2Z0GBIMM",
+   "title": "India's New Technology Ends Traditional Transformers! | SST Technology Explained | MTF Facts",
+   "creator": "MTF FACTS",
+   "channel_id": "UC-xFhoxQq8NsezTjaPn-Ceg",
+   "date": "2026-11-13",
+   "seconds": 677,
+   "views": 340761,
+   "likes": 2372,
+   "comments": 64,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/ZNY2Z0GBIMM/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xvCSDpnL4H0",
+   "title": "The World In 2035: Top 20 Future Technologies",
+   "creator": "Future Business Tech",
+   "channel_id": "UCGBO6EahCqQSyXIws1MQdDg",
+   "date": "2026-08-25",
+   "seconds": 2397,
+   "views": 338436,
+   "likes": 2275,
+   "comments": 124,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/xvCSDpnL4H0/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7WuLHM8d-ew",
+   "title": "NVIDIA’s New Photonic Technology Explained",
+   "creator": "Anastasi In Tech",
+   "channel_id": "UCORX3Cl7ByidjEgzSCgv9Yw",
+   "date": "2025-04-04",
+   "seconds": 1724,
+   "views": 326847,
+   "likes": 15215,
+   "comments": 909,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/7WuLHM8d-ew/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qdXtZY76oJ0",
+   "title": "What Is Quantum Computing? Explained!",
+   "creator": "Vajiram and Ravi Official",
+   "channel_id": "UCzelA5kqD9v6k6drK44l4_g",
+   "date": "2025-04-28",
+   "seconds": 63,
+   "views": 298213,
+   "likes": 5866,
+   "comments": 35,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/qdXtZY76oJ0/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FWp2M5Mkk9U",
+   "title": "Radar-Silent Drone Interceptor! Iran’s New Air Defense Technology Explained #shorts #breakingnews",
+   "creator": "World Defense Global",
+   "channel_id": "UCJCWEsbMemrgeiseX52dqew",
+   "date": "2026-03-06",
+   "seconds": 23,
+   "views": 248977,
+   "likes": 1977,
+   "comments": 3,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/FWp2M5Mkk9U/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hryvmC73nrI",
+   "title": "What is Blockchain Technology? The Future of Blockchain Explained! #shorts #blockchain",
+   "creator": "Error Makes Clever",
+   "channel_id": "UCwr-evhuzGZgDFrq_1pLt_A",
+   "date": "2025-03-08",
+   "seconds": 80,
+   "views": 235868,
+   "likes": 17087,
+   "comments": 57,
+   "query": "future technology explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/hryvmC73nrI/hqdefault.jpg"
+  }
+ ],
+ "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"
+}
