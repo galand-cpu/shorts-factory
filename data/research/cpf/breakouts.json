@@ -4,14 +4,14 @@
  "threshold": 250000,
  "next_query": 3,
  "measured": [
-  "57 top videos (median 2,079,609); compared with 26 under 1M from the same searches",
-  "length: median 44 s on 1M+ videos; 34 of 57 are 60 s or shorter (under 1M: median 24 s)",
+  "57 top videos (median 2,081,660); compared with 41 under 1M from the same searches",
+  "length: median 44 s on 1M+ videos; 34 of 57 are 60 s or shorter (under 1M: median 20 s)",
   "a number in the title: 19% of 1M+ vs 12% under 1M",
-  "a question in the title: 5% of 1M+ vs 12% under 1M",
+  "a question in the title: 5% of 1M+ vs 7% under 1M",
   "\"you/your\" in the title: 0% of 1M+ vs 0% under 1M",
-  "the title starts with \"why/how\": 30% of 1M+ vs 27% under 1M",
-  "a word in CAPITALS: 9% of 1M+ vs 23% under 1M",
-  "title words: median 10 on 1M+ vs 7 under 1M",
+  "the title starts with \"why/how\": 30% of 1M+ vs 17% under 1M",
+  "a word in CAPITALS: 9% of 1M+ vs 27% under 1M",
+  "title words: median 10 on 1M+ vs 8 under 1M",
   "SERIES: Smartest Workers has 5 million-view videos in the library (a repeatable format), e.g. Recycling Waste Plastic to Make White Pellets | Recycling Waste Plastic to Make White Pellets | How Do We Make Black Plastic Pellets? A Factory Tour",
   "SERIES: Factory Future has 3 million-view videos in the library (a repeatable format), e.g. How Waste Plastic Is Recycled Into Blue Plastic Granules | C | How Plastic Granules Are Made from Recycled Plastic Waste |  | How Green Plastic Granules Are Made | Complete Plastic Dana ",
   "SERIES: Low Budget Process has 3 million-view videos in the library (a repeatable format), e.g. How Plastic Pellets Are Made | Waste Plastic Recycling Proce | Recycling Waste Plastic to Make Red Pellets | Recycling Waste Plastic to Make White Pellets"
@@ -64,61 +64,61 @@
     "url": "https://www.youtube.com/watch?v=XRTuwCEvHN0",
     "title": "Recycling Waste Plastic to Make White Pellets",
     "creator": "Smartest Workers",
-    "value": 113525483
+    "value": 113525791
    },
    {
     "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
     "title": "Car suspension rubbers: the making unveiled!",
     "creator": "Fast workers",
-    "value": 76495560
+    "value": 76495631
    },
    {
     "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
     "title": "How to Recycle Plastic Bottles at HOME",
     "creator": "Brothers Make",
-    "value": 39553135
+    "value": 39553211
    },
    {
     "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
     "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
     "creator": "3DPANY",
-    "value": 22628904
+    "value": 22633178
    },
    {
     "url": "https://www.youtube.com/watch?v=UMo-VLz-OCQ",
     "title": "Recycling Waste Plastic to Make White Pellets",
     "creator": "Smartest Workers",
-    "value": 17704006
+    "value": 17705034
    },
    {
     "url": "https://www.youtube.com/watch?v=zcxlOeRcEDw",
     "title": "Injection Molding of Super Large Fan Wheel",
     "creator": "Spark Mould",
-    "value": 16248852
+    "value": 16249009
    },
    {
     "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
     "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
     "creator": " tech sourav",
-    "value": 15164052
+    "value": 15200742
    },
    {
     "url": "https://www.youtube.com/watch?v=XH9sQx-cwEI",
     "title": "This Silicone Mold Look So Human😳😏",
     "creator": "Discovery Pill",
-    "value": 12961633
+    "value": 12963778
    },
    {
     "url": "https://www.youtube.com/watch?v=mKmHEp8EgnA",
     "title": "Resin bangle #resin #resinartist #resincrafts #resindemolding #bangles #savan #green #shirtvideo",
     "creator": "Miss RR",
-    "value": 12363182
+    "value": 12366023
    },
    {
     "url": "https://www.youtube.com/watch?v=16LnsHirmi8",
     "title": "How Waste Plastic Is Recycled Into Blue Plastic Granules | Complete Factory Process",
     "creator": "Factory Future",
-    "value": 11759626
+    "value": 11759632
    }
   ],
   "fastest_now": [
@@ -126,19 +126,19 @@
     "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
     "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
     "creator": " tech sourav",
-    "value": 236938
+    "value": 237512
    },
    {
     "url": "https://www.youtube.com/watch?v=O00jv99vOpc",
     "title": "From Waste Plastic To New Products! Discover The Amazing Recycling Process! ♻️🔥",
     "creator": "Discover Bangla",
-    "value": 214314
+    "value": 214959
    },
    {
     "url": "https://www.youtube.com/watch?v=XRTuwCEvHN0",
     "title": "Recycling Waste Plastic to Make White Pellets",
     "creator": "Smartest Workers",
-    "value": 179062
+    "value": 179063
    },
    {
     "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
@@ -150,37 +150,37 @@
     "url": "https://www.youtube.com/watch?v=wxU1zm2r3XA",
     "title": "Recycling Waste Plastic to Make Red Pellets",
     "creator": "Low Budget Process",
-    "value": 118736
+    "value": 122948
    },
    {
     "url": "https://www.youtube.com/watch?v=NUSJDuiYCCQ",
     "title": "How Plastic Pellets Are Made | Waste Plastic Recycling Process In Factory",
     "creator": "Low Budget Process",
-    "value": 109453
+    "value": 111994
    },
    {
     "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
     "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
     "creator": "Hello Raw",
-    "value": 92034
+    "value": 92035
    },
    {
     "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
     "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
     "creator": "3DPANY",
-    "value": 80530
+    "value": 80545
    },
    {
     "url": "https://www.youtube.com/watch?v=YLtXdo8_w5U",
     "title": "🇮🇳 Tiranga Colour Plastic Sui Injection Moulding Processing #independenceday # #indianflag #art",
     "creator": "AI GYAN HINDI CHENAL ",
-    "value": 77325
+    "value": 77345
    },
    {
     "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
     "title": "How to Recycle Plastic Bottles at HOME",
     "creator": "Brothers Make",
-    "value": 75627
+    "value": 75628
    }
   ],
   "views_per_day": [
@@ -188,19 +188,19 @@
     "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
     "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
     "creator": " tech sourav",
-    "value": 236938
+    "value": 237512
    },
    {
     "url": "https://www.youtube.com/watch?v=O00jv99vOpc",
     "title": "From Waste Plastic To New Products! Discover The Amazing Recycling Process! ♻️🔥",
     "creator": "Discover Bangla",
-    "value": 214314
+    "value": 214959
    },
    {
     "url": "https://www.youtube.com/watch?v=XRTuwCEvHN0",
     "title": "Recycling Waste Plastic to Make White Pellets",
     "creator": "Smartest Workers",
-    "value": 179062
+    "value": 179063
    },
    {
     "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
@@ -212,37 +212,37 @@
     "url": "https://www.youtube.com/watch?v=wxU1zm2r3XA",
     "title": "Recycling Waste Plastic to Make Red Pellets",
     "creator": "Low Budget Process",
-    "value": 118736
+    "value": 122948
    },
    {
     "url": "https://www.youtube.com/watch?v=NUSJDuiYCCQ",
     "title": "How Plastic Pellets Are Made | Waste Plastic Recycling Process In Factory",
     "creator": "Low Budget Process",
-    "value": 109453
+    "value": 111994
    },
    {
     "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
     "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
     "creator": "Hello Raw",
-    "value": 92034
+    "value": 92035
    },
    {
     "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
     "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
     "creator": "3DPANY",
-    "value": 80530
+    "value": 80545
    },
    {
     "url": "https://www.youtube.com/watch?v=YLtXdo8_w5U",
     "title": "🇮🇳 Tiranga Colour Plastic Sui Injection Moulding Processing #independenceday # #indianflag #art",
     "creator": "AI GYAN HINDI CHENAL ",
-    "value": 77325
+    "value": 77345
    },
    {
     "url": "https://www.youtube.com/watch?v=bFfUXrAPWdo",
     "title": "How to Recycle Plastic Bottles at HOME",
     "creator": "Brothers Make",
-    "value": 75627
+    "value": 75628
    }
   ],
   "engagement": [
@@ -250,7 +250,7 @@
     "url": "https://www.youtube.com/watch?v=BZW7cEhpRRk",
     "title": "How sugarcane waste is replacing plastic for food packaging in India - CHUK",
     "creator": "gen.E",
-    "value": 0.0515
+    "value": 0.0514
    },
    {
     "url": "https://www.youtube.com/watch?v=Xh016tPp1w4",
@@ -318,13 +318,13 @@
     "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
     "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
     "creator": " tech sourav",
-    "value": 1131.6
+    "value": 1134.4
    },
    {
     "url": "https://www.youtube.com/watch?v=0yJM16wXB5M",
     "title": "Incredible Process of Recycling Waste Polythene Bags into New Plastic Chairs | Amazing Process",
     "creator": "AmazingProcess",
-    "value": 1085.1
+    "value": 1088.9
    },
    {
     "url": "https://www.youtube.com/watch?v=h4vfQ2AhS6Y",
@@ -342,25 +342,25 @@
     "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
     "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
     "creator": "Hello Raw",
-    "value": 393.2
+    "value": 391.3
    },
    {
     "url": "https://www.youtube.com/watch?v=XH9sQx-cwEI",
     "title": "This Silicone Mold Look So Human😳😏",
     "creator": "Discovery Pill",
-    "value": 361.0
+    "value": 361.1
    },
    {
     "url": "https://www.youtube.com/watch?v=qJjntfhy4wI",
     "title": "How are Tricolour Needle Cases manufactured from plastic? 😱",
     "creator": "PARO YT ",
-    "value": 322.9
+    "value": 321.9
    },
    {
     "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
     "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
     "creator": "3DPANY",
-    "value": 311.7
+    "value": 310.9
    },
    {
     "url": "https://www.youtube.com/watch?v=dKr1T1RzkUo",
@@ -380,13 +380,13 @@
     "url": "https://www.youtube.com/watch?v=dpEfobFnFAQ",
     "title": "🇮🇳 Tiranga Plastic Lattu Processing Factory | How Plastic Lattu is Made | Factory Process",
     "creator": " tech sourav",
-    "value": 1131.6
+    "value": 1134.4
    },
    {
     "url": "https://www.youtube.com/watch?v=0yJM16wXB5M",
     "title": "Incredible Process of Recycling Waste Polythene Bags into New Plastic Chairs | Amazing Process",
     "creator": "AmazingProcess",
-    "value": 1085.1
+    "value": 1088.9
    },
    {
     "url": "https://www.youtube.com/watch?v=zcxlOeRcEDw",
@@ -398,25 +398,25 @@
     "url": "https://www.youtube.com/watch?v=YVjUZR-HaPk",
     "title": "The Satisfying Art of Blow Molding Plastic Drums 🪣✨",
     "creator": "Hello Raw",
-    "value": 393.2
+    "value": 391.3
    },
    {
     "url": "https://www.youtube.com/watch?v=XH9sQx-cwEI",
     "title": "This Silicone Mold Look So Human😳😏",
     "creator": "Discovery Pill",
-    "value": 361.0
+    "value": 361.1
    },
    {
     "url": "https://www.youtube.com/watch?v=qJjntfhy4wI",
     "title": "How are Tricolour Needle Cases manufactured from plastic? 😱",
     "creator": "PARO YT ",
-    "value": 322.9
+    "value": 321.9
    },
    {
     "url": "https://www.youtube.com/watch?v=2oQWLiyBDyA",
     "title": "3D printing waste is recycled into filament, with precise color control#filamentmaker # #3dprinting",
     "creator": "3DPANY",
-    "value": 311.7
+    "value": 310.9
    },
    {
     "url": "https://www.youtube.com/watch?v=dKr1T1RzkUo",
@@ -440,8 +440,8 @@
    "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
    "date": "2025-04-05",
    "seconds": 39,
-   "views": 113525483,
-   "likes": 490549,
+   "views": 113525791,
+   "likes": 490550,
    "comments": 1637,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -449,13 +449,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 113525483
+     "v": 113525791
     }
    ],
    "subs": 3540000,
    "sig": {
     "age_days": 634,
-    "views_per_day": 179062,
+    "views_per_day": 179063,
     "recent_per_day": null,
     "engagement": 0.0043,
     "subs": 3540000,
@@ -469,8 +469,8 @@
    "channel_id": "UC-0r9uBP7sdcPACK9f-eJqw",
    "date": "2025-04-18",
    "seconds": 29,
-   "views": 76495560,
-   "likes": 711444,
+   "views": 76495631,
+   "likes": 711445,
    "comments": 1432,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -478,7 +478,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 76495560
+     "v": 76495631
     }
    ],
    "subs": 103000,
@@ -498,7 +498,7 @@
    "channel_id": "UC0A0TIq-WDyKZcGcOt5WpPA",
    "date": "2025-07-25",
    "seconds": 81,
-   "views": 39553135,
+   "views": 39553211,
    "likes": 856956,
    "comments": 5052,
    "query": "how plastic pellets are made",
@@ -507,13 +507,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 39553135
+     "v": 39553211
     }
    ],
    "subs": 670000,
    "sig": {
     "age_days": 523,
-    "views_per_day": 75627,
+    "views_per_day": 75628,
     "recent_per_day": null,
     "engagement": 0.0218,
     "subs": 670000,
@@ -527,8 +527,8 @@
    "channel_id": "UCieIp_wHCFxOCcrOlJAIp5A",
    "date": "2026-03-24",
    "seconds": 57,
-   "views": 22628904,
-   "likes": 379220,
+   "views": 22633178,
+   "likes": 379256,
    "comments": 2394,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -536,17 +536,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 22628904
+     "v": 22633178
     }
    ],
-   "subs": 72600,
+   "subs": 72800,
    "sig": {
     "age_days": 281,
-    "views_per_day": 80530,
+    "views_per_day": 80545,
     "recent_per_day": null,
     "engagement": 0.0169,
-    "subs": 72600,
-    "views_per_sub": 311.7
+    "subs": 72800,
+    "views_per_sub": 310.9
    }
   },
   {
@@ -556,8 +556,8 @@
    "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
    "date": "2025-07-12",
    "seconds": 58,
-   "views": 17704006,
-   "likes": 208001,
+   "views": 17705034,
+   "likes": 208008,
    "comments": 2302,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -565,13 +565,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 17704006
+     "v": 17705034
     }
    ],
    "subs": 3540000,
    "sig": {
     "age_days": 536,
-    "views_per_day": 33030,
+    "views_per_day": 33032,
     "recent_per_day": null,
     "engagement": 0.0119,
     "subs": 3540000,
@@ -585,7 +585,7 @@
    "channel_id": "UCpK-zL_QpR9lKsC_y_B7Hqg",
    "date": "2025-04-30",
    "seconds": 19,
-   "views": 16248852,
+   "views": 16249009,
    "likes": 38365,
    "comments": 315,
    "query": "plastic injection molding process",
@@ -594,7 +594,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 16248852
+     "v": 16249009
     }
    ],
    "subs": 23900,
@@ -614,8 +614,8 @@
    "channel_id": "UCnBeiHHD1re3RMv-ynMZlvA",
    "date": "2026-10-27",
    "seconds": 11,
-   "views": 15164052,
-   "likes": 110300,
+   "views": 15200742,
+   "likes": 110563,
    "comments": 90,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -623,17 +623,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 15164052
+     "v": 15200742
     }
    ],
    "subs": 13400,
    "sig": {
     "age_days": 64,
-    "views_per_day": 236938,
+    "views_per_day": 237512,
     "recent_per_day": null,
     "engagement": 0.0073,
     "subs": 13400,
-    "views_per_sub": 1131.6
+    "views_per_sub": 1134.4
    }
   },
   {
@@ -643,26 +643,26 @@
    "channel_id": "UCh8d7bK8wnhXTpbmq4mangw",
    "date": "2026-07-07",
    "seconds": 14,
-   "views": 12961633,
-   "likes": 148253,
-   "comments": 3832,
+   "views": 12963778,
+   "likes": 148267,
+   "comments": 3833,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/XH9sQx-cwEI/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 12961633
+     "v": 12963778
     }
    ],
    "subs": 35900,
    "sig": {
     "age_days": 176,
-    "views_per_day": 73646,
+    "views_per_day": 73658,
     "recent_per_day": null,
     "engagement": 0.0117,
     "subs": 35900,
-    "views_per_sub": 361.0
+    "views_per_sub": 361.1
    }
   },
   {
@@ -672,8 +672,8 @@
    "channel_id": "UCvNeX65dV0PpzpzpBcfzL1A",
    "date": "2025-07-11",
    "seconds": 101,
-   "views": 12363182,
-   "likes": 197675,
+   "views": 12366023,
+   "likes": 197703,
    "comments": 1639,
    "query": "plastic resin manufacturing",
    "seen": "2026-12-30",
@@ -681,13 +681,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 12363182
+     "v": 12366023
     }
    ],
    "subs": 1280000,
    "sig": {
     "age_days": 537,
-    "views_per_day": 23023,
+    "views_per_day": 23028,
     "recent_per_day": null,
     "engagement": 0.0161,
     "subs": 1280000,
@@ -701,7 +701,7 @@
    "channel_id": "UC3vkqEBsON5uf_d5lJ2NJMg",
    "date": "2026-03-12",
    "seconds": 61,
-   "views": 11759626,
+   "views": 11759632,
    "likes": 62512,
    "comments": 517,
    "query": "how plastic pellets are made",
@@ -710,7 +710,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 11759626
+     "v": 11759632
     }
    ],
    "subs": 1010000,
@@ -730,26 +730,26 @@
    "channel_id": "UC1XkELGXEJtadvrkcYhjNzQ",
    "date": "2026-07-19",
    "seconds": 803,
-   "views": 10959225,
-   "likes": 16157,
-   "comments": 833,
+   "views": 10998054,
+   "likes": 16216,
+   "comments": 836,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/0yJM16wXB5M/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 10959225
+     "v": 10998054
     }
    ],
    "subs": 10100,
    "sig": {
     "age_days": 164,
-    "views_per_day": 66825,
+    "views_per_day": 67061,
     "recent_per_day": null,
     "engagement": 0.0016,
     "subs": 10100,
-    "views_per_sub": 1085.1
+    "views_per_sub": 1088.9
    }
   },
   {
@@ -759,8 +759,8 @@
    "channel_id": "UC3vkqEBsON5uf_d5lJ2NJMg",
    "date": "2026-05-10",
    "seconds": 61,
-   "views": 10104856,
-   "likes": 80430,
+   "views": 10104942,
+   "likes": 80431,
    "comments": 701,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -768,13 +768,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 10104856
+     "v": 10104942
     }
    ],
    "subs": 1010000,
    "sig": {
     "age_days": 234,
-    "views_per_day": 43183,
+    "views_per_day": 43184,
     "recent_per_day": null,
     "engagement": 0.008,
     "subs": 1010000,
@@ -788,8 +788,8 @@
    "channel_id": "UCtxZok3jXEYidir1U-RQD_Q",
    "date": "2026-10-03",
    "seconds": 28,
-   "views": 8099029,
-   "likes": 40642,
+   "views": 8099093,
+   "likes": 40643,
    "comments": 22,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -797,17 +797,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 8099029
+     "v": 8099093
     }
    ],
-   "subs": 20600,
+   "subs": 20700,
    "sig": {
     "age_days": 88,
-    "views_per_day": 92034,
+    "views_per_day": 92035,
     "recent_per_day": null,
     "engagement": 0.005,
-    "subs": 20600,
-    "views_per_sub": 393.2
+    "subs": 20700,
+    "views_per_sub": 391.3
    }
   },
   {
@@ -817,8 +817,8 @@
    "channel_id": "UC_GpNzKJj16eWt91mauAC8g",
    "date": "2026-09-17",
    "seconds": 11,
-   "views": 8041767,
-   "likes": 64145,
+   "views": 8043865,
+   "likes": 64159,
    "comments": 36,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -826,13 +826,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 8041767
+     "v": 8043865
     }
    ],
    "subs": 64200,
    "sig": {
     "age_days": 104,
-    "views_per_day": 77325,
+    "views_per_day": 77345,
     "recent_per_day": null,
     "engagement": 0.008,
     "subs": 64200,
@@ -846,7 +846,7 @@
    "channel_id": "UC7KXkK_Nnmwed1WDQlFTuHQ",
    "date": "2025-02-08",
    "seconds": 1210,
-   "views": 7528954,
+   "views": 7529397,
    "likes": 25735,
    "comments": 2348,
    "query": "how plastic pellets are made",
@@ -855,7 +855,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 7528954
+     "v": 7529397
     }
    ],
    "subs": 94700,
@@ -875,7 +875,7 @@
    "channel_id": "UCFAiJzRAe7Dp195KqP7VzpA",
    "date": "2026-10-10",
    "seconds": 17,
-   "views": 5174270,
+   "views": 5177151,
    "likes": 0,
    "comments": 73,
    "query": "plastic injection molding process",
@@ -884,17 +884,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 5174270
+     "v": 5177151
     }
    ],
-   "subs": 65300,
+   "subs": 65700,
    "sig": {
     "age_days": 81,
-    "views_per_day": 63880,
+    "views_per_day": 63915,
     "recent_per_day": null,
     "engagement": 0.0,
-    "subs": 65300,
-    "views_per_sub": 79.2
+    "subs": 65700,
+    "views_per_sub": 78.8
    }
   },
   {
@@ -904,8 +904,8 @@
    "channel_id": "UCg0KT0hFLInf4X0v8PfzLAA",
    "date": "2025-07-15",
    "seconds": 8,
-   "views": 4822405,
-   "likes": 5623,
+   "views": 4822511,
+   "likes": 5624,
    "comments": 65,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -913,7 +913,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 4822405
+     "v": 4822511
     }
    ],
    "subs": 2650,
@@ -933,7 +933,7 @@
    "channel_id": "UCnlqg-fSQZWgb4pNwUksLEw",
    "date": "2025-07-31",
    "seconds": 1296,
-   "views": 4130618,
+   "views": 4130812,
    "likes": 14390,
    "comments": 1071,
    "query": "plastic injection molding process",
@@ -942,7 +942,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 4130618
+     "v": 4130812
     }
    ],
    "subs": 560000,
@@ -962,8 +962,8 @@
    "channel_id": "UCN8BM0DFXrRKscb-C5oAZ9g",
    "date": "2025-03-05",
    "seconds": 417,
-   "views": 3797264,
-   "likes": 10436,
+   "views": 3800991,
+   "likes": 10440,
    "comments": 319,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -971,13 +971,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3797264
+     "v": 3800991
     }
    ],
    "subs": 2080000,
    "sig": {
     "age_days": 665,
-    "views_per_day": 5710,
+    "views_per_day": 5716,
     "recent_per_day": null,
     "engagement": 0.0028,
     "subs": 2080000,
@@ -991,8 +991,8 @@
    "channel_id": "UCCV8IMXXyCjBj-KW7ScvxdA",
    "date": "2026-02-05",
    "seconds": 44,
-   "views": 3783403,
-   "likes": 39390,
+   "views": 3787308,
+   "likes": 39410,
    "comments": 222,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1000,13 +1000,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3783403
+     "v": 3787308
     }
    ],
    "subs": 188000,
    "sig": {
     "age_days": 328,
-    "views_per_day": 11535,
+    "views_per_day": 11547,
     "recent_per_day": null,
     "engagement": 0.0105,
     "subs": 188000,
@@ -1020,8 +1020,8 @@
    "channel_id": "UC7KXkK_Nnmwed1WDQlFTuHQ",
    "date": "2025-11-29",
    "seconds": 1120,
-   "views": 3436385,
-   "likes": 11993,
+   "views": 3438112,
+   "likes": 11995,
    "comments": 1171,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1029,13 +1029,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3436385
+     "v": 3438112
     }
    ],
    "subs": 94700,
    "sig": {
     "age_days": 396,
-    "views_per_day": 8678,
+    "views_per_day": 8682,
     "recent_per_day": null,
     "engagement": 0.0038,
     "subs": 94700,
@@ -1049,8 +1049,8 @@
    "channel_id": "UCAAs54-6s48chi1w8ZM_0YQ",
    "date": "2026-12-16",
    "seconds": 179,
-   "views": 3000396,
-   "likes": 16866,
+   "views": 3009426,
+   "likes": 16910,
    "comments": 51,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1058,13 +1058,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3000396
+     "v": 3009426
     }
    ],
    "subs": 339000,
    "sig": {
     "age_days": 14,
-    "views_per_day": 214314,
+    "views_per_day": 214959,
     "recent_per_day": null,
     "engagement": 0.0056,
     "subs": 339000,
@@ -1078,8 +1078,8 @@
    "channel_id": "UCX7Mvnv00tQ79-jyJQClsiA",
    "date": "2026-10-20",
    "seconds": 27,
-   "views": 2652404,
-   "likes": 24836,
+   "views": 2654660,
+   "likes": 24845,
    "comments": 260,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1087,17 +1087,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2652404
+     "v": 2654660
     }
    ],
    "subs": 31200,
    "sig": {
     "age_days": 71,
-    "views_per_day": 37358,
+    "views_per_day": 37390,
     "recent_per_day": null,
     "engagement": 0.0095,
     "subs": 31200,
-    "views_per_sub": 85.0
+    "views_per_sub": 85.1
    }
   },
   {
@@ -1107,8 +1107,8 @@
    "channel_id": "UCYrL8W8LGKeWydqtdP19YiQ",
    "date": "2026-11-06",
    "seconds": 11,
-   "views": 2607032,
-   "likes": 19150,
+   "views": 2698820,
+   "likes": 19741,
    "comments": 14,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1116,17 +1116,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2607032
+     "v": 2698820
     }
    ],
    "subs": 29300,
    "sig": {
     "age_days": 54,
-    "views_per_day": 48278,
+    "views_per_day": 49978,
     "recent_per_day": null,
-    "engagement": 0.0074,
+    "engagement": 0.0073,
     "subs": 29300,
-    "views_per_sub": 89.0
+    "views_per_sub": 92.1
    }
   },
   {
@@ -1136,7 +1136,7 @@
    "channel_id": "UCQLg42ny1mmQE33fep1S6Tg",
    "date": "2026-08-17",
    "seconds": 37,
-   "views": 2569635,
+   "views": 2569639,
    "likes": 41147,
    "comments": 615,
    "query": "plastic resin manufacturing",
@@ -1145,7 +1145,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2569635
+     "v": 2569639
     }
    ],
    "subs": 105000,
@@ -1165,8 +1165,8 @@
    "channel_id": "UCztcqaBRULVNDp_fsOsqcQw",
    "date": "2026-06-20",
    "seconds": 678,
-   "views": 2285038,
-   "likes": 14750,
+   "views": 2287536,
+   "likes": 14759,
    "comments": 453,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1174,15 +1174,15 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2285038
+     "v": 2287536
     }
    ],
    "subs": 3340000,
    "sig": {
     "age_days": 193,
-    "views_per_day": 11840,
+    "views_per_day": 11853,
     "recent_per_day": null,
-    "engagement": 0.0067,
+    "engagement": 0.0066,
     "subs": 3340000,
     "views_per_sub": 0.7
    }
@@ -1194,22 +1194,22 @@
    "channel_id": "UCo4lhdBH3sFwkTjIHyfNmYw",
    "date": "2026-10-11",
    "seconds": 50,
-   "views": 2119483,
-   "likes": 20885,
-   "comments": 836,
+   "views": 2120956,
+   "likes": 20897,
+   "comments": 837,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/J00qybe5lpM/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2119483
+     "v": 2120956
     }
    ],
    "subs": 135000,
    "sig": {
     "age_days": 80,
-    "views_per_day": 26494,
+    "views_per_day": 26512,
     "recent_per_day": null,
     "engagement": 0.0102,
     "subs": 135000,
@@ -1223,7 +1223,7 @@
    "channel_id": "UC7Q1WF_ncbiUjcn64imTB-g",
    "date": "2025-01-09",
    "seconds": 52,
-   "views": 2081659,
+   "views": 2081660,
    "likes": 18437,
    "comments": 38,
    "query": "how plastic pellets are made",
@@ -1232,7 +1232,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2081659
+     "v": 2081660
     }
    ],
    "subs": 3540000,
@@ -1252,8 +1252,8 @@
    "channel_id": "UCO6uvyZG80KPYC-lgkl1AIg",
    "date": "2026-12-11",
    "seconds": 22,
-   "views": 2079609,
-   "likes": 6740,
+   "views": 2127884,
+   "likes": 6932,
    "comments": 2,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -1261,17 +1261,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2079609
+     "v": 2127884
     }
    ],
    "subs": 137000,
    "sig": {
     "age_days": 19,
-    "views_per_day": 109453,
+    "views_per_day": 111994,
     "recent_per_day": null,
-    "engagement": 0.0032,
+    "engagement": 0.0033,
     "subs": 137000,
-    "views_per_sub": 15.2
+    "views_per_sub": 15.5
    }
   },
   {
@@ -1281,7 +1281,7 @@
    "channel_id": "UC493vTKz5-7F5Tp3Z5ZZngA",
    "date": "2026-11-18",
    "seconds": 10,
-   "views": 2037423,
+   "views": 2037433,
    "likes": 12295,
    "comments": 7,
    "query": "plastic injection molding process",
@@ -1290,17 +1290,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2037423
+     "v": 2037433
     }
    ],
-   "subs": 6310,
+   "subs": 6330,
    "sig": {
     "age_days": 42,
     "views_per_day": 48510,
     "recent_per_day": null,
     "engagement": 0.006,
-    "subs": 6310,
-    "views_per_sub": 322.9
+    "subs": 6330,
+    "views_per_sub": 321.9
    }
   },
   {
@@ -1310,26 +1310,26 @@
    "channel_id": "UCO6uvyZG80KPYC-lgkl1AIg",
    "date": "2026-12-14",
    "seconds": 44,
-   "views": 1899778,
-   "likes": 10305,
-   "comments": 39,
+   "views": 1967173,
+   "likes": 10850,
+   "comments": 40,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/wxU1zm2r3XA/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1899778
+     "v": 1967173
     }
    ],
    "subs": 137000,
    "sig": {
     "age_days": 16,
-    "views_per_day": 118736,
+    "views_per_day": 122948,
     "recent_per_day": null,
-    "engagement": 0.0054,
+    "engagement": 0.0055,
     "subs": 137000,
-    "views_per_sub": 13.9
+    "views_per_sub": 14.4
    }
   },
   {
@@ -1339,8 +1339,8 @@
    "channel_id": "UCv0ZVHNQmQF1M681j6kK-Hw",
    "date": "2026-02-11",
    "seconds": 86,
-   "views": 1774059,
-   "likes": 56274,
+   "views": 1776460,
+   "likes": 56341,
    "comments": 992,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -1348,16 +1348,16 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1774059
+     "v": 1776460
     }
    ],
-   "subs": 517000,
+   "subs": 518000,
    "sig": {
     "age_days": 322,
-    "views_per_day": 5510,
+    "views_per_day": 5517,
     "recent_per_day": null,
     "engagement": 0.0323,
-    "subs": 517000,
+    "subs": 518000,
     "views_per_sub": 3.4
    }
   },
@@ -1368,26 +1368,26 @@
    "channel_id": "UCEieaVFr_BjgSrGDxaZzjQA",
    "date": "2026-12-02",
    "seconds": 41,
-   "views": 1717081,
-   "likes": 7112,
-   "comments": 6,
+   "views": 1803792,
+   "likes": 7455,
+   "comments": 7,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/5_9qWuKdKVM/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1717081
+     "v": 1803792
     }
    ],
-   "subs": 7920,
+   "subs": 8050,
    "sig": {
     "age_days": 28,
-    "views_per_day": 61324,
+    "views_per_day": 64421,
     "recent_per_day": null,
     "engagement": 0.0041,
-    "subs": 7920,
-    "views_per_sub": 216.8
+    "subs": 8050,
+    "views_per_sub": 224.1
    }
   },
   {
@@ -1397,8 +1397,8 @@
    "channel_id": "UCgmU3l7YvjVClxrtZucYXJQ",
    "date": "2026-12-06",
    "seconds": 180,
-   "views": 1714641,
-   "likes": 17310,
+   "views": 1725431,
+   "likes": 17454,
    "comments": 76,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1406,17 +1406,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1714641
+     "v": 1725431
     }
    ],
-   "subs": 247000,
+   "subs": 248000,
    "sig": {
     "age_days": 24,
-    "views_per_day": 71443,
+    "views_per_day": 71893,
     "recent_per_day": null,
-    "engagement": 0.0101,
-    "subs": 247000,
-    "views_per_sub": 6.9
+    "engagement": 0.0102,
+    "subs": 248000,
+    "views_per_sub": 7.0
    }
   },
   {
@@ -1426,7 +1426,7 @@
    "channel_id": "UCYJ9XuJrX-bUCwsHLAtBqsg",
    "date": "2026-11-06",
    "seconds": 11,
-   "views": 1689752,
+   "views": 1690692,
    "likes": 0,
    "comments": 10,
    "query": "plastic injection molding process",
@@ -1435,17 +1435,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1689752
+     "v": 1690692
     }
    ],
-   "subs": 59500,
+   "subs": 63300,
    "sig": {
     "age_days": 54,
-    "views_per_day": 31292,
+    "views_per_day": 31309,
     "recent_per_day": null,
     "engagement": 0.0,
-    "subs": 59500,
-    "views_per_sub": 28.4
+    "subs": 63300,
+    "views_per_sub": 26.7
    }
   },
   {
@@ -1455,8 +1455,8 @@
    "channel_id": "UCrVG8C1fybm_wPrUJ-VC2ZQ",
    "date": "2026-07-19",
    "seconds": 483,
-   "views": 1537788,
-   "likes": 9979,
+   "views": 1538680,
+   "likes": 9983,
    "comments": 259,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1464,13 +1464,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1537788
+     "v": 1538680
     }
    ],
    "subs": 102000,
    "sig": {
     "age_days": 164,
-    "views_per_day": 9377,
+    "views_per_day": 9382,
     "recent_per_day": null,
     "engagement": 0.0067,
     "subs": 102000,
@@ -1484,8 +1484,8 @@
    "channel_id": "UCO6uvyZG80KPYC-lgkl1AIg",
    "date": "2026-12-10",
    "seconds": 20,
-   "views": 1349595,
-   "likes": 2643,
+   "views": 1356548,
+   "likes": 2650,
    "comments": 2,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -1493,13 +1493,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1349595
+     "v": 1356548
     }
    ],
    "subs": 137000,
    "sig": {
     "age_days": 20,
-    "views_per_day": 67480,
+    "views_per_day": 67827,
     "recent_per_day": null,
     "engagement": 0.002,
     "subs": 137000,
@@ -1513,7 +1513,7 @@
    "channel_id": "UCzo1LuLdb9HXn5EQgK4rLNA",
    "date": "2026-10-09",
    "seconds": 11,
-   "views": 1252178,
+   "views": 1253134,
    "likes": 0,
    "comments": 22,
    "query": "plastic resin manufacturing",
@@ -1522,17 +1522,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1252178
+     "v": 1253134
     }
    ],
-   "subs": 34600,
+   "subs": 34900,
    "sig": {
     "age_days": 82,
-    "views_per_day": 15270,
+    "views_per_day": 15282,
     "recent_per_day": null,
     "engagement": 0.0,
-    "subs": 34600,
-    "views_per_sub": 36.2
+    "subs": 34900,
+    "views_per_sub": 35.9
    }
   },
   {
@@ -1542,8 +1542,8 @@
    "channel_id": "UChsseIeJ__fBxbkG9iImR5A",
    "date": "2025-01-28",
    "seconds": 508,
-   "views": 1090515,
-   "likes": 7900,
+   "views": 1090899,
+   "likes": 7902,
    "comments": 281,
    "query": "plastic injection molding process",
    "seen": "2026-12-30",
@@ -1551,7 +1551,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1090515
+     "v": 1090899
     }
    ],
    "subs": 4520,
@@ -1600,7 +1600,7 @@
    "channel_id": "UCHUz01yQkErB5fDU5T2MDiA",
    "date": "2026-07-31",
    "seconds": 35,
-   "views": 987950,
+   "views": 987960,
    "likes": 3338,
    "comments": 1,
    "query": "how plastic pellets are made",
@@ -1609,7 +1609,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 987950
+     "v": 987960
     }
    ],
    "subs": 124000,
@@ -1629,7 +1629,7 @@
    "channel_id": "UC8JvtqIEgpcfECHOSFi2bLQ",
    "date": "2026-11-29",
    "seconds": 25,
-   "views": 946692,
+   "views": 946712,
    "likes": 2058,
    "comments": 3,
    "query": "how plastic pellets are made",
@@ -1638,16 +1638,16 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 946692
+     "v": 946712
     }
    ],
-   "subs": 57800,
+   "subs": 57900,
    "sig": {
     "age_days": 31,
-    "views_per_day": 30538,
+    "views_per_day": 30539,
     "recent_per_day": null,
     "engagement": 0.0022,
-    "subs": 57800,
+    "subs": 57900,
     "views_per_sub": 16.4
    }
   },
@@ -1658,22 +1658,22 @@
    "channel_id": "UCE-aMu0mP9-UW1JLoSpihxw",
    "date": "2026-03-28",
    "seconds": 21,
-   "views": 942132,
+   "views": 942261,
    "likes": 0,
-   "comments": 36,
+   "comments": 37,
    "query": "plastic resin manufacturing",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/IS0meDXqqOs/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 942132
+     "v": 942261
     }
    ],
    "subs": 35300,
    "sig": {
     "age_days": 277,
-    "views_per_day": 3401,
+    "views_per_day": 3402,
     "recent_per_day": null,
     "engagement": 0.0,
     "subs": 35300,
@@ -1687,7 +1687,7 @@
    "channel_id": "UCsbzWWh8Vsoy9zqYZsDgXeg",
    "date": "2026-10-12",
    "seconds": 11,
-   "views": 874395,
+   "views": 874416,
    "likes": 4417,
    "comments": 15,
    "query": "plastic resin manufacturing",
@@ -1696,13 +1696,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 874395
+     "v": 874416
     }
    ],
    "subs": 72100,
    "sig": {
     "age_days": 79,
-    "views_per_day": 11068,
+    "views_per_day": 11069,
     "recent_per_day": null,
     "engagement": 0.0051,
     "subs": 72100,
@@ -1716,7 +1716,7 @@
    "channel_id": "UC3vkqEBsON5uf_d5lJ2NJMg",
    "date": "2026-08-09",
    "seconds": 61,
-   "views": 847672,
+   "views": 847706,
    "likes": 7978,
    "comments": 26,
    "query": "how plastic pellets are made",
@@ -1725,7 +1725,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 847672
+     "v": 847706
     }
    ],
    "subs": 1010000,
@@ -1745,8 +1745,8 @@
    "channel_id": "UCbioeb8kk_M5P9ctkTYvPAg",
    "date": "2025-01-19",
    "seconds": 41,
-   "views": 761621,
-   "likes": 13917,
+   "views": 761704,
+   "likes": 13918,
    "comments": 226,
    "query": "plastic resin manufacturing",
    "seen": "2026-12-30",
@@ -1754,7 +1754,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 761621
+     "v": 761704
     }
    ],
    "subs": 3360,
@@ -1774,7 +1774,7 @@
    "channel_id": "UCsbzWWh8Vsoy9zqYZsDgXeg",
    "date": "2026-11-12",
    "seconds": 11,
-   "views": 761408,
+   "views": 761435,
    "likes": 2438,
    "comments": 3,
    "query": "plastic resin manufacturing",
@@ -1783,7 +1783,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 761408
+     "v": 761435
     }
    ],
    "subs": 72100,
@@ -1803,7 +1803,7 @@
    "channel_id": "UC8JvtqIEgpcfECHOSFi2bLQ",
    "date": "2026-11-30",
    "seconds": 26,
-   "views": 757473,
+   "views": 757475,
    "likes": 1614,
    "comments": 2,
    "query": "how plastic pellets are made",
@@ -1812,16 +1812,16 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 757473
+     "v": 757475
     }
    ],
-   "subs": 57800,
+   "subs": 57900,
    "sig": {
     "age_days": 30,
     "views_per_day": 25249,
     "recent_per_day": null,
     "engagement": 0.0021,
-    "subs": 57800,
+    "subs": 57900,
     "views_per_sub": 13.1
    }
   },
@@ -1832,7 +1832,7 @@
    "channel_id": "UCzP68GW3GZoC6KsEOkG5JtQ",
    "date": "2025-07-14",
    "seconds": 39,
-   "views": 732567,
+   "views": 732655,
    "likes": 15507,
    "comments": 66,
    "query": "plastic resin manufacturing",
@@ -1841,7 +1841,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 732567
+     "v": 732655
     }
    ],
    "subs": 48100,
@@ -1861,7 +1861,7 @@
    "channel_id": "UCzo1LuLdb9HXn5EQgK4rLNA",
    "date": "2026-10-23",
    "seconds": 11,
-   "views": 706777,
+   "views": 708017,
    "likes": 0,
    "comments": 5,
    "query": "plastic resin manufacturing",
@@ -1870,17 +1870,17 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 706777
+     "v": 708017
     }
    ],
-   "subs": 34600,
+   "subs": 34900,
    "sig": {
     "age_days": 68,
-    "views_per_day": 10394,
+    "views_per_day": 10412,
     "recent_per_day": null,
     "engagement": 0.0,
-    "subs": 34600,
-    "views_per_sub": 20.4
+    "subs": 34900,
+    "views_per_sub": 20.3
    }
   },
   {
@@ -1919,25 +1919,25 @@
    "channel_id": "UCv0ZVHNQmQF1M681j6kK-Hw",
    "date": "2025-08-22",
    "seconds": 75,
-   "views": 516493,
-   "likes": 26216,
-   "comments": 384,
+   "views": 518989,
+   "likes": 26282,
+   "comments": 385,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/BZW7cEhpRRk/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 516493
+     "v": 518989
     }
    ],
-   "subs": 517000,
+   "subs": 518000,
    "sig": {
     "age_days": 495,
-    "views_per_day": 1043,
+    "views_per_day": 1048,
     "recent_per_day": null,
-    "engagement": 0.0515,
-    "subs": 517000,
+    "engagement": 0.0514,
+    "subs": 518000,
     "views_per_sub": 1.0
    }
   },
@@ -1948,8 +1948,8 @@
    "channel_id": "UCfJzEdeCKhODAixaj62NL2A",
    "date": "2026-08-20",
    "seconds": 169,
-   "views": 508305,
-   "likes": 9809,
+   "views": 508318,
+   "likes": 9808,
    "comments": 53,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -1957,7 +1957,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 508305
+     "v": 508318
     }
    ],
    "subs": 131000,
@@ -1977,7 +1977,7 @@
    "channel_id": "UCTu1tHt5GHrN0V985kVfoBA",
    "date": "2026-03-04",
    "seconds": 179,
-   "views": 431922,
+   "views": 431923,
    "likes": 4121,
    "comments": 23,
    "query": "how plastic pellets are made",
@@ -1986,7 +1986,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 431922
+     "v": 431923
     }
    ],
    "subs": 2540000,
@@ -2006,8 +2006,8 @@
    "channel_id": "UCPljsEQi2I0A-6z1t9LBRqQ",
    "date": "2026-08-21",
    "seconds": 175,
-   "views": 378092,
-   "likes": 14936,
+   "views": 378250,
+   "likes": 14940,
    "comments": 93,
    "query": "how plastic pellets are made",
    "seen": "2026-12-30",
@@ -2015,16 +2015,16 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 378092
+     "v": 378250
     }
    ],
-   "subs": 278000,
+   "subs": 279000,
    "sig": {
     "age_days": 131,
-    "views_per_day": 2886,
+    "views_per_day": 2887,
     "recent_per_day": null,
     "engagement": 0.0397,
-    "subs": 278000,
+    "subs": 279000,
     "views_per_sub": 1.4
    }
   },
@@ -2035,8 +2035,8 @@
    "channel_id": "UCUor5LTOaHUS6F7q17lNi4w",
    "date": "2026-10-08",
    "seconds": 172,
-   "views": 347577,
-   "likes": 6993,
+   "views": 347754,
+   "likes": 6994,
    "comments": 76,
    "query": "plastic resin manufacturing",
    "seen": "2026-12-30",
@@ -2044,13 +2044,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 347577
+     "v": 347754
     }
    ],
    "subs": 549000,
    "sig": {
     "age_days": 83,
-    "views_per_day": 4188,
+    "views_per_day": 4190,
     "recent_per_day": null,
     "engagement": 0.0203,
     "subs": 549000,
@@ -2064,8 +2064,8 @@
    "channel_id": "UCXAS_Ekkq0iFJ9dSUIkcAkw",
    "date": "2025-04-08",
    "seconds": 1557,
-   "views": 253683,
-   "likes": 6536,
+   "views": 253758,
+   "likes": 6537,
    "comments": 173,
    "query": "plastic resin manufacturing",
    "seen": "2026-12-30",
@@ -2073,7 +2073,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 253683
+     "v": 253758
     }
    ],
    "subs": 1530000,
@@ -2409,6 +2409,17 @@
    "thumb": "https://i.ytimg.com/vi/Wo-fXHDk_yA/hqdefault.jpg"
   },
   {
+   "url": "https://www.youtube.com/watch?v=DoJk6SpNpAw",
+   "title": "크레인 톤백 배출구 개방과 곡물 적재 현장 #worker #process #bulkbag #harvest #farm",
+   "creator": "착착탁탁",
+   "channel_id": "UC-Q_BcJwjmQHeCaJ5zctOJw",
+   "date": "2026-12-20",
+   "seconds": 6,
+   "views": 27162,
+   "likes": 26,
+   "comments": 0
+  },
+  {
    "url": "https://www.youtube.com/watch?v=yPlnFrXmhF0",
    "title": "Epoxy Resin Manufacturing Plant: कैसे शुरू करें? पूरी जानकारी | Booming Chemical Business",
    "creator": "Entrepreneur India",
@@ -2421,6 +2432,160 @@
    "query": "plastic resin manufacturing",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/yPlnFrXmhF0/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RZ0Zdk89iTo",
+   "title": "One bag, many builds#FIBC #BulkBag #JumboBag #CustomPackaging #UNMark #BigBag #Export #BulkHandling",
+   "creator": "Elena yan",
+   "channel_id": "UC6mrnlcBUrGvTXe8ikj7zWg",
+   "date": "2026-12-22",
+   "seconds": 8,
+   "views": 21034,
+   "likes": 63,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qyqOua862gc",
+   "title": "Big bags. Bigger jobs.Strong,#FIBC #JumboBag #BulkBag #BigBag #FactoryDirect #PackagingSolutions",
+   "creator": "FlBC Ton Bag Source Factory",
+   "channel_id": "UCIpZZLoPli6KbCWGS9bUsbQ",
+   "date": "2026-12-24",
+   "seconds": 8,
+   "views": 11914,
+   "likes": 29,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QroQd6aNL5I",
+   "title": "🚜🌾 대형 톤백 곡물 배출구를 열어 트럭에 쏟아붓는 현장 #agriculture  #farmlife #fibc #worker #process",
+   "creator": "WorkScope",
+   "channel_id": "UCbXgHMTwF7tQY1BanFsNUXw",
+   "date": "2026-12-24",
+   "seconds": 8,
+   "views": 9914,
+   "likes": 24,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=p1pZoHXnVaw",
+   "title": "Concrete Washout, Handled- Washout Without the Fine #WashoutBag #DewateringBag #StormwaterCompliance",
+   "creator": "Hebei Wanhefeng Package Co., Ltd",
+   "channel_id": "UC9eMaeVRLZPb2a6ZWEeBXbg",
+   "date": "2026-12-25",
+   "seconds": 9,
+   "views": 8294,
+   "likes": 12,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cNGC9p_TXYE",
+   "title": "High-barrier FIBC bags with fixed liners for moisture protection. #FIBC #BulkBags #LinerBags",
+   "creator": "Wanhefeng FIBC",
+   "channel_id": "UCWsS7_cNT0PSWlqk-YEUtUg",
+   "date": "2026-12-24",
+   "seconds": 8,
+   "views": 3972,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0mJlGiytB80",
+   "title": "FIBC Pre-press Baler | Jumbo Bag Compression Baler for Bulk Bag Factory",
+   "creator": "Zengzhi Sewing Machine",
+   "channel_id": "UCP-eDT4A0uWU7E2LGdJkQ_g",
+   "date": "2026-12-10",
+   "seconds": 22,
+   "views": 2939,
+   "likes": 8,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hxeP_eLouf4",
+   "title": "एक साथ बनाए इतने सारे बड़े ट्रैवल बैग 😍 | Bulk Order Bag Stitching | Magical Hands",
+   "creator": "Magical Hands",
+   "channel_id": "UC5OvfzMbHVxua2NgdiBw3dQ",
+   "date": "2026-12-18",
+   "seconds": 592,
+   "views": 2663,
+   "likes": 33,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ScbdHYOXotI",
+   "title": "​Unloading Bulk Almonds From a Jumbo Bag in Seconds! 🌰📦 Fast Nut Handling & Bin Filling",
+   "creator": "Quick Crafts",
+   "channel_id": "UC82T96mssInnSGHhJHUBo1w",
+   "date": "2026-12-13",
+   "seconds": 20,
+   "views": 2258,
+   "likes": 5,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=28n1VBsrgEQ",
+   "title": "Various plastic films, bulk bags, and woven bags can all be easily crushed by this machine.",
+   "creator": "Extreme Hard Scrap Shredding",
+   "channel_id": "UCXyM0-ypKx6Kd-E4y4DTAfQ",
+   "date": "2026-12-22",
+   "seconds": 20,
+   "views": 2001,
+   "likes": 10,
+   "comments": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1HfKzi5qS7E",
+   "title": "Avoid Risks in Powder Shipping | Integrated Liner FIBC, No Liner Drop, Moisture & Leak Proof",
+   "creator": "Tonne bags",
+   "channel_id": "UCTaPsN17Cyxzfe5RSKnQfmQ",
+   "date": "2026-12-12",
+   "seconds": 8,
+   "views": 1735,
+   "likes": 12,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sW_pp-2j5zQ",
+   "title": "Watch it cut a clean circle on FIBC fabric！This is how we make FIBC spout openings.",
+   "creator": "Weiao Machine ",
+   "channel_id": "UCGcjLVB9dgfRwvY-ZIEv-Cg",
+   "date": "2026-12-22",
+   "seconds": 10,
+   "views": 1646,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DthK-z6exqc",
+   "title": "3 Three Finger Hole Punch for Heavy Rice Bags, FIBC bags, Grain Bags for maximum strength",
+   "creator": "Core Technokrafts",
+   "channel_id": "UCXjv8hGJbRWyS5kXFqFIBJg",
+   "date": "2026-12-01",
+   "seconds": 32,
+   "views": 1481,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=H-iCDq2pOQg",
+   "title": "Bulk Bags Flying 😲 #landscapemart #outdoorliving #construction #vancouver #fyp",
+   "creator": "Landscape Mart",
+   "channel_id": "UCHOdPXwq5fpTwcGApkUH-nA",
+   "date": "2026-12-15",
+   "seconds": 50,
+   "views": 1458,
+   "likes": 10,
+   "comments": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Dj0djGtQWpk",
+   "title": "500-1000kg Jumbo Bag Packing Machine | Automatic Unhooking System",
+   "creator": "Leo Heavy Bag Packing Machine",
+   "channel_id": "UCrKjsI787MybOco-xuAKt9A",
+   "date": "2026-12-10",
+   "seconds": 74,
+   "views": 1339,
+   "likes": 10,
+   "comments": 0
   }
  ],
  "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"

@@ -4,14 +4,14 @@
  "threshold": 1000000,
  "next_query": 3,
  "measured": [
-  "59 top videos (median 4,076,346); compared with 17 under 1M from the same searches",
-  "length: median 86 s on 1M+ videos; 25 of 59 are 60 s or shorter (under 1M: median 108 s)",
-  "a number in the title: 46% of 1M+ vs 35% under 1M",
-  "a question in the title: 2% of 1M+ vs 6% under 1M",
-  "\"you/your\" in the title: 25% of 1M+ vs 24% under 1M",
-  "the title starts with \"why/how\": 19% of 1M+ vs 6% under 1M",
-  "a word in CAPITALS: 20% of 1M+ vs 24% under 1M",
-  "title words: median 10 on 1M+ vs 8 under 1M",
+  "59 top videos (median 4,076,655); compared with 26 under 1M from the same searches",
+  "length: median 86 s on 1M+ videos; 25 of 59 are 60 s or shorter (under 1M: median 72 s)",
+  "a number in the title: 46% of 1M+ vs 46% under 1M",
+  "a question in the title: 2% of 1M+ vs 8% under 1M",
+  "\"you/your\" in the title: 25% of 1M+ vs 23% under 1M",
+  "the title starts with \"why/how\": 19% of 1M+ vs 8% under 1M",
+  "a word in CAPITALS: 20% of 1M+ vs 15% under 1M",
+  "title words: median 10 on 1M+ vs 9 under 1M",
   "SERIES: Avinash Kumar has 4 million-view videos in the library (a repeatable format), e.g. Dangerous Psychology Tricks ⚠️ #youtubeshorts | Dangerous Dark Psychology Facts ⚠️ | Dark Psychology Tricks ⚠️",
   "SERIES: True Value has 3 million-view videos in the library (a repeatable format), e.g. Psychological Hand Trick to Make Anyone Agree With You | Min | Elicitation: CIA’s Technique to Make People Talk Without The | CIA’s Psychological Tricks to Make People Talk | Body Langua",
   "SERIES: Dark Psychology Coded has 3 million-view videos in the library (a repeatable format), e.g. Never React, Never Explain, Just Ignore | Machiavelli’s 7 Ps | 8 Lessons That Can Make You Unreasonably Smart – Machiavelli | How Machiavelli Would Outsmart Everyone – His 21 Laws of Pow"
@@ -54,61 +54,61 @@
     "url": "https://www.youtube.com/watch?v=lMrCh-Uec6g",
     "title": "If Someone Roasts You in Front of Girls 🤫 #psychology #roast",
     "creator": "Unlock The Mind",
-    "value": 20319620
+    "value": 20321986
    },
    {
     "url": "https://www.youtube.com/watch?v=sViOq3Fmr1A",
     "title": "This Reverse Psychology Trick Actually Worked 😂💊 #Shorts",
     "creator": "Silent Mood ",
-    "value": 18270421
+    "value": 18270471
    },
    {
     "url": "https://www.youtube.com/watch?v=-Vd-iFHi5hY",
     "title": "How to control Emotions psychology tips. #shortsviral #viral #blackpink #healingmindset #psychology",
     "creator": "Healingmindset",
-    "value": 15286858
+    "value": 15287373
    },
    {
     "url": "https://www.youtube.com/watch?v=HyZa_VdGTx8",
     "title": "Top Psychology Tricks That You Must Know",
     "creator": "Facts' Mine",
-    "value": 13753388
+    "value": 13753972
    },
    {
     "url": "https://www.youtube.com/watch?v=CqOBCI84x00",
     "title": "How Elon Musk Masters Reverse Psychology to Inspire and Innovate 💡🚀",
     "creator": "Ascencion Guzman",
-    "value": 12632406
+    "value": 12632470
    },
    {
     "url": "https://www.youtube.com/watch?v=wHRiRc2fed8",
     "title": "3 Signs to catch a LIAR! #liar #bodylanguage #psychology",
     "creator": "Vaibhav Kadnar",
-    "value": 12625336
+    "value": 12625404
    },
    {
     "url": "https://www.youtube.com/watch?v=jd66OvcZajI",
     "title": "Dark Psychology Secrets To Read Anyone Instantly 🧠👁️ #shorts #viral",
     "creator": "MindHacker_X",
-    "value": 11857735
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=PFPjQyDd5ys",
-    "title": "Dangerous Psychology Tricks ⚠️ #youtubeshorts",
-    "creator": "Avinash Kumar",
-    "value": 10719289
+    "value": 11857840
    },
    {
     "url": "https://www.youtube.com/watch?v=BGqgrUKdr1s",
     "title": "10 Psychology Tricks That Make You Difficult to Manipuate",
     "creator": "Abhasa - Mental Health",
-    "value": 10790218
+    "value": 10826608
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=PFPjQyDd5ys",
+    "title": "Dangerous Psychology Tricks ⚠️ #youtubeshorts",
+    "creator": "Avinash Kumar",
+    "value": 10720114
    },
    {
     "url": "https://www.youtube.com/watch?v=p4qPp_3_f2Y",
     "title": "The Psychology Of Seduction: How To Become Impossible To Ignore | Robert Greene | FO565 Raj Shamani",
     "creator": "Raj Shamani",
-    "value": 10439447
+    "value": 10450919
    }
   ],
   "fastest_now": [
@@ -116,61 +116,61 @@
     "url": "https://www.youtube.com/watch?v=yj6tKoFGe48",
     "title": "When the Victim Becomes the Villain",
     "creator": "Summarybysamir",
-    "value": 433610
+    "value": 446612
    },
    {
     "url": "https://www.youtube.com/watch?v=G67UNsjpRSo",
     "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology #viral",
     "creator": "DARK LINE X ",
-    "value": 134716
+    "value": 136206
    },
    {
     "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
     "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
     "creator": "DetectiveCbi",
-    "value": 121891
+    "value": 122014
    },
    {
     "url": "https://www.youtube.com/watch?v=sViOq3Fmr1A",
     "title": "This Reverse Psychology Trick Actually Worked 😂💊 #Shorts",
     "creator": "Silent Mood ",
-    "value": 112088
+    "value": 112089
    },
    {
     "url": "https://www.youtube.com/watch?v=p4qPp_3_f2Y",
     "title": "The Psychology Of Seduction: How To Become Impossible To Ignore | Robert Greene | FO565 Raj Shamani",
     "creator": "Raj Shamani",
-    "value": 105449
+    "value": 105565
    },
    {
     "url": "https://www.youtube.com/watch?v=BGqgrUKdr1s",
     "title": "10 Psychology Tricks That Make You Difficult to Manipuate",
     "creator": "Abhasa - Mental Health",
-    "value": 84962
+    "value": 85249
    },
    {
     "url": "https://www.youtube.com/watch?v=lMrCh-Uec6g",
     "title": "If Someone Roasts You in Front of Girls 🤫 #psychology #roast",
     "creator": "Unlock The Mind",
-    "value": 84314
+    "value": 84324
    },
    {
     "url": "https://www.youtube.com/watch?v=-Vd-iFHi5hY",
     "title": "How to control Emotions psychology tips. #shortsviral #viral #blackpink #healingmindset #psychology",
     "creator": "Healingmindset",
-    "value": 56202
+    "value": 56204
    },
    {
     "url": "https://www.youtube.com/watch?v=jd66OvcZajI",
     "title": "Dark Psychology Secrets To Read Anyone Instantly 🧠👁️ #shorts #viral",
     "creator": "MindHacker_X",
-    "value": 55152
+    "value": 55153
    },
    {
     "url": "https://www.youtube.com/watch?v=wHRiRc2fed8",
     "title": "3 Signs to catch a LIAR! #liar #bodylanguage #psychology",
     "creator": "Vaibhav Kadnar",
-    "value": 45910
+    "value": 45911
    }
   ],
   "views_per_day": [
@@ -178,61 +178,61 @@
     "url": "https://www.youtube.com/watch?v=yj6tKoFGe48",
     "title": "When the Victim Becomes the Villain",
     "creator": "Summarybysamir",
-    "value": 433610
+    "value": 446612
    },
    {
     "url": "https://www.youtube.com/watch?v=G67UNsjpRSo",
     "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology #viral",
     "creator": "DARK LINE X ",
-    "value": 134716
+    "value": 136206
    },
    {
     "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
     "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
     "creator": "DetectiveCbi",
-    "value": 121891
+    "value": 122014
    },
    {
     "url": "https://www.youtube.com/watch?v=sViOq3Fmr1A",
     "title": "This Reverse Psychology Trick Actually Worked 😂💊 #Shorts",
     "creator": "Silent Mood ",
-    "value": 112088
+    "value": 112089
    },
    {
     "url": "https://www.youtube.com/watch?v=p4qPp_3_f2Y",
     "title": "The Psychology Of Seduction: How To Become Impossible To Ignore | Robert Greene | FO565 Raj Shamani",
     "creator": "Raj Shamani",
-    "value": 105449
+    "value": 105565
    },
    {
     "url": "https://www.youtube.com/watch?v=BGqgrUKdr1s",
     "title": "10 Psychology Tricks That Make You Difficult to Manipuate",
     "creator": "Abhasa - Mental Health",
-    "value": 84962
+    "value": 85249
    },
    {
     "url": "https://www.youtube.com/watch?v=lMrCh-Uec6g",
     "title": "If Someone Roasts You in Front of Girls 🤫 #psychology #roast",
     "creator": "Unlock The Mind",
-    "value": 84314
+    "value": 84324
    },
    {
     "url": "https://www.youtube.com/watch?v=-Vd-iFHi5hY",
     "title": "How to control Emotions psychology tips. #shortsviral #viral #blackpink #healingmindset #psychology",
     "creator": "Healingmindset",
-    "value": 56202
+    "value": 56204
    },
    {
     "url": "https://www.youtube.com/watch?v=jd66OvcZajI",
     "title": "Dark Psychology Secrets To Read Anyone Instantly 🧠👁️ #shorts #viral",
     "creator": "MindHacker_X",
-    "value": 55152
+    "value": 55153
    },
    {
     "url": "https://www.youtube.com/watch?v=wHRiRc2fed8",
     "title": "3 Signs to catch a LIAR! #liar #bodylanguage #psychology",
     "creator": "Vaibhav Kadnar",
-    "value": 45910
+    "value": 45911
    }
   ],
   "engagement": [
@@ -314,7 +314,7 @@
     "url": "https://www.youtube.com/watch?v=AdrC_7-S8uY",
     "title": "Otopia - Psychology",
     "creator": "Otopia",
-    "value": 594.2
+    "value": 593.8
    },
    {
     "url": "https://www.youtube.com/watch?v=lMrCh-Uec6g",
@@ -332,7 +332,7 @@
     "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
     "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
     "creator": "DetectiveCbi",
-    "value": 115.0
+    "value": 115.1
    },
    {
     "url": "https://www.youtube.com/watch?v=L64onJwP4A4",
@@ -344,7 +344,7 @@
     "url": "https://www.youtube.com/watch?v=G67UNsjpRSo",
     "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology #viral",
     "creator": "DARK LINE X ",
-    "value": 58.5
+    "value": 58.8
    },
    {
     "url": "https://www.youtube.com/watch?v=jd66OvcZajI",
@@ -376,7 +376,7 @@
     "url": "https://www.youtube.com/watch?v=AdrC_7-S8uY",
     "title": "Otopia - Psychology",
     "creator": "Otopia",
-    "value": 594.2
+    "value": 593.8
    },
    {
     "url": "https://www.youtube.com/watch?v=-Vd-iFHi5hY",
@@ -388,7 +388,7 @@
     "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
     "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
     "creator": "DetectiveCbi",
-    "value": 115.0
+    "value": 115.1
    },
    {
     "url": "https://www.youtube.com/watch?v=L64onJwP4A4",
@@ -400,7 +400,7 @@
     "url": "https://www.youtube.com/watch?v=G67UNsjpRSo",
     "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology #viral",
     "creator": "DARK LINE X ",
-    "value": 58.5
+    "value": 58.8
    },
    {
     "url": "https://www.youtube.com/watch?v=K8bH0ZhHCgw",
@@ -418,7 +418,7 @@
     "url": "https://www.youtube.com/watch?v=yj6tKoFGe48",
     "title": "When the Victim Becomes the Villain",
     "creator": "Summarybysamir",
-    "value": 21.3
+    "value": 21.8
    }
   ]
  },
@@ -430,21 +430,21 @@
    "channel_id": "UC40XwqLiF_lS5EetCtZsgxw",
    "date": "2026-05-03",
    "seconds": 32,
-   "views": 20319620,
+   "views": 20321986,
    "likes": 0,
-   "comments": 2839,
+   "comments": 2841,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 20319620
+     "v": 20321986
     }
    ],
    "subs": 109000,
    "sig": {
     "age_days": 241,
-    "views_per_day": 84314,
+    "views_per_day": 84324,
     "recent_per_day": null,
     "engagement": 0.0001,
     "subs": 109000,
@@ -458,21 +458,21 @@
    "channel_id": "UC6JV9G11YeW_WLns3NJw9ug",
    "date": "2026-07-20",
    "seconds": 21,
-   "views": 18270421,
-   "likes": 74835,
+   "views": 18270471,
+   "likes": 74836,
    "comments": 122,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 18270421
+     "v": 18270471
     }
    ],
    "subs": 10400,
    "sig": {
     "age_days": 163,
-    "views_per_day": 112088,
+    "views_per_day": 112089,
     "recent_per_day": null,
     "engagement": 0.0041,
     "subs": 10400,
@@ -486,21 +486,21 @@
    "channel_id": "UCI9XxOL6Ji0xlG3RJ6rL4WA",
    "date": "2026-04-02",
    "seconds": 42,
-   "views": 15286858,
-   "likes": 328058,
+   "views": 15287373,
+   "likes": 328057,
    "comments": 1779,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 15286858
+     "v": 15287373
     }
    ],
    "subs": 89400,
    "sig": {
     "age_days": 272,
-    "views_per_day": 56202,
+    "views_per_day": 56204,
     "recent_per_day": null,
     "engagement": 0.0216,
     "subs": 89400,
@@ -514,21 +514,21 @@
    "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
    "date": "2025-11-24",
    "seconds": 49,
-   "views": 13753388,
-   "likes": 634741,
+   "views": 13753972,
+   "likes": 634749,
    "comments": 6016,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 13753388
+     "v": 13753972
     }
    ],
    "subs": 19500000,
    "sig": {
     "age_days": 401,
-    "views_per_day": 34298,
+    "views_per_day": 34299,
     "recent_per_day": null,
     "engagement": 0.0466,
     "subs": 19500000,
@@ -542,15 +542,15 @@
    "channel_id": "UCMiqohM0ASN536DJmWolVwQ",
    "date": "2025-01-27",
    "seconds": 25,
-   "views": 12632406,
-   "likes": 355517,
+   "views": 12632470,
+   "likes": 355516,
    "comments": 771,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 12632406
+     "v": 12632470
     }
    ],
    "subs": 7910,
@@ -570,21 +570,21 @@
    "channel_id": "UCYoUuK_uXILQmvip-6jDZ-A",
    "date": "2026-03-30",
    "seconds": 63,
-   "views": 12625336,
-   "likes": 425536,
+   "views": 12625404,
+   "likes": 425535,
    "comments": 953,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 12625336
+     "v": 12625404
     }
    ],
    "subs": 7000000,
    "sig": {
     "age_days": 275,
-    "views_per_day": 45910,
+    "views_per_day": 45911,
     "recent_per_day": null,
     "engagement": 0.0338,
     "subs": 7000000,
@@ -598,53 +598,25 @@
    "channel_id": "UCLDQMM-C4yOtjQuZkdC0ydQ",
    "date": "2026-05-29",
    "seconds": 65,
-   "views": 11857735,
-   "likes": 329089,
+   "views": 11857840,
+   "likes": 329083,
    "comments": 403,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 11857735
+     "v": 11857840
     }
    ],
    "subs": 247000,
    "sig": {
     "age_days": 215,
-    "views_per_day": 55152,
+    "views_per_day": 55153,
     "recent_per_day": null,
     "engagement": 0.0278,
     "subs": 247000,
     "views_per_sub": 48.0
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=PFPjQyDd5ys",
-   "title": "Dangerous Psychology Tricks ⚠️ #youtubeshorts",
-   "creator": "Avinash Kumar",
-   "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
-   "date": "2025-06-21",
-   "seconds": 61,
-   "views": 10719289,
-   "likes": 452379,
-   "comments": 1250,
-   "query": "dark psychology tricks",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 10719289
-    }
-   ],
-   "subs": 4890000,
-   "sig": {
-    "age_days": 557,
-    "views_per_day": 19245,
-    "recent_per_day": null,
-    "engagement": 0.0423,
-    "subs": 4890000,
-    "views_per_sub": 2.2
    }
   },
   {
@@ -654,25 +626,53 @@
    "channel_id": "UC8TikOjFoYElzb8ILaXTyfg",
    "date": "2026-08-25",
    "seconds": 43,
-   "views": 10790218,
-   "likes": 211747,
-   "comments": 1672,
+   "views": 10826608,
+   "likes": 212329,
+   "comments": 1676,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 10790218
+     "v": 10826608
     }
    ],
-   "subs": 715000,
+   "subs": 716000,
    "sig": {
     "age_days": 127,
-    "views_per_day": 84962,
+    "views_per_day": 85249,
     "recent_per_day": null,
     "engagement": 0.0198,
-    "subs": 715000,
+    "subs": 716000,
     "views_per_sub": 15.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PFPjQyDd5ys",
+   "title": "Dangerous Psychology Tricks ⚠️ #youtubeshorts",
+   "creator": "Avinash Kumar",
+   "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
+   "date": "2025-06-21",
+   "seconds": 61,
+   "views": 10720114,
+   "likes": 452400,
+   "comments": 1250,
+   "query": "dark psychology tricks",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 10720114
+    }
+   ],
+   "subs": 4890000,
+   "sig": {
+    "age_days": 557,
+    "views_per_day": 19246,
+    "recent_per_day": null,
+    "engagement": 0.0423,
+    "subs": 4890000,
+    "views_per_sub": 2.2
    }
   },
   {
@@ -682,21 +682,21 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2026-09-22",
    "seconds": 6362,
-   "views": 10439447,
-   "likes": 118895,
+   "views": 10450919,
+   "likes": 119056,
    "comments": 3617,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 10439447
+     "v": 10450919
     }
    ],
    "subs": 23900000,
    "sig": {
     "age_days": 99,
-    "views_per_day": 105449,
+    "views_per_day": 105565,
     "recent_per_day": null,
     "engagement": 0.0117,
     "subs": 23900000,
@@ -710,21 +710,21 @@
    "channel_id": "UCcDcn4rfCoJfQZZXnzv3SQQ",
    "date": "2025-01-29",
    "seconds": 50,
-   "views": 9982924,
-   "likes": 338492,
+   "views": 9983112,
+   "likes": 338496,
    "comments": 3640,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 9982924
+     "v": 9983112
     }
    ],
    "subs": 284000,
    "sig": {
     "age_days": 700,
-    "views_per_day": 14261,
+    "views_per_day": 14262,
     "recent_per_day": null,
     "engagement": 0.0343,
     "subs": 284000,
@@ -738,21 +738,21 @@
    "channel_id": "UCcDcn4rfCoJfQZZXnzv3SQQ",
    "date": "2025-03-22",
    "seconds": 402,
-   "views": 9516971,
-   "likes": 202798,
-   "comments": 5714,
+   "views": 9520317,
+   "likes": 202820,
+   "comments": 5715,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 9516971
+     "v": 9520317
     }
    ],
    "subs": 284000,
    "sig": {
     "age_days": 648,
-    "views_per_day": 14687,
+    "views_per_day": 14692,
     "recent_per_day": null,
     "engagement": 0.0219,
     "subs": 284000,
@@ -766,15 +766,15 @@
    "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
    "date": "2025-03-21",
    "seconds": 45,
-   "views": 9312892,
-   "likes": 631452,
+   "views": 9313090,
+   "likes": 631453,
    "comments": 1048,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 9312892
+     "v": 9313090
     }
    ],
    "subs": 19500000,
@@ -794,7 +794,7 @@
    "channel_id": "UC2XVyJEy-nGL9TCrw2TtWew",
    "date": "2026-04-20",
    "seconds": 26,
-   "views": 8174224,
+   "views": 8174391,
    "likes": 0,
    "comments": 489,
    "query": "dark psychology tricks",
@@ -802,13 +802,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 8174224
+     "v": 8174391
     }
    ],
    "subs": 252000,
    "sig": {
     "age_days": 254,
-    "views_per_day": 32182,
+    "views_per_day": 32183,
     "recent_per_day": null,
     "engagement": 0.0001,
     "subs": 252000,
@@ -822,21 +822,21 @@
    "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
    "date": "2025-03-18",
    "seconds": 35,
-   "views": 8045976,
-   "likes": 379917,
+   "views": 8046157,
+   "likes": 379920,
    "comments": 921,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 8045976
+     "v": 8046157
     }
    ],
    "subs": 4890000,
    "sig": {
     "age_days": 652,
-    "views_per_day": 12340,
+    "views_per_day": 12341,
     "recent_per_day": null,
     "engagement": 0.0473,
     "subs": 4890000,
@@ -850,21 +850,21 @@
    "channel_id": "UCgoyBmLOMNWmsiVkj-MezyQ",
    "date": "2025-04-27",
    "seconds": 599,
-   "views": 7946701,
-   "likes": 261242,
-   "comments": 29034,
+   "views": 7949925,
+   "likes": 261288,
+   "comments": 29049,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 7946701
+     "v": 7949925
     }
    ],
    "subs": 12600000,
    "sig": {
     "age_days": 612,
-    "views_per_day": 12985,
+    "views_per_day": 12990,
     "recent_per_day": null,
     "engagement": 0.0365,
     "subs": 12600000,
@@ -878,21 +878,21 @@
    "channel_id": "UC8Av1tO-ha143nNYzxmf1Fg",
    "date": "2025-11-18",
    "seconds": 47,
-   "views": 7847501,
-   "likes": 243762,
-   "comments": 840,
+   "views": 7850769,
+   "likes": 243846,
+   "comments": 839,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 7847501
+     "v": 7850769
     }
    ],
    "subs": 3320000,
    "sig": {
     "age_days": 407,
-    "views_per_day": 19281,
+    "views_per_day": 19289,
     "recent_per_day": null,
     "engagement": 0.0312,
     "subs": 3320000,
@@ -906,21 +906,21 @@
    "channel_id": "UCI9XxOL6Ji0xlG3RJ6rL4WA",
    "date": "2026-04-06",
    "seconds": 53,
-   "views": 7749296,
-   "likes": 161756,
+   "views": 7749445,
+   "likes": 161755,
    "comments": 1832,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 7749296
+     "v": 7749445
     }
    ],
    "subs": 89400,
    "sig": {
     "age_days": 268,
-    "views_per_day": 28915,
+    "views_per_day": 28916,
     "recent_per_day": null,
     "engagement": 0.0211,
     "subs": 89400,
@@ -934,7 +934,7 @@
    "channel_id": "UCt4SQjRhKOv6hLqyNo5G6hw",
    "date": "2025-06-25",
    "seconds": 55,
-   "views": 6617762,
+   "views": 6618049,
    "likes": 0,
    "comments": 1573,
    "query": "dark psychology tricks",
@@ -942,13 +942,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 6617762
+     "v": 6618049
     }
    ],
    "subs": 1310000,
    "sig": {
     "age_days": 553,
-    "views_per_day": 11967,
+    "views_per_day": 11968,
     "recent_per_day": null,
     "engagement": 0.0002,
     "subs": 1310000,
@@ -962,25 +962,25 @@
    "channel_id": "UCjxBG7lvYuCyKwoxEOQZnUg",
    "date": "2026-11-07",
    "seconds": 40,
-   "views": 6460203,
-   "likes": 120954,
-   "comments": 668,
+   "views": 6466720,
+   "likes": 121064,
+   "comments": 672,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 6460203
+     "v": 6466720
     }
    ],
    "subs": 56200,
    "sig": {
     "age_days": 53,
-    "views_per_day": 121891,
+    "views_per_day": 122014,
     "recent_per_day": null,
     "engagement": 0.0188,
     "subs": 56200,
-    "views_per_sub": 115.0
+    "views_per_sub": 115.1
    }
   },
   {
@@ -990,25 +990,25 @@
    "channel_id": "UC7ogBsKt4AoJBu8bObb0QiA",
    "date": "2026-07-30",
    "seconds": 885,
-   "views": 6419073,
-   "likes": 122125,
-   "comments": 2207,
+   "views": 6452083,
+   "likes": 122589,
+   "comments": 2212,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 6419073
+     "v": 6452083
     }
    ],
    "subs": 257000,
    "sig": {
     "age_days": 153,
-    "views_per_day": 41955,
+    "views_per_day": 42170,
     "recent_per_day": null,
-    "engagement": 0.0194,
+    "engagement": 0.0193,
     "subs": 257000,
-    "views_per_sub": 25.0
+    "views_per_sub": 25.1
    }
   },
   {
@@ -1018,24 +1018,24 @@
    "channel_id": "UC-6IQO6g1NuJiaS3uTId3oQ",
    "date": "2025-10-12",
    "seconds": 1632,
-   "views": 6081820,
-   "likes": 246382,
-   "comments": 5871,
+   "views": 6086467,
+   "likes": 246459,
+   "comments": 5873,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 6081820
+     "v": 6086467
     }
    ],
-   "subs": 869000,
+   "subs": 870000,
    "sig": {
     "age_days": 444,
-    "views_per_day": 13698,
+    "views_per_day": 13708,
     "recent_per_day": null,
     "engagement": 0.0415,
-    "subs": 869000,
+    "subs": 870000,
     "views_per_sub": 7.0
    }
   },
@@ -1046,21 +1046,21 @@
    "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "date": "2026-03-19",
    "seconds": 6981,
-   "views": 5695341,
-   "likes": 98366,
-   "comments": 4960,
+   "views": 5698671,
+   "likes": 98400,
+   "comments": 4962,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 5695341
+     "v": 5698671
     }
    ],
    "subs": 22700000,
    "sig": {
     "age_days": 286,
-    "views_per_day": 19914,
+    "views_per_day": 19925,
     "recent_per_day": null,
     "engagement": 0.0181,
     "subs": 22700000,
@@ -1074,7 +1074,7 @@
    "channel_id": "UCZHR8X2wRAeIL1Dnlw0_PZQ",
    "date": "2025-04-04",
    "seconds": 59,
-   "views": 5480794,
+   "views": 5480818,
    "likes": 0,
    "comments": 918,
    "query": "dark psychology tricks",
@@ -1082,7 +1082,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 5480794
+     "v": 5480818
     }
    ],
    "subs": 278000,
@@ -1102,21 +1102,21 @@
    "channel_id": "UCAuUUnT6oDeKwE6v1NGQxug",
    "date": "2025-11-02",
    "seconds": 862,
-   "views": 5423768,
-   "likes": 98417,
+   "views": 5428671,
+   "likes": 98453,
    "comments": 2924,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 5423768
+     "v": 5428671
     }
    ],
    "subs": 28100000,
    "sig": {
     "age_days": 423,
-    "views_per_day": 12822,
+    "views_per_day": 12834,
     "recent_per_day": null,
     "engagement": 0.0187,
     "subs": 28100000,
@@ -1130,15 +1130,15 @@
    "channel_id": "UC3WnigkP1FwNNtYVYUFXf_w",
    "date": "2026-06-09",
    "seconds": 57,
-   "views": 5036339,
-   "likes": 108618,
+   "views": 5036384,
+   "likes": 108617,
    "comments": 613,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 5036339
+     "v": 5036384
     }
    ],
    "subs": 550000,
@@ -1158,21 +1158,21 @@
    "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
    "date": "2025-03-16",
    "seconds": 47,
-   "views": 4594435,
-   "likes": 260420,
+   "views": 4595371,
+   "likes": 260449,
    "comments": 1190,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 4594435
+     "v": 4595371
     }
    ],
    "subs": 4890000,
    "sig": {
     "age_days": 654,
-    "views_per_day": 7025,
+    "views_per_day": 7027,
     "recent_per_day": null,
     "engagement": 0.0569,
     "subs": 4890000,
@@ -1186,21 +1186,21 @@
    "channel_id": "UCnCS0XNLmBhlGLURM9iCggg",
    "date": "2025-06-14",
    "seconds": 1583,
-   "views": 4541221,
-   "likes": 104450,
+   "views": 4546311,
+   "likes": 104564,
    "comments": 2974,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 4541221
+     "v": 4546311
     }
    ],
    "subs": 143000,
    "sig": {
     "age_days": 564,
-    "views_per_day": 8052,
+    "views_per_day": 8061,
     "recent_per_day": null,
     "engagement": 0.0237,
     "subs": 143000,
@@ -1214,25 +1214,25 @@
    "channel_id": "UCuDQAkkjknfLoZpE3iAydow",
    "date": "2025-05-13",
    "seconds": 446,
-   "views": 4331973,
-   "likes": 39884,
-   "comments": 357,
+   "views": 4335072,
+   "likes": 39908,
+   "comments": 360,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 4331973
+     "v": 4335072
     }
    ],
-   "subs": 7290,
+   "subs": 7300,
    "sig": {
     "age_days": 596,
-    "views_per_day": 7268,
+    "views_per_day": 7274,
     "recent_per_day": null,
     "engagement": 0.0093,
-    "subs": 7290,
-    "views_per_sub": 594.2
+    "subs": 7300,
+    "views_per_sub": 593.8
    }
   },
   {
@@ -1242,7 +1242,7 @@
    "channel_id": "UCeX0yCWJmWHMTsPW1pJ3DpA",
    "date": "2025-10-07",
    "seconds": 27,
-   "views": 4076346,
+   "views": 4076655,
    "likes": 0,
    "comments": 873,
    "query": "dark psychology",
@@ -1250,7 +1250,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 4076346
+     "v": 4076655
     }
    ],
    "subs": 181000,
@@ -1270,21 +1270,21 @@
    "channel_id": "UC2XVyJEy-nGL9TCrw2TtWew",
    "date": "2026-04-26",
    "seconds": 36,
-   "views": 3460804,
+   "views": 3461000,
    "likes": 0,
-   "comments": 648,
+   "comments": 649,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3460804
+     "v": 3461000
     }
    ],
    "subs": 252000,
    "sig": {
     "age_days": 248,
-    "views_per_day": 13955,
+    "views_per_day": 13956,
     "recent_per_day": null,
     "engagement": 0.0002,
     "subs": 252000,
@@ -1298,21 +1298,21 @@
    "channel_id": "UCFRCiFkWWJN2rO6dsKU9-1A",
    "date": "2025-03-06",
    "seconds": 8126,
-   "views": 3374062,
-   "likes": 117318,
+   "views": 3374949,
+   "likes": 117335,
    "comments": 5144,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3374062
+     "v": 3374949
     }
    ],
    "subs": 3550000,
    "sig": {
     "age_days": 664,
-    "views_per_day": 5081,
+    "views_per_day": 5083,
     "recent_per_day": null,
     "engagement": 0.0363,
     "subs": 3550000,
@@ -1326,21 +1326,21 @@
    "channel_id": "UCeovcmqzOxXAtXCUx62e9Xw",
    "date": "2025-06-22",
    "seconds": 339,
-   "views": 3255604,
-   "likes": 117639,
+   "views": 3258228,
+   "likes": 117719,
    "comments": 1507,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3255604
+     "v": 3258228
     }
    ],
    "subs": 249000,
    "sig": {
     "age_days": 556,
-    "views_per_day": 5855,
+    "views_per_day": 5860,
     "recent_per_day": null,
     "engagement": 0.0366,
     "subs": 249000,
@@ -1354,25 +1354,25 @@
    "channel_id": "UCkU9HmXzticnLZamoXpR6vA",
    "date": "2026-12-06",
    "seconds": 45,
-   "views": 3233173,
-   "likes": 82469,
+   "views": 3268933,
+   "likes": 83322,
    "comments": 155,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3233173
+     "v": 3268933
     }
    ],
-   "subs": 55300,
+   "subs": 55600,
    "sig": {
     "age_days": 24,
-    "views_per_day": 134716,
+    "views_per_day": 136206,
     "recent_per_day": null,
-    "engagement": 0.0256,
-    "subs": 55300,
-    "views_per_sub": 58.5
+    "engagement": 0.0255,
+    "subs": 55600,
+    "views_per_sub": 58.8
    }
   },
   {
@@ -1382,21 +1382,21 @@
    "channel_id": "UCbrSe4uBIeqJweOYnJAOsrw",
    "date": "2025-07-30",
    "seconds": 745,
-   "views": 3073020,
-   "likes": 105399,
-   "comments": 4817,
+   "views": 3073990,
+   "likes": 105413,
+   "comments": 4818,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3073020
+     "v": 3073990
     }
    ],
    "subs": 735000,
    "sig": {
     "age_days": 518,
-    "views_per_day": 5932,
+    "views_per_day": 5934,
     "recent_per_day": null,
     "engagement": 0.0359,
     "subs": 735000,
@@ -1410,15 +1410,15 @@
    "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
    "date": "2025-07-11",
    "seconds": 81,
-   "views": 3025533,
-   "likes": 259336,
+   "views": 3025637,
+   "likes": 259337,
    "comments": 5583,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 3025533
+     "v": 3025637
     }
    ],
    "subs": 4890000,
@@ -1438,7 +1438,7 @@
    "channel_id": "UCZHR8X2wRAeIL1Dnlw0_PZQ",
    "date": "2025-04-02",
    "seconds": 404,
-   "views": 2705254,
+   "views": 2705929,
    "likes": 0,
    "comments": 1605,
    "query": "manipulation tactics",
@@ -1446,13 +1446,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2705254
+     "v": 2705929
     }
    ],
    "subs": 278000,
    "sig": {
     "age_days": 637,
-    "views_per_day": 4247,
+    "views_per_day": 4248,
     "recent_per_day": null,
     "engagement": 0.0006,
     "subs": 278000,
@@ -1466,21 +1466,21 @@
    "channel_id": "UCDYq8s2gxA-TshcZ8SbNj2Q",
    "date": "2026-01-30",
    "seconds": 2125,
-   "views": 2586935,
-   "likes": 60844,
-   "comments": 6598,
+   "views": 2588064,
+   "likes": 60859,
+   "comments": 6601,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2586935
+     "v": 2588064
     }
    ],
    "subs": 281000,
    "sig": {
     "age_days": 334,
-    "views_per_day": 7745,
+    "views_per_day": 7749,
     "recent_per_day": null,
     "engagement": 0.0261,
     "subs": 281000,
@@ -1494,21 +1494,21 @@
    "channel_id": "UCGjoMbj6eU0XKF6UnKHARAg",
    "date": "2026-07-22",
    "seconds": 49,
-   "views": 2401595,
-   "likes": 102427,
-   "comments": 19383,
+   "views": 2401958,
+   "likes": 102440,
+   "comments": 19385,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2401595
+     "v": 2401958
     }
    ],
    "subs": 63200,
    "sig": {
     "age_days": 161,
-    "views_per_day": 14917,
+    "views_per_day": 14919,
     "recent_per_day": null,
     "engagement": 0.0507,
     "subs": 63200,
@@ -1522,25 +1522,25 @@
    "channel_id": "UCk2U-Oqn7RXf-ydPqfSxG5g",
    "date": "2026-07-20",
    "seconds": 3801,
-   "views": 2327201,
-   "likes": 39239,
-   "comments": 3111,
+   "views": 2342562,
+   "likes": 39369,
+   "comments": 3117,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2327201
+     "v": 2342562
     }
    ],
-   "subs": 6650000,
+   "subs": 6660000,
    "sig": {
     "age_days": 163,
-    "views_per_day": 14277,
+    "views_per_day": 14372,
     "recent_per_day": null,
-    "engagement": 0.0182,
-    "subs": 6650000,
-    "views_per_sub": 0.3
+    "engagement": 0.0181,
+    "subs": 6660000,
+    "views_per_sub": 0.4
    }
   },
   {
@@ -1550,15 +1550,15 @@
    "channel_id": "UCcDcn4rfCoJfQZZXnzv3SQQ",
    "date": "2025-02-20",
    "seconds": 154,
-   "views": 2241403,
-   "likes": 132234,
+   "views": 2241465,
+   "likes": 132238,
    "comments": 1543,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2241403
+     "v": 2241465
     }
    ],
    "subs": 284000,
@@ -1578,21 +1578,21 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2026-06-16",
    "seconds": 8294,
-   "views": 2011265,
-   "likes": 40972,
+   "views": 2012233,
+   "likes": 40980,
    "comments": 1926,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 2011265
+     "v": 2012233
     }
    ],
    "subs": 23900000,
    "sig": {
     "age_days": 197,
-    "views_per_day": 10209,
+    "views_per_day": 10214,
     "recent_per_day": null,
     "engagement": 0.0213,
     "subs": 23900000,
@@ -1606,21 +1606,21 @@
    "channel_id": "UCDYq8s2gxA-TshcZ8SbNj2Q",
    "date": "2025-08-28",
    "seconds": 2507,
-   "views": 1951500,
-   "likes": 40417,
+   "views": 1952277,
+   "likes": 40431,
    "comments": 1744,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1951500
+     "v": 1952277
     }
    ],
    "subs": 281000,
    "sig": {
     "age_days": 489,
-    "views_per_day": 3991,
+    "views_per_day": 3992,
     "recent_per_day": null,
     "engagement": 0.0216,
     "subs": 281000,
@@ -1634,21 +1634,21 @@
    "channel_id": "UCDYq8s2gxA-TshcZ8SbNj2Q",
    "date": "2025-08-04",
    "seconds": 1832,
-   "views": 1909650,
-   "likes": 40712,
-   "comments": 1733,
+   "views": 1911808,
+   "likes": 40751,
+   "comments": 1735,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1909650
+     "v": 1911808
     }
    ],
    "subs": 281000,
    "sig": {
     "age_days": 513,
-    "views_per_day": 3723,
+    "views_per_day": 3727,
     "recent_per_day": null,
     "engagement": 0.0222,
     "subs": 281000,
@@ -1662,21 +1662,21 @@
    "channel_id": "UCg8nfgT3BjtT4I9GVErWzGg",
    "date": "2025-08-15",
    "seconds": 486,
-   "views": 1863170,
-   "likes": 33888,
-   "comments": 3298,
+   "views": 1863665,
+   "likes": 33892,
+   "comments": 3296,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1863170
+     "v": 1863665
     }
    ],
    "subs": 67500,
    "sig": {
     "age_days": 502,
-    "views_per_day": 3711,
+    "views_per_day": 3712,
     "recent_per_day": null,
     "engagement": 0.02,
     "subs": 67500,
@@ -1690,15 +1690,15 @@
    "channel_id": "UCsguRUxh-0DiryIdPPWFeCQ",
    "date": "2025-05-26",
    "seconds": 404,
-   "views": 1727195,
-   "likes": 43320,
+   "views": 1727545,
+   "likes": 43326,
    "comments": 823,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1727195
+     "v": 1727545
     }
    ],
    "subs": 151000,
@@ -1718,21 +1718,21 @@
    "channel_id": "UC6hTWH55msNTkbz0hvsGVgw",
    "date": "2026-01-09",
    "seconds": 907,
-   "views": 1710343,
-   "likes": 53227,
-   "comments": 1106,
+   "views": 1713223,
+   "likes": 53295,
+   "comments": 1104,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1710343
+     "v": 1713223
     }
    ],
    "subs": 178000,
    "sig": {
     "age_days": 355,
-    "views_per_day": 4818,
+    "views_per_day": 4826,
     "recent_per_day": null,
     "engagement": 0.0318,
     "subs": 178000,
@@ -1746,21 +1746,21 @@
    "channel_id": "UCMm3HX0VlUfM_UzU1j-w-BQ",
    "date": "2025-03-24",
    "seconds": 10453,
-   "views": 1699867,
-   "likes": 35671,
+   "views": 1700648,
+   "likes": 35677,
    "comments": 924,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1699867
+     "v": 1700648
     }
    ],
    "subs": 212000,
    "sig": {
     "age_days": 646,
-    "views_per_day": 2631,
+    "views_per_day": 2633,
     "recent_per_day": null,
     "engagement": 0.0215,
     "subs": 212000,
@@ -1774,21 +1774,21 @@
    "channel_id": "UCJ1424bmoHuSZIH8aXvvpww",
    "date": "2026-06-02",
    "seconds": 757,
-   "views": 1619934,
-   "likes": 45346,
+   "views": 1623808,
+   "likes": 45429,
    "comments": 1139,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1619934
+     "v": 1623808
     }
    ],
    "subs": 149000,
    "sig": {
     "age_days": 211,
-    "views_per_day": 7677,
+    "views_per_day": 7696,
     "recent_per_day": null,
     "engagement": 0.0287,
     "subs": 149000,
@@ -1802,15 +1802,15 @@
    "channel_id": "UCXRSNxnGdfXAKmlucGIdQ2Q",
    "date": "2025-02-23",
    "seconds": 11492,
-   "views": 1551307,
-   "likes": 48299,
+   "views": 1551453,
+   "likes": 48302,
    "comments": 1678,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1551307
+     "v": 1551453
     }
    ],
    "subs": 248000,
@@ -1830,7 +1830,7 @@
    "channel_id": "UCim0ZIz8SAQGPvg4mJHG3JA",
    "date": "2026-02-10",
    "seconds": 33,
-   "views": 1491164,
+   "views": 1491310,
    "likes": 21887,
    "comments": 90,
    "query": "manipulation tactics",
@@ -1838,7 +1838,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1491164
+     "v": 1491310
     }
    ],
    "subs": 5370000,
@@ -1858,21 +1858,21 @@
    "channel_id": "UC8gdRHRSvjS6qParAfjHN_w",
    "date": "2025-08-07",
    "seconds": 59,
-   "views": 1384307,
-   "likes": 90836,
+   "views": 1384448,
+   "likes": 90841,
    "comments": 1053,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1384307
+     "v": 1384448
     }
    ],
    "subs": 462000,
    "sig": {
     "age_days": 510,
-    "views_per_day": 2714,
+    "views_per_day": 2715,
     "recent_per_day": null,
     "engagement": 0.0664,
     "subs": 462000,
@@ -1886,7 +1886,7 @@
    "channel_id": "UCuOp2lfVTqSuqXABtMSPByg",
    "date": "2025-01-05",
    "seconds": 57,
-   "views": 1306986,
+   "views": 1307088,
    "likes": 91167,
    "comments": 1546,
    "query": "manipulation tactics",
@@ -1894,7 +1894,7 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1306986
+     "v": 1307088
     }
    ],
    "subs": 90700,
@@ -1908,59 +1908,59 @@
    }
   },
   {
-   "url": "https://www.youtube.com/watch?v=nYZ9D76AnfE",
-   "title": "كشف أساليب التلاعب الغير أخلاقية في 15 دقيقة",
-   "creator": "Bendia",
-   "channel_id": "UCvRXYkB-LLJvYv4rX2Ssmww",
-   "date": "2026-08-19",
-   "seconds": 855,
-   "views": 1269886,
-   "likes": 22548,
-   "comments": 608,
-   "query": "manipulation tactics",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 1269886
-    }
-   ],
-   "subs": 1400000,
-   "sig": {
-    "age_days": 133,
-    "views_per_day": 9548,
-    "recent_per_day": null,
-    "engagement": 0.0182,
-    "subs": 1400000,
-    "views_per_sub": 0.9
-   }
-  },
-  {
    "url": "https://www.youtube.com/watch?v=yj6tKoFGe48",
    "title": "When the Victim Becomes the Villain",
    "creator": "Summarybysamir",
    "channel_id": "UChMRalxN3MYs-T8IUxE6FBQ",
    "date": "2026-12-27",
    "seconds": 86,
-   "views": 1300829,
-   "likes": 36904,
-   "comments": 746,
+   "views": 1339836,
+   "likes": 37961,
+   "comments": 767,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1300829
+     "v": 1339836
     }
    ],
-   "subs": 61000,
+   "subs": 61400,
    "sig": {
     "age_days": 3,
-    "views_per_day": 433610,
+    "views_per_day": 446612,
     "recent_per_day": null,
     "engagement": 0.0289,
-    "subs": 61000,
-    "views_per_sub": 21.3
+    "subs": 61400,
+    "views_per_sub": 21.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nYZ9D76AnfE",
+   "title": "كشف أساليب التلاعب الغير أخلاقية في 15 دقيقة",
+   "creator": "Bendia",
+   "channel_id": "UCvRXYkB-LLJvYv4rX2Ssmww",
+   "date": "2026-08-19",
+   "seconds": 855,
+   "views": 1270586,
+   "likes": 22551,
+   "comments": 607,
+   "query": "manipulation tactics",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1270586
+    }
+   ],
+   "subs": 1400000,
+   "sig": {
+    "age_days": 133,
+    "views_per_day": 9553,
+    "recent_per_day": null,
+    "engagement": 0.0182,
+    "subs": 1400000,
+    "views_per_sub": 0.9
    }
   },
   {
@@ -1970,15 +1970,15 @@
    "channel_id": "UCeir7Wbzzfg43c1eL7PSa3g",
    "date": "2025-03-17",
    "seconds": 33,
-   "views": 1186470,
-   "likes": 43782,
+   "views": 1186577,
+   "likes": 43786,
    "comments": 1873,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1186470
+     "v": 1186577
     }
    ],
    "subs": 1700000,
@@ -1998,21 +1998,21 @@
    "channel_id": "UCMm3HX0VlUfM_UzU1j-w-BQ",
    "date": "2025-06-01",
    "seconds": 10935,
-   "views": 1138620,
-   "likes": 29563,
+   "views": 1138926,
+   "likes": 29570,
    "comments": 873,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1138620
+     "v": 1138926
     }
    ],
    "subs": 212000,
    "sig": {
     "age_days": 577,
-    "views_per_day": 1973,
+    "views_per_day": 1974,
     "recent_per_day": null,
     "engagement": 0.0267,
     "subs": 212000,
@@ -2026,7 +2026,7 @@
    "channel_id": "UCZfTWLrTkaoZoSx5fkrAPJA",
    "date": "2026-03-17",
    "seconds": 963,
-   "views": 1061422,
+   "views": 1061504,
    "likes": 51337,
    "comments": 3504,
    "query": "manipulation tactics",
@@ -2034,13 +2034,13 @@
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1061422
+     "v": 1061504
     }
    ],
    "subs": 5970000,
    "sig": {
     "age_days": 288,
-    "views_per_day": 3685,
+    "views_per_day": 3686,
     "recent_per_day": null,
     "engagement": 0.0517,
     "subs": 5970000,
@@ -2054,15 +2054,15 @@
    "channel_id": "UCBWXHMMzHUIFzRdl2fD8qXg",
    "date": "2025-02-19",
    "seconds": 823,
-   "views": 1047396,
-   "likes": 47140,
+   "views": 1047539,
+   "likes": 47139,
    "comments": 1136,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 1047396
+     "v": 1047539
     }
    ],
    "subs": 486000,
@@ -2117,6 +2117,50 @@
    "seen": "2026-12-28"
   },
   {
+   "url": "https://www.youtube.com/watch?v=HZF-30Hghxs",
+   "title": "Make Them Miss You! 🔥 #shorts #DarkPsychology #MindGames",
+   "creator": "MINDCONTROLFX",
+   "channel_id": "UC9Aa-Bw4YhHM6566bDYmFJg",
+   "date": "2026-12-07",
+   "seconds": 69,
+   "views": 702644,
+   "likes": 0,
+   "comments": 31
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=lLJ59GQbDT8",
+   "title": "5 Rules To Build Unshakable Confidence. 💀",
+   "creator": "MindTheory ",
+   "channel_id": "UCo3gfrzNZdtZ01KBdvW4q7A",
+   "date": "2026-12-15",
+   "seconds": 75,
+   "views": 500942,
+   "likes": 28727,
+   "comments": 477
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wrW7r0pZuEA",
+   "title": "Art Of Ignoring People! Most Ruthless Power | Chase Hughes & Robert Greene Dark Psychology Tricks",
+   "creator": "Mind play",
+   "channel_id": "UC9NfE6tmKjmnSr9e_X2tMgw",
+   "date": "2026-12-01",
+   "seconds": 2281,
+   "views": 467402,
+   "likes": 3784,
+   "comments": 60
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ENbmmj4iyHY",
+   "title": "3 tips se apne school mein 100000x aura banao 🔥",
+   "creator": "Akash NoxMind",
+   "channel_id": "UCj6ymcgHkWakZmZqyiaJ-MQ",
+   "date": "2026-12-15",
+   "seconds": 23,
+   "views": 418261,
+   "likes": 0,
+   "comments": 267
+  },
+  {
    "url": "https://www.youtube.com/watch?v=SR_O-vsh44Y",
    "title": "Jordan Peterson Exposes the Dark Side of Machiavellians🧠#JordanPeterson #Machiavellian#Manipulation",
    "creator": "Ultravix",
@@ -2128,15 +2172,59 @@
    "comments": 433
   },
   {
+   "url": "https://www.youtube.com/watch?v=aPeYU8G7eLY",
+   "title": "3 Psychology Tricks To Build Aura 🥶#Psychology#DarkPsychology #Aura #MindGames #Confidence",
+   "creator": "MINDSPARK💡",
+   "channel_id": "UCl6Pmg6ddMiYHzOtTJAAEsw",
+   "date": "2026-12-27",
+   "seconds": 58,
+   "views": 297863,
+   "likes": 10662,
+   "comments": 2022
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=lFUzV_z6_Ao",
+   "title": "3 Eye Contact Psychology Tricks to Impress Anyone 👀",
+   "creator": "JunoonX",
+   "channel_id": "UCz90WuH9oja4xy4OWZpBa4Q",
+   "date": "2026-12-13",
+   "seconds": 48,
+   "views": 285372,
+   "likes": 5644,
+   "comments": 17
+  },
+  {
    "url": "https://www.youtube.com/watch?v=GbUD0rqaAPs",
    "title": "5 Psychology Tricks That Make Manipulators Back Off Instantly",
    "creator": "Abhasa - Mental Health",
    "channel_id": "UC8TikOjFoYElzb8ILaXTyfg",
    "date": "2026-12-22",
    "seconds": 108,
-   "views": 261759,
-   "likes": 8089,
-   "comments": 63
+   "views": 269534,
+   "likes": 8282,
+   "comments": 64
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wHZY8sGBM3k",
+   "title": "«3 Dark Psychology Tricks That Feel Illegal to Know 🧠",
+   "creator": "Dark Mind Files",
+   "channel_id": "UCb8nJR5_u-Pp7iKNYxZqNww",
+   "date": "2026-12-25",
+   "seconds": 42,
+   "views": 265557,
+   "likes": 5768,
+   "comments": 58
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mV1ZF4scby8",
+   "title": "How To Read People Like Patrick Jane ☠️ (It Feels Illegal)",
+   "creator": "Kodxod",
+   "channel_id": "UCieOd4DSVKCI-JgfjSztBHA",
+   "date": "2026-12-03",
+   "seconds": 567,
+   "views": 255681,
+   "likes": 6292,
+   "comments": 192
   },
   {
    "url": "https://www.youtube.com/watch?v=4N2KN4x1Fx0",
@@ -2148,6 +2236,17 @@
    "views": 249781,
    "likes": 16743,
    "comments": 417
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=r2fai3LjaxE",
+   "title": "Teachers Always Target You? 😳 3 Mind Tricks to Stay Calm #StudentPsychology #SchoolLife",
+   "creator": "Chatting Mindset ",
+   "channel_id": "UCEWfwo30fboobgKUM1OiuJg",
+   "date": "2026-12-22",
+   "seconds": 53,
+   "views": 247842,
+   "likes": 4683,
+   "comments": 282
   },
   {
    "url": "https://www.youtube.com/watch?v=zZcNIQQdzyQ",

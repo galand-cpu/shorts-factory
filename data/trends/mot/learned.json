@@ -14,38 +14,38 @@
  ],
  "why": [
   {
-   "what": "Breakouts incorporate specific large statistical quantities right in their opening text hooks.",
-   "why": "Exact high numbers create an immediate cognitive gap and intense curiosity, forcing the viewer to pause and calculate the grand scale.",
-   "apply": "Begin scripts with surprising quantitative metrics about human history, time elapsed, or cumulative odds instead of vague philosophical statements.",
+   "what": "Incorporating specific numerical values in the opening line.",
+   "why": "Precision triggers curiosity and creates a perceived factual authority that generic statements lack.",
+   "apply": "Use exact statistics or counts to quantify the difficulty of a goal or the rarity of a mindset.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Breakout captions feature a noticeably higher median word count compared to ordinary posts.",
-   "why": "Slightly longer text setups provide essential context and emotional priming before the animation even registers, driving higher initial algorithmic retention.",
-   "apply": "Draft slightly more descriptive and contextualizing introductory text overlays rather than ultra-short punchlines.",
-   "kind": "format",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "A significant share of breakout posts are published specifically on Mondays.",
-   "why": "Audiences actively seek motivation, discipline, and personal reset content at the very start of the work week when aspiration is highest.",
-   "apply": "Schedule our strongest resilience and discipline concepts specifically for Monday morning publication slots.",
-   "kind": "timing",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Top-performing hooks leverage existential framing regarding shared human origin and vast ancestry.",
-   "why": "Placing the individual viewer inside a vast generational lineage triggers deep feelings of belonging, purpose, and emotional weight.",
-   "apply": "Frame personal self-improvement topics around long-term legacy, generational continuity, and collective human struggle.",
+   "what": "Using evocative language that describes a visceral feeling rather than a motivational cliché.",
+   "why": "Emotional resonance is stronger when it addresses a felt experience (like weight or pressure) rather than an abstract concept (like success).",
+   "apply": "Describe the internal sensation of struggle or resilience instead of using standard self-improvement terminology.",
    "kind": "emotion",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Breakout opening lines prompt direct interpersonal connection and mutual acknowledgment.",
-   "why": "Directing the audience to think about specific peers activates social accountability and drives share behavior through tagging loops.",
-   "apply": "Construct scenarios that make the viewer immediately think of a specific partner, mentor, or rival in their own life.",
-   "kind": "topic",
+   "what": "Directing viewers to tag others based on a specific, supportive role they played.",
+   "why": "It leverages social gratitude and relational bonds, turning a passive view into an active social connection.",
+   "apply": "Create prompts that ask viewers to identify and tag a specific person who helped them maintain their consistency or discipline.",
+   "kind": "story",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Framing the content as a guide or a demonstration of a specific process.",
+   "why": "The 'how-to' structure promises utility or a surprising perspective on a simple action, increasing the click-through rate.",
+   "apply": "Present a mental shift or a habit-building technique as a step-by-step instructional guide.",
+   "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Concentrating high-impact releases at the start of the work week.",
+   "why": "Aligns with the psychological 'fresh start' effect where users are most primed for discipline and self-improvement content.",
+   "apply": "Schedule the most potent resilience and motivation films for Monday publication.",
+   "kind": "timing",
    "label": "AI ESTIMATE from captions + numbers"
   }
  ],
