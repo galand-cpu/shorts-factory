@@ -1,0 +1,49 @@
+{
+  "job_id": "2026-12-30-1003-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "01CF35",
+  "created": "2026-12-30T10:03:26",
+  "given_script": true,
+  "ideaId": "story-did-your-question-just-rewrite-your-memory",
+  "updated": "2026-12-30T10:17:47",
+  "title": "Did Your Question Just Rewrite Your Memory?",
+  "summary": "A viewer takes a quick memory quiz in an elevator, demonstrating how a subtle wording change creates a false memory of a blue car.",
+  "sources": [
+    "Loftus & Palmer (1974)"
+  ],
+  "slug": "did-your-question-just-rewrite-your-memory",
+  "voice_engine": "qwen",
+  "shots": 10,
+  "shot_change": 38.7,
+  "kind": "story",
+  "plot": "A viewer takes a quick memory quiz in an elevator, demonstrating how a subtle wording change creates a false memory of a blue car.",
+  "duration_s": 34.5,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.6,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.5
+    }
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "EG12-vVVCWQ",
+  "youtube_url": "https://youtube.com/shorts/EG12-vVVCWQ",
+  "privacy": "private",
+  "publish_at": "2026-12-31T12:00:00Z",
+  "ig_due": "2026-12-31T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-31T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52773637442"
+}

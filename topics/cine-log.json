@@ -4028,5 +4028,32 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "ntm",
+"slug": "did-your-question-just-rewrite-your-memory",
+"cam": [
+"crane_down",
+"tilt_up",
+"push_detail",
+"truck",
+"push_detail",
+"truck",
+"push_detail",
+"drift",
+"pull_reveal",
+"truck"
+],
+"tr": [
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"dissolve",
+"slide"
+]
 }
 ]
