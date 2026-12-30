@@ -468,5 +468,125 @@
   "pillar": "relationships",
   "form": "short long",
   "source": "ai research 2026-12-27"
+ },
+ {
+  "id": "why-do-we-crave-spicy-food",
+  "title": "Why do we crave spicy food?",
+  "angle": "The viewer will understand the psychological and physiological mechanism of benign masochism and thrill-seeking through taste.",
+  "facts": [
+   "Eating spicy food triggers a response from pain receptors in the mouth, releasing endorphins and dopamine (University of Pennsylvania, 2013).",
+   "The psychological phenomenon of 'benign masochism' explains how humans learn to enjoy safely experienced negative stimuli (Paul Rozin, 2013)."
+  ],
+  "pillar": "emotions",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "what-happens-in-your-brain-when-you-hear-your-name",
+  "title": "What happens in your brain when you hear your name?",
+  "angle": "The viewer will discover how the brain's default mode network instantly prioritizes self-relevant information even in a loud room.",
+  "facts": [
+   "The cocktail party effect demonstrates the human brain's ability to focus on a single voice while filtering out others, yet immediately snap to attention upon hearing one's own name (Colin Cherry, 1953).",
+   "Hearing one's own name activates specific regions of the left hemisphere, including the middle frontal cortex and superior temporal cortex (University of Sheffield, 2006)."
+  ],
+  "pillar": "memory and the brain",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "4-signs-that-your-partner-is-pulling-away",
+  "title": "4 signs that your partner is pulling away",
+  "angle": "The viewer will learn the subtle behavioral indicators of emotional detachment in romantic relationships.",
+  "facts": [
+   "A sudden reduction in the use of plural pronouns like 'we' and 'us' in favor of 'I' and 'me' is a linguistic predictor of impending relationship dissolution (Pennebaker, 2010).",
+   "Gottman's research shows that stonewalling and a lack of micro-expressions of positive affect during conflict strongly predict emotional disengagement (The Gottman Institute)."
+  ],
+  "pillar": "relationships",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "the-psychology-of-boredom",
+  "title": "The psychology of boredom",
+  "angle": "The viewer will understand why boredom is an evolutionary alarm system designed to push us toward novelty and meaningful pursuits.",
+  "facts": [
+   "Boredom is associated with a state of low arousal and dissatisfaction, driven by the brain's failure to successfully engage its attention networks (University of Waterloo, 2012).",
+   "Experiencing short bouts of boredom has been shown to significantly increase creative problem-solving and divergent thinking capacities (University of Central Lancashire, 2013)."
+  ],
+  "pillar": "emotions",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "why-waiting-in-line-feels-longer-than-it-is",
+  "title": "Why waiting in line feels longer than it is",
+  "angle": "The viewer will learn how perceived wait time is heavily influenced by cognitive occupation and environmental design.",
+  "facts": [
+   "Occupied time always feels shorter than unoccupied time, which is why mirrors were installed near elevators to give people something to do (David Maister, 1985).",
+   "Uncertain waits are perceived as significantly longer than known, finite waits due to the anxiety load placed on the cognitive processing system (Operations Research, 1999)."
+  ],
+  "pillar": "decisions",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "myth-vs-fact-can-smells-trigger-lost-memories",
+  "title": "Myth vs fact: Can smells trigger lost memories?",
+  "angle": "The viewer will discover the unique neurological pathway connecting olfactory bulbs directly to the emotional and memory centers of the brain.",
+  "facts": [
+   "Unlike other senses that route through the thalamus first, olfactory signals go directly to the amygdala and hippocampus, making scent-evoked memories uniquely vivid and emotional (Brown University, 2014).",
+   "Odors are more effective at triggering autobiographical memories from early childhood than verbal or visual cues (Proustian phenomenon, Harvard University)."
+  ],
+  "pillar": "memory and the brain",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "the-hidden-reason-you-keep-buying-things-on-sale",
+  "title": "The hidden reason you keep buying things on sale",
+  "angle": "The viewer will understand how transactional utility and the illusion of saving money override rational purchasing decisions.",
+  "facts": [
+   "The pain of paying is significantly reduced when a purchase is framed as a discount, activating the brain's reward circuitry more intensely than the utility of the item itself (MIT, 2008).",
+   "Anchor pricing tricks consumers into perceiving a discounted price as a relative gain, even if the absolute price remains higher than market value (Kahneman and Tversky, 1979)."
+  ],
+  "pillar": "decisions",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "why-do-we-root-for-the-underdog",
+  "title": "Why do we root for the underdogs?",
+  "angle": "The viewer will uncover the empathy-driven psychological biases that make us naturally favor those with a statistical disadvantage.",
+  "facts": [
+   "People naturally empathize more with individuals or teams facing overwhelming odds because of perceived fairness and the narrative appeal of transformation (Journal of Consumer Research, 2015).",
+   "Supporting an underdog activates the brain's reward pathways when they succeed, mimicking the neurological response to personal victory (National Institutes of Health, 2011)."
+  ],
+  "pillar": "social life",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "why-first-impressions-stick-even-when-they-are-wro",
+  "title": "Why first impressions stick even when they are wrong",
+  "angle": "The viewer will grasp the mechanics of the primacy effect and cognitive confirmation bias in interpersonal evaluations.",
+  "facts": [
+   "The primacy effect causes individuals to weigh information learned early in a sequence much more heavily than information received later (Asch, 1946).",
+   "Once a first impression is formed, confirmation bias leads people to actively notice and remember traits that confirm that initial judgment while ignoring contradictory evidence (Wason, 1960)."
+  ],
+  "pillar": "attraction",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
+ },
+ {
+  "id": "what-happens-in-your-brain-when-you-make-a-habit-a",
+  "title": "What happens in your brain when you make a habit automatic",
+  "angle": "The viewer will learn how behavioral routines shift from conscious prefrontal cortex control to the basal ganglia for effortless execution.",
+  "facts": [
+   "When a behavior becomes automatic, neural activation shifts away from the goal-directed prefrontal cortex to the habit-executing basal ganglia (Duke University, 2002).",
+   "Chunking allows the brain to recode a sequence of complex actions into a single automatic routine, drastically reducing cognitive load (Graybiel, 2008)."
+  ],
+  "pillar": "habits",
+  "form": "short long",
+  "source": "ai research 2026-12-30"
  }
 ]
