@@ -1,0 +1,49 @@
+{
+  "job_id": "2026-12-30-0056-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "0C537C",
+  "created": "2026-12-30T00:56:37",
+  "given_script": true,
+  "ideaId": "story-why-spilling-coffee-makes-you-likable",
+  "updated": "2026-12-30T01:24:58",
+  "title": "Why Spilling Coffee Makes You Likable",
+  "summary": "A narrator explains how a small blunder by a competent person increases likability by making them feel human, using a nature documentary style.",
+  "sources": [
+    "Aronson, Willerman & Floyd 1966"
+  ],
+  "slug": "why-spilling-coffee-makes-you-likable",
+  "voice_engine": "qwen",
+  "shots": 11,
+  "shot_change": 35.5,
+  "kind": "story",
+  "plot": "A narrator explains how a small blunder by a competent person increases likability by making them feel human, using a nature documentary style.",
+  "duration_s": 53.2,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.1,
+    "scores": {
+      "audio": 10,
+      "pacing": 7,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.5
+    }
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "HlRjmR1d1o0",
+  "youtube_url": "https://youtube.com/shorts/HlRjmR1d1o0",
+  "privacy": "private",
+  "publish_at": "2026-12-30T12:00:00Z",
+  "ig_due": "2026-12-30T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-30T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52687561092"
+}

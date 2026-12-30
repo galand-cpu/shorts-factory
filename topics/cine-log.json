@@ -3778,34 +3778,32 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "the-future-of-heavy-lifting",
+"brand": "ntm",
+"slug": "why-spilling-coffee-makes-you-likable",
 "cam": [
-"crane_down",
-"zoom_in",
-"orbit",
-"zoom_in",
-"orbit",
-"zoom_in",
-"orbit",
-"zoom_in",
-"crash",
-"zoom_in",
 "pull_reveal",
-"dolly_out"
+"orbit",
+"push_detail",
+"handheld",
+"orbit",
+"push_detail",
+"orbit",
+"push_detail",
+"pan",
+"dolly_out",
+"pan"
 ],
 "tr": [
+"cut",
+"cut",
+"cut",
+"cut",
+"cut",
+"cut",
 "wipe",
-"zoom",
-"wipe",
-"zoom",
-"wipe",
-"zoom",
-"wipe",
-"flash",
-"zoom",
+"cut",
 "dissolve",
-"zoom"
+"cut"
 ]
 }
 ]

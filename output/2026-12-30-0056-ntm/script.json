@@ -1,0 +1,359 @@
+{
+  "title": "Why Spilling Coffee Makes You Likable",
+  "description": "Competence builds respect, but a tiny mistake builds connection. Learn the Pratfall Effect and why being perfect keeps you distant.",
+  "tags": [
+    "psychology",
+    "pratfall effect",
+    "social skills",
+    "notice the mind",
+    "human connection"
+  ],
+  "hook": "Perfection is a warning sign.",
+  "plot": "A narrator explains how a small blunder by a competent person increases likability by making them feel human, using a nature documentary style.",
+  "people": {
+    "a": {
+      "name": "Rin",
+      "voice": "ntm_her",
+      "hair": "bun",
+      "hair_color": 2,
+      "skin": 3,
+      "top": "blue",
+      "beard": false
+    },
+    "b": {
+      "name": "Kai",
+      "voice": "ntm_him",
+      "hair": "short",
+      "hair_color": 1,
+      "skin": 2,
+      "top": "green"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "You hide every tiny flaw so nobody thinks you are incompetent.",
+      "how": "dry, challenging",
+      "pause": 0.6,
+      "view": "solo",
+      "items": [],
+      "big": "No Errors",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "coffee",
+      "typing": false,
+      "faces": {
+        "a": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Observe the pristine expert solve every hard task with total robotic ease.",
+      "how": "nature doc, calm",
+      "pause": 0.2,
+      "view": "wild",
+      "items": [
+        "flawless"
+      ],
+      "big": "The Specimen",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "book",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "You assume everyone admires them, but watch how nobody wants to sit close.",
+      "how": "matter of fact",
+      "pause": 0.4,
+      "view": "solo",
+      "items": [
+        "isolated"
+      ],
+      "big": "The Cost",
+      "focus": "b",
+      "place": "cafe",
+      "prop": "coffee",
+      "typing": false,
+      "faces": {
+        "b": "thinking"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "Alert. Perfection makes us look like an expensive toaster.",
+      "how": "panicked, robotic",
+      "pause": 0.1,
+      "view": "brain",
+      "items": [],
+      "big": "Warning",
+      "focus": "a",
+      "hat": "headset",
+      "place": "control",
+      "prop": "phone",
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Then, they trip over their own coffee cup and crash straight into the table.",
+      "how": "warm, explanatory",
+      "pause": 0.3,
+      "view": "wild",
+      "items": [
+        "spill"
+      ],
+      "big": "The Blunder",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "coffee",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "This is the Pratfall Effect. Small blunders instantly boost your likability.",
+      "how": "clear, direct",
+      "pause": 0.2,
+      "view": "title",
+      "items": [
+        "flaw added",
+        "humanized"
+      ],
+      "big": "Pratfall Effect",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "book",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Perfection feels distant and cold. A messy slip proves you are human.",
+      "how": "gentle",
+      "pause": 0.4,
+      "view": "head",
+      "items": [
+        "perfect = far",
+        "flaw = close"
+      ],
+      "big": "The Shift",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "plant",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In a classic study, highly competent people who blundered scored much higher.",
+      "how": "informative",
+      "pause": 0.3,
+      "view": "cards",
+      "items": [
+        "smart expert",
+        "tripped",
+        "liked more"
+      ],
+      "big": "Data",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "trophy",
+      "typing": false,
+      "faces": {
+        "brain": "bored"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "I am flawless and lonely. Pass me the saucer so I can drop it.",
+      "how": "sad, quiet",
+      "pause": 0.6,
+      "view": "brain",
+      "items": [],
+      "big": "Sad Robot",
+      "focus": "a",
+      "hat": "crown",
+      "place": "control",
+      "prop": "cake",
+      "typing": false,
+      "faces": {
+        "brain": "sad"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "So stop hiding your flaws. Let the small mistakes show.",
+      "how": "reassuring",
+      "pause": 0.2,
+      "view": "check",
+      "items": [
+        "ok: small error",
+        "ok: show humanity"
+      ],
+      "big": "Action",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "coffee",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I will trip on purpose and blame the cup.",
+      "how": "determined, silly",
+      "pause": 0.18,
+      "view": "end",
+      "items": [],
+      "big": "Crash",
+      "focus": "a",
+      "place": "cafe",
+      "prop": "coffee",
+      "typing": false,
+      "faces": {}
+    }
+  ],
+  "slug": "why-spilling-coffee-makes-you-likable",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 7,
+    "fix": "Tighten the opening by cutting the nature documentary framing so we get to the coffee shop blunder faster. Add a quick sound effect for the spilled coffee to boost the physical comedy."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 2,
+  "ingredients": {
+    "format": "wild",
+    "lesson": "pratfall",
+    "shape": "SPIRAL: a tiny event, the brain makes it bigger and bigger, then the boring truth.",
+    "opener": "start with the exact thought in the viewer's head, in quotes",
+    "cast": "neighbours",
+    "place": "cafe"
+  },
+  "lesson": {
+    "id": "pratfall",
+    "name": "The pratfall effect",
+    "fact": "A person who seems very competent can become more likable after a small, harmless blunder, because it makes them feel more human.",
+    "source": "Aronson, Willerman & Floyd 1966",
+    "cat": "interpersonal"
+  },
+  "summary": "A narrator explains how a small blunder by a competent person increases likability by making them feel human, using a nature documentary style.",
+  "sources": [
+    "Aronson, Willerman & Floyd 1966"
+  ],
+  "writer_tries": 8,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "pull_reveal",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}
