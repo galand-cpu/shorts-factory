@@ -791,7 +791,7 @@ def make_long_if_due(brand: str) -> None:
         return
     done = sum(1 for p in (ROOT / "output").glob(f"{now.date().isoformat()}-*/job.json")
                if (j := json.loads(p.read_text(encoding="utf-8"))).get("brand") == brand and j.get("form") == "long"
-               and j.get("status") in ("ready", "published"))      # a failed long video is tried again in the next run (bug: it used to count as made)
+               and j.get("status") in ("ready", "published") and not j.get("cancelled"))      # a failed long video is tried again in the next run (bug: it used to count as made)
     hours = LONG_HOUR[brand]
     if done >= len(hours) or now.hour < hours[done] or not time_for_more():      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
         return

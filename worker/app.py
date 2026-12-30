@@ -237,7 +237,7 @@ def auto_today(brand: str = "ntm", max: int = 1):
     from datetime import date, datetime, timezone
     today = date.today().isoformat()
     jobs = [j for j in (pipeline.load_job(p.parent.name) for p in pipeline.OUTPUT.glob(f"{today}-*/job.json")) if j]
-    mine = [j for j in jobs if j.get("brand") == brand and j.get("ideaId") != "local-test"
+    mine = [j for j in jobs if j.get("brand") == brand and j.get("ideaId") != "local-test" and not j.get("cancelled")      # a cancelled video never posts: make another (owner 2026-12-30)
             and j.get("status") in ("queued", "running", "ready", "published")]
     waiting = _scheduled_times(brand, after=datetime.now(timezone.utc))
     return {"done": len(mine) >= max or len(waiting) >= max, "made_today": len(mine), "waiting": len(waiting),
