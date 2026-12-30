@@ -7382,5 +7382,73 @@
 "strangers",
 "you"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-30",
+"title": "Action vs Intention",
+"slug": "action-vs-intention",
+"plot": "bridge film: You have 86400 seconds today. / You place the first piece. / It crumbles away. / You try another. / What will you finish building today?",
+"format": "film",
+"lesson": "build-the-way",
+"shape": "bridge",
+"opener": "dark",
+"cast": "he",
+"place": "bridge",
+"look": {
+"pal": "ember",
+"bg": "forest",
+"fig": "he"
+},
+"words_said": "You have 86400 seconds today. / You place the first piece. / It crumbles away. / You try another. / What will you finish building today?",
+"names": [
+"He"
+],
+"plot_words": [
+"another",
+"away",
+"bridge",
+"building",
+"crumbles",
+"film",
+"finish",
+"first",
+"have",
+"piece",
+"place",
+"seconds",
+"today",
+"try",
+"what",
+"will",
+"you"
+],
+"text_words": [
+"another",
+"away",
+"building",
+"crumbles",
+"finish",
+"first",
+"have",
+"piece",
+"place",
+"seconds",
+"today",
+"try",
+"what",
+"will",
+"you"
+],
+"hook_words": [
+"have",
+"seconds",
+"today",
+"you"
+],
+"title_words": [
+"action",
+"intention"
+]
 }
 ]
