@@ -3776,5 +3776,36 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "cpf",
+"slug": "how-to-store-polyethylene-resin-and-prevent-degradation",
+"cam": [
+"crane_down",
+"crane_up",
+"zoom_in",
+"crash",
+"crane_up",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"crane_up",
+"zoom_in",
+"dolly_out",
+"crane_up"
+],
+"tr": [
+"wipe",
+"cut",
+"smash",
+"wipe",
+"cut",
+"wipe",
+"cut",
+"wipe",
+"cut",
+"dissolve",
+"iris"
+]
 }
 ]
