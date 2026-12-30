@@ -301,11 +301,46 @@ def text(page: str) -> str:
     out = "\nFORMATS BEHIND 1M+ VIEW VIDEOS IN THIS NICHE (public YouTube data, measured " + d["date"] + "):\n- " + "\n- ".join(d["measured"][:9])
     for r in d.get("recipes", [])[:5]:
         out += f"\n* RECIPE ({r['label']}): {r['format']} WHY: {r['why']} HOW WE USE IT: {r['apply']}"
-    return out + ("\nUse these FORMATS with your own idea and words. Never reuse their titles, sentences, characters, footage or music; "
-                  "a title close to one of theirs is rejected.\n")
+    return out + ("\nUse these FORMATS. Never reuse their titles, sentences, characters, footage or music; "
+                  "a title almost the same as one of theirs is rejected.\n") + follow_text(page)
 
 
-def too_close(page: str, title: str, limit: float = 0.6) -> str | None:
+FOLLOW_TOP = 12        # the model video is picked from the niche's 12 most-viewed
+
+
+def model_video(page: str, today: str | None = None) -> dict | None:
+    """Owner 2026-12-30: 'look at what videos with millions of views are doing and copy them but just not 100%'.
+    Picks one of the niche's most-viewed videos (public YouTube data) for the next video to follow, in turn."""
+    from datetime import date, timedelta
+    d = _load(_data() / page / "breakouts.json", {})
+    bar = THRESHOLD.get(page, MILLION)
+    lib = sorted((v for v in d.get("library", []) if v.get("views", 0) >= bar and v.get("title")), key=lambda v: -v["views"])[:FOLLOW_TOP]
+    if not lib:
+        return None
+    global _CALLS
+    from datetime import datetime
+    now = datetime.now()
+    day = date.fromisoformat(today) if today else now.date()
+    _CALLS += 1      # each video in a run gets the next one; the day and hour move the start, so runs differ too
+    return lib[(day.toordinal() * 5 + now.hour + _CALLS) % len(lib)]
+
+
+_CALLS = 0
+
+
+def follow_text(page: str) -> str:
+    v = model_video(page)
+    if not v:
+        return ""
+    return (f"\nFOLLOW THIS MILLION-VIEW VIDEO CLOSELY (owner's instruction): \"{v['title']}\" - {v['views']:,} views, "
+            f"{v.get('seconds') or '?'} s long, by {v.get('creator', 'another creator')}.\n"
+            "Make our video on the SAME topic and the SAME angle, with the same kind of first-second hook, the same order of beats, "
+            "the same kind of ending, and music in the same mood. Keep our own channel's length limits, style and quality rules. "
+            "Facts, topics and formats are free to reuse; their exact words, characters, footage and music are not: research the facts "
+            "again (never invent any), write every sentence yourself, use our own characters and pictures, and give it our own title.\n")
+
+
+def too_close(page: str, title: str, limit: float = 0.8) -> str | None:
     """A library title our title is too close to (word overlap), so a copied title never goes out."""
     d = _load(_data() / page / "breakouts.json", {})
     a = set(re.findall(r"[a-z0-9']+", title.lower())) - {"the", "a", "an", "of", "to", "you", "your", "is", "and", "in", "how", "why", "what"}
