@@ -1,0 +1,51 @@
+name: cancel scheduled videos
+
+# Keeps scheduled (not yet public) videos PRIVATE. Nothing is deleted; public videos are refused.
+# Input: brand:videoId pairs, e.g. "ntm:abc123 acorn:def456". The freed slots are remade by each channel's next run.
+on:
+  workflow_dispatch:
+    inputs:
+      videos: { description: "brand:videoId pairs separated by spaces", required: true }
+
+permissions:
+  contents: write
+
+concurrency: { group: cancel-videos, cancel-in-progress: false }
+
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: Logins to files (masked; never committed)
+        env:
+          WORKER_ENV: ${{ secrets.WORKER_ENV }}
+          YT_CLIENT: ${{ secrets.YT_CLIENT }}
+          YT_TOKEN_CPF: ${{ secrets.YT_TOKEN_CPF }}
+          YT_TOKEN_NTM: ${{ secrets.YT_TOKEN_NTM }}
+          YT_TOKEN_ACORN: ${{ secrets.YT_TOKEN_ACORN }}
+          YT_TOKEN_ORBIT: ${{ secrets.YT_TOKEN_ORBIT }}
+        run: |
+          mkdir -p config/secrets
+          printf '%s\n' "$WORKER_ENV" > config/secrets/worker.env
+          printf '%s' "$YT_CLIENT" > config/secrets/youtube-client.json
+          printf '%s' "$YT_TOKEN_CPF" > config/secrets/youtube-token.json
+          printf '%s' "$YT_TOKEN_NTM" > config/secrets/youtube-token-ntm.json
+          printf '%s' "$YT_TOKEN_ACORN" > config/secrets/youtube-token-acorn.json
+          printf '%s' "$YT_TOKEN_ORBIT" > config/secrets/youtube-token-orbit.json
+      - run: python -m ci.cancel ${{ inputs.videos }}
+        env: { GITHUB_ACTIONS: "true" }
+      - name: Save the records
+        if: always()
+        run: |
+          rm -rf config/secrets
+          git config user.name "factory-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A output acorn/history.json orbit/history.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "cancel scheduled videos (stay private)"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep $((i * 7)); done
+          exit 1

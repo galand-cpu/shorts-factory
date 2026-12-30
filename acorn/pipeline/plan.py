@@ -59,7 +59,7 @@ def history() -> list:
 
 
 def missing(now: datetime | None = None, today: bool | None = None) -> list[int]:
-    done = {h.get("for") for h in history()}
+    done = {h.get("for") for h in history() if h.get("youtube") not in (h.get("cancelled") or [])}      # a cancelled episode's slot is made again
     return [s for s in SLOT_HOUR if key(s, now, today) not in done]
 
 
