@@ -1,0 +1,70 @@
+{
+ "slug": "crash-vs-recovery-vs-flight",
+ "title": "Crash vs Recovery vs Flight",
+ "plot": "kite film: You quit too early. / Exhaustion wins again. / Most people walk away. / The air holds weight. / What made you stay?",
+ "summary": "Crashing is part of learning to fly something.",
+ "description": "A quiet look at how falling down builds the foundation for catching the right draft.\n\nSave this for the day you need it.",
+ "tags": [
+  "resilience",
+  "friction",
+  "patience",
+  "craft",
+  "stamina"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "rose",
+  "bg": "plum",
+  "fig": "she"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You quit too early. / Exhaustion wins again. / Most people walk away. / The air holds weight. / What made you stay?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "kite"
+ },
+ "words": {
+  "open": "You quit too early.",
+  "crash": "Exhaustion wins again.",
+  "again": "Most people walk away.",
+  "wind": "The air holds weight.",
+  "end": "What made you stay?"
+ },
+ "sources": [],
+ "words_said": "You quit too early. / Exhaustion wins again. / Most people walk away. / The air holds weight. / What made you stay?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "crash-and-run",
+  "shape": "kite",
+  "opener": "dark",
+  "cast": "she",
+  "place": "kite",
+  "look": {
+   "pal": "rose",
+   "bg": "plum",
+   "fig": "she"
+  },
+  "words_said": "You quit too early. / Exhaustion wins again. / Most people walk away. / The air holds weight. / What made you stay?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 7,
+  "tension": 8,
+  "reply": 9
+ },
+ "below_a_plus": true
+}

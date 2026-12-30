@@ -1,0 +1,70 @@
+{
+ "slug": "depth-vs-speed",
+ "title": "Depth vs Speed",
+ "plot": "seed film: You spent 365 days on this. / Nobody noticed. / They turned away. / The work is happening where they cannot look. / What are you building?",
+ "summary": "Real progress often grows out of sight first. Not seeing results yet is not the same as nothing happening.",
+ "description": "True progress builds from the bottom up before anything breaks the surface. Keep going when nobody is watching.\n\nSave this for the day you need it.",
+ "tags": [
+  "growth",
+  "patience",
+  "roots",
+  "effort",
+  "time"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "teal",
+  "bg": "navy",
+  "fig": "she"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You spent 365 days on this. / Nobody noticed. / They turned away. / The work is happening where they cannot look. / What are you building?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "seed"
+ },
+ "words": {
+  "open": "You spent 365 days on this.",
+  "none1": "Nobody noticed.",
+  "none2": "They turned away.",
+  "under": "The work is happening where they cannot look.",
+  "end": "What are you building?"
+ },
+ "sources": [],
+ "words_said": "You spent 365 days on this. / Nobody noticed. / They turned away. / The work is happening where they cannot look. / What are you building?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "roots-first",
+  "shape": "seed",
+  "opener": "dark",
+  "cast": "she",
+  "place": "seed",
+  "look": {
+   "pal": "teal",
+   "bg": "navy",
+   "fig": "she"
+  },
+  "words_said": "You spent 365 days on this. / Nobody noticed. / They turned away. / The work is happening where they cannot look. / What are you building?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 7,
+  "turn": 9,
+  "hook": 8,
+  "tension": 9,
+  "reply": 9
+ },
+ "below_a_plus": true
+}
