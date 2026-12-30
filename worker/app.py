@@ -211,6 +211,7 @@ def approve(code: str):
                 "brand": job.get("brand", "cpf"), "ideaId": job.get("ideaId", "")}
     if job.get("status") != "ready":
         raise HTTPException(409, f"video {code} is '{job.get('status')}', not ready")
+    _grade_gate(job)
     script = (pipeline.job_dir(job["job_id"]) / "script.json").read_text(encoding="utf-8")
     import json
     s = json.loads(script)
@@ -276,6 +277,25 @@ def _next_slot(brand: str, slots: list[str], min_hours: float):
     return (now + timedelta(hours=min_hours)).astimezone(timezone.utc).replace(microsecond=0)
 
 
+def _grade_gate(job: dict) -> None:
+    """Owner 2026-12-30: no video goes up below 7/10 on how it looks and sounds, on any channel or route. The factory
+    grades while making; a video that reaches an upload without a passed grade is graded here first, or refused."""
+    ls = job.get("look_sound") or {}
+    if not ls.get("passed"):
+        from worker.learning import av
+        d = pipeline.job_dir(job["job_id"])
+        try:
+            ls = av.inspect(d / "final.mp4", d / "script.json", job.get("brand", "cpf"), d / "av.json")["look_sound"]
+        except Exception as e:  # noqa: BLE001 - a video that cannot be checked is not posted
+            ls = {"passed": False, "summary": f"look and sound NOT GRADED - FAILED: {type(e).__name__}: {str(e)[:200]}"}
+        job["look_sound"] = ls
+        if not ls.get("passed"):
+            job.update(status="rejected", step="look and sound grade", reject_reason=str(ls.get("summary"))[:400])
+        pipeline.save_job(job)
+    if not ls.get("passed"):
+        raise HTTPException(409, f"not uploaded: {ls.get('summary')}")
+
+
 @app.post("/auto/{job_id}/schedule", dependencies=[Depends(auth)])
 def auto_schedule(job_id: str, body: Schedule):
     """Upload a QA-passed video private, scheduled to go public in the next free slot (or `hours` from now)."""
@@ -288,6 +308,7 @@ def auto_schedule(job_id: str, body: Schedule):
         return {k: job.get(k) for k in ("youtube_id", "youtube_url", "privacy", "publish_at", "ideaId", "title")}
     if job.get("status") != "ready":
         raise HTTPException(409, f"job {job_id} is '{job.get('status')}', not ready")
+    _grade_gate(job)
     brand = job.get("brand", "cpf")
     s = json.loads((pipeline.job_dir(job_id) / "script.json").read_text(encoding="utf-8"))
     footer = FOOTER[brand]

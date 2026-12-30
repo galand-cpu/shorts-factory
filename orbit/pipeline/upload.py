@@ -95,6 +95,10 @@ if __name__ == '__main__':
         raise SystemExit(f"not uploaded: QA failed {qa.get('fails')}")
     if min(marks.values()) < A_MIN:
         raise SystemExit(f"not uploaded: the editor's marks {marks} are below {A_MIN}/10")
+    from worker.learning import av      # owner 2026-12-30: nothing goes up without a passed look-and-sound grade
+    ok, why = av.passed_file(ep / 'av.json')
+    if not ok:
+        raise SystemExit(f"not uploaded: {why}")
     from googleapiclient.discovery import build
     yt = build("youtube", "v3", credentials=creds(), cache_discovery=False)
     items = yt.channels().list(part="id", mine=True).execute().get("items", [])
@@ -105,6 +109,9 @@ if __name__ == '__main__':
     meta = {x['kind']: x for x in json.loads((ep / 'shorts.json').read_text()) } if (ep / 'shorts.json').exists() else {}
     for kind, hour in (('game', 12), ('song', 19)):
         f = next(shorts_dir.rglob(f"short-{kind}.mp4"), None)
+        if f and not av.passed_file(f.with_suffix('.av.json'))[0]:
+            print(f"Short {kind} not uploaded: {av.passed_file(f.with_suffix('.av.json'))[1]}")
+            f = None
         if f:
             if not meta:
                 meta = {x['kind']: x for x in json.loads(next(shorts_dir.rglob('shorts.json')).read_text())}

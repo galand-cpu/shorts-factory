@@ -111,6 +111,10 @@ def main(ep: Path, slot: int, for_key: str, only_qa=False, kind="long"):
         raise SystemExit(f"not uploaded: QA failed {q['fails']}")
     if min(marks.values()) < A_MIN or (ed.get("wrong") or "").strip():
         raise SystemExit(f"not uploaded: the editor's marks {marks} are below {A_MIN}/10 or something was flagged wrong")
+    from worker.learning import av      # owner 2026-12-30: nothing goes up without a passed look-and-sound grade
+    ok, why = av.passed_file(ep / ("av-short.json" if kind == "short" else "av.json"))
+    if not ok:
+        raise SystemExit(f"not uploaded: {why}")
     yt = login()
     at = when(for_key, slot, kind)
     status = {"privacyStatus": "private", "publishAt": at, "selfDeclaredMadeForKids": True, "embeddable": True}

@@ -90,10 +90,15 @@ def revert(brand: str, version: int) -> dict:
     return p
 
 
+AIM = ("\nQUALITY TARGET: 7/10 is only the floor - anything below it is thrown away and remade. Do not aim for 7. "
+       "Aim for 11/10: the most surprising, clearest, best-looking and best-sounding video in this niche, one a viewer "
+       "sends to a friend. Every line earns its place; every picture shows exactly what is said.\n")      # owner 2026-12-30: "strive to make 11/10 videos"
+
+
 def text(brand: str) -> str:
-    """The block the writers get."""
+    """The block the writers get: the quality target, then the rules learned daily."""
     p = load(brand)
     if not p["learned"]:
-        return ""
-    return (f"\nCHANNEL PRODUCTION PROFILE v{p['version']} (learned daily from the niche's best videos and our own results):\n"
+        return AIM
+    return AIM + (f"\nCHANNEL PRODUCTION PROFILE v{p['version']} (learned daily from the niche's best videos and our own results):\n"
             + "\n".join(f"- {r['rule']}" for r in p["learned"]) + "\n")
