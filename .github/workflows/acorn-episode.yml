@@ -14,12 +14,14 @@ on:
   workflow_dispatch:
     inputs:
       today: { description: "make today's slots (passed ones post as soon as ready)", type: boolean, default: false }
+      attempt: { description: "remake round (set automatically; stops after 3)", required: false, default: "1" }
   schedule:
     - cron: "40 0 * * *"      # 7:40 PM Toronto: tomorrow's three episodes
     - cron: "10 12 * * *"     # 7:10 AM Toronto: catch up any slot still missing
 
 permissions:
   contents: write
+  actions: write      # lets a failed slot start its own remake run straight away
 
 env:
   KOKORO_MODEL: ${{ github.workspace }}/.kokoro/kokoro-v1.0.onnx
@@ -92,6 +94,11 @@ jobs:
         run: python -m acorn.engine.render ep
       - name: QA
         run: python -m acorn.pipeline.upload ep ${{ matrix.s.slot }} "${{ matrix.s.for }}" --qa
+      - name: Look and sound grade (7/10; a failed episode is not posted, it is remade)
+        timeout-minutes: 25
+        run: |
+          pip install -q opencv-python-headless scenedetect faster-whisper > /dev/null
+          python -m worker.learning.av ep/episode.mp4 ep/script.json acorn ep/av.json
       - name: Short (vertical, cut from this episode)
         id: short
         continue-on-error: true
@@ -139,3 +146,16 @@ jobs:
             git push -q origin HEAD:main && break
             sleep $((RANDOM % 20 + 5))
           done
+
+  remake:
+    # Owner 2026-12-30: "when a video fails it should be remade right away". A slot that failed (writing, render, QA,
+    # look-and-sound grade or upload) starts a new run at once; the plan step picks only the slots still missing.
+    needs: [plan, episode]
+    if: always() && needs.episode.result == 'failure' && (inputs.attempt || '1') != '3'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          NEXT: ${{ (inputs.attempt || '1') == '1' && '2' || '3' }}
+          TODAY: ${{ inputs.today || false }}
+        run: gh workflow run acorn-episode.yml -R "$GITHUB_REPOSITORY" --ref main -f today="$TODAY" -f attempt="$NEXT" && echo "remake round $NEXT started"

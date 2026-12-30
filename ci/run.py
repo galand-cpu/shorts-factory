@@ -647,12 +647,21 @@ def make_story(brand: str, fmt: str = "", ready: dict | None = None) -> dict:
             raise RuntimeError(f"MOT film rejected by the quality check: {str(e)[:400]}")
         log(f"MOT film passed the quality check: {qa}")
     hear(pipeline.job_dir(job["job_id"]) / "final.mp4", ROOT / "output" / job["job_id"] / "earshot.json", brand)
-    learn_from(job, brand)
+    r = learn_from(job, brand)
+    if r and not r["look_sound"]["passed"]:      # owner 2026-12-30: graded on how it looks and sounds; a failed one is not posted, it is remade
+        job = pipeline.load_job(job["job_id"]) or job
+        job.update(status="rejected", step="look and sound grade", reject_reason=r["look_sound"]["summary"][:400])
+        pipeline.save_job(job)
+        if s.get("slug") and fmt != "long" and not ready and not s.get("regraded"):      # the script was fine: back on the pile for ONE more render
+            s["regraded"] = 1
+            (STORY_STOCK / brand).mkdir(parents=True, exist_ok=True)
+            (STORY_STOCK / brand / f"regrade-{s['slug'][:60]}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+        raise RuntimeError(f"{brand} video failed its look and sound grade: {r['look_sound']['summary'][:300]}")
     return job
 
 
-def learn_from(job: dict, brand: str) -> None:
-    """Measure + score the finished video for the daily learning cycle (worker/learning). A report, never a blocker."""
+def learn_from(job: dict, brand: str) -> dict | None:
+    """Measure + score the finished video (worker/learning): the daily learning cycle and the look-and-sound grade."""
     try:
         from worker.learning import av, voice as voice_reg
         d = pipeline.job_dir(job["job_id"])
@@ -660,13 +669,17 @@ def learn_from(job: dict, brand: str) -> None:
         r = av.inspect(d / "final.mp4", d / "script.json", brand, ROOT / "output" / job["job_id"] / "av.json")
         job = pipeline.load_job(job["job_id"]) or job
         job["av"] = {"overall": r["overall"], "scores": r["scores"]}
+        job["look_sound"] = r.get("look_sound")
         if brand in voice_reg.DEFAULTS:
             job["voice_role"] = voice_reg.used(job, brand)
         pipeline.save_job(job)
         log(f"LEARN {brand} ({time.time() - t0:.0f} s): production score {r['overall']}/10 " + ", ".join(f"{k} {v}" for k, v in r["scores"].items())
             + (f"; not measured: {', '.join(r['measured']['missing'])[:200]}" if r["measured"].get("missing") else ""))
-    except Exception as e:  # noqa: BLE001
-        log("learning measurement skipped:", type(e).__name__, str(e)[:200])
+        log(f"GRADE {brand}: {r['look_sound']['summary']}")
+        return r
+    except Exception as e:  # noqa: BLE001 - a broken measuring tool never blocks a video; it is reported
+        log("learning measurement skipped (video not graded):", type(e).__name__, str(e)[:200])
+        return None
 
 
 def story_turn(brand: str) -> bool:
@@ -715,6 +728,10 @@ def time_for_more() -> bool:
     return (time.time() - START) / 60 < NEW_WORK_MINUTES
 
 
+REMAKES = 3            # extra tries per run when a video fails (was 1)
+REMAKE_PAUSE_S = 90
+
+
 def produce_shorts(brand: str) -> int:
     """This run's Shorts for one channel. A failed or 7/10-rejected try gets one more go in the same run, so a single
     bad draw doesn't cost the day's post. The quality bar itself never changes."""
@@ -722,10 +739,13 @@ def produce_shorts(brand: str) -> int:
     if n == 2:
         log(f"{brand.upper()}: behind today ({shorts_owed(brand)} Shorts owed, {runs_left_today()} runs left) - making up to 2 this run")
     made = tries = 0
-    while made < n and tries < n + 1 and time_for_more():
+    while made < n and tries < n + REMAKES and time_for_more():      # owner 2026-12-30: a failed video is remade right away, in this run
         tries += 1
         if produce_story(brand):
             made += 1
+        elif made < n and tries < n + REMAKES and time_for_more():
+            log(f"{brand.upper()}: remaking right away (try {tries + 1} of {n + REMAKES})")
+            time.sleep(REMAKE_PAUSE_S)      # a short pause lets a busy free AI recover
     return made
 
 
@@ -782,6 +802,9 @@ def produce_explain(brand: str) -> None:
         produce_shorts(brand)
 
 
+LONG_TRIES = 2         # a long video takes the most time; the next run tries again if both fail
+
+
 def make_long_if_due(brand: str) -> None:
     from datetime import datetime
     f = ROOT / "brand" / "story" / "longform.json"
@@ -795,13 +818,19 @@ def make_long_if_due(brand: str) -> None:
     hours = LONG_HOUR[brand]
     if done >= len(hours) or now.hour < hours[done] or not time_for_more():      # first run at or after the hour (a run reached the channel at 5:28 and skipped 4 AM's long video)
         return
-    try:
-        job = make_story(brand, "long")
-        res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": LONG_SLOT[brand], "min_hours": 3})
-        keep_media(job["job_id"])
-        log(f"{brand.upper()}: long video scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
-    except Exception as e:  # noqa: BLE001
-        log(f"{brand.upper()} long video not made:", str(e)[:500])
+    for t in range(1, LONG_TRIES + 1):      # owner 2026-12-30: a failed long video is remade right away, in this run
+        try:
+            job = make_story(brand, "long")
+            res = api("POST", f"/auto/{job['job_id']}/schedule", json={"slots": LONG_SLOT[brand], "min_hours": 3})
+            keep_media(job["job_id"])
+            log(f"{brand.upper()}: long video scheduled {res.get('youtube_id')} for {res.get('publish_at')}")
+            return
+        except Exception as e:  # noqa: BLE001
+            log(f"{brand.upper()} long video not made (try {t} of {LONG_TRIES}):", str(e)[:500])
+        if t == LONG_TRIES or not time_for_more():
+            return
+        log(f"{brand.upper()}: remaking the long video right away")
+        time.sleep(REMAKE_PAUSE_S)
 
 
 def produce_story(brand: str) -> bool:

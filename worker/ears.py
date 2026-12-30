@@ -18,10 +18,11 @@ BAD = ["a muffled or distorted voice", "loud music drowning out the speech", "a 
 
 
 def ready() -> bool:
+    """Checked in a FRESH Python: installing earshot mid-run replaces numpy under the running factory process, and any
+    import there afterwards mixes two numpy versions (bug 2026-12-30: "cannot import name 'NDArray' from
+    numpy._typing._array_like" on every video)."""
     try:
-        import earshot  # noqa: F401
-        import torch  # noqa: F401
-        return True
+        return subprocess.run([sys.executable, "-c", "import earshot, torch"], capture_output=True, timeout=300).returncode == 0
     except Exception:  # noqa: BLE001
         return False
 
@@ -42,8 +43,6 @@ def ensure() -> bool:
     except Exception as e:  # noqa: BLE001
         print("earshot install failed:", type(e).__name__, str(e)[:200], flush=True)
         return False
-    import importlib
-    importlib.invalidate_caches()
     return ready()
 
 
@@ -56,8 +55,22 @@ def _dur(video: Path) -> float:
 
 
 def listen(video: Path, out: Path | None = None) -> dict:
+    """Runs the listening in its own fresh Python process (see ready()), so it never sees the factory's numpy."""
     if not ensure():
         return {"summary": "earshot is not installed here"}
+    tmp = Path(out) if out else Path(video).with_suffix(".earshot.json")
+    tmp.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        p = subprocess.run([sys.executable, "-m", "worker.ears", str(video), str(tmp)], capture_output=True, text=True, timeout=1800,
+                           cwd=str(Path(__file__).resolve().parents[1]))
+        if tmp.exists():
+            return json.loads(tmp.read_text(encoding="utf-8"))
+        return {"summary": f"listening failed: {(p.stderr or p.stdout).strip()[-300:]}"}
+    except Exception as e:  # noqa: BLE001
+        return {"summary": f"listening failed: {type(e).__name__}: {str(e)[:200]}"}
+
+
+def _listen_here(video: Path, out: Path | None = None) -> dict:
     import earshot
     from earshot.match import match
     video, dur = Path(video), _dur(Path(video))
@@ -76,3 +89,7 @@ def listen(video: Path, out: Path | None = None) -> dict:
     if out:
         out.write_text(json.dumps(res, indent=1, default=str), encoding="utf-8")
     return res
+
+
+if __name__ == "__main__":      # python -m worker.ears <video> <out.json>  (the fresh process listen() starts)
+    _listen_here(Path(sys.argv[1]), Path(sys.argv[2]))
