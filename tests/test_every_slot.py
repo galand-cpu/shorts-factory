@@ -57,14 +57,15 @@ def catch_up_only_when_behind():
 def retry_after_a_rejected_try():
     calls = []
     old = R.produce_story, R.shorts_this_run, R.ROOT
+    R.REMAKE_PAUSE_S = 0
     try:
         R.ROOT = fake_root([], {"mot": 3})
         R.shorts_this_run = lambda b, hour=None: 1
         R.produce_story = lambda b: calls.append(b) or len(calls) > 1     # first try rejected, second passes
         assert R.produce_shorts("mot") == 1 and len(calls) == 2
         calls.clear()
-        R.produce_story = lambda b: calls.append(b) or False              # every try fails: stops after one extra go
-        assert R.produce_shorts("mot") == 0 and len(calls) == 2
+        R.produce_story = lambda b: calls.append(b) or False              # every try fails: remade right away, up to 3 extra goes (owner 2026-12-30)
+        assert R.produce_shorts("mot") == 0 and len(calls) == 1 + R.REMAKES
         calls.clear()
         R.shorts_this_run = lambda b, hour=None: 2
         R.produce_story = lambda b: calls.append(b) or True

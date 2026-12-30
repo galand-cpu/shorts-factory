@@ -134,7 +134,8 @@ def score(m: dict, script: dict | None = None, brand: str = "") -> dict:
     """0-10 per dimension, each with its reason. Editor marks come from the 7/10 editors that already approved the
     script (they are not re-invented here); a dimension with no evidence stays None and is left out of the average."""
     s, why = {}, {}
-    ed = (script or {}).get("editor") or {}
+    ed = (script or {}).get("editor")
+    ed = ed if isinstance(ed, dict) else {}      # the explainers store one number here (bug 2026-12-30: 'int' object has no attribute 'get')
     long = (m.get("duration") or 0) > 90
     if "lufs" in m:
         s["audio"] = min(_band(m["lufs"], (-16, -13), (-19, -11)), 10 if m.get("true_peak", -2) <= -1.0 else 6)
@@ -168,11 +169,42 @@ def score(m: dict, script: dict | None = None, brand: str = "") -> dict:
             "no_evidence": sorted(({"audio", "pacing", "visual", "music", "hook", "story", "originality"} | ({"voice"} if brand in VOICED else set())) - set(s))}
 
 
+LOOK_SOUND = ("audio", "visual", "pacing", "music", "voice")      # measured from the finished file; the editor marks are left out
+PASS_MARK = 7.0                                                    # the same 7/10 bar as the editors (owner)
+FAULT_AT = {"audio": 4, "visual": 5, "music": 4, "voice": 4}       # at or below = a real fault, whatever the average
+
+
+def grade(r: dict) -> dict:
+    """Owner 2026-12-30: "i also what the videos to be grade on how they look and sound". Pass = the look-and-sound
+    average is 7/10 or more AND none of: sound far too quiet/loud or clipping, black or washed-out picture, long
+    silent gaps, a voice far too fast or slow. Pacing counts in the average but never fails a video alone (a style
+    choice; the learning engine tunes it). Nothing measured (a tool broke) = not graded, reported, never guessed."""
+    s, why = r.get("scores") or {}, r.get("why") or {}
+    got = {k: s[k] for k in LOOK_SOUND if isinstance(s.get(k), (int, float))}
+    if not got:
+        miss = ", ".join((r.get("measured") or {}).get("missing") or []) or "no measurement"
+        return {"grade": None, "passed": True, "faults": [], "parts": {}, "summary": f"not graded ({miss[:200]})"}
+    g = round(sum(got.values()) / len(got), 1)
+    faults = [f"{k} {got[k]}/10: {why.get(k, '')}" for k, lim in FAULT_AT.items() if k in got and got[k] <= lim]
+    ok = g >= PASS_MARK and not faults
+    return {"grade": g, "passed": ok, "faults": faults, "parts": got,
+            "summary": f"look and sound {g}/10 ({', '.join(f'{k} {v}' for k, v in got.items())})" + ("" if ok else " - FAILED: " + ("; ".join(faults) or f"below {PASS_MARK}/10"))}
+
+
 def inspect(video: Path, script_path: Path | None, brand: str, out: Path) -> dict:
     """Measure + score one finished video and save av.json beside it."""
     m = measure(video, brand)
     sc = json.loads(script_path.read_text(encoding="utf-8")) if script_path and script_path.exists() else {}
     r = {"measured": m, **score(m, sc, brand)}
+    r["look_sound"] = grade(r)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(r, indent=1), encoding="utf-8")
     return r
+
+
+if __name__ == "__main__":      # python -m worker.learning.av <video> <script.json> <brand> <out av.json>  -> exit 1 if the video fails its grade
+    import sys
+    v, sp, b, o = sys.argv[1:5]
+    res = inspect(Path(v), Path(sp), b, Path(o))
+    print(f"GRADE {b}: {res['look_sound']['summary']}", flush=True)
+    sys.exit(0 if res["look_sound"]["passed"] else 1)
