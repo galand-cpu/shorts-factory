@@ -1,0 +1,141 @@
+{
+ "title": "You Can Now Grow Walls Out of Living Mushrooms",
+ "lines": [
+  {
+   "text": "You are staring at a brick grown entirely from mushroom roots.",
+   "view": "title",
+   "items": [
+    "Mushroom Bricks",
+    "leaf"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Fungal threads knit together to form solid walls.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Fungal threads knit together to form"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You can shape them into any form you need.",
+   "view": "lab",
+   "items": [
+    "Shaping the living blocks"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Architectural Science Review noted in 2021 that their strength matches traditional materials.",
+   "view": "scale",
+   "items": [
+    "Fungus",
+    "Concrete",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Nature Sustainability reported in 2022 that growing them uses a fraction of the energy of baked clay.",
+   "view": "stat",
+   "items": [
+    "2022",
+    "Low energy production"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You do not need massive kilns or burning fires.",
+   "view": "icon",
+   "items": [
+    "fire",
+    "No heat needed"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch when rain meets your living home.",
+   "view": "question",
+   "items": [
+    "Will it rot in the rain?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Coatings protect the surface so you stay completely dry.",
+   "view": "city",
+   "items": [
+    "green",
+    "Protected living architecture"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your future house could breathe and heal itself.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "Living in a fungus house"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You are looking at the end of heavy concrete.",
+   "view": "globe",
+   "items": [
+    "Greener cities worldwide"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more ways technology changes your world.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how living mycelium bricks can replace concrete and reduce carbon emissions. Learn how future buildings could be grown from mushrooms.",
+ "tags": [
+  "fungus",
+  "architecture",
+  "concrete",
+  "future",
+  "sustainability",
+  "building"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "synthetic-biology-architecture",
+ "pillar": "future cities",
+ "slug": "you-can-now-grow-walls-out-of-living-mushrooms",
+ "marks": {
+  "hook": 8,
+  "clear": 9,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "synthetic-biology-architecture",
+  "place": "future cities",
+  "opener": "title",
+  "cast": "tmrw"
+ },
+ "people": {}
+}
