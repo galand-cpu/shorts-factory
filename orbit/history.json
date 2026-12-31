@@ -48,5 +48,34 @@
   "publish": {
    "episode": "2026-12-31T15:00:00Z"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Bolt and the Sleeping Seed",
+  "idea": "How seeds grow into plants",
+  "place": "meadow",
+  "lead": [
+   "bolt"
+  ],
+  "guest": "bimble",
+  "gag": "Bolt's scanner keeps mistaking smooth round meadow pebbles for giant sleepy seeds, making comical boing sounds.",
+  "editor": {
+   "story": 8,
+   "fun": 8,
+   "kids": 9,
+   "learn": 9,
+   "characters": 8,
+   "fix": "Ensure Tumble's falls remain purely physical comedy without any dangerous jumping from high surfaces. Keep the science game questions tightly aligned with the allowed visual props."
+  },
+  "youtube": {
+   "episode": "qxCVeCn8FiE",
+   "game": "RJp1ZCbiEqA",
+   "song": "05lpPME3nWw"
+  },
+  "publish": {
+   "episode": "2026-12-31T22:00:00Z",
+   "game": "2027-01-01T17:00:00Z",
+   "song": "2027-01-01T00:00:00Z"
+  }
  }
 ]
