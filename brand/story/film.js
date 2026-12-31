@@ -5,7 +5,8 @@ const F=STORY.film,TX=STORY.texts||[],LK=F.look||{};
 const PALS={gold:['#FFF0C2','#FFC553','#7a4a12','255,185,75','255,230,170'],ember:['#FFE2CF','#FF7A3D','#7a2a0e','255,120,60','255,205,170'],
   teal:['#D8FFF6','#3FE0C5','#0e5a50','70,220,195','200,255,240'],rose:['#FFE3EC','#FF7FA8','#7a2340','255,125,165','255,215,228'],
   ice:['#E6F4FF','#7FC8FF','#1d4a7a','130,195,255','215,238,255'],emerald:['#E4FFD9','#6BE37A','#1f6a2a','110,225,125','215,255,205'],
-  violet:['#F0E6FF','#B58CFF','#4a2a8a','180,140,255','230,215,255']};
+  violet:['#F0E6FF','#B58CFF','#4a2a8a','180,140,255','230,215,255'],
+  mono:['#FFFFFF','#F4F4F4','#4a4a4a','255,255,255','255,255,255']};      // pure white light, no colour (headline look)
 const PL=PALS[LK.pal]||PALS.gold,HOT=PL[0],GOLD=PL[1],DEEP=PL[2],ACC=PL[3],ACCH=PL[4],WHITE='#F6F3EB',FAR='#A9A69F',
   BG={black:'#050507',navy:'#04070e',plum:'#0a060d',umber:'#0b0806',forest:'#040a07'}[LK.bg]||'#050507',SHE=LK.fig=='she';
 const GRGB=[1,3,5].map(i=>parseInt(GOLD.slice(i,i+2),16));
@@ -28,9 +29,19 @@ function man(m){const s=m.s||1,h=[m.x,m.y],L=rad(m.lean||0)*s,sh=[h[0]+Math.sin(
 function halo(x,y,r,a,col=ACC){if(a<=0)return;const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(.35,`rgba(${col},${a*.38})`);g.addColorStop(1,`rgba(${col},0)`);c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r)}
 function dust(t,px,py,a){for(let i=0;i<70;i++){const z=.25+rnd(i)*.75,x=((rnd(i+90)*1300-px*z*.35+t*9*z)%1300+1300)%1300-110,y=((rnd(i+40)*2100-py*z*.35-t*14*z)%2100+2100)%2100-90;
   c.globalAlpha=a*z*(.35+.65*Math.abs(Math.sin(t*.8+i)));el(x,y,1.2+2.4*z,1.2+2.4*z,i%3?'#8f8b80':GOLD)}c.globalAlpha=1}
-function words(t){for(const w of TX){const k=io(seg(t,w.t,.35))*(1-io(seg(t,w.t+w.d-.3,.3)));if(k<=0)continue;
+// HEADLINE LOOK (owner 2026-12-30): a big bold headline at the top for the whole film, one key word huge, and a soft glow
+// on everything that is lit. Our own layout and words; the feel the owner asked for.
+const HL=STORY.headline||null,GLOW=!!LK.glow;
+function bloom(){if(!GLOW)return;hold(()=>{c.globalCompositeOperation='lighter';c.globalAlpha=.42;c.filter='blur(22px)';c.drawImage(c.canvas,0,0);c.globalAlpha=.22;c.filter='blur(60px)';c.drawImage(c.canvas,0,0);c.filter='none'})}
+function headline(t){if(!HL)return;const T=Math.min((F.total||99)-3.4,(F.burst||F.top||F.final||99)-.6),k=io(seg(t,.05,.45))*(1-io(seg(t,T,.6)));if(k<=0)return;      // the payoff gets the whole screen
+  hold(()=>{c.globalAlpha=k;if(HL.top)txt(String(HL.top).toUpperCase(),540,250,46,'rgba(255,255,255,.88)',{f:'Montserrat',w:800,max:940});
+    const big=String(HL.big||'').toUpperCase(),n=big.length,sz=n<=8?170:n<=12?140:n<=18?112:92;
+    c.shadowColor='rgba(255,255,255,.75)';c.shadowBlur=38;txt(big,540,250+(HL.top?70:0)+sz*.8,sz,'#FFFFFF',{f:'Montserrat',w:900,max:980});c.shadowBlur=0;
+    if(HL.under)txt(String(HL.under).toUpperCase(),540,250+(HL.top?70:0)+sz*1.55,44,'rgba(255,255,255,.88)',{f:'Montserrat',w:800,max:940})})}
+function words(t){bloom();headline(t);for(const w of TX){const k=io(seg(t,w.t,.35))*(1-io(seg(t,w.t+w.d-.3,.3)));if(k<=0)continue;
   hold(()=>{c.globalAlpha=k;txt(w.say,540,(w.y||1430)+18*(1-k),w.size||60,w.gold?GOLD:'#FFFFFF',{f:'Montserrat',w:800,max:900,st:'rgba(4,4,7,.85)',sw:16})})}}
-function count(n,label,warm,a=1){hold(()=>{c.globalAlpha=a;txt(String(n),540,262,124,warm>0?blendc(warm):'#F6F3EB');txt(label.split('').join('\u200a\u200a'),540,350,30,'#8d8a84',{f:'Montserrat',w:800})})}
+function count(n,label,warm,a=1){const y=STORY.headline?1640:262,z=STORY.headline?.6:1;      // under the words when the headline owns the top
+  hold(()=>{c.globalAlpha=a;txt(String(n),540,y,124*z,warm>0?blendc(warm):'#F6F3EB');txt(label.split('').join('\u200a\u200a'),540,y+88*z,30,'#8d8a84',{f:'Montserrat',w:800})})}
 const blendc=k=>`rgb(${[246,243,235].map((a,i)=>Math.round(lerp(a,GRGB[i],cl(k)))).join(',')})`;
 // ---- ONE STEP: no road until somebody walks it
 const DX=150,DY=-70,TURN=20;
@@ -127,7 +138,7 @@ FILM.seed=t=>{ROOTS=ROOTS||grow(7,1,7,165,.62);TREE=TREE||grow(11,-1,7,190,.5);
     if(water)halo(0,-6,130,.1+.3*Math.exp(-((t*1.4)%1)*3));
     if(b){branches(TREE,gT,GOLD,36,1);for(const o of TREE)if(o.d>=6){const k=cl((gT-o.b)*7-.3);if(k>0){halo(o.x2,o.y2,50*k,.1*k);el(o.x2,o.y2,17*k,17*k,o.d%2?GOLD:HOT)}}
       if(t-F.burst<1.3)sparks(0,-40,t-F.burst,5)}
-    for(let j=0;j<2;j++){const t0=F.walkby+j*.5;if(t<t0||t>t0+4.6)continue;const Wk=[];for(let i=0;i<18;i++)Wk.push([t0+i*.32,i]);
+    for(let j=0;j<2&&F.walkby!=null;j++){const t0=F.walkby+j*.5;if(t<t0||t>t0+4.6)continue;const Wk=[];for(let i=0;i<18;i++)Wk.push([t0+i*.32,i]);
       const p=withPath(FLAT(1100+j*170,-1,135),()=>walk(t,Wk));p.a=.22*(1-seg(t,t0+3.6,1));if(t>t0+1.2&&t<t0+2.2)p.nod=16;man(p)}
     if(water){const h=hands(m)[0];for(let i=0;i<6;i++){const q=(t*1.4+i/6)%1;el(lerp(h[0]+12,4,q),lerp(h[1]+6,-6,q*q),5,7,HOT)}}
     man(m)})};

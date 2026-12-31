@@ -240,7 +240,7 @@ def _kokoro(jobs: list[dict], d: Path) -> None:
     for j in jobs:
         txt = d / f"{j['id']}.txt"
         txt.write_text(j["say"], encoding="utf-8")
-        voice, speed = VOICES[j["voice"]]
+        voice, speed = j.get("kv") or VOICES[j["voice"]]
         _run([NPX, "--yes", HF, "tts", str(txt), "--voice", voice, "--speed", str(speed), "--output", str(d / f"{j['id']}.wav")], cwd=str(d), timeout=600)
 
 
@@ -269,8 +269,17 @@ def make_voices(s: dict, brand: str, d: Path) -> str:
             return "qwen"
         except Exception as e:  # noqa: BLE001 - never miss a video because the better voice is unavailable
             print("Qwen voices unavailable, using Kokoro:", " ".join(str(e).split())[-300:], flush=True)
+    kv = None
+    try:      # the channel's chosen Kokoro narrator (data/learning/<brand>/voice.json) speaks the narration
+        from .learning import voice as voice_reg
+        kv = voice_reg.kokoro(brand, VOICES.get(f"{brand}_narrator", ("bm_george", 1.0)))
+        for j in jobs:
+            if j["voice"] == f"{brand}_narrator":
+                j["kv"] = kv
+    except Exception:  # noqa: BLE001
+        pass
     _kokoro(jobs, d)
-    return "kokoro"
+    return f"kokoro:{kv[0]}" if kv else "kokoro"      # which Kokoro voice, so the learning engine can tell primary from backup
 
 
 # ------------------------------------------------------------------ sound: voice + effects + quiet original music

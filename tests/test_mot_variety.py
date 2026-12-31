@@ -59,7 +59,7 @@ assert s["film"]["look"]["pal"] in film.PALS
 print("mot variety ok")
 
 for sc, key in film.SOLO_DROP.items():
-    assert film.TIMELINES[sc]()[key] == [], f"{sc} still draws other people"
+    assert film.TIMELINES[sc]()[key] in ([], None), f"{sc} still draws other people"
 for sc in set(film.SCENES) - film.NOT_SOLO:
     assert "other people" not in film.SCENES[sc][0] and "others" not in " ".join(w for _, _, w in film.SCENES[sc][1]), sc
 print("mot one person only ok")

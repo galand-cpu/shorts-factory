@@ -234,14 +234,14 @@ def plane() -> dict:
 
 # ---- owner 2026-12-29, STRICT: one person only, no dialogue, no spoken narration
 NOT_SOLO = {"candle", "split", "run"}           # a second person is the story: kept in the file, never picked
-SOLO_DROP = {"stairs": "others", "bridge": "others", "stones": "others", "rain": "walkers"}      # extras removed from the picture
+SOLO_DROP = {"stairs": "others", "bridge": "others", "stones": "others", "rain": "walkers", "seed": "walkby"}      # extras removed from the picture
 
 
 def _solo(name: str, fn):
     def make():
         f = fn()
         if name in SOLO_DROP:
-            f[SOLO_DROP[name]] = []
+            f[SOLO_DROP[name]] = None if SOLO_DROP[name] == "walkby" else []      # the seed's passers-by start at a time, not a list
         return f
     return make
 
@@ -473,7 +473,7 @@ SCENES = {
                "One step breaks and he falls. He gets up and leaps the gap. The camera pulls back on a huge golden zigzag staircase. He stands alone at the top. A counter counts his steps.",
                [("open", 5, "before he moves: the problem, plainly"), ("step", 6, "the moment he steps into nothing"), ("fall", 4, "a step breaks and he falls"),
                 ("again", 4, "he gets up and climbs on"), ("end", 6, "the payoff over the whole golden staircase he built")]),
-    "seed": ("A white stick figure kneels in the dark and waters a seed. A day counter climbs into the hundreds and nothing grows; two people walk past. He sits down, tired. "
+    "seed": ("A white stick figure kneels in the dark and waters a seed. A day counter climbs into the hundreds and nothing grows. He sits down, tired. "
              "The camera dives under the ground: huge golden roots have grown all along. A golden tree bursts up and he stands with his arms up.",
              [("open", 6, "he waters it, day 1"), ("none1", 3, "nothing happens"), ("none2", 3, "still nothing, months later"),
               ("under", 8, "the golden roots revealed under the ground"), ("end", 4, "the payoff beside the tree, a short instruction")]),
@@ -527,11 +527,13 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
     "stairs": [_l("no-map", "You rarely see the whole way before you start. The next step usually appears after you take the one in front of you."),
                _l("fall-back", "Falling back a few steps is not starting over. Everything you already climbed is still under you."),
                _l("make-the-road", "Going first means building the road while you walk it."),
-               _l("courage-first", "Courage usually comes after the step, not before it.")],
+               _l("courage-first", "Courage usually comes after the step, not before it."),
+             _l("first-10k", "The first big money goal is the slowest one. Each step after it is built on the ones you already climbed.")],
     "seed": [_l("roots-first", "Real progress often grows out of sight first. Not seeing results yet is not the same as nothing happening."),
              _l("water-daily", "Small care repeated every day adds up to things one big effort never could."),
              _l("doubt-season", "The time when you most want to stop is often right before it starts to show."),
-             _l("others-doubt", "People who only see the surface will tell you it is not working. Look at what is growing underneath.")],
+             _l("others-doubt", "People who only see the surface will tell you it is not working. Look at what is growing underneath."),
+             _l("money-grows-quiet", "Money you save and invest grows slowly and out of sight for years before the growth becomes easy to see.")],
     "candle": [_l("share-light", "Helping someone does not make your own light smaller. Kindness spreads further than you can see."),
                _l("one-person", "One person can start something much bigger than themselves."),
                _l("pass-it-on", "What someone gave you, you can give to the next person. That is how small things reach thousands."),
@@ -548,25 +550,30 @@ FITS = {      # themes each picture shows honestly, on top of the channel's gene
              _l("try-count", "Nobody remembers how many times it fell. They remember it flying.")],
     "doors": [_l("one-yes", "You only need one door to open."),
               _l("each-no", "Every closed door is one less door left to knock on."),
-              _l("keep-knocking", "Many people stop knocking right before the door that would have opened.")],
+              _l("keep-knocking", "Many people stop knocking right before the door that would have opened."),
+             _l("first-client", "In business you hear many nos before the first yes. One customer who says yes can change the whole year.")],
     "rain": [_l("storms-pass", "Hard seasons end, even when it feels like they will not."),
              _l("walk-anyway", "You do not have to feel ready to keep walking."),
              _l("alone-stretch", "Some stretches you walk alone, and that is okay.")],
     "mountain": [_l("look-back", "Look back sometimes. You have climbed further than you think."),
                  _l("rest-not-quit", "Resting is not the same as quitting."),
-                 _l("next-step-only", "You do not need to see the top. You need to see the next step.")],
+                 _l("next-step-only", "You do not need to see the top. You need to see the next step."),
+             _l("freedom-climb", "Financial freedom is a long climb. Looking back at how far you have come is part of keeping going.")],
     "run": [_l("bad-start", "A bad start decides nothing about the finish."),
             _l("finish-slow", "Finishing slowly beats stopping early."),
             _l("own-race", "Other people stopping does not decide your race.")],
     "stones": [_l("one-a-day", "Big things are often small things done every day for a long time."),
                _l("small-counts", "Nothing you add every day is too small to count."),
-               _l("shelter", "What you build slowly becomes the place that holds you.")],
+               _l("shelter", "What you build slowly becomes the place that holds you."),
+             _l("save-daily", "A small amount saved every day becomes a real cushion. Most savings are boring repetition, not one big win.")],
     "plane": [_l("pile-of-tries", "Every failed try is part of the one that works."),
               _l("adjust", "Each try teaches you something the last one could not."),
-              _l("fly-once", "It does not have to work every time. It has to work once.")]}
+              _l("fly-once", "It does not have to work every time. It has to work once."),
+             _l("first-dollar", "The first dollar you earn on your own is small, but it proves the whole idea can work.")]}
 
 # ---- the look: every film gets its own light colour, background and figure, never the same as the last ones
-PALS = ["gold", "ember", "teal", "rose", "ice", "emerald", "violet"]
+PALS = ["gold", "ember", "teal", "rose", "ice", "emerald", "violet", "mono"]
+HEADLINE_SHARE = .67      # owner 2026-12-30: about 2 films in 3 get the big headline + glow look; the rest keep the classic one
 BGS = ["black", "navy", "plum", "umber", "forest"]
 FIGS = ["he", "she"]
 
@@ -579,13 +586,17 @@ def pick_look(old: list, seed: int, scene: str = "") -> dict:
     seen = [x.get("look") or {} for x in old[-4:]]
     mine = [(x.get("look") or {}).get("pal") for x in old if scene and x.get("place") == scene][-2:]
     used = {(x.get("place"), (x.get("look") or {}).get("pal"), (x.get("look") or {}).get("bg"), (x.get("look") or {}).get("fig")) for x in old}
-    for _ in range(40):           # never a picture + look combination that has already gone out
-        pal = rng.choice([p for p in PALS if p not in {l.get("pal") for l in seen} | set(mine)] or PALS)
-        bg = rng.choice([b for b in BGS if b not in {l.get("bg") for l in seen[-2:]}] or BGS)
+    head = rng.random() < HEADLINE_SHARE      # owner 2026-12-30: the big headline + glow look on about 2 films in 3
+    recent = {l.get("pal") for l in seen} | set(mine)
+    for _ in range(60):           # never a picture + look combination that has already gone out
+        pal = rng.choice([p for p in PALS if p not in recent] or PALS)
+        if head and "mono" not in recent and rng.random() < .5:
+            pal = "mono"      # the pure white glow; otherwise a colour under the glow
+        bg = "black" if head and rng.random() < .6 else rng.choice([b for b in BGS if b not in {l.get("bg") for l in seen[-2:]}] or BGS)
         fig = rng.choice(FIGS)
         if (scene, pal, bg, fig) not in used:
             break
-    return {"pal": pal, "bg": bg, "fig": fig}
+    return {"pal": pal, "bg": bg, "fig": fig, "head": head, "glow": head}
 
 
 def as_she(text: str) -> str:
@@ -620,8 +631,15 @@ def write(ask, tries: int = 5) -> dict:
     if look["fig"] == "she":
         pic = as_she(pic)
     STR = {"type": "STRING"}
-    schema = {"type": "OBJECT", "required": ["lesson", "title", "description", "tags", "words"], "propertyOrdering": ["lesson", "words", "title", "description", "tags"],
-              "properties": {"lesson": {"type": "STRING", "enum": [l["id"] for l in pick]}, "title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR},
+    head = bool(look.get("head"))
+    HEAD_RULES = """
+HEADLINE (this film has a big bold headline at the top for the whole film, like a poster):
+- "headline_top": 2-5 small words that set it up, e.g. "NOBODY SEES YOUR" or "THE FIRST".
+- "headline_big": 1-2 huge key words, max 14 letters, the word people remember, e.g. "QUIET YEARS" or "1 DOLLAR".
+- Top + big read as one short phrase about the viewer's life or money. Different words from every caption. No emoji."""
+    HEAD_KEYS = ["headline_top", "headline_big"] if head else []
+    schema = {"type": "OBJECT", "required": ["lesson", "title", "description", "tags", "words"] + HEAD_KEYS, "propertyOrdering": ["lesson", "words"] + HEAD_KEYS + ["title", "description", "tags"],
+              "properties": {**{k: STR for k in HEAD_KEYS}, "lesson": {"type": "STRING", "enum": [l["id"] for l in pick]}, "title": STR, "description": STR, "tags": {"type": "ARRAY", "items": STR},
                              "words": {"type": "OBJECT", "required": [k for k, _, _ in slots], "propertyOrdering": [k for k, _, _ in slots], "properties": {k: STR for k, _, _ in slots}}}}
     problems, best = "", None
     for n in range(tries):
@@ -647,7 +665,7 @@ OTHER RULES
 - The words together tell one small story with a turn; the last one lands the lesson in fresh words.
 - No slogans or cliches (never: never give up, believe in yourself, dream big, grind, hustle, one step at a time, comfort zone, journey, champion, you got this). No exclamation marks, emoji, hashtags or quotes from famous people.
 - Kind: never shame anyone. No promises that effort guarantees success.
-- "title": max 55 characters, curious and true, not the same as any line. "description": 1-2 plain sentences. "tags": 5 single words.""".replace("{first}", slots[0][0]).replace("{last}", slots[-1][0]) + (writer.brief_text({"brief": br}).replace("ONLY the checked fact above", "ONLY the lesson " + br["lesson"] + " (pick that lesson)") if br else "") + writer._working("mot") + (f"\n\nYour last version was rejected: {problems}. Write a corrected version." if problems else "")
+- "title": max 55 characters, curious and true, not the same as any line. "description": 1-2 plain sentences. "tags": 5 single words.""".replace("{first}", slots[0][0]).replace("{last}", slots[-1][0]) + (writer.brief_text({"brief": br}).replace("ONLY the checked fact above", "ONLY the lesson " + br["lesson"] + " (pick that lesson)") if br else "") + (HEAD_RULES if head else "") + writer._working("mot") + (f"\n\nYour last version was rejected: {problems}. Write a corrected version." if problems else "")
         try:
             r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .95 if not problems else .7}}))
             w = {k: re.sub(r"\s+", " ", str(r["words"].get(k, ""))).strip() for k, _, _ in slots}
@@ -662,6 +680,21 @@ OTHER RULES
                 bad.append("title too long or missing")
             if (same := writer.same_opening("mot", w[slots[0][0]], str(r.get("title", "")))):
                 bad.append(same + ": write a new opening and title")
+            if head:
+                ht, hb = str(r.get("headline_top", "")).strip(), str(r.get("headline_big", "")).strip()
+                hbad = []
+                if not 1 <= len(hb.split()) <= 2 or len(hb) > 14:
+                    hbad.append("headline_big must be 1-2 words, max 14 letters")
+                if not 1 <= len(ht.split()) <= 5:
+                    hbad.append("headline_top must be 1-5 words")
+                if re.search(r"[!#\U0001F300-\U0001FAFF]", ht + hb):
+                    hbad.append("the headline has an exclamation mark or emoji")
+                if hbad and n >= 1:      # no good headline twice: this film keeps the classic look rather than not going out
+                    print("mot film: no usable headline, classic look instead:", "; ".join(hbad), flush=True)
+                    look = {**look, "head": False, "glow": False}
+                    head = False
+                else:
+                    bad += hbad
             if (near := writer.too_close_to_breakout("mot", str(r.get("title", "")))):
                 bad.append(f"the title is too close to someone else's video '{near}': write your own")
             if bad:
@@ -812,7 +845,8 @@ def _episode(r: dict, w: dict, pick: list, scene: str, marks: dict, look: dict |
                 "tags": [str(x).strip("#").lower() for x in r.get("tags", [])][:5] or ["motivation"], "brand": "mot", "hook": "", "people": {"a": {"name": "She" if (look or {}).get("fig") == "she" else "He"}}, "look": look or {},
                 "lines": [{"who": "narr", "text": words, "view": "film", "items": []}], "film": {"scene": scene}, "words": w, "sources": [], "words_said": words,
                 "ingredients": {"format": "film", "lesson": lesson["id"], "shape": scene, "opener": "dark", "cast": (look or {}).get("fig", "he"), "place": scene,
-                                "look": look or {}, "words_said": words}, "editor": marks}
+                                "look": look or {}, "words_said": words}, "editor": marks,
+                **({"headline": {"top": str(r.get("headline_top", "")).strip(), "big": str(r.get("headline_big", "")).strip()}} if (look or {}).get("head") else {})}
 
 
 # ------------------------------------------------------------------ quality gate on the FINISHED film (owner 2026-12-23: "add a quality measure")
