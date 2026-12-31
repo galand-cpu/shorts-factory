@@ -4293,34 +4293,34 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "when-millions-of-drones-fill-your-suburb",
+"brand": "ntm",
+"slug": "why-you-judge-strangers-in-2-seconds",
 "cam": [
 "crane_down",
-"zoom_in",
 "orbit",
-"zoom_in",
+"drift",
 "orbit",
-"zoom_in",
-"crash",
-"zoom_in",
+"truck",
+"crane_up",
 "orbit",
-"zoom_in",
+"push_detail",
+"tilt_up",
+"orbit",
 "pull_reveal",
-"dolly_out"
+"drift"
 ],
 "tr": [
-"zoom",
-"wipe",
-"zoom",
-"wipe",
-"zoom",
-"flash",
-"wipe",
-"zoom",
-"wipe",
+"whip",
 "dissolve",
-"zoom"
+"whip",
+"wipe",
+"whip",
+"wipe",
+"whip",
+"iris",
+"whip",
+"iris",
+"slide"
 ]
 }
 ]

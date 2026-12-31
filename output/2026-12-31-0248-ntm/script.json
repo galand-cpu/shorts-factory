@@ -1,0 +1,368 @@
+{
+  "title": "Why You Judge Strangers in 2 Seconds",
+  "description": "Your mind forms surprisingly consistent impressions from just two seconds of silent body language. Here is the science of thin-slicing and when to slow down.",
+  "tags": [
+    "psychology",
+    "thinslicing",
+    "firstimpressions",
+    "mind",
+    "behavior"
+  ],
+  "hook": "2 Seconds Predicts Everything",
+  "plot": "While at the gym, you catch yourself instantly sizing up a newcomer and learn how thin-slicing predicts long-term impressions.",
+  "people": {
+    "a": {
+      "name": "Casey",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "bun",
+      "hair_color": 2,
+      "outfit": "hoodie",
+      "skin": 2,
+      "top": "teal"
+    },
+    "b": {
+      "name": "Dana",
+      "voice": "ntm_friend",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "orange"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Two silent seconds predict your entire semester.",
+      "how": "dry, startling",
+      "pause": 0.4,
+      "view": "clock",
+      "items": [
+        "0:02 clip",
+        "full semester"
+      ],
+      "big": "2 seconds",
+      "place": "gym",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "You glance at a stranger walking into your gym.",
+      "how": "calm, observational",
+      "pause": 0.2,
+      "view": "wild",
+      "items": [
+        "drops gym bag"
+      ],
+      "big": "Newcomer",
+      "place": "gym",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "That guy definitely skips leg day.",
+      "how": "smug, whispering",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [],
+      "hat": "detective",
+      "place": "control",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "smug"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Before his bag hits the floor, you judged everything.",
+      "how": "steady, knowing",
+      "pause": 0.2,
+      "view": "two",
+      "items": [
+        "snap verdict"
+      ],
+      "place": "gym",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "a": "bored",
+        "b": "bored"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Psychologists call this rapid judgment thin-slicing.",
+      "how": "clear, informative",
+      "pause": 0.2,
+      "view": "title",
+      "items": [
+        "2-second glance",
+        "instant verdict"
+      ],
+      "big": "Thin-Slicing",
+      "place": "gym",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Your brain extracts instant patterns from tiny micro-movements.",
+      "how": "dry, grounded",
+      "pause": 0.2,
+      "view": "head",
+      "items": [
+        "posture clues",
+        "micro-movements",
+        "rapid filter"
+      ],
+      "place": "gym",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In studies, strangers watched two-second silent clips of teachers.",
+      "how": "measured, clear",
+      "pause": 0.2,
+      "view": "phone",
+      "items": [
+        "video: lecture",
+        "clip: 0:02",
+        "sound: muted"
+      ],
+      "big": "Study Clip",
+      "place": "gym",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Their snap ratings matched evaluations from a full semester.",
+      "how": "matter-of-fact, impressive",
+      "pause": 0.3,
+      "view": "check",
+      "items": [
+        "ok: 2-sec clip",
+        "ok: full semester"
+      ],
+      "big": "Ratings Matched",
+      "place": "gym",
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Wait, so my snap judgment was actually right?",
+      "how": "surprised, questioning",
+      "pause": 0.3,
+      "view": "solo",
+      "items": [
+        "snap verdict"
+      ],
+      "focus": "a",
+      "place": "gym",
+      "faces": {
+        "a": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Often yes, but thin slices measure confidence, not character.",
+      "how": "gentle, wise",
+      "pause": 0.2,
+      "view": "cards",
+      "items": [
+        "measures confidence",
+        "misses character"
+      ],
+      "big": "Surface Only",
+      "place": "gym",
+      "faces": {
+        "brain": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Before locking in an impression, give someone two minutes of real talk.",
+      "how": "warm, direct",
+      "pause": 0.2,
+      "view": "split",
+      "items": [
+        "2-sec snap",
+        "2-min talk"
+      ],
+      "place": "gym",
+      "place2": "cafe",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Fine, but he is definitely judging my form.",
+      "how": "suspicious, grumbling",
+      "pause": 0.3,
+      "view": "end",
+      "items": [],
+      "prop": "coffee",
+      "slow": false,
+      "typing": false,
+      "place": "gym",
+      "faces": {}
+    }
+  ],
+  "slug": "why-you-judge-strangers-in-2-seconds",
+  "editor": {
+    "hook": 7,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 7,
+    "fix": "1. Align the opening hook with the gym scenario so switching to a semester feels less jarring. 2. Replace the distracting nature-documentary leaves in line 2 with a clean first-person gym POV of the newcomer."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 2,
+  "ingredients": {
+    "format": "why",
+    "lesson": "thin-slices",
+    "shape": "TRIAL: the brain puts the hero on trial for something small; evidence, verdict, appeal.",
+    "opener": "start by describing what the viewer is doing right now",
+    "cast": "siblings",
+    "place": "gym"
+  },
+  "lesson": {
+    "id": "thin-slices",
+    "name": "Judged in seconds",
+    "fact": "People form surprisingly consistent impressions of someone from just a few seconds of silent video, and those snap judgments often match judgments made after much longer.",
+    "source": "Ambady & Rosenthal 1993, thin slices",
+    "cat": "body"
+  },
+  "summary": "While at the gym, you catch yourself instantly sizing up a newcomer and learn how thin-slicing predicts long-term impressions.",
+  "sources": [
+    "Ambady & Rosenthal 1993, thin slices"
+  ],
+  "writer_tries": 3,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "iris",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    }
+  ]
+}

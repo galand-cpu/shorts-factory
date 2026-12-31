@@ -1,0 +1,67 @@
+{
+  "job_id": "2026-12-31-0248-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "EBA61F",
+  "created": "2026-12-31T02:48:10",
+  "given_script": true,
+  "ideaId": "story-why-you-judge-strangers-in-2-seconds",
+  "updated": "2026-12-31T02:56:21",
+  "title": "Why You Judge Strangers in 2 Seconds",
+  "summary": "While at the gym, you catch yourself instantly sizing up a newcomer and learn how thin-slicing predicts long-term impressions.",
+  "sources": [
+    "Ambady & Rosenthal 1993, thin slices"
+  ],
+  "slug": "why-you-judge-strangers-in-2-seconds",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 12,
+  "shot_change": 34.4,
+  "kind": "story",
+  "plot": "While at the gym, you catch yourself instantly sizing up a newcomer and learn how thin-slicing predicts long-term impressions.",
+  "duration_s": 44.3,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.5,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "QFF_goorcEw",
+  "youtube_url": "https://youtube.com/shorts/QFF_goorcEw",
+  "privacy": "private",
+  "publish_at": "2026-12-31T13:00:00Z",
+  "ig_due": "2026-12-31T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-31T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52922966874"
+}
