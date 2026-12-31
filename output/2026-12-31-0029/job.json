@@ -1,0 +1,65 @@
+{
+  "job_id": "2026-12-31-0029",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "329F04",
+  "created": "2026-12-31T00:29:03",
+  "given_script": true,
+  "ideaId": "story-melt-flow-for-injection-blow-molding-film",
+  "updated": "2026-12-31T00:41:17",
+  "title": "Melt Flow for Injection, Blow Molding & Film",
+  "summary": "",
+  "sources": [],
+  "slug": "melt-flow-for-injection-blow-molding-film",
+  "voice_engine": "kokoro:am_onyx",
+  "shots": 11,
+  "shot_change": 15.7,
+  "kind": "explain",
+  "form": "short",
+  "plot": "mfi-by-process",
+  "duration_s": 54.5,
+  "lufs": -14.0,
+  "av": {
+    "overall": 10.0,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 9.3,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "u-TMpRK7Tko",
+  "youtube_url": "https://youtube.com/shorts/u-TMpRK7Tko",
+  "privacy": "private",
+  "publish_at": "2026-12-31T12:00:00Z",
+  "ig_due": "2026-12-31T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-31T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52908100781"
+}

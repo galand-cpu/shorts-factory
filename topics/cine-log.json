@@ -4262,30 +4262,32 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-you-secretly-think-you-are-better-than-everyone",
+"brand": "cpf",
+"slug": "melt-flow-for-injection-blow-molding-film",
 "cam": [
-"crane_down",
-"push_detail",
-"truck",
-"push_detail",
-"crane_up",
-"crash",
-"push_detail",
-"crane_up",
 "pull_reveal",
-"dolly_out"
+"dolly_in",
+"truck",
+"crash",
+"dolly_in",
+"truck",
+"dolly_in",
+"push_detail",
+"dolly_in",
+"dolly_out",
+"crane_up"
 ],
 "tr": [
-"zoom",
-"iris",
-"zoom",
 "slide",
-"smash",
-"zoom",
+"iris",
+"flash",
+"slide",
+"iris",
+"slide",
+"iris",
 "slide",
 "dissolve",
-"zoom"
+"iris"
 ]
 }
 ]
