@@ -1,0 +1,67 @@
+{
+  "job_id": "2026-12-31-0454-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "E8ABB6",
+  "created": "2026-12-31T04:54:28",
+  "given_script": true,
+  "ideaId": "story-why-people-look-away-while-talking",
+  "updated": "2026-12-31T05:05:50",
+  "title": "Why People Look Away While Talking",
+  "summary": "You discover that looking away while speaking is not disinterest, but your brain managing cognitive load.",
+  "sources": [
+    "Kendon 1967; Argyle & Cook 1976, gaze research"
+  ],
+  "slug": "why-people-look-away-while-talking",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 11,
+  "shot_change": 34.2,
+  "kind": "story",
+  "plot": "You discover that looking away while speaking is not disinterest, but your brain managing cognitive load.",
+  "duration_s": 45.9,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.6,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.5
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "viLmb3AKr64",
+  "youtube_url": "https://youtube.com/shorts/viLmb3AKr64",
+  "privacy": "private",
+  "publish_at": "2026-12-31T18:00:00Z",
+  "ig_due": "2026-12-31T18:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-31T18:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52938995765"
+}

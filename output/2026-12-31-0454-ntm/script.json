@@ -1,0 +1,365 @@
+{
+  "title": "Why People Look Away While Talking",
+  "description": "Notice how people rarely look at you when speaking? Here is the cognitive science behind gaze aversion in everyday conversation.",
+  "tags": [
+    "psychology",
+    "body language",
+    "communication",
+    "mind",
+    "science"
+  ],
+  "hook": "Stop Forcing Eye Contact",
+  "plot": "You discover that looking away while speaking is not disinterest, but your brain managing cognitive load.",
+  "people": {
+    "a": {
+      "name": "Noah",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Chloe",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "curly",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "teal"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "You are avoiding my eyes right now.",
+      "how": "direct, observant",
+      "pause": 0.3,
+      "view": "two",
+      "items": [
+        "darting eyes"
+      ],
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "a": "worried",
+        "b": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Almost everyone believes that an honest speaker never looks away.",
+      "how": "gently questioning",
+      "pause": 1.3,
+      "view": "quiz",
+      "items": [
+        "the speaker",
+        "the listener"
+      ],
+      "big": "Who stares more?",
+      "pick": 0,
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In reality, listeners stare while speakers tend to glance away constantly.",
+      "how": "dry, clarifying",
+      "pause": 0.4,
+      "view": "split",
+      "items": [
+        "myth",
+        "reality"
+      ],
+      "place": "bedroom",
+      "place2": "cafe",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "a",
+      "text": "Wait, does looking away mean you lie?",
+      "how": "worried whisper",
+      "pause": 0.5,
+      "view": "solo",
+      "items": [
+        "lying?"
+      ],
+      "focus": "a",
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "a": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "That shift is called gaze aversion, and it actually protects your thinking.",
+      "how": "matter-of-fact",
+      "pause": 0.3,
+      "view": "title",
+      "items": [
+        "holding gaze",
+        "breaking glance"
+      ],
+      "big": "Gaze Aversion",
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Processing a human face eats up huge amounts of mental bandwidth.",
+      "how": "warmly explaining",
+      "pause": 0.2,
+      "view": "head",
+      "items": [
+        "face data",
+        "word search"
+      ],
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Her facial expressions are too loud, shut down video!",
+      "how": "frantic alarm",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [
+        "overload"
+      ],
+      "hat": "headset",
+      "place": "control",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "In conversation studies, people look away to recall complex words faster.",
+      "how": "clear, reassuring",
+      "pause": 0.3,
+      "view": "cards",
+      "items": [
+        "block sight",
+        "find words"
+      ],
+      "big": "recall",
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "bored"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Speakers tend to look back only when handing over their conversational turn.",
+      "how": "observant",
+      "pause": 0.4,
+      "view": "clock",
+      "items": [
+        "look back"
+      ],
+      "big": "turn ends",
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "When someone glances off, relax and let them find their words.",
+      "how": "kind advice",
+      "pause": 0.4,
+      "view": "check",
+      "items": [
+        "ok: thinking",
+        "x: lying"
+      ],
+      "big": "Reading eyes",
+      "place": "bedroom",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Staring at the ceiling makes me feel deeply intellectual.",
+      "how": "smug and deadpan",
+      "pause": 0.2,
+      "view": "end",
+      "items": [
+        "intellectual"
+      ],
+      "place": "control",
+      "prop": "coffee",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    }
+  ],
+  "slug": "why-people-look-away-while-talking",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 8,
+    "fix": "1. Replace the random bedroom setting in line 1 with a relatable conversation angle. 2. Cut character 'a' asking about lying to keep momentum and let narrator explain gaze aversion immediately."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 2,
+  "ingredients": {
+    "format": "myth",
+    "lesson": "gaze-listening",
+    "shape": "TRIAL: the brain puts the hero on trial for something small; evidence, verdict, appeal.",
+    "opener": "start by describing what the viewer is doing right now",
+    "cast": "two coworkers",
+    "place": "bedroom"
+  },
+  "lesson": {
+    "id": "gaze-listening",
+    "name": "Who looks at whom",
+    "fact": "In conversation people tend to look at the other person more while listening than while speaking; speakers often glance away while they think.",
+    "source": "Kendon 1967; Argyle & Cook 1976, gaze research",
+    "cat": "body"
+  },
+  "summary": "You discover that looking away while speaking is not disinterest, but your brain managing cognitive load.",
+  "sources": [
+    "Kendon 1967; Argyle & Cook 1976, gaze research"
+  ],
+  "writer_tries": 2,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "dissolve",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
