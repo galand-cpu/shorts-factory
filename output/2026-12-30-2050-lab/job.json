@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-30-2050-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "8D50F9",
+  "created": "2026-12-30T20:50:04",
+  "given_script": true,
+  "ideaId": "story-why-you-cannot-process-2-tasks-at-once",
+  "updated": "2026-12-30T21:21:20",
+  "title": "Why You Cannot Process 2 Tasks at Once",
+  "summary": "",
+  "sources": [],
+  "slug": "why-you-cannot-process-2-tasks-at-once",
+  "voice_engine": "kokoro:af_heart",
+  "shots": 83,
+  "shot_change": 14.4,
+  "kind": "explain",
+  "form": "long",
+  "plot": "myth-vs-fact-multitasking",
+  "duration_s": 408.6,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "YRJ5YPVHJAQ",
+  "youtube_url": "https://youtube.com/shorts/YRJ5YPVHJAQ",
+  "privacy": "private",
+  "publish_at": "2026-12-31T15:00:00Z",
+  "media_run": "52880198818"
+}

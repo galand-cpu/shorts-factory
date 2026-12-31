@@ -1,0 +1,1729 @@
+{
+  "title": "Why You Cannot Process 2 Tasks at Once",
+  "description": "You might think you are multitasking right now, but your brain is actually paying a steep hidden fee for juggling tasks. Scientific research reveals how the prefrontal cortex struggles with divided attention and why frequent switchers perform worse on simple memory tests. Discover the real biological limits of your focus and learn how single-tasking transforms your daily mental energy.",
+  "tags": [
+    "psychology",
+    "brain",
+    "focus",
+    "multitasking",
+    "attention",
+    "productivity",
+    "mind",
+    "science"
+  ],
+  "lines": [
+    {
+      "text": "Right now, you probably believe you can juggle 2 complex tasks at the very same second.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I can juggle everything at once!"
+      ],
+      "chapter": "The Multitasking Illusion You Live",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You type an email while listening to a meeting, feeling totally dialed in.",
+      "view": "versus",
+      "items": [
+        "phone|Typing an email",
+        "chat|Listening to meeting"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To your conscious mind, both streams of information appear completely smooth and simultaneous.",
+      "view": "steps",
+      "items": [
+        "chat|Audio stream",
+        "mail|Typing stream"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You walk away feeling hyper-productive, convinced you just saved valuable hours.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Crushing my to-do list!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Except, your brain pulled an elaborate magic trick on your perception.",
+      "view": "icon",
+      "items": [
+        "mask",
+        "Perception illusion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You did not actually track both conversations at once.",
+      "view": "versus",
+      "items": [
+        "check|Felt effortless",
+        "cross|Actually failed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "While you felt in control, your mind was silently dropping crucial details along the way.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Silent blind spots forming"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You missed the subtle change in your coworker's voice tone.",
+      "view": "icon",
+      "items": [
+        "chat",
+        "Missed voice cues"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You probably introduced tiny spelling typos into that draft without noticing.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Did I miss something?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Human awareness hides its own blind spots to keep your confidence intact.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Hidden sensory blind spots"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In reality, your conscious hardware cannot process two complicated signals in parallel.",
+      "view": "scale",
+      "items": [
+        "Task one focus",
+        "Task two focus",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of running together, your attention rapidly fractures behind the scenes.",
+      "view": "steps",
+      "items": [
+        "target|Split focus",
+        "bolt|Rapid jumping"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We are going to open up your skull to see this hidden collision.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "Attention under the hood"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will discover why true biological multitasking is purely a fantasy.",
+      "view": "title",
+      "items": [
+        "The Neurological Myth",
+        "brain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because your skull holds an intense, inescapable structural traffic jam.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Neural traffic bottleneck"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So why does task jumping feel seamless when it is physically impossible?",
+      "view": "question",
+      "items": [
+        "Why does multitasking feel seamless?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain manages automatic routines like breathing and strolling without breaking a single sweat.",
+      "view": "list",
+      "items": [
+        "heart|Automatic breathing",
+        "person|Casual stroll"
+      ],
+      "chapter": "The Bottleneck in Your Head",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But when conscious thinking takes over, mental traffic routes right behind your forehead.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Conscious thinking zone"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This region is your prefrontal cortex, the command center orchestrating every complex goal you tackle.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Command center active"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might expect it to function like a supercomputer, but biology gave it one strict constraint.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Is my brain a supercomputer?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you type an email while following a meeting, both activities demand the exact same neural circuitry.",
+      "view": "two",
+      "items": [
+        "worried",
+        "thinking",
+        "Typing the email reply",
+        "Following the team call"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They cannot share that narrow highway at the exact same moment.",
+      "view": "versus",
+      "items": [
+        "mail|Typing email",
+        "chat|Following meeting"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2001, researcher Joshua Rubinstein proved this executive bottleneck inside our minds.",
+      "view": "title",
+      "items": [
+        "In 2001, researcher Joshua Rubinstein proved"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your prefrontal cortex physically cannot process two complex tasks simultaneously.",
+      "view": "scale",
+      "items": [
+        "Two complex tasks",
+        "One neural channel",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of dual-processing, your brain frantically shuttles back and forth between each demand.",
+      "view": "steps",
+      "items": [
+        "mail|Stop email",
+        "arrow|Switch focus",
+        "chat|Start listening"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "One task abruptly stops so the other can fire up its mental files.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "Task frozen in place"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because this hop happens in split seconds, you mistakenly believe you are doing both.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "I thought I was multitasking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But every single jump drains mental horsepower through an invisible tax known as cognitive cost.",
+      "view": "title",
+      "items": [
+        "The Cognitive Cost",
+        "warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Each interruption burns precious energy just to reload where you left off.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Fuel draining with switches"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You work slower, errors slip past your eyes, and mental exhaustion sets in fast.",
+      "view": "list",
+      "items": [
+        "clock|Slower work speed",
+        "cross|More accidental errors",
+        "cloud|Mental exhaustion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain never truly multitasked; it just frantically scrambled behind the scenes.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "Rapidly switching neural load"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So how devastating is this rapid task-switching penalty to your real daily productivity?",
+      "view": "question",
+      "items": [
+        "How heavy is switch penalty?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologist Joshua Rubinstein proved that jumping between tasks creates an invisible cognitive tax.",
+      "view": "title",
+      "items": [
+        "The Switch Cost",
+        "bolt"
+      ],
+      "chapter": "The Switch Cost Penalty",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every time you toggle from an essay to a text, your brain freezes momentarily.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Wait, what was I doing?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your prefrontal cortex has to perform a mechanical reboot to understand the new goal.",
+      "view": "brain",
+      "items": [
+        "front",
+        "prefrontal cortex reboots goals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists call this delay the switch cost penalty.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "switch cost penalty"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "First, you must actively shut down the old rules you were just following.",
+      "view": "steps",
+      "items": [
+        "cross|shut old rules",
+        "gear|load new rules",
+        "target|reorient attention"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then, your brain has to retrieve and reload the new instructions.",
+      "view": "list",
+      "items": [
+        "clock|lost setup time",
+        "battery|drained mental fuel"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This mental gear shift burns measurable seconds on every single change.",
+      "view": "timeline",
+      "items": [
+        "Stop|Disengage old task",
+        "Reboot|Load new context",
+        "Focus|Resume actual work"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Those brief interruptions silently drain massive amounts of your daily focus.",
+      "view": "icon",
+      "items": [
+        "hourglass",
+        "draining productive hours"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might think juggling two projects saves an hour of your afternoon.",
+      "view": "two",
+      "items": [
+        "confident",
+        "worried",
+        "I can juggle both easily",
+        "You are actually slowing down"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In reality, bouncing between them drags both tasks to a crawl.",
+      "view": "scale",
+      "items": [
+        "Single focus speed",
+        "Task juggling speed",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rubinstein showed that complex tasks trigger the heaviest penalties when you alternate.",
+      "view": "versus",
+      "items": [
+        "book|deep reading",
+        "phone|checking notifications"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The more complicated the work, the longer your mental reboot lasts.",
+      "view": "brain",
+      "items": [
+        "front",
+        "heavy cognitive restart"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Worse, your attention leaves behind cognitive residue, blurring your mental clarity.",
+      "view": "icon",
+      "items": [
+        "cloud",
+        "lingering mental residue"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Careless mistakes skyrocket because half your mind is still stuck on the previous tab.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Missed a huge mistake"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So you spend more time fixing errors instead of making actual progress.",
+      "view": "list",
+      "items": [
+        "cross|preventable errors multiply",
+        "clock|wasted rework time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet millions of people pride themselves on juggling screens all day long.",
+      "view": "two",
+      "items": [
+        "confident",
+        "thinking",
+        "I multitask every day",
+        "Is that helping you?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Surely constant practice makes you immune to this cognitive drag, right?",
+      "view": "question",
+      "items": [
+        "Does practice make you immune?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What actually happens to your brain when you multitask every single day?",
+      "view": "icon",
+      "items": [
+        "search",
+        "the chronic trap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might assume that years of digital juggling turn you into a mental grandmaster.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I can easily handle four apps!"
+      ],
+      "chapter": "The Chronic Multitasker Trap",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "After all, the more you practice handling multiple feeds, the sharper your focus should get.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "constant digital feeds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2009, researchers Ophir, Nass, and Wagner put that exact belief to the test.",
+      "view": "steps",
+      "items": [
+        "search|test subjects",
+        "chart|measure focus"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They tracked heavy media multitaskers who constantly swap between tabs, videos, and chats.",
+      "view": "list",
+      "items": [
+        "phone|group chats",
+        "mail|incoming pings",
+        "chat|social feeds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then, the researchers tested their ability to ignore simple, irrelevant visual distractions.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "filtering visual noise"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The hypothesis was simple: power users would filter out background junk effortlessly.",
+      "view": "versus",
+      "items": [
+        "target|relevant signals",
+        "cloud|background noise"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But the results completely shocked the cognitive science community.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "the data made no sense!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Heavy multitaskers performed significantly worse on basic attention filter tests than light multitaskers.",
+      "view": "scale",
+      "items": [
+        "heavy multitaskers",
+        "light multitaskers",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Their brains literally could not stop tracking irrelevant red rectangles flashed on a screen.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "distraction overload"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even worse, the researchers discovered their working memory took a massive hit too.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "working memory degraded"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because their sensory filters broke down, useless junk flooded their short-term storage.",
+      "view": "steps",
+      "items": [
+        "cloud|irrelevant noise",
+        "warning|filter failure",
+        "brain|memory jammed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every tiny beep and badge hijacked their brain power, whether they wanted it to or not.",
+      "view": "list",
+      "items": [
+        "mail|unread alerts",
+        "chat|notification popups",
+        "bolt|attention hijacked"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why would juggling more incoming information destroy your fundamental ability to filter out trivia?",
+      "view": "question",
+      "items": [
+        "Why does juggling ruin your focus?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By rewarding every incoming ping, you train your brain to treat every distraction as urgent.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "rewarding constant pings"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are not mastering productivity; you are systematically conditioning yourself toward chronic distractibility.",
+      "view": "person",
+      "items": [
+        "worried",
+        "I cannot focus on anything!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So can you reverse this mental damage and reclaim your deep focus?",
+      "view": "title",
+      "items": [
+        "Rebuilding Your Deep Focus",
+        "target"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can rebuild your attention, but it starts with accepting how your mind works.",
+      "view": "question",
+      "items": [
+        "Rebuilding Your Deep Focus",
+        "target"
+      ],
+      "chapter": "Rebuilding Your Deep Focus",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your prefrontal cortex thrives only when it locks into one unbroken stream of thought.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Prefrontal cortex locked in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By dropping the multitasking myth, you eliminate the cognitive switching penalty holding you back.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Working in total flow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Single-tasking is not moving slower; it is dropping heavy weights from your brain.",
+      "view": "icon",
+      "items": [
+        "dumbbell",
+        "Drop the mental weight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "First, silence non-stop alerts and batch notifications into a few designated daily windows.",
+      "view": "steps",
+      "items": [
+        "phone|Silence alerts",
+        "clock|Batch check-ins",
+        "target|Deep work session"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of answering every ping immediately, check incoming messages at scheduled times.",
+      "view": "list",
+      "items": [
+        "mail|Check inbox at noon",
+        "chat|Reply to messages later"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This simple boundary lets you finish challenging work faster without exhausting your mental energy.",
+      "view": "scale",
+      "items": [
+        "Unbroken focus",
+        "Constant interruptions",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Compare a distracted brain juggling open tabs to an archer focused on one bullseye.",
+      "view": "versus",
+      "items": [
+        "warning|Scattered tab switching",
+        "target|Single clear objective"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Treat your attention like a sharp spotlight rather than a scattered floodlight spread thin.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Single narrow spotlight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Under that focused beam, deep memory formation and creative breakthroughs finally happen.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Deep memory encoding"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when you dedicate thirty uninterrupted minutes to a single project?",
+      "view": "question",
+      "items": [
+        "Can you focus for thirty minutes?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will feel an urge to switch, but resisting it retrains your cognitive control.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Resisting the urge to switch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step by step, you rebuild the mental filters that constant media multitasking broke down.",
+      "view": "steps",
+      "items": [
+        "shield|Block out distractions",
+        "brain|Rebuild mental filters"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You stop reacting to outside noise and reclaim full control over your mind.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "Reclaim your mental workspace"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Single-tasking is not outdated; it is your ultimate modern superpower for real success.",
+      "view": "two",
+      "items": [
+        "worried",
+        "calm",
+        "I'm juggling everything",
+        "I focus on one task"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Protect your precious energy by giving your full focus to one thing at once.",
+      "view": "title",
+      "items": [
+        "One Thing At A Time",
+        "target"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe to The Mind Lab for more mind-expanding science!",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "myth-vs-fact-multitasking",
+  "pillar": "memory and the brain",
+  "slug": "why-you-cannot-process-2-tasks-at-once",
+  "marks": {
+    "hook": 7,
+    "clear": 7,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "myth-vs-fact-multitasking",
+    "place": "memory and the brain",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
