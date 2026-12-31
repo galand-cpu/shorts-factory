@@ -1,0 +1,65 @@
+{
+  "job_id": "2026-12-31-1834-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "497C7F",
+  "created": "2026-12-31T18:34:23",
+  "given_script": true,
+  "ideaId": "story-your-quiet-work-compounding",
+  "updated": "2026-12-31T18:38:14",
+  "title": "Your Quiet Work Compounding",
+  "summary": "Money you save and invest grows slowly and out of sight for years before the growth becomes easy to see.",
+  "sources": [],
+  "slug": "your-quiet-work-compounding",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 10.3,
+  "kind": "story",
+  "plot": "seed film: You put in the hours. / Nothing shows. / Still nothing yet. / The hidden roots build strength beneath. / What are you growing?",
+  "duration_s": 17.8,
+  "lufs": -14.2,
+  "av": {
+    "overall": 9.1,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "music": 10,
+      "hook": 8.0,
+      "story": 8.5,
+      "originality": 7.0
+    }
+  },
+  "look_sound": {
+    "grade": 9.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10)"
+  },
+  "voice_role": null,
+  "scheduled": true,
+  "youtube_id": "tBrmg9vLJb0",
+  "youtube_url": "https://youtube.com/shorts/tBrmg9vLJb0",
+  "privacy": "private",
+  "publish_at": "2027-01-01T17:00:00Z",
+  "ig_due": "2027-01-01T17:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-01T17:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53054895858"
+}

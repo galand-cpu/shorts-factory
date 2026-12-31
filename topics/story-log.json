@@ -8228,5 +8228,76 @@
 "stronger",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-31",
+"title": "Your Quiet Work Compounding",
+"slug": "your-quiet-work-compounding",
+"plot": "seed film: You put in the hours. / Nothing shows. / Still nothing yet. / The hidden roots build strength beneath. / What are you growing?",
+"format": "film",
+"lesson": "money-grows-quiet",
+"shape": "seed",
+"opener": "dark",
+"cast": "she",
+"place": "seed",
+"look": {
+"pal": "ice",
+"bg": "plum",
+"fig": "she",
+"head": false,
+"glow": false
+},
+"words_said": "You put in the hours. / Nothing shows. / Still nothing yet. / The hidden roots build strength beneath. / What are you growing?",
+"names": [
+"She"
+],
+"plot_words": [
+"are",
+"beneath",
+"build",
+"film",
+"growing",
+"hidden",
+"hours",
+"nothing",
+"put",
+"roots",
+"seed",
+"shows",
+"still",
+"strength",
+"what",
+"yet",
+"you"
+],
+"text_words": [
+"are",
+"beneath",
+"build",
+"growing",
+"hidden",
+"hours",
+"nothing",
+"put",
+"roots",
+"shows",
+"still",
+"strength",
+"what",
+"yet",
+"you"
+],
+"hook_words": [
+"hours",
+"put",
+"you"
+],
+"title_words": [
+"compounding",
+"quiet",
+"work",
+"your"
+]
 }
 ]
