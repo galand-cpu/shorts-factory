@@ -57,7 +57,7 @@ BRANDS = {
             "trend_q": "plastic resin injection molding explained",
             "quote": "Need PP or PE resin? Request a quote: canpolymer.com"},
 }
-SKIN = {"cpf": "cpfx"}      # brand/story/cpf.js is CanPolymer's thriller world; its explainer look lives in cpfx.js
+SKIN = {"cpf": "cpfx", "tmrw": "tmrw2"}      # brand/story/cpf.js is CanPolymer's thriller world; its explainer look lives in cpfx.js
 ICONS = ("brain heart phone clock coin chat bulb magnet shield scale chart eye lock house person people star check cross bolt moon sun cup book target "
          "hourglass mask fire cloud dumbbell calendar mail question arrow gift robot chip city car drone rocket globe gear battery dna wifi plane satellite "
          "solar atom vr arm search warning leaf water hand server money pellets bag molder bottle cap film pipe truck thermo certificate").split()
