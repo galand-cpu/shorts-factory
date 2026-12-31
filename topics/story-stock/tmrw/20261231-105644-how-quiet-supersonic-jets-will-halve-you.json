@@ -1,0 +1,142 @@
+{
+ "title": "How Quiet Supersonic Jets Will Halve YOUR Flight Time",
+ "lines": [
+  {
+   "text": "For fifty years, flying supersonic above your home was illegal, but quiet flight changes everything.",
+   "view": "icon",
+   "items": [
+    "plane",
+    "50-year overland ban"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "In 1973, overland supersonic flights were banned because explosive booms damaged windows and disturbed communities.",
+   "view": "city",
+   "items": [
+    "day",
+    "1973 boom damage"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Supersonic shockwaves naturally collide in flight, merging into an explosive double crack across entire towns.",
+   "view": "steps",
+   "items": [
+    "plane|shockwaves form",
+    "bolt|waves collide",
+    "warning|explosive sonic boom"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "To solve this, NASA designed the experimental X-59 with an elongated needle nose.",
+   "view": "lab",
+   "items": [
+    "engineering quiet supersonic shapes"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This nose separates shockwaves, preventing them from fusing as they travel toward the ground.",
+   "view": "versus",
+   "items": [
+    "bolt|colliding shockwaves",
+    "shield|separated quiet waves"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Ground noise drops to 75 perceived decibels, sounding like a soft car door closing.",
+   "view": "stat",
+   "items": [
+    "75 perceived decibels",
+    "soft ground thud"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Proving quiet flight clears legal hurdles to overturn half a century of overland bans.",
+   "view": "scale",
+   "items": [
+    "1973 flight ban",
+    "quiet noise data",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Now, commercial aerospace is preparing quiet high-speed routes across the globe.",
+   "view": "globe",
+   "items": [
+    "global overland corridors"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Boom Supersonic predicts Mach 1.7 airliners could halve transcontinental flight durations by the mid-2030s.",
+   "view": "title",
+   "items": [
+    "Boom Supersonic predicts Mach airliners"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Initial seats will target premium travelers, but overland corridors will permanently accelerate global transit.",
+   "view": "person",
+   "items": [
+    "thinking",
+    "premium pricing initially"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Silent supersonic skies are coming, so follow Tomorrow Explained for what arrives next.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Quiet supersonic aircraft are redesigning shockwaves to turn explosive sonic booms into gentle thuds. Here is how new aerodynamic designs could restore overland supersonic travel by the mid-2030s.",
+ "tags": [
+  "supersonic",
+  "aviation",
+  "planes",
+  "travel",
+  "engineering",
+  "future"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "quiet-supersonic-flight",
+ "pillar": "transport",
+ "slug": "how-quiet-supersonic-jets-will-halve-your-flight-time",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 7
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "quiet-supersonic-flight",
+  "place": "transport",
+  "opener": "icon",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

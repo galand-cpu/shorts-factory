@@ -622,5 +622,21 @@
 "pillar": "AI",
 "form": "long",
 "title": "How AI Will PREDICT Your Weather In Seconds"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-31",
+"topic": "space-solar-power",
+"pillar": "energy",
+"form": "short",
+"title": "How Space Satellites Will BEAM Solar Power to You"
+},
+{
+"brand": "tmrw",
+"date": "2026-12-31",
+"topic": "quiet-supersonic-flight",
+"pillar": "transport",
+"form": "short",
+"title": "How Quiet Supersonic Jets Will Halve YOUR Flight Time"
 }
 ]

@@ -506,5 +506,135 @@
   "pillar": "medicine and the body",
   "form": "short long",
   "source": "ai research 2026-12-29"
+ },
+ {
+  "id": "space-debris-harvesters",
+  "title": "Inside the race to build space debris harvesters",
+  "angle": "Viewers will understand the engineering behind autonomous robotic harvesters designed to deorbit defunct satellites and prevent low Earth orbit from becoming completely impassable.",
+  "facts": [
+   "Over 36,500 pieces of artificial orbital debris larger than 10 centimeters are currently tracked circling Earth (European Space Agency, 2024).",
+   "The ClearSpace-1 mission is scheduled to execute the first active robotic capture and controlled atmospheric deorbit of a rocket upper stage (ESA and ClearSpace, 2023).",
+   "The Kessler Syndrome outlines a theoretical tipping point where orbital collision density creates a self-sustaining cascade of dangerous fragments (Donald J. Kessler, NASA, 1978)."
+  ],
+  "pillar": "space",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "enhanced-geothermal-energy",
+  "title": "Enhanced geothermal energy explained",
+  "angle": "Viewers will discover how drilling techniques borrowed from oil extraction are unlocking clean subterranean heat anywhere on the globe rather than just near volcanoes.",
+  "facts": [
+   "Enhanced Geothermal Systems pump pressurized water into deep, impermeable hot granite to create artificial fractures and circulate steam to turbines (US Department of Energy, 2022).",
+   "A commercial 3.5-megawatt pilot successfully delivered clean electricity to the Nevada power grid using horizontal geothermal drilling (Fervo Energy, 2023).",
+   "The US Department of Energy predicts that next-generation geothermal systems could provide over 90 gigawatts of baseline power in the United States by 2050 (US DOE Geothermal Technologies Office, 2024)."
+  ],
+  "pillar": "energy",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "silicon-mems-speakers",
+  "title": "The real reason micro-speakers are ditching moving magnets",
+  "angle": "Viewers will see how microscopic silicon chips using piezoelectric vibrations are replacing century-old coil speakers to make earbuds louder, thinner, and water-immune.",
+  "facts": [
+   "Dynamic loudspeakers still operate on copper voice coils and moving magnets patented in the early twentieth century (Rice-Kellogg patent, 1925).",
+   "Piezoelectric MEMS micro-speakers achieve mechanical response speeds up to 150 times faster than magnetic drivers while cutting power use (xMEMS Labs, 2023).",
+   "Fabricating speakers directly on silicon wafers allows the total acoustic component thickness to shrink below one millimeter for future wearable tech (IEEE Spectrum, 2023)."
+  ],
+  "pillar": "everyday gadgets",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "underground-pneumatic-waste",
+  "title": "What happens when cities move all trash underground",
+  "angle": "Viewers will understand how high-speed pneumatic tube networks can eliminate smelly curbside garbage trucks and redefine municipal sanitation in dense urban areas.",
+  "facts": [
+   "Pneumatic waste networks move solid refuse through subterranean steel conduits using air vacuums reaching speeds of 70 kilometers per hour (Envac, 2022).",
+   "New York City's Roosevelt Island has operated an automated underground vacuum waste system since the 1970s, keeping standard trash trucks off residential streets (Roosevelt Island Operating Corporation, 2021).",
+   "Retrofitting district-scale underground collection in cities like Barcelona and Songdo reduced local municipal garbage truck emissions and surface collection noise by over 80 percent (C40 Cities, 2019)."
+  ],
+  "pillar": "future cities",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "bioprinting-human-organs",
+  "title": "Why 3D printing transplantable organs is harder than it looks",
+  "angle": "Viewers will learn why stacking living cells into human organs is blocked by microscopic vascular networks that current bioprinters struggle to recreate.",
+  "facts": [
+   "More than 100,000 patients remain on waiting lists for donor organ transplants in the United States alone (Organ Procurement and Transplantation Network, 2024).",
+   "The primary barrier to bioprinting solid organs is vascularization, as unperfused tissues thicker than 200 micrometers starve of oxygen and die within hours (Nature Reviews Materials, 2020).",
+   "Scientists have printed miniature organ prototypes containing functional vessels using collagen hydrogels, but sustaining thick metabolically dense tissue long-term remains unachieved (Science, 2019)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "quiet-supersonic-flight",
+  "title": "How quiet supersonic flight will change air travel by 2035",
+  "angle": "Viewers will see how aerodynamic shaping disperses sonic booms into soft thuds, clearing legal hurdles to bring back commercial supersonic speeds over land.",
+  "facts": [
+   "Civilian overland supersonic flights were banned in the United States in 1973 because explosive sonic booms damaged windows and disturbed communities (FAA, 1973).",
+   "NASA designed the experimental X-59 aircraft with an extended needle nose to separate supersonic shockwaves, reducing sonic boom ground noise to 75 perceived decibels (NASA, 2024).",
+   "Boom Supersonic predicts that commercially viable overland supersonic jetliners flying at Mach 1.7 could halve transcontinental flight durations by the mid-2030s (Boom Supersonic, 2023)."
+  ],
+  "pillar": "transport",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "neuromorphic-computing",
+  "title": "Neuromorphic computing explained",
+  "angle": "Viewers will discover how brain-inspired analog silicon chips bypass the computing bottleneck to run sophisticated artificial intelligence at a fraction of today's electricity cost.",
+  "facts": [
+   "Conventional computers suffer from the von Neumann bottleneck, where shunting continuous data between processors and RAM consumes the vast majority of total energy (IEEE Transactions on Computers, 2021).",
+   "Neuromorphic processors replicate biological neurons by combining memory with processing, computing with asynchronous electrical spikes (Nature, 2022).",
+   "Intel's Loihi 2 neuromorphic chip demonstrated up to 100 times greater energy efficiency than conventional GPUs on specialized sensory inference tasks (Intel Labs, 2021)."
+  ],
+  "pillar": "AI",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "soft-robotics",
+  "title": "What happens when robots ditch metal for soft silicone",
+  "angle": "Viewers will understand how bio-inspired flexible materials allow soft machines to safely assist delicate surgery and survive crushing ocean depths that destroy metal hulls.",
+  "facts": [
+   "Soft robots replace rigid joints with elastomer bladders, hydrogels, and artificial muscles that deform dynamically to handle delicate objects without damaging them (Nature, 2016).",
+   "A soft autonomous robotic fish powered by onboard dielectric elastomer muscles withstood hydrostatic pressure exceeding 110 megapascals in the Mariana Trench (Zhejiang University, Nature, 2021).",
+   "Grand View Research predicts the global soft robotics market will expand from 1.5 billion dollars in 2023 to more than 11 billion dollars by 2030 (Grand View Research, 2023)."
+  ],
+  "pillar": "robots",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "artificial-pancreas-systems",
+  "title": "How the artificial pancreas will change diabetes care by 2030",
+  "angle": "Viewers will learn how autonomous closed-loop hormone delivery systems are turning chronic blood sugar management into a fully automated background process.",
+  "facts": [
+   "Automated insulin delivery pairs subcutaneous glucose monitors directly with micro-pumps using real-time control algorithms to calculate dosages without user input (The Lancet, 2022).",
+   "Clinical trials show closed-loop artificial pancreas systems increase the time patients spend in safe glucose range by 2 to 3 hours daily compared to traditional injections (New England Journal of Medicine, 2020).",
+   "The American Diabetes Association updated its clinical guidance to formally recommend automated insulin delivery systems for all individuals with Type 1 diabetes (ADA Standards of Care, 2024)."
+  ],
+  "pillar": "medicine and the body",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
+ },
+ {
+  "id": "battery-free-electronics",
+  "title": "Inside the race to build battery-free electronics",
+  "angle": "Viewers will see how ambient radiofrequency harvesters and ultra-low-power microchips are creating zero-maintenance sensors that run perpetually on thin air.",
+  "facts": [
+   "Ambient radiofrequency harvesting circuits capture stray Wi-Fi and cellular transmissions, converting electromagnetic waves directly into continuous micro-watts of DC power (IEEE Microwave Magazine, 2021).",
+   "The European Commission projects that hundreds of billions of IoT nodes will deploy worldwide by 2035, warning of catastrophic e-waste if each requires physical battery replacement (EU Commission Eco-design Report, 2023).",
+   "MIT engineers developed an atomic-scale flexible rectifier using molybdenum disulfide that converts 2.4-gigahertz Wi-Fi signals into 40 microwatts of electrical power (Nature, 2019)."
+  ],
+  "pillar": "energy",
+  "form": "short long",
+  "source": "ai research 2026-12-31"
  }
 ]
