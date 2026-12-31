@@ -1,0 +1,374 @@
+{
+  "slug": "who-builds-the-path",
+  "title": "Who builds the path?",
+  "plot": "stairs film: 99% of you wait here. / Most wait for a sign first. / The price of leading. / Failure is a map. / Who is following your light?",
+  "summary": "The road you build by going first becomes easier for the people behind you.",
+  "description": "One person takes the risk. Others follow the light.\n\nSave this for the day you need it.",
+  "tags": [
+    "leadership",
+    "courage",
+    "path",
+    "growth",
+    "pioneer"
+  ],
+  "brand": "mot",
+  "hook": "",
+  "people": {
+    "a": {
+      "name": "He"
+    }
+  },
+  "look": {
+    "pal": "emerald",
+    "bg": "umber",
+    "fig": "he"
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "99% of you wait here. / Most wait for a sign first. / The price of leading. / Failure is a map. / Who is following your light?",
+      "view": "film",
+      "items": []
+    }
+  ],
+  "film": {
+    "scene": "stairs",
+    "up1": [
+      [
+        0,
+        0
+      ],
+      [
+        2.7,
+        1
+      ],
+      [
+        3.85,
+        2
+      ],
+      [
+        4.67,
+        3
+      ],
+      [
+        5.33,
+        4
+      ],
+      [
+        5.87,
+        5
+      ],
+      [
+        6.33,
+        6
+      ],
+      [
+        6.73,
+        7
+      ],
+      [
+        7.09,
+        8
+      ],
+      [
+        7.42,
+        9
+      ],
+      [
+        7.73,
+        10
+      ],
+      [
+        8.02,
+        11
+      ],
+      [
+        8.3,
+        12
+      ]
+    ],
+    "up2": [
+      [
+        10.98,
+        10
+      ],
+      [
+        11.88,
+        11
+      ],
+      [
+        12.48,
+        13
+      ],
+      [
+        12.9,
+        14
+      ],
+      [
+        13.272,
+        15
+      ],
+      [
+        13.601,
+        16
+      ],
+      [
+        13.892,
+        17
+      ],
+      [
+        14.15,
+        18
+      ],
+      [
+        14.378,
+        19
+      ],
+      [
+        14.58,
+        20
+      ],
+      [
+        14.759,
+        21
+      ],
+      [
+        14.917,
+        22
+      ],
+      [
+        15.057,
+        23
+      ],
+      [
+        15.181,
+        24
+      ],
+      [
+        15.291,
+        25
+      ],
+      [
+        15.388,
+        26
+      ],
+      [
+        15.474,
+        27
+      ],
+      [
+        15.55,
+        28
+      ],
+      [
+        15.617,
+        29
+      ],
+      [
+        15.676,
+        30
+      ],
+      [
+        15.729,
+        31
+      ],
+      [
+        15.779,
+        32
+      ],
+      [
+        15.829,
+        33
+      ],
+      [
+        15.879,
+        34
+      ],
+      [
+        15.929,
+        35
+      ],
+      [
+        15.979,
+        36
+      ],
+      [
+        16.029,
+        37
+      ],
+      [
+        16.079,
+        38
+      ],
+      [
+        16.129,
+        39
+      ],
+      [
+        16.179,
+        40
+      ],
+      [
+        16.229,
+        41
+      ],
+      [
+        16.279,
+        42
+      ],
+      [
+        16.329,
+        43
+      ],
+      [
+        16.379,
+        44
+      ],
+      [
+        16.429,
+        45
+      ],
+      [
+        16.479,
+        46
+      ],
+      [
+        16.529,
+        47
+      ],
+      [
+        16.579,
+        48
+      ],
+      [
+        16.629,
+        49
+      ],
+      [
+        16.679,
+        50
+      ],
+      [
+        16.729,
+        51
+      ],
+      [
+        16.779,
+        52
+      ],
+      [
+        16.829,
+        53
+      ],
+      [
+        16.879,
+        54
+      ],
+      [
+        16.929,
+        55
+      ],
+      [
+        16.979,
+        56
+      ],
+      [
+        17.029,
+        57
+      ],
+      [
+        17.079,
+        58
+      ],
+      [
+        17.129,
+        59
+      ],
+      [
+        17.179,
+        60
+      ]
+    ],
+    "fall": {
+      "n": 12,
+      "t": 8.46,
+      "d": 0.72,
+      "to": 10,
+      "rise": 10.18
+    },
+    "pull": 13.601,
+    "top": 17.179,
+    "others": [],
+    "total": 21.08,
+    "look": {
+      "pal": "emerald",
+      "bg": "umber",
+      "fig": "he"
+    }
+  },
+  "words": {
+    "open": "99% of you wait here.",
+    "step": "Most wait for a sign first.",
+    "fall": "The price of leading.",
+    "again": "Failure is a map.",
+    "end": "Who is following your light?"
+  },
+  "sources": [],
+  "words_said": "99% of you wait here. / Most wait for a sign first. / The price of leading. / Failure is a map. / Who is following your light?",
+  "ingredients": {
+    "format": "film",
+    "lesson": "make-the-road",
+    "shape": "stairs",
+    "opener": "dark",
+    "cast": "he",
+    "place": "stairs",
+    "look": {
+      "pal": "emerald",
+      "bg": "umber",
+      "fig": "he"
+    },
+    "words_said": "99% of you wait here. / Most wait for a sign first. / The price of leading. / Failure is a map. / Who is following your light?"
+  },
+  "editor": {
+    "send": 8,
+    "fits": 9,
+    "fresh": 8,
+    "turn": 9,
+    "hook": 9,
+    "tension": 8,
+    "reply": 9
+  },
+  "texts": [
+    {
+      "k": "open",
+      "t": 0.1,
+      "d": 2.1,
+      "say": "99% of you wait here."
+    },
+    {
+      "k": "step",
+      "t": 2.95,
+      "d": 2.1,
+      "say": "Most wait for a sign first."
+    },
+    {
+      "k": "fall",
+      "t": 9.33,
+      "d": 1.7,
+      "say": "The price of leading."
+    },
+    {
+      "k": "again",
+      "t": 11.78,
+      "d": 1.9,
+      "say": "Failure is a map."
+    },
+    {
+      "k": "end",
+      "t": 17.68,
+      "d": 3.6,
+      "say": "Who is following your light?",
+      "gold": true
+    }
+  ]
+}
