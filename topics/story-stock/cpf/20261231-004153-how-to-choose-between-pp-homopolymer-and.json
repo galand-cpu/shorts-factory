@@ -1,0 +1,167 @@
+{
+ "title": "How to Choose Between PP Homopolymer and Copolymer",
+ "lines": [
+  {
+   "text": "Your molded polypropylene crates keep shattering during winter transport.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Crates cracking in cold transit?",
+    "warning"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You are likely running a standard homopolymer PP instead of a copolymer.",
+   "view": "versus",
+   "items": [
+    "pellets|Homopolymer",
+    "pellets|Copolymer"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Homopolymer polypropylene is made purely from propylene monomer.",
+   "view": "icon",
+   "items": [
+    "pellets",
+    "Propylene monomer only"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It delivers maximum stiffness, but exhibits poor impact resistance when temperatures drop.",
+   "view": "scale",
+   "items": [
+    "Stiffness",
+    "Cold impact",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "To fix clarity or melting behavior, producers use random copolymer PP.",
+   "view": "steps",
+   "items": [
+    "pellets|Propylene base",
+    "dna|Ethylene distributed",
+    "bottle|Clear parts"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It incorporates a small amount of ethylene spread evenly along the chain.",
+   "view": "title",
+   "items": [
+    "Random Copolymer PP",
+    "atom"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That disruption enhances optical clarity and significantly lowers the melting point.",
+   "view": "list",
+   "items": [
+    "eye|Better clarity",
+    "thermo|Lower melt point"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch: random copolymer still cannot survive freezing shock.",
+   "view": "question",
+   "items": [
+    "Need extreme low temp toughness?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "For heavy drops in cold warehouses, switch to impact copolymer PP.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Impact Copolymer"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It contains a rubbery ethylene-propylene phase dispersed within the rigid matrix.",
+   "view": "steps",
+   "items": [
+    "pellets|Rigid matrix",
+    "gear|Rubbery phase",
+    "shield|Impact resistance"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This rubber network absorbs shocks, greatly improving impact strength at low temperatures.",
+   "view": "list",
+   "items": [
+    "shield|Absorbs impact",
+    "thermo|Resists cold"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Rule of thumb: choose homopolymer for stiffness, random for clarity, impact for cold drops.",
+   "view": "two",
+   "items": [
+    "thinking",
+    "confident",
+    "Which PP for cold?",
+    "Pick impact copolymer!"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow CanPolymer for practical resin selection rules on your plant floor.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "PP homopolymer offers superior stiffness, while random copolymer provides clarity and impact copolymer adds cold-temperature fracture resistance. Learn how each polypropylene structure behaves so you can specify the right resin for your plant.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "polypropylene",
+  "homopolymer",
+  "copolymer",
+  "plastics",
+  "injection",
+  "molding"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "pp-homopolymer-vs-copolymer",
+ "pillar": "melt flow and grades",
+ "slug": "how-to-choose-between-pp-homopolymer-and-copolymer",
+ "marks": {
+  "hook": 9,
+  "clear": 9,
+  "true": 10,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "pp-homopolymer-vs-copolymer",
+  "place": "melt flow and grades",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}
