@@ -1,0 +1,240 @@
+"""The reference library: one combined analysis per video we are allowed to study, saved once, compared with the rest.
+
+Owner 2026-12-30: "one integrated intelligence system that learns from successful videos and continuously makes our
+own content better". What goes in, and why only that:
+- our OWN published videos (always ours to analyse), and
+- files the owner puts in references/<brand>/inbox/ that we are AUTHORISED to analyse (made by us, licensed, or with
+  the creator's permission), each optionally with a <name>.json beside it: {"url", "creator", "views", "likes",
+  "comments", "permission"}.
+Other creators' videos are never downloaded (YouTube and Instagram forbid it); their public numbers still come from
+the daily research (worker/trends/breakouts.py).
+
+Tools, run one after another to spare the laptop (low memory): watchreel (MIT, local: transcript, on-screen text,
+hook, cuts, pace, loudness, loop) + our own grader worker/learning/av.py (picture changes, contrast, colour, music,
+voice) + a colour palette from the key frames. Media stays on this machine; only the findings (text and numbers) go
+in data/learning/<brand>/references.json, which the writers read.
+
+  python -m worker.learning.reference <brand>            analyse everything new in references/<brand>/inbox
+  python -m worker.learning.reference <brand> --report   rewrite the report from the library
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import shutil
+import statistics
+import subprocess
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+REFS = ROOT / "references"                      # media: local only, never committed (see .gitignore)
+DATA = ROOT / "data" / "learning"
+WATCHREEL = shutil.which("watchreel") or str(Path.home() / ".local" / "bin" / "watchreel")
+MODEL = os.environ.get("WATCHREEL_MODEL", "small")      # the small speech model fits this laptop's memory
+
+
+def _lib_file(brand: str) -> Path:
+    return DATA / brand / "references.json"
+
+
+def load(brand: str) -> dict:
+    f = _lib_file(brand)
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"videos": {}}
+
+
+def save(brand: str, lib: dict) -> None:
+    f = _lib_file(brand)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(lib, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def fingerprint(video: Path) -> str:
+    """Same file = same id, whatever it is called, so a video is never analysed twice."""
+    h = hashlib.sha256()
+    with open(video, "rb") as fh:
+        for b in iter(lambda: fh.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()[:16]
+
+
+def watch(video: Path, out: Path) -> dict:
+    out.mkdir(parents=True, exist_ok=True)
+    if (out / "report.json").exists():      # already extracted: reuse the transcript, frames and text, never redo them
+        return json.loads((out / "report.json").read_text(encoding="utf-8"))
+    env = {**os.environ, "WATCHREEL_MODEL": MODEL}
+    r = subprocess.run([WATCHREEL, str(video), "--mode", "reel", "--ocr", "--format", "json", "--out", str(out)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, timeout=1800)
+    rep = out / "report.json"
+    if not rep.exists():
+        raise RuntimeError(f"watchreel gave no report: {(r.stderr or r.stdout)[-300:]}")
+    return json.loads(rep.read_text(encoding="utf-8"))
+
+
+def palette(frames: list[Path], k: int = 5) -> list[str]:
+    """The main colours of the key frames (k-means on a few thousand pixels): hex, most common first."""
+    import cv2
+    import numpy as np
+    px = []
+    for f in frames[:: max(1, len(frames) // 12)]:
+        im = cv2.imread(str(f))
+        if im is not None:
+            px.append(cv2.resize(im, (48, 85)).reshape(-1, 3))
+    if not px:
+        return []
+    x = np.concatenate(px).astype("float32")
+    _, lab, cen = cv2.kmeans(x, k, None, (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 20, 1.0), 3, cv2.KMEANS_PP_CENTERS)
+    order = np.argsort(-np.bincount(lab.ravel(), minlength=k))
+    return ["#%02x%02x%02x" % tuple(int(v) for v in cen[i][::-1]) for i in order]
+
+
+def _first(text_spans: list, upto: float) -> str:
+    return " | ".join(str(s.get("text", "")).strip() for s in text_spans if float(s.get("start", 0)) <= upto)[:200]
+
+
+def combine(meta: dict, wr: dict, av: dict, colours: list[str]) -> dict:
+    """One record from all the tools: every field the owner listed, each from the tool that measures it."""
+    reel, audio, m = wr.get("reel") or {}, (wr.get("audio") or {}).get("ratios") or {}, av.get("measured") or {}
+    tr = wr.get("transcript") or []
+    segs = tr.get("segments", tr) if isinstance(tr, dict) else tr
+    words = " ".join(str(s.get("text", "")).strip() for s in segs)
+    dur = float(reel.get("duration") or m.get("duration") or 0)
+    last = [s for s in segs if float(s.get("start", 0)) >= dur - 5]
+    ocr = wr.get("ocr") or []
+    ocr = ocr.get("items", []) if isinstance(ocr, dict) else ocr
+    hook = reel.get("hook") or {}
+    return {
+        **{k: meta.get(k) for k in ("url", "creator", "views", "likes", "comments", "permission", "source")},
+        "engagement_rate": round((meta.get("likes", 0) + meta.get("comments", 0)) / meta["views"], 4) if meta.get("views") else None,
+        "duration_s": round(dur, 1),
+        "opening_hook": {"first_words": " ".join(words.split()[:14]), "speech_starts_s": hook.get("speech_starts"), "first_cut_s": hook.get("first_cut"),
+                         "first_frame_text": hook.get("first_frame_text"), "first_text": _first(ocr, 1.0)},
+        "narration": {"has_speech": wr.get("has_speech"), "words_per_minute": reel.get("words_per_minute"), "pauses": reel.get("pauses"),
+                      "speech_share": audio.get("speech"), "voice_score": (av.get("scores") or {}).get("voice")},
+        "music_and_sound": {"music_share": audio.get("music"), "noise_share": audio.get("noise"), "silence_share": audio.get("silence"),
+                            "loudness": reel.get("loudness") or {"lufs": m.get("lufs"), "true_peak": m.get("true_peak")}, "music_score": (av.get("scores") or {}).get("music")},
+        "visual": {"palette": colours, "contrast": m.get("contrast"), "brightness": m.get("brightness"), "colourfulness": m.get("colourfulness"),
+                   "still_share": m.get("still_share"), "black_share": m.get("black_share")},
+        "editing": {"hard_cuts": len(reel["cuts"]) if isinstance(reel.get("cuts"), list) else reel.get("cuts"), "cut_times_s": reel.get("cuts") if isinstance(reel.get("cuts"), list) else None, "cuts_per_10s": reel.get("cuts_per_10s"), "picture_changes_per_min": m.get("changes_per_min"),
+                    "pacing_score": (av.get("scores") or {}).get("pacing"), "loops": reel.get("loops")},
+        "captions": {"on_screen_text_share": reel.get("on_screen_text_share"), "word_by_word": reel.get("word_captions"), "lines": len(ocr)},
+        "ending": {"last_words": " ".join(str(s.get("text", "")).strip() for s in last)[-200:], "last_text": _first([s for s in ocr if float(s.get("start", 0)) >= dur - 5], 1e9),
+                   "call_to_action": any(w in words.lower()[-160:] for w in ("follow", "subscribe", "comment", "share", "save", "link"))},
+        "look_and_sound_grade": (av.get("look_sound") or {}).get("summary"),
+        "transcript": words[:4000],
+    }
+
+
+def analyse(brand: str, video: Path, meta: dict | None = None, work: Path | None = None) -> tuple[str, dict, bool]:
+    """-> (id, record, new?). An id already in the library is not analysed again."""
+    from . import av as avmod
+    lib = load(brand)
+    vid = fingerprint(video)
+    if vid in lib["videos"]:
+        return vid, lib["videos"][vid], False
+    meta = meta or {}
+    work = work or (REFS / brand / "work" / vid)
+    wr = watch(video, work)                                       # 1. transcript, on-screen text, hook, cuts, pace
+    av = json.loads((work / "av.json").read_text(encoding="utf-8")) if (work / "av.json").exists() else avmod.inspect(video, None, brand, work / "av.json")      # 2. our grader
+    frames = sorted((work / "frames").glob("*.jpg"))
+    rec = {"id": vid, "file": video.name, "analysed": date.today().isoformat(), "brand": brand, **combine(meta, wr, av, palette(frames)),
+           "key_frames": [str(f.relative_to(ROOT)) if f.is_relative_to(ROOT) else str(f) for f in frames[:: max(1, len(frames) // 8)]]}
+    lib["videos"][vid] = rec
+    save(brand, lib)
+    return vid, rec, True
+
+
+def patterns(brand: str) -> list[str]:
+    """What the stronger videos in the library share, compared with the rest. Never a claim that one thing caused the views."""
+    vs = [v for v in load(brand)["videos"].values() if v.get("views")]
+    if len(vs) < 4:
+        return [f"{len(vs)} reference videos with view counts: at least 4 are needed before comparing (no pattern claimed yet)"]
+    vs.sort(key=lambda v: -v["views"])
+    top, rest = vs[: len(vs) // 2], vs[len(vs) // 2:]
+
+    def med(group, path):
+        xs = []
+        for v in group:
+            x = v
+            for p in path:
+                x = (x or {}).get(p) if isinstance(x, dict) else None
+            if isinstance(x, (int, float)) and not isinstance(x, bool):
+                xs.append(x)
+        return statistics.median(xs) if xs else None
+    out = []
+    for label, path in (("length (s)", ["duration_s"]), ("speech pace (words/min)", ["narration", "words_per_minute"]),
+                        ("picture changes/min", ["editing", "picture_changes_per_min"]), ("on-screen text share", ["captions", "on_screen_text_share"]),
+                        ("music share", ["music_and_sound", "music_share"]), ("contrast", ["visual", "contrast"])):
+        a, b = med(top, path), med(rest, path)
+        if a is not None and b is not None:
+            out.append(f"{label}: median {a:.3g} on the stronger half vs {b:.3g} on the rest ({len(top)} vs {len(rest)} videos; a pattern, not proof)")
+    return out
+
+
+def remember(brand: str) -> list[dict]:
+    """Owner 2026-12-30: 'i want information to stack and for it to keep remembering past info'. Each day's patterns are
+    kept with their date (one snapshot a day, never deleted), so the library shows how the findings change over time."""
+    lib = load(brand)
+    snap = {"date": date.today().isoformat(), "videos": len(lib["videos"]), "patterns": patterns(brand)}
+    hist = [h for h in lib.get("history", []) if h["date"] != snap["date"]] + [snap]
+    lib["history"] = hist
+    save(brand, lib)
+    return hist
+
+
+def report(brand: str) -> Path:
+    remember(brand)
+    lib = load(brand)
+    lines = [f"# Reference library - {brand} ({len(lib['videos'])} videos, {date.today().isoformat()})", "",
+             "Only videos we are allowed to analyse: our own, and files the owner supplied with permission.", "", "## Patterns"]
+    lines += [f"- {p}" for p in patterns(brand)] + ["", "## How the findings changed (kept every day)"]
+    lines += [f"- {h['date']}: {h['videos']} videos; " + ("; ".join(h["patterns"])[:300] or "no patterns yet") for h in lib.get("history", [])[-14:]] + ["", "## Videos"]
+    for v in sorted(lib["videos"].values(), key=lambda v: -(v.get("views") or 0)):
+        if "opening_hook" not in v:      # a record without the full analysis is listed, not printed in detail
+            lines += [f"### {v.get('file')} - incomplete record", ""]
+            continue
+        lines += [f"### {v.get('file')} - {v.get('creator') or 'ours'} - {v.get('views') or 'views unknown'} views",
+                  f"- URL: {v.get('url') or '-'} | permission: {v.get('permission') or '-'} | length {v['duration_s']} s",
+                  f"- Hook: \"{v['opening_hook']['first_words']}\" | first text: {v['opening_hook']['first_text'] or '-'}",
+                  f"- Narration: speech {v['narration']['has_speech']}, {v['narration']['words_per_minute']} words/min, pauses {v['narration']['pauses']}",
+                  f"- Sound: music share {v['music_and_sound']['music_share']}, loudness {v['music_and_sound']['loudness']}",
+                  f"- Picture: palette {', '.join(v['visual']['palette'])}, contrast {v['visual']['contrast']}, colourfulness {v['visual']['colourfulness']}",
+                  f"- Editing: {v['editing']['hard_cuts']} hard cuts, {v['editing']['picture_changes_per_min']} picture changes/min, loops {v['editing']['loops']}",
+                  f"- Captions: text on {v['captions']['on_screen_text_share']} of frames, word-by-word {v['captions']['word_by_word']}",
+                  f"- Ending: \"{v['ending']['last_words']}\" | call to action: {v['ending']['call_to_action']}",
+                  f"- Grade: {v.get('look_and_sound_grade')}", ""]
+    f = DATA / brand / "references.md"
+    f.write_text("\n".join(lines), encoding="utf-8")
+    return f
+
+
+def text(brand: str) -> str:
+    """The block the writers get: patterns from the library (techniques only, never anyone's words)."""
+    ps = [p for p in patterns(brand) if "needed" not in p]
+    return ("\nREFERENCE LIBRARY (videos we may study, measured frame by frame and by ear; patterns, not proof):\n- " + "\n- ".join(ps)
+            + "\nUse these as techniques. Never reuse anyone's words, footage, music or voice.\n") if ps else ""
+
+
+def run_inbox(brand: str) -> list[str]:
+    inbox = REFS / brand / "inbox"
+    out = []
+    for v in sorted(p for p in inbox.glob("*") if p.suffix.lower() in (".mp4", ".mov", ".webm", ".mkv")) if inbox.exists() else []:
+        side = v.with_suffix(".json")
+        meta = json.loads(side.read_text(encoding="utf-8")) if side.exists() else {}
+        if not meta.get("permission"):
+            out.append(f"{v.name}: skipped - add a {side.name} with \"permission\" saying why we may analyse it")
+            continue
+        vid, rec, new = analyse(brand, v, meta)          # one at a time: the laptop has little free memory
+        out.append(f"{v.name}: {'analysed' if new else 'already in the library'} ({vid})")
+    report(brand)
+    return out
+
+
+if __name__ == "__main__":
+    b = sys.argv[1]
+    if "--report" in sys.argv:
+        print(report(b))
+    else:
+        print("\n".join(run_inbox(b)) or "nothing in the inbox")

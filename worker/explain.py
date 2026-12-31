@@ -146,7 +146,7 @@ def _working(brand: str) -> str:
     try:      # the niche's top videos + the channel's learned production profile (worker/learning)
         from .trends import breakouts
         from .learning import profile
-        out += breakouts.text(brand) + profile.text(brand)
+        out += breakouts.text(brand) + __import__('worker.learning.reference', fromlist=['text']).text(brand) + profile.text(brand)
     except Exception:  # noqa: BLE001
         pass
     return out
