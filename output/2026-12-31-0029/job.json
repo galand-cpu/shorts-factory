@@ -8,7 +8,7 @@
   "created": "2026-12-31T00:29:03",
   "given_script": true,
   "ideaId": "story-melt-flow-for-injection-blow-molding-film",
-  "updated": "2026-12-31T00:41:17",
+  "updated": "2026-12-31T07:08:05",
   "title": "Melt Flow for Injection, Blow Molding & Film",
   "summary": "",
   "sources": [],
@@ -57,9 +57,71 @@
   "publish_at": "2026-12-31T12:00:00Z",
   "ig_due": "2026-12-31T12:00:00Z",
   "ig_status": "waiting",
-  "ig_tries": 0,
+  "ig_tries": 1,
   "fb_due": "2026-12-31T12:00:00Z",
   "fb_status": "waiting",
   "fb_tries": 0,
-  "media_run": "52908100781"
+  "media_run": "52908100781",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "1218989562110740",
+        "title": "Si",
+        "artist": "Damian Ferrari",
+        "url": "https://www.instagram.com/reels/audio/1218989562110740/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "996101066655996",
+        "title": "Sky",
+        "artist": "Jordan Olmos",
+        "url": "https://www.instagram.com/reels/audio/996101066655996/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "564171319633869",
+        "title": "Smiling",
+        "artist": "half.cool",
+        "url": "https://www.instagram.com/reels/audio/564171319633869/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "background",
+        "attach": false,
+        "audio_volume": 18,
+        "video_volume": 100,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance; NOT marked ads-eligible, so not attached on this business page",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "21 fitting tracks for a 54 s voice video, mood 'focused, documentary, quiet tension'"
+  }
 }
