@@ -242,5 +242,25 @@
    "wrong": "",
    "fix": "Fix all flashcards so colors and items match the spoken words (e.g., yellow sun, leaves, and flowers instead of red circles and acorns), and reduce repetitive dialogue about being lazy."
   }
+ },
+ {
+  "for": "2027-01-01 12",
+  "publish_at": "2027-01-01T17:00:00Z",
+  "youtube": "mqrKOkwRG1s",
+  "short": "yYXhUbX7wQ4",
+  "short_at": "2027-01-01T19:00:00Z",
+  "title": "🥚 Who HATCHES from Eggs? #kids #learning",
+  "lesson": "eggs",
+  "lead": "Bramble",
+  "place": "lane",
+  "editor": {
+   "story": 9.0,
+   "fun": 9.0,
+   "kids": 10.0,
+   "learn": 9.0,
+   "characters": 10.0,
+   "wrong": "",
+   "fix": "Ensure all counting cards match the actual objects being counted instead of using generic acorns. Keep the dialogue short and engaging for toddlers."
+  }
  }
 ]
