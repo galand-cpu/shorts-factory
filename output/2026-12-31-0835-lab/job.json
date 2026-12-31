@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-0835-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "6460DE",
+  "created": "2026-12-31T08:35:17",
+  "given_script": true,
+  "ideaId": "story-why-can-t-you-stop-checking-your-phone",
+  "updated": "2026-12-31T08:58:04",
+  "title": "Why Can't You Stop Checking Your Phone?",
+  "summary": "",
+  "sources": [],
+  "slug": "why-can-t-you-stop-checking-your-phone",
+  "voice_engine": "kokoro:af_heart",
+  "shots": 98,
+  "shot_change": 14.2,
+  "kind": "explain",
+  "form": "long",
+  "plot": "why-we-check-our-phones-so-much",
+  "duration_s": 494.3,
+  "lufs": -14.1,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "_o_2Vk1OM2I",
+  "youtube_url": "https://youtube.com/shorts/_o_2Vk1OM2I",
+  "privacy": "private",
+  "publish_at": "2027-01-01T15:00:00Z",
+  "media_run": "52971302618"
+}
