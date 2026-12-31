@@ -1,9 +1,10 @@
 {
  "primary": {
-  "engine": "qwen",
-  "id": "ntm_narrator",
-  "style": "dry, calm British man, measured pace (owner's chosen audition no. 4, 2026-12-19)",
-  "licence": "Qwen3-TTS-12Hz-1.7B; licence NOT yet verified here - check its Hugging Face model card before relying on it commercially. Voice designed for this channel from a text description, not cloned from anyone"
+  "engine": "kokoro",
+  "id": "bm_lewis",
+  "speed": 0.95,
+  "style": "deep, calm British man (owner's pick 2026-12-30, audition 1)",
+  "licence": "Kokoro-82M voices, Apache-2.0 (free for commercial use)"
  },
  "backup": {
   "engine": "kokoro",
@@ -12,6 +13,17 @@
   "style": "British man, clear and even",
   "licence": "Kokoro-82M voices, Apache-2.0 (free for commercial use)"
  },
- "since": "2026-12-30",
- "history": []
+ "since": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "from": {
+    "engine": "qwen",
+    "id": "ntm_narrator",
+    "style": "dry, calm British man, measured pace (owner's chosen audition no. 4, 2026-12-19)",
+    "licence": "Qwen3-TTS-12Hz-1.7B; licence NOT yet verified here - check its Hugging Face model card before relying on it commercially. Voice designed for this channel from a text description, not cloned from anyone"
+   },
+   "why": "owner picked Kokoro bm_lewis (audition 1) as the narrator"
+  }
+ ]
 }

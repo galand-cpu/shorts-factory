@@ -32,16 +32,16 @@ r2 = av.score({"duration": 30}, {}, "ntm")
 assert r2["overall"] is None and "voice" in r2["no_evidence"], "no evidence -> no score, never a guessed one"
 
 # 2. the voice stays unless our own numbers prove the backup better
-assert voice.load("ntm")["primary"]["id"] == "ntm_narrator" and voice.load("mot")["primary"] is None
-jobs = [{"voice_engine": "qwen", "views_72h": 1000} for _ in range(12)] + [{"voice_engine": "kokoro", "views_72h": 1100} for _ in range(12)]
+assert voice.load("ntm")["primary"]["id"] == "bm_lewis" and voice.load("mot")["primary"] is None
+jobs = [{"voice_engine": "kokoro:bm_lewis", "views_72h": 1000} for _ in range(12)] + [{"voice_engine": "kokoro:bm_george", "views_72h": 1100} for _ in range(12)]
 e = voice.evaluate("ntm", jobs)
 assert not e["changed"] and "did not beat" in e["decision"]
-e = voice.evaluate("ntm", [{"voice_engine": "qwen", "views_72h": 1000}] * 3 + [{"voice_engine": "kokoro", "views_72h": 9000}] * 3)
+e = voice.evaluate("ntm", [{"voice_engine": "kokoro:bm_lewis", "views_72h": 1000}] * 3 + [{"voice_engine": "kokoro:bm_george", "views_72h": 9000}] * 3)
 assert not e["changed"] and "not enough evidence" in e["decision"]
-e = voice.evaluate("ntm", [{"voice_engine": "qwen", "views_72h": 1000}] * 10 + [{"voice_engine": "kokoro", "views_72h": 1500}] * 10)
+e = voice.evaluate("ntm", [{"voice_engine": "kokoro:bm_lewis", "views_72h": 1000}] * 10 + [{"voice_engine": "kokoro:bm_george", "views_72h": 1500}] * 10)
 assert e["changed"] and voice.load("ntm")["primary"]["id"] == "bm_george" and voice.engine("ntm") == "kokoro"
 voice.revert("ntm")
-assert voice.load("ntm")["primary"]["id"] == "ntm_narrator"
+assert voice.load("ntm")["primary"]["id"] == "bm_lewis"
 assert voice.used({"voice_engine": "kokoro:am_onyx"}, "cpf") == "primary" and voice.used({"voice_engine": "kokoro:bm_george"}, "cpf") == "backup"
 
 # 3. versioned profile: add, keep, retire, revert; fixed owner rules always stay

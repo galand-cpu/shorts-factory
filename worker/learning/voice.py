@@ -21,8 +21,7 @@ DATA = ROOT / "data" / "learning"
 MIN_EACH, SWITCH_RATIO = 10, 1.3
 KOKORO = "Kokoro-82M voices, Apache-2.0 (free for commercial use)"
 DEFAULTS = {
-    "ntm": {"primary": {"engine": "qwen", "id": "ntm_narrator", "style": "dry, calm British man, measured pace (owner's chosen audition no. 4, 2026-12-19)",
-                        "licence": "Qwen3-TTS-12Hz-1.7B; licence NOT yet verified here - check its Hugging Face model card before relying on it commercially. Voice designed for this channel from a text description, not cloned from anyone"},
+    "ntm": {"primary": {"engine": "kokoro", "id": "bm_lewis", "speed": 0.95, "style": "deep, calm British man (owner's pick 2026-12-30, audition 1)", "licence": KOKORO},
             "backup": {"engine": "kokoro", "id": "bm_george", "speed": 1.04, "style": "British man, clear and even", "licence": KOKORO}},
     "cpf": {"primary": {"engine": "kokoro", "id": "am_onyx", "speed": 0.98, "style": "deep, steady American man; professional industrial narration", "licence": KOKORO},
             "backup": {"engine": "kokoro", "id": "bm_george", "speed": 1.0, "style": "British man, clear and even", "licence": KOKORO}},
