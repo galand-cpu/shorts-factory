@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-1248-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "8B5D0C",
+  "created": "2026-12-31T12:48:15",
+  "given_script": true,
+  "ideaId": "story-why-your-earbuds-are-ditching-magnets",
+  "updated": "2026-12-31T13:22:54",
+  "title": "Why Your Earbuds Are Ditching Magnets",
+  "summary": "",
+  "sources": [],
+  "slug": "why-your-earbuds-are-ditching-magnets",
+  "voice_engine": "kokoro:am_michael",
+  "shots": 106,
+  "shot_change": 15.8,
+  "kind": "explain",
+  "form": "long",
+  "plot": "silicon-mems-speakers",
+  "duration_s": 386.8,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.8,
+    "scores": {
+      "audio": 10,
+      "pacing": 7,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 7,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 7, pacing 7, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "bF_8V1BhS3g",
+  "youtube_url": "https://youtube.com/shorts/bF_8V1BhS3g",
+  "privacy": "private",
+  "publish_at": "2027-01-01T14:00:00Z",
+  "media_run": "53007696755"
+}

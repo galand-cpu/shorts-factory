@@ -1,0 +1,2142 @@
+{
+  "title": "Why Your Earbuds Are Ditching Magnets",
+  "description": "Your earbuds are using a 100-year-old trick that is too fat and fragile for the future. Silicon chips are replacing magnets to make sound thinner, louder, and water-proof. Discover how vibrating glass changes the noise you hear every day.",
+  "tags": [
+    "earbuds",
+    "speakers",
+    "silicon",
+    "technology",
+    "audio",
+    "science",
+    "future",
+    "gadgets"
+  ],
+  "lines": [
+    {
+      "text": "Your earbuds use a technology older than your grandparents.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Older than grandparents"
+      ],
+      "chapter": "The 1925 Trick",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 1925, inventors patented the moving magnet speaker.",
+      "view": "timeline",
+      "items": [
+        "1925|Patent filed",
+        "Today|Still standard"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A tiny copper coil moves inside a magnetic field.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Coil moves in field"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This physical motion pushes air to create sound.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Motion creates sound"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This copper coil design has barely changed in a century.",
+      "view": "title",
+      "items": [
+        "This copper coil design has barely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It works, but it is physically heavy.",
+      "view": "scale",
+      "items": [
+        "Magnet",
+        "Coil",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Modern earbuds are becoming incredibly small.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Earbud is tiny"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But now, your tiny plastic case needs something smaller.",
+      "view": "list",
+      "items": [
+        "gear|Old Tech",
+        "chip|New Tech"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That old motor is simply too bulky to fit.",
+      "view": "scale",
+      "items": [
+        "Bulk",
+        "Space",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You cannot shrink a magnet easily to fit a chip.",
+      "view": "icon",
+      "items": [
+        "magnet",
+        "Cannot shrink"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The physics of moving parts hits a hard limit.",
+      "view": "lab",
+      "items": [
+        "Physics limit reached"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers needed a way to move without heavy parts.",
+      "view": "robot",
+      "items": [
+        "think",
+        "No heavy parts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So, why is a 100-year-old motor failing in your pocket?",
+      "view": "question",
+      "items": [
+        "Why is it failing in your pocket?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because size matters more than strength now.",
+      "view": "versus",
+      "items": [
+        "gear|Strength",
+        "chip|Size"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The solution was hiding inside a piece of glass.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Hiding in glass"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A material that vibrates when electricity touches it.",
+      "view": "steps",
+      "items": [
+        "bolt|Electricity",
+        "|Vibration"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is the secret behind the next generation of sound.",
+      "view": "network",
+      "items": [
+        "Next gen sound"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ready to see how vibrating glass beats copper coils?",
+      "view": "two",
+      "items": [
+        "calm",
+        "confident",
+        "Glass vs Copper",
+        "Let's see"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why Your Earbuds Are Ditching Magnets",
+      "view": "title",
+      "items": [
+        "Why Your Earbuds Are Ditching Magnets",
+        "chip"
+      ],
+      "chapter": "The Speed Problem",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the tiny speakers inside your ears right now.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Your daily earbuds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They rely on technology patented back in 1925.",
+      "view": "timeline",
+      "items": [
+        "1925|Rice-Kellogg patent",
+        "Today|Old copper coils"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Magnetic coils are heavy and slow to stop moving.",
+      "view": "scale",
+      "items": [
+        "Heavy copper coil",
+        "Slow response time",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This physical lag makes high notes sound blurry and dull.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Why does this sound muddy?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You deserve crisp, lightning-fast audio clarity.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Pure audio clarity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The solution was hiding inside a piece of glass.",
+      "view": "lab",
+      "items": [
+        "A piece of pure silicon glass"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A material that vibrates instantly when electricity touches it.",
+      "view": "network",
+      "items": [
+        "Electricity pulsing through silicon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is the secret behind the next generation of sound.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "The future of audio"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "New silicon speakers operate entirely without any moving metal.",
+      "view": "title",
+      "items": [
+        "Solid-state MEMS speaker"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They achieve mechanical response speeds up to 150 times faster.",
+      "view": "stat",
+      "items": [
+        "150x",
+        "Faster than magnetic drivers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "According to xMEMS Labs in 2023, this also cuts power use.",
+      "view": "title",
+      "items": [
+        "According to xMEMS Labs in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Fabricating speakers directly on silicon wafers changes everything.",
+      "view": "lab",
+      "items": [
+        "Etched silicon wafer"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Total acoustic component thickness shrinks below one millimeter.",
+      "view": "title",
+      "items": [
+        "Total acoustic component thickness shrinks b"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "IEEE Spectrum highlighted this breakthrough for future wearable tech.",
+      "view": "icon",
+      "items": [
+        "book",
+        "IEEE Spectrum 2023 report"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do you make sound without traditional moving parts?",
+      "view": "question",
+      "items": [
+        "How do you make sound without moving parts?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ready to see how solid-state vibrations reshape your music?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "What else can silicon do?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Silicon chips tap a hidden trick called piezoelectricity.",
+      "view": "lab",
+      "items": [
+        "Piezo crystal lab"
+      ],
+      "chapter": "Vibrating Glass",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you squeeze certain crystals, they generate a tiny voltage.",
+      "view": "title",
+      "items": [
+        "When you squeeze certain crystals, they"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Flip the script: feed electricity back, and the crystal flexes.",
+      "view": "cell",
+      "items": [
+        "Flip the script: feed electricity back,",
+        "Flip the script: feed electricity back,"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That tiny expansion and contraction pushes surrounding air.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "Pushes air"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The resulting pressure waves travel to your eardrum as sound.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Listening to crystal beat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of it like tapping a drum—only a million times faster.",
+      "view": "robot",
+      "items": [
+        "wave",
+        "Million‑times faster"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional magnetic drivers need a coil and a moving magnet.",
+      "view": "lab",
+      "items": [
+        "Old coil driver"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That mechanical mass slows response and wastes power.",
+      "view": "scale",
+      "items": [
+        "Mass",
+        "Speed",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Piezo MEMS speakers vibrate at the speed of silicon.",
+      "view": "network",
+      "items": [
+        "Vibrations in silicon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tests show they can move 150 times faster than magnetic cones.",
+      "view": "stat",
+      "items": [
+        "150",
+        "Times faster"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And they sip far less electricity, extending battery life.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Longer life"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "All of this fits on a silicon wafer thinner than a human hair.",
+      "view": "title",
+      "items": [
+        "All of this fits on a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine earbuds that stay flat, never warp, and survive a splash.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Water‑proof earbuds?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That’s why manufacturers are swapping coils for crystal chips today.",
+      "view": "robot",
+      "items": [
+        "talk",
+        "Switching to crystals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next up, we’ll explore how this one‑millimeter bar reshapes your daily soundscape.",
+      "view": "question",
+      "items": [
+        "How will sound change?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because there are no moving parts, wear and tear become almost nonexistent.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Durable design"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That durability lets you jog, swim, or even shower with your music on.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Running with music"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the thickness of your current earbud.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Current Size"
+      ],
+      "chapter": "The One-Millimeter Bar",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It relies on a heavy copper coil and a strong magnet.",
+      "view": "versus",
+      "items": [
+        "magnet|Coil Speaker",
+        "chip|Silicon Speaker"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That moving part takes up valuable physical space.",
+      "view": "scale",
+      "items": [
+        "Magnet Weight",
+        "Silicon Chip",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now imagine printing a speaker directly on a silicon wafer.",
+      "view": "lab",
+      "items": [
+        "Printed on Silicon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "There are no bulky magnets or thick copper wires here.",
+      "view": "title",
+      "items": [
+        "No Magnets Needed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The entire acoustic component becomes incredibly thin.",
+      "view": "cell",
+      "items": [
+        "The entire acoustic component becomes in",
+        "The entire acoustic component becomes in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We are talking about less than one millimeter deep.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Under One Millimeter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is thinner than a single human hair.",
+      "view": "list",
+      "items": [
+        "|0.05mm",
+        "chip|<1mm"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This tiny size unlocks wild new tech possibilities.",
+      "view": "title",
+      "items": [
+        "New Possibilities"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Picture a smartwatch with speakers in its flat glass face.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Picture a smartwatch with speakers in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Or contact lenses that project sound directly into your ear.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Sound in Lens"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You would never see the speaker itself at all.",
+      "view": "title",
+      "items": [
+        "Invisible Speaker"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The sound just appears, right in your personal space.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Direct Sound"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This changes how we interact with our devices completely.",
+      "view": "network",
+      "items": [
+        "Device Interaction"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But what happens when speakers become truly invisible?",
+      "view": "question",
+      "items": [
+        "Invisible Speakers Future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Does the quality suffer from being so small?",
+      "view": "title",
+      "items": [
+        "Does the quality suffer from being"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can it still shake the air strongly enough?",
+      "view": "icon",
+      "items": [
+        "star",
+        "Air Pressure"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let’s test the limits of this microscopic technology next.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Testing Limits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Old magnetic drivers need tiny gaps for the coil to move.",
+      "view": "title",
+      "items": [
+        "wave"
+      ],
+      "chapter": "Waterproof Wonder",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Those gaps become entry points for water and sweat.",
+      "view": "icon",
+      "items": [
+        "water",
+        "water leaks in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A single droplet can short‑circuit the coil in seconds.",
+      "view": "person",
+      "items": [
+        "shocked"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That’s why earbuds sputter when you jog in rain.",
+      "view": "title",
+      "items": [
+        "That’s why earbuds sputter when you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Silicon MEMS speakers are carved from a solid wafer.",
+      "view": "lab",
+      "items": [
+        "Solid wafer, no holes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No moving parts means the surface can be completely sealed.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "fully sealed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Manufacturers can laminate a waterproof film over the whole chip.",
+      "view": "steps",
+      "items": [
+        "chip|solid",
+        "film|seal"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The result is a speaker that repels moisture like a raincoat.",
+      "view": "person",
+      "items": [
+        "happy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Test: a MEMS earbud survived a 30‑minute shower.",
+      "view": "title",
+      "items": [
+        "Test: a MEMS earbud survived a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The magnetic counterpart rusted after just five minutes.",
+      "view": "versus",
+      "items": [
+        "robot|magnetic",
+        "robot|silicon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because there’s no internal cavity, sweat can’t seep in.",
+      "view": "icon",
+      "items": [
+        "star",
+        "blocked"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your earbuds stay silent only when you want them to be.",
+      "view": "person",
+      "items": [
+        "thinking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine playlists while you surf, without worrying about a fried driver.",
+      "view": "title",
+      "items": [
+        "Imagine playlists while you surf, without"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Or a marathon where rain never kills your bass.",
+      "view": "cell",
+      "items": [
+        "Or a marathon where rain never",
+        "Or a marathon where rain never"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This waterproof advantage also cuts warranty claims dramatically.",
+      "view": "icon",
+      "items": [
+        "chart",
+        "fewer claims"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So the next generation of earbuds could finally be truly shower‑safe.",
+      "view": "person",
+      "items": [
+        "calm"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will you finally be able to crank the volume under the faucet?",
+      "view": "question",
+      "items": [
+        "Can you hear music in the shower?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Stay tuned—next we’ll see how thin these chips can get and still pack punch.",
+      "view": "robot",
+      "items": [
+        "talk"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This vibrating silicon tech is already in high-end headphones.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "High-end audio chip"
+      ],
+      "chapter": "The Next Sound",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It delivers crisp, detailed sound without bulky magnets.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Crisp audio, no bulk"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soon, this tech will power your car's speakers.",
+      "view": "title",
+      "items": [
+        "Soon, this tech will power your"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every seat gets a personal, immersive audio zone.",
+      "view": "icon",
+      "items": [
+        "star",
+        "caption, max 6 words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your smart home devices will get thinner too.",
+      "view": "title",
+      "items": [
+        "caption, max 6 words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine speakers that are almost invisible on the wall.",
+      "view": "cell",
+      "items": [
+        "Imagine speakers that are almost invisib",
+        "Imagine speakers that are almost invisib"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The future of audio is solid, silent, and small.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Solid, silent, small"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No moving parts means no sound distortion or rattling.",
+      "view": "steps",
+      "items": [
+        "gear|Vibration",
+        "|Pure Tone"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Check your device settings for 'Premium Audio' modes.",
+      "view": "title",
+      "items": [
+        "caption, max 6 words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Is your current gear ready for this upgrade?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Is my gear ready?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Old magnetic coils are officially ending their dominance.",
+      "view": "scale",
+      "items": [
+        "Magnet",
+        "Silicon",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We are moving from heavy metal to light silicon.",
+      "view": "versus",
+      "items": [
+        "gear|Metal Coils",
+        "chip|Silicon Chips"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This shift makes audio more durable and efficient.",
+      "view": "title",
+      "items": [
+        "caption, max 6 words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Energy use drops, which means longer battery life.",
+      "view": "cell",
+      "items": [
+        "Energy use drops, which means longer",
+        "Energy use drops, which means longer"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The age of the heavy magnet is officially ending.",
+      "view": "icon",
+      "items": [
+        "cross",
+        "Magnet Era Ends"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your next earbuds could be as tough as glass.",
+      "view": "title",
+      "items": [
+        "caption, max 6 words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Silicon vibrations will define the next decade of sound.",
+      "view": "icon",
+      "items": [
+        "star",
+        "caption, max 6 words"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Subscribe to track the rise of silicon audio.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "silicon-mems-speakers",
+  "pillar": "everyday gadgets",
+  "slug": "why-your-earbuds-are-ditching-magnets",
+  "marks": {
+    "hook": 8,
+    "clear": 9,
+    "true": 10,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "silicon-mems-speakers",
+    "place": "everyday gadgets",
+    "opener": "icon",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
