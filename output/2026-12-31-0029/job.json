@@ -8,7 +8,7 @@
   "created": "2026-12-31T00:29:03",
   "given_script": true,
   "ideaId": "story-melt-flow-for-injection-blow-molding-film",
-  "updated": "2026-12-31T07:20:38",
+  "updated": "2026-12-31T07:29:02",
   "title": "Melt Flow for Injection, Blow Molding & Film",
   "summary": "",
   "sources": [],
@@ -56,10 +56,10 @@
   "privacy": "private",
   "publish_at": "2026-12-31T12:00:00Z",
   "ig_due": "2026-12-31T12:00:00Z",
-  "ig_status": "waiting",
-  "ig_tries": 2,
+  "ig_status": "failed",
+  "ig_tries": 3,
   "fb_due": "2026-12-31T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
   "media_run": "52908100781",
   "ig_audio_rec": {
@@ -123,5 +123,7 @@
       }
     ],
     "why": "21 fitting tracks for a 54 s voice video, mood 'focused, documentary, quiet tension'"
-  }
+  },
+  "fb_video_id": "1661398003720093",
+  "fb_url": "https://www.facebook.com/reel/1661398003720093"
 }
