@@ -1,0 +1,1930 @@
+{
+  "title": "How Microchip Eyes Will REVERSE Blindness For You",
+  "description": "Electronic retinal implants are transforming how we restore rudimentary vision by bypassing damaged photoreceptors in the human eye. From early camera systems to wireless microchips packing thousands of light sensors, bioengineering is bridging technology directly into neural pathways. Here is how upcoming subretinal advancements could change sight restoration forever by the coming decade.",
+  "tags": [
+    "bionic",
+    "blindness",
+    "vision",
+    "implants",
+    "retina",
+    "biotech",
+    "neuroscience",
+    "future"
+  ],
+  "lines": [
+    {
+      "text": "You close your eyes and darkness feels absolute, but 1 tiny microchip could soon rewrite your entire visual world.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Seeing only darkness"
+      ],
+      "chapter": "The Dark Reality",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For decades, conditions like retinal degeneration permanently stole vision from millions across the globe.",
+      "view": "title",
+      "items": [
+        "For decades, conditions like retinal degener"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Inside a healthy eye, specialized photoreceptors catch sunlight and convert photons into electrical signals.",
+      "view": "cell",
+      "items": [
+        "Healthy retinal photoreceptors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Deep inside the cellular layer, genetic breakdown slowly destroys these delicate light-detecting structures.",
+      "view": "dna",
+      "items": [
+        "cut",
+        "Damaged cellular code"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When these biological sensors die, the path of incoming light instantly goes silent.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Lost optical signal"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Patients are left in total shadow, unable to see loved ones or navigate daily surroundings.",
+      "view": "hospital",
+      "items": [
+        "Living in total blindness"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional medicine offered comfort, but doctors simply could not regenerate dead biological photoreceptors.",
+      "view": "person",
+      "items": [
+        "worried",
+        "No cure yet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet neuroscientists noticed a hidden miracle preserved behind the failing cellular wall.",
+      "view": "lab",
+      "items": [
+        "Studying retina architecture"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even when light collectors wither, deeper bipolar cells and the optic nerve often remain completely alive.",
+      "view": "cell",
+      "items": [
+        "Preserved bipolar cells"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain is still listening, eagerly waiting for visual pulses that never arrive.",
+      "view": "title",
+      "items": [
+        "Your brain is still listening, eagerly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So engineers asked an audacious question: why not replace dead biology with pure electronic silicon?",
+      "view": "question",
+      "items": [
+        "Replace biology with silicon?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A synthetic microchip could capture ambient light, converting photons directly into electrical voltage.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "Silicon artificial retina"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These electric pulses leap across the gap, directly exciting your remaining living neurons.",
+      "view": "steps",
+      "items": [
+        "chip|Microchip sensor",
+        "bolt|Electric pulse",
+        "brain|Living neurons"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It balances cold artificial hardware against the delicate biology of human perception.",
+      "view": "scale",
+      "items": [
+        "Electronic chip",
+        "Human neurons",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "From microchips to brain cortex, digital signals could soon transform into perceived geometric patterns.",
+      "view": "title",
+      "items": [
+        "From microchips to brain cortex, digital"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This crazy fusion is no longer just theory; the first working bionic breakthrough actually happened.",
+      "view": "timeline",
+      "items": [
+        "2013|First retinal milestone",
+        "2035|Target vision restoration"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How did humanity's very first camera-driven implant crack open this world of darkness?",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "The first visual spark"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The journey officially began in 2013, when regulators approved the Argus II retinal prosthesis system.",
+      "view": "stat",
+      "items": [
+        "2013",
+        "FDA approves Argus II"
+      ],
+      "chapter": "First Steps With Argus II",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For the first time, medical science offered a real pathway to counter absolute darkness.",
+      "view": "hospital",
+      "items": [
+        "First bionic vision"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might imagine an invisible chip slipped seamlessly inside, but the reality was far clunkier.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "How did it work?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The apparatus relied on specialized glasses fitted with a tiny digital camera right at the bridge.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Camera-equipped glasses"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That camera captured live video of the surrounding environment in real time.",
+      "view": "steps",
+      "items": [
+        "eye|Capture video",
+        "chip|Process frames",
+        "bolt|Send signal"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A portable processor converted those visual scenes into targeted electrical signals.",
+      "view": "lab",
+      "items": [
+        "Decoding live visual feed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then, an external transmitter beamed data wirelessly to a receiver anchored around your eye.",
+      "view": "icon",
+      "items": [
+        "wifi",
+        "Wireless signal transfer"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Delicate electrodes stimulated the surviving retinal cells, sending bursts of activity toward your brain.",
+      "view": "cell",
+      "items": [
+        "Stimulating surviving cells"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It was not crisp video; patients perceived rough bursts of artificial light called phosphenes.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Seeing glowing light flashes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet for people living without sight, these artificial sparks opened up the physical world.",
+      "view": "hospital",
+      "items": [
+        "Awakening lost perception"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Patients using the Argus II could perceive distinct outlines, basic shapes, and moving objects.",
+      "view": "list",
+      "items": [
+        "house|Distinct outlines",
+        "eye|Basic shapes",
+        "arrow|Moving objects"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For someone navigating total darkness, tracing an open doorway or approaching friend was life-changing.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Perceiving shapes again"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Still, bulky external hardware and heavy battery packs raised immediate daily challenges.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Bulky external hardware"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The visual resolution was coarse, constrained by surface electrodes resting against fragile tissue.",
+      "view": "versus",
+      "items": [
+        "eye|Surface electrodes",
+        "search|Coarse resolution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Wearing conspicuous glasses and exterior cables made everyday use awkward and tiring.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Awkward external wires"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can engineers eliminate every wire, camera, and battery by placing everything inside the eye?",
+      "view": "question",
+      "items": [
+        "Can we put it inside?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The next bold leap would replace heavy glasses with microscopic pixels hidden beneath the retina.",
+      "view": "lab",
+      "items": [
+        "The subretinal revolution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2020, researchers at Stanford University engineered next-generation wireless subretinal implants.",
+      "view": "title",
+      "items": [
+        "In 2020, researchers at Stanford University"
+      ],
+      "chapter": "The Subretinal Leap",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Inside the laboratory, scientists abandoned bulky external hardware to shrink an entire optical array.",
+      "view": "lab",
+      "items": [
+        "Stanford engineering lab"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of heavy frames on your nose, you receive a wafer-thin silicon microchip.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "Microscopic silicon chip"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This tiny array slips directly beneath your retina, bypassing ruined photoreceptors completely.",
+      "view": "cell",
+      "items": [
+        "Beneath the retina"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thousands of microscopic pixel sensors directly stimulate your surviving bipolar cells using light.",
+      "view": "title",
+      "items": [
+        "Thousands of microscopic pixel sensors direc"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Earlier implants needed clumsy external wires, but this microscopic chip operates entirely wirelessly.",
+      "view": "versus",
+      "items": [
+        "chip|Wireless subretinal",
+        "battery|Bulky wired gear"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your natural eye movement suddenly controls where you look without bulky head-mounted cameras.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Natural gaze restored",
+        "eye"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you glance across a room, the implant moves naturally with your own gaze.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Tracking your gaze"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Surgeons carefully seat the microscopic array against delicate tissue without tethering cables to your skull.",
+      "view": "hospital",
+      "items": [
+        "Subretinal microchip surgery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No trailing cords, no heavy headgear, and no visible clues to the outside world.",
+      "view": "list",
+      "items": [
+        "check|Wireless design",
+        "shield|Internal placement",
+        "eye|Natural eye motion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Each microscopic pixel converts incoming light into an immediate spark for neighboring living cells.",
+      "view": "cell",
+      "items": [
+        "Pixel stimulating neural cell"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By triggering intact neural pathways, the device attempts to send genuine visual signals upward.",
+      "view": "title",
+      "items": [
+        "By triggering intact neural pathways, the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Doctors must carefully balance electrical energy against the fragile tolerance of living nerves.",
+      "view": "scale",
+      "items": [
+        "Signal strength",
+        "Tissue safety",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Too much electricity risks burning tissue, while too little leaves you in complete darkness.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Protecting delicate nerves",
+        "shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can electrical pulses truly recreate detailed sight, or just glowing flashes?",
+      "view": "question",
+      "items": [
+        "Can pulses recreate true sight?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To find out, scientists must decipher the brain's secret visual language.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "Decoding neural language"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In a healthy human eye, vision begins as an astonishing cascade of living chemistry.",
+      "view": "cell",
+      "items": [
+        "chemical cascade in photoreceptors"
+      ],
+      "chapter": "Decoding the Neural Spark",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Photons crash into rod and cone cells, triggering microscopic electrical signals that flow toward the optic nerve.",
+      "view": "lab",
+      "items": [
+        "mapping retinal biochemistry"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When disease strikes, these photoreceptor cells die, leaving the visual cortex starved of input.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "damaged photoreceptors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Retinal implants work by entirely replacing nature's lost light collectors with engineered hardware.",
+      "view": "steps",
+      "items": [
+        "sun|incoming light",
+        "chip|silicon array",
+        "bolt|neural spark"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Microchips resting against your retina bypass the damaged layer to stimulate the remaining bipolar neurons directly.",
+      "view": "hospital",
+      "items": [
+        "monitoring retinal stimulation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tiny electrical pulses leap from micro-electrodes into living cells with microsecond precision.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "microsecond current bursts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "At first, your brain receives nothing more than chaotic flashes called phosphenes.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "what are these bright sparks?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How can disconnected dots of artificial light transform into recognizable shapes?",
+      "view": "question",
+      "items": [
+        "Can scattered dots become shapes?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The secret lies inside your brain's remarkable capacity called neuroplasticity.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "neural adaptation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Over weeks of dedicated training, your visual cortex actively recalibrates itself.",
+      "view": "steps",
+      "items": [
+        "clock|practice hours",
+        "bulb|neural mapping",
+        "target|shape recognition"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Patients learn to piece glowing pinpricks together into doorway outlines, tables, and moving silhouettes.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I can see the doorway"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What was once incomprehensible static gradually becomes functional spatial geometry.",
+      "view": "versus",
+      "items": [
+        "cloud|raw static flashes",
+        "eye|recognized geometry"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers confirm that the brain actively rewires its visual pathways to decode these synthetic signals.",
+      "view": "lab",
+      "items": [
+        "observing neural rewiring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Doctors and patients celebrate each milestone as light slowly reclaims the dark.",
+      "view": "two",
+      "items": [
+        "happy",
+        "happy",
+        "You decoded the line!",
+        "I see the edge!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet, regaining coarse outlines is still miles away from natural twenty-twenty sight.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "resolution limits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A massive biological barrier inside human ocular tissue threatens to stop implants from ever reaching true high definition.",
+      "view": "dna",
+      "items": [
+        "spin",
+        "biological retina barriers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can future engineers conquer the eye's physical limits before 2035?",
+      "view": "question",
+      "items": [
+        "Can we defeat biological limits?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your eye is one of the most sensitive organs in your entire body.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Delicate biological tissue"
+      ],
+      "chapter": "Hurdles Before 2035",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every living cell inside your retina is extraordinarily fragile.",
+      "view": "cell",
+      "items": [
+        "Retinal cells under stress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Even microscopic electronic microchips generate tiny pulses of thermal energy.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Microchips generate tiny heat pulses"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If an active implant warms up even slightly, delicate optical tissue faces permanent thermal damage.",
+      "view": "hospital",
+      "items": [
+        "Monitoring delicate eye tissue"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers must aggressively balance high electronic performance against strict thermal limits.",
+      "view": "versus",
+      "items": [
+        "chip|High computing",
+        "shield|Heat limits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Beyond heat, researchers face a fierce chemical challenge inside your eye.",
+      "view": "lab",
+      "items": [
+        "Testing fluid corrosion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Salty ocular fluid constantly threatens to corrode microscopic circuitry and delicate electrodes.",
+      "view": "steps",
+      "items": [
+        "water|Ocular fluid",
+        "bolt|Corrosion risk",
+        "shield|Protective barrier"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Biocompatible materials must survive for decades without ever degrading or leaking toxins.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Decades without wear"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Patients cannot undergo invasive replacement surgeries every few years.",
+      "view": "two",
+      "items": [
+        "worried",
+        "thinking",
+        "Can it last decades?",
+        "We need flawless seals"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meanwhile, engineers race to cram thousands of microscopic pixels into miniature arrays.",
+      "view": "list",
+      "items": [
+        "chip|Microscopic pixels",
+        "battery|Wireless power",
+        "eye|Safe stimulation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "More pixel sensors create sharper vision, but every added pixel demands more electrical power.",
+      "view": "scale",
+      "items": [
+        "Pixel density",
+        "Power limits",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Excess electrical current risks overstimulating sensitive bipolar cells and damaging neural pathways.",
+      "view": "title",
+      "items": [
+        "Excess electrical current risks overstimulat"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2020, Stanford researchers successfully demonstrated wireless subretinal implants using thousands of microscopic pixel sensors.",
+      "view": "stat",
+      "items": [
+        "2020",
+        "Stanford wireless implant research"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet bridging the gap between successful lab experiments and everyday patient care takes time.",
+      "view": "lab",
+      "items": [
+        "Translating chips to clinics"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How close are medical teams to turning bionic sight into standard clinical care?",
+      "view": "question",
+      "items": [
+        "When does bionic sight arrive?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Step into the final frontier to see how clear your future sight will become.",
+      "view": "title",
+      "items": [
+        "The Horizon of Vision",
+        "eye"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By 2035, wireless subretinal implants could completely redefine your daily independence.",
+      "view": "timeline",
+      "items": [
+        "2013|Argus II",
+        "2020|Stanford pixels",
+        "2035|Wireless bionics"
+      ],
+      "chapter": "The Horizon of Vision",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of navigating total darkness, you could navigate bustling crosswalks without relying on assistance.",
+      "view": "title",
+      "items": [
+        "Instead of navigating total darkness, you"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thousands of microscopic pixel sensors will capture photons and stimulate your surviving bipolar cells.",
+      "view": "cell",
+      "items": [
+        "Stimulating surviving bipolar cells"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain then receives direct electrical signals, transforming artificial pulses into genuine visual perception.",
+      "view": "title",
+      "items": [
+        "Your brain then receives direct electrical"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For decades, medicine could only manage progressive eye disease and slow down inevitable vision loss.",
+      "view": "hospital",
+      "items": [
+        "Traditional medicine managed symptoms"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now, bioengineers are preparing to directly replace a lost human sense with miniature silicon architecture.",
+      "view": "icon",
+      "items": [
+        "chip",
+        "Microchip vision"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are watching the fundamental boundary between biological neural tissue and digital circuitry disappear.",
+      "view": "person",
+      "items": [
+        "confident",
+        "A future with clear sight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What began in 2013 with simple shape recognition is evolving into high-density bionic clarity.",
+      "view": "versus",
+      "items": [
+        "eye|2013 shapes",
+        "chip|Pixel sensors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Worldwide, millions of people living with severe retinal degenerative diseases could regain their autonomy.",
+      "view": "title",
+      "items": [
+        "Worldwide, millions of people living with"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When tiny microchips seamlessly heal broken biological connections, humanity takes its first true step toward augmentation.",
+      "view": "steps",
+      "items": [
+        "eye|Light capture",
+        "chip|Pixel stimulation",
+        "brain|Perception"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Science fiction imagined robotic eyes, but dedicated medical laboratories are making artificial sight genuine reality.",
+      "view": "lab",
+      "items": [
+        "Engineered sight in development"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Could electronic vision eventually surpass the optical limits of our natural human eyes?",
+      "view": "question",
+      "items": [
+        "Can bionic vision surpass biology?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts caution that high-definition sight is still developing, but the foundational biology is proven.",
+      "view": "scale",
+      "items": [
+        "Lab breakthroughs",
+        "Clinical adoption",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In this approaching world, your visual health may be upgraded through routine outpatient procedures.",
+      "view": "title",
+      "items": [
+        "In this approaching world, your visual"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Electronic retinal implants are turning the promise of restored sight into everyday human reality.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Restored vision"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thank you for watching Tomorrow Explained, and subscribe for more deep dives into your future.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "neural-prosthetics-vision",
+  "pillar": "medicine and the body",
+  "slug": "how-microchip-eyes-will-reverse-blindness-for-you",
+  "marks": {
+    "hook": 7,
+    "clear": 7,
+    "true": 8,
+    "pictures": 7,
+    "payoff": 7
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "neural-prosthetics-vision",
+    "place": "medicine and the body",
+    "opener": "person",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
