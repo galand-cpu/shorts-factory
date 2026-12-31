@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-0226-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "40B8FB",
+  "created": "2026-12-31T02:26:38",
+  "given_script": true,
+  "ideaId": "story-when-millions-of-drones-fill-your-suburb",
+  "updated": "2026-12-31T02:38:53",
+  "title": "When Millions of Drones Fill Your Suburb",
+  "summary": "",
+  "sources": [],
+  "slug": "when-millions-of-drones-fill-your-suburb",
+  "voice_engine": "qwen:tmrw_narr_a",
+  "shots": 12,
+  "shot_change": 22.9,
+  "kind": "explain",
+  "form": "short",
+  "plot": "autonomous-delivery-drones",
+  "duration_s": 35.0,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 7,
+      "visual": 10,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 7,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 10, pacing 7, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "xsjiGniiFxg",
+  "youtube_url": "https://youtube.com/shorts/xsjiGniiFxg",
+  "privacy": "private",
+  "publish_at": "2027-01-01T01:00:00Z",
+  "media_run": "52922966874"
+}

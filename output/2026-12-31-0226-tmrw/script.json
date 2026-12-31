@@ -1,0 +1,284 @@
+{
+  "title": "When Millions of Drones Fill Your Suburb",
+  "lines": [
+    {
+      "text": "Your quiet street is about to get very loud.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "What is that sound?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are going to order dinner, and it will drop from the sky.",
+      "view": "city",
+      "items": [
+        "green",
+        "Suburbs in motion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Alphabet's Wing already completed hundreds of thousands of residential drop-offs.",
+      "view": "title",
+      "items": [
+        "Alphabet's Wing already completed hundreds o"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is real progress happening right now.",
+      "view": "icon",
+      "items": [
+        "check",
+        "Real today"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You look up, and your neighborhood is a busy highway.",
+      "view": "road",
+      "items": [
+        "traffic",
+        "Air traffic above"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Drones zoom past your window carrying packages.",
+      "view": "robot",
+      "items": [
+        "fly",
+        "Fast delivery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch.",
+      "view": "question",
+      "items": [
+        "Can we handle the noise?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Community noise pollution remains one of the primary regulatory barriers.",
+      "view": "scale",
+      "items": [
+        "Noise",
+        "Quiet",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Aviation authorities worry you will never hear silence again.",
+      "view": "globe",
+      "items": [
+        "Global regulation rules"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect quieter blades before millions launch.",
+      "view": "lab",
+      "items": [
+        "Testing quieter designs"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might trade peace for speed very soon.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Worth the noise?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more on the future of tech.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover the acoustic and logistical hurdles facing automated drone delivery in modern suburbs. Learn what real companies are doing today.",
+  "tags": [
+    "drones",
+    "delivery",
+    "future",
+    "suburbs",
+    "technology",
+    "noise"
+  ],
+  "brand": "tmrw",
+  "explain": "short",
+  "topic": "autonomous-delivery-drones",
+  "pillar": "transport",
+  "slug": "when-millions-of-drones-fill-your-suburb",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 7
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "autonomous-delivery-drones",
+    "place": "transport",
+    "opener": "person",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
