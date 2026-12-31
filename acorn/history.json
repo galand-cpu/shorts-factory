@@ -262,5 +262,25 @@
    "wrong": "",
    "fix": "Ensure all counting cards match the actual objects being counted instead of using generic acorns. Keep the dialogue short and engaging for toddlers."
   }
+ },
+ {
+  "for": "2027-01-01 07",
+  "publish_at": "2027-01-01T12:00:00Z",
+  "youtube": "QbbYSz3IlEk",
+  "short": "XVa7K6GQ1IE",
+  "short_at": "2027-01-01T14:00:00Z",
+  "title": "🦆 DRY DUCKS | #kids #learning",
+  "lesson": "duck-feathers",
+  "lead": "Puddle",
+  "place": "forest",
+  "editor": {
+   "story": 8.0,
+   "fun": 9.0,
+   "kids": 10.0,
+   "learn": 9.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Ensure Puddle's feather color is consistently described as yellow rather than blue to avoid confusing young viewers. Add one more direct prompt asking children to mimic shaking off water like a duck."
+  }
  }
 ]
