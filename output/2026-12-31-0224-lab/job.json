@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-0224-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "EF92A2",
+  "created": "2026-12-31T02:24:48",
+  "given_script": true,
+  "ideaId": "story-why-healthy-friction-makes-relationships-unbreakable",
+  "updated": "2026-12-31T02:36:21",
+  "title": "Why Healthy Friction Makes Relationships Unbreakable",
+  "summary": "",
+  "sources": [],
+  "slug": "why-healthy-friction-makes-relationships-unbreakable",
+  "voice_engine": "qwen:lab_narr_a",
+  "shots": 12,
+  "shot_change": 10.4,
+  "kind": "explain",
+  "form": "short",
+  "plot": "why-conflict-strengthens-certain-bonds",
+  "duration_s": 40.2,
+  "lufs": -14.1,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "DSUTIecNwsI",
+  "youtube_url": "https://youtube.com/shorts/DSUTIecNwsI",
+  "privacy": "private",
+  "publish_at": "2027-01-01T00:00:00Z",
+  "media_run": "52922966874"
+}

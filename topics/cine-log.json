@@ -4291,5 +4291,36 @@
 "dissolve",
 "slide"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-healthy-friction-makes-relationships-unbreakable",
+"cam": [
+"crane_down",
+"push_detail",
+"crane_up",
+"push_detail",
+"crash",
+"push_detail",
+"crane_up",
+"push_detail",
+"crane_up",
+"push_detail",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"zoom",
+"slide",
+"zoom",
+"flash",
+"slide",
+"zoom",
+"slide",
+"zoom",
+"slide",
+"dissolve",
+"zoom"
+]
 }
 ]
