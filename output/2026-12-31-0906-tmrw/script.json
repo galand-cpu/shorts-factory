@@ -1,0 +1,1939 @@
+{
+  "title": "How AI Will PREDICT Your Weather In Seconds",
+  "description": "Every day, supercomputers spend hours crunching physics equations just to forecast tomorrow's storm. Now, artificial intelligence can model the entire planet's atmosphere in under sixty seconds. Here is how deep learning is completely rewriting the rules of meteorology before 2030.",
+  "tags": [
+    "weather",
+    "ai",
+    "forecasting",
+    "deepmind",
+    "climate",
+    "future",
+    "technology",
+    "supercomputers"
+  ],
+  "lines": [
+    {
+      "text": "You step outside into sudden pouring rain because your weather app completely missed the forecast.",
+      "view": "person",
+      "items": [
+        "worried",
+        "So much for clear skies!"
+      ],
+      "chapter": "The 10-Second Forecast Shift",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet somewhere across the planet, an artificial intelligence already saw this storm ten days ago.",
+      "view": "hospital",
+      "items": [
+        "AI tracking global storm systems"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Weather forecasting is not just about avoiding a wet commute on your way to work.",
+      "view": "road",
+      "items": [
+        "traffic",
+        "Morning commutes disrupted by rain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It shapes the global food supply that keeps billions of grocery shelves stocked every morning.",
+      "view": "icon",
+      "items": [
+        "leaf",
+        "Protecting crops and harvests"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It gives entire cities precious warning time before catastrophic superstorms strike without mercy.",
+      "view": "title",
+      "items": [
+        "It gives entire cities precious warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For decades, meteorologists relied on gigantic supercomputers to simulate the laws of atmospheric physics.",
+      "view": "icon",
+      "items": [
+        "server",
+        "Massive supercomputer clusters"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These calculating giants take hours to process massive equations about temperature, wind, and humidity.",
+      "view": "steps",
+      "items": [
+        "thermo|Temperature",
+        "cloud|Humidity",
+        "arrow|Wind vectors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now, deep learning models are doing the exact same job in just seconds.",
+      "view": "hospital",
+      "items": [
+        "AI predicting global atmosphere"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine replacing thousands of complex physical simulations with lightning-fast neural pattern recognition.",
+      "view": "versus",
+      "items": [
+        "gear|Physics simulations",
+        "brain|Neural predictions"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2023, Google DeepMind unveiled an AI system named GraphCast that stunned the scientific world.",
+      "view": "title",
+      "items": [
+        "The GraphCast Breakthrough",
+        "bolt"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "GraphCast forecasts global weather conditions ten days ahead in under a single minute.",
+      "view": "stat",
+      "items": [
+        "10 days",
+        "Global forecast in under minute"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional supercomputers take hours of energy-draining computations to deliver a forecast of that scale.",
+      "view": "scale",
+      "items": [
+        "Hours of compute",
+        "Seconds of AI",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "According to the European Centre for Medium-Range Weather Forecasts, AI is not just faster.",
+      "view": "icon",
+      "items": [
+        "globe",
+        "European weather verification"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "AI weather models actually outperform physics-based systems on over 90 percent of standard verification metrics.",
+      "view": "stat",
+      "items": [
+        "90%",
+        "Verification metrics outperformed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This sudden leap is sparking a furious debate inside the meteorological community.",
+      "view": "two",
+      "items": [
+        "confident",
+        "worried",
+        "AI beats physics!",
+        "Can we trust it?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why did traditional physics hit a wall that only machine learning could smash through?",
+      "view": "question",
+      "items": [
+        "Why Did Physics Hit A Wall?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To understand this revolution, we have to look inside the massive supercomputers currently running our world.",
+      "view": "hospital",
+      "items": [
+        "Inside next-generation weather engines"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For decades, the way you check tomorrow's rain relied on one colossal mathematical trick.",
+      "view": "globe",
+      "items": [
+        "Mapping Earth atmosphere"
+      ],
+      "chapter": "The Supercomputer Bottleneck",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Scientists slice Earth's entire atmosphere into a towering three-dimensional grid of millions of invisible cubes.",
+      "view": "title",
+      "items": [
+        "Scientists slice Earth's entire atmosphere i"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single box tracks real-time temperature, pressure, wind velocity, and humidity.",
+      "view": "list",
+      "items": [
+        "thermo|Temperature",
+        "cloud|Air pressure",
+        "bolt|Wind speed",
+        "water|Humidity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To predict what happens next, supercomputers must solve the fundamental laws of fluid physics across every cell.",
+      "view": "icon",
+      "items": [
+        "server",
+        "Physics equations solved"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That means calculating billions of differential equations over and over, step by tiny step.",
+      "view": "steps",
+      "items": [
+        "gear|Input data",
+        "atom|Solve physics",
+        "clock|Advance time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These computing centers consume staggering power just to crunch numbers through the night.",
+      "view": "network",
+      "items": [
+        "Supercomputers crunching equations"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A single ten-day global forecast can take several agonizing hours to finish computing.",
+      "view": "icon",
+      "items": [
+        "hourglass",
+        "Hours to finish"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By the time the forecast renders, the real atmosphere has already evolved.",
+      "view": "person",
+      "items": [
+        "worried",
+        "The storm shifted already"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Fast-moving hurricanes and flash floods can easily outpace the clock of traditional physics.",
+      "view": "road",
+      "items": [
+        "traffic",
+        "Rapid storm developments"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If you want higher resolution, the computational cost explodes exponentially.",
+      "view": "scale",
+      "items": [
+        "Resolution",
+        "Computer power",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meteorologists found themselves trapped against a hard wall of computing hardware and energy limits.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Hardware limits reached"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But what if you stopped solving complex equations entirely?",
+      "view": "question",
+      "items": [
+        "Skip the physics equations entirely?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of calculating how air moves using calculus, what if an AI simply watched the past?",
+      "view": "robot",
+      "items": [
+        "think",
+        "Learning from past weather"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Feed decades of historical weather data into a neural network, and patterns emerge without manual equations.",
+      "view": "network",
+      "items": [
+        "Decades of weather patterns"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The result is a system that does not simulate physics, but predicts outcomes directly.",
+      "view": "versus",
+      "items": [
+        "atom|Physical simulation",
+        "chip|Neural prediction"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In late 2023, deep learning researchers unveiled an architecture that shocked the scientific establishment.",
+      "view": "lab",
+      "items": [
+        "Breakthrough model revealed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It took the traditional supercomputer pipeline and compressed hours of calculation into seconds.",
+      "view": "steps",
+      "items": [
+        "clock|Hours of compute",
+        "bolt|Under one minute"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Prepare to meet the model that just rewrote the rules of planetary forecasting.",
+      "view": "globe",
+      "items": [
+        "The 60 second miracle"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Enter GraphCast, a revolutionary artificial intelligence engineered by Google DeepMind.",
+      "view": "title",
+      "items": [
+        "The 60-Second Miracle",
+        "bolt"
+      ],
+      "chapter": "The 60-Second Miracle",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of crunching atmospheric fluid equations line by line, this AI analyzes decades of historical weather data.",
+      "view": "network",
+      "items": [
+        "GraphCast neural processing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are looking at a system trained to recognize how complex weather patterns evolve across the planet.",
+      "view": "icon",
+      "items": [
+        "cloud",
+        "learning weather patterns"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It maps connections across the globe, linking atmospheric pressure, wind, and humidity into an interconnected web.",
+      "view": "globe",
+      "items": [
+        "planetary weather evolution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2023, researchers revealed their findings in the journal Science, astonishing meteorologists worldwide.",
+      "view": "lab",
+      "items": [
+        "breakthrough research at Science"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Google DeepMind's GraphCast model can forecast global weather conditions 10 days in advance in under a minute.",
+      "view": "stat",
+      "items": [
+        "10 days",
+        "global forecast window"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about that: ten full days of worldwide atmospheric conditions calculated in under sixty seconds.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "under sixty seconds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What once demanded massive supercomputer clusters running for hours now completes on everyday computing chips.",
+      "view": "versus",
+      "items": [
+        "server|Traditional supercomputer",
+        "chip|Everyday computing chips"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The system evaluates hundreds of planetary variables almost instantaneously, tracking subtle shifts before they strike your hometown.",
+      "view": "network",
+      "items": [
+        "instant variable evaluation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For you, this sudden leap means emergency alerts for cyclones and torrential downpours arrive far faster.",
+      "view": "title",
+      "items": [
+        "For you, this sudden leap means"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The entire workflow compresses immense meteorological physics into an ultra-fast automated pipeline.",
+      "view": "steps",
+      "items": [
+        "globe|Historical weather data",
+        "chip|GraphCast neural network",
+        "cloud|Ten-day forecast"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder if pure processing speed compromises the integrity of such complex global predictions.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Can speed replace physical laws?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Does raw speed come at the cost of genuine forecasting accuracy?",
+      "view": "scale",
+      "items": [
+        "Instant speed",
+        "Physical precision",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If an artificial neural network bypasses traditional atmospheric equations, can you truly trust its storm tracks?",
+      "view": "icon",
+      "items": [
+        "warning",
+        "speed versus accuracy dilemma"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To test this, researchers staged the ultimate head-to-head showdown against the world's premier weather supercomputer.",
+      "view": "question",
+      "items": [
+        "Did GraphCast beat traditional forecasts?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The European Centre for Medium-Range Weather Forecasts evaluated the results against the gold standard.",
+      "view": "globe",
+      "items": [
+        "Tracking global storm paths"
+      ],
+      "chapter": "The 90 Percent Shock",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What scientists uncovered shocked meteorologists worldwide.",
+      "view": "person",
+      "items": [
+        "shocked"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "AI models outperformed traditional physics-based systems on over 90 percent of standard verification metrics.",
+      "view": "stat",
+      "items": [
+        "90 percent",
+        "standard verification metrics outperformed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Decade-old supercomputer systems suddenly fell behind modern machine learning.",
+      "view": "scale",
+      "items": [
+        "AI models",
+        "Physics models",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When predicting severe cyclone trajectories, the artificial network pinpointed landfall earlier.",
+      "view": "network",
+      "items": [
+        "Neural storm tracking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might expect machines to stumble on extreme temperature spikes across continents.",
+      "view": "icon",
+      "items": [
+        "thermo",
+        "Extreme heat spikes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet the neural networks tracked sudden heat anomalies with unprecedented sharpness.",
+      "view": "globe",
+      "items": [
+        "Heat anomalies tracked"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about what this means for emergency teams racing against advancing disaster fronts.",
+      "view": "title",
+      "items": [
+        "Think about what this means for"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Decades of human physics research were eclipsed by neural code trained in months.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Processing weather patterns"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional numerical forecasting relies on solving massive thermodynamic equations cell by cell.",
+      "view": "versus",
+      "items": [
+        "gear|Physics equations",
+        "chip|Neural weights"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But machine learning skips the differential equations entirely to spot repeating atmospheric signatures.",
+      "view": "network",
+      "items": [
+        "Recognizing deep patterns"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That enables you to receive life-saving warnings days before a tempest strikes.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Early storm warnings"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch that keeps atmospheric scientists awake at night.",
+      "view": "person",
+      "items": [
+        "worried"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The algorithm can show you exactly where a violent hurricane will strike.",
+      "view": "globe",
+      "items": [
+        "Hurricane path predicted"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But it cannot explain why the storm forms in the first place.",
+      "view": "question",
+      "items": [
+        "Why did the storm form?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can forecasters trust a digital brain that cannot justify its own reasoning?",
+      "view": "two",
+      "items": [
+        "thinking",
+        "worried",
+        "Can we trust it?",
+        "We need answers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Welcome to the dangerous reality of the black box forecast.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "The black box forecast"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Behind the screen, the neural network spots hidden patterns across billions of past atmospheric data points.",
+      "view": "network",
+      "items": [
+        "Analyzing atmospheric training data"
+      ],
+      "chapter": "The Black Box Dilemma",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet it has never learned Newton's laws or the basic thermodynamics of rising warm air.",
+      "view": "versus",
+      "items": [
+        "chip|Data Patterns",
+        "atom|Physics Laws"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of solving fundamental physics, it makes brilliant statistical guesses based entirely on past history.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "Pure Statistical Guesses"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And that blind spot terrifies meteorologists who must bet lives on the forecast.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Can we trust this?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "As climate change accelerates, our atmosphere is generating violent extremes Earth has never experienced before.",
+      "view": "globe",
+      "items": [
+        "Shifting planetary climate extremes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If an unprecedented superstorm forms, pure machine learning has no past blueprint to analyze.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Unseen Climate Events"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without physical guardrails, an artificial intelligence can hallucinate bizarre conditions that simply cannot exist.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "cloud"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Trusting raw machine predictions without basic thermodynamic checks could leave entire coastlines vulnerable.",
+      "view": "scale",
+      "items": [
+        "Physical Laws",
+        "Raw Data",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To prevent catastrophic blind spots, atmospheric scientists are pioneering a radical new approach.",
+      "view": "lab",
+      "items": [
+        "Merging equations with algorithms"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They are hardcoding fundamental physics directly into the neural network architecture.",
+      "view": "steps",
+      "items": [
+        "atom|Physical laws",
+        "chip|Neural speed",
+        "shield|Verified result"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These emerging hybrid models let equations check the AI's math in real time.",
+      "view": "network",
+      "items": [
+        "Physics-informed neural networks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The speed of machine learning stays intact, but immutable physics acts as the referee.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Validating pressure gradients"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You get lightning-fast ten-day simulations grounded in the unbreakable rules of our planet.",
+      "view": "globe",
+      "items": [
+        "Ten-day global simulations"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This breakthrough bridges the dangerous gap between pure statistics and true physical reality.",
+      "view": "title",
+      "items": [
+        "This breakthrough bridges the dangerous gap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So how will these verified super-forecasts fundamentally reshape your world by 2030?",
+      "view": "question",
+      "items": [
+        "How will 2030 change your life?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Get ready to see how precision forecasts will safeguard your mornings, travel, and city streets.",
+      "view": "road",
+      "items": [
+        "self",
+        "Smarter daily navigation ahead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By 2030, you will step outside without ever wondering if an unexpected downpour will soak your morning commute.",
+      "view": "title",
+      "items": [
+        "By 2030, you will step outside"
+      ],
+      "chapter": "Your Horizon in 2030",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Hyper-local storm alerts could ping your phone minutes before the first raindrop even hits your specific street.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Hyper-local storm alerts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Autonomous traffic grids will reroute vehicles around flash floods before water pools on the highway asphalt.",
+      "view": "road",
+      "items": [
+        "self",
+        "Automated flood routing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yesterday required massive power plants running for hours just to calculate tomorrow's regional cloud cover.",
+      "view": "versus",
+      "items": [
+        "battery|Hours of computing",
+        "bolt|Seconds with AI"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now, machine learning neural nets map turbulent atmosphere shifts in mere seconds.",
+      "view": "network",
+      "items": [
+        "Atmospheric neural nets"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That speed means life-saving preparation time when violent hurricanes or wildfires strike vulnerable coastlines.",
+      "view": "globe",
+      "items": [
+        "Early disaster tracking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Communities could receive critical evacuation warnings days in advance instead of frantic last-minute hours.",
+      "view": "steps",
+      "items": [
+        "warning|Spot storm threat",
+        "chat|Early public warning",
+        "shield|Safe evacuation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remember, models like GraphCast can already forecast global conditions 10 days ahead in under a minute.",
+      "view": "stat",
+      "items": [
+        "10 days",
+        "Global forecast under a minute"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They already outperform legacy numerical physics systems on over 90 percent of standard verification metrics.",
+      "view": "chart",
+      "items": [
+        "Traditional|10",
+        "AI Models|90"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This completely balances unmatched computing speed against the absolute precision required to save lives.",
+      "view": "scale",
+      "items": [
+        "Computing speed",
+        "Predictive accuracy",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Everyday devices will seamlessly blend planetary weather data with your personal schedule.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Optimizing your daily schedule"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will no longer look at shifting skies with helpless uncertainty.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Prepared for any storm"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We are transforming planetary atmospheric chaos into crystal-clear foresight for everyone across Earth.",
+      "view": "title",
+      "items": [
+        "We are transforming planetary atmospheric ch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "AI puts the predictive power of a room-sized supercomputer straight into your pocket.",
+      "view": "icon",
+      "items": [
+        "star",
+        "bulb"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe to Tomorrow Explained for more journeys into our tech-driven future.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "ai-climate-prediction",
+  "pillar": "AI",
+  "slug": "how-ai-will-predict-your-weather-in-seconds",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "ai-climate-prediction",
+    "place": "AI",
+    "opener": "person",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
