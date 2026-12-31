@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-0438-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "599A09",
+  "created": "2026-12-31T04:38:22",
+  "given_script": true,
+  "ideaId": "story-why-you-check-your-phone-for-1-reward",
+  "updated": "2026-12-31T05:03:56",
+  "title": "Why You Check Your Phone for 1 Reward",
+  "summary": "",
+  "sources": [],
+  "slug": "why-you-check-your-phone-for-1-reward",
+  "voice_engine": "kokoro:af_heart",
+  "shots": 84,
+  "shot_change": 14.9,
+  "kind": "explain",
+  "form": "long",
+  "plot": "why-we-check-our-phones-so-much",
+  "duration_s": 405.4,
+  "lufs": -14.1,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.8,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "3sIIBi-Mobc",
+  "youtube_url": "https://youtube.com/shorts/3sIIBi-Mobc",
+  "privacy": "private",
+  "publish_at": "2026-12-31T21:00:00Z",
+  "media_run": "52938995765"
+}

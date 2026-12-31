@@ -1,0 +1,1743 @@
+{
+  "title": "Why You Check Your Phone for 1 Reward",
+  "description": "Your phone uses an ancient psychological loop to command your daily attention. Science shows that waiting for a surprise triggers stronger biological cravings than the actual message you receive. Discover the hidden neurological mechanism driving your screen time and how to break it.",
+  "tags": [
+    "psychology",
+    "habits",
+    "dopamine",
+    "behavior",
+    "brain",
+    "focus",
+    "technology",
+    "attention"
+  ],
+  "lines": [
+    {
+      "text": "You slide your hand into your pocket, grabbing your phone without even making a conscious choice.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Why did I grab this?"
+      ],
+      "chapter": "The Unconscious Pocket Reach",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You tap the glass awake, hunting for a brand new message that almost never exists.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "silent screen"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "There are no notifications, no urgent alerts, and no sudden surprises waiting for you.",
+      "view": "list",
+      "items": [
+        "mail|No new mail",
+        "chat|No fresh chats",
+        "star|Zero updates"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So you lock the dark screen and slide it right back into your pocket.",
+      "view": "steps",
+      "items": [
+        "lock|Screen off",
+        "hand|Pocket away"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet moments later, your fingers drift right back toward that same familiar pocket.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "Moments later"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might feel guilty, assuming your self-control is completely broken.",
+      "view": "person",
+      "items": [
+        "embarrassed",
+        "I have zero willpower"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In reality, your willpower is not failing you at all.",
+      "view": "versus",
+      "items": [
+        "shield|Willpower",
+        "gear|Habit reflex"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This automatic reaching motion is an engineered reflex, sculpted to bypass your rational thought.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "automatic loop triggered"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single day, your choices get silently redirected by an invisible biological glitch.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "hidden biological trigger"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your prehistoric brain never evolved to handle an endless digital stream of potential rewards.",
+      "view": "scale",
+      "items": [
+        "Ancient brain",
+        "Modern phone",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, human neurochemistry treats that silent glass rectangle like an unpredictable treasure chest.",
+      "view": "steps",
+      "items": [
+        "phone|Screen tap",
+        "gift|Surprise",
+        "arrow|Loop repeats"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When a reward is guaranteed, your brain quickly gets bored and moves on.",
+      "view": "two",
+      "items": [
+        "calm",
+        "thinking",
+        "Always the same",
+        "Predictable result"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Uncertainty acts like a powerful magnet, pulling your attention back again and again.",
+      "view": "title",
+      "items": [
+        "The Power of Uncertainty",
+        "magnet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What exact chemical trick makes an empty screen feel impossible to ignore?",
+      "view": "question",
+      "items": [
+        "What makes silent screens addictive?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To see the hidden wiring, we have to travel back in time to 1953.",
+      "view": "timeline",
+      "items": [
+        "1953|Behavioral breakthrough",
+        "Today|Pocket reflex"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because a bizarre laboratory experiment on hungry birds accidentally cracked the code on human desire.",
+      "view": "icon",
+      "items": [
+        "search",
+        "the 1953 discovery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 1953, psychologist B. F. Skinner placed hungry pigeons inside a plain, controlled testing box.",
+      "view": "title",
+      "items": [
+        "The 1953 Skinner Experiment",
+        "book"
+      ],
+      "chapter": "The Pigeon Experiment of 1953",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Inside this chamber sat a simple lever connected to a tiny dispenser of food pellets.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Food dispenser lever"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "At first, a bird pressed the switch and received grain every single time without fail.",
+      "view": "steps",
+      "items": [
+        "target|Press lever",
+        "pellets|Receive grain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might expect the bird to happily peck away all day long.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Free food on repeat?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But predictable rewards do not hold interest, and the birds soon grew bored and stopped.",
+      "view": "versus",
+      "items": [
+        "check|Predictable reward",
+        "cross|Rapid boredom"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Skinner then altered the rules of the game in a startling new way.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Shifting the rules"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Food pellets dropped after random taps, without any steady pattern or schedule.",
+      "view": "list",
+      "items": [
+        "question|Random timing",
+        "pellets|Uncertain prize"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The result stunned researchers and changed our understanding of animal habits forever.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Relentless pecking!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of walking away, the pigeons pecked frantically hundreds of times an hour.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Frantic persistent pecking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 1953, Skinner confirmed that variable reinforcement schedules spark the highest behavioral persistence ever seen.",
+      "view": "stat",
+      "items": [
+        "1953",
+        "Peak behavioral persistence found"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When the prize is a mystery, your drive to check explodes into relentless overdrive.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Uncertain reward response"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A guaranteed outcome feels dull, while an unpredictable jackpot triggers obsessive pursuit.",
+      "view": "scale",
+      "items": [
+        "Guaranteed reward",
+        "Unpredictable jackpot",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your human brain runs on the very same ancient biological wiring.",
+      "view": "icon",
+      "items": [
+        "brain",
+        "Shared neural circuitry"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Decades later, software engineers noticed this pigeon trap and studied Skinner's laboratory notes.",
+      "view": "steps",
+      "items": [
+        "book|Skinner notes",
+        "phone|App design"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They asked one crucial question: could this animal compulsion power modern smartphone apps?",
+      "view": "question",
+      "items": [
+        "Can code copy the pigeon trap?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And to build that trap into your pocket, they targeted a specific chemical surge of anticipation.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Hooked by anticipation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That chemical surge comes down to one single molecule: dopamine.",
+      "view": "title",
+      "items": [
+        "brain"
+      ],
+      "chapter": "The Thrill of Anticipation",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Most people think dopamine rewards you when you actually get what you want.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Getting the reward"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But neuroscientists discovered a completely different reality inside your head.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Hidden reward pathway"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The anticipation of a reward causes a larger dopamine spike than the receipt of the reward itself.",
+      "view": "versus",
+      "items": [
+        "clock|Anticipation spike",
+        "gift|Receipt of reward"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2017, Sapirstein proved your brain reaches peak excitement before you see the result.",
+      "view": "timeline",
+      "items": [
+        "1953|Skinner reinforcement",
+        "2017|Sapirstein anticipation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That means your phone screen is not the prize; the pull downward is.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "The screen pull"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Watch what happens in the single millisecond before your favorite social feed reloads.",
+      "view": "steps",
+      "items": [
+        "phone|Pull feed down",
+        "hourglass|Millisecond delay",
+        "bolt|Peak dopamine spike"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your reward center ignites in that breathless fraction of a second.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Reward center ignites"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you finally read the boring text, that chemical wave instantly drops.",
+      "view": "scale",
+      "items": [
+        "High anticipation",
+        "Low delivery",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feel satisfied for only a split second before you crave another look.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Craving another look"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every notification buzz acts like an unpredictable lottery ticket vibrating directly against your leg.",
+      "view": "icon",
+      "items": [
+        "gift",
+        "Lottery in pocket"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Is it a breaking alert, an angry message, or just spam?",
+      "view": "list",
+      "items": [
+        "warning|Breaking alert",
+        "chat|Angry message",
+        "mail|Just spam"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You simply do not know until your finger unlocks the glass.",
+      "view": "title",
+      "items": [
+        "The Unlocked Glass",
+        "lock"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why does your mind value an unseen surprise far more than guaranteed satisfaction?",
+      "view": "question",
+      "items": [
+        "Why prize unseen surprise over certainty?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Because mystery keeps you hunting, constantly chasing the next hit of validation.",
+      "view": "steps",
+      "items": [
+        "search|Uncertain clue",
+        "target|Chasing validation",
+        "phone|Checking again"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You believe you pick up the glass just to connect with real friends.",
+      "view": "two",
+      "items": [
+        "happy",
+        "happy",
+        "Hey friend!",
+        "Miss you!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But what if that warm sense of community is merely a clever illusion?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Is connection real?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For our early ancestors, being cast out of the tribe was a literal death sentence.",
+      "view": "list",
+      "items": [
+        "people|ancestral tribes",
+        "shield|survival in numbers"
+      ],
+      "chapter": "The Illusion of Connection",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain evolved to treat social acceptance as essential as food or water.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "wired for belonging"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That ancient wiring never disappeared; it simply moved onto a glowing glass screen.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "wired for social approval"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you see a red badge, your ancient biology perks up instantly.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "the red alert"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Is someone inviting you to join the hunt, or whispering behind your back?",
+      "view": "question",
+      "items": [
+        "Tribal acceptance or social risk?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A single like feels like a warm pat on the back from your clan.",
+      "view": "two",
+      "items": [
+        "happy",
+        "happy",
+        "You belong with us!",
+        "We see you!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But an unanswered message feels like sudden exile.",
+      "view": "person",
+      "items": [
+        "worried",
+        "left out in the cold"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "App developers know this deep human vulnerability all too well.",
+      "view": "versus",
+      "items": [
+        "brain|ancient instinct",
+        "chip|modern algorithms"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They intentionally delay notifications to deliver them in unpredictable bursts.",
+      "view": "steps",
+      "items": [
+        "clock|timed delay",
+        "wifi|silent batching",
+        "chat|burst delivery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If you received updates like clockwork, your curiosity would quickly fade away.",
+      "view": "scale",
+      "items": [
+        "predictable timing",
+        "variable suspense",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, erratic timing keeps your dopamine churning in high gear.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "spiking dopamine"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You keep refreshing, hoping someone out there just confirmed your worth.",
+      "view": "person",
+      "items": [
+        "sad",
+        "refreshing for approval"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It feels like genuine friendship, but it is actually a programmed slot machine.",
+      "view": "versus",
+      "items": [
+        "people|real connection",
+        "phone|digital illusion"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every chime feeds a primitive fear that you might be falling behind.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "fear of rejection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can your conscious mind outsmart an evolutionary instinct refined over millennia?",
+      "view": "question",
+      "items": [
+        "Can logic beat your instincts?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Breaking this invisible leash requires rewiring how you handle that daily urge.",
+      "view": "steps",
+      "items": [
+        "shield|set boundaries",
+        "brain|rewire response",
+        "sun|mental clarity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So how do you actually reclaim your mental space without throwing your phone into the ocean?",
+      "view": "title",
+      "items": [
+        "Reclaim Your Mental Space",
+        "bulb"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You start by silencing the unpredictable alerts that trigger your brain in the first place.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Silence unpredictable alerts"
+      ],
+      "chapter": "Reclaiming Your Mental Space",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When your phone stops buzzing unexpectedly, the constant anticipation loop simply cannot spark.",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Anticipation loop quieted"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remember, research shows that anticipation sparks a bigger dopamine spike than the reward itself.",
+      "view": "scale",
+      "items": [
+        "Anticipation spike",
+        "Receipt of reward",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, strip away the glowing candy colors by turning your screen completely grayscale.",
+      "view": "steps",
+      "items": [
+        "phone|Go to phone settings",
+        "eye|Select grayscale mode"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Bright red notification badges are deliberately engineered to snatch your eyes and hijack attention.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Look at that red badge!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In dull black and white, social feeds suddenly look like boring spreadsheets.",
+      "view": "versus",
+      "items": [
+        "phone|Vibrant slot machine",
+        "book|Neutral monochrome tool"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Now, change how you open your apps during the day.",
+      "view": "title",
+      "items": [
+        "Batch Your Screen Time",
+        "clock"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of checking whenever boredom hits, batch your messages into designated windows.",
+      "view": "list",
+      "items": [
+        "calendar|Set daily check windows",
+        "lock|Lock phone between slots"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Skinner proved in 1953 that unpredictable schedules create the most persistent habits.",
+      "view": "timeline",
+      "items": [
+        "1953|Skinner proves persistence",
+        "Now|You dismantle the schedule"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By making your checks predictable, you dismantle that stubborn behavioral persistence completely.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Predictable schedules break persistence"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can you genuinely resist reaching into your pocket during quiet moments?",
+      "view": "question",
+      "items": [
+        "Can you sit through quiet moments?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will feel an initial urge, but waiting it out restores your natural focus.",
+      "view": "person",
+      "items": [
+        "calm",
+        "The sudden urge passes quietly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your mind slowly recalibrates as deep attention replaces jittery dopamine spikes.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Focus circuits recover"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not need to flee to a secluded cabin in the woods.",
+      "view": "versus",
+      "items": [
+        "house|Living off the grid",
+        "phone|Setting healthy boundaries"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You just need deliberate boundaries so you command your tools instead of serving them.",
+      "view": "steps",
+      "items": [
+        "shield|Mute random alerts",
+        "eye|Turn on grayscale",
+        "clock|Schedule check-in times"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You now possess the psychological blueprint to master your digital habits for good.",
+      "view": "person",
+      "items": [
+        "confident",
+        "I control my focus now"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Take away unpredictability and vibrant colors, and your phone becomes an ally again.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Intentional tool not master"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for exploring your mind with us, and subscribe for more psychological insights.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "why-we-check-our-phones-so-much",
+  "pillar": "habits",
+  "slug": "why-you-check-your-phone-for-1-reward",
+  "marks": {
+    "hook": 9,
+    "clear": 9,
+    "true": 10,
+    "pictures": 8,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "why-we-check-our-phones-so-much",
+    "place": "habits",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "push_detail",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
