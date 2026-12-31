@@ -1,0 +1,67 @@
+{
+ "measured": {
+  "brand": "acorn",
+  "lufs": -17.1,
+  "true_peak": -1.6,
+  "loudness_range": 5.3,
+  "silence_s": 0,
+  "duration": 656.96,
+  "shots": 109,
+  "avg_shot_s": 6.03,
+  "brightness": 197.1,
+  "contrast": 49.6,
+  "colourfulness": 40.4,
+  "motion": 9.56,
+  "still_share": 0.0,
+  "black_share": 0.0,
+  "changes_per_min": 17.9,
+  "words": 1523,
+  "wpm": 140.1,
+  "first_word_s": 0.46,
+  "hook_heard": "Acorn lane pals, Granny Moss and the Big Hook.",
+  "talk_share": 0.99,
+  "cuts_per_min": 9.9,
+  "missing": []
+ },
+ "scores": {
+  "audio": 7,
+  "pacing": 7,
+  "visual": 10,
+  "voice": 10,
+  "music": 10,
+  "hook": 8.0,
+  "story": 8.0,
+  "originality": 9.0
+ },
+ "why": {
+  "audio": "-17.1 LUFS, peak -1.6 dBFS (target -16..-13 LUFS, peak <= -1)",
+  "pacing": "17.9 new pictures/min (9.9 hard cuts/min, 17.9 picture changes/min)",
+  "visual": "contrast 49.6, colourfulness 40.4, still frames 0.0, black frames 0.0",
+  "voice": "140.1 words/min, first word at 0.46 s",
+  "music": "0% of the video is near-silent (music/sound bed coverage)",
+  "hook": "from the 7/10 editor's marks: fun 8.0",
+  "story": "from the 7/10 editor's marks: story 9.0, learn 7.0",
+  "originality": "from the 7/10 editor's marks: characters 9.0"
+ },
+ "overall": 8.6,
+ "no_evidence": [],
+ "script": 7.0,
+ "look_sound": {
+  "grade": 8.2,
+  "passed": true,
+  "faults": [],
+  "parts": {
+   "audio": 7,
+   "visual": 10,
+   "pacing": 7,
+   "music": 10,
+   "voice": 10
+  },
+  "bars": {
+   "script": 7.0,
+   "visuals": 8.5,
+   "sound": 9.0
+  },
+  "summary": "script 7.0/10 | visuals 8.5/10 | sound 9.0/10 (audio 7, visual 10, pacing 7, music 10, voice 10)"
+ }
+}
