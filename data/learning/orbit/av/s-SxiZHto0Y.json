@@ -1,0 +1,67 @@
+{
+ "measured": {
+  "brand": "orbit",
+  "lufs": -14.1,
+  "true_peak": -1.2,
+  "loudness_range": 4.2,
+  "silence_s": 0,
+  "duration": 538.2,
+  "shots": 79,
+  "avg_shot_s": 6.81,
+  "brightness": 154.6,
+  "contrast": 52.3,
+  "colourfulness": 59.3,
+  "motion": 10.99,
+  "still_share": 0.0,
+  "black_share": 0.0,
+  "changes_per_min": 38.3,
+  "words": 892,
+  "wpm": 105.0,
+  "first_word_s": 9.01,
+  "hook_heard": "Almost finished! My new underwater suction gadget can lift super heavy stones easily.",
+  "talk_share": 0.95,
+  "cuts_per_min": 8.7,
+  "missing": []
+ },
+ "scores": {
+  "audio": 10,
+  "pacing": 4,
+  "visual": 10,
+  "voice": 10,
+  "music": 10,
+  "hook": 7.0,
+  "story": 8.0,
+  "originality": 8.0
+ },
+ "why": {
+  "audio": "-14.1 LUFS, peak -1.2 dBFS (target -16..-13 LUFS, peak <= -1)",
+  "pacing": "38.3 new pictures/min (8.7 hard cuts/min, 38.3 picture changes/min)",
+  "visual": "contrast 52.3, colourfulness 59.3, still frames 0.0, black frames 0.0",
+  "voice": "105.0 words/min, first word at 9.01 s",
+  "music": "0% of the video is near-silent (music/sound bed coverage)",
+  "hook": "from the 7/10 editor's marks: fun 7",
+  "story": "from the 7/10 editor's marks: story 8, learn 8",
+  "originality": "from the 7/10 editor's marks: characters 8"
+ },
+ "overall": 8.4,
+ "no_evidence": [],
+ "script": 7.0,
+ "look_sound": {
+  "grade": 8.0,
+  "passed": true,
+  "faults": [],
+  "parts": {
+   "audio": 10,
+   "visual": 10,
+   "pacing": 4,
+   "music": 10,
+   "voice": 10
+  },
+  "bars": {
+   "script": 7.0,
+   "visuals": 7.0,
+   "sound": 10.0
+  },
+  "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+ }
+}
