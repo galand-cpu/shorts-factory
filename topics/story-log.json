@@ -7991,5 +7991,82 @@
 "while",
 "why"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-31",
+"title": "Motivation Runs Out | Discipline Catches The Wind",
+"slug": "motivation-runs-out-discipline-catches-the-wind",
+"plot": "kite film: Your first 50 drop. / Most walk away. / Silence outlasts cheap embarrassment. / Heavy air becomes lift. / Which attempt is yours?",
+"format": "film",
+"lesson": "crash-and-run",
+"shape": "kite",
+"opener": "dark",
+"cast": "he",
+"place": "kite",
+"look": {
+"pal": "teal",
+"bg": "black",
+"fig": "he",
+"head": true,
+"glow": true
+},
+"words_said": "Your first 50 drop. / Most walk away. / Silence outlasts cheap embarrassment. / Heavy air becomes lift. / Which attempt is yours?",
+"names": [
+"He"
+],
+"plot_words": [
+"air",
+"attempt",
+"away",
+"becomes",
+"cheap",
+"drop",
+"embarrassment",
+"film",
+"first",
+"heavy",
+"kite",
+"lift",
+"most",
+"outlasts",
+"silence",
+"walk",
+"which",
+"your",
+"yours"
+],
+"text_words": [
+"air",
+"attempt",
+"away",
+"becomes",
+"cheap",
+"drop",
+"embarrassment",
+"first",
+"heavy",
+"lift",
+"most",
+"outlasts",
+"silence",
+"walk",
+"which",
+"your",
+"yours"
+],
+"hook_words": [
+"drop",
+"first",
+"your"
+],
+"title_words": [
+"catches",
+"discipline",
+"motivation",
+"out",
+"runs",
+"wind"
+]
 }
 ]
