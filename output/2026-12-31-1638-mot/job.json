@@ -1,0 +1,65 @@
+{
+  "job_id": "2026-12-31-1638-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "AA04C9",
+  "created": "2026-12-31T16:38:02",
+  "given_script": true,
+  "ideaId": "story-your-shoulders-grew-stronger",
+  "updated": "2026-12-31T16:44:27",
+  "title": "Your Shoulders Grew Stronger",
+  "summary": "Practice does not make the task smaller. It makes you better at carrying it.",
+  "sources": [],
+  "slug": "your-shoulders-grew-stronger",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 10.5,
+  "kind": "story",
+  "plot": "rain film: You are still standing. / Everyone else quit. / The weight never got lighter. / Your shoulders just grew. / Who gave you your first light?",
+  "duration_s": 17.4,
+  "lufs": -15.5,
+  "av": {
+    "overall": 9.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "music": 10,
+      "hook": 7.5,
+      "story": 9.0,
+      "originality": 8.0
+    }
+  },
+  "look_sound": {
+    "grade": 9.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10)"
+  },
+  "voice_role": null,
+  "scheduled": true,
+  "youtube_id": "jqeJ4fJdCrs",
+  "youtube_url": "https://youtube.com/shorts/jqeJ4fJdCrs",
+  "privacy": "private",
+  "publish_at": "2027-01-01T12:00:00Z",
+  "ig_due": "2027-01-01T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-01T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53040495213"
+}
