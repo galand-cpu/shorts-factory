@@ -13,3 +13,5 @@ __pycache__/
 node_modules/
 .hyperframes/
 library/
+# reference videos for the library: local only, never committed (other creators own them)
+references/

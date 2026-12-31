@@ -250,6 +250,11 @@ def _working(brand: str) -> str:
     except Exception:  # noqa: BLE001
         pass
     try:
+        from .learning import reference      # the reference library's patterns (owner 2026-12-30)
+        out += reference.text(brand)
+    except Exception:  # noqa: BLE001
+        pass
+    try:
         from .learning import profile
         out += profile.text(brand)
     except Exception:  # noqa: BLE001
