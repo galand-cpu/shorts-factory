@@ -1,0 +1,67 @@
+{
+  "job_id": "2026-12-31-0038-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "F7DA72",
+  "created": "2026-12-31T00:38:47",
+  "given_script": true,
+  "ideaId": "story-why-you-fall-for-the-compromise-trick",
+  "updated": "2026-12-31T00:48:23",
+  "title": "Why You Fall for the Compromise Trick",
+  "summary": "You discover how refusing an outrageous first request tricks your brain into saying yes to a smaller favor through the door-in-the-face technique.",
+  "sources": [
+    "Cialdini et al. 1975"
+  ],
+  "slug": "why-you-fall-for-the-compromise-trick",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 12,
+  "shot_change": 34.1,
+  "kind": "story",
+  "plot": "You discover how refusing an outrageous first request tricks your brain into saying yes to a smaller favor through the door-in-the-face technique.",
+  "duration_s": 39.5,
+  "lufs": -14.1,
+  "av": {
+    "overall": 8.5,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "efxtYl8jWlA",
+  "youtube_url": "https://youtube.com/shorts/efxtYl8jWlA",
+  "privacy": "private",
+  "publish_at": "2026-12-31T12:00:00Z",
+  "ig_due": "2026-12-31T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2026-12-31T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52908100781"
+}

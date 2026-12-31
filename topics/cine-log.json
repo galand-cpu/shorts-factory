@@ -4262,32 +4262,34 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "you-can-now-grow-walls-out-of-living-mushrooms",
+"brand": "ntm",
+"slug": "why-you-fall-for-the-compromise-trick",
 "cam": [
-"crane_down",
-"zoom_in",
-"orbit",
-"push_detail",
-"orbit",
-"zoom_in",
 "crash",
+"pan",
+"tilt_up",
+"crane_up",
+"dolly_in",
 "zoom_in",
-"orbit",
-"pull_reveal",
-"dolly_out"
+"dolly_in",
+"zoom_in",
+"dolly_in",
+"handheld",
+"dolly_out",
+"pan"
 ],
 "tr": [
-"wipe",
-"zoom",
-"wipe",
-"zoom",
-"wipe",
-"flash",
-"zoom",
-"wipe",
+"slide",
+"iris",
+"cut",
+"iris",
+"cut",
+"cut",
+"smash",
+"cut",
+"cut",
 "dissolve",
-"zoom"
+"slide"
 ]
 }
 ]
