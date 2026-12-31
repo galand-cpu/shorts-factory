@@ -1,0 +1,62 @@
+{
+  "job_id": "2026-12-30-2051",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "803900",
+  "created": "2026-12-30T20:51:57",
+  "given_script": true,
+  "ideaId": "story-how-to-read-a-polymer-technical-data-sheet-correctly",
+  "updated": "2026-12-30T21:37:33",
+  "title": "How to Read a Polymer Technical Data Sheet Correctly",
+  "summary": "",
+  "sources": [],
+  "slug": "how-to-read-a-polymer-technical-data-sheet-correctly",
+  "voice_engine": "kokoro:am_onyx",
+  "shots": 99,
+  "shot_change": 15.0,
+  "kind": "explain",
+  "form": "long",
+  "plot": "how-to-read-a-resin-tds",
+  "duration_s": 556.8,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "rTm0uea_8p4",
+  "youtube_url": "https://youtube.com/shorts/rTm0uea_8p4",
+  "privacy": "private",
+  "publish_at": "2026-12-31T15:00:00Z",
+  "fb_due": "2026-12-31T15:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "52880222423"
+}

@@ -1,0 +1,1987 @@
+{
+  "title": "How to Read a Polymer Technical Data Sheet Correctly",
+  "description": "Reading a resin technical data sheet means checking test standards before comparing raw property values. Plant rejections often happen when buyers assume identical numbers represent identical molding behavior without verifying test conditions. This guide reveals how to audit density, melt flow, and tensile properties across ASTM and ISO standards.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+  "tags": [
+    "resin",
+    "polyethylene",
+    "polypropylene",
+    "molding",
+    "datasheet",
+    "plastics",
+    "extrusion",
+    "testing"
+  ],
+  "lines": [
+    {
+      "text": "A full truckload of resin just shut down your molding line on third shift.",
+      "view": "icon",
+      "items": [
+        "truck",
+        "rejected resin shipment"
+      ],
+      "chapter": "The Rejected Production Lot Hook",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The parts are short-shot, brittle, and stacking up as expensive scrap on the plant floor.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "The line is completely jammed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your purchasing team bought the lot because the technical data sheet matched your usual specification.",
+      "view": "title",
+      "items": [
+        "Matching Data Sheet",
+        "certificate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "On paper, both grades showed the exact same melt flow number.",
+      "view": "versus",
+      "items": [
+        "pellets|Supplier A grade",
+        "pellets|Supplier B grade"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But inside your injection barrel, the new polymer flows like stiff cold tar.",
+      "view": "icon",
+      "items": [
+        "molder",
+        "frozen injection barrel"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How does an identical number create such a massive processing disaster?",
+      "view": "question",
+      "items": [
+        "Why did identical numbers fail?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A resin data sheet is not a promise of how material runs in your specific mold.",
+      "view": "person",
+      "items": [
+        "worried",
+        "It is not a processing guarantee"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is strictly a lab report produced under rigid, artificial laboratory conditions.",
+      "view": "steps",
+      "items": [
+        "pellets|neat virgin resin",
+        "thermo|controlled lab test",
+        "certificate|published data sheet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Melt flow rate is tested according to ASTM D1238 or ISO 1133 conditions depending on polymer type.",
+      "view": "versus",
+      "items": [
+        "certificate|ASTM D1238 test",
+        "certificate|ISO 1133 test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If one supplier used different temperatures or test weights, that single number is completely misleading.",
+      "view": "scale",
+      "items": [
+        "Supplier A test setup",
+        "Supplier B test setup",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Looking at nominal values without verifying the underlying test method burns capital fast.",
+      "view": "icon",
+      "items": [
+        "money",
+        "thousands lost in scrap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tensile strength at yield is measured using ASTM D638 standard tensile bars.",
+      "view": "steps",
+      "items": [
+        "dumbbell|ASTM D638 tensile bars",
+        "gear|measured yield stress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And density is reported in grams per cubic centimeter following ASTM D792 or ISO 1183 test methods.",
+      "view": "list",
+      "items": [
+        "scale|ASTM D792 standard",
+        "scale|ISO 1183 method"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you understand these codes, you protect your plant from costly processing downtime.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "protect plant production"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You stop guessing at resin quality and start buying with total technical certainty.",
+      "view": "person",
+      "items": [
+        "confident",
+        "We check every test code"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So which exact line on that specification sheet should a resin buyer inspect first?",
+      "view": "question",
+      "items": [
+        "Which specification line comes first?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us look directly at melt flow rate and uncover the hidden trap behind that test.",
+      "view": "title",
+      "items": [
+        "The Melt Flow Trap",
+        "search"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Look straight at the melt flow rate row on your data sheet.",
+      "view": "icon",
+      "items": [
+        "search",
+        "Melt flow rate row"
+      ],
+      "chapter": "Checking Melt Flow Rate Standards",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Melt flow rate shows how easily molten resin flows under controlled heat and weight.",
+      "view": "steps",
+      "items": [
+        "thermo|Heat applied",
+        "pellets|Resin melts",
+        "arrow|Molten flow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Higher flow means easier cavity filling, while lower flow gives better melt strength.",
+      "view": "versus",
+      "items": [
+        "molder|High flow filling",
+        "bottle|Low flow strength"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But you cannot simply look at that number alone.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Is this number reliable?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Melt flow rate is tested according to ASTM D1238 or ISO 1133 conditions depending on the polymer type.",
+      "view": "title",
+      "items": [
+        "ASTM D1238 vs ISO 1133",
+        "certificate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Check the test temperature and piston load printed beside that result.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Check temperature and load"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If two suppliers test under different conditions, the numbers do not compare.",
+      "view": "scale",
+      "items": [
+        "ASTM conditions",
+        "ISO conditions",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Comparing an ASTM value against an ISO value without checking conditions yields costly processing errors.",
+      "view": "person",
+      "items": [
+        "worried",
+        "The mold is jamming"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your molder could flash or short-shot because the actual viscosity shifted.",
+      "view": "list",
+      "items": [
+        "molder|Short-shot parts",
+        "warning|Viscosity shifted",
+        "gear|Downtime on line"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch that surprises experienced buyers.",
+      "view": "title",
+      "items": [
+        "The Hidden Shear Trap",
+        "warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Two resins with the same flow rate number can behave differently under shear.",
+      "view": "two",
+      "items": [
+        "shocked",
+        "calm",
+        "Same melt flow number!",
+        "Different flow under shear!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The standard test uses gravity, while your extruder pushes resin under high pressure.",
+      "view": "versus",
+      "items": [
+        "hourglass|Static gravity test",
+        "gear|Dynamic screw shear"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Molecular weight distribution alters flow in the mold without showing on that test.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Shear thinning behavior"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rule of thumb: never compare melt flow without matching standard and load.",
+      "view": "steps",
+      "items": [
+        "search|Check standard",
+        "certificate|Verify test load",
+        "check|Approve resin lot"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Why does part weight still drift when flow rates match perfectly?",
+      "view": "question",
+      "items": [
+        "Why does part weight still drift?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To solve that mystery, you must decode density and base resin structure next.",
+      "view": "icon",
+      "items": [
+        "scale",
+        "Decoding resin density"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When part weight drifts on your plant floor, look straight at resin density on the data sheet.",
+      "view": "scale",
+      "items": [
+        "Part Weight",
+        "Resin Density",
+        "right"
+      ],
+      "chapter": "Decoding Density and Base Polymer",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Density controls more than part weight; it directly drives finished part stiffness, mold shrinkage, and your yield.",
+      "view": "list",
+      "items": [
+        "molder|Finished stiffness",
+        "gear|Mold shrinkage",
+        "money|Material yield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Density is typically reported in g/cm3 following ASTM D792 or ISO 1183 test methods.",
+      "view": "icon",
+      "items": [
+        "certificate",
+        "ASTM D792 or ISO 1183"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "On paper, a jump of two decimal points looks harmless to a busy procurement desk.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Just two decimals off?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But inside your injection or blow mold, that tiny shift changes polymer crystallization and cooling rates.",
+      "view": "versus",
+      "items": [
+        "thermo|Cooling rate",
+        "gear|Crystallization"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Faster cooling means higher mold shrinkage, throwing critical part dimensions out of tight customer tolerances.",
+      "view": "steps",
+      "items": [
+        "thermo|Faster cooling",
+        "gear|Higher shrinkage",
+        "cross|Out of tolerance"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is how good tooling suddenly produces warped bottle caps or binding threaded closures.",
+      "view": "icon",
+      "items": [
+        "cap",
+        "Warped threaded caps"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Checking the density column also protects you from costly polymer family mix-ups in the warehouse.",
+      "view": "title",
+      "items": [
+        "Prevent Resin Mix-ups",
+        "shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Standard low density polyethylene carries distinct density ranges compared to linear low density grades.",
+      "view": "versus",
+      "items": [
+        "pellets|Low density PE",
+        "pellets|Linear low density"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If a warehouse crew unloads linear resin into your LDPE silo, your bubble stability disappears.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Bubble stability collapses!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will fight gauge variation across blown film lines until the silo runs completely empty.",
+      "view": "icon",
+      "items": [
+        "film",
+        "Blown film gauge variation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Verify whether the test report lists ASTM D792 or ISO 1183 before signing off on lots.",
+      "view": "steps",
+      "items": [
+        "search|Review data sheet",
+        "certificate|Verify test standard",
+        "check|Approve the lot"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Different laboratory sample preparation methods can subtly shift density readings between suppliers.",
+      "view": "scale",
+      "items": [
+        "Supplier A Lab",
+        "Supplier B Lab",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rule of thumb: verify density to three decimal places before comparing resin prices per pound.",
+      "view": "title",
+      "items": [
+        "Three Decimal Rule",
+        "pellets"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when parts still crack on the line despite perfect density and flow values?",
+      "view": "question",
+      "items": [
+        "Why do parts still crack?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That structural failure brings us directly to tensile strength at yield on your sheet.",
+      "view": "icon",
+      "items": [
+        "dumbbell",
+        "Tensile strength at yield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Look for tensile strength at yield when your molded parts crack under mechanical stress.",
+      "view": "title",
+      "items": [
+        "warning"
+      ],
+      "chapter": "Interpreting Tensile Strength at Yield",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This metric tells you exactly when plastic stretches permanently instead of snapping back.",
+      "view": "steps",
+      "items": [
+        "arrow|Elastic stretch",
+        "bolt|Permanent yield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tensile strength at yield is measured using ASTM D638 standard tensile bars.",
+      "view": "list",
+      "items": [
+        "certificate|ASTM D638 standard",
+        "dumbbell|Tensile bar test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the testing lab, pulling jaws stretch an injection molded dogbone specimen until it gives.",
+      "view": "versus",
+      "items": [
+        "arm|Tensile pull force",
+        "molder|Molded test specimen"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch every plant engineer must remember.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Lab bars vs real parts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A technical data sheet reflects optimal laboratory bars rather than your finished complex geometry.",
+      "view": "scale",
+      "items": [
+        "Optimal test bar",
+        "Finished complex part",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In your plant, injection molding speed alters molecular orientation across the cavity.",
+      "view": "steps",
+      "items": [
+        "gear|Injection speed",
+        "pellets|Molecular alignment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Gate location also creates weld lines that weaken local impact resistance.",
+      "view": "icon",
+      "items": [
+        "molder",
+        "Gate location impact"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Are you getting the exact yield performance printed on that manufacturer sheet?",
+      "view": "question",
+      "items": [
+        "Does your part match the TDS?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If resin cools too fast in thin walls, internal stress builds up rapidly.",
+      "view": "icon",
+      "items": [
+        "thermo",
+        "Rapid mold cooling"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A part can fail in the field at stresses well below the listed yield number.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Part cracked in field"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How can a buyer identify whether differences signal an altered polymer formulation?",
+      "view": "question",
+      "items": [
+        "Formulation change or molding issue?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Check the lot certificate of analysis against previous batch baselines.",
+      "view": "list",
+      "items": [
+        "certificate|Verify lot COA",
+        "chart|Compare historical baseline"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If the yield value drops across multiple lots, notify your technical sales rep immediately.",
+      "view": "two",
+      "items": [
+        "worried",
+        "calm",
+        "Yield dropped on COA",
+        "Let us review lots"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rule of thumb: design around yield strength, never ultimate tensile breaking point.",
+      "view": "title",
+      "items": [
+        "Design for yield strength",
+        "shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But what if your supplier quotes yield strength using a completely different international test?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "ASTM versus ISO standards?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Up next, we compare ASTM against ISO methods so you never misread global resin specifications.",
+      "view": "versus",
+      "items": [
+        "certificate|ASTM standards",
+        "globe|ISO test methods"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Domestic datasheets quote ASTM standards, while European or Asian resin producers rely on ISO methods.",
+      "view": "title",
+      "items": [
+        "certificate|ASTM"
+      ],
+      "chapter": "Comparing ASTM Against ISO Methods",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Assuming these two testing frameworks are identical will ruin a production run.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Are these tests identical?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For melt flow rate, you will see ASTM D1238 or ISO 1133 listed.",
+      "view": "list",
+      "items": [
+        "thermo|ASTM D1238",
+        "thermo|ISO 1133"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Both push polymer through a die, but test conditions vary depending on the polymer type.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Molten polymer flow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Density is typically reported in grams per cubic centimeter following ASTM D792 or ISO 1183.",
+      "view": "steps",
+      "items": [
+        "scale|ASTM D792",
+        "scale|ISO 1183"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Specimen conditioning and liquid temperatures often differ between these procedures.",
+      "view": "icon",
+      "items": [
+        "water",
+        "Immersion liquid"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tensile strength at yield is measured using ASTM D638 standard tensile bars.",
+      "view": "title",
+      "items": [
+        "ASTM D638 Tensile Yield",
+        "arm"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Under ISO methods, test speeds and specimen shapes shift the resulting strain rate.",
+      "view": "scale",
+      "items": [
+        "ASTM pull speed",
+        "ISO test speed",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Pulling a test bar faster artificially drives the recorded yield value higher.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Higher strain rate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A resin that looks stronger on paper might crack inside your tooling under real stress.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "The part cracked!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Mismatched standards can cause unexpected shrinkage and part failure during molding.",
+      "view": "icon",
+      "items": [
+        "molder",
+        "Molding failures"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Never convert values with simple math formulas; always cross-reference the exact test method code.",
+      "view": "two",
+      "items": [
+        "thinking",
+        "confident",
+        "Can we convert them?",
+        "Check the test code!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Check the test temperature, load weight, and conditioning time noted beside every property.",
+      "view": "list",
+      "items": [
+        "thermo|Test temperature",
+        "dumbbell|Applied load",
+        "clock|Conditioning time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Verifying these parameters prevents expensive resin rejections and plant downtime.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Prevent plant rejections"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Rule of thumb: compare ASTM to ASTM, ISO to ISO, and never assume parity.",
+      "view": "title",
+      "items": [
+        "Rule: Never Assume Parity",
+        "check"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How does a plant engineer turn this data into a foolproof resin audit checklist?",
+      "view": "question",
+      "items": [
+        "How to build an audit checklist?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A rejected resin truckload burns plant profit and stalls your injection molding schedule.",
+      "view": "icon",
+      "items": [
+        "truck",
+        "Stalled production run"
+      ],
+      "chapter": "The Resin Buyer Action Checklist",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Before you issue purchase orders for virgin or recycled lots, implement this three-point audit checklist.",
+      "view": "steps",
+      "items": [
+        "search|Verify standards",
+        "pellets|Audit melt index",
+        "scale|Check density"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "First, never evaluate reported polymer values without checking the exact testing code printed beside them.",
+      "view": "title",
+      "items": [
+        "Check the Test Code",
+        "certificate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Does that quoted melt flow rate follow ASTM D1238 or ISO 1133 test parameters?",
+      "view": "versus",
+      "items": [
+        "thermo|ASTM D1238",
+        "thermo|ISO 1133"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Polymer flow behavior changes radically depending on the test temperature and plunger load weights applied.",
+      "view": "icon",
+      "items": [
+        "pellets",
+        "Melt flow rate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, inspect how the supplier measures tensile strength at yield.",
+      "view": "question",
+      "items": [
+        "How is tensile yield measured?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Verify whether technicians pulled ASTM D638 standard tensile bars to determine mechanical yield limits.",
+      "view": "icon",
+      "items": [
+        "dumbbell",
+        "ASTM D638 tensile test"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Different bar geometry or crosshead pulling speeds generate misleading mechanical strength numbers.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Geometry alters mechanical values"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Third, audit the density test method to protect part wall thickness and mold shrinkage.",
+      "view": "title",
+      "items": [
+        "Audit Density Standards",
+        "scale"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Check if density in grams per cubic centimeter follows ASTM D792 or ISO 1183.",
+      "view": "versus",
+      "items": [
+        "scale|ASTM D792",
+        "scale|ISO 1183"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A tiny variance in base resin density shifts part weight and final cooling cycles significantly.",
+      "view": "icon",
+      "items": [
+        "molder",
+        "Shrinkage and cycle times"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Build these three validation points into your raw material intake procedures today.",
+      "view": "list",
+      "items": [
+        "thermo|Melt flow conditions",
+        "dumbbell|ASTM D638 bars",
+        "scale|Density test protocol"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Cross-referencing supplier specs against certified laboratory standards keeps out-of-spec pellets off your plant floor.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Quality control protection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remember the vital rule of thumb: same number under different test standards means a completely different resin.",
+      "view": "scale",
+      "items": [
+        "Standard ASTM",
+        "Standard ISO",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Match standards line by line before signing raw material approvals.",
+      "view": "icon",
+      "items": [
+        "check",
+        "Match standards exactly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Auditing test protocols guarantees identical resin processing and protects your production bottom line.",
+      "view": "title",
+      "items": [
+        "Audit Before You Buy",
+        "certificate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and subscribe to CanPolymer for practical resin procurement insights.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "cpf",
+  "explain": "long",
+  "topic": "how-to-read-a-resin-tds",
+  "pillar": "quality paperwork",
+  "slug": "how-to-read-a-polymer-technical-data-sheet-correctly",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "how-to-read-a-resin-tds",
+    "place": "quality paperwork",
+    "opener": "icon",
+    "cast": "cpf"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "800 80px Montserrat",
+    "700 80px Montserrat"
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
