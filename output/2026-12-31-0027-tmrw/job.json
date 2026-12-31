@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-0027-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "E35FD8",
+  "created": "2026-12-31T00:27:08",
+  "given_script": true,
+  "ideaId": "story-you-can-now-grow-walls-out-of-living-mushrooms",
+  "updated": "2026-12-31T00:44:13",
+  "title": "You Can Now Grow Walls Out of Living Mushrooms",
+  "summary": "",
+  "sources": [],
+  "slug": "you-can-now-grow-walls-out-of-living-mushrooms",
+  "voice_engine": "qwen:tmrw_narr_a",
+  "shots": 11,
+  "shot_change": 19.5,
+  "kind": "explain",
+  "form": "short",
+  "plot": "synthetic-biology-architecture",
+  "duration_s": 37.4,
+  "lufs": -14.1,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 7,
+      "visual": 10,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 7,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 10, pacing 7, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "dTI8Z2p63SM",
+  "youtube_url": "https://youtube.com/shorts/dTI8Z2p63SM",
+  "privacy": "private",
+  "publish_at": "2026-12-31T16:00:00Z",
+  "media_run": "52908100781"
+}

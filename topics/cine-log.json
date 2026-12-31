@@ -4262,32 +4262,32 @@
 ]
 },
 {
-"brand": "cpf",
-"slug": "melt-flow-for-injection-blow-molding-film",
+"brand": "tmrw",
+"slug": "you-can-now-grow-walls-out-of-living-mushrooms",
 "cam": [
-"pull_reveal",
-"dolly_in",
-"truck",
-"crash",
-"dolly_in",
-"truck",
-"dolly_in",
+"crane_down",
+"zoom_in",
+"orbit",
 "push_detail",
-"dolly_in",
-"dolly_out",
-"crane_up"
+"orbit",
+"zoom_in",
+"crash",
+"zoom_in",
+"orbit",
+"pull_reveal",
+"dolly_out"
 ],
 "tr": [
-"slide",
-"iris",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
 "flash",
-"slide",
-"iris",
-"slide",
-"iris",
-"slide",
+"zoom",
+"wipe",
 "dissolve",
-"iris"
+"zoom"
 ]
 }
 ]
