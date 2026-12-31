@@ -1,0 +1,156 @@
+{
+ "title": "Why 1 Scent Unlocks Your Childhood Memories",
+ "lines": [
+  {
+   "text": "You catch 1 whiff of old perfume, and suddenly you are seven years old again.",
+   "view": "person",
+   "items": [
+    "shocked",
+    "Suddenly I am seven"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This is not your imagination, it is a hardwired neural shortcut.",
+   "view": "icon",
+   "items": [
+    "brain",
+    "Hardwired neural shortcut"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Usually, signals from your eyes and ears must stop at the thalamus first.",
+   "view": "steps",
+   "items": [
+    "eye|Sensory input",
+    "brain|Thalamus relay"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Scent skips that relay center completely.",
+   "view": "versus",
+   "items": [
+    "eye|Sight routes through thalamus",
+    "leaf|Smell bypasses thalamus"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Brown University researchers confirmed olfactory signals travel directly into your amygdala and hippocampus.",
+   "view": "brain",
+   "items": [
+    "amygdala",
+    "Direct olfactory signal"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your amygdala ignites intense emotion, while your hippocampus retrieves detailed memories.",
+   "view": "list",
+   "items": [
+    "heart|Amygdala sparks emotion",
+    "brain|Hippocampus pulls memory"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "With zero sensory checkpoints slowing them down, these recollections feel shockingly vivid.",
+   "view": "icon",
+   "items": [
+    "bolt",
+    "Unfiltered clarity"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Harvard scientists showed scents trigger early childhood memories far better than pictures or words.",
+   "view": "scale",
+   "items": [
+    "Childhood scent",
+    "Visual cue",
+    "left"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Science calls this sudden sensory reaction the Proustian phenomenon.",
+   "view": "title",
+   "items": [
+    "Proustian Phenomenon",
+    "book"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Here is the catch: your conscious mind cannot force this instant recall.",
+   "view": "two",
+   "items": [
+    "thinking",
+    "calm",
+    "Can we force it?",
+    "Smell works spontaneously"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your brain only unlocks these scenes when an unexpected scent catches you off guard.",
+   "view": "brain",
+   "items": [
+    "memory",
+    "Spontaneous memory activation"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more daily science explaining how your mind actually works.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Ever wonder why a single smell can instantly take you back to your childhood? Science reveals the unique brain shortcut that makes scent memories so emotionally powerful.",
+ "tags": [
+  "psychology",
+  "brain",
+  "memory",
+  "neuroscience",
+  "senses",
+  "science"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "myth-vs-fact-can-smells-trigger-lost-memories",
+ "pillar": "memory and the brain",
+ "slug": "why-1-scent-unlocks-your-childhood-memories",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 7
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "myth-vs-fact-can-smells-trigger-lost-memories",
+  "place": "memory and the brain",
+  "opener": "person",
+  "cast": "lab"
+ },
+ "people": {}
+}
