@@ -222,5 +222,25 @@
    "wrong": "",
    "fix": "Correct mismatched on-screen cards where white snowflakes show red circle cards, and align count cards with spoken items (e.g., fix the 3-acorn card showing during two snowflakes)."
   }
+ },
+ {
+  "for": "2026-12-31 07",
+  "publish_at": "2026-12-31T12:00:00Z",
+  "youtube": "3Qk6hm3zuIE",
+  "short": "lbZdW23Ueto",
+  "short_at": "2026-12-31T14:00:00Z",
+  "title": "Otis Welcomes Sleepy Bramble",
+  "lesson": "hedgehog-sleep",
+  "lead": "Otis",
+  "place": "pond",
+  "editor": {
+   "story": 8.0,
+   "fun": 8.0,
+   "kids": 9.0,
+   "learn": 7.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Fix all flashcards so colors and items match the spoken words (e.g., yellow sun, leaves, and flowers instead of red circles and acorns), and reduce repetitive dialogue about being lazy."
+  }
  }
 ]
