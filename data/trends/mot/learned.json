@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "accounts": [
   "moonshotmotion",
   "__blueflames",
@@ -14,37 +14,37 @@
  ],
  "why": [
   {
-   "what": "Incorporating specific numerical values in the opening line.",
-   "why": "Precision triggers curiosity and creates a perceived factual authority that generic statements lack.",
-   "apply": "Use exact statistics or counts to quantify the difficulty of a goal or the rarity of a mindset.",
+   "what": "Breakout captions frequently embed specific, large numbers in the opening line to anchor the message.",
+   "why": "Concrete statistics trigger a curiosity gap and provide a tangible scale to abstract concepts, making the viewer pause to process the magnitude.",
+   "apply": "Start stick-figure narratives with a specific count (e.g., 'After 365 days of failure...') to ground the visual journey in a measurable reality.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Using evocative language that describes a visceral feeling rather than a motivational cliché.",
-   "why": "Emotional resonance is stronger when it addresses a felt experience (like weight or pressure) rather than an abstract concept (like success).",
-   "apply": "Describe the internal sensation of struggle or resilience instead of using standard self-improvement terminology.",
-   "kind": "emotion",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Directing viewers to tag others based on a specific, supportive role they played.",
-   "why": "It leverages social gratitude and relational bonds, turning a passive view into an active social connection.",
-   "apply": "Create prompts that ask viewers to identify and tag a specific person who helped them maintain their consistency or discipline.",
-   "kind": "story",
-   "label": "AI ESTIMATE from captions + numbers"
-  },
-  {
-   "what": "Framing the content as a guide or a demonstration of a specific process.",
-   "why": "The 'how-to' structure promises utility or a surprising perspective on a simple action, increasing the click-through rate.",
-   "apply": "Present a mental shift or a habit-building technique as a step-by-step instructional guide.",
+   "what": "Breakout captions are significantly longer (median 7.5 words) compared to ordinary ones (median 4 words), allowing for more complex phrasing.",
+   "why": "Extra words enable the creation of a mini-narrative or a conditional statement that invites the viewer to complete the thought, increasing cognitive engagement.",
+   "apply": "Use slightly longer, sentence-structured captions that set up a scenario or consequence rather than just stating a single motivational keyword.",
    "kind": "format",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Concentrating high-impact releases at the start of the work week.",
-   "why": "Aligns with the psychological 'fresh start' effect where users are most primed for discipline and self-improvement content.",
-   "apply": "Schedule the most potent resilience and motivation films for Monday publication.",
+   "what": "Breakout captions often use direct, imperative, or second-person directives ('Tag the one...', 'Don't walk away').",
+   "why": "Direct address creates an immediate personal connection and a low-friction call to action, transforming passive viewers into active participants.",
+   "apply": "Frame stick-figure actions as direct advice or challenges to the viewer (e.g., 'Stop waiting for the perfect moment') to foster immediate relatability.",
+   "kind": "emotion",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Breakout captions focus on universal, high-stakes human experiences (time, loss, support) rather than niche or specific scenarios.",
+   "why": "Broad, emotionally resonant themes maximize the potential audience size by tapping into shared vulnerabilities and aspirations that transcend specific contexts.",
+   "apply": "Prioritize themes like resilience against time or the value of support systems over specific situational humor or niche self-improvement tactics.",
+   "kind": "topic",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "A significant portion of breakouts were posted on Mondays.",
+   "why": "Monday posting aligns with the 'fresh start' mindset and the peak of weekly intention-setting, when users are most receptive to motivation and discipline content.",
+   "apply": "Schedule high-stakes, discipline-focused stick-figure shorts for early in the week to capitalize on the audience's heightened desire for change and structure.",
    "kind": "timing",
    "label": "AI ESTIMATE from captions + numbers"
   }

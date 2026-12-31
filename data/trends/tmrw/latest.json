@@ -1,6 +1,6 @@
 {
  "page": "tmrw",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "profile": {
   "niche": "science",
   "sub_niche": "cinematic animated explainers about future technology, space and science",
@@ -32,7 +32,7 @@
    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18140486410655444",
@@ -45,7 +45,7 @@
    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18118377692075898",
@@ -58,20 +58,7 @@
    "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
-  },
-  {
-   "id": "17935316658385596",
-   "creator": "asapscience",
-   "plays": 445243,
-   "likes": 12671,
-   "comments": 1435,
-   "posted": "2026-10-01T18:22:22+0000",
-   "caption": "Is your hand gay?",
-   "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
-   "audio": null,
-   "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18121145071824100",
@@ -84,7 +71,7 @@
    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18192631339412471",
@@ -97,7 +84,7 @@
    "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "17932735890429370",
@@ -110,7 +97,7 @@
    "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18064739447789706",
@@ -123,7 +110,7 @@
    "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18095478044468440",
@@ -136,7 +123,7 @@
    "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18123131236962874",
@@ -149,15 +136,32 @@
    "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
+  },
+  {
+   "id": "18049881032837655",
+   "creator": "asapscience",
+   "plays": 192381,
+   "likes": 333,
+   "comments": 32,
+   "posted": "2026-12-01T19:50:19+0000",
+   "caption": "Did you know that giving back is good for you? Be happier this holiday season with science! W/ cbc #cbckind",
+   "url": "https://www.instagram.com/reel/DgawyXCPcuy/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-31"
   }
  ],
  "formats": [
-  "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
+  "caption hooks of the best 10 Reels: 3 open with a question, 0 with a number, 5 speak to 'you'",
+  "pattern: Contrast everyday habits with hidden dangers to spark immediate self-reflection",
+  "pattern: Pose a universal hypothetical scenario forcing viewers to visualize collective human averages",
+  "pattern: Challenge common misconceptions with a direct, counterintuitive statement about a sensitive topic",
+  "pattern: List specific, relatable items before revealing a shocking connection or underlying truth",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "accounts": [
    "kurzgesagt",
    "asapscience"
@@ -171,7 +175,43 @@
    "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
    "most breakouts were posted on Sun (3 of 3)"
   ],
-  "why": [],
+  "why": [
+   {
+    "what": "Breakout hooks use declarative statements revealing a hidden truth or scale rather than asking questions.",
+    "why": "Declarations create immediate cognitive dissonance or surprise, forcing the viewer to stay to resolve the gap between their assumption and the stated fact, whereas questions can be ignored.",
+    "apply": "Open cinematic explainers with a bold, counter-intuitive statement about a future tech or space phenomenon (e.g., 'The moon is not a rock') instead of asking 'What is the moon?', to trigger immediate curiosity.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Specific numerical anchors or universal averages are used to ground abstract concepts in tangible reality.",
+    "why": "Numbers provide concrete mental models for abstract or large-scale topics, making the information feel accessible and verifiable, which increases perceived value and shareability.",
+    "apply": "Quantify future scenarios or cosmic scales in the first line (e.g., 'In 50 years, 1 in 10 people will live off-world') to make distant future tech feel immediate and statistically real.",
+    "kind": "topic",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "The first line directly addresses the viewer's personal experience or identity ('you', 'most of us').",
+    "why": "Personalization bridges the gap between distant scientific facts and the viewer's daily life, creating an emotional stake and a sense of relevance that generic third-person narration lacks.",
+    "apply": "Frame future technology or space exploration around the individual's impact (e.g., 'Your DNA will be edited before you are born') to make high-concept science feel personally urgent.",
+    "kind": "emotion",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Captions are significantly longer (median 35 words) compared to ordinary posts (median 20 words).",
+    "why": "A longer caption provides enough narrative context or 'meat' to sustain interest during the initial scroll, allowing the viewer to understand the premise before committing to the full video, reducing drop-off.",
+    "apply": "Use the caption space to set up a mini-narrative or context for the cinematic explainer, ensuring the text supports the visual story rather than just labeling it, to retain viewers through the first few seconds.",
+    "kind": "format",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Content focuses on universal, everyday human experiences or biological constants rather than niche technical details.",
+    "why": "Topics like food, body composition, or common ingredients tap into shared human experiences, maximizing the potential audience size and emotional resonance compared to specialized scientific jargon.",
+    "apply": "Anchor future tech or space concepts in universal human concerns (e.g., longevity, energy, survival) rather than specific engineering specs, ensuring the topic resonates with a broad, non-specialist audience.",
+    "kind": "topic",
+    "label": "AI ESTIMATE from captions + numbers"
+   }
+  ],
   "breakouts": [
    {
     "creator": "kurzgesagt",

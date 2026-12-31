@@ -1,0 +1,2257 @@
+{
+ "date": "2026-12-31",
+ "refreshed": "2026-12-31",
+ "threshold": 1000000,
+ "next_query": 3,
+ "measured": [
+  "52 top videos (median 184,401,396); compared with 23 under 1M from the same searches",
+  "length: median 35 s on 1M+ videos; 27 of 52 are 60 s or shorter (under 1M: median 259 s)",
+  "a number in the title: 10% of 1M+ vs 22% under 1M",
+  "a question in the title: 4% of 1M+ vs 9% under 1M",
+  "\"you/your\" in the title: 2% of 1M+ vs 0% under 1M",
+  "the title starts with \"why/how\": 0% of 1M+ vs 0% under 1M",
+  "a word in CAPITALS: 12% of 1M+ vs 4% under 1M",
+  "title words: median 11 on 1M+ vs 11 under 1M",
+  "SERIES: Ms Rachel - Toddler Learning Videos has 6 million-view videos in the library (a repeatable format), e.g. Potty Training with Ms Rachel - Toddler Learning Video - Pot | Hide and Seek with Ms Rachel & Elmo + More Games, Kids Songs | Learn with Ms Rachel - Friendship & Social Skills - Videos f",
+  "SERIES: Kidshire has 4 million-view videos in the library (a repeatable format), e.g. Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #le | English Animals 5️⃣ #english #kids #animals #learning #anima | Healthy vs Unhealthy Teeth 🦷 | Good Foods & Bad Foods for Ki"
+ ],
+ "recipes": [
+  {
+   "format": "Single-topic micro-lesson under 60 seconds with an emoji and a capitalized key word in the title, tagged #kids #learning",
+   "why": "Among the 1M+ videos, the median length is 35 seconds and 27 of 52 are 60 seconds or shorter, while under-1M videos median 259 seconds. Capitalized words appear in 12% of 1M+ titles versus 4% of under-1M titles. Kidshire repeats this exact short, titled pattern across multiple million-view videos.",
+   "apply": "Our acorn page produces original 30- to 50-second videos that teach one forest fact (for example, one leaf shape or one animal track) using our own characters and words, with a title like '🍁 OAK LEAF OR MAPLE? | #acorn #kids #learning'.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "https://www.youtube.com/watch?v=WJGC2UcmJME"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "Named series with short standalone episodes plus occasional long compilations, using the same original characters and topic family",
+   "why": "Ms Rachel has six million-view videos including very long compilations (2289s, 3746s, 3677s, 3601s, 9088s), while Kidshire has four million-view short videos in one repeatable series (Winter Clothes, English Animals 5, Healthy vs Unhealthy Teeth, English Animals 4).",
+   "apply": "Our acorn page launches an original 'Acorn Forest Friends' series: short 20- to 40-second episodes about one nature topic each, plus a monthly long compilation of several episodes, all with our own characters and words.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=qXKsou9UmfY",
+    "https://www.youtube.com/watch?v=drkVagtmIJA",
+    "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "https://www.youtube.com/watch?v=eexGY9R5a0w"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "Short contrast lesson comparing two things (safe vs unsafe, healthy vs unhealthy, real vs pretend) with capitalized contrast words and emojis",
+   "why": "Kidshire's 'Healthy vs Unhealthy Teeth' passes 326 million views at 22 seconds, and Maya and Mary's 'Silly English Words' passes 765 million views at 17 seconds. Capitalized words are more common in 1M+ titles (12%) than under-1M titles (4%).",
+   "apply": "Our acorn page makes original short videos comparing forest items, such as 'safe to touch vs not safe to touch' or 'edible vs not edible,' using our own characters and wording.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=eexGY9R5a0w",
+    "https://www.youtube.com/watch?v=CdT3LV5aemE"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "Very short routine or fix-it video showing a character completing a simple task or solving a small problem, under 30 seconds",
+   "why": "Lalafun's food-sharing video passes 3 billion views at 17 seconds, The Knewies' hygiene fix passes 1.2 billion views at 15 seconds, and OmoBerry's water-safety video passes 262 million views at 28 seconds. These are short, practical, routine-based titles.",
+   "apply": "Our acorn page creates original under-30-second videos where an original animal character washes paws after playing outside or puts away acorns, using our own story and words.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "https://www.youtube.com/watch?v=ujWNf4uhraA"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "Short counting or naming video featuring a set of objects with an emoji in the title",
+   "why": "Pancake Manor's 'Count to ten with EGGS' passes 1.2 billion views at 13 seconds, KIDZOKI's color-truck video passes 1.8 billion views at 42 seconds, and Pixel ART's number video passes 298 million views at 21 seconds. These short object-focused videos exceed 1 million views.",
+   "apply": "Our acorn page makes original short videos counting acorns, pinecones, or forest animals with our own characters, using a title with an object emoji and a capitalized word.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=kBeSSY9aKbk",
+    "https://www.youtube.com/watch?v=FvpJ8-fJsOQ"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  }
+ ],
+ "rankings": {
+  "lifetime_views": [
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 3073413679
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 2186474015
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
+    "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
+    "creator": "KIDZOKI",
+    "value": 1856120340
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 1672415257
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-UgEN038rWk",
+    "title": "Opposite Words in English 5 🇬🇧 #learning #kids #beginner #easy #education #vocabulary",
+    "creator": "Kidi Fun",
+    "value": 1259687663
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
+    "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
+    "creator": "Pancake Manor - Kids Songs",
+    "value": 1237481784
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
+    "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
+    "creator": "The Knewies",
+    "value": 1221054244
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+    "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+    "creator": "Lagu Kita",
+    "value": 1050072117
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4Mky-RMO1ZM",
+    "title": "MATH TRICK! 🌈🔢 Watch This Colorful Box Do Math MAGIC! #fun #kidsvideo",
+    "creator": "Fizzle Wop",
+    "value": 802612880
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CdT3LV5aemE",
+    "title": "Silly English Words for Kids! What’s a Booger?👃 What’s Ear Wax? 🤢",
+    "creator": "Maya and Mary",
+    "value": 765260908
+   }
+  ],
+  "fastest_now": [
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 7386737
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 5537682
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
+    "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
+    "creator": "KIDZOKI",
+    "value": 3795747
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
+    "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
+    "creator": "The Knewies",
+    "value": 3468904
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+    "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+    "creator": "Lagu Kita",
+    "value": 3344179
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nWYkLCch_VA",
+    "title": "LEARN ARABIC NUMBER ‼️✨#shorts #education #kids #kidslearning #preschool #learning",
+    "creator": "Pixel ART",
+    "value": 2981275
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 2898001
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 2499873
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9_32377B1IU",
+    "title": "Fire + Truck = Fire Truck 🚒 / Compound Words in English #learn #kids #vocabulary",
+    "creator": "Kidi Fun",
+    "value": 2447359
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
+    "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
+    "creator": "Pancake Manor - Kids Songs",
+    "value": 2171021
+   }
+  ],
+  "views_per_day": [
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 7386737
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 5537682
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
+    "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
+    "creator": "KIDZOKI",
+    "value": 3795747
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
+    "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
+    "creator": "The Knewies",
+    "value": 3468904
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+    "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+    "creator": "Lagu Kita",
+    "value": 3344179
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nWYkLCch_VA",
+    "title": "LEARN ARABIC NUMBER ‼️✨#shorts #education #kids #kidslearning #preschool #learning",
+    "creator": "Pixel ART",
+    "value": 2981275
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 2898001
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 2499873
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9_32377B1IU",
+    "title": "Fire + Truck = Fire Truck 🚒 / Compound Words in English #learn #kids #vocabulary",
+    "creator": "Kidi Fun",
+    "value": 2447359
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
+    "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
+    "creator": "Pancake Manor - Kids Songs",
+    "value": 2171021
+   }
+  ],
+  "engagement": [
+   {
+    "url": "https://www.youtube.com/watch?v=JFZTJreD2kc",
+    "title": "Kitty adoption shelter😿🐈 #animation  #adoption #cats",
+    "creator": "Packy Films",
+    "value": 0.0102
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 0.0097
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x6XOASWoW2U",
+    "title": "BEACH GUMBALL MACHINE Song!🏖️ | Fun Nursery Rhymes For Kids | Learn Colors w/@AnimalSketch​",
+    "creator": "AnimalSketch",
+    "value": 0.0067
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
+    "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
+    "creator": "KIDZOKI",
+    "value": 0.0065
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 0.0056
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
+    "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
+    "creator": "The Knewies",
+    "value": 0.0054
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+    "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+    "creator": "Lagu Kita",
+    "value": 0.0052
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MYymQoWYb4w",
+    "title": "Learn Colors! 🍦🌈 Education for Kids!",
+    "creator": "Cocomelon - Nursery Rhymes",
+    "value": 0.0052
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9_32377B1IU",
+    "title": "Fire + Truck = Fire Truck 🚒 / Compound Words in English #learn #kids #vocabulary",
+    "creator": "Kidi Fun",
+    "value": 0.0052
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4Mky-RMO1ZM",
+    "title": "MATH TRICK! 🌈🔢 Watch This Colorful Box Do Math MAGIC! #fun #kidsvideo",
+    "creator": "Fizzle Wop",
+    "value": 0.0051
+   }
+  ],
+  "beats_audience_size": [
+   {
+    "url": "https://www.youtube.com/watch?v=_isc4YvsKqY",
+    "title": "Safari Animal Sounds Song | Nursery Rhyme for Kids | Learn Animal Names and Sounds #inmelife",
+    "creator": "inmelifeKids",
+    "value": 1885.5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z_QjTAoHbbs",
+    "title": "Learn English Actions with Fun! Push, Pull, Climb and More! 🎉",
+    "creator": "Alzhana STAR ⭐️ ",
+    "value": 1667.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 1155.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
+    "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
+    "creator": "The Knewies",
+    "value": 897.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b9nxnU1GkTg",
+    "title": "Animal Song | The Sounds of the Animals (FUN Kids Song!)",
+    "creator": "The Kids Cool World",
+    "value": 747.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 511.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x6XOASWoW2U",
+    "title": "BEACH GUMBALL MACHINE Song!🏖️ | Fun Nursery Rhymes For Kids | Learn Colors w/@AnimalSketch​",
+    "creator": "AnimalSketch",
+    "value": 374.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
+    "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
+    "creator": "Pancake Manor - Kids Songs",
+    "value": 367.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 339.5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-CnuJ7mhqO4",
+    "title": "The Animal Sounds Song 🦁 Fun Kids Song & Nursery Rhymes",
+    "creator": "The Kids Cool World",
+    "value": 268.6
+   }
+  ],
+  "small_creators": [
+   {
+    "url": "https://www.youtube.com/watch?v=_isc4YvsKqY",
+    "title": "Safari Animal Sounds Song | Nursery Rhyme for Kids | Learn Animal Names and Sounds #inmelife",
+    "creator": "inmelifeKids",
+    "value": 1885.5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b9nxnU1GkTg",
+    "title": "Animal Song | The Sounds of the Animals (FUN Kids Song!)",
+    "creator": "The Kids Cool World",
+    "value": 747.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-CnuJ7mhqO4",
+    "title": "The Animal Sounds Song 🦁 Fun Kids Song & Nursery Rhymes",
+    "creator": "The Kids Cool World",
+    "value": 268.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=B2HSYOq_m5Y",
+    "title": "🐛 The Very Hungry Caterpillar | Eric Carle | Gentle Fan Animated Story for Toddlers | StoryGaze Kids",
+    "creator": "StoryGaze Kids",
+    "value": 206.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DVoGkmEjFbw",
+    "title": "Wiggle Like The Animals @musictravelkids Fun Educational Songs for Kids (MTK)",
+    "creator": "Music Travel Kids",
+    "value": 201.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SgsMrQez2XU",
+    "title": "Learn Colors with Play Doh Ice Cream and Animal Names | Preschool Toddler Learning Video",
+    "creator": "Fun Playhouse Kids",
+    "value": 155.5
+   }
+  ]
+ },
+ "library": [
+  {
+   "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+   "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+   "creator": "Lalafun - Nursery Rhymes",
+   "channel_id": "UC5mNk1y0O1awxC8DucC8r0w",
+   "date": "2025-06-24",
+   "seconds": 17,
+   "views": 3073413679,
+   "likes": 17302542,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/CvUw-xwfC8U/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 3073413679
+    }
+   ],
+   "subs": 15800000,
+   "sig": {
+    "age_days": 555,
+    "views_per_day": 5537682,
+    "recent_per_day": null,
+    "engagement": 0.0056,
+    "subs": 15800000,
+    "views_per_sub": 194.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+   "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+   "creator": "Kidshire",
+   "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
+   "date": "2026-03-10",
+   "seconds": 22,
+   "views": 2186474015,
+   "likes": 10079887,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/OpapHLHAs_c/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 2186474015
+    }
+   ],
+   "subs": 6440000,
+   "sig": {
+    "age_days": 296,
+    "views_per_day": 7386737,
+    "recent_per_day": null,
+    "engagement": 0.0046,
+    "subs": 6440000,
+    "views_per_sub": 339.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
+   "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
+   "creator": "KIDZOKI",
+   "channel_id": "UCkMeKbUvJ7D881mMcYqsNMQ",
+   "date": "2025-08-29",
+   "seconds": 42,
+   "views": 1856120340,
+   "likes": 12124158,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/FvpJ8-fJsOQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1856120340
+    }
+   ],
+   "subs": 10400000,
+   "sig": {
+    "age_days": 489,
+    "views_per_day": 3795747,
+    "recent_per_day": null,
+    "engagement": 0.0065,
+    "subs": 10400000,
+    "views_per_sub": 178.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+   "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+   "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+   "channel_id": "UCl_o8T7iF9FJCHO5F1guNqA",
+   "date": "2025-03-02",
+   "seconds": 18,
+   "views": 1672415257,
+   "likes": 6541293,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/qTHpKwGTtMw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1672415257
+    }
+   ],
+   "subs": 3270000,
+   "sig": {
+    "age_days": 669,
+    "views_per_day": 2499873,
+    "recent_per_day": null,
+    "engagement": 0.0039,
+    "subs": 3270000,
+    "views_per_sub": 511.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-UgEN038rWk",
+   "title": "Opposite Words in English 5 🇬🇧 #learning #kids #beginner #easy #education #vocabulary",
+   "creator": "Kidi Fun",
+   "channel_id": "UCKG_7KqdGT4YceIh-lCfNUA",
+   "date": "2025-05-25",
+   "seconds": 21,
+   "views": 1259687663,
+   "likes": 5963762,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/-UgEN038rWk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1259687663
+    }
+   ],
+   "subs": 12600000,
+   "sig": {
+    "age_days": 585,
+    "views_per_day": 2153312,
+    "recent_per_day": null,
+    "engagement": 0.0047,
+    "subs": 12600000,
+    "views_per_sub": 100.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
+   "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
+   "creator": "Pancake Manor - Kids Songs",
+   "channel_id": "UCDBQdJsUA9i8Had_jXCP0bg",
+   "date": "2025-06-09",
+   "seconds": 13,
+   "views": 1237481784,
+   "likes": 4309750,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/kBeSSY9aKbk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1237481784
+    }
+   ],
+   "subs": 3370000,
+   "sig": {
+    "age_days": 570,
+    "views_per_day": 2171021,
+    "recent_per_day": null,
+    "engagement": 0.0035,
+    "subs": 3370000,
+    "views_per_sub": 367.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
+   "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
+   "creator": "The Knewies",
+   "channel_id": "UCImD5U39LcQMPNaiUpnrfig",
+   "date": "2026-01-13",
+   "seconds": 15,
+   "views": 1221054244,
+   "likes": 6596178,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/ujWNf4uhraA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1221054244
+    }
+   ],
+   "subs": 1360000,
+   "sig": {
+    "age_days": 352,
+    "views_per_day": 3468904,
+    "recent_per_day": null,
+    "engagement": 0.0054,
+    "subs": 1360000,
+    "views_per_sub": 897.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+   "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+   "creator": "Lagu Kita",
+   "channel_id": "UC6KZBu5wlFeSQDwv9_078TA",
+   "date": "2026-02-20",
+   "seconds": 21,
+   "views": 1050072117,
+   "likes": 5422502,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/jXDEpWY7aIE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1050072117
+    }
+   ],
+   "subs": 6220000,
+   "sig": {
+    "age_days": 314,
+    "views_per_day": 3344179,
+    "recent_per_day": null,
+    "engagement": 0.0052,
+    "subs": 6220000,
+    "views_per_sub": 168.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4Mky-RMO1ZM",
+   "title": "MATH TRICK! 🌈🔢 Watch This Colorful Box Do Math MAGIC! #fun #kidsvideo",
+   "creator": "Fizzle Wop",
+   "channel_id": "UCW24VzH4Np5j597p8yzfD8A",
+   "date": "2025-04-07",
+   "seconds": 28,
+   "views": 802612880,
+   "likes": 4129334,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/4Mky-RMO1ZM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 802612880
+    }
+   ],
+   "subs": 10900000,
+   "sig": {
+    "age_days": 633,
+    "views_per_day": 1267951,
+    "recent_per_day": null,
+    "engagement": 0.0051,
+    "subs": 10900000,
+    "views_per_sub": 73.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CdT3LV5aemE",
+   "title": "Silly English Words for Kids! What’s a Booger?👃 What’s Ear Wax? 🤢",
+   "creator": "Maya and Mary",
+   "channel_id": "UC50vBAtklUoJF1Wx5q0pmuw",
+   "date": "2025-07-01",
+   "seconds": 17,
+   "views": 765260908,
+   "likes": 0,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/CdT3LV5aemE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 765260908
+    }
+   ],
+   "subs": 27200000,
+   "sig": {
+    "age_days": 548,
+    "views_per_day": 1396462,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 27200000,
+    "views_per_sub": 28.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=x6XOASWoW2U",
+   "title": "BEACH GUMBALL MACHINE Song!🏖️ | Fun Nursery Rhymes For Kids | Learn Colors w/@AnimalSketch​",
+   "creator": "AnimalSketch",
+   "channel_id": "UC09cuppOi5VxxLyykSpdnlw",
+   "date": "2025-10-28",
+   "seconds": 26,
+   "views": 667015464,
+   "likes": 4461896,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/x6XOASWoW2U/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 667015464
+    }
+   ],
+   "subs": 1780000,
+   "sig": {
+    "age_days": 429,
+    "views_per_day": 1554815,
+    "recent_per_day": null,
+    "engagement": 0.0067,
+    "subs": 1780000,
+    "views_per_sub": 374.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MYymQoWYb4w",
+   "title": "Learn Colors! 🍦🌈 Education for Kids!",
+   "creator": "Cocomelon - Nursery Rhymes",
+   "channel_id": "UCbCmjCuTUZos6Inko4u57UQ",
+   "date": "2025-07-01",
+   "seconds": 21,
+   "views": 629686573,
+   "likes": 3265671,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/MYymQoWYb4w/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 629686573
+    }
+   ],
+   "subs": 204000000,
+   "sig": {
+    "age_days": 548,
+    "views_per_day": 1149063,
+    "recent_per_day": null,
+    "engagement": 0.0052,
+    "subs": 204000000,
+    "views_per_sub": 3.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
+   "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
+   "creator": "Anokha",
+   "channel_id": "UCnAh77mRKbACPlEEEdSFAFw",
+   "date": "2026-03-06",
+   "seconds": 21,
+   "views": 558494777,
+   "likes": 2249627,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/yVva17tkmG4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 558494777
+    }
+   ],
+   "subs": 6690000,
+   "sig": {
+    "age_days": 300,
+    "views_per_day": 1861649,
+    "recent_per_day": null,
+    "engagement": 0.004,
+    "subs": 6690000,
+    "views_per_sub": 83.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GzU9xWnZ7hg",
+   "title": "Wheels on the Car Broke Down! Nursery Rhymes Children Songs Koka TV #childrensongs #toddlersongs",
+   "creator": "Koka TV Nursery Rhymes",
+   "channel_id": "UCOQkBQnCF49tFvBuiBDOaiA",
+   "date": "2025-07-27",
+   "seconds": 11,
+   "views": 541766582,
+   "likes": 2751072,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/GzU9xWnZ7hg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 541766582
+    }
+   ],
+   "subs": 2490000,
+   "sig": {
+    "age_days": 522,
+    "views_per_day": 1037867,
+    "recent_per_day": null,
+    "engagement": 0.0051,
+    "subs": 2490000,
+    "views_per_sub": 217.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Li4b9Egvst0",
+   "title": "Sing Old MacDonald with Ms. Rachel, now playing on Netflix! 🦆",
+   "creator": "Netflix Jr.",
+   "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+   "date": "2025-06-17",
+   "seconds": 25,
+   "views": 390426962,
+   "likes": 1546854,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Li4b9Egvst0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 390426962
+    }
+   ],
+   "subs": 26800000,
+   "sig": {
+    "age_days": 562,
+    "views_per_day": 694710,
+    "recent_per_day": null,
+    "engagement": 0.004,
+    "subs": 26800000,
+    "views_per_sub": 14.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WJGC2UcmJME",
+   "title": "English Animals 5️⃣ #english #kids #animals #learning #animalsounds #preschool",
+   "creator": "Kidshire",
+   "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
+   "date": "2025-12-06",
+   "seconds": 20,
+   "views": 385063797,
+   "likes": 1387715,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/WJGC2UcmJME/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 385063797
+    }
+   ],
+   "subs": 6440000,
+   "sig": {
+    "age_days": 390,
+    "views_per_day": 987343,
+    "recent_per_day": null,
+    "engagement": 0.0036,
+    "subs": 6440000,
+    "views_per_sub": 59.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nxVz7_Y24uI",
+   "title": "📚 Prepositions for Kids – Simple & Easy! ✏️",
+   "creator": "MEOWJI",
+   "channel_id": "UCZ5FV000uOKva7-9p34bVQw",
+   "date": "2025-09-11",
+   "seconds": 24,
+   "views": 375475425,
+   "likes": 1917898,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/nxVz7_Y24uI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 375475425
+    }
+   ],
+   "subs": 13100000,
+   "sig": {
+    "age_days": 476,
+    "views_per_day": 788814,
+    "recent_per_day": null,
+    "engagement": 0.0051,
+    "subs": 13100000,
+    "views_per_sub": 28.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SEhRdrz4irk",
+   "title": "Finger Family Song | Learn Colors | Nursery Rhymes & Kids Songs | NuNu Tv",
+   "creator": "NuNu Tv Nursery Rhymes",
+   "channel_id": "UCMEVZK5J38upc4XiRO3sqWQ",
+   "date": "2025-02-18",
+   "seconds": 163,
+   "views": 351770635,
+   "likes": 378754,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SEhRdrz4irk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 351770635
+    }
+   ],
+   "subs": 30500000,
+   "sig": {
+    "age_days": 681,
+    "views_per_day": 516550,
+    "recent_per_day": null,
+    "engagement": 0.0011,
+    "subs": 30500000,
+    "views_per_sub": 11.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=eexGY9R5a0w",
+   "title": "Healthy vs Unhealthy Teeth 🦷 | Good Foods & Bad Foods for Kids #english #kids #preschool #learning",
+   "creator": "Kidshire",
+   "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
+   "date": "2026-02-07",
+   "seconds": 22,
+   "views": 326916846,
+   "likes": 1456258,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/eexGY9R5a0w/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 326916846
+    }
+   ],
+   "subs": 6440000,
+   "sig": {
+    "age_days": 327,
+    "views_per_day": 999746,
+    "recent_per_day": null,
+    "engagement": 0.0045,
+    "subs": 6440000,
+    "views_per_sub": 50.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nWYkLCch_VA",
+   "title": "LEARN ARABIC NUMBER ‼️✨#shorts #education #kids #kidslearning #preschool #learning",
+   "creator": "Pixel ART",
+   "channel_id": "UCL7MuTlNvVhCwQnAvj5dc4Q",
+   "date": "2026-09-22",
+   "seconds": 21,
+   "views": 298127469,
+   "likes": 1145977,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/nWYkLCch_VA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 298127469
+    }
+   ],
+   "subs": 1540000,
+   "sig": {
+    "age_days": 100,
+    "views_per_day": 2981275,
+    "recent_per_day": null,
+    "engagement": 0.0038,
+    "subs": 1540000,
+    "views_per_sub": 193.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Z_QjTAoHbbs",
+   "title": "Learn English Actions with Fun! Push, Pull, Climb and More! 🎉",
+   "creator": "Alzhana STAR ⭐️ ",
+   "channel_id": "UC0mjkaOeQl7eYYE_zxiH9Rw",
+   "date": "2026-08-06",
+   "seconds": 17,
+   "views": 295201175,
+   "likes": 1432649,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Z_QjTAoHbbs/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 295201175
+    }
+   ],
+   "subs": 177000,
+   "sig": {
+    "age_days": 147,
+    "views_per_day": 2008171,
+    "recent_per_day": null,
+    "engagement": 0.0049,
+    "subs": 177000,
+    "views_per_sub": 1667.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1LLIuQzt-gs",
+   "title": "Kalu Madari Aaya Animal Song, कालू मदारीआया, Preschool Hindi#hindirhymes#poem#viral#singalong",
+   "creator": "ABS kids TV",
+   "channel_id": "UC-sj1v3LgczXhz6ExdDpjEg",
+   "date": "2026-03-15",
+   "seconds": 15,
+   "views": 278534561,
+   "likes": 0,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/1LLIuQzt-gs/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 278534561
+    }
+   ],
+   "subs": 2520000,
+   "sig": {
+    "age_days": 291,
+    "views_per_day": 957163,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 2520000,
+    "views_per_sub": 110.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=seIckVcmv_s",
+   "title": "🏊🏾 🛟 OmoBerry's Water Safety Video + Water Safety Rules + Water Safety For Kids #drowningprevention",
+   "creator": "OmoBerry",
+   "channel_id": "UCiwCBFaFhHdhbHPK5aq1G3g",
+   "date": "2025-05-14",
+   "seconds": 28,
+   "views": 262790358,
+   "likes": 1298595,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/seIckVcmv_s/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 262790358
+    }
+   ],
+   "subs": 1430000,
+   "sig": {
+    "age_days": 596,
+    "views_per_day": 440923,
+    "recent_per_day": null,
+    "engagement": 0.0049,
+    "subs": 1430000,
+    "views_per_sub": 183.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9_32377B1IU",
+   "title": "Fire + Truck = Fire Truck 🚒 / Compound Words in English #learn #kids #vocabulary",
+   "creator": "Kidi Fun",
+   "channel_id": "UCKG_7KqdGT4YceIh-lCfNUA",
+   "date": "2026-09-22",
+   "seconds": 23,
+   "views": 244735915,
+   "likes": 1275254,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/9_32377B1IU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 244735915
+    }
+   ],
+   "subs": 12600000,
+   "sig": {
+    "age_days": 100,
+    "views_per_day": 2447359,
+    "recent_per_day": null,
+    "engagement": 0.0052,
+    "subs": 12600000,
+    "views_per_sub": 19.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qXKsou9UmfY",
+   "title": "Potty Training with Ms Rachel - Toddler Learning Video - Potty Songs for Toddlers - Potty Song",
+   "creator": "Ms Rachel - Toddler Learning Videos",
+   "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
+   "date": "2025-05-31",
+   "seconds": 2289,
+   "views": 230548076,
+   "likes": 256906,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/qXKsou9UmfY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 230548076
+    }
+   ],
+   "subs": 22400000,
+   "sig": {
+    "age_days": 579,
+    "views_per_day": 398183,
+    "recent_per_day": null,
+    "engagement": 0.0011,
+    "subs": 22400000,
+    "views_per_sub": 10.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+   "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+   "creator": "Nono Kids TV",
+   "channel_id": "UCqpS-Jrtt9ea12du6aa5a-w",
+   "date": "2026-10-21",
+   "seconds": 75,
+   "views": 205758083,
+   "likes": 2005547,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/vFYBhXduLnE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 205758083
+    }
+   ],
+   "subs": 178000,
+   "sig": {
+    "age_days": 71,
+    "views_per_day": 2898001,
+    "recent_per_day": null,
+    "engagement": 0.0097,
+    "subs": 178000,
+    "views_per_sub": 1155.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-eeeyVttAH8",
+   "title": "English Animals 4 #english #kids #animals #learning #animalsounds #preschool",
+   "creator": "Kidshire",
+   "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
+   "date": "2025-11-08",
+   "seconds": 21,
+   "views": 163044708,
+   "likes": 613550,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/-eeeyVttAH8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 163044708
+    }
+   ],
+   "subs": 6440000,
+   "sig": {
+    "age_days": 418,
+    "views_per_day": 390059,
+    "recent_per_day": null,
+    "engagement": 0.0038,
+    "subs": 6440000,
+    "views_per_sub": 25.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=drkVagtmIJA",
+   "title": "Hide and Seek with Ms Rachel & Elmo + More Games, Kids Songs, Nursery Rhymes & Social Skills",
+   "creator": "Ms Rachel - Toddler Learning Videos",
+   "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
+   "date": "2025-01-09",
+   "seconds": 3746,
+   "views": 160544908,
+   "likes": 204494,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/drkVagtmIJA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 160544908
+    }
+   ],
+   "subs": 22400000,
+   "sig": {
+    "age_days": 721,
+    "views_per_day": 222670,
+    "recent_per_day": null,
+    "engagement": 0.0013,
+    "subs": 22400000,
+    "views_per_sub": 7.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2dDpryw3z5w",
+   "title": "Learn with Ms Rachel - Friendship & Social Skills - Videos for Kids - Colors, Letters & Counting",
+   "creator": "Ms Rachel - Toddler Learning Videos",
+   "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
+   "date": "2026-02-26",
+   "seconds": 3677,
+   "views": 140810151,
+   "likes": 168250,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/2dDpryw3z5w/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 140810151
+    }
+   ],
+   "subs": 22400000,
+   "sig": {
+    "age_days": 308,
+    "views_per_day": 457176,
+    "recent_per_day": null,
+    "engagement": 0.0012,
+    "subs": 22400000,
+    "views_per_sub": 6.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=tYDuAfY77Do",
+   "title": "Brush Your Teeth Song with Ms Rachel and Elmo - Timer - Kids Songs and Nursery Rhymes",
+   "creator": "Ms Rachel - Toddler Learning Videos",
+   "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
+   "date": "2025-10-23",
+   "seconds": 3601,
+   "views": 128390808,
+   "likes": 148666,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/tYDuAfY77Do/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 128390808
+    }
+   ],
+   "subs": 22400000,
+   "sig": {
+    "age_days": 434,
+    "views_per_day": 295831,
+    "recent_per_day": null,
+    "engagement": 0.0012,
+    "subs": 22400000,
+    "views_per_sub": 5.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8KtnrtHRiCg",
+   "title": "Animal Learning for Toddlers with Ms Rachel - 3 Full Episodes - Learn Animal Sounds - Best Videos",
+   "creator": "Ms Rachel - Toddler Learning Videos",
+   "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
+   "date": "2026-05-06",
+   "seconds": 9088,
+   "views": 86317966,
+   "likes": 104558,
+   "comments": 0,
+   "query": "toddler learning cartoon",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/8KtnrtHRiCg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 86317966
+    }
+   ],
+   "subs": 22400000,
+   "sig": {
+    "age_days": 239,
+    "views_per_day": 361163,
+    "recent_per_day": null,
+    "engagement": 0.0012,
+    "subs": 22400000,
+    "views_per_sub": 3.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9FcCV286-gA",
+   "title": "The Animals On The Farm (Remake) | Make Animal Sounds! Quack! | Super Simple Songs",
+   "creator": "Super Simple Songs - Kids Songs",
+   "channel_id": "UCLsooMJoIpl_7ux2jvdPB-Q",
+   "date": "2026-02-12",
+   "seconds": 188,
+   "views": 67036555,
+   "likes": 29261,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/9FcCV286-gA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 67036555
+    }
+   ],
+   "subs": 47500000,
+   "sig": {
+    "age_days": 322,
+    "views_per_day": 208188,
+    "recent_per_day": null,
+    "engagement": 0.0004,
+    "subs": 47500000,
+    "views_per_sub": 1.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JFZTJreD2kc",
+   "title": "Kitty adoption shelter😿🐈 #animation  #adoption #cats",
+   "creator": "Packy Films",
+   "channel_id": "UCsVoGVrb6kl9PTPQpquZ8iQ",
+   "date": "2025-06-11",
+   "seconds": 16,
+   "views": 57300752,
+   "likes": 573088,
+   "comments": 13986,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/JFZTJreD2kc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 57300752
+    }
+   ],
+   "subs": 4090000,
+   "sig": {
+    "age_days": 568,
+    "views_per_day": 100882,
+    "recent_per_day": null,
+    "engagement": 0.0102,
+    "subs": 4090000,
+    "views_per_sub": 14.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=F_vU4iRrIZ8",
+   "title": "Baby Animals Playing in Mud - Funny Animals Washing Muddy to Shinny - Farm Animals Sounds & Names",
+   "creator": "ChildrenNurseryRhymes",
+   "channel_id": "UC66D92nl_IcOq9q70h0x7xQ",
+   "date": "2025-09-08",
+   "seconds": 966,
+   "views": 55973775,
+   "likes": 19678,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/F_vU4iRrIZ8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 55973775
+    }
+   ],
+   "subs": 5000000,
+   "sig": {
+    "age_days": 479,
+    "views_per_day": 116855,
+    "recent_per_day": null,
+    "engagement": 0.0004,
+    "subs": 5000000,
+    "views_per_sub": 11.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dU4e6pLhpZg",
+   "title": "Play Pretend Farm Animals with Ms. Rachel! 🐮🐷 Ms. Rachel | Netflix Jr",
+   "creator": "Netflix Jr.",
+   "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+   "date": "2025-09-10",
+   "seconds": 227,
+   "views": 48009848,
+   "likes": 37117,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/dU4e6pLhpZg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 48009848
+    }
+   ],
+   "subs": 26800000,
+   "sig": {
+    "age_days": 477,
+    "views_per_day": 100650,
+    "recent_per_day": null,
+    "engagement": 0.0008,
+    "subs": 26800000,
+    "views_per_sub": 1.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VHdFefS_DH8",
+   "title": "My Quiet Cat | Animal Sounds Song for Kids 🐱 | Noodle & Pals",
+   "creator": "Noodle & Pals",
+   "channel_id": "UCUamVL0L_lgG720vqmdZqoA",
+   "date": "2025-02-12",
+   "seconds": 123,
+   "views": 38615600,
+   "likes": 15716,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/VHdFefS_DH8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 38615600
+    }
+   ],
+   "subs": 2830000,
+   "sig": {
+    "age_days": 687,
+    "views_per_day": 56209,
+    "recent_per_day": null,
+    "engagement": 0.0004,
+    "subs": 2830000,
+    "views_per_sub": 13.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=N3B02Rny850",
+   "title": "Old MacDonald had a Goat! 🐐 #goat #goats #animals #nurseryrhymes #oldmacdonaldhadafarm #preschool",
+   "creator": "Nursery Rhyme Network",
+   "channel_id": "UC92k1yo504Y9pQ_StVOW_6Q",
+   "date": "2025-05-18",
+   "seconds": 21,
+   "views": 37673894,
+   "likes": 191802,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/N3B02Rny850/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 37673894
+    }
+   ],
+   "subs": 996000,
+   "sig": {
+    "age_days": 592,
+    "views_per_day": 63638,
+    "recent_per_day": null,
+    "engagement": 0.0051,
+    "subs": 996000,
+    "views_per_sub": 37.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8dghmIlmzBA",
+   "title": "Video Call | Screen Time Balance | Preschool Cartoon | Sheriff Labrador",
+   "creator": "Sheriff Labrador - Kids Cartoon",
+   "channel_id": "UCXIvAXVdbUDzIFhVwB9RR-g",
+   "date": "2025-09-28",
+   "seconds": 1597,
+   "views": 23038813,
+   "likes": 16201,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/8dghmIlmzBA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 23038813
+    }
+   ],
+   "subs": 11000000,
+   "sig": {
+    "age_days": 459,
+    "views_per_day": 50193,
+    "recent_per_day": null,
+    "engagement": 0.0007,
+    "subs": 11000000,
+    "views_per_sub": 2.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DVoGkmEjFbw",
+   "title": "Wiggle Like The Animals @musictravelkids Fun Educational Songs for Kids (MTK)",
+   "creator": "Music Travel Kids",
+   "channel_id": "UCQedelpSlzRRZVr1PoVJ76Q",
+   "date": "2026-09-02",
+   "seconds": 181,
+   "views": 19279409,
+   "likes": 9010,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/DVoGkmEjFbw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 19279409
+    }
+   ],
+   "subs": 95900,
+   "sig": {
+    "age_days": 120,
+    "views_per_day": 160662,
+    "recent_per_day": null,
+    "engagement": 0.0005,
+    "subs": 95900,
+    "views_per_sub": 201.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BKYmqCOtLc8",
+   "title": "Best Learn Shapes with Animals Shape Matching Puzzle | Preschool Toddler Learning Kids Toy Video",
+   "creator": "Curiosity Castle Kids",
+   "channel_id": "UCsJc7QlhPsnklWIP-SiLYxw",
+   "date": "2025-03-31",
+   "seconds": 1087,
+   "views": 17608381,
+   "likes": 26703,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/BKYmqCOtLc8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 17608381
+    }
+   ],
+   "subs": 126000,
+   "sig": {
+    "age_days": 640,
+    "views_per_day": 27513,
+    "recent_per_day": null,
+    "engagement": 0.0015,
+    "subs": 126000,
+    "views_per_sub": 139.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1dIOy6_iIoo",
+   "title": "Apple Tree Preschool Learning Video for Kids - Learn Colors, Numbers, and Animal!",
+   "creator": "Genevieve's Playhouse - Learning Videos for Kids",
+   "channel_id": "UCK5Q72Uyo73uRPk8PmM2A3w",
+   "date": "2025-09-09",
+   "seconds": 604,
+   "views": 16255381,
+   "likes": 4043,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/1dIOy6_iIoo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 16255381
+    }
+   ],
+   "subs": 51500000,
+   "sig": {
+    "age_days": 478,
+    "views_per_day": 34007,
+    "recent_per_day": null,
+    "engagement": 0.0002,
+    "subs": 51500000,
+    "views_per_sub": 0.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OUkVaHNzNwY",
+   "title": "Toddler Learning Video with Ms Rachel - Educational Videos for Toddlers - Farm Animals & Colors",
+   "creator": "Ms Rachel - Toddler Learning Videos",
+   "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
+   "date": "2026-12-17",
+   "seconds": 2682,
+   "views": 15717839,
+   "likes": 23598,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/OUkVaHNzNwY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 15717839
+    }
+   ],
+   "subs": 22400000,
+   "sig": {
+    "age_days": 14,
+    "views_per_day": 1122703,
+    "recent_per_day": null,
+    "engagement": 0.0015,
+    "subs": 22400000,
+    "views_per_sub": 0.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=b9nxnU1GkTg",
+   "title": "Animal Song | The Sounds of the Animals (FUN Kids Song!)",
+   "creator": "The Kids Cool World",
+   "channel_id": "UCPLY6yqMevx19do-LopQVIQ",
+   "date": "2025-08-21",
+   "seconds": 189,
+   "views": 13371466,
+   "likes": 13810,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/b9nxnU1GkTg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 13371466
+    }
+   ],
+   "subs": 17900,
+   "sig": {
+    "age_days": 497,
+    "views_per_day": 26904,
+    "recent_per_day": null,
+    "engagement": 0.001,
+    "subs": 17900,
+    "views_per_sub": 747.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BCgBqX16IPA",
+   "title": "Zoo Animal Sounds Song 🦁 Fun Toddler Animals Learning + More Kids Preschool Songs 🎵",
+   "creator": "Greensands Edu",
+   "channel_id": "UCxRACbuEb7wutAAiPJ4ikHg",
+   "date": "2026-05-26",
+   "seconds": 978,
+   "views": 13142261,
+   "likes": 12271,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/BCgBqX16IPA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 13142261
+    }
+   ],
+   "subs": 239000,
+   "sig": {
+    "age_days": 219,
+    "views_per_day": 60010,
+    "recent_per_day": null,
+    "engagement": 0.0009,
+    "subs": 239000,
+    "views_per_sub": 55.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uvVCBnEehlY",
+   "title": "Animal Sounds For Toddlers | Preschool Learning | boogie Birds",
+   "creator": "Boogie Birds",
+   "channel_id": "UCCUU3UgXuB9LMbvZyJKwwsg",
+   "date": "2026-09-02",
+   "seconds": 14,
+   "views": 12172019,
+   "likes": 57013,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/uvVCBnEehlY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 12172019
+    }
+   ],
+   "subs": 173000,
+   "sig": {
+    "age_days": 120,
+    "views_per_day": 101433,
+    "recent_per_day": null,
+    "engagement": 0.0047,
+    "subs": 173000,
+    "views_per_sub": 70.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=udzblk7r1ig",
+   "title": "Wild Animals Stories for Kids | Kids Learn Wild Animals | Nursery Rhymes & Kids Songs | BabyBus",
+   "creator": "BabyBus - Preschool Songs & Learning Cartoons",
+   "channel_id": "UCpYye8D5fFMUPf9nSfgd4bA",
+   "date": "2026-01-11",
+   "seconds": 1193,
+   "views": 11893740,
+   "likes": 10619,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/udzblk7r1ig/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 11893740
+    }
+   ],
+   "subs": 44200000,
+   "sig": {
+    "age_days": 354,
+    "views_per_day": 33598,
+    "recent_per_day": null,
+    "engagement": 0.0009,
+    "subs": 44200000,
+    "views_per_sub": 0.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ifr0dKhM2Nw",
+   "title": "Safari Animal Sounds Song | Nursery Rhyme for Kids - Learn Animal Names and Sounds",
+   "creator": "Animalstooni",
+   "channel_id": "UCgQ5UnBuqjjmC_BB2Z13FAA",
+   "date": "2025-08-20",
+   "seconds": 106,
+   "views": 10975810,
+   "likes": 8044,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Ifr0dKhM2Nw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 10975810
+    }
+   ],
+   "subs": 169000,
+   "sig": {
+    "age_days": 498,
+    "views_per_day": 22040,
+    "recent_per_day": null,
+    "engagement": 0.0007,
+    "subs": 169000,
+    "views_per_sub": 64.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_isc4YvsKqY",
+   "title": "Safari Animal Sounds Song | Nursery Rhyme for Kids | Learn Animal Names and Sounds #inmelife",
+   "creator": "inmelifeKids",
+   "channel_id": "UCoyGYMT0bQtitGdOLp5J1PQ",
+   "date": "2026-07-25",
+   "seconds": 148,
+   "views": 10558792,
+   "likes": 3860,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/_isc4YvsKqY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 10558792
+    }
+   ],
+   "subs": 5600,
+   "sig": {
+    "age_days": 159,
+    "views_per_day": 66407,
+    "recent_per_day": null,
+    "engagement": 0.0004,
+    "subs": 5600,
+    "views_per_sub": 1885.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=e3J_PV8alE4",
+   "title": "Wild Animals in My House! | Learn Wild Animal for Kids | Nursery Rhymes & Kids Songs | BabyBus",
+   "creator": "BabyBus - Preschool Songs & Learning Cartoons",
+   "channel_id": "UCpYye8D5fFMUPf9nSfgd4bA",
+   "date": "2025-11-26",
+   "seconds": 1472,
+   "views": 8052533,
+   "likes": 9272,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/e3J_PV8alE4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 8052533
+    }
+   ],
+   "subs": 44200000,
+   "sig": {
+    "age_days": 400,
+    "views_per_day": 20131,
+    "recent_per_day": null,
+    "engagement": 0.0012,
+    "subs": 44200000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SgsMrQez2XU",
+   "title": "Learn Colors with Play Doh Ice Cream and Animal Names | Preschool Toddler Learning Video",
+   "creator": "Fun Playhouse Kids",
+   "channel_id": "UCYKqvUMk_1H2y1BufYvtbcQ",
+   "date": "2026-06-24",
+   "seconds": 509,
+   "views": 6268462,
+   "likes": 7334,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SgsMrQez2XU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6268462
+    }
+   ],
+   "subs": 40300,
+   "sig": {
+    "age_days": 190,
+    "views_per_day": 32992,
+    "recent_per_day": null,
+    "engagement": 0.0012,
+    "subs": 40300,
+    "views_per_sub": 155.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-CnuJ7mhqO4",
+   "title": "The Animal Sounds Song 🦁 Fun Kids Song & Nursery Rhymes",
+   "creator": "The Kids Cool World",
+   "channel_id": "UCPLY6yqMevx19do-LopQVIQ",
+   "date": "2026-02-22",
+   "seconds": 185,
+   "views": 4808825,
+   "likes": 2007,
+   "comments": 0,
+   "query": "preschool cartoon animals",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/-CnuJ7mhqO4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 4808825
+    }
+   ],
+   "subs": 17900,
+   "sig": {
+    "age_days": 312,
+    "views_per_day": 15413,
+    "recent_per_day": null,
+    "engagement": 0.0004,
+    "subs": 17900,
+    "views_per_sub": 268.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=B2HSYOq_m5Y",
+   "title": "🐛 The Very Hungry Caterpillar | Eric Carle | Gentle Fan Animated Story for Toddlers | StoryGaze Kids",
+   "creator": "StoryGaze Kids",
+   "channel_id": "UCC4Uxyq9ybqwbZTfcL4huWQ",
+   "date": "2025-07-10",
+   "seconds": 395,
+   "views": 2577879,
+   "likes": 7349,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/B2HSYOq_m5Y/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 2577879
+    }
+   ],
+   "subs": 12500,
+   "sig": {
+    "age_days": 539,
+    "views_per_day": 4783,
+    "recent_per_day": null,
+    "engagement": 0.0029,
+    "subs": 12500,
+    "views_per_sub": 206.2
+   }
+  }
+ ],
+ "under": [
+  {
+   "url": "https://www.youtube.com/watch?v=0Q4p3Vu3u-o",
+   "title": "Play with Toys Gently, Kids | Good Habits for Kids | Kids Cartoon | Mimi and Daddy",
+   "creator": "Mimi and Daddy - Kids Songs and Cartoons",
+   "channel_id": "UCLMOEZmbHle1TNmU2n0r5PQ",
+   "date": "2026-10-18",
+   "seconds": 1149,
+   "views": 536637,
+   "likes": 258,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/0Q4p3Vu3u-o/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jjmR4k0YCoA",
+   "title": "Who's hiding in the clouds? ☁️👀 #kids #cute #shortsforkids #toddlers #nurseryrhymes",
+   "creator": "Emma And Joey - Nursery Rhymes",
+   "channel_id": "UCc0cGIbYYj79_IUI2A70UjQ",
+   "date": "2026-12-23",
+   "seconds": 18,
+   "views": 458915,
+   "likes": 4042,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/jjmR4k0YCoA/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bQe3O5-rw0g",
+   "title": "Play with Toys Gently | Good Habits for Kids | Kids Cartoon | Mimi and Daddy",
+   "creator": "Mimi and Daddy - Kids Songs and Cartoons",
+   "channel_id": "UCLMOEZmbHle1TNmU2n0r5PQ",
+   "date": "2026-08-30",
+   "seconds": 1149,
+   "views": 398960,
+   "likes": 444,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/bQe3O5-rw0g/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CKTQhLsidLk",
+   "title": "Sleep Fast, Little Angel 💤 Gentle Piano & Dreamy Animation",
+   "creator": "Kenio Fuke Relaxing Music.",
+   "channel_id": "UCHpsjAZuvZmwHWag6D-Sgwg",
+   "date": "2026-12-16",
+   "seconds": 5299,
+   "views": 83338,
+   "likes": 258,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/CKTQhLsidLk/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wnomXsEEMg4",
+   "title": "Just Try the Gentle Approach...... #cartoon #animation #dinotrainers #toys #season1",
+   "creator": "Dino Trainers English",
+   "channel_id": "UCEuhB3GlRLFiwM14ljoziuw",
+   "date": "2025-08-10",
+   "seconds": 29,
+   "views": 34719,
+   "likes": 291,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/wnomXsEEMg4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=R0EwZcuJdA4",
+   "title": "Sleepy Safari Bedtime Story 🐘 Gentle, Cozy & Safe for Kids 😴 Hector & Sunny",
+   "creator": "Koala Moon - Kids Bedtime Stories",
+   "channel_id": "UCdohmjLi5ZOVVV3EWCEOqSg",
+   "date": "2026-12-27",
+   "seconds": 2396,
+   "views": 33953,
+   "likes": 355,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/R0EwZcuJdA4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Hg7_6T5CZE4",
+   "title": "What's Hiding in the Dark?! | Teddywick | Bedtime Story for Kids",
+   "creator": "The Adventures of Teddy",
+   "channel_id": "UC0feSlotBFW9eJSO82mvz7w",
+   "date": "2026-12-26",
+   "seconds": 335,
+   "views": 30477,
+   "likes": 84,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Hg7_6T5CZE4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WqOrqnw41Hs",
+   "title": "Sleepy Baby Adventure 😴⭐ Gentle Cartoon Bedtime Song 🎀 Little Lucy Show",
+   "creator": "Little Lucy Show",
+   "channel_id": "UCIS-4dr79ks5WBseTlntLVQ",
+   "date": "2026-06-06",
+   "seconds": 587,
+   "views": 26367,
+   "likes": 216,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/WqOrqnw41Hs/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=C6g6tH8c_Ew",
+   "title": "The Gentle Ones – Meet a Whale | Calm Cartoon for Toddlers (No Music, Nature Sounds) 🌊 🐒 🐋",
+   "creator": "The Gentle Ones",
+   "channel_id": "UCznPrTybdOLFsHPfLauZKog",
+   "date": "2026-01-24",
+   "seconds": 259,
+   "views": 25224,
+   "likes": 32,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/C6g6tH8c_Ew/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=huqH9v7HdpE",
+   "title": "Baby Sensory Video with Soothing Music & Gentle Animation",
+   "creator": " Baby Sensory TottoTune",
+   "channel_id": "UC_W6bzKYIFW7-oOi65jiETA",
+   "date": "2026-05-26",
+   "seconds": 1535,
+   "views": 21956,
+   "likes": 0,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/huqH9v7HdpE/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cLHscxg-XIo",
+   "title": "☀️ Learn An Important Lesson With This Kind Boy #baby #babyshorts #cartoon #foryou #inspiration",
+   "creator": "Masti Cartoon TV",
+   "channel_id": "UCyn1bFq3p7eCUhZTWRmTbxg",
+   "date": "2026-12-30",
+   "seconds": 11,
+   "views": 20108,
+   "likes": 289,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/cLHscxg-XIo/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=K3XW886uqkY",
+   "title": "Learning Wudu: A Gentle Lesson for Kids | Islamic video #noorehidayahai09 #islamicshorts #cartoon",
+   "creator": "Noor-e-Hidayah AI-09",
+   "channel_id": "UCGFBoWobSIeMYrB00pvy41A",
+   "date": "2026-12-10",
+   "seconds": 11,
+   "views": 18701,
+   "likes": 977,
+   "comments": 1,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/K3XW886uqkY/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=j6pEuXTVEUQ",
+   "title": "Peekaboo Forest Animals 🌳 | Animal Sounds & Gentle Music for Toddlers | 15 Minutes",
+   "creator": "Atlas & Wonder",
+   "channel_id": "UC3WDxS-gRbrxe9u605Rz21g",
+   "date": "2026-12-28",
+   "seconds": 901,
+   "views": 10811,
+   "likes": 410,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/j6pEuXTVEUQ/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FHfgGOEl6lQ",
+   "title": "Pufflins – Gentle Stories About Kindness, Courage & Patience | Kids Cartoon",
+   "creator": "Pufflins",
+   "channel_id": "UCg-bmNkT6AGOlAdAIlqBofw",
+   "date": "2026-01-28",
+   "seconds": 239,
+   "views": 10252,
+   "likes": 11,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/FHfgGOEl6lQ/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=h3bRKfHUwvo",
+   "title": "The Peekapods Learn About the Sun ☀️ Episode 1 Clip | Gentle Cartoon for Toddlers",
+   "creator": "Peekapods",
+   "channel_id": "UCfdtVmQ03Dp4EmngXS2tUZA",
+   "date": "2026-08-18",
+   "seconds": 23,
+   "views": 10047,
+   "likes": 11,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/h3bRKfHUwvo/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=eo9DPNj8BE0",
+   "title": "Good Morning, Peekapods! 🌅 Waking Up in the Garden | Gentle Cartoon for Toddlers (Ages 2 to 5)",
+   "creator": "Peekapods",
+   "channel_id": "UCfdtVmQ03Dp4EmngXS2tUZA",
+   "date": "2026-07-25",
+   "seconds": 19,
+   "views": 9722,
+   "likes": 2,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/eo9DPNj8BE0/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MZkJeHd9JXA",
+   "title": "🔴 LIVE: Calm & Gentle Cloudbabies Cartoons 🌈 | Low Stimulation Animation for Toddlers",
+   "creator": "Cloudbabies",
+   "channel_id": "UCR5dkvkHTEQeCKeIVM-cdkg",
+   "date": "2026-09-22",
+   "seconds": 3840,
+   "views": 7765,
+   "likes": 5,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/MZkJeHd9JXA/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WbBAKwD686M",
+   "title": "🌙 A Gentle Lesson For Little Ones #cartoon #babytoons #love #kids #cute #islam #funny #fyp",
+   "creator": "BABY Baby Tv",
+   "channel_id": "UCL_ivYAhynZl2_Kjn70-5VA",
+   "date": "2026-12-19",
+   "seconds": 21,
+   "views": 5388,
+   "likes": 133,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/WbBAKwD686M/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QnVPCvb4ER8",
+   "title": "The Gingerbread Man | Fairy Tales and Bedtime Stories for Kids | Gentle Animation in English",
+   "creator": "Backyard Stories",
+   "channel_id": "UCJADd-Brr_DwIp4BtEdwcNw",
+   "date": "2025-07-15",
+   "seconds": 161,
+   "views": 4702,
+   "likes": 24,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/QnVPCvb4ER8/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=B0_Jh-fC7nU",
+   "title": "Gentle Pony Friends | Teamwork & Joy 💛 | Relaxing Animation for Young Children",
+   "creator": "LALA Happy Tunes",
+   "channel_id": "UCeuU3NAtYpnowLW0q2ngYUg",
+   "date": "2025-07-28",
+   "seconds": 208,
+   "views": 2895,
+   "likes": 8,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/B0_Jh-fC7nU/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=j1nUdz3bY7I",
+   "title": "Bedtime Song for Toddlers 🌙 | Gentle Lullaby & Sleep Animation | Meloomi",
+   "creator": "MELOOMI",
+   "channel_id": "UCZN9kc7aG3iHh4cdGRfknBg",
+   "date": "2026-10-18",
+   "seconds": 137,
+   "views": 1897,
+   "likes": 11,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/j1nUdz3bY7I/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iZSUjwWY828",
+   "title": "Baby Sensory Underwater World | Bright Ocean Animals & Gentle Animation for Toddlers",
+   "creator": "Harpers Sunshine Corner",
+   "channel_id": "UCJM-06nQwmMuWrRXMKYnl1w",
+   "date": "2026-03-16",
+   "seconds": 1418,
+   "views": 1542,
+   "likes": 3,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/iZSUjwWY828/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2P7OXuM3kkM",
+   "title": "The Giant on the Wall 🐭 Gentle Cartoon for Toddlers | Pampu",
+   "creator": "Pampu",
+   "channel_id": "UChKffuPs8KL6YIGT8QhHkTA",
+   "date": "2026-12-30",
+   "seconds": 624,
+   "views": 816,
+   "likes": 2,
+   "comments": 0,
+   "query": "gentle cartoon for toddlers",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/2P7OXuM3kkM/hqdefault.jpg"
+  }
+ ],
+ "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"
+}

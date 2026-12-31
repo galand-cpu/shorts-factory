@@ -1,6 +1,6 @@
 {
  "page": "cpf",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "profile": {
   "niche": "manufacturing",
   "sub_niche": "polypropylene (PP), polyethylene (PE), FIBC bulk bags, industrial packaging, plastics manufacturing, procurement and commodity markets",
@@ -10,7 +10,7 @@
  "competitors": [],
  "log": [
   "licensed music: 67 tracks known",
-  "candidates skipped: Failed",
+  "candidates: 8 suggested by AI and checked, 0 verified in niche and consistent",
   "manual inbox: 0 new sightings"
  ],
  "top_audio": [
@@ -191,7 +191,7 @@
  "best_reels": [],
  "formats": [],
  "learned": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "accounts": [],
   "measured": [],
   "why": [],

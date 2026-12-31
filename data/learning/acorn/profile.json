@@ -1,0 +1,62 @@
+{
+ "brand": "acorn",
+ "version": 1,
+ "date": "2026-12-31",
+ "fixed": [
+  "Original gentle 2D animal friends show for ages 2-5; each friend keeps their own voice and look.",
+  "One real, simple lesson repeated 3+ times; no danger, no meanness, no scary moments; YouTube Made for Kids rules."
+ ],
+ "learned": [
+  {
+   "kind": "length",
+   "rule": "Aim for about 21 s: the niche's top short videos have a median of 21 s, ours 569 s.",
+   "evidence": "32 top videos up to 3 min vs our last 5 measured videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: Single-topic micro-lesson under 60 seconds with an emoji and a capitalized key word in the title, tagged #kids #learning (Our acorn page produces original 30- to 50-second videos that teach one forest fact (for example, one leaf shape or one animal track) using our own characters and words, with a title like '🍁 OAK LEAF OR MAPLE? | #acorn #kids #learning'.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 2 top videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: Named series with short standalone episodes plus occasional long compilations, using the same original characters and topic family (Our acorn page launches an original 'Acorn Forest Friends' series: short 20- to 40-second episodes about one nature topic each, plus a monthly long compilation of several episodes, all with our own characters and words.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 4 top videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise audio towards 10+: 7/10 on our last 5 videos; master to -16..-13 LUFS with the true peak at or below -1 dBFS.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise the script towards 10+: 7.0/10 on our last 2 videos; the editor's lowest mark decides it - fix that mark first: a sharper hook, one clear surprising idea, a real turn and an ending people reply to.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise pacing towards 10+: 8.2/10 on our last 5 videos; give every line its own new picture and change the shot or camera at least every 2-3 seconds.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  }
+ ],
+ "changes": [
+  "added: Aim for about 21 s: the niche's top short videos have a median of 21 s, ours 569 s. (because 32 top videos up to 3 min vs our last 5 measured videos)",
+  "added: Format proven in the niche: Single-topic micro-lesson under 60 seconds with an emoji and a capitalized key word in the title, tagged #kids #learning (Our acorn page produces original 30- to 50-second videos that teach one forest fact (for example, one leaf shape or one animal track) using our own characters and words, with a title like '🍁 OAK LEAF OR MAPLE? | #acorn #kids #learning'.) (because AI ESTIMATE from titles + measured numbers; cites 2 top videos)",
+  "added: Format proven in the niche: Named series with short standalone episodes plus occasional long compilations, using the same original characters and topic family (Our acorn page launches an original 'Acorn Forest Friends' series: short 20- to 40-second episodes about one nature topic each, plus a monthly long compilation of several episodes, all with our own characters and words.) (because AI ESTIMATE from titles + measured numbers; cites 4 top videos)",
+  "added: Raise audio towards 10+: 7/10 on our last 5 videos; master to -16..-13 LUFS with the true peak at or below -1 dBFS. (because worker/learning/av.py scores)",
+  "added: Raise the script towards 10+: 7.0/10 on our last 2 videos; the editor's lowest mark decides it - fix that mark first: a sharper hook, one clear surprising idea, a real turn and an ending people reply to. (because worker/learning/av.py scores)",
+  "added: Raise pacing towards 10+: 8.2/10 on our last 5 videos; give every line its own new picture and change the shot or camera at least every 2-3 seconds. (because worker/learning/av.py scores)"
+ ],
+ "reason": "daily learning 2026-12-31"
+}

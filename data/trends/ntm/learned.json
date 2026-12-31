@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "accounts": [
   "alanbecker",
   "sketchplanations",
@@ -12,7 +12,43 @@
   "engagement per view: 0.097 on breakouts vs 0.064 (1.5x)",
   "most breakouts were posted on Mon (3 of 5)"
  ],
- "why": [],
+ "why": [
+  {
+   "what": "Breakout captions are slightly longer (median 6 words) than ordinary ones (median 4 words), allowing for more specific context or a complete micro-narrative in the hook.",
+   "why": "Viewers need enough semantic information to assess relevance quickly; a 6-word hook provides a clearer 'promise' of value or conflict than a 4-word fragment, reducing the cognitive load of deciding whether to watch.",
+   "apply": "Structure dark psychology hooks as 6-word phrases that name the specific tactic and the immediate consequence (e.g., 'Silent treatment triggers fear response'), rather than vague 4-word labels like 'Dark psychology tips'.",
+   "kind": "hook",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "20% of breakouts include a number in the first line, compared to 0% of ordinary reels, using numerical specificity to anchor the content.",
+   "why": "Numbers act as cognitive anchors that signal precision and finite value; they trigger a 'completeness bias' where viewers feel they are getting a concrete, countable piece of information rather than an abstract concept.",
+   "apply": "Lead with numbered psychological frameworks or steps (e.g., '3 signs of covert manipulation') to signal that the video delivers a structured, digestible analysis rather than open-ended commentary.",
+   "kind": "format",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Breakout captions often use imperative or instructional phrasing ('How To', 'Steal this') or direct address, creating a transactional value proposition.",
+   "why": "This framing taps into the viewer's desire for self-improvement and utility; it shifts the content from passive entertainment to active skill acquisition, increasing the perceived ROI of watching.",
+   "apply": "Frame social psychology and body language content as actionable defense or offense tools (e.g., 'Use this gaze to detect lies') to position the page as a source of psychological self-defense skills.",
+   "kind": "topic",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Breakout reels show 1.5x higher engagement per view (0.097 vs 0.064), indicating that the content resonates deeply enough to prompt interaction beyond passive viewing.",
+   "why": "High engagement-per-view suggests the content triggers strong emotional reactions (surprise, validation, or urgency) that compel users to comment or share, which the algorithm then amplifies.",
+   "apply": "Design content around controversial or counter-intuitive psychological truths that provoke debate or strong agreement, encouraging viewers to share their own experiences with manipulation or deception in the comments.",
+   "kind": "emotion",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "3 out of 5 breakout reels were posted on Mondays, a timing pattern not explicitly present in the ordinary sample.",
+   "why": "Monday posting may align with peak user activity as people start the week and seek motivation, learning, or social validation, increasing initial visibility and algorithmic boost.",
+   "apply": "Schedule high-stakes dark psychology or social dominance content for Monday mornings to capture the 'new week' mindset where users are more receptive to self-improvement and strategic social advice.",
+   "kind": "timing",
+   "label": "AI ESTIMATE from captions + numbers"
+  }
+ ],
  "breakouts": [
   {
    "creator": "alanbecker",

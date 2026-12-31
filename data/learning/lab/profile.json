@@ -1,7 +1,7 @@
 {
  "brand": "lab",
- "version": 1,
- "date": "2026-12-30",
+ "version": 2,
+ "date": "2026-12-31",
  "fixed": [
   "Explain one real, checkable piece of science per video, simply and correctly; warm friendly narrator (the owner's chosen voice).",
   "A strong curiosity hook in the first second; never invent studies, numbers or quotes."
@@ -9,38 +9,46 @@
  "learned": [
   {
    "kind": "title",
-   "rule": "More often put a number in the title: 36% of the niche's top videos do, 10% of ours.",
-   "evidence": "69 top videos vs our last 29 titles",
-   "added": "2026-12-30",
-   "confirmed": "2026-12-30"
+   "rule": "More often put a number in the title: 36% of the niche's top videos do, 17% of ours.",
+   "evidence": "69 top videos vs our last 30 titles",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
   },
   {
    "kind": "title",
-   "rule": "More often make the title a question: 26% of the niche's top videos do, 7% of ours.",
-   "evidence": "69 top videos vs our last 29 titles",
-   "added": "2026-12-30",
-   "confirmed": "2026-12-30"
+   "rule": "More often make the title a question: 26% of the niche's top videos do, 10% of ours.",
+   "evidence": "69 top videos vs our last 30 titles",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
   },
   {
    "kind": "format",
    "rule": "Format proven in the niche: Ultra-Short 3D Animation Explanation with Curiosity Hook (For our page 'lab', we can produce a sub-minute animated breakdown addressing an unexpected biological or physical mechanism, using concise titles under 8 words.)",
    "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
    "added": "2026-12-30",
-   "confirmed": "2026-12-30"
+   "confirmed": "2026-12-31"
   },
   {
    "kind": "format",
    "rule": "Format proven in the niche: The 'Why/How' Phenomenon Title Series (We will title our 'lab' videos with direct structural inquiries beginning with 'Why' or 'How', keeping the word count concise around the median of 8 words.)",
    "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
    "added": "2026-12-30",
-   "confirmed": "2026-12-30"
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise visual towards 10+: 7/10 on our last 5 videos; raise contrast, fill the frame and never hold a still or black picture for long.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
   }
  ],
  "changes": [
-  "added: More often put a number in the title: 36% of the niche's top videos do, 10% of ours. (because 69 top videos vs our last 29 titles)",
-  "added: More often make the title a question: 26% of the niche's top videos do, 7% of ours. (because 69 top videos vs our last 29 titles)",
-  "added: Format proven in the niche: Ultra-Short 3D Animation Explanation with Curiosity Hook (For our page 'lab', we can produce a sub-minute animated breakdown addressing an unexpected biological or physical mechanism, using concise titles under 8 words.) (because AI ESTIMATE from titles + measured numbers; cites 3 top videos)",
-  "added: Format proven in the niche: The 'Why/How' Phenomenon Title Series (We will title our 'lab' videos with direct structural inquiries beginning with 'Why' or 'How', keeping the word count concise around the median of 8 words.) (because AI ESTIMATE from titles + measured numbers; cites 3 top videos)"
+  "added: More often put a number in the title: 36% of the niche's top videos do, 17% of ours. (because 69 top videos vs our last 30 titles)",
+  "added: More often make the title a question: 26% of the niche's top videos do, 10% of ours. (because 69 top videos vs our last 30 titles)",
+  "added: Raise visual towards 10+: 7/10 on our last 5 videos; raise contrast, fill the frame and never hold a still or black picture for long. (because worker/learning/av.py scores)",
+  "retired: More often put a number in the title: 36% of the niche's top videos do, 10% of ours. (no longer supported by the data)",
+  "retired: More often make the title a question: 26% of the niche's top videos do, 7% of ours. (no longer supported by the data)"
  ],
- "reason": "daily learning 2026-12-30"
+ "reason": "daily learning 2026-12-31"
 }

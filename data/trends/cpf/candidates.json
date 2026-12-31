@@ -438,5 +438,53 @@
  "factory_best": {
   "checked": "2026-12-30",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "americanplasticscouncil": {
+  "checked": "2026-12-31",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "plasticsnews": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 5870,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-31"
+ },
+ "plasticsindustry": {
+  "checked": "2026-12-31",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "polymerworld": {
+  "checked": "2026-12-31",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "packaginginsider": {
+  "reels": 0,
+  "median_views": 0,
+  "best_views": 0,
+  "engagement": 0,
+  "followers": 266,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2026-12-31"
+ },
+ "industrialpackaging": {
+  "checked": "2026-12-31",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "plasticstodaymag": {
+  "checked": "2026-12-31",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "polypropyleneindustry": {
+  "checked": "2026-12-31",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
  }
 }

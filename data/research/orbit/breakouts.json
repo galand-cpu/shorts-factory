@@ -1,0 +1,2345 @@
+{
+ "date": "2026-12-31",
+ "refreshed": "2026-12-31",
+ "threshold": 1000000,
+ "next_query": 3,
+ "measured": [
+  "62 top videos (median 14,979,599); compared with 8 under 1M from the same searches",
+  "length: median 364 s on 1M+ videos; 18 of 62 are 60 s or shorter (under 1M: median 4298 s)",
+  "a number in the title: 21% of 1M+ vs 12% under 1M",
+  "a question in the title: 5% of 1M+ vs 0% under 1M",
+  "\"you/your\" in the title: 0% of 1M+ vs 0% under 1M",
+  "the title starts with \"why/how\": 0% of 1M+ vs 0% under 1M",
+  "a word in CAPITALS: 16% of 1M+ vs 38% under 1M",
+  "title words: median 11 on 1M+ vs 12 under 1M",
+  "SERIES: Kids Land has 6 million-view videos in the library (a repeatable format), e.g. Is Mein Machar hai ?  #cartoonseries#Ytshorts#shorts#islamic | Race Kon Jeetay Ga ? | New Episde 2025  | Ghulam Rasool Cart | Raiqa Aur  Bachi Ki Takkar  - New Episode 2025 | Kaneez Fati",
+  "SERIES: Grizzy & les Lemmings has 3 million-view videos in the library (a repeatable format), e.g. Termitator | Grizzy & the Lemmings | 85' Compilation | 🐻🐹 Ca | Grizzy & the Lemmings 🐻🐹 Mischief Madness | 25' Compilation  | Lego Wars! | Grizzy & the lemmings | Minecraft Compilation |"
+ ],
+ "recipes": [
+  {
+   "format": "The 15-25 Second Micro-Lesson",
+   "why": "18 of the 62 top videos are 60 seconds or shorter, with several exceeding 100 million views. This format aligns with the median length of 364s for the broader set but dominates the ultra-high view count tier (e.g., 3B, 2B, 1.6B views), suggesting high retention and shareability for quick, single-concept educational clips.",
+   "apply": "Create 15-25 second clips that teach exactly one simple concept (e.g., a single color, a single letter, or one animal sound) using our original characters. Focus on immediate visual clarity and a single, clear takeaway to maximize short-form engagement.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "https://www.youtube.com/watch?v=jXDEpWY7aIE"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The 'Learn [Concept]' Direct Title",
+   "why": "Titles frequently use the structure 'Learn [Concept] for Kids' or 'Easy [Action] for Kids' (e.g., 'Learn Colors', 'Easy Drawing', 'Learn Easy English Grammar'). This pattern (21% of 1M+ videos have numbers, but 'Learn' is a consistent semantic hook) signals immediate utility to parents and educators, driving search traffic.",
+   "apply": "Structure titles to explicitly state the educational value using the pattern 'Learn [Specific Skill/Concept] for [Target Age/Group]'. Avoid vague titles; instead, promise a specific, easy-to-digest lesson in the first 3-4 words.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=yVva17tkmG4",
+    "https://www.youtube.com/watch?v=ImjtV6b_IKY",
+    "https://www.youtube.com/watch?v=o04HM1InBIM",
+    "https://www.youtube.com/watch?v=bXK1usikFac"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The Recurring Character Series (Shorts & Longs)",
+   "why": "Channels like Kids Land (6M+ view videos) and Grizzy & les Lemmings (3M+ view videos) succeed by reusing the same characters across different episodes and formats. This builds brand recognition and encourages binge-watching, as seen in titles referencing 'New Episode 2025' or specific series names like 'Ghulam Rasool Cartoon Series'.",
+   "apply": "Develop 2-3 distinct, original characters with clear personalities. Produce a series where these characters appear in every video, using consistent naming conventions in titles (e.g., '[Character Name] Learns X' or '[Character Name] vs [Object]') to build a recognizable library.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=6bGrhRbPiK4",
+    "https://www.youtube.com/watch?v=3STMwZQqeB8",
+    "https://www.youtube.com/watch?v=FEtARXfavwc",
+    "https://www.youtube.com/watch?v=-wKJ0dS5_KQ"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The 3-5 Minute 'Compilation' or 'Full Episode' Anchor",
+   "why": "While shorts drive viral spikes, the median length for 1M+ videos is 364s (6 mins), and many top performers fall in the 3-10 minute range (e.g., 163s, 189s, 195s, 221s). These longer videos serve as 'anchor' content that keeps viewers on the channel longer, often featuring compilations or full story arcs.",
+   "apply": "Pair short-form viral clips with 3-5 minute 'full story' or 'compilation' videos. Use the shorts to funnel traffic to these longer videos, which can contain 3-5 related mini-lessons or a complete narrative arc involving our original characters.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=SEhRdrz4irk",
+    "https://www.youtube.com/watch?v=oixhtdMRDHA",
+    "https://www.youtube.com/watch?v=kwF8QxKkDHo",
+    "https://www.youtube.com/watch?v=dUecqojhToo"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "The 'Safety' or 'Good Habit' Behavioral Hook",
+   "why": "Several high-performing videos focus on behavioral correction or safety (e.g., 'Stay Away from Strangers', 'Good Manners', 'Seatbelt Safety'). This appeals to parental anxiety and the desire for positive reinforcement, creating a strong emotional hook that drives shares among caregivers.",
+   "apply": "Create content that addresses common parenting challenges (sharing, cleaning up, safety) using our original characters. Frame the video as a 'solution' or 'lesson' for a specific behavior, using titles that highlight the positive outcome (e.g., 'How to Share', 'Safe Play').",
+   "evidence": [
+    "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "https://www.youtube.com/watch?v=hqC8XcBHXDc",
+    "https://www.youtube.com/watch?v=kwF8QxKkDHo",
+    "https://www.youtube.com/watch?v=MsZbSz_rgqY"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  }
+ ],
+ "rankings": {
+  "lifetime_views": [
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 3073413679
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 2186474015
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 1672415257
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+    "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+    "creator": "Lagu Kita",
+    "value": 1050050693
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6bGrhRbPiK4",
+    "title": "Is Mein Machar hai ?  #cartoonseries#Ytshorts#shorts#islamic #cartoon#ghulamrasool",
+    "creator": "Kids Land",
+    "value": 711437296
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
+    "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
+    "creator": "Anokha",
+    "value": 558494777
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ImjtV6b_IKY",
+    "title": "⭐️ Easy Drawing for Kids #shorts #cartoon #star #kids #art #kidslearning #viralvideo #ytshorts",
+    "creator": "Benny Art Studio",
+    "value": 355107109
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SEhRdrz4irk",
+    "title": "Finger Family Song | Learn Colors | Nursery Rhymes & Kids Songs | NuNu Tv",
+    "creator": "NuNu Tv Nursery Rhymes",
+    "value": 351770635
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=o04HM1InBIM",
+    "title": "Learn Colors🔴🟠🟡🟢🔵🟣 with Balls! Uh oh! Catch that ball! #shorts #cocomelon",
+    "creator": "Cocomelon - Nursery Rhymes",
+    "value": 233866777
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 205758083
+   }
+  ],
+  "fastest_now": [
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 7386737
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 5537682
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+    "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+    "creator": "Lagu Kita",
+    "value": 3344110
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 2898001
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bXK1usikFac",
+    "title": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
+    "creator": "Kidi Fun",
+    "value": 2618507
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 2499873
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qjjxIBBe_ec",
+    "title": "Bubble Gum Song 🫧 | Kids Funny Songs",
+    "creator": "Kids Funny Songs",
+    "value": 2427702
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
+    "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
+    "creator": "GuguBaa",
+    "value": 2270306
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WqhZB0XgOzc",
+    "title": "Draw a Cute Halloween Ghost from Letters and Numbers for Kids 👻 Easy Drawing #kids #drawing #shorts",
+    "creator": "Whiteboard Drawing EZ",
+    "value": 1899407
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
+    "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
+    "creator": "Anokha",
+    "value": 1861649
+   }
+  ],
+  "views_per_day": [
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 7386737
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 5537682
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+    "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+    "creator": "Lagu Kita",
+    "value": 3344110
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 2898001
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bXK1usikFac",
+    "title": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
+    "creator": "Kidi Fun",
+    "value": 2618507
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 2499873
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qjjxIBBe_ec",
+    "title": "Bubble Gum Song 🫧 | Kids Funny Songs",
+    "creator": "Kids Funny Songs",
+    "value": 2427702
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
+    "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
+    "creator": "GuguBaa",
+    "value": 2270306
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WqhZB0XgOzc",
+    "title": "Draw a Cute Halloween Ghost from Letters and Numbers for Kids 👻 Easy Drawing #kids #drawing #shorts",
+    "creator": "Whiteboard Drawing EZ",
+    "value": 1899407
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
+    "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
+    "creator": "Anokha",
+    "value": 1861649
+   }
+  ],
+  "engagement": [
+   {
+    "url": "https://www.youtube.com/watch?v=i7Mj90kfgJ4",
+    "title": "Young Planets #planethumans",
+    "creator": "SpaceBalls",
+    "value": 0.0317
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=N76m3eAfCYM",
+    "title": "SolarBalls: The Solar System Song",
+    "creator": "SolarBalls",
+    "value": 0.014
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ke6XX8FHOHM",
+    "title": "Artemis II to the Moon: Launch to Splashdown (NASA Mission Animation)",
+    "creator": "NASA",
+    "value": 0.0126
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 0.0097
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hqC8XcBHXDc",
+    "title": "👿 Kiki & Kit Misbehave | Funny Safety Videos For Kids + Seatbelt Safety Song | Music Video For Kids",
+    "creator": "OmoBerry",
+    "value": 0.0065
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=42tJ5KKcyCM",
+    "title": "Timebot's Adventures | ANIMATION | Full Movie in English",
+    "creator": "Boxoffice | ANIMATION | Full Movies",
+    "value": 0.0061
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3zPu7gpwxyQ",
+    "title": "Bingo's Sleepytime Run 🪐 | Bingo - Official Channel #ytshorts #bluey #bingo",
+    "creator": "Bingo - Official Channel",
+    "value": 0.0058
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 0.0056
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6bGrhRbPiK4",
+    "title": "Is Mein Machar hai ?  #cartoonseries#Ytshorts#shorts#islamic #cartoon#ghulamrasool",
+    "creator": "Kids Land",
+    "value": 0.0055
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=o04HM1InBIM",
+    "title": "Learn Colors🔴🟠🟡🟢🔵🟣 with Balls! Uh oh! Catch that ball! #shorts #cocomelon",
+    "creator": "Cocomelon - Nursery Rhymes",
+    "value": 0.0055
+   }
+  ],
+  "beats_audience_size": [
+   {
+    "url": "https://www.youtube.com/watch?v=kwF8QxKkDHo",
+    "title": "Stay Away from Strangers | Police Cartoon 👮 | Kids Safety Song & Kids Rhymes",
+    "creator": "LoloLemon",
+    "value": 9033.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pWHTyuF2rf4",
+    "title": "പപ്പടം പാട്ട് | Pappadam Song for Kids | 3D Malayalam Cartoon Kids Songs",
+    "creator": "Twin Toons TV",
+    "value": 1281.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 1155.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oixhtdMRDHA",
+    "title": "Old MacDonald Had a Farm Morning Routine! 🐄🐕 3D Cartoon for Kids | Animal Song | Animal Sound",
+    "creator": " Peekaboo Songs",
+    "value": 761.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
+    "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
+    "creator": "GuguBaa",
+    "value": 555.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 511.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ImjtV6b_IKY",
+    "title": "⭐️ Easy Drawing for Kids #shorts #cartoon #star #kids #art #kidslearning #viralvideo #ytshorts",
+    "creator": "Benny Art Studio",
+    "value": 411.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+    "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+    "creator": "Kidshire",
+    "value": 339.5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WqhZB0XgOzc",
+    "title": "Draw a Cute Halloween Ghost from Letters and Numbers for Kids 👻 Easy Drawing #kids #drawing #shorts",
+    "creator": "Whiteboard Drawing EZ",
+    "value": 254.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=PYc-8ADT4KQ",
+    "title": "Learn Shapes Cartoon for Toddlers | Educational Video for Kids #LearnShapes",
+    "creator": "NursyKids – Baby Learning & Nursery Rhymes",
+    "value": 231.5
+   }
+  ],
+  "small_creators": [
+   {
+    "url": "https://www.youtube.com/watch?v=kwF8QxKkDHo",
+    "title": "Stay Away from Strangers | Police Cartoon 👮 | Kids Safety Song & Kids Rhymes",
+    "creator": "LoloLemon",
+    "value": 9033.8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pWHTyuF2rf4",
+    "title": "പപ്പടം പാട്ട് | Pappadam Song for Kids | 3D Malayalam Cartoon Kids Songs",
+    "creator": "Twin Toons TV",
+    "value": 1281.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ab3XwlczAh4",
+    "title": "A Terrifying Dragon Stole Our Entire School! 😱�| 3D Adventure cartoon ",
+    "creator": "Toodle Berry Kids",
+    "value": 197.5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Y3CGfqetKMQ",
+    "title": "The Biggest Thing In The Universe?!😮🙂",
+    "creator": "BOU Stories TV",
+    "value": 158.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IXMsIWsaPiY",
+    "title": "Kalari Kids - Battle of the Beasts 🦁🐯 | Chhota Bheem Cartoon | Adventure Videos for Kids",
+    "creator": "Kalari Kids",
+    "value": 31.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=42tJ5KKcyCM",
+    "title": "Timebot's Adventures | ANIMATION | Full Movie in English",
+    "creator": "Boxoffice | ANIMATION | Full Movies",
+    "value": 30.9
+   }
+  ]
+ },
+ "library": [
+  {
+   "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+   "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+   "creator": "Lalafun - Nursery Rhymes",
+   "channel_id": "UC5mNk1y0O1awxC8DucC8r0w",
+   "date": "2025-06-24",
+   "seconds": 17,
+   "views": 3073413679,
+   "likes": 17302542,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/CvUw-xwfC8U/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 3073413679
+    }
+   ],
+   "subs": 15800000,
+   "sig": {
+    "age_days": 555,
+    "views_per_day": 5537682,
+    "recent_per_day": null,
+    "engagement": 0.0056,
+    "subs": 15800000,
+    "views_per_sub": 194.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
+   "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
+   "creator": "Kidshire",
+   "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
+   "date": "2026-03-10",
+   "seconds": 22,
+   "views": 2186474015,
+   "likes": 10079879,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/OpapHLHAs_c/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 2186474015
+    }
+   ],
+   "subs": 6440000,
+   "sig": {
+    "age_days": 296,
+    "views_per_day": 7386737,
+    "recent_per_day": null,
+    "engagement": 0.0046,
+    "subs": 6440000,
+    "views_per_sub": 339.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+   "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+   "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+   "channel_id": "UCl_o8T7iF9FJCHO5F1guNqA",
+   "date": "2025-03-02",
+   "seconds": 18,
+   "views": 1672415257,
+   "likes": 6541293,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/qTHpKwGTtMw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1672415257
+    }
+   ],
+   "subs": 3270000,
+   "sig": {
+    "age_days": 669,
+    "views_per_day": 2499873,
+    "recent_per_day": null,
+    "engagement": 0.0039,
+    "subs": 3270000,
+    "views_per_sub": 511.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
+   "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
+   "creator": "Lagu Kita",
+   "channel_id": "UC6KZBu5wlFeSQDwv9_078TA",
+   "date": "2026-02-20",
+   "seconds": 21,
+   "views": 1050050693,
+   "likes": 5422501,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/jXDEpWY7aIE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1050050693
+    }
+   ],
+   "subs": 6220000,
+   "sig": {
+    "age_days": 314,
+    "views_per_day": 3344110,
+    "recent_per_day": null,
+    "engagement": 0.0052,
+    "subs": 6220000,
+    "views_per_sub": 168.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6bGrhRbPiK4",
+   "title": "Is Mein Machar hai ?  #cartoonseries#Ytshorts#shorts#islamic #cartoon#ghulamrasool",
+   "creator": "Kids Land",
+   "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
+   "date": "2025-08-08",
+   "seconds": 27,
+   "views": 711437296,
+   "likes": 3897958,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/6bGrhRbPiK4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 711437296
+    }
+   ],
+   "subs": 22800000,
+   "sig": {
+    "age_days": 510,
+    "views_per_day": 1394975,
+    "recent_per_day": null,
+    "engagement": 0.0055,
+    "subs": 22800000,
+    "views_per_sub": 31.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
+   "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
+   "creator": "Anokha",
+   "channel_id": "UCnAh77mRKbACPlEEEdSFAFw",
+   "date": "2026-03-06",
+   "seconds": 21,
+   "views": 558494777,
+   "likes": 2249627,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/yVva17tkmG4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 558494777
+    }
+   ],
+   "subs": 6690000,
+   "sig": {
+    "age_days": 300,
+    "views_per_day": 1861649,
+    "recent_per_day": null,
+    "engagement": 0.004,
+    "subs": 6690000,
+    "views_per_sub": 83.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ImjtV6b_IKY",
+   "title": "⭐️ Easy Drawing for Kids #shorts #cartoon #star #kids #art #kidslearning #viralvideo #ytshorts",
+   "creator": "Benny Art Studio",
+   "channel_id": "UCCn-jQNqgVP-OLN-m5l0gvw",
+   "date": "2025-12-26",
+   "seconds": 16,
+   "views": 355107109,
+   "likes": 1280944,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/ImjtV6b_IKY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 355107109
+    }
+   ],
+   "subs": 864000,
+   "sig": {
+    "age_days": 370,
+    "views_per_day": 959749,
+    "recent_per_day": null,
+    "engagement": 0.0036,
+    "subs": 864000,
+    "views_per_sub": 411.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SEhRdrz4irk",
+   "title": "Finger Family Song | Learn Colors | Nursery Rhymes & Kids Songs | NuNu Tv",
+   "creator": "NuNu Tv Nursery Rhymes",
+   "channel_id": "UCMEVZK5J38upc4XiRO3sqWQ",
+   "date": "2025-02-18",
+   "seconds": 163,
+   "views": 351770635,
+   "likes": 378754,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SEhRdrz4irk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 351770635
+    }
+   ],
+   "subs": 30500000,
+   "sig": {
+    "age_days": 681,
+    "views_per_day": 516550,
+    "recent_per_day": null,
+    "engagement": 0.0011,
+    "subs": 30500000,
+    "views_per_sub": 11.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o04HM1InBIM",
+   "title": "Learn Colors🔴🟠🟡🟢🔵🟣 with Balls! Uh oh! Catch that ball! #shorts #cocomelon",
+   "creator": "Cocomelon - Nursery Rhymes",
+   "channel_id": "UCbCmjCuTUZos6Inko4u57UQ",
+   "date": "2025-03-07",
+   "seconds": 22,
+   "views": 233866777,
+   "likes": 1292561,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/o04HM1InBIM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 233866777
+    }
+   ],
+   "subs": 204000000,
+   "sig": {
+    "age_days": 664,
+    "views_per_day": 352209,
+    "recent_per_day": null,
+    "engagement": 0.0055,
+    "subs": 204000000,
+    "views_per_sub": 1.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+   "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+   "creator": "Nono Kids TV",
+   "channel_id": "UCqpS-Jrtt9ea12du6aa5a-w",
+   "date": "2026-10-21",
+   "seconds": 75,
+   "views": 205758083,
+   "likes": 2005547,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/vFYBhXduLnE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 205758083
+    }
+   ],
+   "subs": 178000,
+   "sig": {
+    "age_days": 71,
+    "views_per_day": 2898001,
+    "recent_per_day": null,
+    "engagement": 0.0097,
+    "subs": 178000,
+    "views_per_sub": 1155.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WqhZB0XgOzc",
+   "title": "Draw a Cute Halloween Ghost from Letters and Numbers for Kids 👻 Easy Drawing #kids #drawing #shorts",
+   "creator": "Whiteboard Drawing EZ",
+   "channel_id": "UCEQEZa79a3rLO45NFwcmXhQ",
+   "date": "2026-10-02",
+   "seconds": 19,
+   "views": 170946610,
+   "likes": 720939,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/WqhZB0XgOzc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 170946610
+    }
+   ],
+   "subs": 671000,
+   "sig": {
+    "age_days": 90,
+    "views_per_day": 1899407,
+    "recent_per_day": null,
+    "engagement": 0.0042,
+    "subs": 671000,
+    "views_per_sub": 254.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qjjxIBBe_ec",
+   "title": "Bubble Gum Song 🫧 | Kids Funny Songs",
+   "creator": "Kids Funny Songs",
+   "channel_id": "UCo0ZBPbg3aVEO88tNwLwdDA",
+   "date": "2026-10-23",
+   "seconds": 99,
+   "views": 167511408,
+   "likes": 70290,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/qjjxIBBe_ec/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 167511408
+    }
+   ],
+   "subs": 8360000,
+   "sig": {
+    "age_days": 69,
+    "views_per_day": 2427702,
+    "recent_per_day": null,
+    "engagement": 0.0004,
+    "subs": 8360000,
+    "views_per_sub": 20.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
+   "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
+   "creator": "GuguBaa",
+   "channel_id": "UCfjaMq0X1-s6lRmc4O9BoxA",
+   "date": "2026-10-22",
+   "seconds": 208,
+   "views": 158921419,
+   "likes": 151346,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/4oz8z78C3UA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 158921419
+    }
+   ],
+   "subs": 286000,
+   "sig": {
+    "age_days": 70,
+    "views_per_day": 2270306,
+    "recent_per_day": null,
+    "engagement": 0.001,
+    "subs": 286000,
+    "views_per_sub": 555.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yqjkOIxJYUQ",
+   "title": "BABY PLANETS 👶🪐🌎👶 | Planet order | Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune #atoyday",
+   "creator": "A TOY DAY",
+   "channel_id": "UCpFsQcFDd6UxnzFuXn1gDzg",
+   "date": "2025-04-02",
+   "seconds": 24,
+   "views": 107448942,
+   "likes": 296679,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/yqjkOIxJYUQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 107448942
+    }
+   ],
+   "subs": 2510000,
+   "sig": {
+    "age_days": 638,
+    "views_per_day": 168415,
+    "recent_per_day": null,
+    "engagement": 0.0028,
+    "subs": 2510000,
+    "views_per_sub": 42.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oixhtdMRDHA",
+   "title": "Old MacDonald Had a Farm Morning Routine! 🐄🐕 3D Cartoon for Kids | Animal Song | Animal Sound",
+   "creator": " Peekaboo Songs",
+   "channel_id": "UC229px7FeR-npXuYGZ6KavQ",
+   "date": "2026-01-28",
+   "seconds": 189,
+   "views": 104333161,
+   "likes": 108510,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/oixhtdMRDHA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 104333161
+    }
+   ],
+   "subs": 137000,
+   "sig": {
+    "age_days": 337,
+    "views_per_day": 309594,
+    "recent_per_day": null,
+    "engagement": 0.001,
+    "subs": 137000,
+    "views_per_sub": 761.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bXK1usikFac",
+   "title": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
+   "creator": "Kidi Fun",
+   "channel_id": "UCKG_7KqdGT4YceIh-lCfNUA",
+   "date": "2026-11-23",
+   "seconds": 20,
+   "views": 99503269,
+   "likes": 529796,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/bXK1usikFac/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 99503269
+    }
+   ],
+   "subs": 12600000,
+   "sig": {
+    "age_days": 38,
+    "views_per_day": 2618507,
+    "recent_per_day": null,
+    "engagement": 0.0053,
+    "subs": 12600000,
+    "views_per_sub": 7.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MsZbSz_rgqY",
+   "title": "Good Habits for Kids 🗑️ Throw it in the Bin Baby Cartoon (Koka TV) #shorts",
+   "creator": "Koka TV Nursery Rhymes",
+   "channel_id": "UCOQkBQnCF49tFvBuiBDOaiA",
+   "date": "2026-09-28",
+   "seconds": 14,
+   "views": 68833151,
+   "likes": 274796,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/MsZbSz_rgqY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 68833151
+    }
+   ],
+   "subs": 2490000,
+   "sig": {
+    "age_days": 94,
+    "views_per_day": 732268,
+    "recent_per_day": null,
+    "engagement": 0.004,
+    "subs": 2490000,
+    "views_per_sub": 27.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PYc-8ADT4KQ",
+   "title": "Learn Shapes Cartoon for Toddlers | Educational Video for Kids #LearnShapes",
+   "creator": "NursyKids – Baby Learning & Nursery Rhymes",
+   "channel_id": "UCESVaiWqdQKIBt1xBW6-BeQ",
+   "date": "2026-04-16",
+   "seconds": 19,
+   "views": 65515495,
+   "likes": 282912,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/PYc-8ADT4KQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 65515495
+    }
+   ],
+   "subs": 283000,
+   "sig": {
+    "age_days": 259,
+    "views_per_day": 252956,
+    "recent_per_day": null,
+    "engagement": 0.0043,
+    "subs": 283000,
+    "views_per_sub": 231.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hqC8XcBHXDc",
+   "title": "👿 Kiki & Kit Misbehave | Funny Safety Videos For Kids + Seatbelt Safety Song | Music Video For Kids",
+   "creator": "OmoBerry",
+   "channel_id": "UCiwCBFaFhHdhbHPK5aq1G3g",
+   "date": "2026-04-25",
+   "seconds": 49,
+   "views": 58240359,
+   "likes": 375837,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/hqC8XcBHXDc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 58240359
+    }
+   ],
+   "subs": 1430000,
+   "sig": {
+    "age_days": 250,
+    "views_per_day": 232961,
+    "recent_per_day": null,
+    "engagement": 0.0065,
+    "subs": 1430000,
+    "views_per_sub": 40.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kwF8QxKkDHo",
+   "title": "Stay Away from Strangers | Police Cartoon 👮 | Kids Safety Song & Kids Rhymes",
+   "creator": "LoloLemon",
+   "channel_id": "UCe1V8yc8ER1oO-ucHk-h48A",
+   "date": "2026-11-17",
+   "seconds": 195,
+   "views": 40832820,
+   "likes": 4715,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/kwF8QxKkDHo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 40832820
+    }
+   ],
+   "subs": 4520,
+   "sig": {
+    "age_days": 44,
+    "views_per_day": 928019,
+    "recent_per_day": null,
+    "engagement": 0.0001,
+    "subs": 4520,
+    "views_per_sub": 9033.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3zPu7gpwxyQ",
+   "title": "Bingo's Sleepytime Run 🪐 | Bingo - Official Channel #ytshorts #bluey #bingo",
+   "creator": "Bingo - Official Channel",
+   "channel_id": "UCuV-Ut8EfDU7-43U2ukPQaw",
+   "date": "2026-02-11",
+   "seconds": 25,
+   "views": 35687413,
+   "likes": 206620,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/3zPu7gpwxyQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 35687413
+    }
+   ],
+   "subs": 2380000,
+   "sig": {
+    "age_days": 323,
+    "views_per_day": 110487,
+    "recent_per_day": null,
+    "engagement": 0.0058,
+    "subs": 2380000,
+    "views_per_sub": 15.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3STMwZQqeB8",
+   "title": "Race Kon Jeetay Ga ? | New Episde 2025  | Ghulam Rasool Cartoon Series | Islamic Cartoon",
+   "creator": "Kids Land",
+   "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
+   "date": "2025-05-29",
+   "seconds": 500,
+   "views": 32812854,
+   "likes": 54787,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/3STMwZQqeB8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 32812854
+    }
+   ],
+   "subs": 22800000,
+   "sig": {
+    "age_days": 581,
+    "views_per_day": 56477,
+    "recent_per_day": null,
+    "engagement": 0.0017,
+    "subs": 22800000,
+    "views_per_sub": 1.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SLBxXZ5wVco",
+   "title": "⭐️ NEW ⭐️ Lamput Presents | GIANT Lamput 😱💥 | S4 E37 |  Cartoon for Kids | Cartoon Network Asia",
+   "creator": "Cartoon Network Asia",
+   "channel_id": "UC9hVEGaTpAYMVd-bRsOYKwA",
+   "date": "2025-02-15",
+   "seconds": 430,
+   "views": 28353982,
+   "likes": 59855,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SLBxXZ5wVco/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 28353982
+    }
+   ],
+   "subs": 7840000,
+   "sig": {
+    "age_days": 684,
+    "views_per_day": 41453,
+    "recent_per_day": null,
+    "engagement": 0.0021,
+    "subs": 7840000,
+    "views_per_sub": 3.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FEtARXfavwc",
+   "title": "Raiqa Aur  Bachi Ki Takkar  - New Episode 2025 | Kaneez Fatima Cartoon Series | 3D Animation",
+   "creator": "Kids Land",
+   "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
+   "date": "2025-05-17",
+   "seconds": 441,
+   "views": 25896172,
+   "likes": 60416,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/FEtARXfavwc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 25896172
+    }
+   ],
+   "subs": 22800000,
+   "sig": {
+    "age_days": 593,
+    "views_per_day": 43670,
+    "recent_per_day": null,
+    "engagement": 0.0023,
+    "subs": 22800000,
+    "views_per_sub": 1.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=i7Mj90kfgJ4",
+   "title": "Young Planets #planethumans",
+   "creator": "SpaceBalls",
+   "channel_id": "UC_pjSU6cYSWipJkyKRRmoUw",
+   "date": "2025-02-11",
+   "seconds": 13,
+   "views": 24794894,
+   "likes": 784013,
+   "comments": 2457,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/i7Mj90kfgJ4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 24794894
+    }
+   ],
+   "subs": 7040000,
+   "sig": {
+    "age_days": 688,
+    "views_per_day": 36039,
+    "recent_per_day": null,
+    "engagement": 0.0317,
+    "subs": 7040000,
+    "views_per_sub": 3.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=pWHTyuF2rf4",
+   "title": "പപ്പടം പാട്ട് | Pappadam Song for Kids | 3D Malayalam Cartoon Kids Songs",
+   "creator": "Twin Toons TV",
+   "channel_id": "UCQ3-UPSRCl9d9meKFAz-L4w",
+   "date": "2026-06-22",
+   "seconds": 143,
+   "views": 24606529,
+   "likes": 18772,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/pWHTyuF2rf4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 24606529
+    }
+   ],
+   "subs": 19200,
+   "sig": {
+    "age_days": 192,
+    "views_per_day": 128159,
+    "recent_per_day": null,
+    "engagement": 0.0008,
+    "subs": 19200,
+    "views_per_sub": 1281.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HPvFmWq3zeg",
+   "title": "Hasbi Rabbi Jallallah Naat 💖 Allah Hu Allah Hu Cartoon | Cute Baby Islamic @HappyFairylandEnglish",
+   "creator": "Happy Islamic Fairyland ",
+   "channel_id": "UClO168z4UVU23j5ReGtFeDQ",
+   "date": "2026-11-25",
+   "seconds": 193,
+   "views": 24469122,
+   "likes": 27583,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/HPvFmWq3zeg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 24469122
+    }
+   ],
+   "subs": 136000,
+   "sig": {
+    "age_days": 36,
+    "views_per_day": 679698,
+    "recent_per_day": null,
+    "engagement": 0.0011,
+    "subs": 136000,
+    "views_per_sub": 179.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dUecqojhToo",
+   "title": "[✨EP1] Ten Little T-Rexes | Dinosaur Cartoon | Season 2 | Dinolings: Pinkfong Dinosaur for Kids",
+   "creator": "Dinolings : Pinkfong Dinosaurs for Kids",
+   "channel_id": "UCRBw8dDHoDbtSYkC_CyTHCA",
+   "date": "2025-12-20",
+   "seconds": 221,
+   "views": 23200649,
+   "likes": 12861,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/dUecqojhToo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 23200649
+    }
+   ],
+   "subs": 1330000,
+   "sig": {
+    "age_days": 376,
+    "views_per_day": 61704,
+    "recent_per_day": null,
+    "engagement": 0.0006,
+    "subs": 1330000,
+    "views_per_sub": 17.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kRTlygvRFEo",
+   "title": "Lamput 😍| Lamput Tells a Bedtime Story! | Animated Cartoon 😍 | Kids Cartoon 🥳| @cnindia",
+   "creator": "Cartoon Network India",
+   "channel_id": "UClUsCEaF7EkbNFLBOwjCK8w",
+   "date": "2025-03-07",
+   "seconds": 712,
+   "views": 21587844,
+   "likes": 66235,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/kRTlygvRFEo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 21587844
+    }
+   ],
+   "subs": 8310000,
+   "sig": {
+    "age_days": 664,
+    "views_per_day": 32512,
+    "recent_per_day": null,
+    "engagement": 0.0031,
+    "subs": 8310000,
+    "views_per_sub": 2.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-wKJ0dS5_KQ",
+   "title": "Termitator | Grizzy & the Lemmings | 85' Compilation | 🐻🐹 Cartoon for Kids",
+   "creator": "Grizzy & les Lemmings",
+   "channel_id": "UCn9l4gU5mkmmlC2eiVu0LHw",
+   "date": "2026-04-13",
+   "seconds": 1508,
+   "views": 16632141,
+   "likes": 22705,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/-wKJ0dS5_KQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 16632141
+    }
+   ],
+   "subs": 13200000,
+   "sig": {
+    "age_days": 262,
+    "views_per_day": 63481,
+    "recent_per_day": null,
+    "engagement": 0.0014,
+    "subs": 13200000,
+    "views_per_sub": 1.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4PBPXbd4DkQ",
+   "title": "Chris and Friends - Toy Rockets Challenge",
+   "creator": "Vlad and Niki",
+   "channel_id": "UCvlE5gTbOvjiolFlEm-c_Ow",
+   "date": "2025-03-15",
+   "seconds": 1037,
+   "views": 15850659,
+   "likes": 28829,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/4PBPXbd4DkQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 15850659
+    }
+   ],
+   "subs": 151000000,
+   "sig": {
+    "age_days": 656,
+    "views_per_day": 24163,
+    "recent_per_day": null,
+    "engagement": 0.0018,
+    "subs": 151000000,
+    "views_per_sub": 0.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-DepaNJTQ3s",
+   "title": "Let’s Play, @Booba! 👾 Cartoon for kids #games",
+   "creator": "Booba – Cartoon for Kids",
+   "channel_id": "UCKS1HX4moHCcDBZnM9k4giw",
+   "date": "2025-09-11",
+   "seconds": 1761,
+   "views": 14108539,
+   "likes": 0,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/-DepaNJTQ3s/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 14108539
+    }
+   ],
+   "subs": 6300000,
+   "sig": {
+    "age_days": 476,
+    "views_per_day": 29640,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 6300000,
+    "views_per_sub": 2.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7LVz_8JBRzM",
+   "title": "Booba - Brain Freeze 🥶 Cartoon for kids",
+   "creator": "Booba – Cartoon for Kids",
+   "channel_id": "UCKS1HX4moHCcDBZnM9k4giw",
+   "date": "2026-07-17",
+   "seconds": 1761,
+   "views": 12235376,
+   "likes": 0,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/7LVz_8JBRzM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 12235376
+    }
+   ],
+   "subs": 6300000,
+   "sig": {
+    "age_days": 167,
+    "views_per_day": 73266,
+    "recent_per_day": null,
+    "engagement": 0.0,
+    "subs": 6300000,
+    "views_per_sub": 1.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ialhmZaSKWs",
+   "title": "Marvel's Spidey and his Amazing Friends Full Episode | Space Mission w/ The Thing! 🪐 | Disney Jr.",
+   "creator": "Disney Jr. ",
+   "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+   "date": "2025-07-11",
+   "seconds": 1446,
+   "views": 11517224,
+   "likes": 10864,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/ialhmZaSKWs/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 11517224
+    }
+   ],
+   "subs": 28900000,
+   "sig": {
+    "age_days": 538,
+    "views_per_day": 21407,
+    "recent_per_day": null,
+    "engagement": 0.0009,
+    "subs": 28900000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OOpra-i-BQw",
+   "title": "Grizzy & the Lemmings 🐻🐹 Mischief Madness | 25' Compilation | Cartoon for Kids",
+   "creator": "Grizzy & les Lemmings",
+   "channel_id": "UCn9l4gU5mkmmlC2eiVu0LHw",
+   "date": "2025-03-30",
+   "seconds": 1481,
+   "views": 11399858,
+   "likes": 21513,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/OOpra-i-BQw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 11399858
+    }
+   ],
+   "subs": 13200000,
+   "sig": {
+    "age_days": 641,
+    "views_per_day": 17784,
+    "recent_per_day": null,
+    "engagement": 0.0019,
+    "subs": 13200000,
+    "views_per_sub": 0.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SEI-vBr4nm0",
+   "title": "Launching kids Space Shuttle to International Space Station to fix computer. Educational | Kid Crew",
+   "creator": "Kid Crew",
+   "channel_id": "UCXqgb_iVJtmE73ycq43ZZwA",
+   "date": "2026-03-22",
+   "seconds": 847,
+   "views": 9928808,
+   "likes": 5578,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SEI-vBr4nm0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 9928808
+    }
+   ],
+   "subs": 1940000,
+   "sig": {
+    "age_days": 284,
+    "views_per_day": 34961,
+    "recent_per_day": null,
+    "engagement": 0.0006,
+    "subs": 1940000,
+    "views_per_sub": 5.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yrsjVK7UeSc",
+   "title": "PLANET Food Moon Monster MUKBANG (ROBLOX astrophobia animation)",
+   "creator": "FARSH",
+   "channel_id": "UCqfzqMXJ_qKZoDeLVs2vX3w",
+   "date": "2026-01-05",
+   "seconds": 27,
+   "views": 9556084,
+   "likes": 46292,
+   "comments": 538,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/yrsjVK7UeSc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 9556084
+    }
+   ],
+   "subs": 189000,
+   "sig": {
+    "age_days": 360,
+    "views_per_day": 26545,
+    "recent_per_day": null,
+    "engagement": 0.0049,
+    "subs": 189000,
+    "views_per_sub": 50.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hMBx8PJSOFc",
+   "title": "Future Time Machine  | New Ep 2026 |  Ghulam Rasool Cartoon Series  | Kids Land",
+   "creator": "Kids Land",
+   "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
+   "date": "2026-05-20",
+   "seconds": 663,
+   "views": 8353822,
+   "likes": 16691,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/hMBx8PJSOFc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 8353822
+    }
+   ],
+   "subs": 22800000,
+   "sig": {
+    "age_days": 225,
+    "views_per_day": 37128,
+    "recent_per_day": null,
+    "engagement": 0.002,
+    "subs": 22800000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WWFcpXAE5Bk",
+   "title": "Lego Wars! | Grizzy & the lemmings | Minecraft Compilation | 🐻🐹 Cartoon for Kids",
+   "creator": "Grizzy & les Lemmings",
+   "channel_id": "UCn9l4gU5mkmmlC2eiVu0LHw",
+   "date": "2026-01-24",
+   "seconds": 1492,
+   "views": 8279246,
+   "likes": 13411,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/WWFcpXAE5Bk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 8279246
+    }
+   ],
+   "subs": 13200000,
+   "sig": {
+    "age_days": 341,
+    "views_per_day": 24279,
+    "recent_per_day": null,
+    "engagement": 0.0016,
+    "subs": 13200000,
+    "views_per_sub": 0.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RLRyz4O4L6U",
+   "title": "Learn Colors with Professions | Neo Opens His Own Kindergarten | Nursery Rhyme & Kids Song | BabyBus",
+   "creator": "BabyBus - Preschool Songs & Learning Cartoons",
+   "channel_id": "UCpYye8D5fFMUPf9nSfgd4bA",
+   "date": "2025-10-30",
+   "seconds": 1079,
+   "views": 7581071,
+   "likes": 10563,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/RLRyz4O4L6U/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 7581071
+    }
+   ],
+   "subs": 44200000,
+   "sig": {
+    "age_days": 427,
+    "views_per_day": 17754,
+    "recent_per_day": null,
+    "engagement": 0.0014,
+    "subs": 44200000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4EoVKIwtvnU",
+   "title": "Usaid Ka HoverBoard  | New Episode 2026 | Ghulam Rasool Cartoon Series | Kids Land",
+   "creator": "Kids Land",
+   "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
+   "date": "2026-03-30",
+   "seconds": 508,
+   "views": 6800732,
+   "likes": 12451,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/4EoVKIwtvnU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6800732
+    }
+   ],
+   "subs": 22800000,
+   "sig": {
+    "age_days": 276,
+    "views_per_day": 24640,
+    "recent_per_day": null,
+    "engagement": 0.0018,
+    "subs": 22800000,
+    "views_per_sub": 0.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Rvp58MvOsMo",
+   "title": "discover Solar System and Fun Facts with Activity Puzzle for Toddlers | Planets Video for Kids",
+   "creator": "ChupiChapa",
+   "channel_id": "UC9ldJzDyA_k1uDqKD6saAjA",
+   "date": "2025-10-05",
+   "seconds": 617,
+   "views": 6350661,
+   "likes": 2814,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Rvp58MvOsMo/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6350661
+    }
+   ],
+   "subs": 1980000,
+   "sig": {
+    "age_days": 452,
+    "views_per_day": 14050,
+    "recent_per_day": null,
+    "engagement": 0.0004,
+    "subs": 1980000,
+    "views_per_sub": 3.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5ytqyrXs5dc",
+   "title": "JJ’s Paper Crafting Space Adventure! 🚀✂️ #cocomelon #animation #shorts CoComelon Nursery Rhymes",
+   "creator": "After School Club",
+   "channel_id": "UCt2hIud8DEaGml1loTkWFEQ",
+   "date": "2026-10-31",
+   "seconds": 14,
+   "views": 6010174,
+   "likes": 21953,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/5ytqyrXs5dc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6010174
+    }
+   ],
+   "subs": 9500000,
+   "sig": {
+    "age_days": 61,
+    "views_per_day": 98527,
+    "recent_per_day": null,
+    "engagement": 0.0037,
+    "subs": 9500000,
+    "views_per_sub": 0.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5hNvAuLU_0g",
+   "title": "Oscar Turns Green + More Funny Oscars's Oasis Cartoons For Kids",
+   "creator": "Oscar's Oasis Official",
+   "channel_id": "UCX9oTVxKUKkV28fgtdqT4dw",
+   "date": "2026-07-04",
+   "seconds": 3888,
+   "views": 5916802,
+   "likes": 8160,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/5hNvAuLU_0g/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 5916802
+    }
+   ],
+   "subs": 5270000,
+   "sig": {
+    "age_days": 180,
+    "views_per_day": 32871,
+    "recent_per_day": null,
+    "engagement": 0.0014,
+    "subs": 5270000,
+    "views_per_sub": 1.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7IVc5MrRzI0",
+   "title": "Farm Morning Routine |  3D Cartoon for Kids | Old MacDonald Had a Farm 🐄 Animal Song & Animal Sounds",
+   "creator": " Peekaboo Songs",
+   "channel_id": "UC229px7FeR-npXuYGZ6KavQ",
+   "date": "2026-09-15",
+   "seconds": 277,
+   "views": 5585052,
+   "likes": 5134,
+   "comments": 0,
+   "query": "3d cartoon for kids learning",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/7IVc5MrRzI0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 5585052
+    }
+   ],
+   "subs": 137000,
+   "sig": {
+    "age_days": 107,
+    "views_per_day": 52197,
+    "recent_per_day": null,
+    "engagement": 0.0009,
+    "subs": 137000,
+    "views_per_sub": 40.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nkqD1X1IOFg",
+   "title": "Galactic Guava | Outer Space Adventure | Bumble Nums | Cartoons for Kids",
+   "creator": "The Bumble Nums",
+   "channel_id": "UCRgRxaGa8Qty3V19soBX2GA",
+   "date": "2025-10-27",
+   "seconds": 416,
+   "views": 4723531,
+   "likes": 4560,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/nkqD1X1IOFg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 4723531
+    }
+   ],
+   "subs": 872000,
+   "sig": {
+    "age_days": 430,
+    "views_per_day": 10985,
+    "recent_per_day": null,
+    "engagement": 0.001,
+    "subs": 872000,
+    "views_per_sub": 5.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LhMYch7CFbY",
+   "title": "Little Singham😍| Space Mein Sher Ka Dangal👊| Antariksh Ka Rakhwala | Movies for Kids😍​ | Pogo",
+   "creator": "Pogo",
+   "channel_id": "UCZn3GJRxcgrPuHlxSbK00dA",
+   "date": "2025-11-30",
+   "seconds": 3915,
+   "views": 4616819,
+   "likes": 7417,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/LhMYch7CFbY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 4616819
+    }
+   ],
+   "subs": 5440000,
+   "sig": {
+    "age_days": 396,
+    "views_per_day": 11659,
+    "recent_per_day": null,
+    "engagement": 0.0016,
+    "subs": 5440000,
+    "views_per_sub": 0.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3VA-cwTH2i4",
+   "title": "Super Bheem - Space Bavandar | Adventure Videos | Cartoon for kids | Hindi Kahaniya",
+   "creator": "Super Bheem",
+   "channel_id": "UCrWfUORcuZKjSoD8-sfw_MQ",
+   "date": "2025-08-06",
+   "seconds": 631,
+   "views": 4521693,
+   "likes": 11598,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/3VA-cwTH2i4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 4521693
+    }
+   ],
+   "subs": 1350000,
+   "sig": {
+    "age_days": 512,
+    "views_per_day": 8831,
+    "recent_per_day": null,
+    "engagement": 0.0026,
+    "subs": 1350000,
+    "views_per_sub": 3.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SVzb44OoIIA",
+   "title": "National Space Day | Antariksh Ka Rakhwala | Little Singham Space Adventure | Pogo TV | Kids Cartoon",
+   "creator": "Big Animation",
+   "channel_id": "UCg35ReVbOzreuv_J9GBFrTQ",
+   "date": "2025-08-23",
+   "seconds": 3908,
+   "views": 4393729,
+   "likes": 15168,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SVzb44OoIIA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 4393729
+    }
+   ],
+   "subs": 7290000,
+   "sig": {
+    "age_days": 495,
+    "views_per_day": 8876,
+    "recent_per_day": null,
+    "engagement": 0.0035,
+    "subs": 7290000,
+    "views_per_sub": 0.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=i1vo8-bFeNc",
+   "title": "Babloo, Usaid Aur Faizan Space Mein   | Ghulam Rasool Cartoon Series | Islamic Cartoon",
+   "creator": "Kids Land",
+   "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
+   "date": "2025-01-25",
+   "seconds": 269,
+   "views": 4341401,
+   "likes": 13660,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/i1vo8-bFeNc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 4341401
+    }
+   ],
+   "subs": 22800000,
+   "sig": {
+    "age_days": 705,
+    "views_per_day": 6158,
+    "recent_per_day": null,
+    "engagement": 0.0031,
+    "subs": 22800000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Y3CGfqetKMQ",
+   "title": "The Biggest Thing In The Universe?!😮🙂",
+   "creator": "BOU Stories TV",
+   "channel_id": "UCGs5oe7bg1R2hZhuGjUw0Dg",
+   "date": "2026-05-21",
+   "seconds": 435,
+   "views": 4209727,
+   "likes": 17194,
+   "comments": 0,
+   "query": "space cartoon for kids",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Y3CGfqetKMQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 4209727
+    }
+   ],
+   "subs": 26500,
+   "sig": {
+    "age_days": 224,
+    "views_per_day": 18793,
+    "recent_per_day": null,
+    "engagement": 0.0041,
+    "subs": 26500,
+    "views_per_sub": 158.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=N76m3eAfCYM",
+   "title": "SolarBalls: The Solar System Song",
+   "creator": "SolarBalls",
+   "channel_id": "UCQF0f62JXnfFSxKDmN8SDUg",
+   "date": "2026-08-22",
+   "seconds": 210,
+   "views": 3646656,
+   "likes": 44310,
+   "comments": 6773,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/N76m3eAfCYM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 3646656
+    }
+   ],
+   "subs": 2320000,
+   "sig": {
+    "age_days": 131,
+    "views_per_day": 27837,
+    "recent_per_day": null,
+    "engagement": 0.014,
+    "subs": 2320000,
+    "views_per_sub": 1.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CRfV6DNysEI",
+   "title": "Cardboard Car Adventure | Safety Rules for Kids | Cartoon | Sheriff Labrador",
+   "creator": "Sheriff Labrador - Kids Cartoon",
+   "channel_id": "UCXIvAXVdbUDzIFhVwB9RR-g",
+   "date": "2026-03-13",
+   "seconds": 311,
+   "views": 3201822,
+   "likes": 4507,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/CRfV6DNysEI/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 3201822
+    }
+   ],
+   "subs": 11000000,
+   "sig": {
+    "age_days": 293,
+    "views_per_day": 10928,
+    "recent_per_day": null,
+    "engagement": 0.0014,
+    "subs": 11000000,
+    "views_per_sub": 0.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IXMsIWsaPiY",
+   "title": "Kalari Kids - Battle of the Beasts 🦁🐯 | Chhota Bheem Cartoon | Adventure Videos for Kids",
+   "creator": "Kalari Kids",
+   "channel_id": "UCirPEHPAC0YpXhL7yp50FBg",
+   "date": "2025-04-12",
+   "seconds": 1264,
+   "views": 3101926,
+   "likes": 12479,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/IXMsIWsaPiY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 3101926
+    }
+   ],
+   "subs": 98300,
+   "sig": {
+    "age_days": 628,
+    "views_per_day": 4939,
+    "recent_per_day": null,
+    "engagement": 0.004,
+    "subs": 98300,
+    "views_per_sub": 31.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ke6XX8FHOHM",
+   "title": "Artemis II to the Moon: Launch to Splashdown (NASA Mission Animation)",
+   "creator": "NASA",
+   "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "date": "2025-02-10",
+   "seconds": 465,
+   "views": 2975456,
+   "likes": 37614,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Ke6XX8FHOHM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 2975456
+    }
+   ],
+   "subs": 15200000,
+   "sig": {
+    "age_days": 689,
+    "views_per_day": 4319,
+    "recent_per_day": null,
+    "engagement": 0.0126,
+    "subs": 15200000,
+    "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PPShyh630EE",
+   "title": "ON DUTY LITTLE SINGHAM | Supercop Action & Adventure! | Kids Hindi Cartoon 👮‍♂️🚨",
+   "creator": "Big Animation",
+   "channel_id": "UCg35ReVbOzreuv_J9GBFrTQ",
+   "date": "2026-02-01",
+   "seconds": 3965,
+   "views": 2830940,
+   "likes": 9686,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/PPShyh630EE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 2830940
+    }
+   ],
+   "subs": 7290000,
+   "sig": {
+    "age_days": 333,
+    "views_per_day": 8501,
+    "recent_per_day": null,
+    "engagement": 0.0034,
+    "subs": 7290000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3xzML2O18qk",
+   "title": "Super Why's Comic Book Adventures NEW SHOW COMPILATION | Alpha Pig Full Episodes! 🦸📚 | PBS KIDS",
+   "creator": "PBS KIDS",
+   "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+   "date": "2026-10-07",
+   "seconds": 3990,
+   "views": 2321234,
+   "likes": 1462,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/3xzML2O18qk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 2321234
+    }
+   ],
+   "subs": 3870000,
+   "sig": {
+    "age_days": 85,
+    "views_per_day": 27309,
+    "recent_per_day": null,
+    "engagement": 0.0006,
+    "subs": 3870000,
+    "views_per_sub": 0.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CRFegvRqzEA",
+   "title": "[🚩Full] Pororo Dino Adventure | Full Season | Dinosaur Cartoon for Kids",
+   "creator": "Pororo the Little Penguin",
+   "channel_id": "UCAmia3u27mHY-Y6c-lwakAQ",
+   "date": "2025-05-01",
+   "seconds": 13473,
+   "views": 2296799,
+   "likes": 1831,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/CRFegvRqzEA/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 2296799
+    }
+   ],
+   "subs": 6090000,
+   "sig": {
+    "age_days": 609,
+    "views_per_day": 3771,
+    "recent_per_day": null,
+    "engagement": 0.0008,
+    "subs": 6090000,
+    "views_per_sub": 0.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=st26oLsmiI8",
+   "title": "The Magical World Where an Impossible Adventure Begins | Full Animated Movie in English",
+   "creator": "KaleidoScreen",
+   "channel_id": "UCRRYFnk6jcVLTy3VfySKS7Q",
+   "date": "2026-09-07",
+   "seconds": 4232,
+   "views": 1993117,
+   "likes": 3594,
+   "comments": 52,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/st26oLsmiI8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1993117
+    }
+   ],
+   "subs": 173000,
+   "sig": {
+    "age_days": 115,
+    "views_per_day": 17331,
+    "recent_per_day": null,
+    "engagement": 0.0018,
+    "subs": 173000,
+    "views_per_sub": 11.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xMslCvfQvm0",
+   "title": "The Big SURPRISE! | Jaime's Yoga Adventures - Yoga with the Wunzies!",
+   "creator": "Cosmic Kids Yoga",
+   "channel_id": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+   "date": "2025-09-16",
+   "seconds": 927,
+   "views": 1953146,
+   "likes": 907,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/xMslCvfQvm0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1953146
+    }
+   ],
+   "subs": 1990000,
+   "sig": {
+    "age_days": 471,
+    "views_per_day": 4147,
+    "recent_per_day": null,
+    "engagement": 0.0005,
+    "subs": 1990000,
+    "views_per_sub": 1.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=42tJ5KKcyCM",
+   "title": "Timebot's Adventures | ANIMATION | Full Movie in English",
+   "creator": "Boxoffice | ANIMATION | Full Movies",
+   "channel_id": "UCG6RbiJb4kgJnb7RKMYXhfg",
+   "date": "2026-03-28",
+   "seconds": 5880,
+   "views": 1369202,
+   "likes": 8317,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/42tJ5KKcyCM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1369202
+    }
+   ],
+   "subs": 44300,
+   "sig": {
+    "age_days": 278,
+    "views_per_day": 4925,
+    "recent_per_day": null,
+    "engagement": 0.0061,
+    "subs": 44300,
+    "views_per_sub": 30.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ab3XwlczAh4",
+   "title": "A Terrifying Dragon Stole Our Entire School! 😱�| 3D Adventure cartoon ",
+   "creator": "Toodle Berry Kids",
+   "channel_id": "UCUJTM4SbDkMvvUJBskmlXdQ",
+   "date": "2026-10-31",
+   "seconds": 540,
+   "views": 1362712,
+   "likes": 2378,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Ab3XwlczAh4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 1362712
+    }
+   ],
+   "subs": 6900,
+   "sig": {
+    "age_days": 61,
+    "views_per_day": 22340,
+    "recent_per_day": null,
+    "engagement": 0.0017,
+    "subs": 6900,
+    "views_per_sub": 197.5
+   }
+  }
+ ],
+ "under": [
+  {
+   "url": "https://www.youtube.com/watch?v=WNbjPLepXm4",
+   "title": "Hollywood Movies In Hindi | Magical World Adventure | Animated Movies In Hindi | New Cartoon Movie",
+   "creator": "Wow Kidoona Tv",
+   "channel_id": "UCtZwtzWmlWJvTa6X7x7Xwqw",
+   "date": "2025-11-29",
+   "seconds": 5154,
+   "views": 768607,
+   "likes": 2954,
+   "comments": 19,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/WNbjPLepXm4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dJpFL1vvwzw",
+   "title": "Nilas Baby's Fun Beach Adventure 🏖️🦀 | Cute Baby Cartoon Story | Funny Kids Animation",
+   "creator": "Beyond Ritika ",
+   "channel_id": "UCm_kxzyuwD2XiyQQTkKLzmw",
+   "date": "2026-06-27",
+   "seconds": 441,
+   "views": 730462,
+   "likes": 1748,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/dJpFL1vvwzw/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zGMmnPOercA",
+   "title": "Bluey and Bingo’s Bedtime Dream! 😴⭐️ LEGO Bluey Shorts 💙 | LEGO Little Ones #Bluey #LEGO #Animation",
+   "creator": "LEGO Little Ones",
+   "channel_id": "UCQ4igMzWw0NDcFnbX037byA",
+   "date": "2026-08-26",
+   "seconds": 53,
+   "views": 671304,
+   "likes": 5343,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/zGMmnPOercA/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=b0zTlHQnIhQ",
+   "title": "The Lucky Boy | ADVENTURE, ANIMATION | Full Movie in English 💎",
+   "creator": "Boxoffice | ANIMATION | Full Movies",
+   "channel_id": "UCG6RbiJb4kgJnb7RKMYXhfg",
+   "date": "2026-07-11",
+   "seconds": 5364,
+   "views": 640095,
+   "likes": 2532,
+   "comments": 52,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/b0zTlHQnIhQ/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hw7DpKZdDBg",
+   "title": "Space Adventures with Numberblock One | Learn to Count for Kids | Number Cartoon | Numberblocks",
+   "creator": "Numberblocks",
+   "channel_id": "UCPlwvN0w4qFSP1FllALB92w",
+   "date": "2026-11-13",
+   "seconds": 3759,
+   "views": 422240,
+   "likes": 573,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/hw7DpKZdDBg/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=e3EtgCCBjJ8",
+   "title": "The Little Alien | FULL MOVIE | Alien Animation Family Action Adventure",
+   "creator": "Shout! Studios",
+   "channel_id": "UCpHaAKu74UHvcYCi2g_PvBQ",
+   "date": "2026-03-20",
+   "seconds": 4838,
+   "views": 364307,
+   "likes": 3025,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/e3EtgCCBjJ8/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=utPlRix-rB4",
+   "title": "Cartoon Adley Sings Mermaid Adventure song!! 🧜‍♀️🎤 Surfer Dad charm bracelet challenges..",
+   "creator": "Spacestation Animation Shorts",
+   "channel_id": "UC-tPIM8TedSF-CP5k6C2KBA",
+   "date": "2025-06-13",
+   "seconds": 108,
+   "views": 348382,
+   "likes": 1760,
+   "comments": 0,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/utPlRix-rB4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VpFXgBGXqrU",
+   "title": "Terra Willy 2 | The Astro Kid | Animated Movie |  A Beautiful SciFi Adventure for Family | Kids",
+   "creator": "Flick & Flix",
+   "channel_id": "UCB4ZSEvfCTAm3PuUnFwsBvw",
+   "date": "2026-05-04",
+   "seconds": 5386,
+   "views": 53123,
+   "likes": 312,
+   "comments": 12,
+   "query": "kids space adventure animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/VpFXgBGXqrU/hqdefault.jpg"
+  }
+ ],
+ "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"
+}

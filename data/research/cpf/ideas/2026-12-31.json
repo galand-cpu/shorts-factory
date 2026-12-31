@@ -1,0 +1,389 @@
+[
+ {
+  "title": "From Plastic Rope to Bulk‑Bag Straps: The Same Extrusion Line",
+  "angle": "Show how the extrusion technology used for high‑speed rope making is also the backbone of FIBC bulk‑bag strap production.",
+  "why": "E1’s rope‑making video has 476k views, indicating strong audience interest in the process; linking it to bulk‑bag straps gives a fresh, relevant perspective for our procurement and packaging followers.",
+  "audience": "Bulk‑bag manufacturers, procurement specialists, and process engineers interested in material handling equipment.",
+  "hooks": [
+   "Ever wonder how the rope that ties your cargo is made?",
+   "That same line also creates the straps on a 1‑ton bulk bag!"
+  ],
+  "story": "We follow a single extrusion line from polymer melt to rope, then to the reinforced straps that secure a 1‑ton FIBC, highlighting key equipment and quality checks.",
+  "format": "Fast‑cut factory walkthrough with on‑screen graphics and split‑screen comparisons.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "The Amazing World of Plastic Rope Making: Inside the Production Line",
+    "url": "https://www.youtube.com/watch?v=Us_5yWU0OOI",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "viewCount": 476012,
+     "likeCount": 854,
+     "commentCount": 0
+    }
+   },
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "PROSES PRODUKSI TALI RAFIA!?",
+    "url": "https://www.youtube.com/watch?v=CrEe0JQUy-A",
+    "date": "2026-12-11",
+    "metrics_verified": {
+     "viewCount": 29848,
+     "likeCount": 628,
+     "commentCount": 5
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 505860,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 7,
+   "evidence": 10,
+   "fit": 10
+  },
+  "editor_note": "Huge verified view count and clear factory tour, but no matching checked fact.",
+  "reason": "no checked fact fits it (the writers never make facts up)"
+ },
+ {
+  "title": "Ethylene Price Jump: 30‑Second Ripple Effect on Polypropylene & PE",
+  "angle": "Explain the recent 6.77% ethylene price surge and its immediate impact on PP/PE costs and downstream products like bulk bags.",
+  "why": "E36 reports a sharp price increase, and Wikipedia pageviews for Polyethylene (E25) spiked, showing heightened market attention; a quick explainer meets the current demand for clarity.",
+  "audience": "Polymer buyers, commodity traders, and financial analysts tracking resin cost fluctuations.",
+  "hooks": [
+   "Ethylene just spiked 7%—what does that mean for your bag costs?",
+   "Watch the price ripple in 30 seconds!"
+  ],
+  "story": "Animated numbers illustrate the ethylene jump, link it to cracker disruptions, then cascade the effect to PP/PE pricing and typical end‑products.",
+  "format": "Animated explainer with on‑screen charts and voiceover narration.",
+  "evidence": [
+   {
+    "id": "E36",
+    "source": "google_news",
+    "title": "US Ethylene Prices Jump 6.77% in Late December as Cracker Disruptions Tighten Supply - ChemAnalyst",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUjI4R0QyYjB1U21kRE9GLXhNQ29yaV9PQm5tbGpET3ZuLTVESW9odGNmVllrUC01UVZoXzRCcHFGbzZuTDN1LWkzZHJDWjNrR0M1QWdyMTNlS0VENmNOOVZ0amRBNlRyT3FEalRNRkV5MjdKSFdzTFM2UnF1MTFvMktRRVV5RGVZenh6b0VJZk9ENV9pb1lwdWlHN3pHcEt0d3BVY2dDR1RyZ05ZdEVqOEE3MmpUT1pJTC04TUJNeHk1bW5hNTA4V3BVRVZZSzc0MVo2SFVmblZBQQ?oc=5",
+    "date": "2026-12-30",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E25",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polyethylene",
+    "url": "https://en.wikipedia.org/wiki/Polyethylene",
+    "date": "2026-12-30",
+    "metrics_verified": {
+     "views_last_7_days": 2065,
+     "daily_avg_before": 400
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 6,
+   "original": 5,
+   "evidence": 6,
+   "fit": 5
+  },
+  "editor_note": "Price surge hard to visualize and lacks demand evidence.",
+  "reason": "below 7: relevance 6, hook 6, original 5, evidence 6, fit 5"
+ },
+ {
+  "title": "Algeria’s rPE Boom: New Opportunities for Bulk‑Bag Suppliers",
+  "angle": "Summarize the latest market analysis on recycled polyethylene in Algeria and explore how it can lower material costs for FIBC manufacturers.",
+  "why": "E32, a fresh market report released Dec 31, highlights growing rPE demand; presenting this to our audience uncovers a regional sourcing opportunity.",
+  "audience": "Sales teams, procurement managers, and strategic planners targeting the North‑African market.",
+  "hooks": [
+   "Algeria is turning waste into profit—are you ready?",
+   "Recycled PE could cut your bag material costs dramatically."
+  ],
+  "story": "Key findings from the Algeria rPE report are distilled into three actionable takeaways for bulk‑bag producers.",
+  "format": "Talking‑head segment with bullet‑point graphics and a map overlay.",
+  "evidence": [
+   {
+    "id": "E32",
+    "source": "google_news",
+    "title": "Algeria Recycled Polyethylene (rPE) - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVB5eW96ZVlOVTlMb3FJRjVrZVBLdzQ1UDZielVhRnQ5M3JUMFVacExYcEIzTjgwMW1XR2NkZXl4Qmt0V3VYSU9lajRBd1MtSWV2N2dBdkZ2UHlMUTRXT3hDUTNQNHJJRFhkNmwtN0xjTmxSbm1qMlR1azdvLS1RaVJxa0dUX28xMERZQVNDZ2U0bUwwSXR1bDQyQVl2ajBVWWJibm5DbkRtQUFXbkZnVDFOWHI?oc=5",
+    "date": "2026-12-31",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 4,
+   "hook": 5,
+   "original": 4,
+   "evidence": 3,
+   "fit": 4
+  },
+  "editor_note": "Niche regional market with no view data and no clear fact.",
+  "reason": "below 7: relevance 4, hook 5, original 4, evidence 3, fit 4"
+ },
+ {
+  "title": "What a Plastic Brush Factory Teaches About Faster Injection Molding",
+  "angle": "Draw parallels between the ultra‑high‑speed brush production line and techniques to reduce injection‑mold cycle times.",
+  "why": "E9’s high‑speed brush factory video (12 k views) sparks curiosity about rapid plastic processes; linking it to molding offers practical tips for engineers.",
+  "audience": "Mold designers, production engineers, and plant managers seeking cycle‑time improvements.",
+  "hooks": [
+   "What can a brush factory teach you about molding?",
+   "Speed secrets from a 12‑second brush line!"
+  ],
+  "story": "A split‑screen comparison shows brush extrusion cooling versus mold cooling, highlighting transferable speed‑up strategies.",
+  "format": "Side‑by‑side footage with voiceover analysis and on‑screen timestamps.",
+  "evidence": [
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "🏭 Inside A High-Speed Plastic Brush Factory",
+    "url": "https://www.youtube.com/watch?v=Niiq2s269dk",
+    "date": "2026-12-08",
+    "metrics_verified": {
+     "viewCount": 12027,
+     "likeCount": 63,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 12027,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 5,
+   "hook": 6,
+   "original": 5,
+   "evidence": 5,
+   "fit": 6
+  },
+  "editor_note": "Moderate interest, but comparison is weak and no fact fit.",
+  "reason": "below 7: relevance 5, hook 6, original 5, evidence 5, fit 6"
+ },
+ {
+  "title": "Industrial Plastic Mats: The Unsung Safety Heroes",
+  "angle": "Highlight the role of factory‑made plastic mats in preventing workplace accidents and extending equipment life.",
+  "why": "Recent videos (E6, E14) on plastic‑mat manufacturing indicate audience interest; emphasizing safety relevance adds immediate value for industrial users.",
+  "audience": "Safety officers, plant managers, and procurement teams responsible for floor safety solutions.",
+  "hooks": [
+   "Those floor mats you ignore could save a life!",
+   "See how they’re made in under a minute!"
+  ],
+  "story": "We tour the mat production line, then overlay real‑world safety stats showing reduced slip incidents where mats are used.",
+  "format": "Quick factory tour with animated safety icons and brief interview snippets.",
+  "evidence": [
+   {
+    "id": "E6",
+    "source": "youtube",
+    "title": "🏭 How Industrial Plastic Mats Are Manufactured #shorts",
+    "url": "https://www.youtube.com/watch?v=q51T4pvPwF0",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "viewCount": 15588,
+     "likeCount": 48,
+     "commentCount": 0
+    }
+   },
+   {
+    "id": "E14",
+    "source": "youtube",
+    "title": "🏭 How Plastic Mats Are Made in a Factory #shorts",
+    "url": "https://www.youtube.com/watch?v=piiSNMgzkaM",
+    "date": "2026-12-27",
+    "metrics_verified": {
+     "viewCount": 3903,
+     "likeCount": 9,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 19491,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 6,
+   "evidence": 7,
+   "fit": 8
+  },
+  "editor_note": "Strong safety angle and good view numbers, yet no applicable fact.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Bendy Straw Blueprint: From Pellet to Twist",
+  "angle": "Break down the co‑extrusion process that gives bendy straws their flexibility without breaking.",
+  "why": "E11’s “How Bendy Straws Are Made” video (8 k views) shows clear interest in everyday plastic items; a focused technical dive adds depth for product developers.",
+  "audience": "Product developers, material scientists, and curious consumers interested in everyday polymer applications.",
+  "hooks": [
+   "Ever wondered why a straw bends but doesn’t break?",
+   "The secret is in the melt!"
+  ],
+  "story": "Starting with polymer pellets, we follow the co‑extrusion, cooling, and cutting steps that produce the iconic flexible straw.",
+  "format": "Stop‑motion animation of each production stage with concise voiceover explanations.",
+  "evidence": [
+   {
+    "id": "E11",
+    "source": "youtube",
+    "title": "🥤 How Bendy Straws Are Made In High-Speed Factories",
+    "url": "https://www.youtube.com/watch?v=u52f_lye85E",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "viewCount": 8101,
+     "likeCount": 36
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 8101,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 5,
+   "evidence": 6,
+   "fit": 7
+  },
+  "editor_note": "Decent interest in bendy straws, but no relevant fact in list.",
+  "reason": "below 7: relevance 6, original 5, evidence 6"
+ },
+ {
+  "title": "Wind vs. Weight: Can a 1‑Ton Bulk Bag Survive a Storm?",
+  "angle": "Combine engineering insights on wind resistance (E19) with a real‑world drop and wind test of an FIBC bulk bag.",
+  "why": "E19’s discussion on the weight needed to resist high winds is timely for outdoor storage; testing a bulk bag provides a tangible demonstration for logistics professionals.",
+  "audience": "Logistics coordinators, warehouse managers, and engineers designing outdoor bulk‑bag storage solutions.",
+  "hooks": [
+   "Can a 1‑ton bag survive a hurricane?",
+   "We put it to the ultimate wind test!"
+  ],
+  "story": "A bulk bag is subjected to simulated wind forces while measuring deformation and stability, then linked back to the physics of wind‑weight balance.",
+  "format": "On‑site test footage with slow‑motion wind simulation and expert commentary.",
+  "evidence": [
+   {
+    "id": "E19",
+    "source": "stackexchange:engineering",
+    "title": "How heavy must something be to not blow away in high winds?",
+    "url": "https://engineering.stackexchange.com/questions/66134/how-heavy-must-something-be-to-not-blow-away-in-high-winds",
+    "date": "2026-10-26",
+    "metrics_verified": {
+     "views": 1239,
+     "score": 6,
+     "answers": 2
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "stackexchange:engineering"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 9,
+   "original": 8,
+   "evidence": 4,
+   "fit": 6
+  },
+  "editor_note": "Compelling hook and relevance to bags, but no supporting fact.",
+  "reason": "below 7: evidence 4, fit 6"
+ },
+ {
+  "title": "Turning Off‑Spec Pellets into a Fruit Basket: Upcycling on the Shop Floor",
+  "angle": "Show how off‑spec polymer pellets can be up‑cycled into decorative items, turning waste into value.",
+  "why": "E12’s “From Plastic Pellets to a Beautiful Fruit Basket” video demonstrates creative molding; presenting this as a waste‑reduction tactic resonates with sustainability goals.",
+  "audience": "Plant managers, sustainability officers, and small‑batch manufacturers looking for innovative uses of excess material.",
+  "hooks": [
+   "Turn waste pellets into a beautiful fruit basket!",
+   "Upcycling your off‑spec resin is easier than you think!"
+  ],
+  "story": "We follow the molding of a fruit basket from off‑spec pellets, then discuss how similar up‑cycling can be applied to other product lines.",
+  "format": "Timelapse of the molding process combined with on‑screen tips for material reuse.",
+  "evidence": [
+   {
+    "id": "E12",
+    "source": "youtube",
+    "title": "From Plastic Pellets to a Beautiful Fruit Basket! Amazing Manufacturing Process!",
+    "url": "https://www.youtube.com/watch?v=5jde3e2wMkg",
+    "date": "2026-12-26",
+    "metrics_verified": {
+     "viewCount": 5760,
+     "likeCount": 54,
+     "commentCount": 0
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 5760,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "cpf",
+  "marks": {
+   "relevance": 5,
+   "hook": 6,
+   "original": 5,
+   "evidence": 5,
+   "fit": 6
+  },
+  "editor_note": "Shows upcycling of off‑spec pellets and aligns with regrind fact.",
+  "reason": "below 7: relevance 5, hook 6, original 5, evidence 5, fit 6"
+ }
+]

@@ -1,7 +1,7 @@
 {
  "brand": "cpf",
- "version": 1,
- "date": "2026-12-30",
+ "version": 2,
+ "date": "2026-12-31",
  "fixed": [
   "Answer real buyer questions with useful, accurate industry information; professional narration; industrial music.",
   "Show resin, products and processes clearly; never invent prices, specs or certifications."
@@ -12,19 +12,25 @@
    "rule": "Format proven in the niche: The Transformation Series: 'How [Material] is Recycled into [Product]' or 'How [Product] is Made'. Target length: 44-60 seconds. (CanPolymer can create a series titled 'How PE Waste is Recycled into Industrial Granules' or 'How Polypropylene Pellets are Made'.)",
    "evidence": "AI ESTIMATE from titles + measured numbers; cites 2 top videos",
    "added": "2026-12-30",
-   "confirmed": "2026-12-30"
+   "confirmed": "2026-12-31"
   },
   {
    "kind": "format",
    "rule": "Format proven in the niche: The Color-Specific Pellet Series: 'Recycling Waste [Material] to Make [Color] Pellets'. Target length: Under 60 seconds. (CanPolymer can produce a series such as 'Recycling Waste PP to Make Blue Pellets' or 'Recycling Waste Polyethylene to Make Black Pellets'.)",
    "evidence": "AI ESTIMATE from titles + measured numbers; cites 2 top videos",
    "added": "2026-12-30",
-   "confirmed": "2026-12-30"
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise visual towards 10+: 8.5/10 on our last 2 videos; raise contrast, fill the frame and never hold a still or black picture for long.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
   }
  ],
  "changes": [
-  "added: Format proven in the niche: The Transformation Series: 'How [Material] is Recycled into [Product]' or 'How [Product] is Made'. Target length: 44-60 seconds. (CanPolymer can create a series titled 'How PE Waste is Recycled into Industrial Granules' or 'How Polypropylene Pellets are Made'.) (because AI ESTIMATE from titles + measured numbers; cites 2 top videos)",
-  "added: Format proven in the niche: The Color-Specific Pellet Series: 'Recycling Waste [Material] to Make [Color] Pellets'. Target length: Under 60 seconds. (CanPolymer can produce a series such as 'Recycling Waste PP to Make Blue Pellets' or 'Recycling Waste Polyethylene to Make Black Pellets'.) (because AI ESTIMATE from titles + measured numbers; cites 2 top videos)"
+  "added: Raise visual towards 10+: 8.5/10 on our last 2 videos; raise contrast, fill the frame and never hold a still or black picture for long. (because worker/learning/av.py scores)"
  ],
- "reason": "daily learning 2026-12-30"
+ "reason": "daily learning 2026-12-31"
 }

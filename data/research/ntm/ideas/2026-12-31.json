@@ -1,0 +1,396 @@
+[
+ {
+  "title": "3 Eye‑Contact Tricks That Reveal Lies Instantly",
+  "angle": "Show viewers three specific eye‑contact cues that expose deception, tying dark‑psychology research to everyday interactions.",
+  "why": "E3 has 2.06 M views in under two weeks, showing massive interest in eye‑contact tricks; E9 adds additional curiosity about decoding eyes.",
+  "audience": "Anyone who wants to spot lies—dating users, job interviewees, and everyday social observers.",
+  "hooks": [
+   "Watch this. Your eyes are betraying you.",
+   "Three quick looks that catch liars every time."
+  ],
+  "story": "A rapid‑cut demo of three eye‑contact signals with actors, each explained in 3‑second bursts and backed by research.",
+  "format": "Reel with on‑screen text, voiceover, and split‑screen examples; each cue gets a 3‑second visual illustration.",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Don't Misuse These 5 Eye-Contact Tricks 👁️ #darkpsychology",
+    "url": "https://www.youtube.com/watch?v=AyDtDLdXayM",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 2063823,
+     "commentCount": 219
+    }
+   },
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "Decode Their Eyes 👀 | Psychology of Eye Contact",
+    "url": "https://www.youtube.com/watch?v=NVLj82opJio",
+    "date": "2026-12-17",
+    "metrics_verified": {
+     "viewCount": 762559,
+     "commentCount": 71
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2826382,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 9,
+   "original": 3,
+   "evidence": 9,
+   "fit": 3
+  },
+  "editor_note": "Promotes debunked eye‑contact lie cues, contradicting the lie‑cues fact.",
+  "reason": "below 7: original 3, fit 3"
+ },
+ {
+  "title": "5 Body Signals That Show Someone Secretly Likes You",
+  "angle": "Break down five subtle non‑verbal cues that indicate hidden attraction, using popular body‑language content as a springboard.",
+  "why": "E1 amassed 3.6 M views and E4 1 M views, proving audience appetite for decoding romantic body language.",
+  "audience": "People navigating dating and friendships who want to read hidden signals.",
+  "hooks": [
+   "Your crush is sending secret signals right now.",
+   "Spot the hidden signs before they disappear."
+  ],
+  "story": "Walk through five gestures—foot direction, mirroring, pupil dilation—illustrated with real‑life clips and graphic overlays.",
+  "format": "Live‑action footage with animated arrows and captions; each signal gets a 4‑second spotlight.",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "Your body language speaks before you do",
+    "url": "https://www.youtube.com/watch?v=eV5zM_4ZsW4",
+    "date": "2026-12-08",
+    "metrics_verified": {
+     "viewCount": 3604286,
+     "likeCount": 74034,
+     "commentCount": 1682
+    }
+   },
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "Do they secretly like you? #psychologyfacts #relationshipadvice",
+    "url": "https://www.youtube.com/watch?v=kY4694m8Bz0",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "viewCount": 1009230,
+     "likeCount": 25599,
+     "commentCount": 500
+    }
+   },
+   {
+    "id": "E8",
+    "source": "youtube",
+    "title": "5 Bahasa Tubuh yang Bisa Membongkar Pikiran Seseorang! 🧠",
+    "url": "https://www.youtube.com/watch?v=QsYshJ9dAvc",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "viewCount": 1014656,
+     "likeCount": 14264,
+     "commentCount": 41
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 5628172,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "ntm",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 3,
+   "evidence": 9,
+   "fit": 4
+  },
+  "editor_note": "Relies on unverified body cues and exceeds one‑effect format.",
+  "reason": "below 7: original 3, fit 4"
+ },
+ {
+  "title": "2‑Minute COPE Code Police Use to Predict Attacks",
+  "angle": "Introduce the four‑letter COPE trick that law enforcement uses to anticipate aggression, presenting it as a quick self‑defense tool.",
+  "why": "E6 garnered 828 k views, indicating strong interest in safety hacks and covert detection methods.",
+  "audience": "Self‑defense enthusiasts, commuters, and anyone concerned about personal safety.",
+  "hooks": [
+   "Police have a 4‑letter word to stop violence.",
+   "Learn the COPE code in 60 seconds."
+  ],
+  "story": "Explain each COPE letter with a concise scenario, then show how viewers can apply it in daily life.",
+  "format": "Whiteboard animation with bold lettering and voiceover; each letter receives a 30‑second deep‑dive.",
+  "evidence": [
+   {
+    "id": "E6",
+    "source": "youtube",
+    "title": "Cops Spot Attacks Seconds Early Using This 4-Letter Trick (COPE) 🔥",
+    "url": "https://www.youtube.com/watch?v=RrLo3_vbdWU",
+    "date": "2026-12-18",
+    "metrics_verified": {
+     "viewCount": 828639,
+     "commentCount": 842
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 828639,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 5,
+   "evidence": 7,
+   "fit": 2
+  },
+  "editor_note": "Lacks a single psychological effect and mismatches the format.",
+  "reason": "below 7: original 5, fit 2"
+ },
+ {
+  "title": "7 Ways Gaslighting Hijacks Your Memory (Backed by Science)",
+  "angle": "Break down seven specific gaslighting techniques that rewrite personal memories, using recent Wikipedia traffic as validation.",
+  "why": "E24 saw 5.4 k pageviews in the last week, showing a surge in public interest in gaslighting mechanisms.",
+  "audience": "Victims of emotional abuse, mental‑health advocates, and anyone wanting to protect their perception.",
+  "hooks": [
+   "Gaslighters rewrite your past in minutes.",
+   "Seven sneaky tricks they use to erase your truth."
+  ],
+  "story": "Each technique is illustrated with a short dramatization and a caption explaining the psychological effect.",
+  "format": "Kinetic‑typography video with voiceover; each trick occupies ~6 seconds, totaling a 45‑second reel.",
+  "evidence": [
+   {
+    "id": "E24",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Gaslighting",
+    "url": "https://en.wikipedia.org/wiki/Gaslighting",
+    "date": "2026-12-30",
+    "metrics_verified": {
+     "views_last_7_days": 5418,
+     "daily_avg_before": 835
+    }
+   },
+   {
+    "id": "E34",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Deception",
+    "url": "https://en.wikipedia.org/wiki/Deception",
+    "date": "2026-12-30",
+    "metrics_verified": {
+     "views_last_7_days": 1097,
+     "daily_avg_before": 169
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 4,
+   "evidence": 4,
+   "fit": 5
+  },
+  "editor_note": "Evidence weak and over‑packs techniques beyond one core effect.",
+  "reason": "below 7: original 4, evidence 4, fit 5"
+ },
+ {
+  "title": "3 Numbers That Predict When a Partner Will Use DARVO",
+  "angle": "Use three statistically‑backed indicators to help viewers spot the DARVO (Denial, Attack, Reverse Victim‑Offender) cycle before it escalates.",
+  "why": "E40 recorded 13.5 k pageviews, the highest among the listed Wikipedia topics, confirming strong current curiosity about DARVO.",
+  "audience": "People in romantic or familial relationships seeking early warning signs of manipulation.",
+  "hooks": [
+   "DARVO isn’t random—spot it before it hits.",
+   "Three stats that expose the victim‑blamer cycle."
+  ],
+  "story": "Present each number with a quick graphic, a brief explanation, and a real‑life example of DARVO in action.",
+  "format": "Infographic animation with narrated bullet points; each indicator gets a 7‑second visual.",
+  "evidence": [
+   {
+    "id": "E40",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: DARVO",
+    "url": "https://en.wikipedia.org/wiki/DARVO",
+    "date": "2026-12-30",
+    "metrics_verified": {
+     "views_last_7_days": 13497,
+     "daily_avg_before": 1804
+    }
+   },
+   {
+    "id": "E44",
+    "source": "google_news",
+    "title": "What Makes People Stay in Unhappy Relationships? - VICE",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUXBkanBQWE5jWXJ2bDkzWVdEazRaMVFaUlA2X3BYTE9Cajk1VXZMODBIZENZVVVPcENvM1VOV3lQdzBTRThpaENBWm5WdTgzX1N5blhtZy1IbUlzU1FIWGNzVWg1U2luN0xscFM5ZVM3c3pMYTc1R2hVZ1BNQmVMbmVFMGNzRE1ET0xUNkY4YXZvYVp3S1k4ZzY5angzZ1FaUkdiY3ltNFhLaEtEN3Judg?oc=5",
+    "date": "2026-12-30",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news",
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "ntm",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 6,
+   "evidence": 6,
+   "fit": 4
+  },
+  "editor_note": "Claims predictive stats for DARVO not supported by any checked fact.",
+  "reason": "below 7: original 6, evidence 6, fit 4"
+ },
+ {
+  "title": "5 Quick Counter‑Moves When Someone Tries to Manipulate You",
+  "angle": "Offer five immediate psychological defenses against everyday manipulators, merging insult‑reply tactics with confidence‑building tips.",
+  "why": "E7’s 856 k views show appetite for response strategies; E15’s confidence rules add authority, while E31’s manipulation pageviews (1.3 k) confirm relevance.",
+  "audience": "General Instagram audience wanting practical self‑defense tools for social interactions.",
+  "hooks": [
+   "They think they can control you—prove them wrong.",
+   "Five instant defenses against everyday manipulators."
+  ],
+  "story": "Role‑play each manipulation scenario, then demonstrate the counter‑move with on‑screen captions.",
+  "format": "Split‑screen role‑play with text overlays; each move is 5 seconds long.",
+  "evidence": [
+   {
+    "id": "E7",
+    "source": "youtube",
+    "title": "Psychology Of Insult Reply #aura #psychology #motivation",
+    "url": "https://www.youtube.com/watch?v=0UCxa96xCpA",
+    "date": "2026-12-16",
+    "metrics_verified": {
+     "viewCount": 856764,
+     "likeCount": 26690,
+     "commentCount": 5541
+    }
+   },
+   {
+    "id": "E15",
+    "source": "youtube",
+    "title": "5 Rules To Build Unshakable Confidence. 💀",
+    "url": "https://www.youtube.com/watch?v=lLJ59GQbDT8",
+    "date": "2026-12-15",
+    "metrics_verified": {
+     "viewCount": 514195,
+     "likeCount": 29375,
+     "commentCount": 480
+    }
+   },
+   {
+    "id": "E31",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Manipulation (psychology)",
+    "url": "https://en.wikipedia.org/wiki/Manipulation_(psychology)",
+    "date": "2026-12-30",
+    "metrics_verified": {
+     "views_last_7_days": 2678,
+     "daily_avg_before": 402
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 1370959,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "ntm",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 5,
+   "evidence": 8,
+   "fit": 4
+  },
+  "editor_note": "Presents multiple tactics, not a single psychological effect.",
+  "reason": "below 7: original 5, fit 4"
+ },
+ {
+  "title": "2 Surprising Ways High Self‑Esteem Fuels Jealousy in Men",
+  "angle": "Summarize recent research showing that high self‑esteem can paradoxically increase jealousy in low‑power men, offering a nuanced view of confidence.",
+  "why": "E48’s recent news article highlights fresh findings; linking it to E41’s narcissism coverage adds contextual depth.",
+  "audience": "Couples and individuals interested in relationship dynamics and personal growth.",
+  "hooks": [
+   "Confidence can backfire in love.",
+   "Discover why proud guys get jealous fast."
+  ],
+  "story": "Explain the study’s key result, illustrate with a relatable couple scene, and give a practical tip for managing jealousy.",
+  "format": "Voiceover with animated chart excerpts and short live‑action reenactment.",
+  "evidence": [
+   {
+    "id": "E48",
+    "source": "google_news",
+    "title": "High self-esteem may offset jealousy in low-power men, but psychology research points to a catch for their partners - Ps",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSHNHbEhkckFjd2hJS0piWDgzazBBOEhXc1NNWmlUY19uZzdCMFk1TFQyVWRGZXdpcmRSYVlqaG9kbWNRVUowd1pSQWVrTWl4ZWdrUFZlNVdvZklTQ2MwUmk3UzBhSHVDMWFyZ2pyMGg5MnVJbVMtU0g4bDV6b2J0MExHN2FPUkFwOTJaVGdrOUpmQURtOGxZakd0b21wUjRRSGJBaWZmSGpCeWdQNTdkSmtDYXJUWUlzWG04bWVqWFpBRVBWUmxDcl8wYjNEV1NRcnQtc3Rn?oc=5",
+    "date": "2026-12-26",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E41",
+    "source": "google_news",
+    "title": "Narcissism predicts scorekeeping most strongly in our closest relationships, new psychology research finds - PsyPost",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPenZvMi1MWmpTeXlZWEVZazA5YUhKbmh5RzNkY3RZbi1YRVlzX3pBSTQ0YklVYkVma1UwbkhLSnZwaExJT2NuNHBnZFdCSTVhb2FBc3ZxMTRHUF80d3k2OFltekMyTlJMT2Zwa3BCSW8zM21lR3JJNTBNVjNfMzZ5QVZ2RHEzRDVCcnpRUnJVMTU?oc=5",
+    "date": "2026-12-28",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2026-12-31",
+  "page": "ntm",
+  "marks": {
+   "relevance": 6,
+   "hook": 7,
+   "original": 7,
+   "evidence": 5,
+   "fit": 5
+  },
+  "editor_note": "Findings not in checked facts and lack supporting evidence.",
+  "reason": "below 7: relevance 6, evidence 5, fit 5"
+ }
+]

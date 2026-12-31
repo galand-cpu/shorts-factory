@@ -1,0 +1,70 @@
+{
+ "brand": "orbit",
+ "version": 1,
+ "date": "2026-12-31",
+ "fixed": [
+  "Original 3D kids show for ages 3-10 with the fixed crew; every character keeps their own voice and look (crew bible).",
+  "One TRUE simple fact per episode; gentle and funny; YouTube Made for Kids rules; nothing scary or unsafe to copy."
+ ],
+ "learned": [
+  {
+   "kind": "length",
+   "rule": "Aim for about 22 s: the niche's top short videos have a median of 22 s, ours 503 s.",
+   "evidence": "22 top videos up to 3 min vs our last 2 measured videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "title",
+   "rule": "More often put a number in the title: 21% of the niche's top videos do, 0% of ours.",
+   "evidence": "62 top videos vs our last 7 titles",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The 15-25 Second Micro-Lesson (Create 15-25 second clips that teach exactly one simple concept (e.g., a single color, a single letter, or one animal sound) using our original characters. Focus on immediate visual clarity and a single, clear takeaway to maximize short-form engagement.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 4 top videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The 'Learn [Concept]' Direct Title (Structure titles to explicitly state the educational value using the pattern 'Learn [Specific Skill/Concept] for [Target Age/Group]'. Avoid vague titles; instead, promise a specific, easy-to-digest lesson in the first 3-4 words.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 4 top videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "URGENT - fix pacing: 4/10 on our last 2 videos is under the 7/10 minimum; give every line its own new picture and change the shot or camera at least every 2-3 seconds.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise hook towards 10+: 7.5/10 on our last 2 videos; open with a sharper first line about the viewer.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise the script towards 10+: 7.5/10 on our last 2 videos; the editor's lowest mark decides it - fix that mark first: a sharper hook, one clear surprising idea, a real turn and an ending people reply to.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  }
+ ],
+ "changes": [
+  "added: Aim for about 22 s: the niche's top short videos have a median of 22 s, ours 503 s. (because 22 top videos up to 3 min vs our last 2 measured videos)",
+  "added: More often put a number in the title: 21% of the niche's top videos do, 0% of ours. (because 62 top videos vs our last 7 titles)",
+  "added: Format proven in the niche: The 15-25 Second Micro-Lesson (Create 15-25 second clips that teach exactly one simple concept (e.g., a single color, a single letter, or one animal sound) using our original characters. Focus on immediate visual clarity and a single, clear takeaway to maximize short-form engagement.) (because AI ESTIMATE from titles + measured numbers; cites 4 top videos)",
+  "added: Format proven in the niche: The 'Learn [Concept]' Direct Title (Structure titles to explicitly state the educational value using the pattern 'Learn [Specific Skill/Concept] for [Target Age/Group]'. Avoid vague titles; instead, promise a specific, easy-to-digest lesson in the first 3-4 words.) (because AI ESTIMATE from titles + measured numbers; cites 4 top videos)",
+  "added: URGENT - fix pacing: 4/10 on our last 2 videos is under the 7/10 minimum; give every line its own new picture and change the shot or camera at least every 2-3 seconds. (because worker/learning/av.py scores)",
+  "added: Raise hook towards 10+: 7.5/10 on our last 2 videos; open with a sharper first line about the viewer. (because worker/learning/av.py scores)",
+  "added: Raise the script towards 10+: 7.5/10 on our last 2 videos; the editor's lowest mark decides it - fix that mark first: a sharper hook, one clear surprising idea, a real turn and an ending people reply to. (because worker/learning/av.py scores)"
+ ],
+ "reason": "daily learning 2026-12-31"
+}

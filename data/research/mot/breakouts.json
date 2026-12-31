@@ -1,58 +1,63 @@
 {
- "date": "2026-12-28",
- "refreshed": "2026-12-30",
+ "date": "2026-12-31",
+ "refreshed": "2026-12-31",
  "threshold": 1000000,
- "next_query": 3,
+ "next_query": 0,
  "measured": [
-  "63 top videos (median 13,161,041); compared with 12 under 1M from the same searches",
-  "length: median 46 s on 1M+ videos; 42 of 63 are 60 s or shorter (under 1M: median 131 s)",
-  "a number in the title: 6% of 1M+ vs 58% under 1M",
-  "a question in the title: 6% of 1M+ vs 0% under 1M",
-  "\"you/your\" in the title: 17% of 1M+ vs 8% under 1M",
-  "the title starts with \"why/how\": 0% of 1M+ vs 8% under 1M",
-  "a word in CAPITALS: 6% of 1M+ vs 50% under 1M",
-  "title words: median 9 on 1M+ vs 9 under 1M",
-  "SERIES: Simply Animated has 5 million-view videos in the library (a repeatable format), e.g. Discipline Doesn't Negotiate | Work smart over hard | Make it happen, prove it to yourself",
-  "SERIES: MindFrame Animation  has 4 million-view videos in the library (a repeatable format), e.g. Motivation vs Discipline vs Obsession: 365 Days on One Bar🩸  | Motivation vs Discipline vs Obsession vs Anger: The Mine 🩸 # | He Wasn't Better. He Just Started Again."
+  "80 top videos (median 14,885,930); compared with 34 under 1M from the same searches",
+  "length: median 42 s on 1M+ videos; 61 of 80 are 60 s or shorter (under 1M: median 90 s)",
+  "a number in the title: 6% of 1M+ vs 32% under 1M",
+  "a question in the title: 9% of 1M+ vs 3% under 1M",
+  "\"you/your\" in the title: 21% of 1M+ vs 18% under 1M",
+  "the title starts with \"why/how\": 1% of 1M+ vs 9% under 1M",
+  "a word in CAPITALS: 6% of 1M+ vs 26% under 1M",
+  "title words: median 9 on 1M+ vs 10 under 1M",
+  "SERIES: Simply Animated has 6 million-view videos in the library (a repeatable format), e.g. Don't Follow the Crowd | Discipline Doesn't Negotiate | Work smart over hard",
+  "SERIES: MindFrame Animation  has 4 million-view videos in the library (a repeatable format), e.g. Motivation vs Discipline vs Obsession: 365 Days on One Bar🩸  | Motivation vs Discipline vs Obsession vs Anger: The Mine 🩸 # | He Wasn't Better. He Just Started Again.",
+  "SERIES: Red Band Films has 4 million-view videos in the library (a repeatable format), e.g. Fake Friend vs Real Friend: Who Falls With You? #motivation  | Everyone Starts at Day 1 🧗#motivation #discipline #animation | A Boss Rides. A Leader Pulls. 💎 #motivation #discipline #ani"
  ],
  "recipes": [
   {
-   "format": "The Conceptual Comparison Series. Structure: A comparison of three or more abstract virtues or states. Length: 30-60 seconds. Title pattern: [Concept A] vs [Concept B] vs [Concept C].",
-   "why": "High-view videos frequently use a 'vs' structure to compare multiple abstract concepts like motivation, discipline, and obsession.",
-   "apply": "Create a series for Unstoppable Steps titled 'Resilience vs Consistency vs Discipline' using stick figures to demonstrate how each concept handles a specific challenge.",
+   "format": "A 30–60 second single-scene stick-film that sets up one contrast (easy vs hard, wait vs start, follow vs lead) and ends on the consequence. The title is a short statement under 10 words with no digits, no all-caps words, and does not open with why/how.",
+   "why": "Among the 80 million-view videos, 61 of 80 are 60 seconds or shorter (median 42 s), while under-1M videos median 90 s. Million-view titles use numbers in only 6% of cases (vs 32% under 1M), all-caps words in only 6% (vs 26%), and open with why/how in only 1% (vs 9%).",
+   "apply": "Unstoppable Steps releases a 45-second wordless stick-film where one figure climbs a steep path while another rests at the bottom, then the storm comes. Title: 'The Steep Path Holds. The Flat Path Washed Away.' No digits, no all-caps, no why/how opening.",
    "evidence": [
-    "https://www.youtube.com/watch?v=iFmr4i2EAB4",
-    "https://www.youtube.com/watch?v=NO1dkOTUp8Y"
+    "https://www.youtube.com/watch?v=87qHBPt6mJ4",
+    "https://www.youtube.com/watch?v=i5G0qYx9_kY",
+    "https://www.youtube.com/watch?v=jL9-mTsGsJE"
    ],
    "label": "AI ESTIMATE from titles + measured numbers"
   },
   {
-   "format": "The Dual-Statement Maxim. Structure: Two short, punchy, related truths or a command followed by a consequence. Length: Under 60 seconds. Title pattern: [Short Statement] | [Impactful Truth].",
-   "why": "Many million-view videos use very short durations (median 46s) and titles that combine two distinct, impactful phrases.",
-   "apply": "Produce a short stick-figure film with the title 'Stay Consistent | Results Take Time' to illustrate the value of persistence.",
+   "format": "A short stick-film (under 60 s) whose title speaks directly to the viewer with you/your and frames a personal choice or cost. The film shows one stick character facing a decision that only they can make.",
+   "why": "You/your appears in 21% of million-view titles versus 18% of under-1M titles, and the million-view set is heavily short-form (median 42 s; 61 of 80 at 60 s or shorter).",
+   "apply": "Unstoppable Steps makes a 38-second film in which a stick figure holds a key but hesitates at a door. Title: 'Only You Can Turn This Key.' Uses you/your, stays under 60 s, and avoids numbers and all-caps.",
    "evidence": [
-    "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
-    "https://www.youtube.com/watch?v=i5G0qYx9_kY"
-   ],
-   "label": "AI ESTIMATE from titles + measured numbers"
-  },
-  {
-   "format": "The Archetype Duel. Structure: A direct comparison between two specific types of people or behaviors. Length: Under 60 seconds. Title pattern: [Archetype A] vs [Archetype B].",
-   "why": "Successful videos use the 'vs' format to pit two distinct personas or life paths against each other.",
-   "apply": "Use stick figures to show the different outcomes for an 'Overthinker vs Doer' when faced with a new task.",
-   "evidence": [
-    "https://www.youtube.com/watch?v=jpj3u8o8pv0",
+    "https://www.youtube.com/watch?v=wZlbVtOumi8",
+    "https://www.youtube.com/watch?v=ZQUp7KUFhRg",
     "https://www.youtube.com/watch?v=jrdV4d0hoes"
    ],
    "label": "AI ESTIMATE from titles + measured numbers"
   },
   {
-   "format": "The Outcome Question. Structure: A title that poses a question regarding a character's choice or the result of a scenario. Length: Under 60 seconds. Title pattern: [Question about outcome or identity]?",
-   "why": "A percentage of million-view videos use questions to create curiosity about the resolution of a scenario.",
-   "apply": "Show a stick figure facing a difficult choice and use the title 'Who reaches the goal first?' to drive engagement.",
+   "format": "A recurring series episode comparing two approaches or mindsets (X vs Y) in 30–60 s, using the same two stick characters or visual setup each time so viewers recognize the format. Title names the two sides without digits or all-caps.",
+   "why": "Simply Animated, MindFrame Animation, and Red Band Films each have 4–6 million-view videos built on repeatable comparison structures (e.g., Motivation vs Discipline vs Obsession; Fake Friend vs Real Friend; A Boss Rides. A Leader Pulls.), showing the format scales across a library.",
+   "apply": "Unstoppable Steps launches 'Step vs Step' with two recurring stick figures: one who acts today and one who waits. First episode: 'Starts Today vs Starts Monday.' Later episodes swap the pair (Discipline vs Mood, Consistency vs Intensity) while keeping the same characters and length.",
    "evidence": [
-    "https://www.youtube.com/watch?v=oKhoUx_J-KQ",
-    "https://www.youtube.com/watch?v=wZlbVtOumi8"
+    "https://www.youtube.com/watch?v=iFmr4i2EAB4",
+    "https://www.youtube.com/watch?v=E7hBszBrfJM",
+    "https://www.youtube.com/watch?v=2Z4zImrreL8"
+   ],
+   "label": "AI ESTIMATE from titles + measured numbers"
+  },
+  {
+   "format": "A very short film (5–60 s) whose title is a cause-and-effect metaphor about character or results, with no digits, no all-caps words, and no why/how opening. The stick-film illustrates the metaphor silently.",
+   "why": "Top-viewed examples include 51 s, 41 s, and 5 s videos with metaphorical statement titles (Comfort Grows Weak Roots; They All Walked Over Him...; Same Class, Same Age, Different Destinies.), and the broader data shows million-view titles avoid numbers (6%), all-caps (6%), and why/how starts (1%).",
+   "apply": "Unstoppable Steps produces a 22-second film where a stick figure waters a small plant while another ignores theirs; a storm hits. Title: 'Watered Roots Hold. Dry Roots Break.' Original metaphor, no digits, no all-caps, no why/how.",
+   "evidence": [
+    "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
+    "https://www.youtube.com/watch?v=06RKl8vjdhk",
+    "https://www.youtube.com/watch?v=_gygRLgkpIQ"
    ],
    "label": "AI ESTIMATE from titles + measured numbers"
   }
@@ -63,185 +68,185 @@
     "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
     "title": "Comfort Grows Weak Roots",
     "creator": "Never Draw Back",
-    "value": 70770322
+    "value": 71886562
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
+    "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+    "creator": "Blame Animation",
+    "value": 66760274
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=87qHBPt6mJ4",
+    "title": "Don't Follow the Crowd",
+    "creator": "Simply Animated",
+    "value": 66164402
    },
    {
     "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
     "title": "Discipline Doesn't Negotiate",
     "creator": "Simply Animated",
-    "value": 61617124
+    "value": 61744102
    },
    {
     "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
     "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
     "creator": "DeepThought Animation",
-    "value": 56627221
+    "value": 56634982
    },
    {
     "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
     "title": "Same Class, Same Age, Different Destinies.😳 #motivation #inspiration #explorepage #shortsfeed",
     "creator": "EllevnX ",
-    "value": 53784027
+    "value": 53784099
    },
    {
     "url": "https://www.youtube.com/watch?v=rjou6-OISP4",
     "title": "When artists stop being relatable  #shorts #funny #animations #art #rapper",
     "creator": "vfunkerv",
-    "value": 51224311
+    "value": 51247575
    },
    {
     "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
     "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
     "creator": "Mind Frame",
-    "value": 49058015
+    "value": 49284881
    },
    {
     "url": "https://www.youtube.com/watch?v=nZH-1mOFd-8",
     "title": "I Believe in Myself with Baby DB | D Billions Kids Songs",
     "creator": "D Billions",
-    "value": 42334876
+    "value": 42820232
    },
    {
     "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
     "title": "Be Kind For No Reason",
     "creator": "MandorixEditz",
-    "value": 39759901
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=jL9-mTsGsJE",
-    "title": "Work smart over hard",
-    "creator": "Simply Animated",
-    "value": 38600986
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=MBghiGJ6Gso",
-    "title": "Motivation vs Discipline vs Obsession: 365 Days on One Bar🩸 #animation #discipline #motivation",
-    "creator": "MindFrame Animation ",
-    "value": 36942668
+    "value": 40949198
    }
   ],
   "fastest_now": [
    {
-    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
-    "title": "Comfort Grows Weak Roots",
-    "creator": "Never Draw Back",
-    "value": 8846290
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
-    "title": "Everyone Was Smiling… Until One Mask Broke 🎭💔 #animation #shorts",
-    "creator": "Nobody told you this",
-    "value": 8698780
+    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
+    "title": "Every Failure Lifted Him Higher 🔥",
+    "creator": "Lafta",
+    "value": 1554653
    },
    {
     "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
     "title": "Be Kind For No Reason",
     "creator": "MandorixEditz",
-    "value": 5679986
+    "value": 1189297
    },
    {
-    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
-    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
-    "creator": "DeepThought Animation",
-    "value": 3331013
+    "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
+    "title": "Everyone Was Smiling… Until One Mask Broke 🎭💔 #animation #shorts",
+    "creator": "Nobody told you this",
+    "value": 1116345
    },
    {
-    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
-    "title": "Who are you smiling for? #shorts #motivation #animation #stickman",
-    "creator": "Alteron",
-    "value": 3317016
+    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
+    "title": "Comfort Grows Weak Roots",
+    "creator": "Never Draw Back",
+    "value": 1116240
    },
    {
-    "url": "https://www.youtube.com/watch?v=5eMe-rxFWL4",
-    "title": "Mom Holds Your Hand. Dad Holds...",
-    "creator": "Past Present Future Loop",
-    "value": 2980948
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
-    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
-    "creator": "Mind Frame",
-    "value": 2885766
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
-    "title": "Discipline Doesn't Negotiate",
-    "creator": "Simply Animated",
-    "value": 2800778
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
-    "title": "Every Failure Lifted Him Higher 🔥",
-    "creator": "Lafta",
-    "value": 2632208
+    "url": "https://www.youtube.com/watch?v=nZH-1mOFd-8",
+    "title": "I Believe in Myself with Baby DB | D Billions Kids Songs",
+    "creator": "D Billions",
+    "value": 485356
    },
    {
     "url": "https://www.youtube.com/watch?v=57SoAE4AjBE",
     "title": "You Can't Turn Your Own Key 🔑",
     "creator": "Lafta",
-    "value": 2297318
+    "value": 472028
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7y8h3HoLoYI",
+    "title": "#nevergiveup #motivation #comeback #success #shorts",
+    "creator": "Red Scarf Visuals",
+    "value": 308726
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KJgZsW-fDOQ",
+    "title": "Aarambh hai prachand|Viral teacher|Shalini Rajput|motivational#viral#viralvideo#short#video#short",
+    "creator": "Shalini Rajput Official",
+    "value": 263813
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 226866
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
+    "title": "Who are you smiling for? #shorts #motivation #animation #stickman",
+    "creator": "Alteron",
+    "value": 186986
    }
   ],
   "views_per_day": [
    {
+    "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
+    "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+    "creator": "Blame Animation",
+    "value": 16690068
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=eO_nExzT7Vc",
+    "title": "You Can’t Turn Your Own Key #motivation #discipline",
+    "creator": "Crownd Mentality",
+    "value": 9175295
+   },
+   {
     "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
     "title": "Comfort Grows Weak Roots",
     "creator": "Never Draw Back",
-    "value": 8846290
+    "value": 7987396
    },
    {
     "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
     "title": "Everyone Was Smiling… Until One Mask Broke 🎭💔 #animation #shorts",
     "creator": "Nobody told you this",
-    "value": 8698780
+    "value": 7182293
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=87qHBPt6mJ4",
+    "title": "Don't Follow the Crowd",
+    "creator": "Simply Animated",
+    "value": 5513700
    },
    {
     "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
     "title": "Be Kind For No Reason",
     "creator": "MandorixEditz",
-    "value": 5679986
+    "value": 5118650
    },
    {
-    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
-    "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
-    "creator": "DeepThought Animation",
-    "value": 3331013
+    "url": "https://www.youtube.com/watch?v=vwNZPPng43s",
+    "title": "They All Walked Over Him #motivation #mindset #boundaries #selfrespect #selfimprovement #shorts",
+    "creator": "Unbent Animated",
+    "value": 4656961
    },
    {
-    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
-    "title": "Who are you smiling for? #shorts #motivation #animation #stickman",
-    "creator": "Alteron",
-    "value": 3317016
+    "url": "https://www.youtube.com/watch?v=ChfgVSCWap8",
+    "title": "Comfort Grows Weak Roots #discipline #animation #motivation",
+    "creator": "Two Paths",
+    "value": 4212286
    },
    {
-    "url": "https://www.youtube.com/watch?v=5eMe-rxFWL4",
-    "title": "Mom Holds Your Hand. Dad Holds...",
-    "creator": "Past Present Future Loop",
-    "value": 2980948
+    "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
+    "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
+    "creator": "Stick Figure It Out",
+    "value": 4025116
    },
    {
-    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
-    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
-    "creator": "Mind Frame",
-    "value": 2885766
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
-    "title": "Discipline Doesn't Negotiate",
-    "creator": "Simply Animated",
-    "value": 2800778
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
-    "title": "Every Failure Lifted Him Higher 🔥",
-    "creator": "Lafta",
-    "value": 2632208
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=57SoAE4AjBE",
-    "title": "You Can't Turn Your Own Key 🔑",
-    "creator": "Lafta",
-    "value": 2297318
+    "url": "https://www.youtube.com/watch?v=kuUzUU8bfqc",
+    "title": "He Swore He'd Never Be Like His Dad. Then He Saw His Shadow.",
+    "creator": "SilentFrames",
+    "value": 3800216
    }
   ],
   "engagement": [
@@ -249,37 +254,31 @@
     "url": "https://www.youtube.com/watch?v=Io1ZL0rc2Ac",
     "title": "Brawl Stars x @ElectricCallboy - HYPERCHARGED (Damian Official Music Video)",
     "creator": "Brawl Stars",
-    "value": 0.1613
+    "value": 0.1612
    },
    {
     "url": "https://www.youtube.com/watch?v=F8zqVO8UqTM",
     "title": "[Animation] I’ll Start Tomorrow...",
     "creator": "SkyeWei",
-    "value": 0.0765
+    "value": 0.0764
    },
    {
-    "url": "https://www.youtube.com/watch?v=WRipbDa6fm4",
-    "title": "When Cartoons Explained Failure Better Than School Ever Did.",
-    "creator": "250K",
-    "value": 0.0467
+    "url": "https://www.youtube.com/watch?v=gJctVD_oMx4",
+    "title": "How to Trick Your Brain Into Liking Discipline",
+    "creator": "Psyphoria",
+    "value": 0.0414
    },
    {
-    "url": "https://www.youtube.com/watch?v=eioYulMp_5k",
-    "title": "Animated Short: Never Gonna Give You Up 丨Honkai: Star Rail",
-    "creator": "HoYoFair",
-    "value": 0.0425
+    "url": "https://www.youtube.com/watch?v=VDBncKw5v_o",
+    "title": "If You’re Ambitious but Lazy, Watch This Samurai Lesson (Kaizen Method to Success)",
+    "creator": "KODEN OBSCURE",
+    "value": 0.0406
    },
    {
     "url": "https://www.youtube.com/watch?v=TQPDSKH5YGM",
     "title": "Never give pizza to your Human",
     "creator": "codebruh",
     "value": 0.039
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=FT_ln0RZ5T8",
-    "title": "When Cartoon Characters Tried To tell Us Something...",
-    "creator": "Psychic Wisdom",
-    "value": 0.0351
    },
    {
     "url": "https://www.youtube.com/watch?v=8Sm0A1IQZNY",
@@ -304,130 +303,136 @@
     "title": "My submission for Jakeneutron JaxToy Animation Contest 🕺🐧#JaxToyXPPen #shorts",
     "creator": "MrFrosty",
     "value": 0.0297
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rjou6-OISP4",
+    "title": "When artists stop being relatable  #shorts #funny #animations #art #rapper",
+    "creator": "vfunkerv",
+    "value": 0.0292
    }
   ],
   "beats_audience_size": [
    {
-    "url": "https://www.youtube.com/watch?v=GzXwYbm_WxY",
-    "title": "Who do you want to be the last one standing?",
-    "creator": "Chuột Đồng",
-    "value": 4272.6
-   },
-   {
     "url": "https://www.youtube.com/watch?v=QO5hi2CY7hA",
     "title": "Done is better than perfect. #shorts",
     "creator": "Two Within",
-    "value": 3693.0
+    "value": 3659.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
+    "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
+    "creator": "Stick Figure It Out",
+    "value": 2477.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vwNZPPng43s",
+    "title": "They All Walked Over Him #motivation #mindset #boundaries #selfrespect #selfimprovement #shorts",
+    "creator": "Unbent Animated",
+    "value": 2432.7
    },
    {
     "url": "https://www.youtube.com/watch?v=A5bmUijGxFU",
     "title": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
     "creator": "SmartMind Studio",
-    "value": 2411.4
+    "value": 2395.2
    },
    {
     "url": "https://www.youtube.com/watch?v=WW1e8kfe15s",
     "title": "lessons most people learn too late. 🔥",
     "creator": "Stix Story",
-    "value": 2165.2
+    "value": 2165.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_cLMKQbcNd4",
+    "title": "Talent vs Obsession: Who Forges the Unbreakable Sword? ⚔️ #discipline #obsession #motivation",
+    "creator": "DisciplineAnimation",
+    "value": 1900.6
    },
    {
     "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
     "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
     "creator": "Mind Frame",
-    "value": 1865.3
+    "value": 1825.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
+    "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+    "creator": "Blame Animation",
+    "value": 1785.0
    },
    {
     "url": "https://www.youtube.com/watch?v=Hkh2dDCDxiQ",
     "title": "He Saved Everyone. Nobody Saved Him #motivation #shorts",
     "creator": "Wisdom Verse",
-    "value": 1640.5
+    "value": 1631.1
    },
    {
     "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
     "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
     "creator": "Dozen Sticks",
-    "value": 1508.6
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
-    "title": "Comfort Grows Weak Roots",
-    "creator": "Never Draw Back",
-    "value": 1268.3
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=7y8h3HoLoYI",
-    "title": "#nevergiveup #motivation #comeback #success #shorts",
-    "creator": "Red Scarf Visuals",
-    "value": 1249.8
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
-    "title": "Same Class, Same Age, Different Destinies.😳 #motivation #inspiration #explorepage #shortsfeed",
-    "creator": "EllevnX ",
-    "value": 1093.2
+    "value": 1508.8
    }
   ],
   "small_creators": [
    {
-    "url": "https://www.youtube.com/watch?v=GzXwYbm_WxY",
-    "title": "Who do you want to be the last one standing?",
-    "creator": "Chuột Đồng",
-    "value": 4272.6
-   },
-   {
     "url": "https://www.youtube.com/watch?v=QO5hi2CY7hA",
     "title": "Done is better than perfect. #shorts",
     "creator": "Two Within",
-    "value": 3693.0
+    "value": 3659.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
+    "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
+    "creator": "Stick Figure It Out",
+    "value": 2477.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vwNZPPng43s",
+    "title": "They All Walked Over Him #motivation #mindset #boundaries #selfrespect #selfimprovement #shorts",
+    "creator": "Unbent Animated",
+    "value": 2432.7
    },
    {
     "url": "https://www.youtube.com/watch?v=A5bmUijGxFU",
     "title": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
     "creator": "SmartMind Studio",
-    "value": 2411.4
+    "value": 2395.2
    },
    {
     "url": "https://www.youtube.com/watch?v=WW1e8kfe15s",
     "title": "lessons most people learn too late. 🔥",
     "creator": "Stix Story",
-    "value": 2165.2
+    "value": 2165.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_cLMKQbcNd4",
+    "title": "Talent vs Obsession: Who Forges the Unbreakable Sword? ⚔️ #discipline #obsession #motivation",
+    "creator": "DisciplineAnimation",
+    "value": 1900.6
    },
    {
     "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
     "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
     "creator": "Mind Frame",
-    "value": 1865.3
+    "value": 1825.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
+    "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+    "creator": "Blame Animation",
+    "value": 1785.0
    },
    {
     "url": "https://www.youtube.com/watch?v=Hkh2dDCDxiQ",
     "title": "He Saved Everyone. Nobody Saved Him #motivation #shorts",
     "creator": "Wisdom Verse",
-    "value": 1640.5
+    "value": 1631.1
    },
    {
     "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
     "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
     "creator": "Dozen Sticks",
-    "value": 1508.6
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
-    "title": "Comfort Grows Weak Roots",
-    "creator": "Never Draw Back",
-    "value": 1268.3
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=7y8h3HoLoYI",
-    "title": "#nevergiveup #motivation #comeback #success #shorts",
-    "creator": "Red Scarf Visuals",
-    "value": 1249.8
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
-    "title": "Same Class, Same Age, Different Destinies.😳 #motivation #inspiration #explorepage #shortsfeed",
-    "creator": "EllevnX ",
-    "value": 1093.2
+    "value": 1508.8
    }
   ]
  },
@@ -439,25 +444,87 @@
    "channel_id": "UCL_wW0SR8VFmaTkq3-xUdwQ",
    "date": "2026-12-22",
    "seconds": 51,
-   "views": 70770322,
-   "likes": 739580,
-   "comments": 1291,
+   "views": 71886562,
+   "likes": 751602,
+   "comments": 1320,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 70770322
+    },
+    {
+     "d": "2026-12-31",
+     "v": 71886562
     }
    ],
-   "subs": 55800,
+   "subs": 58900,
    "sig": {
-    "age_days": 8,
-    "views_per_day": 8846290,
-    "recent_per_day": null,
+    "age_days": 9,
+    "views_per_day": 7987396,
+    "recent_per_day": 1116240,
     "engagement": 0.0105,
-    "subs": 55800,
-    "views_per_sub": 1268.3
+    "subs": 58900,
+    "views_per_sub": 1220.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
+   "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+   "creator": "Blame Animation",
+   "channel_id": "UCMGOZsGk6klbmgGQNv_tCbg",
+   "date": "2026-12-27",
+   "seconds": 41,
+   "views": 66760274,
+   "likes": 553044,
+   "comments": 3254,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/_gygRLgkpIQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 66760274
+    }
+   ],
+   "subs": 37400,
+   "sig": {
+    "age_days": 4,
+    "views_per_day": 16690068,
+    "recent_per_day": null,
+    "engagement": 0.0083,
+    "subs": 37400,
+    "views_per_sub": 1785.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=87qHBPt6mJ4",
+   "title": "Don't Follow the Crowd",
+   "creator": "Simply Animated",
+   "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
+   "date": "2026-12-19",
+   "seconds": 43,
+   "views": 66164402,
+   "likes": 625484,
+   "comments": 3355,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/87qHBPt6mJ4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 66164402
+    }
+   ],
+   "subs": 707000,
+   "sig": {
+    "age_days": 12,
+    "views_per_day": 5513700,
+    "recent_per_day": null,
+    "engagement": 0.0095,
+    "subs": 707000,
+    "views_per_sub": 93.6
    }
   },
   {
@@ -467,26 +534,31 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-08",
    "seconds": 37,
-   "views": 61617124,
-   "likes": 904708,
-   "comments": 10077,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
+   "views": 61744102,
+   "likes": 905527,
+   "comments": 10098,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 61617124
+    },
+    {
+     "d": "2026-12-31",
+     "v": 61744102
     }
    ],
-   "subs": 702000,
+   "subs": 707000,
    "sig": {
-    "age_days": 22,
-    "views_per_day": 2800778,
-    "recent_per_day": null,
+    "age_days": 23,
+    "views_per_day": 2684526,
+    "recent_per_day": 126978,
     "engagement": 0.0148,
-    "subs": 702000,
-    "views_per_sub": 87.8
-   }
+    "subs": 707000,
+    "views_per_sub": 87.3
+   },
+   "thumb": "https://i.ytimg.com/vi/i5G0qYx9_kY/hqdefault.jpg"
   },
   {
    "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
@@ -495,26 +567,31 @@
    "channel_id": "UC7BEmuXZn_Y3GHzdfhVP_7Q",
    "date": "2026-12-13",
    "seconds": 36,
-   "views": 56627221,
-   "likes": 342917,
-   "comments": 2623,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
+   "views": 56634982,
+   "likes": 342772,
+   "comments": 2621,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 56627221
+    },
+    {
+     "d": "2026-12-31",
+     "v": 56634982
     }
    ],
    "subs": 65600,
    "sig": {
-    "age_days": 17,
-    "views_per_day": 3331013,
-    "recent_per_day": null,
+    "age_days": 18,
+    "views_per_day": 3146388,
+    "recent_per_day": 7761,
     "engagement": 0.0061,
     "subs": 65600,
-    "views_per_sub": 863.2
-   }
+    "views_per_sub": 863.3
+   },
+   "thumb": "https://i.ytimg.com/vi/iFmr4i2EAB4/hqdefault.jpg"
   },
   {
    "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
@@ -523,22 +600,26 @@
    "channel_id": "UCH9vhJgNz6hA-OJO_vRaWsw",
    "date": "2025-07-04",
    "seconds": 5,
-   "views": 53784027,
+   "views": 53784099,
    "likes": 0,
-   "comments": 2687,
+   "comments": 2686,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 53784027
+    },
+    {
+     "d": "2026-12-31",
+     "v": 53784099
     }
    ],
    "subs": 49200,
    "sig": {
-    "age_days": 544,
-    "views_per_day": 98868,
-    "recent_per_day": null,
+    "age_days": 545,
+    "views_per_day": 98686,
+    "recent_per_day": 72,
     "engagement": 0.0,
     "subs": 49200,
     "views_per_sub": 1093.2
@@ -551,25 +632,29 @@
    "channel_id": "UCJYbKCSTv0Z14UDqNjLLYyw",
    "date": "2025-03-08",
    "seconds": 36,
-   "views": 51224311,
-   "likes": 1488628,
-   "comments": 8096,
+   "views": 51247575,
+   "likes": 1488969,
+   "comments": 8098,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 51224311
+    },
+    {
+     "d": "2026-12-31",
+     "v": 51247575
     }
    ],
-   "subs": 404000,
+   "subs": 405000,
    "sig": {
-    "age_days": 662,
-    "views_per_day": 77378,
-    "recent_per_day": null,
+    "age_days": 663,
+    "views_per_day": 77296,
+    "recent_per_day": 23264,
     "engagement": 0.0292,
-    "subs": 404000,
-    "views_per_sub": 126.8
+    "subs": 405000,
+    "views_per_sub": 126.5
    }
   },
   {
@@ -579,25 +664,29 @@
    "channel_id": "UCdjvVX9jsjAe0NzoNiN2frA",
    "date": "2026-12-13",
    "seconds": 22,
-   "views": 49058015,
-   "likes": 280542,
-   "comments": 2584,
+   "views": 49284881,
+   "likes": 282293,
+   "comments": 2608,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 49058015
+    },
+    {
+     "d": "2026-12-31",
+     "v": 49284881
     }
    ],
-   "subs": 26300,
+   "subs": 27000,
    "sig": {
-    "age_days": 17,
-    "views_per_day": 2885766,
-    "recent_per_day": null,
+    "age_days": 18,
+    "views_per_day": 2738049,
+    "recent_per_day": 226866,
     "engagement": 0.0058,
-    "subs": 26300,
-    "views_per_sub": 1865.3
+    "subs": 27000,
+    "views_per_sub": 1825.4
    }
   },
   {
@@ -607,8 +696,8 @@
    "channel_id": "UCi3onjs7UU2Z64i3RrVci-Q",
    "date": "2026-10-17",
    "seconds": 189,
-   "views": 42334876,
-   "likes": 20877,
+   "views": 42820232,
+   "likes": 21090,
    "comments": 0,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -616,13 +705,17 @@
     {
      "d": "2026-12-30",
      "v": 42334876
+    },
+    {
+     "d": "2026-12-31",
+     "v": 42820232
     }
    ],
    "subs": 37900000,
    "sig": {
-    "age_days": 74,
-    "views_per_day": 572093,
-    "recent_per_day": null,
+    "age_days": 75,
+    "views_per_day": 570936,
+    "recent_per_day": 485356,
     "engagement": 0.0005,
     "subs": 37900000,
     "views_per_sub": 1.1
@@ -635,25 +728,29 @@
    "channel_id": "UCtleKsw6xHW6Qy1eeTiG1Cg",
    "date": "2026-12-23",
    "seconds": 58,
-   "views": 39759901,
-   "likes": 909829,
-   "comments": 14163,
+   "views": 40949198,
+   "likes": 934561,
+   "comments": 14628,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 39759901
+    },
+    {
+     "d": "2026-12-31",
+     "v": 40949198
     }
    ],
-   "subs": 200000,
+   "subs": 209000,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 5679986,
-    "recent_per_day": null,
+    "age_days": 8,
+    "views_per_day": 5118650,
+    "recent_per_day": 1189297,
     "engagement": 0.0232,
-    "subs": 200000,
-    "views_per_sub": 198.8
+    "subs": 209000,
+    "views_per_sub": 195.9
    }
   },
   {
@@ -663,26 +760,31 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-08-04",
    "seconds": 34,
-   "views": 38600986,
-   "likes": 433264,
-   "comments": 1351,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
+   "views": 38604070,
+   "likes": 433185,
+   "comments": 1352,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 38600986
+    },
+    {
+     "d": "2026-12-31",
+     "v": 38604070
     }
    ],
-   "subs": 702000,
+   "subs": 707000,
    "sig": {
-    "age_days": 148,
-    "views_per_day": 260817,
-    "recent_per_day": null,
+    "age_days": 149,
+    "views_per_day": 259088,
+    "recent_per_day": 3084,
     "engagement": 0.0113,
-    "subs": 702000,
-    "views_per_sub": 55.0
-   }
+    "subs": 707000,
+    "views_per_sub": 54.6
+   },
+   "thumb": "https://i.ytimg.com/vi/jL9-mTsGsJE/hqdefault.jpg"
   },
   {
    "url": "https://www.youtube.com/watch?v=MBghiGJ6Gso",
@@ -691,25 +793,59 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-10",
    "seconds": 50,
-   "views": 36942668,
-   "likes": 526397,
-   "comments": 15501,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
+   "views": 37004761,
+   "likes": 526712,
+   "comments": 15524,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 36942668
+    },
+    {
+     "d": "2026-12-31",
+     "v": 37004761
     }
    ],
-   "subs": 153000,
+   "subs": 154000,
    "sig": {
-    "age_days": 50,
-    "views_per_day": 738853,
-    "recent_per_day": null,
+    "age_days": 51,
+    "views_per_day": 725584,
+    "recent_per_day": 62093,
     "engagement": 0.0147,
-    "subs": 153000,
-    "views_per_sub": 241.5
+    "subs": 154000,
+    "views_per_sub": 240.3
+   },
+   "thumb": "https://i.ytimg.com/vi/MBghiGJ6Gso/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=E7hBszBrfJM",
+   "title": "Fake Friend vs Real Friend: Who Falls With You? #motivation #discipline #animation",
+   "creator": "Red Band Films",
+   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
+   "date": "2026-12-18",
+   "seconds": 47,
+   "views": 35779917,
+   "likes": 630002,
+   "comments": 3784,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/E7hBszBrfJM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 35779917
+    }
+   ],
+   "subs": 160000,
+   "sig": {
+    "age_days": 13,
+    "views_per_day": 2752301,
+    "recent_per_day": null,
+    "engagement": 0.0177,
+    "subs": 160000,
+    "views_per_sub": 223.6
    }
   },
   {
@@ -719,25 +855,58 @@
    "channel_id": "UC4s28Km3knZMwJqdNePEBTA",
    "date": "2026-12-26",
    "seconds": 60,
-   "views": 34795118,
-   "likes": 362758,
-   "comments": 1120,
+   "views": 35911463,
+   "likes": 378406,
+   "comments": 1159,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 34795118
+    },
+    {
+     "d": "2026-12-31",
+     "v": 35911463
     }
    ],
-   "subs": 64500,
+   "subs": 67700,
    "sig": {
-    "age_days": 4,
-    "views_per_day": 8698780,
+    "age_days": 5,
+    "views_per_day": 7182293,
+    "recent_per_day": 1116345,
+    "engagement": 0.0106,
+    "subs": 67700,
+    "views_per_sub": 530.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vwNZPPng43s",
+   "title": "They All Walked Over Him #motivation #mindset #boundaries #selfrespect #selfimprovement #shorts",
+   "creator": "Unbent Animated",
+   "channel_id": "UCjGsNUDu2BaALSJAPwEfA5g",
+   "date": "2026-12-24",
+   "seconds": 37,
+   "views": 32598728,
+   "likes": 180531,
+   "comments": 789,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/vwNZPPng43s/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 32598728
+    }
+   ],
+   "subs": 13400,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 4656961,
     "recent_per_day": null,
-    "engagement": 0.0105,
-    "subs": 64500,
-    "views_per_sub": 539.5
+    "engagement": 0.0056,
+    "subs": 13400,
+    "views_per_sub": 2432.7
    }
   },
   {
@@ -747,25 +916,29 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-10-24",
    "seconds": 34,
-   "views": 31447955,
-   "likes": 274361,
-   "comments": 483,
+   "views": 31450490,
+   "likes": 274287,
+   "comments": 485,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 31447955
+    },
+    {
+     "d": "2026-12-31",
+     "v": 31450490
     }
    ],
-   "subs": 702000,
+   "subs": 707000,
    "sig": {
-    "age_days": 67,
-    "views_per_day": 469372,
-    "recent_per_day": null,
+    "age_days": 68,
+    "views_per_day": 462507,
+    "recent_per_day": 2535,
     "engagement": 0.0087,
-    "subs": 702000,
-    "views_per_sub": 44.8
+    "subs": 707000,
+    "views_per_sub": 44.5
    }
   },
   {
@@ -775,25 +948,59 @@
    "channel_id": "UCmXpXR0zU07wz9m6RIBVZxg",
    "date": "2026-12-02",
    "seconds": 36,
-   "views": 31003208,
-   "likes": 300080,
-   "comments": 3449,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
+   "views": 31006963,
+   "likes": 300004,
+   "comments": 3450,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 31003208
+    },
+    {
+     "d": "2026-12-31",
+     "v": 31006963
     }
    ],
-   "subs": 71800,
+   "subs": 72300,
    "sig": {
-    "age_days": 28,
-    "views_per_day": 1107257,
-    "recent_per_day": null,
+    "age_days": 29,
+    "views_per_day": 1069206,
+    "recent_per_day": 3755,
     "engagement": 0.0098,
-    "subs": 71800,
-    "views_per_sub": 431.8
+    "subs": 72300,
+    "views_per_sub": 428.9
+   },
+   "thumb": "https://i.ytimg.com/vi/oKhoUx_J-KQ/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=eO_nExzT7Vc",
+   "title": "You Can’t Turn Your Own Key #motivation #discipline",
+   "creator": "Crownd Mentality",
+   "channel_id": "UCpDLRr3dtEHOc-vTzlj62mg",
+   "date": "2026-12-28",
+   "seconds": 47,
+   "views": 27525885,
+   "likes": 132511,
+   "comments": 119,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/eO_nExzT7Vc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 27525885
+    }
+   ],
+   "subs": 24000,
+   "sig": {
+    "age_days": 3,
+    "views_per_day": 9175295,
+    "recent_per_day": null,
+    "engagement": 0.0048,
+    "subs": 24000,
+    "views_per_sub": 1146.9
    }
   },
   {
@@ -803,26 +1010,31 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-15",
    "seconds": 32,
-   "views": 26916459,
-   "likes": 391475,
-   "comments": 15914,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
+   "views": 26929948,
+   "likes": 391379,
+   "comments": 15918,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 26916459
+    },
+    {
+     "d": "2026-12-31",
+     "v": 26929948
     }
    ],
-   "subs": 153000,
+   "subs": 154000,
    "sig": {
-    "age_days": 45,
-    "views_per_day": 598144,
-    "recent_per_day": null,
+    "age_days": 46,
+    "views_per_day": 585434,
+    "recent_per_day": 13489,
     "engagement": 0.0151,
-    "subs": 153000,
-    "views_per_sub": 175.9
-   }
+    "subs": 154000,
+    "views_per_sub": 174.9
+   },
+   "thumb": "https://i.ytimg.com/vi/bcJZ7HANeNY/hqdefault.jpg"
   },
   {
    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
@@ -831,25 +1043,87 @@
    "channel_id": "UCNT91goU-DeQ7Cj5pFxFu6w",
    "date": "2026-12-22",
    "seconds": 47,
-   "views": 26536129,
-   "likes": 188336,
-   "comments": 898,
+   "views": 26723115,
+   "likes": 190196,
+   "comments": 903,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 26536129
+    },
+    {
+     "d": "2026-12-31",
+     "v": 26723115
     }
    ],
-   "subs": 42800,
+   "subs": 43300,
    "sig": {
-    "age_days": 8,
-    "views_per_day": 3317016,
+    "age_days": 9,
+    "views_per_day": 2969235,
+    "recent_per_day": 186986,
+    "engagement": 0.0072,
+    "subs": 43300,
+    "views_per_sub": 617.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=tgkHk6v7u6Y",
+   "title": "Everyone Starts at Day 1 🧗#motivation #discipline #animation",
+   "creator": "Red Band Films",
+   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
+   "date": "2026-11-21",
+   "seconds": 42,
+   "views": 25731636,
+   "likes": 207533,
+   "comments": 2285,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/tgkHk6v7u6Y/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 25731636
+    }
+   ],
+   "subs": 160000,
+   "sig": {
+    "age_days": 40,
+    "views_per_day": 643291,
     "recent_per_day": null,
-    "engagement": 0.0071,
-    "subs": 42800,
-    "views_per_sub": 620.0
+    "engagement": 0.0082,
+    "subs": 160000,
+    "views_per_sub": 160.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JQSQZERMlrk",
+   "title": "Part 2 | Mindset theory🔥 #discipline#motivation #mindset #strength",
+   "creator": "Motivox Official",
+   "channel_id": "UC4I1GgLxTdZdYp6ZMZOxI0g",
+   "date": "2026-05-06",
+   "seconds": 32,
+   "views": 22416671,
+   "likes": 240342,
+   "comments": 1152,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/JQSQZERMlrk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 22416671
+    }
+   ],
+   "subs": 47600,
+   "sig": {
+    "age_days": 239,
+    "views_per_day": 93794,
+    "recent_per_day": null,
+    "engagement": 0.0108,
+    "subs": 47600,
+    "views_per_sub": 470.9
    }
   },
   {
@@ -859,25 +1133,58 @@
    "channel_id": "UClAGMt7guAFHHGIVCUin_ew",
    "date": "2025-09-12",
    "seconds": 14,
-   "views": 20842289,
-   "likes": 412258,
-   "comments": 2773,
+   "views": 20851998,
+   "likes": 412295,
+   "comments": 2775,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 20842289
+    },
+    {
+     "d": "2026-12-31",
+     "v": 20851998
     }
    ],
    "subs": 219000,
    "sig": {
-    "age_days": 474,
-    "views_per_day": 43971,
-    "recent_per_day": null,
+    "age_days": 475,
+    "views_per_day": 43899,
+    "recent_per_day": 9709,
     "engagement": 0.0199,
     "subs": 219000,
     "views_per_sub": 95.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4CtfvWWdB7E",
+   "title": "Discipline VS Motivation VS Obsession: Who Digs Out Of The Polar Bear Cave First 🐻‍❄️ #discipline",
+   "creator": "ThoughtTheory",
+   "channel_id": "UCm_AWqeDII1YwXwldGDfNSw",
+   "date": "2026-12-17",
+   "seconds": 37,
+   "views": 20617637,
+   "likes": 129728,
+   "comments": 711,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/4CtfvWWdB7E/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 20617637
+    }
+   ],
+   "subs": 17100,
+   "sig": {
+    "age_days": 14,
+    "views_per_day": 1472688,
+    "recent_per_day": null,
+    "engagement": 0.0063,
+    "subs": 17100,
+    "views_per_sub": 1205.7
    }
   },
   {
@@ -887,8 +1194,8 @@
    "channel_id": "UC_qM1cdfoJBou0W2Q-rs2jg",
    "date": "2025-08-02",
    "seconds": 60,
-   "views": 20490725,
-   "likes": 408074,
+   "views": 20493487,
+   "likes": 407953,
    "comments": 2088,
    "query": "motivational animation short",
    "seen": "2026-12-28",
@@ -896,13 +1203,17 @@
     {
      "d": "2026-12-30",
      "v": 20490725
+    },
+    {
+     "d": "2026-12-31",
+     "v": 20493487
     }
    ],
    "subs": 5580000,
    "sig": {
-    "age_days": 515,
-    "views_per_day": 39788,
-    "recent_per_day": null,
+    "age_days": 516,
+    "views_per_day": 39716,
+    "recent_per_day": 2762,
     "engagement": 0.02,
     "subs": 5580000,
     "views_per_sub": 3.7
@@ -915,23 +1226,27 @@
    "channel_id": "UCooVYzDxdwTtGYAkcPmOgOw",
    "date": "2026-04-16",
    "seconds": 186,
-   "views": 20439804,
-   "likes": 3112803,
-   "comments": 184901,
+   "views": 20448465,
+   "likes": 3112154,
+   "comments": 184894,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 20439804
+    },
+    {
+     "d": "2026-12-31",
+     "v": 20448465
     }
    ],
    "subs": 26800000,
    "sig": {
-    "age_days": 258,
-    "views_per_day": 79224,
-    "recent_per_day": null,
-    "engagement": 0.1613,
+    "age_days": 259,
+    "views_per_day": 78952,
+    "recent_per_day": 8661,
+    "engagement": 0.1612,
     "subs": 26800000,
     "views_per_sub": 0.8
    }
@@ -943,25 +1258,29 @@
    "channel_id": "UCUtdRqy8kepkjTjvD2MQ08g",
    "date": "2026-12-21",
    "seconds": 44,
-   "views": 20051352,
-   "likes": 165412,
-   "comments": 821,
+   "views": 20170238,
+   "likes": 166297,
+   "comments": 824,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 20051352
+    },
+    {
+     "d": "2026-12-31",
+     "v": 20170238
     }
    ],
-   "subs": 27300,
+   "subs": 27600,
    "sig": {
-    "age_days": 9,
-    "views_per_day": 2227928,
-    "recent_per_day": null,
+    "age_days": 10,
+    "views_per_day": 2017024,
+    "recent_per_day": 118886,
     "engagement": 0.0083,
-    "subs": 27300,
-    "views_per_sub": 734.5
+    "subs": 27600,
+    "views_per_sub": 730.8
    }
   },
   {
@@ -971,25 +1290,58 @@
    "channel_id": "UC3vW_aywhflXvE2Gss_VsEQ",
    "date": "2026-12-05",
    "seconds": 55,
-   "views": 19807292,
+   "views": 19832981,
    "likes": 0,
-   "comments": 1450,
+   "comments": 1453,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 19807292
+    },
+    {
+     "d": "2026-12-31",
+     "v": 19832981
     }
    ],
-   "subs": 107000,
+   "subs": 108000,
    "sig": {
-    "age_days": 25,
-    "views_per_day": 792292,
-    "recent_per_day": null,
+    "age_days": 26,
+    "views_per_day": 762807,
+    "recent_per_day": 25689,
     "engagement": 0.0001,
-    "subs": 107000,
-    "views_per_sub": 185.1
+    "subs": 108000,
+    "views_per_sub": 183.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kuUzUU8bfqc",
+   "title": "He Swore He'd Never Be Like His Dad. Then He Saw His Shadow.",
+   "creator": "SilentFrames",
+   "channel_id": "UCC5A4y6hmjRhQyGAJLFmunA",
+   "date": "2026-12-26",
+   "seconds": 46,
+   "views": 19001079,
+   "likes": 179009,
+   "comments": 801,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/kuUzUU8bfqc/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 19001079
+    }
+   ],
+   "subs": 130000,
+   "sig": {
+    "age_days": 5,
+    "views_per_day": 3800216,
+    "recent_per_day": null,
+    "engagement": 0.0095,
+    "subs": 130000,
+    "views_per_sub": 146.2
    }
   },
   {
@@ -999,8 +1351,8 @@
    "channel_id": "UC8m9fY_UuKj0khJt60ucm7Q",
    "date": "2025-09-29",
    "seconds": 30,
-   "views": 18415993,
-   "likes": 561584,
+   "views": 18419734,
+   "likes": 561646,
    "comments": 5767,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -1008,13 +1360,17 @@
     {
      "d": "2026-12-30",
      "v": 18415993
+    },
+    {
+     "d": "2026-12-31",
+     "v": 18419734
     }
    ],
    "subs": 76300,
    "sig": {
-    "age_days": 457,
-    "views_per_day": 40298,
-    "recent_per_day": null,
+    "age_days": 458,
+    "views_per_day": 40218,
+    "recent_per_day": 3741,
     "engagement": 0.0308,
     "subs": 76300,
     "views_per_sub": 241.4
@@ -1027,25 +1383,58 @@
    "channel_id": "UC8sxJJ9XlyesaiPmKJA1L4g",
    "date": "2026-12-24",
    "seconds": 38,
-   "views": 17885690,
-   "likes": 298254,
-   "comments": 1940,
+   "views": 17939859,
+   "likes": 298961,
+   "comments": 1942,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 17885690
+    },
+    {
+     "d": "2026-12-31",
+     "v": 17939859
     }
    ],
    "subs": 21400,
    "sig": {
-    "age_days": 6,
-    "views_per_day": 2980948,
-    "recent_per_day": null,
+    "age_days": 7,
+    "views_per_day": 2562837,
+    "recent_per_day": 54169,
     "engagement": 0.0168,
     "subs": 21400,
-    "views_per_sub": 835.8
+    "views_per_sub": 838.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2Z4zImrreL8",
+   "title": "A Boss Rides. A Leader Pulls. 💎 #motivation #discipline #animation",
+   "creator": "Red Band Films",
+   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
+   "date": "2026-12-06",
+   "seconds": 14,
+   "views": 17692700,
+   "likes": 58996,
+   "comments": 284,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/2Z4zImrreL8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 17692700
+    }
+   ],
+   "subs": 160000,
+   "sig": {
+    "age_days": 25,
+    "views_per_day": 707708,
+    "recent_per_day": null,
+    "engagement": 0.0034,
+    "subs": 160000,
+    "views_per_sub": 110.6
    }
   },
   {
@@ -1055,25 +1444,58 @@
    "channel_id": "UCakZfXo-I41ai4Bnl_LaCtw",
    "date": "2026-12-04",
    "seconds": 109,
-   "views": 17686812,
-   "likes": 677634,
-   "comments": 13011,
+   "views": 17813017,
+   "likes": 681750,
+   "comments": 13062,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 17686812
+    },
+    {
+     "d": "2026-12-31",
+     "v": 17813017
     }
    ],
-   "subs": 295000,
+   "subs": 297000,
    "sig": {
-    "age_days": 26,
-    "views_per_day": 680262,
-    "recent_per_day": null,
+    "age_days": 27,
+    "views_per_day": 659741,
+    "recent_per_day": 126205,
     "engagement": 0.039,
-    "subs": 295000,
+    "subs": 297000,
     "views_per_sub": 60.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OyPuaYHPJ1o",
+   "title": "Lies Fade Slow, Truth Heals Fast...😢 #animation #viral #sad #shorts",
+   "creator": "Anjal Niroula",
+   "channel_id": "UC_wK8zj78gneQpv_wKtdxsA",
+   "date": "2025-10-18",
+   "seconds": 58,
+   "views": 16235099,
+   "likes": 299346,
+   "comments": 598,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/OyPuaYHPJ1o/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 16235099
+    }
+   ],
+   "subs": 1750000,
+   "sig": {
+    "age_days": 439,
+    "views_per_day": 36982,
+    "recent_per_day": null,
+    "engagement": 0.0185,
+    "subs": 1750000,
+    "views_per_sub": 9.3
    }
   },
   {
@@ -1083,25 +1505,58 @@
    "channel_id": "UC80VcwWDczkcdtNCnbMkTRA",
    "date": "2026-11-06",
    "seconds": 14,
-   "views": 16208709,
-   "likes": 172610,
-   "comments": 1510,
+   "views": 16210227,
+   "likes": 172489,
+   "comments": 1511,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 16208709
+    },
+    {
+     "d": "2026-12-31",
+     "v": 16210227
     }
    ],
-   "subs": 70600,
+   "subs": 70800,
    "sig": {
-    "age_days": 54,
-    "views_per_day": 300161,
-    "recent_per_day": null,
+    "age_days": 55,
+    "views_per_day": 294731,
+    "recent_per_day": 1518,
     "engagement": 0.0107,
-    "subs": 70600,
-    "views_per_sub": 229.6
+    "subs": 70800,
+    "views_per_sub": 229.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
+   "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
+   "creator": "Stick Figure It Out",
+   "channel_id": "UCIe5mH1P9uIoqnPYBAl4HAA",
+   "date": "2026-12-27",
+   "seconds": 59,
+   "views": 16100462,
+   "likes": 53732,
+   "comments": 58,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Ak7q4oNF28Y/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 16100462
+    }
+   ],
+   "subs": 6500,
+   "sig": {
+    "age_days": 4,
+    "views_per_day": 4025116,
+    "recent_per_day": null,
+    "engagement": 0.0033,
+    "subs": 6500,
+    "views_per_sub": 2477.0
    }
   },
   {
@@ -1111,25 +1566,87 @@
    "channel_id": "UCss1HdV4LelR3oVzp-l6tzw",
    "date": "2025-11-21",
    "seconds": 786,
-   "views": 15813357,
-   "likes": 151380,
-   "comments": 3314,
+   "views": 15877710,
+   "likes": 151489,
+   "comments": 3317,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 15813357
+    },
+    {
+     "d": "2026-12-31",
+     "v": 15877710
     }
    ],
    "subs": 31800,
    "sig": {
-    "age_days": 404,
-    "views_per_day": 39142,
-    "recent_per_day": null,
-    "engagement": 0.0098,
+    "age_days": 405,
+    "views_per_day": 39204,
+    "recent_per_day": 64353,
+    "engagement": 0.0097,
     "subs": 31800,
-    "views_per_sub": 497.3
+    "views_per_sub": 499.3
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=M76BnPaRUEk",
+   "title": "Beyond Ordinary #motivation #mindset #selfimprovement",
+   "creator": "UNSTOPPABLE",
+   "channel_id": "UClAGMt7guAFHHGIVCUin_ew",
+   "date": "2025-09-26",
+   "seconds": 14,
+   "views": 15731306,
+   "likes": 338768,
+   "comments": 2870,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/M76BnPaRUEk/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 15731306
+    }
+   ],
+   "subs": 219000,
+   "sig": {
+    "age_days": 461,
+    "views_per_day": 34124,
+    "recent_per_day": null,
+    "engagement": 0.0217,
+    "subs": 219000,
+    "views_per_sub": 71.8
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IeByfuUX1dg",
+   "title": "Waiting for Perfect vs Just Starting 🎨 #motivation #discipline #animation",
+   "creator": "Red Band Films",
+   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
+   "date": "2026-12-03",
+   "seconds": 20,
+   "views": 15139080,
+   "likes": 54588,
+   "comments": 389,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/IeByfuUX1dg/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 15139080
+    }
+   ],
+   "subs": 160000,
+   "sig": {
+    "age_days": 28,
+    "views_per_day": 540681,
+    "recent_per_day": null,
+    "engagement": 0.0036,
+    "subs": 160000,
+    "views_per_sub": 94.6
    }
   },
   {
@@ -1139,54 +1656,31 @@
    "channel_id": "UCMKdyq9EClsea-Uzgbpp1LA",
    "date": "2026-11-16",
    "seconds": 45,
-   "views": 15053112,
-   "likes": 172292,
-   "comments": 2214,
-   "query": "stick figure motivation animation",
-   "seen": "2026-12-28",
+   "views": 15056167,
+   "likes": 172191,
+   "comments": 2218,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 15053112
-    }
-   ],
-   "subs": 31400,
-   "sig": {
-    "age_days": 44,
-    "views_per_day": 342116,
-    "recent_per_day": null,
-    "engagement": 0.0116,
-    "subs": 31400,
-    "views_per_sub": 479.4
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=jpj3u8o8pv0",
-   "title": "Overthinker vs Doer: Same Stone #shorts #viral #stickman",
-   "creator": "STICK TO IT",
-   "channel_id": "UCQS7hQPXKmFokIHCVFpUDJA",
-   "date": "2026-10-31",
-   "seconds": 26,
-   "views": 14288776,
-   "likes": 120983,
-   "comments": 752,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
-   "snaps": [
+    },
     {
-     "d": "2026-12-30",
-     "v": 14288776
+     "d": "2026-12-31",
+     "v": 15056167
     }
    ],
-   "subs": 42900,
+   "subs": 31500,
    "sig": {
-    "age_days": 60,
-    "views_per_day": 238146,
-    "recent_per_day": null,
-    "engagement": 0.0085,
-    "subs": 42900,
-    "views_per_sub": 333.1
-   }
+    "age_days": 45,
+    "views_per_day": 334581,
+    "recent_per_day": 3055,
+    "engagement": 0.0116,
+    "subs": 31500,
+    "views_per_sub": 478.0
+   },
+   "thumb": "https://i.ytimg.com/vi/xBqCZDzFmog/hqdefault.jpg"
   },
   {
    "url": "https://www.youtube.com/watch?v=PLfveHG66m8",
@@ -1195,25 +1689,182 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-13",
    "seconds": 42,
-   "views": 14277609,
-   "likes": 167872,
-   "comments": 1208,
+   "views": 14381087,
+   "likes": 168906,
+   "comments": 1212,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 14277609
+    },
+    {
+     "d": "2026-12-31",
+     "v": 14381087
+    }
+   ],
+   "subs": 707000,
+   "sig": {
+    "age_days": 18,
+    "views_per_day": 798949,
+    "recent_per_day": 103478,
+    "engagement": 0.0118,
+    "subs": 707000,
+    "views_per_sub": 20.3
+   },
+   "thumb": "https://i.ytimg.com/vi/PLfveHG66m8/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jpj3u8o8pv0",
+   "title": "Overthinker vs Doer: Same Stone #shorts #viral #stickman",
+   "creator": "STICK TO IT",
+   "channel_id": "UCQS7hQPXKmFokIHCVFpUDJA",
+   "date": "2026-10-31",
+   "seconds": 26,
+   "views": 14294467,
+   "likes": 120980,
+   "comments": 760,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
-     "v": 14277609
+     "v": 14288776
+    },
+    {
+     "d": "2026-12-31",
+     "v": 14294467
     }
    ],
-   "subs": 702000,
+   "subs": 43700,
    "sig": {
-    "age_days": 17,
-    "views_per_day": 839859,
+    "age_days": 61,
+    "views_per_day": 234336,
+    "recent_per_day": 5691,
+    "engagement": 0.0085,
+    "subs": 43700,
+    "views_per_sub": 327.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=57SoAE4AjBE",
+   "title": "You Can't Turn Your Own Key 🔑",
+   "creator": "Lafta",
+   "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
+   "date": "2026-12-24",
+   "seconds": 63,
+   "views": 14255939,
+   "likes": 122964,
+   "comments": 298,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 13783911
+    },
+    {
+     "d": "2026-12-31",
+     "v": 14255939
+    }
+   ],
+   "subs": 59600,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 2036563,
+    "recent_per_day": 472028,
+    "engagement": 0.0086,
+    "subs": 59600,
+    "views_per_sub": 239.2
+   },
+   "thumb": "https://i.ytimg.com/vi/57SoAE4AjBE/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_cLMKQbcNd4",
+   "title": "Talent vs Obsession: Who Forges the Unbreakable Sword? ⚔️ #discipline #obsession #motivation",
+   "creator": "DisciplineAnimation",
+   "channel_id": "UCAqQL3q6EY8P2rU_y6T0jzw",
+   "date": "2026-12-24",
+   "seconds": 35,
+   "views": 13665002,
+   "likes": 74141,
+   "comments": 200,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/_cLMKQbcNd4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 13665002
+    }
+   ],
+   "subs": 7190,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 1952143,
     "recent_per_day": null,
-    "engagement": 0.0118,
-    "subs": 702000,
-    "views_per_sub": 20.3
+    "engagement": 0.0054,
+    "subs": 7190,
+    "views_per_sub": 1900.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YF8AG2EvlTw",
+   "title": "He Took The Money. Watch What He Did With It.",
+   "creator": "Willpower Animated",
+   "channel_id": "UC-4VtHunDnsLx8oIkkph2yg",
+   "date": "2026-12-25",
+   "seconds": 38,
+   "views": 13547145,
+   "likes": 158095,
+   "comments": 475,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/YF8AG2EvlTw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 13547145
+    }
+   ],
+   "subs": 21900,
+   "sig": {
+    "age_days": 6,
+    "views_per_day": 2257858,
+    "recent_per_day": null,
+    "engagement": 0.0117,
+    "subs": 21900,
+    "views_per_sub": 618.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XvbceS2TMWs",
+   "title": "Who Escapes the Grave? Motivation vs Ego vs Obsession vs Discipline",
+   "creator": "Mostly Animated",
+   "channel_id": "UChvEI38kri-KFHrASEuPwBg",
+   "date": "2026-12-13",
+   "seconds": 39,
+   "views": 13435661,
+   "likes": 121855,
+   "comments": 1121,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/XvbceS2TMWs/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 13435661
+    }
+   ],
+   "subs": 9870,
+   "sig": {
+    "age_days": 18,
+    "views_per_day": 746426,
+    "recent_per_day": null,
+    "engagement": 0.0092,
+    "subs": 9870,
+    "views_per_sub": 1361.3
    }
   },
   {
@@ -1223,8 +1874,8 @@
    "channel_id": "UCAOtE1V7Ots4DjM8JLlrYgg",
    "date": "2025-09-26",
    "seconds": 7279,
-   "views": 13269232,
-   "likes": 14915,
+   "views": 13275435,
+   "likes": 14907,
    "comments": 0,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -1232,13 +1883,17 @@
     {
      "d": "2026-12-30",
      "v": 13269232
+    },
+    {
+     "d": "2026-12-31",
+     "v": 13275435
     }
    ],
    "subs": 45300000,
    "sig": {
-    "age_days": 460,
-    "views_per_day": 28846,
-    "recent_per_day": null,
+    "age_days": 461,
+    "views_per_day": 28797,
+    "recent_per_day": 6203,
     "engagement": 0.0011,
     "subs": 45300000,
     "views_per_sub": 0.3
@@ -1251,81 +1906,29 @@
    "channel_id": "UCk0NIyT3T9Puh9jC6tEgDbQ",
    "date": "2025-09-02",
    "seconds": 19,
-   "views": 13239927,
-   "likes": 384859,
-   "comments": 8551,
+   "views": 13241327,
+   "likes": 384770,
+   "comments": 8549,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 13239927
+    },
+    {
+     "d": "2026-12-31",
+     "v": 13241327
     }
    ],
    "subs": 443000,
    "sig": {
-    "age_days": 484,
-    "views_per_day": 27355,
-    "recent_per_day": null,
+    "age_days": 485,
+    "views_per_day": 27302,
+    "recent_per_day": 1400,
     "engagement": 0.0297,
     "subs": 443000,
     "views_per_sub": 29.9
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=57SoAE4AjBE",
-   "title": "You Can't Turn Your Own Key 🔑",
-   "creator": "Lafta",
-   "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
-   "date": "2026-12-24",
-   "seconds": 63,
-   "views": 13783911,
-   "likes": 118835,
-   "comments": 287,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 13783911
-    }
-   ],
-   "subs": 54100,
-   "sig": {
-    "age_days": 6,
-    "views_per_day": 2297318,
-    "recent_per_day": null,
-    "engagement": 0.0086,
-    "subs": 54100,
-    "views_per_sub": 254.8
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=QilBgtBCvIo",
-   "title": "⭐ Be Brave! Overcoming Fear | Life Lesson Story for Kids | MiniKoVerse",
-   "creator": "MiniKoVerse",
-   "channel_id": "UCvyhFIvRjESBZ-DEyGrzsYg",
-   "date": "2026-09-06",
-   "seconds": 280,
-   "views": 13027373,
-   "likes": 20340,
-   "comments": 0,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 13027373
-    }
-   ],
-   "subs": 33300,
-   "sig": {
-    "age_days": 115,
-    "views_per_day": 113282,
-    "recent_per_day": null,
-    "engagement": 0.0016,
-    "subs": 33300,
-    "views_per_sub": 391.2
    }
   },
   {
@@ -1335,25 +1938,90 @@
    "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
    "date": "2026-12-25",
    "seconds": 61,
-   "views": 13161041,
-   "likes": 110089,
-   "comments": 210,
+   "views": 14715694,
+   "likes": 126120,
+   "comments": 250,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 13161041
+    },
+    {
+     "d": "2026-12-31",
+     "v": 14715694
     }
    ],
-   "subs": 54100,
+   "subs": 59600,
    "sig": {
-    "age_days": 5,
-    "views_per_day": 2632208,
+    "age_days": 6,
+    "views_per_day": 2452616,
+    "recent_per_day": 1554653,
+    "engagement": 0.0086,
+    "subs": 59600,
+    "views_per_sub": 246.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QilBgtBCvIo",
+   "title": "⭐ Be Brave! Overcoming Fear | Life Lesson Story for Kids | MiniKoVerse",
+   "creator": "MiniKoVerse",
+   "channel_id": "UCvyhFIvRjESBZ-DEyGrzsYg",
+   "date": "2026-09-06",
+   "seconds": 280,
+   "views": 13093629,
+   "likes": 20465,
+   "comments": 0,
+   "query": "never give up animation",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 13027373
+    },
+    {
+     "d": "2026-12-31",
+     "v": 13093629
+    }
+   ],
+   "subs": 33500,
+   "sig": {
+    "age_days": 116,
+    "views_per_day": 112876,
+    "recent_per_day": 66256,
+    "engagement": 0.0016,
+    "subs": 33500,
+    "views_per_sub": 390.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SM4QObhG7yw",
+   "title": "You fell. now get up. #motivation #obsession #humanity #stickman #discipline #foryou#inspiration",
+   "creator": "True Frames",
+   "channel_id": "UC4PNRquA4lpoG0vBrUsPyFw",
+   "date": "2026-12-27",
+   "seconds": 61,
+   "views": 12610602,
+   "likes": 0,
+   "comments": 307,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SM4QObhG7yw/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 12610602
+    }
+   ],
+   "subs": 19100,
+   "sig": {
+    "age_days": 4,
+    "views_per_day": 3152650,
     "recent_per_day": null,
-    "engagement": 0.0084,
-    "subs": 54100,
-    "views_per_sub": 243.3
+    "engagement": 0.0,
+    "subs": 19100,
+    "views_per_sub": 660.2
    }
   },
   {
@@ -1363,25 +2031,29 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-12-19",
    "seconds": 35,
-   "views": 12551134,
-   "likes": 93927,
-   "comments": 712,
+   "views": 12616315,
+   "likes": 94344,
+   "comments": 720,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 12551134
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12616315
     }
    ],
-   "subs": 153000,
+   "subs": 154000,
    "sig": {
-    "age_days": 11,
-    "views_per_day": 1141012,
-    "recent_per_day": null,
+    "age_days": 12,
+    "views_per_day": 1051360,
+    "recent_per_day": 65181,
     "engagement": 0.0075,
-    "subs": 153000,
-    "views_per_sub": 82.0
+    "subs": 154000,
+    "views_per_sub": 81.9
    }
   },
   {
@@ -1391,25 +2063,58 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-16",
    "seconds": 40,
-   "views": 12526691,
-   "likes": 131148,
-   "comments": 998,
+   "views": 12713492,
+   "likes": 133517,
+   "comments": 1018,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 12526691
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12713492
     }
    ],
-   "subs": 702000,
+   "subs": 707000,
    "sig": {
-    "age_days": 14,
-    "views_per_day": 894764,
+    "age_days": 15,
+    "views_per_day": 847566,
+    "recent_per_day": 186801,
+    "engagement": 0.0106,
+    "subs": 707000,
+    "views_per_sub": 18.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rxV-41MMmsM",
+   "title": "You don’t need to be perfect — just be consistent.#motivation #mindset #selfimprovement",
+   "creator": "The Mind Power",
+   "channel_id": "UCYkbyRFCrtkgo6T7T13QP_g",
+   "date": "2025-10-27",
+   "seconds": 15,
+   "views": 12498864,
+   "likes": 91267,
+   "comments": 1725,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/rxV-41MMmsM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 12498864
+    }
+   ],
+   "subs": 9420,
+   "sig": {
+    "age_days": 430,
+    "views_per_day": 29067,
     "recent_per_day": null,
-    "engagement": 0.0105,
-    "subs": 702000,
-    "views_per_sub": 17.8
+    "engagement": 0.0074,
+    "subs": 9420,
+    "views_per_sub": 1326.8
    }
   },
   {
@@ -1419,8 +2124,8 @@
    "channel_id": "UC8oNm70OiXXs5g6tZk3m2jg",
    "date": "2026-12-23",
    "seconds": 37,
-   "views": 12408602,
-   "likes": 51216,
+   "views": 12516960,
+   "likes": 51618,
    "comments": 185,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -1428,16 +2133,20 @@
     {
      "d": "2026-12-30",
      "v": 12408602
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12516960
     }
    ],
-   "subs": 3360,
+   "subs": 3420,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 1772657,
-    "recent_per_day": null,
+    "age_days": 8,
+    "views_per_day": 1564620,
+    "recent_per_day": 108358,
     "engagement": 0.0041,
-    "subs": 3360,
-    "views_per_sub": 3693.0
+    "subs": 3420,
+    "views_per_sub": 3659.9
    }
   },
   {
@@ -1447,7 +2156,7 @@
    "channel_id": "UCzrp2MsFNzcRBc5Iy_tQ2Gw",
    "date": "2025-03-11",
    "seconds": 8,
-   "views": 12315228,
+   "views": 12315743,
    "likes": 0,
    "comments": 1116,
    "query": "motivational animation short",
@@ -1456,44 +2165,20 @@
     {
      "d": "2026-12-30",
      "v": 12315228
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12315743
     }
    ],
    "subs": 114000,
    "sig": {
-    "age_days": 659,
-    "views_per_day": 18688,
-    "recent_per_day": null,
+    "age_days": 660,
+    "views_per_day": 18660,
+    "recent_per_day": 515,
     "engagement": 0.0001,
     "subs": 114000,
     "views_per_sub": 108.0
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
-   "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
-   "creator": "Dozen Sticks",
-   "channel_id": "UC1ZOGjRy8X7ZSP-BHHNxwFg",
-   "date": "2026-12-23",
-   "seconds": 58,
-   "views": 11933238,
-   "likes": 0,
-   "comments": 127,
-   "query": "stick figure motivation animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 11933238
-    }
-   ],
-   "subs": 7910,
-   "sig": {
-    "age_days": 7,
-    "views_per_day": 1704748,
-    "recent_per_day": null,
-    "engagement": 0.0,
-    "subs": 7910,
-    "views_per_sub": 1508.6
    }
   },
   {
@@ -1503,25 +2188,61 @@
    "channel_id": "UCJ70wprIz3KCmz5bSyz-GxA",
    "date": "2026-11-18",
    "seconds": 62,
-   "views": 12062205,
-   "likes": 296438,
-   "comments": 2661,
+   "views": 12326018,
+   "likes": 304700,
+   "comments": 2720,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 12062205
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12326018
     }
    ],
-   "subs": 914000,
+   "subs": 919000,
    "sig": {
-    "age_days": 42,
-    "views_per_day": 287195,
-    "recent_per_day": null,
-    "engagement": 0.0248,
-    "subs": 914000,
-    "views_per_sub": 13.2
+    "age_days": 43,
+    "views_per_day": 286652,
+    "recent_per_day": 263813,
+    "engagement": 0.0249,
+    "subs": 919000,
+    "views_per_sub": 13.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
+   "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
+   "creator": "Dozen Sticks",
+   "channel_id": "UC1ZOGjRy8X7ZSP-BHHNxwFg",
+   "date": "2026-12-23",
+   "seconds": 58,
+   "views": 11994921,
+   "likes": 0,
+   "comments": 127,
+   "query": "stick figure motivation animation",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 11933238
+    },
+    {
+     "d": "2026-12-31",
+     "v": 11994921
+    }
+   ],
+   "subs": 7950,
+   "sig": {
+    "age_days": 8,
+    "views_per_day": 1499365,
+    "recent_per_day": 61683,
+    "engagement": 0.0,
+    "subs": 7950,
+    "views_per_sub": 1508.8
    }
   },
   {
@@ -1531,25 +2252,29 @@
    "channel_id": "UC8Wuq1IOdd6lvOJ5FrgoqoQ",
    "date": "2026-12-23",
    "seconds": 38,
-   "views": 10331041,
-   "likes": 208176,
-   "comments": 2406,
+   "views": 10420429,
+   "likes": 209403,
+   "comments": 2435,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 10331041
+    },
+    {
+     "d": "2026-12-31",
+     "v": 10420429
     }
    ],
-   "subs": 114000,
+   "subs": 118000,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 1475863,
-    "recent_per_day": null,
-    "engagement": 0.0204,
-    "subs": 114000,
-    "views_per_sub": 90.6
+    "age_days": 8,
+    "views_per_day": 1302554,
+    "recent_per_day": 89388,
+    "engagement": 0.0203,
+    "subs": 118000,
+    "views_per_sub": 88.3
    }
   },
   {
@@ -1559,23 +2284,27 @@
    "channel_id": "UCsOav-uzO3ENpoft3VnDIeQ",
    "date": "2026-03-29",
    "seconds": 265,
-   "views": 9972436,
-   "likes": 747600,
-   "comments": 15420,
+   "views": 9984974,
+   "likes": 747806,
+   "comments": 15424,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 9972436
+    },
+    {
+     "d": "2026-12-31",
+     "v": 9984974
     }
    ],
    "subs": 1150000,
    "sig": {
-    "age_days": 276,
-    "views_per_day": 36132,
-    "recent_per_day": null,
-    "engagement": 0.0765,
+    "age_days": 277,
+    "views_per_day": 36047,
+    "recent_per_day": 12538,
+    "engagement": 0.0764,
     "subs": 1150000,
     "views_per_sub": 8.7
    }
@@ -1587,25 +2316,29 @@
    "channel_id": "UC1kuPkP0SvBKzt2LADuzSfw",
    "date": "2026-12-25",
    "seconds": 61,
-   "views": 9610360,
-   "likes": 74232,
-   "comments": 251,
+   "views": 9649989,
+   "likes": 74595,
+   "comments": 253,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 9610360
+    },
+    {
+     "d": "2026-12-31",
+     "v": 9649989
     }
    ],
-   "subs": 17300,
+   "subs": 17800,
    "sig": {
-    "age_days": 5,
-    "views_per_day": 1922072,
-    "recent_per_day": null,
+    "age_days": 6,
+    "views_per_day": 1608332,
+    "recent_per_day": 39629,
     "engagement": 0.0078,
-    "subs": 17300,
-    "views_per_sub": 555.5
+    "subs": 17800,
+    "views_per_sub": 542.1
    }
   },
   {
@@ -1615,8 +2348,8 @@
    "channel_id": "UCRebdHSR0v4fLqEz9PkbIAw",
    "date": "2026-12-23",
    "seconds": 40,
-   "views": 9501106,
-   "likes": 35551,
+   "views": 9532711,
+   "likes": 35699,
    "comments": 34,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -1624,16 +2357,20 @@
     {
      "d": "2026-12-30",
      "v": 9501106
+    },
+    {
+     "d": "2026-12-31",
+     "v": 9532711
     }
    ],
-   "subs": 3940,
+   "subs": 3980,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 1357301,
-    "recent_per_day": null,
+    "age_days": 8,
+    "views_per_day": 1191589,
+    "recent_per_day": 31605,
     "engagement": 0.0037,
-    "subs": 3940,
-    "views_per_sub": 2411.4
+    "subs": 3980,
+    "views_per_sub": 2395.2
    }
   },
   {
@@ -1643,8 +2380,8 @@
    "channel_id": "UCTAelqAgoraAuJEPT2BCiAQ",
    "date": "2026-12-10",
    "seconds": 31,
-   "views": 9288689,
-   "likes": 44270,
+   "views": 9289054,
+   "likes": 44234,
    "comments": 86,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -1652,16 +2389,20 @@
     {
      "d": "2026-12-30",
      "v": 9288689
+    },
+    {
+     "d": "2026-12-31",
+     "v": 9289054
     }
    ],
    "subs": 4290,
    "sig": {
-    "age_days": 20,
-    "views_per_day": 464434,
-    "recent_per_day": null,
+    "age_days": 21,
+    "views_per_day": 442336,
+    "recent_per_day": 365,
     "engagement": 0.0048,
     "subs": 4290,
-    "views_per_sub": 2165.2
+    "views_per_sub": 2165.3
    }
   },
   {
@@ -1671,8 +2412,8 @@
    "channel_id": "UCFKmmZI53tGtO9GBOg3aTcQ",
    "date": "2026-12-24",
    "seconds": 34,
-   "views": 9252622,
-   "likes": 38470,
+   "views": 9281007,
+   "likes": 38551,
    "comments": 73,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -1680,16 +2421,20 @@
     {
      "d": "2026-12-30",
      "v": 9252622
+    },
+    {
+     "d": "2026-12-31",
+     "v": 9281007
     }
    ],
-   "subs": 5640,
+   "subs": 5690,
    "sig": {
-    "age_days": 6,
-    "views_per_day": 1542104,
-    "recent_per_day": null,
+    "age_days": 7,
+    "views_per_day": 1325858,
+    "recent_per_day": 28385,
     "engagement": 0.0042,
-    "subs": 5640,
-    "views_per_sub": 1640.5
+    "subs": 5690,
+    "views_per_sub": 1631.1
    }
   },
   {
@@ -1699,8 +2444,8 @@
    "channel_id": "UCMpR6KFywYkwlbXgzsbjGfg",
    "date": "2026-12-20",
    "seconds": 43,
-   "views": 8555880,
-   "likes": 65682,
+   "views": 8568634,
+   "likes": 65711,
    "comments": 154,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -1708,16 +2453,78 @@
     {
      "d": "2026-12-30",
      "v": 8555880
+    },
+    {
+     "d": "2026-12-31",
+     "v": 8568634
     }
    ],
-   "subs": 10000,
+   "subs": 10100,
    "sig": {
-    "age_days": 10,
-    "views_per_day": 855588,
-    "recent_per_day": null,
+    "age_days": 11,
+    "views_per_day": 778967,
+    "recent_per_day": 12754,
     "engagement": 0.0077,
-    "subs": 10000,
-    "views_per_sub": 855.6
+    "subs": 10100,
+    "views_per_sub": 848.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ChfgVSCWap8",
+   "title": "Comfort Grows Weak Roots #discipline #animation #motivation",
+   "creator": "Two Paths",
+   "channel_id": "UCVd8EraEBnJRWH1vneR099g",
+   "date": "2026-12-29",
+   "seconds": 51,
+   "views": 8424572,
+   "likes": 45031,
+   "comments": 56,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/ChfgVSCWap8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 8424572
+    }
+   ],
+   "subs": 12200,
+   "sig": {
+    "age_days": 2,
+    "views_per_day": 4212286,
+    "recent_per_day": null,
+    "engagement": 0.0054,
+    "subs": 12200,
+    "views_per_sub": 690.5
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8atK0pF4oJY",
+   "title": "DISCIPLINE | An Animated Short Film",
+   "creator": "Day One Films",
+   "channel_id": "UCUWG17RpxXBZ4avKIqPX6CQ",
+   "date": "2026-09-27",
+   "seconds": 159,
+   "views": 8035361,
+   "likes": 136737,
+   "comments": 3386,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/8atK0pF4oJY/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 8035361
+    }
+   ],
+   "subs": 131000,
+   "sig": {
+    "age_days": 95,
+    "views_per_day": 84583,
+    "recent_per_day": null,
+    "engagement": 0.0174,
+    "subs": 131000,
+    "views_per_sub": 61.3
    }
   },
   {
@@ -1727,25 +2534,59 @@
    "channel_id": "UCn5TuJCCsQo1RtWARgoWsbw",
    "date": "2025-01-24",
    "seconds": 5063,
-   "views": 7200039,
-   "likes": 230152,
-   "comments": 4474,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
+   "views": 7205194,
+   "likes": 230225,
+   "comments": 4475,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 7200039
+    },
+    {
+     "d": "2026-12-31",
+     "v": 7205194
     }
    ],
    "subs": 294000,
    "sig": {
-    "age_days": 705,
-    "views_per_day": 10213,
-    "recent_per_day": null,
+    "age_days": 706,
+    "views_per_day": 10206,
+    "recent_per_day": 5155,
     "engagement": 0.0326,
     "subs": 294000,
     "views_per_sub": 24.5
+   },
+   "thumb": "https://i.ytimg.com/vi/8Sm0A1IQZNY/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JcPbVZ07wL0",
+   "title": "Talent vs Hard Work 💪 Who Really Wins? #shorts",
+   "creator": "Grit in Motion",
+   "channel_id": "UCwopcJUpuDGdDnyEtyfWPAg",
+   "date": "2026-12-28",
+   "seconds": 22,
+   "views": 7104005,
+   "likes": 31267,
+   "comments": 42,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/JcPbVZ07wL0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 7104005
+    }
+   ],
+   "subs": 8460,
+   "sig": {
+    "age_days": 3,
+    "views_per_day": 2368002,
+    "recent_per_day": null,
+    "engagement": 0.0044,
+    "subs": 8460,
+    "views_per_sub": 839.7
    }
   },
   {
@@ -1755,25 +2596,29 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-17",
    "seconds": 46,
-   "views": 6858841,
-   "likes": 119966,
-   "comments": 2375,
+   "views": 6862291,
+   "likes": 119947,
+   "comments": 2378,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 6858841
+    },
+    {
+     "d": "2026-12-31",
+     "v": 6862291
     }
    ],
-   "subs": 153000,
+   "subs": 154000,
    "sig": {
-    "age_days": 43,
-    "views_per_day": 159508,
-    "recent_per_day": null,
+    "age_days": 44,
+    "views_per_day": 155961,
+    "recent_per_day": 3450,
     "engagement": 0.0178,
-    "subs": 153000,
-    "views_per_sub": 44.8
+    "subs": 154000,
+    "views_per_sub": 44.6
    }
   },
   {
@@ -1783,8 +2628,8 @@
    "channel_id": "UC6pGDc4bFGD1_36IKv3FnYg",
    "date": "2025-04-16",
    "seconds": 97,
-   "views": 6716238,
-   "likes": 70300,
+   "views": 6718120,
+   "likes": 70302,
    "comments": 1545,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -1792,16 +2637,194 @@
     {
      "d": "2026-12-30",
      "v": 6716238
+    },
+    {
+     "d": "2026-12-31",
+     "v": 6718120
     }
    ],
    "subs": 9610000,
    "sig": {
-    "age_days": 623,
-    "views_per_day": 10780,
-    "recent_per_day": null,
+    "age_days": 624,
+    "views_per_day": 10766,
+    "recent_per_day": 1882,
     "engagement": 0.0107,
     "subs": 9610000,
     "views_per_sub": 0.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JSFqxCsUwos",
+   "title": "The choice is yours #animemotivation #discipline #selfimprovement #stoicism #mindset #motivation",
+   "creator": "Warriormentality",
+   "channel_id": "UCR7j7XeuVljxHzoPE9rY4UQ",
+   "date": "2025-03-16",
+   "seconds": 9,
+   "views": 6714171,
+   "likes": 132198,
+   "comments": 928,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/JSFqxCsUwos/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6714171
+    }
+   ],
+   "subs": 6310,
+   "sig": {
+    "age_days": 655,
+    "views_per_day": 10251,
+    "recent_per_day": null,
+    "engagement": 0.0198,
+    "subs": 6310,
+    "views_per_sub": 1064.1
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CkP_8bkjf1E",
+   "title": "Psychology of Discipline (And How to Trick Your Brain Into Craving It)",
+   "creator": "PsychToons",
+   "channel_id": "UC7ogBsKt4AoJBu8bObb0QiA",
+   "date": "2026-07-30",
+   "seconds": 885,
+   "views": 6512636,
+   "likes": 123526,
+   "comments": 2224,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/CkP_8bkjf1E/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6512636
+    }
+   ],
+   "subs": 258000,
+   "sig": {
+    "age_days": 154,
+    "views_per_day": 42290,
+    "recent_per_day": null,
+    "engagement": 0.0193,
+    "subs": 258000,
+    "views_per_sub": 25.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OVvNglVKerE",
+   "title": "Believe in Yourself, Even When Nobody Else Does…",
+   "creator": "Beyond TV",
+   "channel_id": "UCsdwGr4SXFJrDx-eVUx-UKQ",
+   "date": "2026-12-26",
+   "seconds": 49,
+   "views": 6316954,
+   "likes": 32610,
+   "comments": 86,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/OVvNglVKerE/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6316954
+    }
+   ],
+   "subs": 23800,
+   "sig": {
+    "age_days": 5,
+    "views_per_day": 1263391,
+    "recent_per_day": null,
+    "engagement": 0.0052,
+    "subs": 23800,
+    "views_per_sub": 265.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gJctVD_oMx4",
+   "title": "How to Trick Your Brain Into Liking Discipline",
+   "creator": "Psyphoria",
+   "channel_id": "UC-6IQO6g1NuJiaS3uTId3oQ",
+   "date": "2025-10-12",
+   "seconds": 1632,
+   "views": 6094185,
+   "likes": 246577,
+   "comments": 5878,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/gJctVD_oMx4/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 6094185
+    }
+   ],
+   "subs": 870000,
+   "sig": {
+    "age_days": 445,
+    "views_per_day": 13695,
+    "recent_per_day": null,
+    "engagement": 0.0414,
+    "subs": 870000,
+    "views_per_sub": 7.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8crGkyd4QbQ",
+   "title": "Don't Follow the Crowd",
+   "creator": "SetMindsetVisuals",
+   "channel_id": "UCuMsclwAQJB432ktsonY52w",
+   "date": "2026-12-29",
+   "seconds": 33,
+   "views": 5641446,
+   "likes": 27003,
+   "comments": 39,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/8crGkyd4QbQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 5641446
+    }
+   ],
+   "subs": 13200,
+   "sig": {
+    "age_days": 2,
+    "views_per_day": 2820723,
+    "recent_per_day": null,
+    "engagement": 0.0048,
+    "subs": 13200,
+    "views_per_sub": 427.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VDBncKw5v_o",
+   "title": "If You’re Ambitious but Lazy, Watch This Samurai Lesson (Kaizen Method to Success)",
+   "creator": "KODEN OBSCURE",
+   "channel_id": "UCy-3MUXkovGrm4kp43V78bQ",
+   "date": "2025-09-07",
+   "seconds": 409,
+   "views": 5625647,
+   "likes": 224002,
+   "comments": 4648,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/VDBncKw5v_o/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 5625647
+    }
+   ],
+   "subs": 173000,
+   "sig": {
+    "age_days": 480,
+    "views_per_day": 11720,
+    "recent_per_day": null,
+    "engagement": 0.0406,
+    "subs": 173000,
+    "views_per_sub": 32.5
    }
   },
   {
@@ -1811,8 +2834,8 @@
    "channel_id": "UCAs1Iid9NLPxkQYdk0jyU3Q",
    "date": "2025-06-30",
    "seconds": 22,
-   "views": 5500585,
-   "likes": 145605,
+   "views": 5500872,
+   "likes": 145594,
    "comments": 3950,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -1820,13 +2843,17 @@
     {
      "d": "2026-12-30",
      "v": 5500585
+    },
+    {
+     "d": "2026-12-31",
+     "v": 5500872
     }
    ],
    "subs": 11500,
    "sig": {
-    "age_days": 548,
-    "views_per_day": 10038,
-    "recent_per_day": null,
+    "age_days": 549,
+    "views_per_day": 10020,
+    "recent_per_day": 287,
     "engagement": 0.0272,
     "subs": 11500,
     "views_per_sub": 478.3
@@ -1839,8 +2866,8 @@
    "channel_id": "UCHJUxszT9SNH8503Ag554hA",
    "date": "2026-12-06",
    "seconds": 141,
-   "views": 5135408,
-   "likes": 161791,
+   "views": 5136698,
+   "likes": 161808,
    "comments": 1513,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -1848,16 +2875,20 @@
     {
      "d": "2026-12-30",
      "v": 5135408
+    },
+    {
+     "d": "2026-12-31",
+     "v": 5136698
     }
    ],
    "subs": 10200,
    "sig": {
-    "age_days": 24,
-    "views_per_day": 213975,
-    "recent_per_day": null,
+    "age_days": 25,
+    "views_per_day": 205468,
+    "recent_per_day": 1290,
     "engagement": 0.0318,
     "subs": 10200,
-    "views_per_sub": 503.5
+    "views_per_sub": 503.6
    }
   },
   {
@@ -1867,333 +2898,29 @@
    "channel_id": "UCrECpkS7cLG2EuP1lD4AXZw",
    "date": "2026-12-21",
    "seconds": 39,
-   "views": 4824178,
+   "views": 5132904,
    "likes": 0,
-   "comments": 13,
+   "comments": 14,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
     {
      "d": "2026-12-30",
      "v": 4824178
+    },
+    {
+     "d": "2026-12-31",
+     "v": 5132904
     }
    ],
-   "subs": 3860,
+   "subs": 4530,
    "sig": {
-    "age_days": 9,
-    "views_per_day": 536020,
-    "recent_per_day": null,
+    "age_days": 10,
+    "views_per_day": 513290,
+    "recent_per_day": 308726,
     "engagement": 0.0,
-    "subs": 3860,
-    "views_per_sub": 1249.8
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=GzXwYbm_WxY",
-   "title": "Who do you want to be the last one standing?",
-   "creator": "Chuột Đồng",
-   "channel_id": "UCHoPpVyYMZrzeFfpwuPiXTw",
-   "date": "2026-12-21",
-   "seconds": 22,
-   "views": 4699837,
-   "likes": 12859,
-   "comments": 12,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 4699837
-    }
-   ],
-   "subs": 1100,
-   "sig": {
-    "age_days": 9,
-    "views_per_day": 522204,
-    "recent_per_day": null,
-    "engagement": 0.0027,
-    "subs": 1100,
-    "views_per_sub": 4272.6
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=5-fuhh4er1s",
-   "title": "Make Up The Lyrics 😜 (Animation Meme) Anim: RedFlowerCrown #shorts",
-   "creator": "Nutshell Animations",
-   "channel_id": "UChFs0d8syPIK6x8q4C6BrJw",
-   "date": "2025-03-11",
-   "seconds": 26,
-   "views": 4281392,
-   "likes": 112071,
-   "comments": 1175,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 4281392
-    }
-   ],
-   "subs": 11300000,
-   "sig": {
-    "age_days": 659,
-    "views_per_day": 6497,
-    "recent_per_day": null,
-    "engagement": 0.0265,
-    "subs": 11300000,
-    "views_per_sub": 0.4
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=77IFBiEmGMA",
-   "title": "Baby Marshall has no fear! | The Paw Patrol: Dino Movie Full Final Scene 🌀 4K",
-   "creator": "Boxoffice TV Kids",
-   "channel_id": "UCYU6HcVhxWi2MZ2qWgElhGg",
-   "date": "2026-10-26",
-   "seconds": 598,
-   "views": 3874573,
-   "likes": 8788,
-   "comments": 0,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3874573
-    }
-   ],
-   "subs": 234000,
-   "sig": {
-    "age_days": 65,
-    "views_per_day": 59609,
-    "recent_per_day": null,
-    "engagement": 0.0023,
-    "subs": 234000,
-    "views_per_sub": 16.6
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=LlLLk7dJA3c",
-   "title": "Every Plane Failed But He Got Across Anyway",
-   "creator": "Never Draw Back",
-   "channel_id": "UCL_wW0SR8VFmaTkq3-xUdwQ",
-   "date": "2026-12-23",
-   "seconds": 47,
-   "views": 3829295,
-   "likes": 30503,
-   "comments": 125,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3829295
-    }
-   ],
-   "subs": 55800,
-   "sig": {
-    "age_days": 7,
-    "views_per_day": 547042,
-    "recent_per_day": null,
-    "engagement": 0.008,
-    "subs": 55800,
-    "views_per_sub": 68.6
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FT_ln0RZ5T8",
-   "title": "When Cartoon Characters Tried To tell Us Something...",
-   "creator": "Psychic Wisdom",
-   "channel_id": "UCCFv4Ys2sNUSE4K2UjaJFEg",
-   "date": "2025-03-01",
-   "seconds": 1059,
-   "views": 3760253,
-   "likes": 129648,
-   "comments": 2368,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3760253
-    }
-   ],
-   "subs": 19200,
-   "sig": {
-    "age_days": 669,
-    "views_per_day": 5621,
-    "recent_per_day": null,
-    "engagement": 0.0351,
-    "subs": 19200,
-    "views_per_sub": 195.8
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=TrizwEkTIRc",
-   "title": "The Girl Who Makes A Million Mistakes –🏃‍♀️‍➡️ A story about growth mindset and not giving up!",
-   "creator": "Buddy Son Storytime",
-   "channel_id": "UCzZiparM1drXqoWp7bhIpZw",
-   "date": "2025-02-05",
-   "seconds": 430,
-   "views": 3591880,
-   "likes": 12290,
-   "comments": 0,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3591880
-    }
-   ],
-   "subs": 309000,
-   "sig": {
-    "age_days": 693,
-    "views_per_day": 5183,
-    "recent_per_day": null,
-    "engagement": 0.0034,
-    "subs": 309000,
-    "views_per_sub": 11.6
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=eioYulMp_5k",
-   "title": "Animated Short: Never Gonna Give You Up 丨Honkai: Star Rail",
-   "creator": "HoYoFair",
-   "channel_id": "UCb7ve-ncnLh41F4sYpFTcXA",
-   "date": "2026-04-01",
-   "seconds": 66,
-   "views": 3420051,
-   "likes": 142512,
-   "comments": 2853,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3420051
-    }
-   ],
-   "subs": 803000,
-   "sig": {
-    "age_days": 273,
-    "views_per_day": 12528,
-    "recent_per_day": null,
-    "engagement": 0.0425,
-    "subs": 803000,
-    "views_per_sub": 4.3
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=PE-nOhc2rb4",
-   "title": "Don't Dig More Holes. Dig Deeper 💧 | Motivational Story #shorts",
-   "creator": "Mr. Sticky Anime",
-   "channel_id": "UC1kuPkP0SvBKzt2LADuzSfw",
-   "date": "2026-12-23",
-   "seconds": 57,
-   "views": 3248231,
-   "likes": 30280,
-   "comments": 36,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3248231
-    }
-   ],
-   "subs": 17300,
-   "sig": {
-    "age_days": 7,
-    "views_per_day": 464033,
-    "recent_per_day": null,
-    "engagement": 0.0093,
-    "subs": 17300,
-    "views_per_sub": 187.8
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Nw3khhbWRmE",
-   "title": "Never Give Up",
-   "creator": "NEFFEX - Topic",
-   "channel_id": "UC281fR3Rg1O08xpxArdbdew",
-   "date": "2025-11-19",
-   "seconds": 252,
-   "views": 3019621,
-   "likes": 29476,
-   "comments": 88,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3019621
-    }
-   ],
-   "subs": 14200,
-   "sig": {
-    "age_days": 406,
-    "views_per_day": 7437,
-    "recent_per_day": null,
-    "engagement": 0.0098,
-    "subs": 14200,
-    "views_per_sub": 212.6
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=TssI3lDvOp8",
-   "title": "🪁 Never Give Up! MiniKo Learns to Keep Trying | MiniKoVerse | Life lesson Storytelling",
-   "creator": "MiniKoVerse",
-   "channel_id": "UCvyhFIvRjESBZ-DEyGrzsYg",
-   "date": "2026-10-25",
-   "seconds": 326,
-   "views": 1779550,
-   "likes": 3451,
-   "comments": 0,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 1779550
-    }
-   ],
-   "subs": 33300,
-   "sig": {
-    "age_days": 66,
-    "views_per_day": 26963,
-    "recent_per_day": null,
-    "engagement": 0.0019,
-    "subs": 33300,
-    "views_per_sub": 53.4
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=WRipbDa6fm4",
-   "title": "When Cartoons Explained Failure Better Than School Ever Did.",
-   "creator": "250K",
-   "channel_id": "UC7546GNKxqe8SjLWvag3qlA",
-   "date": "2026-01-19",
-   "seconds": 845,
-   "views": 1421575,
-   "likes": 65444,
-   "comments": 884,
-   "query": "never give up animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 1421575
-    }
-   ],
-   "subs": 26700,
-   "sig": {
-    "age_days": 345,
-    "views_per_day": 4121,
-    "recent_per_day": null,
-    "engagement": 0.0467,
-    "subs": 26700,
-    "views_per_sub": 53.2
+    "subs": 4530,
+    "views_per_sub": 1133.1
    }
   }
  ],
@@ -2300,6 +3027,20 @@
    "comments": 57
   },
   {
+   "url": "https://www.youtube.com/watch?v=qj_Vtdh9lC8",
+   "title": "No time for a movie? Try these 3 short films ❤️ #shorts",
+   "creator": "Chalchitra Talks",
+   "channel_id": "UCcbhpngcGDw-LemvWaEaT0Q",
+   "date": "2025-08-21",
+   "seconds": 99,
+   "views": 269741,
+   "likes": 11230,
+   "comments": 83,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/qj_Vtdh9lC8/hqdefault.jpg"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=mbWSDT8bbpM",
    "title": "Make 2027 the GREATEST COMEBACK of Your Life (Watch Before New Year)",
    "creator": "Rewirs",
@@ -2309,6 +3050,20 @@
    "views": 109674,
    "likes": 3036,
    "comments": 288
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=c79383PfCk4",
+   "title": "How to Make Viral Self Improvement Stickman Animation Short Films with AI | Full Tutorial",
+   "creator": "THE RADIO TV",
+   "channel_id": "UCCuGZkTfML_wifoXWItT1rQ",
+   "date": "2026-10-25",
+   "seconds": 658,
+   "views": 97335,
+   "likes": 1261,
+   "comments": 109,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/c79383PfCk4/hqdefault.jpg"
   },
   {
    "url": "https://www.youtube.com/watch?v=E4JmkZCVeVQ",
@@ -2331,6 +3086,286 @@
    "views": 74979,
    "likes": 854,
    "comments": 3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=v0dBREc18sA",
+   "title": "You Don’t Need Motivation. Just One More Day",
+   "creator": "Day Zero Films",
+   "channel_id": "UCrnGDCCG1Rt5ayizxAffkdA",
+   "date": "2026-10-10",
+   "seconds": 144,
+   "views": 5616,
+   "likes": 0,
+   "comments": 21,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/v0dBREc18sA/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=UcGXdwjmhg8",
+   "title": "Stop Waiting for Tomorrow.",
+   "creator": "2AM_Frames\n\n",
+   "channel_id": "UCfT5Yj5JIuBqliNjlTl0d-g",
+   "date": "2026-12-25",
+   "seconds": 48,
+   "views": 2820,
+   "likes": 0,
+   "comments": 1,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/UcGXdwjmhg8/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=tMkeOKEyqdY",
+   "title": "CHANCE | Minimalist Short Film | Telugu | 4K | Shot On iPhone | 2025",
+   "creator": "Fourth Wall Films",
+   "channel_id": "UCP0Z4gm-d9KSaHiJlsW139Q",
+   "date": "2025-12-21",
+   "seconds": 516,
+   "views": 1150,
+   "likes": 87,
+   "comments": 26,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/tMkeOKEyqdY/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=UeENPE1Ar7c",
+   "title": "🎬 Minimalism meets mythology.🖤 No color needed. Just greatness.",
+   "creator": "Life Quotes",
+   "channel_id": "UCIUmH7kTn4DLxlnmvvZzTdg",
+   "date": "2025-08-03",
+   "seconds": 18,
+   "views": 929,
+   "likes": 3,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/UeENPE1Ar7c/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nUXErW1c3uQ",
+   "title": "Calm Is Not Weakness. #Shorts",
+   "creator": "The Inner Room",
+   "channel_id": "UCyL-73G39qyF2tpqVaboj6w",
+   "date": "2026-11-13",
+   "seconds": 54,
+   "views": 803,
+   "likes": 12,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/nUXErW1c3uQ/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Y0bruJRhgtA",
+   "title": "You're Not Lazy. You're Paralyzed by \"Tomorrow\". | Animated Short Film #motivation #mindset",
+   "creator": "Day7films",
+   "channel_id": "UCmK8_VoEj1A5zTVpn9oiMSQ",
+   "date": "2026-10-27",
+   "seconds": 31,
+   "views": 775,
+   "likes": 2,
+   "comments": 1,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/Y0bruJRhgtA/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=15lVFhWs8B4",
+   "title": "Why \"NEST\" is a Minimalist Masterpiece",
+   "creator": "Troy (D) Ramos",
+   "channel_id": "UC-JvFdjuSEZvivBBs9o3cBA",
+   "date": "2026-05-06",
+   "seconds": 61,
+   "views": 595,
+   "likes": 20,
+   "comments": 1,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/15lVFhWs8B4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=329FzUEpHR4",
+   "title": "Not Today | Minimalist Stick-Figure Animation (Keep Going) #inspiration",
+   "creator": "Still Motion\n\n",
+   "channel_id": "UCdfzrx1wUmWtY1t1Ih4u2Rw",
+   "date": "2026-10-17",
+   "seconds": 61,
+   "views": 566,
+   "likes": 1,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/329FzUEpHR4/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=I_r1GutVPrc",
+   "title": "The Man with 12 Things – A Minimalist Story That Will Change How You See Life",
+   "creator": "Shivam’skr ",
+   "channel_id": "UC9gnV97tdd1WUBVip0aRThg",
+   "date": "2025-05-23",
+   "seconds": 94,
+   "views": 482,
+   "likes": 0,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/I_r1GutVPrc/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rYY4gKuWpss",
+   "title": "Every new thing made him happy... #animation #shortfilm",
+   "creator": "Loud Thoughts Films",
+   "channel_id": "UC5X2xGqyTGHNDOKvT9Ufh2w",
+   "date": "2026-12-26",
+   "seconds": 73,
+   "views": 420,
+   "likes": 3,
+   "comments": 1,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/rYY4gKuWpss/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BgCPNf1xv4k",
+   "title": "“The Shelf of Souls | Inspirational Short Film (Minimalist Animation)”",
+   "creator": "cartoonfox",
+   "channel_id": "UCQSbgk7XErRWLmBYTp6LOOw",
+   "date": "2025-05-17",
+   "seconds": 76,
+   "views": 409,
+   "likes": 7,
+   "comments": 1,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/BgCPNf1xv4k/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gjAOtaqsWdo",
+   "title": "The Survival of Kindness – Tamil Short Review 🎥🔥 | Minimalist Masterpiece Explained!",
+   "creator": "joji talks",
+   "channel_id": "UCcYNhhn8rGTzJi68qMhC07Q",
+   "date": "2025-05-29",
+   "seconds": 101,
+   "views": 343,
+   "likes": 7,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/gjAOtaqsWdo/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=B5AQnGLY334",
+   "title": "Nobody is coming to save you. #shorts #usa #usashorts #10million #usatoday",
+   "creator": "Silent Hours",
+   "channel_id": "UCUcdkC_5yRPO6jviWoM0Cng",
+   "date": "2026-12-24",
+   "seconds": 42,
+   "views": 314,
+   "likes": 4,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/B5AQnGLY334/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=aHXDFEIbfMw",
+   "title": "The Ladder Has No Top | A Minimalist Psychological #shortfilm #animatedshortfilm #animation",
+   "creator": "Wick Survives",
+   "channel_id": "UCtK-nshrII4qynUpo9nPxWQ",
+   "date": "2026-11-09",
+   "seconds": 33,
+   "views": 298,
+   "likes": 2,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/aHXDFEIbfMw/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GUNIqcfmn_g",
+   "title": "#iam #blackandwhitechallenge #shortfilm #human #yt #minimalism #literature #keşfet #edebiyat #foryou",
+   "creator": "Deryadakiserap",
+   "channel_id": "UCN_lz0BK67es1WTblQWCrYg",
+   "date": "2026-12-17",
+   "seconds": 16,
+   "views": 291,
+   "likes": 7,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/GUNIqcfmn_g/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4ZdUaZk3ok8",
+   "title": "NOBODY CLAPPED | An Animated Short Film",
+   "creator": "Minimalist Motivation",
+   "channel_id": "UCWeD41GUo8oos_s_HyFpi2Q",
+   "date": "2026-12-18",
+   "seconds": 332,
+   "views": 188,
+   "likes": 0,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/4ZdUaZk3ok8/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rITZ4vjXCNM",
+   "title": "\"The Cycle of Kindness: A Heartwarming Minimalist Animation | Pay It Forward Short Film\"",
+   "creator": "Stickit TV",
+   "channel_id": "UCasx7fA0WVVW2ntgZwprSWg",
+   "date": "2025-04-11",
+   "seconds": 37,
+   "views": 143,
+   "likes": 5,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/rITZ4vjXCNM/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WdTOlYk0E00",
+   "title": "The Path Has No End, Minimal Philosophical Short Film.#philosophy #shortfilm#minimalism#humanjourney",
+   "creator": "Huzur Odası | Nar Taneleri",
+   "channel_id": "UC9IdCGHjT1UdNpHWKaAf35w",
+   "date": "2026-07-15",
+   "seconds": 51,
+   "views": 133,
+   "likes": 4,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/WdTOlYk0E00/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=s6AdH16i4hw",
+   "title": "The Same Body, Lived Two Ways I An Animated Short Film That Change Your Mindest| Gym vs. No Gym",
+   "creator": "TitanFrame Studios",
+   "channel_id": "UCsetThPRQSIMwa1IdT4Yjog",
+   "date": "2026-12-07",
+   "seconds": 94,
+   "views": 81,
+   "likes": 3,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/s6AdH16i4hw/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cjgVGeN7Zao",
+   "title": "Tomorrow Is an Excuse.😴 | An Animated Short Film💪",
+   "creator": "KANHAIYA700",
+   "channel_id": "UC_wd8Eub766oOYB3bj7Gv8Q",
+   "date": "2026-12-11",
+   "seconds": 125,
+   "views": 74,
+   "likes": 0,
+   "comments": 0,
+   "query": "minimalist motivation short film",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/cjgVGeN7Zao/hqdefault.jpg"
   }
  ],
  "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"

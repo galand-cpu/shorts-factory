@@ -1,6 +1,6 @@
 {
  "page": "lab",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "profile": {
   "niche": "psychology",
   "sub_niche": "whiteboard psychology explainers about habits, emotions, confidence and decisions",
@@ -32,7 +32,7 @@
    "url": "https://www.instagram.com/reel/DffB6fAH3Kx/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18140486410655444",
@@ -45,7 +45,7 @@
    "url": "https://www.instagram.com/reel/DgDFB0gDcvV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18118377692075898",
@@ -58,20 +58,7 @@
    "url": "https://www.instagram.com/reel/Dez4FepvBP-/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
-  },
-  {
-   "id": "17935316658385596",
-   "creator": "asapscience",
-   "plays": 445243,
-   "likes": 12671,
-   "comments": 1435,
-   "posted": "2026-10-01T18:22:22+0000",
-   "caption": "Is your hand gay?",
-   "url": "https://www.instagram.com/reel/Dd9iKjVvCxU/",
-   "audio": null,
-   "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18121145071824100",
@@ -84,7 +71,7 @@
    "url": "https://www.instagram.com/reel/DgnIEpSGdBV/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18192631339412471",
@@ -97,7 +84,7 @@
    "url": "https://www.instagram.com/reel/DgVGkv-AXpu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "17932735890429370",
@@ -110,7 +97,7 @@
    "url": "https://www.instagram.com/reel/DhLLSQ4D3Cn/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18064739447789706",
@@ -123,7 +110,7 @@
    "url": "https://www.instagram.com/reel/DezuIv3P9YC/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18095478044468440",
@@ -136,7 +123,7 @@
    "url": "https://www.instagram.com/reel/DfNAWfWAewi/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "id": "18123131236962874",
@@ -149,15 +136,32 @@
    "url": "https://www.instagram.com/reel/DfxDfGSHceP/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
+  },
+  {
+   "id": "18049881032837655",
+   "creator": "asapscience",
+   "plays": 192381,
+   "likes": 333,
+   "comments": 32,
+   "posted": "2026-12-01T19:50:19+0000",
+   "caption": "Did you know that giving back is good for you? Be happier this holiday season with science! W/ cbc #cbckind",
+   "url": "https://www.instagram.com/reel/DgawyXCPcuy/",
+   "audio": null,
+   "source": "business_discovery",
+   "seen": "2026-12-31"
   }
  ],
  "formats": [
-  "caption hooks of the best 10 Reels: 2 open with a question, 0 with a number, 5 speak to 'you'",
+  "caption hooks of the best 10 Reels: 3 open with a question, 0 with a number, 5 speak to 'you'",
+  "pattern: Contrast everyday items with a hidden, alarming truth to spark immediate curiosity.",
+  "pattern: Pose a hypothetical averaging scenario to force the viewer to mentally calculate the result.",
+  "pattern: Present a provocative, counter-intuitive statement that challenges a deeply held social belief.",
+  "pattern: List three specific, escalating questions to promise a comprehensive, deep-dive explanation.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "accounts": [
    "kurzgesagt",
    "asapscience"
@@ -171,7 +175,43 @@
    "engagement per view: 0.041 on breakouts vs 0.039 (1.1x)",
    "most breakouts were posted on Sun (3 of 3)"
   ],
-  "why": [],
+  "why": [
+   {
+    "what": "Start the first line with a concrete number or statistic that quantifies the subject.",
+    "why": "Numbers create an instant sense of specificity and magnitude, triggering the brain's appetite for concrete information and making the claim feel more credible.",
+    "apply": "Begin our psychology reels with data‑driven hooks like \"90% of people\" or \"3 habits that\" to frame the topic with measurable weight.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Address the viewer directly with \"you\" in the opening line.",
+    "why": "Personal pronouns activate self‑referential processing, making the audience feel the content is relevant to their own life and increasing intrinsic motivation to watch.",
+    "apply": "Write openings such as \"You can rewire your confidence in 5 minutes\" to speak straight to the learner’s personal experience.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Use a declarative curiosity statement rather than a question to spark intrigue.",
+    "why": "A bold claim or surprising fact creates a knowledge gap that the viewer wants to close, leveraging the curiosity‑driven “information gap” effect without the mental effort of parsing a question.",
+    "apply": "Craft lines like \"The single habit that sabotages every decision you make\" to present a mystery that promises resolution inside the reel.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Provide a longer, descriptive caption (≈35 words) that expands on the hook with context or a mini‑story.",
+    "why": "Extended captions give the algorithm more textual signals and give viewers additional hooks to click, while also satisfying the need for background that reinforces the curiosity gap.",
+    "apply": "Add a concise paragraph after the hook that outlines the psychological principle, a relatable example, and a tease of the payoff, staying around 30‑40 words.",
+    "kind": "format",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Publish breakout reels on Sundays.",
+    "why": "Weekend usage spikes on short‑form platforms; posting when users have more leisure time increases the chance of organic discovery and higher view counts.",
+    "apply": "Schedule our highest‑potential psychology reels for Sunday evenings to capture the weekend audience surge.",
+    "kind": "timing",
+    "label": "AI ESTIMATE from captions + numbers"
+   }
+  ],
   "breakouts": [
    {
     "creator": "kurzgesagt",
