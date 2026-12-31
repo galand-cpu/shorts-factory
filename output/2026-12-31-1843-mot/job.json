@@ -1,0 +1,65 @@
+{
+  "job_id": "2026-12-31-1843-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "B32AEA",
+  "created": "2026-12-31T18:43:46",
+  "given_script": true,
+  "ideaId": "story-only-you-can-take-that-first-step",
+  "updated": "2026-12-31T18:49:37",
+  "title": "Only You Can Take That First Step",
+  "summary": "Courage usually comes after the step, not before it.",
+  "sources": [],
+  "slug": "only-you-can-take-that-first-step",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 14.2,
+  "kind": "story",
+  "plot": "stairs film: You wait for ready. / You leap into nothingness. / Your ground cracks. / You rise up. / Who gave you light?",
+  "duration_s": 21.1,
+  "lufs": -14.6,
+  "av": {
+    "overall": 9.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "music": 10,
+      "hook": 7.5,
+      "story": 9.0,
+      "originality": 8.0
+    }
+  },
+  "look_sound": {
+    "grade": 9.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10)"
+  },
+  "voice_role": null,
+  "scheduled": true,
+  "youtube_id": "rrwXvhbIeQA",
+  "youtube_url": "https://youtube.com/shorts/rrwXvhbIeQA",
+  "privacy": "private",
+  "publish_at": "2027-01-01T23:00:00Z",
+  "ig_due": "2027-01-01T23:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-01T23:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53054895858"
+}

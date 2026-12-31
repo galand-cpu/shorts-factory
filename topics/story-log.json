@@ -8299,5 +8299,72 @@
 "work",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-31",
+"title": "Only You Can Take That First Step",
+"slug": "only-you-can-take-that-first-step",
+"plot": "stairs film: You wait for ready. / You leap into nothingness. / Your ground cracks. / You rise up. / Who gave you light?",
+"format": "film",
+"lesson": "courage-first",
+"shape": "stairs",
+"opener": "dark",
+"cast": "she",
+"place": "stairs",
+"look": {
+"pal": "rose",
+"bg": "black",
+"fig": "she",
+"head": true,
+"glow": true
+},
+"words_said": "You wait for ready. / You leap into nothingness. / Your ground cracks. / You rise up. / Who gave you light?",
+"names": [
+"She"
+],
+"plot_words": [
+"cracks",
+"film",
+"gave",
+"ground",
+"into",
+"leap",
+"light",
+"nothingness",
+"ready",
+"rise",
+"stairs",
+"wait",
+"you",
+"your"
+],
+"text_words": [
+"cracks",
+"gave",
+"ground",
+"into",
+"leap",
+"light",
+"nothingness",
+"ready",
+"rise",
+"wait",
+"you",
+"your"
+],
+"hook_words": [
+"ready",
+"wait",
+"you"
+],
+"title_words": [
+"can",
+"first",
+"only",
+"step",
+"take",
+"you"
+]
 }
 ]
