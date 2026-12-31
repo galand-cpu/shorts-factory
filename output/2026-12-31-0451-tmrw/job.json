@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-0451-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "59190D",
+  "created": "2026-12-31T04:51:08",
+  "given_script": true,
+  "ideaId": "story-why-flying-you-to-mars-is-almost-impossible",
+  "updated": "2026-12-31T05:50:31",
+  "title": "Why Flying YOU to Mars Is Almost IMPOSSIBLE",
+  "summary": "",
+  "sources": [],
+  "slug": "why-flying-you-to-mars-is-almost-impossible",
+  "voice_engine": "kokoro:am_michael",
+  "shots": 101,
+  "shot_change": 17.5,
+  "kind": "explain",
+  "form": "long",
+  "plot": "mars-trip",
+  "duration_s": 588.9,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 7,
+      "visual": 7,
+      "voice": 7,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 7.7,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 7,
+      "music": 10,
+      "voice": 7
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 9.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 9.0/10 (audio 10, visual 7, pacing 7, music 10, voice 7)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "ExaLivlPFuQ",
+  "youtube_url": "https://youtube.com/shorts/ExaLivlPFuQ",
+  "privacy": "private",
+  "publish_at": "2026-12-31T14:00:00Z",
+  "media_run": "52938995765"
+}
