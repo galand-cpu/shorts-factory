@@ -1,0 +1,246 @@
+{
+  "title": "Why You Secretly Think You Are Better Than Everyone",
+  "lines": [
+    {
+      "text": "You firmly believe your driving skills and your intelligence sit comfortably above the median average.",
+      "view": "scale",
+      "items": [
+        "Your skills",
+        "Average",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "An overwhelming majority of people share this exact same golden opinion about themselves.",
+      "view": "person",
+      "items": [
+        "happy",
+        "I am above average",
+        "star"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists call this clever mental trick your self-enhancement bias.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Self enhancement bias"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It acts as a heavy protective emotional shield.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Emotional shield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This cognitive armor guards your mind against heavy depression and despair.",
+      "view": "brain",
+      "items": [
+        "whole",
+        "Mental armor"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch when reality finally taps on your shoulder.",
+      "view": "question",
+      "items": [
+        "Is it all a trick?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Not everyone can truly be above average at everything they try.",
+      "view": "title",
+      "items": [
+        "Not everyone can truly be above"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain simply bends the rules to keep you feeling confident.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Bending rules"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next time you feel superior remember your mind just wants to keep you safe.",
+      "view": "title",
+      "items": [
+        "Staying safe"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow our channel for more fascinating psychology insights every single day.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover why your brain secretly convinces you that you are better at everything than everyone else. Uncover the science behind the self-enhancement bias.",
+  "tags": [
+    "psychology",
+    "mind",
+    "bias",
+    "thinking",
+    "brain",
+    "confidence"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "why-do-we-believe-we-are-above-average",
+  "pillar": "confidence",
+  "slug": "why-you-secretly-think-you-are-better-than-everyone",
+  "marks": {
+    "hook": 8,
+    "clear": 9,
+    "true": 9,
+    "pictures": 8,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "short",
+    "lesson": "why-do-we-believe-we-are-above-average",
+    "place": "confidence",
+    "opener": "scale",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

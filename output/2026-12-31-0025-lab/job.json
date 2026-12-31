@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-31-0025-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "0C14E4",
+  "created": "2026-12-31T00:25:06",
+  "given_script": true,
+  "ideaId": "story-why-you-secretly-think-you-are-better-than-everyone",
+  "updated": "2026-12-31T00:34:26",
+  "title": "Why You Secretly Think You Are Better Than Everyone",
+  "summary": "",
+  "sources": [],
+  "slug": "why-you-secretly-think-you-are-better-than-everyone",
+  "voice_engine": "qwen:lab_narr_a",
+  "shots": 10,
+  "shot_change": 12.7,
+  "kind": "explain",
+  "form": "short",
+  "plot": "why-do-we-believe-we-are-above-average",
+  "duration_s": 38.8,
+  "lufs": -14.1,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.8,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "Jc-Qn0UwQZ4",
+  "youtube_url": "https://youtube.com/shorts/Jc-Qn0UwQZ4",
+  "privacy": "private",
+  "publish_at": "2026-12-31T17:00:00Z",
+  "media_run": "52908100781"
+}

@@ -4260,5 +4260,32 @@
 "dissolve",
 "iris"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-you-secretly-think-you-are-better-than-everyone",
+"cam": [
+"crane_down",
+"push_detail",
+"truck",
+"push_detail",
+"crane_up",
+"crash",
+"push_detail",
+"crane_up",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"zoom",
+"iris",
+"zoom",
+"slide",
+"smash",
+"zoom",
+"slide",
+"dissolve",
+"zoom"
+]
 }
 ]
