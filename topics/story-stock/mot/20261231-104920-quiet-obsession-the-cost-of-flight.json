@@ -1,0 +1,73 @@
+{
+ "slug": "quiet-obsession-the-cost-of-flight",
+ "title": "Quiet Obsession | The Cost of Flight",
+ "plot": "plane film: Your first 100 fail. / Ego tastes dirt. / Patience feels identical to foolishness. / Numb hands throw again. / Did one rise erase every crash?",
+ "summary": "It does not have to work every time. It has to work once.",
+ "description": "Every failed attempt feels like wasted time until the moment one catches air. The pile behind you is the exact height you needed.\n\nSave this for the day you need it.",
+ "tags": [
+  "persistence",
+  "resilience",
+  "discipline",
+  "focus",
+  "growth"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "gold",
+  "bg": "navy",
+  "fig": "she",
+  "head": false,
+  "glow": false
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your first 100 fail. / Ego tastes dirt. / Patience feels identical to foolishness. / Numb hands throw again. / Did one rise erase every crash?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "plane"
+ },
+ "words": {
+  "open": "Your first 100 fail.",
+  "fall": "Ego tastes dirt.",
+  "pile": "Patience feels identical to foolishness.",
+  "last": "Numb hands throw again.",
+  "end": "Did one rise erase every crash?"
+ },
+ "sources": [],
+ "words_said": "Your first 100 fail. / Ego tastes dirt. / Patience feels identical to foolishness. / Numb hands throw again. / Did one rise erase every crash?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "fly-once",
+  "shape": "plane",
+  "opener": "dark",
+  "cast": "she",
+  "place": "plane",
+  "look": {
+   "pal": "gold",
+   "bg": "navy",
+   "fig": "she",
+   "head": false,
+   "glow": false
+  },
+  "words_said": "Your first 100 fail. / Ego tastes dirt. / Patience feels identical to foolishness. / Numb hands throw again. / Did one rise erase every crash?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 8,
+  "hook": 8,
+  "tension": 9,
+  "reply": 8
+ }
+}

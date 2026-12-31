@@ -8068,5 +8068,86 @@
 "runs",
 "wind"
 ]
+},
+{
+"brand": "mot",
+"date": "2026-12-31",
+"title": "Quiet Obsession | The Cost of Flight",
+"slug": "quiet-obsession-the-cost-of-flight",
+"plot": "plane film: Your first 100 fail. / Ego tastes dirt. / Patience feels identical to foolishness. / Numb hands throw again. / Did one rise erase every crash?",
+"format": "film",
+"lesson": "fly-once",
+"shape": "plane",
+"opener": "dark",
+"cast": "she",
+"place": "plane",
+"look": {
+"pal": "gold",
+"bg": "navy",
+"fig": "she",
+"head": false,
+"glow": false
+},
+"words_said": "Your first 100 fail. / Ego tastes dirt. / Patience feels identical to foolishness. / Numb hands throw again. / Did one rise erase every crash?",
+"names": [
+"She"
+],
+"plot_words": [
+"again",
+"crash",
+"did",
+"dirt",
+"ego",
+"erase",
+"every",
+"fail",
+"feels",
+"film",
+"first",
+"foolishness",
+"hands",
+"identical",
+"numb",
+"one",
+"patience",
+"plane",
+"rise",
+"tastes",
+"throw",
+"your"
+],
+"text_words": [
+"again",
+"crash",
+"did",
+"dirt",
+"ego",
+"erase",
+"every",
+"fail",
+"feels",
+"first",
+"foolishness",
+"hands",
+"identical",
+"numb",
+"one",
+"patience",
+"rise",
+"tastes",
+"throw",
+"your"
+],
+"hook_words": [
+"fail",
+"first",
+"your"
+],
+"title_words": [
+"cost",
+"flight",
+"obsession",
+"quiet"
+]
 }
 ]
