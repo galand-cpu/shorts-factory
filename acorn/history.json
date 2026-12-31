@@ -202,5 +202,25 @@
    "wrong": "",
    "fix": "Ensure all interactive counting prompts match the exact number of visual items mentioned in the text to avoid confusion. Keep the dialogue short and sweet for very young viewers."
   }
+ },
+ {
+  "for": "2026-12-31 17",
+  "publish_at": "2026-12-31T22:00:00Z",
+  "youtube": "qqPkdv-WEgI",
+  "short": "keacH_M4kjo",
+  "short_at": "2027-01-01T00:00:00Z",
+  "title": "Granny Moss and the Big Hug",
+  "lesson": "feeling-sad",
+  "lead": "Granny Moss",
+  "place": "garden",
+  "editor": {
+   "story": 9.0,
+   "fun": 8.0,
+   "kids": 9.0,
+   "learn": 7.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Correct mismatched on-screen cards where white snowflakes show red circle cards, and align count cards with spoken items (e.g., fix the 3-acorn card showing during two snowflakes)."
+  }
  }
 ]
