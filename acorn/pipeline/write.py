@@ -159,7 +159,8 @@ def _learned() -> str:
         sys.path.insert(0, str(ROOT))
         from worker.learning import profile
         from worker.trends import breakouts
-        return breakouts.text("acorn") + profile.text("acorn")
+        from worker.learning import reference
+        return breakouts.text("acorn") + reference.text("acorn") + profile.text("acorn")
     except Exception:  # noqa: BLE001
         return ""
 
