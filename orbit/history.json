@@ -22,5 +22,31 @@
    "game": "xUjjRQA20Oc",
    "song": "105Tv9z_98Q"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "title": "The Secret Reef Builders",
+  "idea": "How coral reefs are made by tiny animals",
+  "place": "ocean",
+  "lead": [
+   "kiko",
+   "pip"
+  ],
+  "guest": "poli",
+  "gag": "Pip keeps catching glowing floating sea bubbles on his antennae, making cheerful squeaky popping noises and hovering upward whenever he giggles.",
+  "editor": {
+   "story": 8,
+   "fun": 7,
+   "kids": 8,
+   "learn": 8,
+   "characters": 8,
+   "fix": "1. Change Pip's line from polyps 'marching' to 'floating' or 'swimming' so kids understand how larvae move. 2. Visually show the strong ocean current hitting the finished cups to test their strength. 3. Mention that building a giant reef takes time so children don't think it happens in seconds."
+  },
+  "youtube": {
+   "episode": "s-SxiZHto0Y"
+  },
+  "publish": {
+   "episode": "2026-12-31T15:00:00Z"
+  }
  }
 ]
