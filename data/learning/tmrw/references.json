@@ -1,0 +1,273 @@
+{
+ "videos": {
+  "e193a7c293cf6443": {
+   "id": "e193a7c293cf6443",
+   "file": "ref.mp4",
+   "analysed": "2026-12-31",
+   "brand": "tmrw",
+   "url": "https://archive.org/download/NasaWhyFiles-HistoryOfElectricity/NASAWF-HistoryOfElectricity_512kb.mp4",
+   "creator": "NASA LaRC Office of Education",
+   "views": 98461,
+   "likes": null,
+   "comments": null,
+   "permission": "public domain (US government work, NASA) - studied for techniques only; media deleted after analysis",
+   "source": "cc",
+   "engagement_rate": 0.0,
+   "duration_s": 102.0,
+   "opening_hook": {
+    "first_words": "And now, the history of electricity. Here's Dr. Textbook. Hello. Maybe you think that",
+    "speech_starts_s": 6.63,
+    "first_cut_s": 0.25,
+    "first_frame_text": [],
+    "first_text": ""
+   },
+   "narration": {
+    "has_speech": true,
+    "words_per_minute": 144.8,
+    "pauses": {
+     "count": 15,
+     "total": 18.05,
+     "longest": {
+      "start": 0.74,
+      "end": 7.33
+     },
+     "by_length": {
+      "0.3-0.7": 9,
+      "0.7-1.5": 2,
+      "1.5-3": 3,
+      "3+": 1
+     }
+    },
+    "speech_share": 0.853,
+    "voice_score": 7
+   },
+   "music_and_sound": {
+    "music_share": 0.147,
+    "noise_share": 0.0,
+    "silence_share": 0.0,
+    "loudness": {
+     "integrated_lufs": -12.2,
+     "range_lu": 2.9,
+     "true_peak_dbfs": 0.5
+    },
+    "music_score": 10
+   },
+   "visual": {
+    "palette": [
+     "#040302",
+     "#11121f",
+     "#3a2f1f",
+     "#635544",
+     "#968f80"
+    ],
+    "contrast": 40.1,
+    "brightness": 39.2,
+    "colourfulness": 29.1,
+    "still_share": 0.0,
+    "black_share": 0.0
+   },
+   "editing": {
+    "hard_cuts": 6,
+    "cut_times_s": [
+     0.25,
+     2.75,
+     15.0,
+     30.25,
+     63.0,
+     73.5
+    ],
+    "cuts_per_10s": 0.59,
+    "picture_changes_per_min": 37.5,
+    "pacing_score": 4,
+    "loops": true
+   },
+   "captions": {
+    "on_screen_text_share": 0.72,
+    "word_by_word": null,
+    "lines": 16
+   },
+   "ending": {
+    "last_words": null,
+    "last_text": "History The",
+    "call_to_action": false
+   },
+   "look_and_sound_grade": "visuals 7.0/10 | sound 7.7/10 (audio 6, visual 10, pacing 4, music 10, voice 7) - FAILED: script has no editor mark",
+   "transcript": null,
+   "key_frames": [],
+   "page": "https://archive.org/details/NasaWhyFiles-HistoryOfElectricity",
+   "title": "NASA Why? Files - History of Electricity",
+   "category": "collection:(nasa) AND mediatype:movies AND title:(explained OR animation OR ScienceCasts OR \"what is\" OR how OR why)",
+   "licence": "public domain (US government work, NASA)",
+   "origin": "original publisher (nasa)",
+   "popularity_unit": "downloads (all time)",
+   "source_site": "Internet Archive",
+   "role": "reference",
+   "role_why": "slow cinematic, narrated, text on screen",
+   "approach": "slow cinematic, narrated, text on screen",
+   "resources": {
+    "peak_memory_mb": 633,
+    "lowest_free_memory_mb": 741,
+    "temp_storage_mb": 8.0
+   },
+   "deleted_media": true,
+   "attribution": "\"NASA Why? Files - History of Electricity\" by NASA LaRC Office of Education, public domain (US government work, NASA), https://archive.org/details/NasaWhyFiles-HistoryOfElectricity"
+  },
+  "dfa3603c4b8e7491": {
+   "id": "dfa3603c4b8e7491",
+   "file": "ref.mp4",
+   "analysed": "2026-12-31",
+   "brand": "tmrw",
+   "url": "https://archive.org/download/CX_Mission_Short3b_HDweb.wmv/CX_Mission_Short3b_HDweb_512kb.mp4",
+   "creator": "NASA",
+   "views": 7013,
+   "likes": null,
+   "comments": null,
+   "permission": "public domain (US government work, NASA) - studied for techniques only; media deleted after analysis",
+   "source": "cc",
+   "engagement_rate": 0.0,
+   "duration_s": 217.2,
+   "opening_hook": {
+    "first_words": "Copy during next turn. Bye-bye.",
+    "speech_starts_s": 9.65,
+    "first_cut_s": 1.25,
+    "first_frame_text": [],
+    "first_text": ""
+   },
+   "narration": {
+    "has_speech": true,
+    "words_per_minute": 151.5,
+    "pauses": {
+     "count": 1,
+     "total": 0.35,
+     "longest": {
+      "start": 12.93,
+      "end": 13.28
+     },
+     "by_length": {
+      "0.3-0.7": 1,
+      "0.7-1.5": 0,
+      "1.5-3": 0,
+      "3+": 0
+     }
+    },
+    "speech_share": 0.023,
+    "voice_score": 6
+   },
+   "music_and_sound": {
+    "music_share": 0.946,
+    "noise_share": 0.005,
+    "silence_share": 0.026,
+    "loudness": {
+     "integrated_lufs": -11.0,
+     "range_lu": 9.7,
+     "true_peak_dbfs": 2.2
+    },
+    "music_score": 10
+   },
+   "visual": {
+    "palette": [
+     "#040506",
+     "#5d7da1",
+     "#2a2f34",
+     "#63635e",
+     "#afbdc6"
+    ],
+    "contrast": 47.6,
+    "brightness": 81.1,
+    "colourfulness": 26.2,
+    "still_share": 0.0,
+    "black_share": 0.02
+   },
+   "editing": {
+    "hard_cuts": 40,
+    "cut_times_s": [
+     1.25,
+     21.25,
+     28.75,
+     35.0,
+     37.0,
+     42.0,
+     44.25,
+     51.25,
+     69.75,
+     70.5,
+     78.75,
+     81.0,
+     86.75,
+     93.5,
+     96.5,
+     97.5,
+     100.0,
+     103.25,
+     107.25,
+     110.25,
+     110.75,
+     123.25,
+     125.25,
+     125.75,
+     126.75,
+     127.25,
+     132.25,
+     132.75,
+     157.25,
+     162.0,
+     167.0,
+     172.0,
+     174.5,
+     184.75,
+     187.0,
+     189.5,
+     191.75,
+     202.25,
+     204.5,
+     206.75
+    ],
+    "cuts_per_10s": 1.84,
+    "picture_changes_per_min": 68.6,
+    "pacing_score": 4,
+    "loops": true
+   },
+   "captions": {
+    "on_screen_text_share": 0.07,
+    "word_by_word": null,
+    "lines": 4
+   },
+   "ending": {
+    "last_words": null,
+    "last_text": "",
+    "call_to_action": false
+   },
+   "look_and_sound_grade": "visuals 7.0/10 | sound 7.3/10 (audio 6, visual 10, pacing 4, music 10, voice 6) - FAILED: script has no editor mark",
+   "transcript": null,
+   "key_frames": [],
+   "page": "https://archive.org/details/CX_Mission_Short3b_HDweb.wmv",
+   "title": "Animation: To the Moon",
+   "category": "collection:(nasa) AND mediatype:movies AND title:(explained OR animation OR ScienceCasts OR \"what is\" OR how OR why)",
+   "licence": "public domain (US government work, NASA)",
+   "origin": "original publisher (nasa)",
+   "popularity_unit": "downloads (all time)",
+   "source_site": "Internet Archive",
+   "role": "reference",
+   "role_why": "steady, narrated",
+   "approach": "steady, narrated",
+   "resources": {
+    "peak_memory_mb": 601,
+    "lowest_free_memory_mb": 670,
+    "temp_storage_mb": 16.4,
+    "paused_s": 0
+   },
+   "deleted_media": true,
+   "attribution": "\"Animation: To the Moon\" by NASA, public domain (US government work, NASA), https://archive.org/details/CX_Mission_Short3b_HDweb.wmv"
+  }
+ },
+ "cc_skipped": {},
+ "cc_retry": {},
+ "cc_failures": [],
+ "cc_last_run": {
+  "date": "2026-12-31",
+  "candidates": 18,
+  "analysed": 1,
+  "retry_queue": 0,
+  "skip_reasons": {}
+ }
+}

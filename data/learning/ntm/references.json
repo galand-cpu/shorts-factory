@@ -1,0 +1,343 @@
+{
+ "videos": {
+  "6a212b581aa73f45": {
+   "id": "6a212b581aa73f45",
+   "file": "social.mp4",
+   "analysed": "2026-12-30",
+   "brand": "ntm",
+   "url": "https://www.youtube.com/watch?v=EG12-vVVCWQ",
+   "creator": "Notice the Mind",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "permission": "our own video (made by our factory)",
+   "source": "own",
+   "engagement_rate": null,
+   "duration_s": 34.6,
+   "opening_hook": {
+    "first_words": "Did you see a blue car park outside? Wait, was there a blue car?",
+    "speech_starts_s": 0.0,
+    "first_cut_s": 3.5,
+    "first_frame_text": [],
+    "first_text": "SAW A BLUE CAR? | A Yes | B No | DID YOU SEE A BLUE CAR PARK OUTSIDE? WAS THERE A BLUE"
+   },
+   "narration": {
+    "has_speech": true,
+    "words_per_minute": 149.0,
+    "pauses": {
+     "count": 9,
+     "total": 4.78,
+     "longest": {
+      "start": 2.46,
+      "end": 3.62
+     },
+     "by_length": {
+      "0.3-0.7": 8,
+      "0.7-1.5": 1,
+      "1.5-3": 0,
+      "3+": 0
+     }
+    },
+    "speech_share": 0.941,
+    "voice_score": 10
+   },
+   "music_and_sound": {
+    "music_share": 0.059,
+    "noise_share": 0.0,
+    "silence_share": 0.0,
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "range_lu": 3.0,
+     "true_peak_dbfs": -2.8
+    },
+    "music_score": 10
+   },
+   "visual": {
+    "palette": [
+     "#0c0b10",
+     "#271f25",
+     "#ed7f91",
+     "#efece7",
+     "#7c6672"
+    ],
+    "contrast": 57.2,
+    "brightness": 38.3,
+    "colourfulness": 26.6,
+    "still_share": 0.0,
+    "black_share": 0.0
+   },
+   "editing": {
+    "hard_cuts": 6,
+    "cut_times_s": [
+     3.5,
+     12.75,
+     16.5,
+     22.0,
+     24.75,
+     31.25
+    ],
+    "cuts_per_10s": 1.74,
+    "picture_changes_per_min": 61.7,
+    "pacing_score": 4,
+    "loops": false
+   },
+   "captions": {
+    "on_screen_text_share": 0.97,
+    "word_by_word": true,
+    "lines": 34
+   },
+   "ending": {
+    "last_words": "the receipt",
+    "last_text": "NOTICE THE MIND | @noticethemind",
+    "call_to_action": false
+   },
+   "look_and_sound_grade": "visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10) - FAILED: script has no editor mark",
+   "transcript": "Did you see a blue car park outside? Wait, was there a blue car? Most people remember one if asked that way. That is the misinformation effect in action. Your brain weaves the suggestion right into the original memory. In a classic study, researchers found leading questions changed witness details. Let us check what actually happened in the study. I just hallucinated an entire sedan. always ask yourself if you actually saw the detail first next time ask me for the receipt",
+   "key_frames": [
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_001_00000.100s.jpg",
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_006_00004.078s.jpg",
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_011_00008.219s.jpg",
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_016_00012.360s.jpg",
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_021_00016.500s.jpg",
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_026_00021.657s.jpg",
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_031_00027.204s.jpg",
+    "references\\ntm\\work\\6a212b581aa73f45\\frames\\frame_036_00030.885s.jpg"
+   ],
+   "job_id": "2026-12-30-1003-ntm",
+   "title": "Did Your Question Just Rewrite Your Memory?",
+   "published": "2026-12-31T00:00:00Z"
+  },
+  "94466669a13d229b": {
+   "id": "94466669a13d229b",
+   "file": "social.mp4",
+   "analysed": "2026-12-30",
+   "brand": "ntm",
+   "url": "https://www.youtube.com/watch?v=wqlMu2LgFUQ",
+   "creator": "Notice the Mind",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "permission": "our own video (made by our factory)",
+   "source": "own",
+   "engagement_rate": null,
+   "duration_s": 40.6,
+   "opening_hook": {
+    "first_words": "Your brain feels a cold text as a burn. You stare at your phone",
+    "speech_starts_s": 0.0,
+    "first_cut_s": 3.5,
+    "first_frame_text": [],
+    "first_text": "SOCIAL PAIN | ignored text | YOUR BRAIN FEELS A COLD TEXT AS A BURN. YOU STARE AT YOUR PHONE WAITING FOR A REPLY WHILE SITTING ALONE. OUCH. SHE BLOCKED OUR ENTIRE"
+   },
+   "narration": {
+    "has_speech": true,
+    "words_per_minute": 144.7,
+    "pauses": {
+     "count": 6,
+     "total": 2.96,
+     "longest": {
+      "start": 14.02,
+      "end": 14.75
+     },
+     "by_length": {
+      "0.3-0.7": 5,
+      "0.7-1.5": 1,
+      "1.5-3": 0,
+      "3+": 0
+     }
+    },
+    "speech_share": 0.975,
+    "voice_score": 10
+   },
+   "music_and_sound": {
+    "music_share": 0.025,
+    "noise_share": 0.0,
+    "silence_share": 0.0,
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "range_lu": 2.7,
+     "true_peak_dbfs": -2.6
+    },
+    "music_score": 10
+   },
+   "visual": {
+    "palette": [
+     "#0c0c10",
+     "#282026",
+     "#e87d8f",
+     "#ece9e4",
+     "#735b64"
+    ],
+    "contrast": 55.0,
+    "brightness": 36.1,
+    "colourfulness": 22.0,
+    "still_share": 0.0,
+    "black_share": 0.0
+   },
+   "editing": {
+    "hard_cuts": 6,
+    "cut_times_s": [
+     3.5,
+     10.5,
+     14.75,
+     19.5,
+     24.75,
+     35.25
+    ],
+    "cuts_per_10s": 1.48,
+    "picture_changes_per_min": 46.8,
+    "pacing_score": 4,
+    "loops": false
+   },
+   "captions": {
+    "on_screen_text_share": 0.95,
+    "word_by_word": true,
+    "lines": 24
+   },
+   "ending": {
+    "last_words": "",
+    "last_text": "NOTICE THE MIND | @noticethemind",
+    "call_to_action": false
+   },
+   "look_and_sound_grade": "visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10) - FAILED: script has no editor mark",
+   "transcript": "Your brain feels a cold text as a burn. You stare at your phone waiting for a reply while sitting alone. Ouch! She blocked our entire existence! Most people assume emotional hurt stay entirely in the mind. Being left out activates the exact same brain region as a burn. In a brain scan study, rejected players felt true neural distress. Evolution wired us this way because prehistoric isolation meant certain death. When someone ignores you, name the pain out loud to shrink the spike. Next time, just send a GIF of a crying puppy.",
+   "key_frames": [
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_001_00000.100s.jpg",
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_006_00004.156s.jpg",
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_011_00008.688s.jpg",
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_016_00013.171s.jpg",
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_021_00017.625s.jpg",
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_026_00022.078s.jpg",
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_031_00027.375s.jpg",
+    "references\\ntm\\work\\94466669a13d229b\\frames\\frame_036_00033.938s.jpg"
+   ],
+   "job_id": "2026-12-30-0456-ntm",
+   "title": "Why Being Ignored Literally Hurts",
+   "published": "2026-12-30T18:00:00Z"
+  },
+  "723fdb345bd9975d": {
+   "id": "723fdb345bd9975d",
+   "file": "ref.webm",
+   "analysed": "2026-12-31",
+   "brand": "ntm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_Dunning_Kruger_Effect_%28explainer_video_by_Sprouts%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "creator": "Sprouts",
+   "views": 8739,
+   "likes": null,
+   "comments": null,
+   "permission": "CC BY 3.0 - studied for techniques only; media deleted after analysis",
+   "source": "cc",
+   "engagement_rate": 0.0,
+   "duration_s": 260.9,
+   "opening_hook": {
+    "first_words": "On April 19th, 1995, McArthur Wheeler robbed a bank with his face glazed with",
+    "speech_starts_s": 2.96,
+    "first_cut_s": 20.75,
+    "first_frame_text": [
+     "sprouts",
+     "SCHOOLS"
+    ],
+    "first_text": "sprouts | SCHOOLS"
+   },
+   "narration": {
+    "has_speech": true,
+    "words_per_minute": 142.2,
+    "pauses": {
+     "count": 34,
+     "total": 43.24,
+     "longest": {
+      "start": 202.78,
+      "end": 218.66
+     },
+     "by_length": {
+      "0.3-0.7": 25,
+      "0.7-1.5": 2,
+      "1.5-3": 6,
+      "3+": 1
+     }
+    },
+    "speech_share": 0.826,
+    "voice_score": 6
+   },
+   "music_and_sound": {
+    "music_share": 0.075,
+    "noise_share": 0.0,
+    "silence_share": 0.099,
+    "loudness": {
+     "integrated_lufs": -19.1,
+     "range_lu": 5.3,
+     "true_peak_dbfs": -5.2
+    },
+    "music_score": 7
+   },
+   "visual": {
+    "palette": [
+     "#fefefe",
+     "#968e85",
+     "#d0d0d0",
+     "#0d0c0c",
+     "#5b5250"
+    ],
+    "contrast": 48.9,
+    "brightness": 233.3,
+    "colourfulness": 10.7,
+    "still_share": 0.38,
+    "black_share": 0.0
+   },
+   "editing": {
+    "hard_cuts": 7,
+    "cut_times_s": [
+     20.75,
+     34.5,
+     100.75,
+     139.75,
+     205.0,
+     236.5,
+     248.0
+    ],
+    "cuts_per_10s": 0.27,
+    "picture_changes_per_min": 10.6,
+    "pacing_score": 10,
+    "loops": null
+   },
+   "captions": {
+    "on_screen_text_share": 0.33,
+    "word_by_word": null,
+    "lines": 24
+   },
+   "ending": {
+    "last_words": null,
+    "last_text": "",
+    "call_to_action": false
+   },
+   "look_and_sound_grade": "visuals 10.0/10 | sound 5.7/10 (audio 4, visual 10, pacing 10, music 7, voice 6) - FAILED: audio 4/10: -19.1 LUFS, peak -5.2 dBFS (target -16..-13 LUFS, peak <= -1); script has no editor mark; sound 5.7/10 is below 7.0/10",
+   "transcript": null,
+   "key_frames": [],
+   "page": "https://commons.wikimedia.org/wiki/File:The_Dunning_Kruger_Effect_(explainer_video_by_Sprouts).webm",
+   "title": "The Dunning Kruger Effect (explainer video by Sprouts).webm",
+   "category": "cognitive bias explained",
+   "licence": "CC BY 3.0",
+   "origin": "licence-reviewed import of Sprouts's upload",
+   "popularity_unit": "plays (last 12 months)",
+   "source_site": "Wikimedia Commons",
+   "role": "reference",
+   "role_why": "slow cinematic, narrated",
+   "approach": "slow cinematic, narrated",
+   "resources": {
+    "peak_memory_mb": 684,
+    "lowest_free_memory_mb": 928,
+    "temp_storage_mb": 16.9
+   },
+   "deleted_media": true,
+   "attribution": "\"The Dunning Kruger Effect (explainer video by Sprouts).webm\" by Sprouts, CC BY 3.0, https://commons.wikimedia.org/wiki/File:The_Dunning_Kruger_Effect_(explainer_video_by_Sprouts).webm"
+  }
+ },
+ "cc_skipped": {},
+ "cc_failures": [],
+ "cc_last_run": {
+  "date": "2026-12-31",
+  "candidates": 10,
+  "analysed": 1,
+  "failures": 0,
+  "skip_reasons": {}
+ }
+}

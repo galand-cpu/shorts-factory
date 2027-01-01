@@ -1,0 +1,272 @@
+{
+ "videos": {
+  "064f0aa9632ee0dd": {
+   "id": "064f0aa9632ee0dd",
+   "file": "social.mp4",
+   "analysed": "2026-12-30",
+   "brand": "lab",
+   "url": "https://www.youtube.com/watch?v=D7L4f_vYGCU",
+   "creator": "The Mind Lab",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "permission": "our own video (made by our factory)",
+   "source": "own",
+   "engagement_rate": null,
+   "duration_s": 346.8,
+   "opening_hook": {
+    "first_words": "You proudly show off a crooked shelf, you spend all weekend building. Your friend",
+    "speech_starts_s": 0.0,
+    "first_cut_s": 0.25,
+    "first_frame_text": [
+     "PART 1",
+     "The Wobbly Table..",
+     "THE MIND LAB"
+    ],
+    "first_text": "PART 1 | The Wobbly Table.. | THE MIND LAB"
+   },
+   "narration": {
+    "has_speech": true,
+    "words_per_minute": 176.9,
+    "pauses": {
+     "count": 11,
+     "total": 3.99,
+     "longest": {
+      "start": 134.88,
+      "end": 135.33
+     },
+     "by_length": {
+      "0.3-0.7": 11,
+      "0.7-1.5": 0,
+      "1.5-3": 0,
+      "3+": 0
+     }
+    },
+    "speech_share": 0.996,
+    "voice_score": 10
+   },
+   "music_and_sound": {
+    "music_share": 0.004,
+    "noise_share": 0.0,
+    "silence_share": 0.0,
+    "loudness": {
+     "integrated_lufs": -16.0,
+     "range_lu": 1.6,
+     "true_peak_dbfs": -4.8
+    },
+    "music_score": 10
+   },
+   "visual": {
+    "palette": [
+     "#f8f7f2",
+     "#f4cdad",
+     "#2f292e",
+     "#e15366",
+     "#6a8ebc"
+    ],
+    "contrast": 29.4,
+    "brightness": 238.9,
+    "colourfulness": 22.5,
+    "still_share": 0.0,
+    "black_share": 0.0
+   },
+   "editing": {
+    "hard_cuts": 14,
+    "cut_times_s": [
+     0.25,
+     4.0,
+     6.75,
+     20.0,
+     74.75,
+     80.5,
+     85.5,
+     107.25,
+     112.75,
+     132.5,
+     176.5,
+     184.25,
+     187.5,
+     284.5
+    ],
+    "cuts_per_10s": 0.4,
+    "picture_changes_per_min": 10.2,
+    "pacing_score": 10,
+    "loops": false
+   },
+   "captions": {
+    "on_screen_text_share": 1.0,
+    "word_by_word": null,
+    "lines": 58
+   },
+   "ending": {
+    "last_words": "",
+    "last_text": "",
+    "call_to_action": true
+   },
+   "look_and_sound_grade": "visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10) - FAILED: script has no editor mark",
+   "transcript": "You proudly show off a crooked shelf, you spend all weekend building. Your friend comes over and sees a clumsy disaster. Why does your brain fall completely in love with your own messy labor? It feels personal, like a tiny piece of your soul is in the wood. We assume quality is what matters most in the things around us. If it looks professional, it must be valuable. Yet you refuse to throw away that terrible bookshelf. Your mind plays a fascinating trick every single time you sweat for something. Researchers noticed people were willing to pay more for furniture. They assembled themselves. Even origami folded with amateur hands beat out identical pre-built items. This strange psychological twist is known as the Ikea effect. Labor builds a bridge straight into your sense of ownership. Every screw you turn adds value inside your own perception. But here is the catch about how far this illusion goes. It only works if you actually finish the grueling task. If you quit halfway, the magic completely vanishes into frustration. Next, we will look at the exact 2012 experiment that proved this. Back in 2012, researchers decided to put your DIY obsession to a strict scientific test. Scientists Norton, Machan, and Airely wanted to see what happens when you build something yourself. They gathered participants and gave them flat-packed furniture and paper to fold into origami. Some people assembled the items with their own hands, while others just looked at finished ones. Then came the ultimate bidding auction to see how much cold cash everyone would hand over. The results revealed something hilarious about your brain and the value you assigned to objects. People were consistently willing to pay way more for the furniture they assembled themselves. They valued their own clumsy origami creations almost as much as expert professional designs. Even when the self-made table was noticeably wobbly, the builder thought it was a masterpiece. This unexpected quirk in human psychology was officially named the Ikea effect. Your effort acts like an emotional glue that binds your self-worth directly to the object. When you sweat over a project, your brain counts that labor as an investment of your soul. It is a neat mental shortcut that makes you proud of your own unique capabilities. But here is the catch about this illusion. It only triggers when you actually cross the finish line. Next, we will look at why abandoning your half-built projects leaves you feeling totally empty. Your muscles working signals the brain that something valuable is happening. Dopamine spikes as if you just want a tiny lottery. That chemical rush makes the finished piece feel richer than it really is. Even a wobbly table looks like a masterpiece when you built it. Science calls this the Ikea effect you overvalue self-assembled stuff. Why? Your brain treats effort like a deposit into an emotional bank. Every screw tightened adds a few cents of self-esteem. But the trick only works when you actually finish the job. If you quit halfway, the brain feels the deposit was never made. That's why abandoned projects sit in the closet, gathering dust and regret. Finishing gives a tiny victory signal to your identity. Your self-image upgrades from I'm trying to I did it. Even if the shelf wobbles, you'll still brag about building it. The danger? You might keep polishing mediocre work just to protect that feeling. Soon you'll ignore real quality and chase the warm glow of effort. To keep balance, ask yourself, does the result serve a purpose? Ready to see how finishing projects can boost your confidence? Stay tuned. Your friends see a crooked shelf that wobbles every time you put a mug down. They only see the awkward angle and the chipped paint on the side. They miss the hidden blood, sweat, and tears you poured into building it. That is the gap between your internal effort and external polish. To you, every scratch tells a story of late nights and stubborn problem-solving. To everyone else",
+   "key_frames": [
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_001_00000.100s.jpg",
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_006_00044.520s.jpg",
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_011_00085.500s.jpg",
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_016_00139.295s.jpg",
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_021_00192.854s.jpg",
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_026_00233.024s.jpg",
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_031_00266.499s.jpg",
+    "references\\lab\\work\\064f0aa9632ee0dd\\frames\\frame_036_00306.668s.jpg"
+   ],
+   "job_id": "2026-12-30-0654-lab",
+   "title": "Why You Love Things You Built Yourself",
+   "published": "2026-12-30T21:00:00Z"
+  },
+  "be94ee76bd9585f8": {
+   "id": "be94ee76bd9585f8",
+   "file": "ref.webm",
+   "analysed": "2026-12-31",
+   "brand": "lab",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Human_Auditory_System.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "creator": "Alexander Hess & Fabrice Göldi",
+   "views": 6570,
+   "likes": null,
+   "comments": null,
+   "permission": "CC BY-SA 4.0 - studied for techniques only; media deleted after analysis",
+   "source": "cc",
+   "engagement_rate": 0.0,
+   "duration_s": 652.0,
+   "opening_hook": {
+    "first_words": "In this video we explain the underlying anatomy and physiology of the human auditory",
+    "speech_starts_s": 5.2,
+    "first_cut_s": 0.25,
+    "first_frame_text": [],
+    "first_text": ""
+   },
+   "narration": {
+    "has_speech": true,
+    "words_per_minute": 158.6,
+    "pauses": {
+     "count": 80,
+     "total": 76.1,
+     "longest": {
+      "start": 207.97,
+      "end": 211.94
+     },
+     "by_length": {
+      "0.3-0.7": 23,
+      "0.7-1.5": 51,
+      "1.5-3": 3,
+      "3+": 3
+     }
+    },
+    "speech_share": 0.912,
+    "voice_score": 6
+   },
+   "music_and_sound": {
+    "music_share": 0.021,
+    "noise_share": 0.0,
+    "silence_share": 0.067,
+    "loudness": {
+     "integrated_lufs": -19.6,
+     "range_lu": 9.6,
+     "true_peak_dbfs": 0.1
+    },
+    "music_score": 10
+   },
+   "visual": {
+    "palette": [
+     "#fbeac7",
+     "#94bfae",
+     "#b88887",
+     "#f5af76",
+     "#2a6981"
+    ],
+    "contrast": 28.2,
+    "brightness": 183.7,
+    "colourfulness": 53.6,
+    "still_share": 0.91,
+    "black_share": 0.0
+   },
+   "editing": {
+    "hard_cuts": 15,
+    "cut_times_s": [
+     0.25,
+     4.0,
+     11.0,
+     47.25,
+     168.25,
+     209.25,
+     210.0,
+     326.5,
+     327.5,
+     503.75,
+     569.75,
+     570.25,
+     610.25,
+     631.5,
+     646.25
+    ],
+    "cuts_per_10s": 0.23,
+    "picture_changes_per_min": 2.7,
+    "pacing_score": 7,
+    "loops": false
+   },
+   "captions": {
+    "on_screen_text_share": 0.75,
+    "word_by_word": null,
+    "lines": 45
+   },
+   "ending": {
+    "last_words": null,
+    "last_text": "",
+    "call_to_action": false
+   },
+   "look_and_sound_grade": "visuals 6.5/10 | sound 6.7/10 (audio 4, visual 6, pacing 7, music 10, voice 6) - FAILED: audio 4/10: -19.6 LUFS, peak 0.1 dBFS (target -16..-13 LUFS, peak <= -1); script has no editor mark; visuals 6.5/10 is below 7.0/10; sound 6.7/10 is below 7.0/10",
+   "transcript": null,
+   "key_frames": [],
+   "page": "https://commons.wikimedia.org/wiki/File:Human_Auditory_System.webm",
+   "title": "Human Auditory System.webm",
+   "category": "neuroscience explained",
+   "licence": "CC BY-SA 4.0",
+   "origin": "original creator's own upload (Alexander Hess & Fabrice Göldi)",
+   "popularity_unit": "plays (last 12 months)",
+   "source_site": "Wikimedia Commons",
+   "role": "reference",
+   "role_why": "slow cinematic static illustrations, narrated, text on screen",
+   "approach": "slow cinematic static illustrations, narrated, text on screen",
+   "resources": {
+    "peak_memory_mb": 739,
+    "lowest_free_memory_mb": 579,
+    "temp_storage_mb": 54.2
+   },
+   "deleted_media": true,
+   "attribution": "\"Human Auditory System.webm\" by Alexander Hess & Fabrice Göldi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Human_Auditory_System.webm"
+  }
+ },
+ "cc_skipped": {
+  "File:How a Hard Drive Works - By Nick Parlante.webm": "not high-performing (1671 plays in 12 months)",
+  "File:How a Computer Works - from silicon to apps.webm": "outside the size/length limits",
+  "File:Crust of Rust- Atomics and Memory Ordering.webm": "outside the size/length limits",
+  "File:How To Programming in Houdini.webm": "outside the size/length limits",
+  "File:How Can Minority Theatre Become Part of the Mainstream in Europe? - Marginalized Voices in Central and Eastern European Theatre.webm": "outside the size/length limits",
+  "File:LINK Arrives at NASA Wallops, Begins Rocket Integration (SVS15061).webm": "outside the size/length limits",
+  "File:Grazia Ritrovata Symposium - A Celebration of the Centenary of Grazia Deledda’s 1926 Nobel Prize.webm": "outside the size/length limits",
+  "File:Gigabyte AmpereOne Arm Server, Ampere Altra Max ATX Motherboards, Nvidia Grace Hopper, Liquid Cooled.webm": "outside the size/length limits",
+  "File:The Neuroscience of Compassion - Tania Singer.webm": "outside the size/length limits",
+  "File:Growth-Dynamics-Explain-the-Development-of-Spatiotemporal-Burst-Activity-of-Young-Cultured-Neuronal-pone.0043352.s003.ogv": "not high-performing (583 plays in 12 months)",
+  "File:Social-Evaluation-or-Simple-Association-Simple-Associations-May-Explain-Moral-Reasoning-in-Infants-pone.0042698.s002.ogv": "not high-performing (1492 plays in 12 months)",
+  "File:Social-Evaluation-or-Simple-Association-Simple-Associations-May-Explain-Moral-Reasoning-in-Infants-pone.0042698.s001.ogv": "not high-performing (1484 plays in 12 months)",
+  "File:Social-Evaluation-or-Simple-Association-Simple-Associations-May-Explain-Moral-Reasoning-in-Infants-pone.0042698.s003.ogv": "not high-performing (1469 plays in 12 months)",
+  "File:Social-Evaluation-or-Simple-Association-Simple-Associations-May-Explain-Moral-Reasoning-in-Infants-pone.0042698.s005.ogv": "not high-performing (1661 plays in 12 months)",
+  "File:Social-Evaluation-or-Simple-Association-Simple-Associations-May-Explain-Moral-Reasoning-in-Infants-pone.0042698.s004.ogv": "not high-performing (1489 plays in 12 months)"
+ },
+ "cc_failures": [],
+ "cc_last_run": {
+  "date": "2026-12-31",
+  "candidates": 32,
+  "analysed": 1,
+  "failures": 0,
+  "skip_reasons": {
+   "outside the size/length limits": 8,
+   "not high-performing": 7
+  }
+ }
+}
