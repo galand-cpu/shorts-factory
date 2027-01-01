@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-01-0638-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "5B3E51",
+  "created": "2027-01-01T06:38:06",
+  "given_script": true,
+  "ideaId": "story-how-robots-finally-got-a-sense-of-touch",
+  "updated": "2027-01-01T07:23:19",
+  "title": "How Robots Finally Got a Sense of Touch",
+  "summary": "",
+  "sources": [],
+  "slug": "how-robots-finally-got-a-sense-of-touch",
+  "voice_engine": "kokoro:am_michael",
+  "shots": 77,
+  "shot_change": 22.5,
+  "kind": "explain",
+  "form": "long",
+  "plot": "soft-robotics-grippers",
+  "duration_s": 444.5,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 7,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 7
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 7.0,
+      "sound": 9.0
+    },
+    "summary": "script 8.0/10 | visuals 7.0/10 | sound 9.0/10 (audio 10, visual 10, pacing 4, music 10, voice 7)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "Uyn0OPxWGJI",
+  "youtube_url": "https://youtube.com/shorts/Uyn0OPxWGJI",
+  "privacy": "private",
+  "publish_at": "2027-01-01T20:00:00Z",
+  "media_run": "53131469866"
+}

@@ -1,0 +1,1516 @@
+{
+  "title": "How Robots Finally Got a Sense of Touch",
+  "description": "Discover how groundbreaking soft robotic grippers and advanced electronic skin are giving machines the delicate touch they always lacked. Explore the science of tactile perception and how it changes everyday automation. Find out what happens when robots can feel the world just like you do.",
+  "tags": [
+    "robotics",
+    "touch",
+    "technology",
+    "future",
+    "innovation",
+    "engineering",
+    "science",
+    "automation"
+  ],
+  "lines": [
+    {
+      "text": "How Robots Finally Got a Sense of Touch",
+      "view": "title",
+      "items": [
+        "Robots Touch",
+        "robot"
+      ],
+      "chapter": "The Rigid Machine Problem",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You have probably seen industrial arms lift heavy steel blocks with ease.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Heavy industrial lifting in progress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They possess incredible strength, yet they remain dangerously clumsy.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Too much force",
+        "warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional metal grippers operate blind without any feedback loop.",
+      "view": "title",
+      "items": [
+        "Traditional metal grippers operate blind wit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They squeeze every single object with the exact same brutal force.",
+      "view": "scale",
+      "items": [
+        "Soft object",
+        "Metal claw",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ask a standard robot to pick up a raw egg, and you get a mess.",
+      "view": "robot",
+      "items": [
+        "talk",
+        "Crushed shell disaster"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Metal fingers simply cannot tell the difference between steel and glass.",
+      "view": "versus",
+      "items": [
+        "chip|Steel block",
+        "globe|Glass cup"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without tactile receptors, machines live in a numb physical world.",
+      "view": "title",
+      "items": [
+        "Without tactile receptors, machines live in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers faced a massive wall trying to give machines delicate sensations.",
+      "view": "lab",
+      "items": [
+        "Researchers testing rigid metal claws"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do you teach a circuit board to feel gentle pressure?",
+      "view": "question",
+      "items": [
+        "How to build robotic touch?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The answer required throwing out heavy metal designs entirely.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Redesigning the mechanism"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Harvard University changed everything in 2021 with origami principles.",
+      "view": "title",
+      "items": [
+        "Harvard University changed everything in 202"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soft robotic grippers can suddenly lift objects of wildly different weights.",
+      "view": "stat",
+      "items": [
+        "2021",
+        "Harvard soft gripper breakthrough"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They can safely cradle an egg or lift a heavy water bottle.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Adapting to any weight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then came electronic skin prototypes in Nature Machine Intelligence 2022.",
+      "view": "lab",
+      "items": [
+        "Electronic skin testing phase"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These new sensors can detect pressure variations faster than human skin.",
+      "view": "stat",
+      "items": [
+        "2022",
+        "Faster than human mechanoreceptors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Machines are finally waking up to the textures of our physical reality.",
+      "view": "title",
+      "items": [
+        "Machines are finally waking up to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Get ready because what these feeling machines touch next will change daily life.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "The future of touch",
+        "arrow"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For decades, rigid metal claws struggled with fragile things.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Metal claws crush delicate objects easily."
+      ],
+      "chapter": "Origami and Soft Physics",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Then in 2021, Harvard University engineers found inspiration in origami.",
+      "view": "lab",
+      "items": [
+        "Origami principles sparked a soft robotic revolution."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They folded flexible materials into geometry that bends like paper.",
+      "view": "title",
+      "items": [
+        "They folded flexible materials into geometry"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soft robotic grippers wrap gently around objects instead of clamping down hard.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Gentle wrapping replaces harsh mechanical clamping."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Suddenly, a machine could handle items with surprising finesse.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Machines show unexpected physical grace."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These flexible structures can lift an egg without cracking the shell.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Lifting a fragile egg safely."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet that same gripper holds a heavy water bottle with equal ease.",
+      "view": "stat",
+      "items": [
+        "2021",
+        "Harvard soft grippers lift heavy water bottles."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about the physics happening inside that expanding pneumatic chamber.",
+      "view": "title",
+      "items": [
+        "Think about the physics happening inside"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Air rushes through microscopic channels to inflate the soft fingers.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Air rushes through microscopic channels"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Materials stretch and conform to whatever shape sits in their path.",
+      "view": "title",
+      "items": [
+        "Materials stretch and conform to whatever"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch: soft materials wear out faster under heavy loads.",
+      "view": "scale",
+      "items": [
+        "Durability",
+        "Flexibility",
+        "Durability"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers now test new polymer blends to survive millions of cycles.",
+      "view": "lab",
+      "items": [
+        "Polymer blends extend soft robot lifespan."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can soft materials completely replace rigid mechanical claws in modern factories?",
+      "view": "question",
+      "items": [
+        "Will soft grippers replace rigid factory claws?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect hybrid designs to dominate assembly lines very soon.",
+      "view": "title",
+      "items": [
+        "Experts expect hybrid designs to dominate"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we look at how synthetic skin gives robots a sense of touch.",
+      "view": "steps",
+      "items": [
+        "chip|Origami Grippers",
+        "dna|Synthetic Skin",
+        "robot|Future Tasks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Giving robots metal hands was only half the battle. They still lacked a nervous system to feel what they touch.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Where is my sense of touch?"
+      ],
+      "chapter": "Building Electronic Skin",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To solve this engineers turned to advanced material science. They built flexible sheets embedded with tiny sensors.",
+      "view": "lab",
+      "items": [
+        "Testing flexible electronic skin layers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This new electronic skin wraps completely around robotic fingers. Every square millimeter becomes capable of sensing changes in force.",
+      "view": "title",
+      "items": [
+        "This new electronic skin wraps completely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you press against the surface electrical signals fire instantly. The machine registers the lightest brush or the heaviest squeeze.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "It feels everything"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "According to Nature Machine Intelligence in 2022 these electronic skin prototypes can detect pressure variations faster than human mechanoreceptors.",
+      "view": "title",
+      "items": [
+        "According to Nature Machine Intelligence in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think about what that means for precision tasks. A robotic arm can catch a falling glass without shattering it into pieces.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Handling fragile objects safely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sensors translate physical friction into digital data streams in milliseconds. The processor decides grip strength before you even notice the slip.",
+      "view": "title",
+      "items": [
+        "Sensors translate physical friction into dig"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But building durable skin that survives constant friction remains a massive challenge. Engineers test thousands of polymer combinations daily.",
+      "view": "lab",
+      "items": [
+        "Running durability tests on polymers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Will artificial skin eventually match the complex sensitivity of our own fingertips? Experts expect commercial deployment within the decade.",
+      "view": "scale",
+      "items": [
+        "Mechanical Grippers",
+        "Synthetic Touch Skin",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine working side by side with a heavy industrial machine that feels your gentle tap on its shoulder.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Safe collaboration"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Safety protocols change entirely when robots can perceive your exact touch. Accidental collisions become gentle bumps instead of disasters.",
+      "view": "title",
+      "items": [
+        "Safety protocols change entirely when robots"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next we look at how these sensitive machines change everyday life in our future cities.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Next we look at how these"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your future kitchen assistant is learning to handle your most fragile belongings.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Handling delicate objects safely."
+      ],
+      "chapter": "Delicate Tasks in Daily Life",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Tactile sensors allow robots to perform delicate surgeries alongside human doctors.",
+      "view": "title",
+      "items": [
+        "Tactile sensors allow robots to perform"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Precision instruments measure micrometers of pressure during high-stakes procedures.",
+      "view": "lab",
+      "items": [
+        "Measuring pressure during medical procedures."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Manufacturing lines can now assemble microchips without snapping fragile silicon wafers.",
+      "view": "title",
+      "items": [
+        "Manufacturing lines can now assemble microch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Everyday robotic assistants in homes could soon fold laundry and handle dishes.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Everyday robotic assistants in homes cou"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soft robotic grippers inspired by origami principles can lift objects ranging from an egg to a heavy water bottle.",
+      "view": "lab",
+      "items": [
+        "Lifting delicate and heavy objects."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Harvard University researchers proved this versatile gripping power back in 2021.",
+      "view": "title",
+      "items": [
+        "Harvard University researchers proved this v"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Electronic skin prototypes can detect pressure variations faster than human mechanoreceptors.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Electronic skin prototypes can detect pr"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Nature Machine Intelligence documented these breakthrough speed metrics in 2022.",
+      "view": "stat",
+      "items": [
+        "2022",
+        "Electronic skin milestone recorded"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When a machine feels slip and friction in real time, dropping items stops.",
+      "view": "title",
+      "items": [
+        "When a machine feels slip and"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Factory floors and logistics hubs are already testing these sensitive new manipulation tools.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Factory floors and logistics hubs are"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How close are we to fully autonomous androids walking among our neighborhoods?",
+      "view": "question",
+      "items": [
+        "When will androids walk among us?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect these capabilities to scale across industrial sectors within the decade.",
+      "view": "title",
+      "items": [
+        "Experts expect these capabilities to scale"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your daily interaction with automated systems is about to become remarkably physical.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Interacting with physical machines"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next we explore the final frontier of mechanical perception and what it unlocks.",
+      "view": "title",
+      "items": [
+        "Next we explore the final frontier"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How close are we to fully autonomous androids walking among our neighborhoods?",
+      "view": "question",
+      "items": [
+        "Robots among us?"
+      ],
+      "chapter": "The Future of Feeling Machines",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect these capabilities to scale across industrial sectors within the decade.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Scaling across industries fast."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your daily interaction with automated systems is about to become remarkably physical.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Physical interactions ahead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next we explore the final frontier of mechanical perception and what it unlocks.",
+      "view": "title",
+      "items": [
+        "Next we explore the final frontier"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Combining soft materials with hyper-fast sensors bridges the gap between digital and physical.",
+      "view": "lab",
+      "items": [
+        "Bridging digital and physical worlds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your future interactions with automated systems will feel completely natural and safe.",
+      "view": "person",
+      "items": [
+        "happy",
+        "Safe natural interactions"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Machines no longer just calculate; they interact with the physical world through touch.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Interacting through touch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soft robotic grippers inspired by origami principles can lift objects ranging from an egg to a heavy water bottle.",
+      "view": "stat",
+      "items": [
+        "2021",
+        "Harvard origami grippers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Electronic skin prototypes can detect pressure variations faster than human mechanoreceptors.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Faster than human skin"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This incredible sensitivity transforms how machines handle fragile items in shared spaces.",
+      "view": "title",
+      "items": [
+        "This incredible sensitivity transforms how m"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Manufacturing lines and hospitals will deploy these sensitive caretakers everywhere.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Manufacturing lines and hospitals will d"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might soon hand a glass of water directly to a robotic assistant without a second thought.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Trusting robotic assistants"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The barrier between cold machinery and living biology continues to blur rapidly.",
+      "view": "title",
+      "items": [
+        "The barrier between cold machinery and"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Global networks of tactile machines will learn from every single physical interaction.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Global networks of tactile machines will"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How will you share your daily workspace with machines that can feel?",
+      "view": "question",
+      "items": [
+        "Your future workspace?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When touch meets code, the physical world changes forever.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Touch meets code"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thank you for watching and subscribe for more tomorrow explained.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "soft-robotics-grippers",
+  "pillar": "robots",
+  "slug": "how-robots-finally-got-a-sense-of-touch",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 8,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "soft-robotics-grippers",
+    "place": "robots",
+    "opener": "title",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
