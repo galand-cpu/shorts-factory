@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-01-0025-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "1A091E",
+  "created": "2027-01-01T00:25:14",
+  "given_script": true,
+  "ideaId": "story-why-35-of-people-agree-with-lies",
+  "updated": "2027-01-01T00:43:18",
+  "title": "Why 35% of People Agree With Lies",
+  "summary": "",
+  "sources": [],
+  "slug": "why-35-of-people-agree-with-lies",
+  "voice_engine": "qwen:lab_narr_a",
+  "shots": 11,
+  "shot_change": 14.6,
+  "kind": "explain",
+  "form": "short",
+  "plot": "why-we-conform-to-the-crowd",
+  "duration_s": 46.8,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "jkq1N-JUC-g",
+  "youtube_url": "https://youtube.com/shorts/jkq1N-JUC-g",
+  "privacy": "private",
+  "publish_at": "2027-01-01T17:00:00Z",
+  "media_run": "53094020145"
+}

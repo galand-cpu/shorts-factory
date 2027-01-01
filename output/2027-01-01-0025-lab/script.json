@@ -1,0 +1,269 @@
+{
+  "title": "Why 35% of People Agree With Lies",
+  "lines": [
+    {
+      "text": "You will ignore your own eyes roughly 35 percent of the time just to fit in.",
+      "view": "stat",
+      "items": [
+        "35 percent",
+        "Conformity to incorrect groups"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When an entire room insists a wrong answer is right, self-doubt strikes instantly.",
+      "view": "two",
+      "items": [
+        "confident",
+        "worried",
+        "The short line is longer",
+        "Wait, are they right?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You start wondering if your own senses are somehow playing tricks on you.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Am I seeing this wrong?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Brain scans show disagreeing with consensus sparks error-detection regions.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Error detection activates"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain reacts to social disagreement just like experiencing a physical mistake.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Physical error signal"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To your nervous system, social friction feels genuinely dangerous.",
+      "view": "scale",
+      "items": [
+        "Group safety",
+        "Personal truth",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "For early humans, separation from the tribe carried fatal consequences.",
+      "view": "versus",
+      "items": [
+        "people|Group approval",
+        "shield|Tribal survival"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Decades of research confirm that our biology prioritizes belonging over factual accuracy.",
+      "view": "timeline",
+      "items": [
+        "1951|Asch conformity test",
+        "2005|Brain imaging study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Recognizing this false alarm gives you the courage to stand your ground.",
+      "view": "steps",
+      "items": [
+        "eye|See truth",
+        "brain|Notice panic",
+        "chat|Speak up"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Discomfort is just biology talking, not proof that you are mistaken.",
+      "view": "list",
+      "items": [
+        "bulb|Discomfort is normal",
+        "target|Trust your eyes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow The Mind Lab to master the hidden psychology behind your daily decisions.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover the surprising brain science behind why we conform to group pressure even when we know better. Learn how your nervous system mistakes disagreement for physical error.",
+  "tags": [
+    "psychology",
+    "conformity",
+    "brain",
+    "decisions",
+    "science",
+    "mind"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "why-we-conform-to-the-crowd",
+  "pillar": "social life",
+  "slug": "why-35-of-people-agree-with-lies",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 8,
+    "pictures": 7,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "why-we-conform-to-the-crowd",
+    "place": "social life",
+    "opener": "stat",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

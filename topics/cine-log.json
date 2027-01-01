@@ -5160,32 +5160,32 @@
 ]
 },
 {
-"brand": "cpf",
-"slug": "does-recycled-pp-need-compatibilizers-and-why-it-matters",
+"brand": "lab",
+"slug": "why-35-of-people-agree-with-lies",
 "cam": [
 "crane_down",
-"tilt_up",
-"dolly_in",
-"truck",
-"dolly_in",
-"truck",
-"crash",
-"dolly_in",
-"truck",
+"push_detail",
+"crane_up",
+"push_detail",
+"crane_up",
+"push_detail",
+"crane_up",
+"push_detail",
+"crane_up",
 "pull_reveal",
 "dolly_out"
 ],
 "tr": [
+"zoom",
 "slide",
-"iris",
+"zoom",
 "slide",
-"iris",
+"zoom",
 "slide",
-"flash",
+"zoom",
 "slide",
-"iris",
 "dissolve",
-"iris"
+"zoom"
 ]
 }
 ]
