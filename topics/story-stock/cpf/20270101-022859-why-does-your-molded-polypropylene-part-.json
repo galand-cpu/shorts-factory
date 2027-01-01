@@ -1,0 +1,140 @@
+{
+ "title": "Why does your molded polypropylene part show splay?",
+ "lines": [
+  {
+   "text": "Your molded polypropylene parts show surface splay and bubbles on the line today.",
+   "view": "person",
+   "items": [
+    "worried",
+    "Part rejected?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Does polypropylene actually need drying before it goes into the barrel?",
+   "view": "question",
+   "items": [
+    "Does PP need drying?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Polypropylene and polyethylene are not hygroscopic materials.",
+   "view": "icon",
+   "items": [
+    "pellets",
+    "Not hygroscopic"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They absorb almost no water into the pellet itself.",
+   "view": "title",
+   "items": [
+    "Zero internal water"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Unlike nylon or polycarbonate, standard PP stays dry inside.",
+   "view": "versus",
+   "items": [
+    "pellets|PP",
+    "certificate|Nylon"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch when cold resin meets a warm plant.",
+   "view": "icon",
+   "items": [
+    "warning",
+    "Temperature change"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Surface moisture forms through condensation on cold pellets.",
+   "view": "title",
+   "items": [
+    "Surface moisture"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Filled or compounded grades pick up even more moisture than base resin.",
+   "view": "scale",
+   "items": [
+    "Base PP",
+    "Filled PP",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Check your material handling before blaming the molder.",
+   "view": "icon",
+   "items": [
+    "molder",
+    "Check resin handling"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Condensation, not absorption, causes splay in PP – keep resin at room temperature.",
+   "view": "title",
+   "items": [
+    "Keep resin at room temperature"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more practical polymer tips every week.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Does polypropylene need drying before molding? Polypropylene is not hygroscopic, but surface condensation can still cause splay.\n\nNeed PP or PE resin? Request a quote: canpolymer.com",
+ "tags": [
+  "polypropylene",
+  "molding",
+  "drying",
+  "plastics",
+  "manufacturing",
+  "polymers"
+ ],
+ "brand": "cpf",
+ "explain": "short",
+ "topic": "do-pp-pe-need-drying",
+ "pillar": "storage and handling",
+ "slug": "why-does-your-molded-polypropylene-part-show-splay",
+ "marks": {
+  "hook": 8,
+  "clear": 7,
+  "true": 9,
+  "pictures": 9,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "do-pp-pe-need-drying",
+  "place": "storage and handling",
+  "opener": "person",
+  "cast": "cpf"
+ },
+ "people": {}
+}
