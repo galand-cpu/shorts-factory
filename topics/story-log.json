@@ -8491,5 +8491,80 @@
 "you",
 "your"
 ]
+},
+{
+"brand": "mot",
+"date": "2027-01-01",
+"title": "Only You Can Make This Climb",
+"slug": "only-you-can-make-this-climb",
+"plot": "mountain film: You delay your start. / Every step costs energy. / Doubt whispers pause. / You keep moving. / How far will you go?",
+"format": "film",
+"lesson": "freedom-climb",
+"shape": "mountain",
+"opener": "dark",
+"cast": "he",
+"place": "mountain",
+"look": {
+"pal": "ember",
+"bg": "umber",
+"fig": "he",
+"head": true,
+"glow": true
+},
+"words_said": "You delay your start. / Every step costs energy. / Doubt whispers pause. / You keep moving. / How far will you go?",
+"names": [
+"He"
+],
+"plot_words": [
+"costs",
+"delay",
+"doubt",
+"energy",
+"every",
+"far",
+"film",
+"how",
+"keep",
+"mountain",
+"moving",
+"pause",
+"start",
+"step",
+"whispers",
+"will",
+"you",
+"your"
+],
+"text_words": [
+"costs",
+"delay",
+"doubt",
+"energy",
+"every",
+"far",
+"how",
+"keep",
+"moving",
+"pause",
+"start",
+"step",
+"whispers",
+"will",
+"you",
+"your"
+],
+"hook_words": [
+"delay",
+"start",
+"you",
+"your"
+],
+"title_words": [
+"can",
+"climb",
+"make",
+"only",
+"you"
+]
 }
 ]
