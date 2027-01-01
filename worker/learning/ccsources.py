@@ -19,6 +19,7 @@ words, footage, music, characters or voice. Video, audio, frames and transcripts
 """
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -120,6 +121,8 @@ def origin_ia(meta: dict) -> tuple[str | None, str | None]:
     lic, title = str(m.get("licenseurl") or ""), str(m.get("title") or "")
     if REUPLOAD.search(title):
         return None, "looks like a re-upload"
+    if lic and NOT_FREE.search(lic.replace("/", " ").replace("-", " ")):       # even a trusted publisher's NC / ND item is refused
+        return None, f"licence not usable ({lic})"
     for k, v in TRUSTED_IA.items():
         if k in coll:
             return (lic or v), f"original publisher ({k})"
@@ -144,7 +147,7 @@ def origin_commons(em: dict, title: str) -> tuple[str | None, str | None]:
     """-> (licence, origin) when Commons shows the licence is free and the upload is the creator's own or reviewed."""
     lic = str((em.get("LicenseShortName") or {}).get("value") or "")
     credit = re.sub(r"<[^>]+>", " ", str((em.get("Credit") or {}).get("value") or ""))
-    artist = re.sub(r"<[^>]+>", " ", str((em.get("Artist") or {}).get("value") or "")).strip()
+    artist = html.unescape(re.sub(r"<[^>]+>", " ", str((em.get("Artist") or {}).get("value") or ""))).strip()
     cats = str((em.get("Categories") or {}).get("value") or "")
     if not FREE.search(lic) or NOT_FREE.search(lic):
         return None, f"licence not usable ({lic or 'none'})"
@@ -314,7 +317,7 @@ def resolve(c: dict) -> tuple[dict | None, str]:
         pop = plays(ii["url"])
         if pop is None or pop < MIN_POP["commons"]:
             return None, f"not high-performing ({pop} plays in 12 months)"
-        artist = re.sub(r"<[^>]+>", "", str((em.get("Artist") or {}).get("value") or "")).strip()[:120]
+        artist = html.unescape(re.sub(r"<[^>]+>", "", str((em.get("Artist") or {}).get("value") or ""))).strip()[:120]
         return {"url": ii["url"], "licence": lic, "origin": why, "page": ii.get("descriptionurl"), "creator": artist or None, "popularity": pop}, ""
     except Exception as e:  # noqa: BLE001
         return None, f"could not be checked ({str(e)[:60]})"
@@ -505,6 +508,7 @@ def run(brand: str, max_new: int = 1, log=print) -> list[str]:
                                          "origin": r["origin"], "popularity_unit": c["unit"],
                                          "source_site": "Wikimedia Commons" if c["src"] == "commons" else "Internet Archive",
                                          "role": "reference" if story else "footage", "role_why": kind, "approach": approach(rec),
+                                         "attribution": f"\"{c['title']}\" by {r['creator'] or 'unknown creator'}, {r['licence']}, {r['page']}",
                                          "resources": {"peak_memory_mb": peak, "lowest_free_memory_mb": low, "temp_storage_mb": tmp_mb,
                                                        "paused_s": mon.paused_s}, "key_frames": [], "deleted_media": True})
             retry.pop(c["id"], None)
@@ -605,6 +609,7 @@ def report() -> Path:
             res = x.get("resources") or {}
             L += [f"### {x.get('title')}", f"- Publisher: {x.get('creator') or '-'} | origin: {x.get('origin')} | site: {x.get('source_site')} ({x.get('page')})",
                   f"- Popularity: {x.get('views'):,} {x.get('popularity_unit')} | licence: {x.get('licence')} | length {x.get('duration_s')} s",
+                  f"- Attribution: {x.get('attribution') or (chr(34) + str(x.get('title')) + chr(34) + ' by ' + str(x.get('creator')) + ', ' + str(x.get('licence')) + ', ' + str(x.get('page')))}",
                   f"- Role: {x.get('role')} ({x.get('role_why')}) | approach: {x.get('approach')}",
                   f"- Resources: peak memory {res.get('peak_memory_mb', '-')} MB, lowest free memory {res.get('lowest_free_memory_mb', '-')} MB, temp storage {res.get('temp_storage_mb', '-')} MB (deleted), paused {res.get('paused_s', 0)} s for memory",
                   "- What this channel can learn:"] + [f"  - {t}" for t in lessons(x, ours)] + [""]

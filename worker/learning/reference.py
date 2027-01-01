@@ -273,17 +273,85 @@ def techniques(brand: str) -> list[str]:
     return out
 
 
+def directions(brand: str) -> list[str]:
+    """This channel's Creative Commons research turned into directions for the parts of a video the writer controls:
+    hook, storytelling, narration (words, delivery, pauses), pacing/editing (lines = shots), sound (music mood) and
+    visuals (what each line shows). Only THIS channel's library is read. Each line says how many studied videos it
+    rests on and compares with the channel's own videos when they are measured - a hint, never a rule."""
+    lib = load(brand)
+    refs = [v for v in lib["videos"].values() if _cc(v) and "editing" in v and v.get("role") != "footage"]
+    if not refs:
+        return []
+    own = [v for v in lib["videos"].values() if v.get("source") == "own"]
+
+    def num(v, *path):
+        for p in path:
+            v = v.get(p) if isinstance(v, dict) else None
+        return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+
+    def med(vs, f):
+        xs = [x for x in (f(v) for v in vs) if x is not None]
+        return statistics.median(xs) if xs else None
+
+    def cuts(v):
+        h, d = num(v, "editing", "hard_cuts"), num(v, "duration_s")
+        return h / d * 60 if h is not None and d else None
+    n = len(refs)
+    base = f"({n} studied video{'s' * (n > 1)})"
+    ours = lambda f, fmt: (f" - ours now {fmt.format(med(own, f))}" if med(own, f) is not None else "")
+    out = []
+    ss = med(refs, lambda v: num(v, "opening_hook", "speech_starts_s"))
+    first_text = sum(1 for v in refs if num(v, "opening_hook", "first_frame_text") or (v.get("opening_hook") or {}).get("first_frame_text"))
+    if ss is not None:
+        out.append(f"HOOK {base}: the voice comes in at {ss:.1f} s" + ours(lambda v: num(v, "opening_hook", "speech_starts_s"), "{:.1f} s")
+                   + (f"; {first_text} of {n} put words on screen in the first frame" if first_text else "")
+                   + ". For a Short keep the first line in the first 2 s; a long video can let the opening picture breathe.")
+    talk = [v for v in refs if (v.get("narration") or {}).get("has_speech")]
+    wpm = med(talk, lambda v: num(v, "narration", "words_per_minute"))
+    if wpm is not None:
+        pauses = med(talk, lambda v: (num(v, "narration", "pauses", "count") or 0) / (num(v, "duration_s") or 60) * 60)
+        out.append(f"NARRATION {base}: {wpm:.0f} words a minute" + ours(lambda v: num(v, "narration", "words_per_minute"), "{:.0f}")
+                   + (f", about {pauses:.0f} deliberate pauses a minute - give key lines a 'pause' of 0.5-0.8 s and a matching 'how' delivery note" if pauses and pauses >= 3
+                      else ", almost no pauses - lines flow into each other"))
+    elif refs:
+        out.append(f"NARRATION {base}: the studied films tell the story without narration - let pictures and sound carry it, keep any words very few")
+    c = med(refs, cuts)
+    if c is not None:
+        out.append(f"PACING AND EDITING {base}: {c:.1f} real cuts a minute" + ours(cuts, "{:.1f}")
+                   + f" - in our scripts one line is one shot, so about {max(1, round(c))} line{'s' * (round(c) != 1)} a minute gives the same rhythm"
+                   + ("; hold shots longer when the idea needs weight" if c < 8 else "; change the picture with each beat"))
+    still = med(refs, lambda v: num(v, "visual", "still_share"))
+    txt = med(refs, lambda v: num(v, "captions", "on_screen_text_share"))
+    if still is not None or txt is not None:
+        out.append(f"VISUALS AND ANIMATION {base}: " + (f"{still:.0%} of moments are held still pictures" if still is not None else "")
+                   + (f"; words on screen in {txt:.0%} of frames" if txt is not None else "")
+                   + (" - calm held illustrations with narration work here; choose 'view'/'items' that can stay on screen" if (still or 0) >= .5
+                      else " - keep each line's picture moving (new 'view' or 'items' per beat)"))
+    ms = med(refs, lambda v: num(v, "music_and_sound", "music_share"))
+    lr = med(refs, lambda v: num(v, "music_and_sound", "loudness", "range_lu"))
+    if ms is not None:
+        out.append(f"SOUND DESIGN {base}: music under {ms:.0%} of the soundtrack" + ours(lambda v: num(v, "music_and_sound", "music_share"), "{:.0%}")
+                   + (f", loudness range {lr:.0f} LU" if lr is not None else "")
+                   + (" - pick a music mood that builds and falls with the story" if (lr or 0) > 8 else " - pick a steady music mood that sits under the voice"))
+    styles = sorted({v.get("approach") for v in refs if v.get("approach")})
+    endings = [bool((v.get("ending") or {}).get("call_to_action")) for v in refs]
+    out.append(f"STORYTELLING {base}: approaches that worked here: {'; '.join(styles) or 'unlabelled'}"
+               + (f"; {sum(endings)} of {n} end with a call to action" if endings else "") + " - pick the approach that fits this idea")
+    return out
+
+
 def text(brand: str) -> str:
     """The block the writers get: patterns from the library (techniques only, never anyone's words)."""
     ps = [p for p in patterns(brand) if "needed" not in p]
-    cc = [p for p in patterns(brand, cc=True) if "needed" not in p] + techniques(brand)
+    cc = [p for p in patterns(brand, cc=True) if "needed" not in p] + directions(brand)
     out = ""
     if ps:
         out += "\nREFERENCE LIBRARY - OUR OWN VIDEOS (measured frame by frame and by ear; patterns, not proof):\n- " + "\n- ".join(ps) + "\n"
     if cc:
         out += ("\nREFERENCE LIBRARY - CREATIVE COMMONS VIDEOS IN THIS CHANNEL'S NICHE (studied with permission of their licence; "
-                "techniques only):\n- " + "\n- ".join(cc) + "\n")
-    return out + ("Use these as techniques for THIS channel's own identity. Several approaches can succeed - pick the one that fits this video's idea, never force one editing style. Never reuse anyone's words, footage, music, characters or voice; "
+                "techniques only; this channel's own research, no other channel's):\n- " + "\n- ".join(cc) + "\n")
+    return out + ("This channel's own rules, format and audience always come first - use these only where they fit them. "
+                  "Use these as techniques for THIS channel's own identity. Several approaches can succeed - pick the one that fits this video's idea, never force one editing style. Never reuse anyone's words, footage, music, characters or voice; "
                   "never repeat a recent video's idea.\n" if out else "")
 
 

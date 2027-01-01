@@ -10,6 +10,7 @@ Last run 2026-12-31: 10 candidates, 1 analysed, 0 failures
 ### The Dunning Kruger Effect (explainer video by Sprouts).webm
 - Publisher: Sprouts | origin: licence-reviewed import of Sprouts's upload | site: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:The_Dunning_Kruger_Effect_(explainer_video_by_Sprouts).webm)
 - Popularity: 8,739 plays (last 12 months) | licence: CC BY 3.0 | length 260.9 s
+- Attribution: "The Dunning Kruger Effect (explainer video by Sprouts).webm" by Sprouts, CC BY 3.0, https://commons.wikimedia.org/wiki/File:The_Dunning_Kruger_Effect_(explainer_video_by_Sprouts).webm
 - Role: reference (slow cinematic, narrated) | approach: slow cinematic, narrated
 - Resources: peak memory 684 MB, lowest free memory 928 MB, temp storage 16.9 MB (deleted), paused 0 s for memory
 - What this channel can learn:
@@ -28,8 +29,9 @@ Categories: psychology animation, habit formation science, how memory works, neu
 Last run 2026-12-31: 32 candidates, 1 analysed, 0 failures
 
 ### Human Auditory System.webm
-- Publisher: Alexander Hess &amp; Fabrice Göldi | origin: original creator's own upload (Alexander Hess &amp; Fabrice Göldi) | site: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Human_Auditory_System.webm)
+- Publisher: Alexander Hess & Fabrice Göldi | origin: original creator's own upload (Alexander Hess & Fabrice Göldi) | site: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Human_Auditory_System.webm)
 - Popularity: 6,570 plays (last 12 months) | licence: CC BY-SA 4.0 | length 652.0 s
+- Attribution: "Human Auditory System.webm" by Alexander Hess & Fabrice Göldi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Human_Auditory_System.webm
 - Role: reference (slow cinematic static illustrations, narrated, text on screen) | approach: slow cinematic static illustrations, narrated, text on screen
 - Resources: peak memory 739 MB, lowest free memory 579 MB, temp storage 54.2 MB (deleted), paused 0 s for memory
 - What this channel can learn:
@@ -52,6 +54,7 @@ Last run 2026-12-31: 18 candidates, 1 analysed, 0 failures
 ### NASA Why? Files - History of Electricity
 - Publisher: NASA LaRC Office of Education | origin: original publisher (nasa) | site: Internet Archive (https://archive.org/details/NasaWhyFiles-HistoryOfElectricity)
 - Popularity: 98,461 downloads (all time) | licence: public domain (US government work, NASA) | length 102.0 s
+- Attribution: "NASA Why? Files - History of Electricity" by NASA LaRC Office of Education, public domain (US government work, NASA), https://archive.org/details/NasaWhyFiles-HistoryOfElectricity
 - Role: reference (slow cinematic, narrated, text on screen) | approach: slow cinematic, narrated, text on screen
 - Resources: peak memory 633 MB, lowest free memory 741 MB, temp storage 8.0 MB (deleted), paused 0 s for memory
 - What this channel can learn:
@@ -67,6 +70,7 @@ Last run 2026-12-31: 18 candidates, 1 analysed, 0 failures
 ### Animation: To the Moon
 - Publisher: NASA | origin: original publisher (nasa) | site: Internet Archive (https://archive.org/details/CX_Mission_Short3b_HDweb.wmv)
 - Popularity: 7,013 downloads (all time) | licence: public domain (US government work, NASA) | length 217.2 s
+- Attribution: "Animation: To the Moon" by NASA, public domain (US government work, NASA), https://archive.org/details/CX_Mission_Short3b_HDweb.wmv
 - Role: reference (steady, narrated) | approach: steady, narrated
 - Resources: peak memory 601 MB, lowest free memory 670 MB, temp storage 16.4 MB (deleted), paused 0 s for memory
 - What this channel can learn:
@@ -86,6 +90,7 @@ Last run 2026-12-31: 12 candidates, 1 analysed, 0 failures
 ### Industry on Parade: Plastic Age Anniversary
 - Publisher: National Association of Manufacturers | origin: original publisher (prelinger) | site: Internet Archive (https://archive.org/details/plastic_age_anniversary)
 - Popularity: 9,948 downloads (all time) | licence: http://creativecommons.org/licenses/publicdomain/ | length 507.1 s
+- Attribution: "Industry on Parade: Plastic Age Anniversary" by National Association of Manufacturers, http://creativecommons.org/licenses/publicdomain/, https://archive.org/details/plastic_age_anniversary
 - Role: reference (fast-cut, narrated) | approach: fast-cut, narrated
 - Resources: peak memory 695 MB, lowest free memory 562 MB, temp storage 37.5 MB (deleted), paused 0 s for memory
 - What this channel can learn:
@@ -105,6 +110,7 @@ Last run 2026-12-31: 5 candidates, 1 analysed, 0 failures
 ### Cosmos Laundromat: First Cycle
 - Publisher: Blender Foundation | origin: Blender Foundation open movie (CC BY); Archive copy by another uploader, which the licence allows | site: Internet Archive (https://archive.org/details/CosmosLaundromatFirstCycle)
 - Popularity: 357,331 downloads (all time) | licence: http://creativecommons.org/licenses/by/4.0/ | length 730.6 s
+- Attribution: "Cosmos Laundromat: First Cycle" by Blender Foundation, http://creativecommons.org/licenses/by/4.0/, https://archive.org/details/CosmosLaundromatFirstCycle
 - Role: reference (steady, sparse dialogue, music-led) | approach: steady, sparse dialogue, music-led
 - Resources: peak memory 718 MB, lowest free memory 427 MB, temp storage 224.5 MB (deleted), paused 0 s for memory
 - What this channel can learn:
@@ -126,6 +132,7 @@ Last run 2026-12-31: 17 candidates, 1 analysed, 0 failures
 ### Sprite Fright Open Movie 804p
 - Publisher: Blender Studio | origin: Blender Foundation open movie (CC BY); Archive copy by another uploader, which the licence allows | site: Internet Archive (https://archive.org/details/sprite-fright)
 - Popularity: 6,487 downloads (all time) | licence: https://creativecommons.org/licenses/by/4.0/ | length 629.9 s
+- Attribution: "Sprite Fright Open Movie 804p" by Blender Studio, https://creativecommons.org/licenses/by/4.0/, https://archive.org/details/sprite-fright
 - Role: reference (steady, sparse dialogue, music-led) | approach: steady, sparse dialogue, music-led
 - Resources: peak memory 908 MB, lowest free memory 362 MB, temp storage 116.1 MB (deleted), paused 0 s for memory
 - What this channel can learn:
@@ -147,6 +154,7 @@ Last run 2026-12-31: 21 candidates, 1 analysed, 0 failures
 ### Big Buck Bunny
 - Publisher: jake@archive.org | origin: Blender Foundation open movie (CC BY); Archive copy by another uploader, which the licence allows | site: Internet Archive (https://archive.org/details/BigBuckBunny_124)
 - Popularity: 5,851,827 downloads (all time) | licence: http://creativecommons.org/licenses/by/3.0/ | length 596.5 s
+- Attribution: "Big Buck Bunny" by jake@archive.org, http://creativecommons.org/licenses/by/3.0/, https://archive.org/details/BigBuckBunny_124
 - Role: reference (fast-cut, music-led) | approach: fast-cut, music-led
 - Resources: peak memory 706 MB, lowest free memory 551 MB, temp storage 63.7 MB (deleted), paused 0 s for memory
 - What this channel can learn:

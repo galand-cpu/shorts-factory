@@ -213,4 +213,28 @@ C.LIMITS.update(max_mb=1200, pause_free_mb=300, resume_free_mb=600)
 assert C.PRODUCTION_NAMES.search("blender.exe") and not C.PRODUCTION_NAMES.search("uv.exe") and not C.PRODUCTION_NAMES.search("mcp-for-blender.exe")
 assert not C.PRODUCTION.search("uv.exe tool uvx mcp-for-blender") and C.PRODUCTION.search("python -m uvicorn worker.app:app --port 8000")
 assert C.LIMITS["pause_max_min"] * 2 + 20 <= 60, "wait + pause + analysis always fit inside the nightly's per-channel limit"
+# 15. research becomes directions for the writer's own script fields, per channel, never crossing channels
+R.DATA = Path(tempfile.mkdtemp())
+ref = {"source": "cc", "role": "reference", "duration_s": 120, "approach": "slow cinematic, narrated", "views": 9000,
+       "opening_hook": {"speech_starts_s": 3.0}, "narration": {"has_speech": True, "words_per_minute": 140, "pauses": {"count": 20}},
+       "editing": {"hard_cuts": 4}, "visual": {"still_share": .7}, "captions": {"on_screen_text_share": .3},
+       "music_and_sound": {"music_share": .2, "loudness": {"range_lu": 4}}, "ending": {"call_to_action": False}}
+R.save("lab", {"videos": {"r1": ref, "o1": {"source": "own", "narration": {"words_per_minute": 175}, "duration_s": 60, "editing": {"hard_cuts": 20}}}})
+R.save("mot", {"videos": {"m1": {**ref, "approach": "fast-cut, music-led", "narration": {"has_speech": False}, "editing": {"hard_cuts": 30},
+                                 "music_and_sound": {"music_share": .9, "loudness": {"range_lu": 20}}}}})
+d = R.directions("lab")
+need = ("HOOK", "NARRATION", "PACING AND EDITING", "VISUALS AND ANIMATION", "SOUND DESIGN", "STORYTELLING")
+assert all(any(x.startswith(k) for x in d) for k in need), d
+assert any("140 words a minute - ours now 175" in x for x in d) and any("about 2 lines a minute" in x for x in d), d
+assert any("held still pictures" in x and "calm held" in x for x in d)
+lab_txt, mot_txt = R.text("lab"), R.text("mot")
+assert "fast-cut, music-led" not in lab_txt and "slow cinematic, narrated" not in mot_txt, "never another channel's style"
+assert "own rules, format and audience always come first" in lab_txt and R.text("ntm") == ""
+assert any("without narration" in x for x in R.directions("mot"))
+
+# 16. licences: trusted publishers' NC/ND items refused too; attribution recorded
+assert not C.origin_ia({"metadata": {"collection": ["nasa"], "title": "X", "licenseurl": "http://creativecommons.org/licenses/by-nc-nd/3.0/"}})[0]
+assert not C.origin_commons(em("CC BY-NC-SA 4.0", "Own work", "TED-Ed"), "TED-Ed lesson")[0]
+assert C.origin_commons(em("CC BY-SA 4.0", "Own work", "A"), "x")[0] and C.origin_commons(em("Public domain", "Own work", "A"), "x")[0]
+assert "attribution" in open(C.__file__, encoding="utf-8").read()
 print("cc research ok")
