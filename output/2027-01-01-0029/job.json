@@ -8,7 +8,7 @@
   "created": "2027-01-01T00:29:15",
   "given_script": true,
   "ideaId": "story-does-recycled-pp-need-compatibilizers-and-why-it-matters",
-  "updated": "2027-01-01T07:18:52",
+  "updated": "2027-01-01T07:28:26",
   "title": "Does recycled PP need compatibilizers? And why it matters",
   "summary": "",
   "sources": [],
@@ -56,10 +56,10 @@
   "privacy": "private",
   "publish_at": "2027-01-01T12:00:00Z",
   "ig_due": "2027-01-01T12:00:00Z",
-  "ig_status": "waiting",
-  "ig_tries": 2,
+  "ig_status": "failed",
+  "ig_tries": 3,
   "fb_due": "2027-01-01T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 0,
   "media_run": "53094020145",
   "ig_audio_rec": {
@@ -123,5 +123,7 @@
       }
     ],
     "why": "21 fitting tracks for a 52 s voice video, mood 'focused, documentary, quiet tension'"
-  }
+  },
+  "fb_video_id": "1211351504856147",
+  "fb_url": "https://www.facebook.com/reel/1211351504856147"
 }
