@@ -290,5 +290,135 @@
   "pillar": "recycled and off-grade resin",
   "form": "short long",
   "source": "ai research 2026-12-25"
+ },
+ {
+  "id": "how-to-calculate-resin-drying-time",
+  "title": "How to calculate resin drying time and temperature",
+  "angle": "Viewers will understand how to correctly set desiccant dryer parameters based on resin manufacturer recommendations to avoid processing defects.",
+  "facts": [
+   "Hygroscopic engineering plastics typically require a moisture content below 0.02 percent before processing (ASTM standards)",
+   "Exceeding recommended drying temperatures can lead to polymer degradation and molecular weight reduction (SPE guidelines, 2021)",
+   "Dew point for desiccant dryers processing moisture-sensitive resins must be maintained at -40 degrees Fahrenheit or lower (Plastics Technology, 2020)"
+  ],
+  "pillar": "processing basics",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "why-flash-happens-and-how-to-fix-it",
+  "title": "Why flash happens (and how to fix it)",
+  "angle": "Viewers will learn the primary mechanical and processing causes of mold flash in thermoplastic injection molding and how to correct them.",
+  "facts": [
+   "Excessive injection pressure or clamping tonnage set too low are the two most common causes of flash on parting lines (ISO 294)",
+   "Melt temperatures set too high lower polymer viscosity, allowing the material to easily escape into tight mold gaps (Processor Handbook, 2019)",
+   "Venting depth exceeding 0.0015 inches for polypropylene can permit material flashing during the high-pressure packing phase (Moldmaking Technology)"
+  ],
+  "pillar": "defects and troubleshooting",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "ldpe-vs-hdpe-for-packaging-films",
+  "title": "LDPE vs HDPE: which resin for flexible packaging films?",
+  "angle": "Viewers will be able to select the appropriate polyethylene density for film applications requiring puncture resistance versus stiffness.",
+  "facts": [
+   "LDPE has a density range of 0.910 to 0.940 g/cm3, offering high clarity and elongation suitable for shrink films (ASTM D1505)",
+   "HDPE features a higher density from 0.941 to 0.959 g/cm3, providing greater tensile strength and a moisture barrier for thin grocery sacks (Polymer Science Journal)",
+   "Blown film bubble stability differs significantly between the two, requiring distinct blow-up ratios and die gap settings (SPE Extrusion Division)"
+  ],
+  "pillar": "PP vs PE",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "what-is-vicat-softening-temperature",
+  "title": "What is Vicat softening temperature? Explained for buyers",
+  "angle": "Viewers will understand how to use Vicat data from a resin TDS to evaluate high-temperature performance limits for molded parts.",
+  "facts": [
+   "Vicat softening temperature is measured using a 1 mm square flat-ended needle penetrating 1 mm into the polymer under a specific load (ASTM D1525)",
+   "Polypropylene homopolymers typically exhibit higher Vicat softening points compared to random copolymers of equivalent melt index (ISO 306)",
+   "Vicat temperature indicates short-term heat resistance and should not be confused with continuous use temperature limits (UL 746B)"
+  ],
+  "pillar": "quality paperwork",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "how-to-store-polypropylene-resin",
+  "title": "How to store polypropylene resin safely in a warehouse",
+  "angle": "Viewers will learn best practices for pallet stacking, temperature control, and UV protection to prevent degradation of stored PP inventory.",
+  "facts": [
+   "Polypropylene resin pellets degrade when exposed to direct sunlight and ultraviolet radiation over extended periods without UV stabilizers (ISO 4892)",
+   "Warehouse storage temperatures should remain below 122 degrees Fahrenheit to prevent pellet agglomeration in gaylords (Resin Supplier Guidelines)",
+   "Resin brought in from cold transport vehicles must be allowed to acclimate to ambient plant temperatures before opening boxes to prevent moisture condensation (Plastics Engineering, 2022)"
+  ],
+  "pillar": "storage and handling",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "five-questions-to-ask-before-buying-recycled-pe",
+  "title": "5 questions to ask before buying recycled polyethylene resin",
+  "angle": "Viewers will know the critical technical questions to ask compounders to ensure consistency and prevent contamination in recycled PE orders.",
+  "facts": [
+   "Melt flow index variability in post-consumer recycled PE is typically higher than virgin grades and requires strict incoming lot testing (ASTM D1238)",
+   "Contamination by incompatible polymers like PET or PVC can severely degrade mechanical properties and cause screw slippage (APR Design Guide)",
+   "Odor levels and volatile organic compound content vary widely depending on the original source of post-consumer waste (Recycling Today, 2021)"
+  ],
+  "pillar": "recycled and off-grade resin",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "how-to-read-a-rheology-curve",
+  "title": "How to read a resin viscosity curve for injection molding",
+  "angle": "Viewers will understand shear thinning behavior and how to interpret melt viscosity graphs found in advanced technical data sheets.",
+  "facts": [
+   "Polyolefins exhibit pseudoplastic behavior, meaning their viscosity decreases as shear rate increases during mold filling (ISO 11443)",
+   "Zero-shear viscosity at low shear rates correlates with molecular weight and melt strength, affecting parison sag in blow molding (Rheology Bulletin)",
+   "High shear rates experienced in narrow gate areas significantly reduce polymer viscosity, easing cavity pack-out (SPE Technical Papers)"
+  ],
+  "pillar": "processing basics",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "what-is-environmental-stress-crack-resistance",
+  "title": "What is environmental stress crack resistance (ESCR)? Explained",
+  "angle": "Viewers will be able to interpret ESCR test data to choose polyethylene grades that resist failure when exposed to active chemicals.",
+  "facts": [
+   "ESCR is measured using bent resin strips exposed to a wetting agent like Igepal under controlled thermal conditions (ASTM D1693)",
+   "Increasing molecular weight and decreasing melt index generally improves the ESCR performance of high-density polyethylene (Plastics Design Library)",
+   "Co-monomer content and distribution directly impact tie-molecule frequency, which dictates long-term resistance to stress cracking in HDPE containers (Journal of Applied Polymer Science)"
+  ],
+  "pillar": "melt flow and grades",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "how-to-spot-polymer-contamination",
+  "title": "How to spot polymer cross-contamination in resin shipments",
+  "angle": "Viewers will learn how to identify mixed resin lots and cross-contamination issues before feeding material into processing equipment.",
+  "facts": [
+   "Mixing incompatible polymers such as PP and PE results in phase separation, delamination, and severe loss of impact strength in molded parts (SPE Failure Analysis)",
+   "Differential Scanning Calorimetry (DSC) can identify the melting point peaks of multiple distinct polymers present in a contaminated resin sample (ASTM D3418)",
+   "Ash content testing helps detect inorganic fillers or mineral contamination in supposedly neat polymer resin lots (ISO 3451)"
+  ],
+  "pillar": "quality paperwork",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
+ },
+ {
+  "id": "how-to-negotiate-resin-purchase-contracts",
+  "title": "How to evaluate index-based resin pricing formulas",
+  "angle": "Viewers will understand how published industry indices connect to resin pricing adjustments and how to structure transparent purchasing agreements.",
+  "facts": [
+   "North American polymer contract pricing is frequently benchmarked against monthly indexes published by ChemDatasource and Petrochemical News (ICIS, 2023)",
+   "Formula-based pricing typically includes a base polymer price plus a variable adjustment tied directly to feedstock costs like ethylene and propylene monomers (Supply Chain Management Review)",
+   "Force majeure clauses in resin supply contracts define allowable delivery suspensions during severe weather or unexpected petrochemical feedstock outages (American Bar Association)"
+  ],
+  "pillar": "buying and pricing",
+  "form": "short long",
+  "source": "ai research 2027-01-01"
  }
 ]
