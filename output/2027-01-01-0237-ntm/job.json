@@ -1,0 +1,67 @@
+{
+  "job_id": "2027-01-01-0237-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "6C1BAA",
+  "created": "2027-01-01T02:37:39",
+  "given_script": true,
+  "ideaId": "story-why-you-think-everyone-notices-your-nervousness",
+  "updated": "2027-01-01T02:45:37",
+  "title": "Why You Think Everyone Notices Your Nervousness",
+  "summary": "A viewer realizes how much they overestimate their visible nervousness during a speech, understands the illusion of transparency, and learns how awareness improves performance.",
+  "sources": [
+    "Gilovich, Savitsky & Medvec (1998); Savitsky & Gilovich (2003)"
+  ],
+  "slug": "why-you-think-everyone-notices-your-nervousness",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 9,
+  "shot_change": 34.5,
+  "kind": "story",
+  "plot": "A viewer realizes how much they overestimate their visible nervousness during a speech, understands the illusion of transparency, and learns how awareness improves performance.",
+  "duration_s": 41.8,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.5,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "eKfoAnhQklY",
+  "youtube_url": "https://youtube.com/shorts/eKfoAnhQklY",
+  "privacy": "private",
+  "publish_at": "2027-01-01T13:00:00Z",
+  "ig_due": "2027-01-01T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-01T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53106407785"
+}

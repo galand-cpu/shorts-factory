@@ -1,0 +1,297 @@
+{
+  "title": "Why You Think Everyone Notices Your Nervousness",
+  "description": "Learn why the illusion of transparency makes you feel completely exposed when speaking, and how knowing about it changes everything.",
+  "tags": [
+    "psychology",
+    "mind",
+    "illusion of transparency",
+    "anxiety"
+  ],
+  "hook": "Everyone sees your shaking hands right?",
+  "plot": "A viewer realizes how much they overestimate their visible nervousness during a speech, understands the illusion of transparency, and learns how awareness improves performance.",
+  "people": {
+    "a": {
+      "name": "Clara",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Marcus",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": true,
+      "hair": "messy",
+      "hair_color": 4,
+      "outfit": "suit",
+      "skin": 2,
+      "top": "teal"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "\"My hands are shaking so much right now.\"",
+      "how": "nervously, quietly",
+      "pause": 0.4,
+      "view": "bed",
+      "items": [
+        "hands shaking",
+        "they see it"
+      ],
+      "faces": {
+        "a": "panic"
+      },
+      "place": "office"
+    },
+    {
+      "who": "narr",
+      "text": "Why do you feel like everyone notices your every single nervous twitch?",
+      "how": "curiously",
+      "pause": 0.5,
+      "view": "head",
+      "items": [
+        "sweat",
+        "heartbeat",
+        "visible panic"
+      ],
+      "place": "office",
+      "prop": "phone",
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "That is the illusion of transparency playing tricks on your mind.",
+      "how": "calmly, reassuringly",
+      "pause": 0.6,
+      "view": "title",
+      "items": [
+        "internal panic",
+        "calm outside"
+      ],
+      "big": "Illusion of transparency",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "They are staring right at my trembling notes.",
+      "how": "panicking",
+      "pause": 0.3,
+      "view": "brain",
+      "items": [],
+      "faces": {
+        "brain": "panic"
+      },
+      "hat": "party",
+      "place": "control"
+    },
+    {
+      "who": "narr",
+      "text": "Your internal state feels loud and obvious, but observers see almost zero nervousness.",
+      "how": "dry, kind",
+      "pause": 0.5,
+      "view": "split",
+      "items": [
+        "felt: terrified",
+        "seen: calm"
+      ],
+      "place": "office",
+      "place2": "classroom",
+      "prop": "book",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In one study, speakers thought they looked far more terrified than raters ever scored them.",
+      "how": "matter-of-fact",
+      "pause": 0.6,
+      "view": "cards",
+      "items": [
+        "speech study",
+        "rated lower",
+        "hidden fear"
+      ],
+      "big": "Not as visible",
+      "place": "office",
+      "typing": false,
+      "faces": {
+        "brain": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "And when speakers were told about this illusion beforehand, their actual performance improved.",
+      "how": "encouraging",
+      "pause": 0.6,
+      "view": "check",
+      "items": [
+        "briefed on illusion",
+        "better delivery",
+        "less tension"
+      ],
+      "big": "Informed speakers",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Next time you feel exposed at the podium, remember your panic hides safely inside.",
+      "how": "warmly",
+      "pause": 0.5,
+      "view": "clock",
+      "items": [
+        "podium timer",
+        "relax"
+      ],
+      "big": "3 minutes left",
+      "place": "office",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Phew. I will try sweating slightly less next time.",
+      "how": "relieved",
+      "pause": 0.2,
+      "view": "end",
+      "items": [],
+      "prop": "coffee",
+      "typing": false,
+      "place": "office",
+      "faces": {}
+    }
+  ],
+  "slug": "why-you-think-everyone-notices-your-nervousness",
+  "editor": {
+    "hook": 7,
+    "surprise": 8,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 7,
+    "fix": "Make the opening hook punchier by asking 'Do people notice when you're nervous?' directly. Tighten the middle study explanation so it flows faster for a scrolling audience."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 3,
+  "ingredients": {
+    "format": "why",
+    "lesson": "transparency",
+    "shape": "SPLIT: the same moment lived twice, once the old way and once the new way.",
+    "opener": "start with the exact thought in the viewer's head, in quotes",
+    "cast": "two roommates",
+    "place": "office"
+  },
+  "lesson": {
+    "id": "transparency",
+    "name": "The illusion of transparency",
+    "fact": "We overestimate how visible our feelings, such as nervousness, are to other people.",
+    "source": "Gilovich, Savitsky & Medvec (1998); Savitsky & Gilovich (2003)",
+    "study": "In one study people gave short speeches; they thought they looked more nervous than others rated them. In a second one, speakers who were told about the illusion beforehand gave speeches rated better by themselves and by observers.",
+    "cat": "body"
+  },
+  "summary": "A viewer realizes how much they overestimate their visible nervousness during a speech, understands the illusion of transparency, and learns how awareness improves performance.",
+  "sources": [
+    "Gilovich, Savitsky & Medvec (1998); Savitsky & Gilovich (2003)"
+  ],
+  "writer_tries": 4,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "pull_reveal",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

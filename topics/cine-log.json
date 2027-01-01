@@ -5183,34 +5183,28 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-gratitude-actually-rewires-your-brain",
+"brand": "ntm",
+"slug": "why-you-think-everyone-notices-your-nervousness",
 "cam": [
-"crane_down",
-"push_detail",
-"crane_up",
-"push_detail",
-"crane_up",
-"push_detail",
-"crane_up",
-"crash",
-"push_detail",
-"crane_up",
 "pull_reveal",
-"dolly_out"
+"tilt_up",
+"crane_up",
+"drift",
+"zoom_in",
+"truck",
+"crane_up",
+"dolly_out",
+"handheld"
 ],
 "tr": [
-"zoom",
 "slide",
-"zoom",
+"wipe",
 "slide",
-"zoom",
-"slide",
-"flash",
-"zoom",
+"wipe",
+"whip",
 "slide",
 "dissolve",
-"zoom"
+"slide"
 ]
 }
 ]
