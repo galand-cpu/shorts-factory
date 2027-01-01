@@ -1,0 +1,28 @@
+# One-off, branch-only test of the explainer research targets. Never runs on main, never commits, never uploads videos.
+name: follow-research-test
+on:
+  push:
+    branches: [explainer-directions]
+    paths: ["tests/live/follow_research.py", ".github/workflows/follow-research-test.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: {group: follow-research-test, cancel-in-progress: false}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: unit tests
+        run: python tests/test_explain_targets.py && python tests/test_reference.py
+      - name: write one Short per explainer channel and check it
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python tests/live/follow_research.py cpf lab tmrw
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: follow-research, path: follow-out/, retention-days: 14}

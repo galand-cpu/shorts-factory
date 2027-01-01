@@ -146,7 +146,7 @@ def _working(brand: str) -> str:
     try:      # the niche's top videos + the channel's learned production profile (worker/learning)
         from .trends import breakouts
         from .learning import profile
-        out += breakouts.text(brand) + __import__('worker.learning.reference', fromlist=['text']).text(brand) + profile.text(brand)
+        out += breakouts.text(brand) + __import__('worker.learning.reference', fromlist=['text']).text(brand, writer="explain") + profile.text(brand)
     except Exception:  # noqa: BLE001
         pass
     return out
@@ -220,8 +220,9 @@ Do not repeat any of these existing topics: {', '.join(t['title'] for t in have)
 # ------------------------------------------------------------------ writing
 def _line_schema(brand: str) -> dict:
     STR = {"type": "STRING"}
-    return {"type": "OBJECT", "required": ["text", "view", "items"], "propertyOrdering": ["text", "view", "items"],
-            "properties": {"text": STR, "view": {"type": "STRING", "enum": sorted(BRANDS[brand]["views"])}, "items": {"type": "ARRAY", "items": STR}}}
+    return {"type": "OBJECT", "required": ["text", "view", "items", "pause"], "propertyOrdering": ["text", "view", "items", "pause"],
+            "properties": {"text": STR, "view": {"type": "STRING", "enum": sorted(BRANDS[brand]["views"])}, "items": {"type": "ARRAY", "items": STR},
+                           "pause": {"type": "NUMBER"}}}      # seconds of silence after the line: lets the research's pauses be written at all
 
 
 def _rules(brand: str, form: str) -> str:
@@ -288,7 +289,11 @@ def _validate(s: dict, brand: str, form: str) -> list[str]:
     lines = s.get("lines") or []
     for n, l in enumerate(lines):
         l["text"] = re.sub(r"\s+", " ", str(l.get("text", ""))).replace("*", "").strip()
-        l["who"], l["pause"] = "narr", float(l.get("pause") or .22)
+        try:
+            pz = float(l.get("pause") or .22)
+        except (TypeError, ValueError):
+            pz = .22
+        l["who"], l["pause"] = "narr", round(min(1.0, max(.12, pz)), 2)
         l["items"] = [re.sub(r"\s+", " ", str(x)).strip()[:70] for x in (l.get("items") or []) if str(x).strip() != ""]
         if l.get("view") not in views:
             l["view"] = "title"
@@ -411,6 +416,12 @@ def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
     topic = pick_topic(brand, form)
     facts = "\n".join(f"- {f}" for f in topic.get("facts", []))
     head = f"TOPIC: {topic['title']}\nANGLE: {topic['angle']}\nFACTS (the only numbers you may use):\n{facts}\n" + _working(brand)
+    try:      # the research as numbers the writer can hit and the code can check (worker/learning/reference.py)
+        from .learning import reference as _ref
+        aim = _ref.targets(brand, form)
+        head += _ref.targets_text(aim)
+    except Exception:  # noqa: BLE001 - research is a help, never a reason to miss a video
+        _ref, aim = None, {}
     problems, best = "", None
     tries = tries or (4 if form == "short" else 3)
     for n in range(tries):
@@ -442,6 +453,7 @@ def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
                 s["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": s["lines"][0]["view"], "cast": brand}
                 s["people"] = {}
                 _balance(s, topic, brand)      # after the editor's approval: plain cards -> topic scenes, captioned with the same words
+                s["research_check"] = _ref.check(s, aim) if _ref else {}
                 return s
             bad = [f"editor score {score}/10"] + notes
         problems = "; ".join(bad)[:1800]
@@ -454,6 +466,7 @@ def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
         best["ingredients"] = {"format": form, "lesson": topic["id"], "place": topic.get("pillar", ""), "opener": best["lines"][0]["view"], "cast": brand}
         best["people"] = {}
         _balance(best, topic, brand)
+        best["research_check"] = _ref.check(best, aim) if _ref else {}
         return best
     raise ExplainError(f"no usable {form} script after {tries} tries: {problems[:400]}")
 

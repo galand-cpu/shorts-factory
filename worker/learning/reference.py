@@ -273,7 +273,7 @@ def techniques(brand: str) -> list[str]:
     return out
 
 
-def directions(brand: str) -> list[str]:
+def directions(brand: str, writer: str = "") -> list[str]:
     """This channel's Creative Commons research turned into directions for the parts of a video the writer controls:
     hook, storytelling, narration (words, delivery, pauses), pacing/editing (lines = shots), sound (music mood) and
     visuals (what each line shows). Only THIS channel's library is read. Each line says how many studied videos it
@@ -311,14 +311,16 @@ def directions(brand: str) -> list[str]:
     if wpm is not None:
         pauses = med(talk, lambda v: (num(v, "narration", "pauses", "count") or 0) / (num(v, "duration_s") or 60) * 60)
         out.append(f"NARRATION {base}: {wpm:.0f} words a minute" + ours(lambda v: num(v, "narration", "words_per_minute"), "{:.0f}")
-                   + (f", about {pauses:.0f} deliberate pauses a minute - give key lines a 'pause' of 0.5-0.8 s and a matching 'how' delivery note" if pauses and pauses >= 3
+                   + ((f", about {pauses:.0f} deliberate pauses a minute - see RESEARCH TARGETS for the exact pauses to write" if writer == "explain" else
+                       f", about {pauses:.0f} deliberate pauses a minute - give key lines a 'pause' of 0.5-0.8 s and a matching 'how' delivery note") if pauses and pauses >= 3
                       else ", almost no pauses - lines flow into each other"))
     elif refs:
         out.append(f"NARRATION {base}: the studied films tell the story without narration - let pictures and sound carry it, keep any words very few")
     c = med(refs, cuts)
     if c is not None:
         out.append(f"PACING AND EDITING {base}: {c:.1f} real cuts a minute" + ours(cuts, "{:.1f}")
-                   + f" - in our scripts one line is one shot, so about {max(1, round(c))} line{'s' * (round(c) != 1)} a minute gives the same rhythm"
+                   + (" - in this format every line gets its own picture (channel rule), so match the rhythm with pauses and calmer pictures, not fewer lines" if writer == "explain" else
+                      f" - in our scripts one line is one shot, so about {max(1, round(c))} line{'s' * (round(c) != 1)} a minute gives the same rhythm")
                    + ("; hold shots longer when the idea needs weight" if c < 8 else "; change the picture with each beat"))
     still = med(refs, lambda v: num(v, "visual", "still_share"))
     txt = med(refs, lambda v: num(v, "captions", "on_screen_text_share"))
@@ -332,7 +334,8 @@ def directions(brand: str) -> list[str]:
     if ms is not None:
         out.append(f"SOUND DESIGN {base}: music under {ms:.0%} of the soundtrack" + ours(lambda v: num(v, "music_and_sound", "music_share"), "{:.0%}")
                    + (f", loudness range {lr:.0f} LU" if lr is not None else "")
-                   + (" - pick a music mood that builds and falls with the story" if (lr or 0) > 8 else " - pick a steady music mood that sits under the voice"))
+                   + (" - this channel's music mood is fixed by its identity; for information only" if writer == "explain" else
+                      " - pick a music mood that builds and falls with the story" if (lr or 0) > 8 else " - pick a steady music mood that sits under the voice"))
     styles = sorted({v.get("approach") for v in refs if v.get("approach")})
     endings = [bool((v.get("ending") or {}).get("call_to_action")) for v in refs]
     out.append(f"STORYTELLING {base}: approaches that worked here: {'; '.join(styles) or 'unlabelled'}"
@@ -340,10 +343,10 @@ def directions(brand: str) -> list[str]:
     return out
 
 
-def text(brand: str) -> str:
+def text(brand: str, writer: str = "") -> str:
     """The block the writers get: patterns from the library (techniques only, never anyone's words)."""
     ps = [p for p in patterns(brand) if "needed" not in p]
-    cc = [p for p in patterns(brand, cc=True) if "needed" not in p] + directions(brand)
+    cc = [p for p in patterns(brand, cc=True) if "needed" not in p] + directions(brand, writer)
     out = ""
     if ps:
         out += "\nREFERENCE LIBRARY - OUR OWN VIDEOS (measured frame by frame and by ear; patterns, not proof):\n- " + "\n- ".join(ps) + "\n"
@@ -353,6 +356,60 @@ def text(brand: str) -> str:
     return out + ("This channel's own rules, format and audience always come first - use these only where they fit them. "
                   "Use these as techniques for THIS channel's own identity. Several approaches can succeed - pick the one that fits this video's idea, never force one editing style. Never reuse anyone's words, footage, music, characters or voice; "
                   "never repeat a recent video's idea.\n" if out else "")
+
+
+SPOKEN_WPM = 155      # our narrators' speed, for estimating a script's length before it is voiced
+PAUSE_MIN = .35       # a line "pause" at or above this leaves a silence the measurement counts as a pause (0.3 s+ gap)
+
+
+def targets(brand: str, form: str = "short") -> dict:
+    """What the explainer writer can actually control, as numbers the code checks after writing. Only THIS channel's
+    Creative Commons references with narration are read. Returns {} when there is nothing measured to aim at.
+    Not targeted, on purpose: delivery notes (our explainer narrators cannot use them), lines per minute (the format
+    gives every line its own picture) and the music mood (fixed by the channel's identity)."""
+    refs = [v for v in load(brand)["videos"].values() if _cc(v) and "editing" in v and v.get("role") != "footage"
+            and (v.get("narration") or {}).get("has_speech")]
+    ppm = []
+    for v in refs:
+        c, d = ((v.get("narration") or {}).get("pauses") or {}).get("count"), v.get("duration_s")
+        if isinstance(c, (int, float)) and isinstance(d, (int, float)) and d > 0:
+            ppm.append(c / d * 60)
+    if not ppm:
+        return {}
+    return {"refs": len(refs), "pauses_per_min": round(statistics.median(ppm), 1), "form": form, "hook_words": 14 if form == "short" else 20}
+
+
+def targets_text(t: dict) -> str:
+    if not t:
+        return ""
+    short = t["form"] == "short"
+    k = max(2, round(t["pauses_per_min"] * (130 / SPOKEN_WPM))) if short else None
+    return ("\nRESEARCH TARGETS FOR THIS SCRIPT (measured on " + f"{t['refs']} licensed video{'s' * (t['refs'] > 1)} in this niche; the code checks them after you write):\n"
+            f"- PAUSES: the studied narrators leave about {t['pauses_per_min']:.0f} deliberate pauses a minute. Every line has a \"pause\": the seconds of silence after it. "
+            + (f"Give about {k} lines a pause of {PAUSE_MIN}-0.9 s " if short else f"Give about {t['pauses_per_min']:.0f} lines per minute of speech a pause of {PAUSE_MIN}-0.9 s ")
+            + "- at least 2 of them 0.6-0.9 s: right after the hook and right before the turn or the takeaway - and keep every other line at 0.15-0.3 s so the key beats stand out.\n"
+            f"- HOOK: the first line is at most {t['hook_words']} words, so the voice lands it in the first 2 seconds.\n")
+
+
+def check(s: dict, t: dict) -> dict:
+    """Did the script follow the targets? {target: {"want", "got", "met"}} plus "met"/"of". Measured on the script itself."""
+    lines = s.get("lines") or []
+    if not t or not lines:
+        return {}
+    words = sum(len(str(l.get("text", "")).split()) for l in lines)
+    ps = [float(l.get("pause") or 0) for l in lines]
+    minutes = max(.1, (words / SPOKEN_WPM * 60 + sum(ps)) / 60)
+    want = t["pauses_per_min"] * minutes
+    got = sum(p >= PAUSE_MIN for p in ps[:-1])      # the last line's pause is the ending, not a beat
+    tol = max(1.5, want * .35)
+    out = {"pauses": {"want": f"about {want:.0f} pauses of {PAUSE_MIN}+ s ({t['pauses_per_min']:.0f}/min over ~{minutes * 60:.0f} s)",
+                      "got": f"{got} ({got / minutes:.1f}/min)", "met": abs(got - want) <= tol},
+           "key_beats": {"want": "at least 2 pauses of 0.6-0.9 s", "got": f"{sum(.6 <= p <= .9 for p in ps)}", "met": sum(.6 <= p <= .9 for p in ps) >= 2},
+           "quiet_elsewhere": {"want": "no pause over 1.0 s", "got": f"longest {max(ps):.2f} s", "met": max(ps) <= 1.0},
+           "hook": {"want": f"first line at most {t['hook_words']} words", "got": f"{len(str(lines[0].get('text', '')).split())} words",
+                    "met": len(str(lines[0].get("text", "")).split()) <= t["hook_words"]}}
+    out["met"], out["of"] = sum(v["met"] for v in out.values() if isinstance(v, dict)), 4
+    return out
 
 
 def run_inbox(brand: str) -> list[str]:
