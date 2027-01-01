@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
- "refreshed": "2026-12-31",
+ "refreshed": "2027-01-01",
  "threshold": 1000000,
  "next_query": 3,
  "measured": [
-  "69 top videos (median 7,071,308); compared with 2 under 1M from the same searches",
+  "69 top videos (median 7,072,474); compared with 2 under 1M from the same searches",
   "length: median 53 s on 1M+ videos; 41 of 69 are 60 s or shorter (under 1M: median 658 s)",
   "a number in the title: 36% of 1M+ vs 0% under 1M",
   "a question in the title: 26% of 1M+ vs 50% under 1M",
@@ -56,61 +56,61 @@
     "url": "https://www.youtube.com/watch?v=VvEo5k8OYy8",
     "title": "Illustration of Constipation Animation | Gut AI Art | 07",
     "creator": "Gut AI Art",
-    "value": 213047981
+    "value": 213049612
    },
    {
     "url": "https://www.youtube.com/watch?v=R6bxnMwamSA",
     "title": "How Test Tube Babies Are Made? #ivf #pregnancy #shorts",
     "creator": "Health Cartoons",
-    "value": 54193109
+    "value": 54194622
    },
    {
     "url": "https://www.youtube.com/watch?v=G_ZdvyccHc8",
     "title": "What Really Happens Inside Your Body After You Take Antibiotics? 💊🦠#YouTubeShorts #halo #shorts",
     "creator": "SyncNexis Anatomy ",
-    "value": 48926103
+    "value": 49526125
    },
    {
     "url": "https://www.youtube.com/watch?v=X25D8YgCWY8",
     "title": "The Ship Of Theseus Paradox 😵‍💫 ( 3D Animation in Hindi ) #shorts",
     "creator": "Engineer Explain in hindi",
-    "value": 42450701
+    "value": 42451718
    },
    {
     "url": "https://www.youtube.com/watch?v=hIiKQ-lRpQU",
     "title": "What If You Were 4D? #4d             #dimensions #science #facts #physics #animation #short #shorts",
     "creator": "Terra Mystica",
-    "value": 39266835
+    "value": 39267829
    },
    {
     "url": "https://www.youtube.com/watch?v=tJ2nrgUMWy8",
     "title": "Weird Things About Your Body 😱",
     "creator": "FactoHolic",
-    "value": 34043966
+    "value": 34140914
    },
    {
     "url": "https://www.youtube.com/watch?v=-QMgxfRg3vU",
     "title": "What’s Inside a Snake? (3D Animation) by Professor Of How",
     "creator": "Professor Of How",
-    "value": 30294820
+    "value": 30295031
    },
    {
     "url": "https://www.youtube.com/watch?v=OLuy2alnBII",
     "title": "Brain Food",
     "creator": "TheOdd1sOut",
-    "value": 27599063
+    "value": 27600197
    },
    {
     "url": "https://www.youtube.com/watch?v=B2wGl3hEBwk",
     "title": "Playing Guitar during Brain Surgery (3D) by Professor Of How",
     "creator": "Professor Of How",
-    "value": 26884097
+    "value": 26884160
    },
    {
     "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc",
     "title": "You Can't Build This Animal",
     "creator": "Who Built It?",
-    "value": 24912193
+    "value": 24926842
    }
   ],
   "fastest_now": [
@@ -118,61 +118,61 @@
     "url": "https://www.youtube.com/watch?v=G_ZdvyccHc8",
     "title": "What Really Happens Inside Your Body After You Take Antibiotics? 💊🦠#YouTubeShorts #halo #shorts",
     "creator": "SyncNexis Anatomy ",
-    "value": 548314
+    "value": 574168
    },
    {
     "url": "https://www.youtube.com/watch?v=1becYIGW0JE",
     "title": "How Anesthesia Works ? @NitishRajput",
     "creator": "Nitish Rajput Shorts",
-    "value": 185645
+    "value": 156750
    },
    {
     "url": "https://www.youtube.com/watch?v=tJ2nrgUMWy8",
     "title": "Weird Things About Your Body 😱",
     "creator": "FactoHolic",
-    "value": 101140
+    "value": 99044
    },
    {
     "url": "https://www.youtube.com/watch?v=OkzLRwFWHAQ",
     "title": "How AI Actually Works (3D Animation)",
     "creator": "Exploded Works",
-    "value": 74053
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=EfMd5rb9zYw",
-    "title": "The Physics Behind Escaping This Pit! #shorts #science #facts",
-    "creator": "Tuning Science",
-    "value": 49889
+    "value": 79150
    },
    {
     "url": "https://www.youtube.com/watch?v=BffIITO6VRM",
     "title": "How Does a Chick Develop Inside an Egg? 🐣 | 21 Days Explained",
     "creator": "AiEngineer",
-    "value": 45965
+    "value": 51688
    },
    {
-    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc",
-    "title": "You Can't Build This Animal",
-    "creator": "Who Built It?",
-    "value": 34662
+    "url": "https://www.youtube.com/watch?v=EfMd5rb9zYw",
+    "title": "The Physics Behind Escaping This Pit! #shorts #science #facts",
+    "creator": "Tuning Science",
+    "value": 36208
    },
    {
     "url": "https://www.youtube.com/watch?v=Tr2OkeZOP_w",
     "title": "Secrets of Einstein's Brain 🧠",
     "creator": "Mr Scientific",
-    "value": 32389
+    "value": 33582
    },
    {
     "url": "https://www.youtube.com/watch?v=QsHQxRlBy6Y",
     "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
     "creator": "Dhruv Rathee",
-    "value": 31724
+    "value": 31262
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc",
+    "title": "You Can't Build This Animal",
+    "creator": "Who Built It?",
+    "value": 24656
    },
    {
     "url": "https://www.youtube.com/watch?v=cDf98hISlDA",
     "title": "50 Geography Facts So Crazy They’ll Change How You See the World",
     "creator": "GeoMap Unveiled",
-    "value": 16982
+    "value": 16729
    }
   ],
   "views_per_day": [
@@ -180,61 +180,61 @@
     "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc",
     "title": "You Can't Build This Animal",
     "creator": "Who Built It?",
-    "value": 1465423
+    "value": 1384825
    },
    {
     "url": "https://www.youtube.com/watch?v=G_ZdvyccHc8",
     "title": "What Really Happens Inside Your Body After You Take Antibiotics? 💊🦠#YouTubeShorts #halo #shorts",
     "creator": "SyncNexis Anatomy ",
-    "value": 376355
+    "value": 378062
    },
    {
     "url": "https://www.youtube.com/watch?v=QsHQxRlBy6Y",
     "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
     "creator": "Dhruv Rathee",
-    "value": 371340
+    "value": 364390
    },
    {
     "url": "https://www.youtube.com/watch?v=VvEo5k8OYy8",
     "title": "Illustration of Constipation Animation | Gut AI Art | 07",
     "creator": "Gut AI Art",
-    "value": 346419
+    "value": 345860
    },
    {
     "url": "https://www.youtube.com/watch?v=Heq_ToqeiQ0",
     "title": "Why you were actually in your grandmother's womb",
     "creator": "KekLol Films",
-    "value": 173476
+    "value": 170064
    },
    {
     "url": "https://www.youtube.com/watch?v=uj4plcsfc6k",
     "title": "What if you dropped 10kg of tungsten from space?",
     "creator": "OutwardAnimates",
-    "value": 171462
+    "value": 169112
    },
    {
     "url": "https://www.youtube.com/watch?v=aQvq4ajH_oM",
     "title": "Why Your Fingers Can Never Actually Touch 🫥#science #facts",
     "creator": "MORGAR | Human History",
-    "value": 166537
+    "value": 164564
    },
    {
     "url": "https://www.youtube.com/watch?v=6Ij0mL5vmM8",
     "title": "How Does a Chicken Make an Egg? The Incredible Process 🥚 #science #chicken #egg #facts #experiment",
     "creator": "EcoplanturUSA",
-    "value": 160320
+    "value": 158870
    },
    {
     "url": "https://www.youtube.com/watch?v=BffIITO6VRM",
     "title": "How Does a Chick Develop Inside an Egg? 🐣 | 21 Days Explained",
     "creator": "AiEngineer",
-    "value": 148974
+    "value": 148325
    },
    {
     "url": "https://www.youtube.com/watch?v=1becYIGW0JE",
     "title": "How Anesthesia Works ? @NitishRajput",
     "creator": "Nitish Rajput Shorts",
-    "value": 147890
+    "value": 147633
    }
   ],
   "engagement": [
@@ -290,7 +290,7 @@
     "url": "https://www.youtube.com/watch?v=uYsoH-CREdw",
     "title": "How Do Nuclear Reactors Make Electricity 😮",
     "creator": "Zack D. Films",
-    "value": 0.0412
+    "value": 0.0411
    },
    {
     "url": "https://www.youtube.com/watch?v=rCFlc94Pol4",
@@ -316,25 +316,25 @@
     "url": "https://www.youtube.com/watch?v=EfMd5rb9zYw",
     "title": "The Physics Behind Escaping This Pit! #shorts #science #facts",
     "creator": "Tuning Science",
-    "value": 1187.6
+    "value": 1189.4
    },
    {
     "url": "https://www.youtube.com/watch?v=-OW8m00b7uk",
     "title": "What Happens When You Eat Eggs? | Parasites Inside! | 3D Educational Animation",
     "creator": "Dr. Sanai",
-    "value": 898.1
+    "value": 898.2
    },
    {
     "url": "https://www.youtube.com/watch?v=auMVanZ6-QM",
     "title": "What Happens If You Eat Chia Seeds Every Day? 🌱🤯 | 3D Animation",
     "creator": "BlueNova",
-    "value": 866.2
+    "value": 866.4
    },
    {
     "url": "https://www.youtube.com/watch?v=G_ZdvyccHc8",
     "title": "What Really Happens Inside Your Body After You Take Antibiotics? 💊🦠#YouTubeShorts #halo #shorts",
     "creator": "SyncNexis Anatomy ",
-    "value": 597.4
+    "value": 599.6
    },
    {
     "url": "https://www.youtube.com/watch?v=b5F715xN1gI",
@@ -346,19 +346,19 @@
     "url": "https://www.youtube.com/watch?v=Heq_ToqeiQ0",
     "title": "Why you were actually in your grandmother's womb",
     "creator": "KekLol Films",
-    "value": 314.2
+    "value": 308.6
    },
    {
     "url": "https://www.youtube.com/watch?v=6Ij0mL5vmM8",
     "title": "How Does a Chicken Make an Egg? The Incredible Process 🥚 #science #chicken #egg #facts #experiment",
     "creator": "EcoplanturUSA",
-    "value": 294.7
+    "value": 294.8
    },
    {
     "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc",
     "title": "You Can't Build This Animal",
     "creator": "Who Built It?",
-    "value": 293.1
+    "value": 292.6
    }
   ],
   "small_creators": [
@@ -372,25 +372,25 @@
     "url": "https://www.youtube.com/watch?v=EfMd5rb9zYw",
     "title": "The Physics Behind Escaping This Pit! #shorts #science #facts",
     "creator": "Tuning Science",
-    "value": 1187.6
+    "value": 1189.4
    },
    {
     "url": "https://www.youtube.com/watch?v=-OW8m00b7uk",
     "title": "What Happens When You Eat Eggs? | Parasites Inside! | 3D Educational Animation",
     "creator": "Dr. Sanai",
-    "value": 898.1
+    "value": 898.2
    },
    {
     "url": "https://www.youtube.com/watch?v=auMVanZ6-QM",
     "title": "What Happens If You Eat Chia Seeds Every Day? 🌱🤯 | 3D Animation",
     "creator": "BlueNova",
-    "value": 866.2
+    "value": 866.4
    },
    {
     "url": "https://www.youtube.com/watch?v=G_ZdvyccHc8",
     "title": "What Really Happens Inside Your Body After You Take Antibiotics? 💊🦠#YouTubeShorts #halo #shorts",
     "creator": "SyncNexis Anatomy ",
-    "value": 597.4
+    "value": 599.6
    },
    {
     "url": "https://www.youtube.com/watch?v=b5F715xN1gI",
@@ -402,25 +402,25 @@
     "url": "https://www.youtube.com/watch?v=Heq_ToqeiQ0",
     "title": "Why you were actually in your grandmother's womb",
     "creator": "KekLol Films",
-    "value": 314.2
+    "value": 308.6
    },
    {
     "url": "https://www.youtube.com/watch?v=6Ij0mL5vmM8",
     "title": "How Does a Chicken Make an Egg? The Incredible Process 🥚 #science #chicken #egg #facts #experiment",
     "creator": "EcoplanturUSA",
-    "value": 294.7
+    "value": 294.8
    },
    {
     "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc",
     "title": "You Can't Build This Animal",
     "creator": "Who Built It?",
-    "value": 293.1
+    "value": 292.6
    },
    {
     "url": "https://www.youtube.com/watch?v=gU4DNURTUvM",
     "title": "The Amazing Journey Inside Your Digestive System 🧬 | Human Body Explained",
     "creator": "Nature Discovery TV 🌿",
-    "value": 274.8
+    "value": 275.2
    }
   ]
  },
@@ -432,9 +432,9 @@
    "channel_id": "UCJZbWeGkVlHT7K-4ZlruqwQ",
    "date": "2025-04-25",
    "seconds": 6,
-   "views": 213047981,
-   "likes": 243219,
-   "comments": 872,
+   "views": 213049612,
+   "likes": 243223,
+   "comments": 873,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/VvEo5k8OYy8/hqdefault.jpg",
@@ -446,13 +446,17 @@
     {
      "d": "2026-12-31",
      "v": 213047981
+    },
+    {
+     "d": "2027-01-01",
+     "v": 213049612
     }
    ],
    "subs": 166000,
    "sig": {
-    "age_days": 615,
-    "views_per_day": 346419,
-    "recent_per_day": 1624,
+    "age_days": 616,
+    "views_per_day": 345860,
+    "recent_per_day": 1628,
     "engagement": 0.0011,
     "subs": 166000,
     "views_per_sub": 1283.4
@@ -465,9 +469,9 @@
    "channel_id": "UCCQmahrJvoEd66PDjVVcnpQ",
    "date": "2025-11-27",
    "seconds": 113,
-   "views": 54193109,
-   "likes": 1194027,
-   "comments": 2018,
+   "views": 54194622,
+   "likes": 1194030,
+   "comments": 2017,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/R6bxnMwamSA/hqdefault.jpg",
@@ -479,13 +483,17 @@
     {
      "d": "2026-12-31",
      "v": 54193109
+    },
+    {
+     "d": "2027-01-01",
+     "v": 54194622
     }
    ],
    "subs": 213000,
    "sig": {
-    "age_days": 399,
-    "views_per_day": 135822,
-    "recent_per_day": 1737,
+    "age_days": 400,
+    "views_per_day": 135487,
+    "recent_per_day": 1625,
     "engagement": 0.0221,
     "subs": 213000,
     "views_per_sub": 254.4
@@ -498,9 +506,9 @@
    "channel_id": "UC4qlhgTzulAqRD1cwz3G0LA",
    "date": "2026-08-23",
    "seconds": 29,
-   "views": 48926103,
-   "likes": 510030,
-   "comments": 870,
+   "views": 49526125,
+   "likes": 515324,
+   "comments": 874,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/G_ZdvyccHc8/hqdefault.jpg",
@@ -512,16 +520,20 @@
     {
      "d": "2026-12-31",
      "v": 48926103
+    },
+    {
+     "d": "2027-01-01",
+     "v": 49526125
     }
    ],
-   "subs": 81900,
+   "subs": 82600,
    "sig": {
-    "age_days": 130,
-    "views_per_day": 376355,
-    "recent_per_day": 548314,
+    "age_days": 131,
+    "views_per_day": 378062,
+    "recent_per_day": 574168,
     "engagement": 0.0104,
-    "subs": 81900,
-    "views_per_sub": 597.4
+    "subs": 82600,
+    "views_per_sub": 599.6
    }
   },
   {
@@ -531,8 +543,8 @@
    "channel_id": "UC1xn6WgXIxqS7JrtW0NCBHw",
    "date": "2025-09-16",
    "seconds": 18,
-   "views": 42450701,
-   "likes": 176270,
+   "views": 42451718,
+   "likes": 176275,
    "comments": 3682,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -545,13 +557,17 @@
     {
      "d": "2026-12-31",
      "v": 42450701
+    },
+    {
+     "d": "2027-01-01",
+     "v": 42451718
     }
    ],
    "subs": 512000,
    "sig": {
-    "age_days": 471,
-    "views_per_day": 90129,
-    "recent_per_day": 987,
+    "age_days": 472,
+    "views_per_day": 89940,
+    "recent_per_day": 1002,
     "engagement": 0.0042,
     "subs": 512000,
     "views_per_sub": 82.9
@@ -564,8 +580,8 @@
    "channel_id": "UCDt1J6i4eVNLxZgvuhcQbjw",
    "date": "2025-05-21",
    "seconds": 28,
-   "views": 39266835,
-   "likes": 769442,
+   "views": 39267829,
+   "likes": 769443,
    "comments": 6895,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -578,13 +594,17 @@
     {
      "d": "2026-12-31",
      "v": 39266835
+    },
+    {
+     "d": "2027-01-01",
+     "v": 39267829
     }
    ],
    "subs": 404000,
    "sig": {
-    "age_days": 589,
-    "views_per_day": 66667,
-    "recent_per_day": 1110,
+    "age_days": 590,
+    "views_per_day": 66556,
+    "recent_per_day": 1052,
     "engagement": 0.0198,
     "subs": 404000,
     "views_per_sub": 97.2
@@ -597,9 +617,9 @@
    "channel_id": "UCS4uc8cHDqcwwro8lGChaQQ",
    "date": "2025-12-21",
    "seconds": 58,
-   "views": 34043966,
-   "likes": 1059113,
-   "comments": 6033,
+   "views": 34140914,
+   "likes": 1060326,
+   "comments": 6037,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/tJ2nrgUMWy8/hqdefault.jpg",
@@ -611,14 +631,18 @@
     {
      "d": "2026-12-31",
      "v": 34043966
+    },
+    {
+     "d": "2027-01-01",
+     "v": 34140914
     }
    ],
    "subs": 24200000,
    "sig": {
-    "age_days": 375,
-    "views_per_day": 90784,
-    "recent_per_day": 101140,
-    "engagement": 0.0313,
+    "age_days": 376,
+    "views_per_day": 90800,
+    "recent_per_day": 99044,
+    "engagement": 0.0312,
     "subs": 24200000,
     "views_per_sub": 1.4
    }
@@ -630,8 +654,8 @@
    "channel_id": "UCepBxbSrGZkgjgGJuY04c-Q",
    "date": "2025-01-20",
    "seconds": 59,
-   "views": 30294820,
-   "likes": 1260428,
+   "views": 30295031,
+   "likes": 1260413,
    "comments": 817,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -644,13 +668,17 @@
     {
      "d": "2026-12-31",
      "v": 30294820
+    },
+    {
+     "d": "2027-01-01",
+     "v": 30295031
     }
    ],
    "subs": 16400000,
    "sig": {
-    "age_days": 710,
-    "views_per_day": 42669,
-    "recent_per_day": 193,
+    "age_days": 711,
+    "views_per_day": 42609,
+    "recent_per_day": 202,
     "engagement": 0.0416,
     "subs": 16400000,
     "views_per_sub": 1.8
@@ -663,8 +691,8 @@
    "channel_id": "UCo8bcnLyZH8tBIH9V1mLgqQ",
    "date": "2025-02-15",
    "seconds": 73,
-   "views": 27599063,
-   "likes": 1328055,
+   "views": 27600197,
+   "likes": 1328059,
    "comments": 5504,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -677,13 +705,17 @@
     {
      "d": "2026-12-31",
      "v": 27599063
+    },
+    {
+     "d": "2027-01-01",
+     "v": 27600197
     }
    ],
    "subs": 20800000,
    "sig": {
-    "age_days": 684,
-    "views_per_day": 40350,
-    "recent_per_day": 935,
+    "age_days": 685,
+    "views_per_day": 40292,
+    "recent_per_day": 1034,
     "engagement": 0.0483,
     "subs": 20800000,
     "views_per_sub": 1.3
@@ -696,9 +728,9 @@
    "channel_id": "UCepBxbSrGZkgjgGJuY04c-Q",
    "date": "2025-06-17",
    "seconds": 55,
-   "views": 26884097,
-   "likes": 845496,
-   "comments": 1227,
+   "views": 26884160,
+   "likes": 845492,
+   "comments": 1228,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/B2wGl3hEBwk/hqdefault.jpg",
@@ -710,13 +742,17 @@
     {
      "d": "2026-12-31",
      "v": 26884097
+    },
+    {
+     "d": "2027-01-01",
+     "v": 26884160
     }
    ],
    "subs": 16400000,
    "sig": {
-    "age_days": 562,
-    "views_per_day": 47836,
-    "recent_per_day": 74,
+    "age_days": 563,
+    "views_per_day": 47752,
+    "recent_per_day": 68,
     "engagement": 0.0315,
     "subs": 16400000,
     "views_per_sub": 1.6
@@ -729,9 +765,9 @@
    "channel_id": "UCfh5zXxSnXqoYeNjRT0JSLQ",
    "date": "2026-12-14",
    "seconds": 75,
-   "views": 24912193,
-   "likes": 862358,
-   "comments": 19852,
+   "views": 24926842,
+   "likes": 862695,
+   "comments": 19850,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/YL7qMlHJgoc/hqdefault.jpg",
@@ -743,16 +779,20 @@
     {
      "d": "2026-12-31",
      "v": 24912193
+    },
+    {
+     "d": "2027-01-01",
+     "v": 24926842
     }
    ],
-   "subs": 85000,
+   "subs": 85200,
    "sig": {
-    "age_days": 17,
-    "views_per_day": 1465423,
-    "recent_per_day": 34662,
+    "age_days": 18,
+    "views_per_day": 1384825,
+    "recent_per_day": 24656,
     "engagement": 0.0354,
-    "subs": 85000,
-    "views_per_sub": 293.1
+    "subs": 85200,
+    "views_per_sub": 292.6
    }
   },
   {
@@ -762,8 +802,8 @@
    "channel_id": "UC7HFhuuOxw9T1ZrYxRM_VVw",
    "date": "2025-08-01",
    "seconds": 48,
-   "views": 23971454,
-   "likes": 511024,
+   "views": 23971625,
+   "likes": 511013,
    "comments": 1207,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -776,13 +816,17 @@
     {
      "d": "2026-12-31",
      "v": 23971454
+    },
+    {
+     "d": "2027-01-01",
+     "v": 23971625
     }
    ],
    "subs": 1270000,
    "sig": {
-    "age_days": 517,
-    "views_per_day": 46366,
-    "recent_per_day": 207,
+    "age_days": 518,
+    "views_per_day": 46277,
+    "recent_per_day": 189,
     "engagement": 0.0214,
     "subs": 1270000,
     "views_per_sub": 18.9
@@ -795,9 +839,9 @@
    "channel_id": "UC0ysw1nJ65EexddeD4_6cNQ",
    "date": "2026-08-13",
    "seconds": 51,
-   "views": 20856387,
-   "likes": 254271,
-   "comments": 644,
+   "views": 20913799,
+   "likes": 254854,
+   "comments": 645,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/BffIITO6VRM/hqdefault.jpg",
@@ -809,16 +853,20 @@
     {
      "d": "2026-12-31",
      "v": 20856387
+    },
+    {
+     "d": "2027-01-01",
+     "v": 20913799
     }
    ],
-   "subs": 87300,
+   "subs": 87400,
    "sig": {
-    "age_days": 140,
-    "views_per_day": 148974,
-    "recent_per_day": 45965,
+    "age_days": 141,
+    "views_per_day": 148325,
+    "recent_per_day": 51688,
     "engagement": 0.0122,
-    "subs": 87300,
-    "views_per_sub": 238.9
+    "subs": 87400,
+    "views_per_sub": 239.3
    }
   },
   {
@@ -828,9 +876,9 @@
    "channel_id": "UCDt1J6i4eVNLxZgvuhcQbjw",
    "date": "2025-10-08",
    "seconds": 36,
-   "views": 19983321,
-   "likes": 449823,
-   "comments": 2478,
+   "views": 19984048,
+   "likes": 449831,
+   "comments": 2477,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/TEwBZTX_W5E/hqdefault.jpg",
@@ -842,13 +890,17 @@
     {
      "d": "2026-12-31",
      "v": 19983321
+    },
+    {
+     "d": "2027-01-01",
+     "v": 19984048
     }
    ],
    "subs": 404000,
    "sig": {
-    "age_days": 449,
-    "views_per_day": 44506,
-    "recent_per_day": 770,
+    "age_days": 450,
+    "views_per_day": 44409,
+    "recent_per_day": 748,
     "engagement": 0.0226,
     "subs": 404000,
     "views_per_sub": 49.5
@@ -861,8 +913,8 @@
    "channel_id": "UC-CSyyi47VX1lD9zyeABW3w",
    "date": "2026-11-13",
    "seconds": 1360,
-   "views": 17824300,
-   "likes": 209840,
+   "views": 17855100,
+   "likes": 209951,
    "comments": 7037,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -875,13 +927,17 @@
     {
      "d": "2026-12-31",
      "v": 17824300
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17855100
     }
    ],
    "subs": 33500000,
    "sig": {
-    "age_days": 48,
-    "views_per_day": 371340,
-    "recent_per_day": 31724,
+    "age_days": 49,
+    "views_per_day": 364390,
+    "recent_per_day": 31262,
     "engagement": 0.0122,
     "subs": 33500000,
     "views_per_sub": 0.5
@@ -894,8 +950,8 @@
    "channel_id": "UCepBxbSrGZkgjgGJuY04c-Q",
    "date": "2025-05-15",
    "seconds": 83,
-   "views": 17435250,
-   "likes": 769551,
+   "views": 17436020,
+   "likes": 769554,
    "comments": 1883,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -908,13 +964,17 @@
     {
      "d": "2026-12-31",
      "v": 17435250
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17436020
     }
    ],
    "subs": 16400000,
    "sig": {
-    "age_days": 595,
-    "views_per_day": 29303,
-    "recent_per_day": 906,
+    "age_days": 596,
+    "views_per_day": 29255,
+    "recent_per_day": 838,
     "engagement": 0.0442,
     "subs": 16400000,
     "views_per_sub": 1.1
@@ -927,8 +987,8 @@
    "channel_id": "UC8jw-gfgVUbcuAByipdL2Ug",
    "date": "2026-08-19",
    "seconds": 51,
-   "views": 17173635,
-   "likes": 195609,
+   "views": 17173753,
+   "likes": 195607,
    "comments": 299,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -941,16 +1001,20 @@
     {
      "d": "2026-12-31",
      "v": 17173635
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17173753
     }
    ],
-   "subs": 62500,
+   "subs": 62400,
    "sig": {
-    "age_days": 134,
-    "views_per_day": 128161,
-    "recent_per_day": 114,
+    "age_days": 135,
+    "views_per_day": 127213,
+    "recent_per_day": 116,
     "engagement": 0.0114,
-    "subs": 62500,
-    "views_per_sub": 274.8
+    "subs": 62400,
+    "views_per_sub": 275.2
    }
   },
   {
@@ -960,8 +1024,8 @@
    "channel_id": "UCF1d4yKXEvQiZTOEIdsztCQ",
    "date": "2026-09-15",
    "seconds": 41,
-   "views": 17154259,
-   "likes": 178758,
+   "views": 17157925,
+   "likes": 178773,
    "comments": 277,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -974,16 +1038,20 @@
     {
      "d": "2026-12-31",
      "v": 17154259
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17157925
     }
    ],
    "subs": 58200,
    "sig": {
-    "age_days": 107,
-    "views_per_day": 160320,
-    "recent_per_day": 4269,
+    "age_days": 108,
+    "views_per_day": 158870,
+    "recent_per_day": 3968,
     "engagement": 0.0104,
     "subs": 58200,
-    "views_per_sub": 294.7
+    "views_per_sub": 294.8
    }
   },
   {
@@ -993,7 +1061,7 @@
    "channel_id": "UCg5_vhawKt7ArxiIU3r3sPw",
    "date": "2025-03-30",
    "seconds": 6,
-   "views": 15797727,
+   "views": 15797756,
    "likes": 26726,
    "comments": 100,
    "query": "science explained animation",
@@ -1007,13 +1075,17 @@
     {
      "d": "2026-12-31",
      "v": 15797727
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15797756
     }
    ],
    "subs": 219000,
    "sig": {
-    "age_days": 641,
-    "views_per_day": 24645,
-    "recent_per_day": 52,
+    "age_days": 642,
+    "views_per_day": 24607,
+    "recent_per_day": 40,
     "engagement": 0.0017,
     "subs": 219000,
     "views_per_sub": 72.1
@@ -1026,9 +1098,9 @@
    "channel_id": "UCvz84_Q0BbvZThy75mbd-Dg",
    "date": "2026-08-25",
    "seconds": 34,
-   "views": 15495099,
-   "likes": 388568,
-   "comments": 5591,
+   "views": 15501115,
+   "likes": 388616,
+   "comments": 5592,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/6JLCyiToRdo/hqdefault.jpg",
@@ -1040,13 +1112,17 @@
     {
      "d": "2026-12-31",
      "v": 15495099
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15501115
     }
    ],
    "subs": 30100000,
    "sig": {
-    "age_days": 128,
-    "views_per_day": 121055,
-    "recent_per_day": 6335,
+    "age_days": 129,
+    "views_per_day": 120164,
+    "recent_per_day": 6176,
     "engagement": 0.0254,
     "subs": 30100000,
     "views_per_sub": 0.5
@@ -1059,8 +1135,8 @@
    "channel_id": "UClxv-wiFdtNbUkpIeOtbYiQ",
    "date": "2025-11-26",
    "seconds": 32,
-   "views": 14487185,
-   "likes": 127367,
+   "views": 14487203,
+   "likes": 127366,
    "comments": 161,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -1073,13 +1149,17 @@
     {
      "d": "2026-12-31",
      "v": 14487185
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14487203
     }
    ],
    "subs": 105000,
    "sig": {
-    "age_days": 400,
-    "views_per_day": 36218,
-    "recent_per_day": 32,
+    "age_days": 401,
+    "views_per_day": 36128,
+    "recent_per_day": 25,
     "engagement": 0.0088,
     "subs": 105000,
     "views_per_sub": 138.0
@@ -1092,8 +1172,8 @@
    "channel_id": "UCDt1J6i4eVNLxZgvuhcQbjw",
    "date": "2026-06-24",
    "seconds": 35,
-   "views": 14164461,
-   "likes": 117900,
+   "views": 14181755,
+   "likes": 117995,
    "comments": 883,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -1106,13 +1186,17 @@
     {
      "d": "2026-12-31",
      "v": 14164461
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14181755
     }
    ],
    "subs": 404000,
    "sig": {
-    "age_days": 190,
-    "views_per_day": 74550,
-    "recent_per_day": 14306,
+    "age_days": 191,
+    "views_per_day": 74250,
+    "recent_per_day": 15800,
     "engagement": 0.0084,
     "subs": 404000,
     "views_per_sub": 35.1
@@ -1125,9 +1209,9 @@
    "channel_id": "UCvi8HuBzJ9sasUx2x7uLaVQ",
    "date": "2026-10-09",
    "seconds": 11,
-   "views": 13822566,
-   "likes": 94491,
-   "comments": 3679,
+   "views": 13823348,
+   "likes": 94492,
+   "comments": 3677,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/aQvq4ajH_oM/hqdefault.jpg",
@@ -1139,16 +1223,20 @@
     {
      "d": "2026-12-31",
      "v": 13822566
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13823348
     }
    ],
-   "subs": 100000,
+   "subs": 101000,
    "sig": {
-    "age_days": 83,
-    "views_per_day": 166537,
-    "recent_per_day": 801,
+    "age_days": 84,
+    "views_per_day": 164564,
+    "recent_per_day": 792,
     "engagement": 0.0071,
-    "subs": 100000,
-    "views_per_sub": 138.2
+    "subs": 101000,
+    "views_per_sub": 136.9
    }
   },
   {
@@ -1158,8 +1246,8 @@
    "channel_id": "UC4pToPOjVlEwA1V3BD9XDdg",
    "date": "2025-07-23",
    "seconds": 11,
-   "views": 13292366,
-   "likes": 55298,
+   "views": 13292703,
+   "likes": 55297,
    "comments": 418,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -1172,16 +1260,20 @@
     {
      "d": "2026-12-31",
      "v": 13292366
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13292703
     }
    ],
    "subs": 14800,
    "sig": {
-    "age_days": 526,
-    "views_per_day": 25271,
-    "recent_per_day": 342,
+    "age_days": 527,
+    "views_per_day": 25223,
+    "recent_per_day": 340,
     "engagement": 0.0042,
     "subs": 14800,
-    "views_per_sub": 898.1
+    "views_per_sub": 898.2
    }
   },
   {
@@ -1191,8 +1283,8 @@
    "channel_id": "UCu6RBaEfct1YfYoRg9NKabg",
    "date": "2025-09-17",
    "seconds": 59,
-   "views": 12178220,
-   "likes": 215279,
+   "views": 12178475,
+   "likes": 215276,
    "comments": 633,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -1205,13 +1297,17 @@
     {
      "d": "2026-12-31",
      "v": 12178220
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12178475
     }
    ],
    "subs": 105000,
    "sig": {
-    "age_days": 470,
-    "views_per_day": 25911,
-    "recent_per_day": 333,
+    "age_days": 471,
+    "views_per_day": 25857,
+    "recent_per_day": 294,
     "engagement": 0.0177,
     "subs": 105000,
     "views_per_sub": 116.0
@@ -1224,9 +1320,9 @@
    "channel_id": "UCfM0RwKxj7egEj3_vV1e7ng",
    "date": "2026-10-22",
    "seconds": 68,
-   "views": 12002353,
-   "likes": 78217,
-   "comments": 5094,
+   "views": 12006985,
+   "likes": 78231,
+   "comments": 5095,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/uj4plcsfc6k/hqdefault.jpg",
@@ -1238,16 +1334,20 @@
     {
      "d": "2026-12-31",
      "v": 12002353
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12006985
     }
    ],
-   "subs": 83700,
+   "subs": 83900,
    "sig": {
-    "age_days": 70,
-    "views_per_day": 171462,
-    "recent_per_day": 5818,
+    "age_days": 71,
+    "views_per_day": 169112,
+    "recent_per_day": 5225,
     "engagement": 0.0069,
-    "subs": 83700,
-    "views_per_sub": 143.4
+    "subs": 83900,
+    "views_per_sub": 143.1
    }
   },
   {
@@ -1257,9 +1357,9 @@
    "channel_id": "UC8M1gILoZ9OrooSiOXxCWXA",
    "date": "2026-10-15",
    "seconds": 57,
-   "views": 11387532,
-   "likes": 137275,
-   "comments": 380,
+   "views": 11515386,
+   "likes": 138109,
+   "comments": 382,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/1becYIGW0JE/hqdefault.jpg",
@@ -1271,16 +1371,20 @@
     {
      "d": "2026-12-31",
      "v": 11387532
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11515386
     }
    ],
    "subs": 2320000,
    "sig": {
-    "age_days": 77,
-    "views_per_day": 147890,
-    "recent_per_day": 185645,
-    "engagement": 0.0121,
+    "age_days": 78,
+    "views_per_day": 147633,
+    "recent_per_day": 156750,
+    "engagement": 0.012,
     "subs": 2320000,
-    "views_per_sub": 4.9
+    "views_per_sub": 5.0
    }
   },
   {
@@ -1290,9 +1394,9 @@
    "channel_id": "UCK7HWaUqEVS3inwA2RG6Z8Q",
    "date": "2026-06-02",
    "seconds": 74,
-   "views": 11178883,
-   "likes": 350561,
-   "comments": 1884,
+   "views": 11179958,
+   "likes": 350563,
+   "comments": 1883,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/E9SHdIoRGnY/hqdefault.jpg",
@@ -1304,16 +1408,20 @@
     {
      "d": "2026-12-31",
      "v": 11178883
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11179958
     }
    ],
-   "subs": 505000,
+   "subs": 509000,
    "sig": {
-    "age_days": 212,
-    "views_per_day": 52731,
-    "recent_per_day": 1112,
+    "age_days": 213,
+    "views_per_day": 52488,
+    "recent_per_day": 1094,
     "engagement": 0.0315,
-    "subs": 505000,
-    "views_per_sub": 22.1
+    "subs": 509000,
+    "views_per_sub": 22.0
    }
   },
   {
@@ -1323,8 +1431,8 @@
    "channel_id": "UCGJGcB2PaO9dC-Me3WJ4Xjw",
    "date": "2025-10-29",
    "seconds": 15,
-   "views": 10974015,
-   "likes": 38991,
+   "views": 10974409,
+   "likes": 38992,
    "comments": 112,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -1337,13 +1445,17 @@
     {
      "d": "2026-12-31",
      "v": 10974015
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10974409
     }
    ],
    "subs": 120000,
    "sig": {
-    "age_days": 428,
-    "views_per_day": 25640,
-    "recent_per_day": 269,
+    "age_days": 429,
+    "views_per_day": 25581,
+    "recent_per_day": 332,
     "engagement": 0.0036,
     "subs": 120000,
     "views_per_sub": 91.5
@@ -1356,9 +1468,9 @@
    "channel_id": "UCvz84_Q0BbvZThy75mbd-Dg",
    "date": "2026-05-08",
    "seconds": 41,
-   "views": 10708159,
-   "likes": 433514,
-   "comments": 7211,
+   "views": 10711788,
+   "likes": 433558,
+   "comments": 7215,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/uYsoH-CREdw/hqdefault.jpg",
@@ -1370,14 +1482,18 @@
     {
      "d": "2026-12-31",
      "v": 10708159
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10711788
     }
    ],
    "subs": 30100000,
    "sig": {
-    "age_days": 237,
-    "views_per_day": 45182,
-    "recent_per_day": 3959,
-    "engagement": 0.0412,
+    "age_days": 238,
+    "views_per_day": 45008,
+    "recent_per_day": 3794,
+    "engagement": 0.0411,
     "subs": 30100000,
     "views_per_sub": 0.4
    }
@@ -1389,8 +1505,8 @@
    "channel_id": "UC4CAsUWq6Rc3n-b2A8ZbzCw",
    "date": "2026-07-09",
    "seconds": 30,
-   "views": 10134917,
-   "likes": 118429,
+   "views": 10136648,
+   "likes": 118433,
    "comments": 320,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -1403,16 +1519,20 @@
     {
      "d": "2026-12-31",
      "v": 10134917
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10136648
     }
    ],
    "subs": 11700,
    "sig": {
-    "age_days": 175,
-    "views_per_day": 57914,
-    "recent_per_day": 2365,
+    "age_days": 176,
+    "views_per_day": 57595,
+    "recent_per_day": 2048,
     "engagement": 0.0117,
     "subs": 11700,
-    "views_per_sub": 866.2
+    "views_per_sub": 866.4
    }
   },
   {
@@ -1422,9 +1542,9 @@
    "channel_id": "UCSua2SOl6_I4-XuGWsaVMLw",
    "date": "2026-07-17",
    "seconds": 19,
-   "views": 9958284,
-   "likes": 121713,
-   "comments": 82,
+   "views": 9958995,
+   "likes": 121715,
+   "comments": 83,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/b5F715xN1gI/hqdefault.jpg",
@@ -1436,13 +1556,17 @@
     {
      "d": "2026-12-31",
      "v": 9958284
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9958995
     }
    ],
    "subs": 25700,
    "sig": {
-    "age_days": 167,
-    "views_per_day": 59630,
-    "recent_per_day": 670,
+    "age_days": 168,
+    "views_per_day": 59280,
+    "recent_per_day": 690,
     "engagement": 0.0122,
     "subs": 25700,
     "views_per_sub": 387.5
@@ -1455,9 +1579,9 @@
    "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
    "date": "2025-07-17",
    "seconds": 412,
-   "views": 9705372,
-   "likes": 243121,
-   "comments": 12033,
+   "views": 9710788,
+   "likes": 243167,
+   "comments": 12034,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/USW8yf4L-R4/hqdefault.jpg",
@@ -1469,13 +1593,17 @@
     {
      "d": "2026-12-31",
      "v": 9705372
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9710788
     }
    ],
    "subs": 23100000,
    "sig": {
-    "age_days": 532,
-    "views_per_day": 18243,
-    "recent_per_day": 6096,
+    "age_days": 533,
+    "views_per_day": 18219,
+    "recent_per_day": 5756,
     "engagement": 0.0263,
     "subs": 23100000,
     "views_per_sub": 0.4
@@ -1488,9 +1616,9 @@
    "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
    "date": "2025-03-18",
    "seconds": 754,
-   "views": 9500728,
-   "likes": 338133,
-   "comments": 16253,
+   "views": 9505181,
+   "likes": 338158,
+   "comments": 16255,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/wo_e0EvEZn8/hqdefault.jpg",
@@ -1502,13 +1630,17 @@
     {
      "d": "2026-12-31",
      "v": 9500728
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9505181
     }
    ],
    "subs": 25900000,
    "sig": {
-    "age_days": 653,
-    "views_per_day": 14549,
-    "recent_per_day": 4848,
+    "age_days": 654,
+    "views_per_day": 14534,
+    "recent_per_day": 4650,
     "engagement": 0.0373,
     "subs": 25900000,
     "views_per_sub": 0.4
@@ -1521,9 +1653,9 @@
    "channel_id": "UCY0VMCLKF6FiYFYGSQmUuNw",
    "date": "2026-11-13",
    "seconds": 29,
-   "views": 8326860,
-   "likes": 86276,
-   "comments": 1616,
+   "views": 8333149,
+   "likes": 86306,
+   "comments": 1615,
    "query": "science explained animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/Heq_ToqeiQ0/hqdefault.jpg",
@@ -1535,16 +1667,20 @@
     {
      "d": "2026-12-31",
      "v": 8326860
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8333149
     }
    ],
-   "subs": 26500,
+   "subs": 27000,
    "sig": {
-    "age_days": 48,
-    "views_per_day": 173476,
-    "recent_per_day": 9156,
+    "age_days": 49,
+    "views_per_day": 170064,
+    "recent_per_day": 7722,
     "engagement": 0.0106,
-    "subs": 26500,
-    "views_per_sub": 314.2
+    "subs": 27000,
+    "views_per_sub": 308.6
    }
   },
   {
@@ -1554,9 +1690,9 @@
    "channel_id": "UCpCk2gKV-JhVv47Bfad6_QQ",
    "date": "2026-09-06",
    "seconds": 7,
-   "views": 7071308,
-   "likes": 54472,
-   "comments": 948,
+   "views": 7072474,
+   "likes": 54478,
+   "comments": 950,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/AH5qBoaP3cA/hqdefault.jpg",
@@ -1568,13 +1704,17 @@
     {
      "d": "2026-12-31",
      "v": 7071308
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7072474
     }
    ],
    "subs": 39600,
    "sig": {
-    "age_days": 116,
-    "views_per_day": 60960,
-    "recent_per_day": 1263,
+    "age_days": 117,
+    "views_per_day": 60448,
+    "recent_per_day": 1214,
     "engagement": 0.0078,
     "subs": 39600,
     "views_per_sub": 178.6
@@ -1587,8 +1727,8 @@
    "channel_id": "UC415bOPUcGSamy543abLmRA",
    "date": "2025-02-28",
    "seconds": 40,
-   "views": 7068168,
-   "likes": 382954,
+   "views": 7068448,
+   "likes": 382949,
    "comments": 4815,
    "query": "science explained animation",
    "seen": "2026-12-30",
@@ -1601,15 +1741,19 @@
     {
      "d": "2026-12-31",
      "v": 7068168
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7068448
     }
    ],
-   "subs": 9490000,
+   "subs": 9500000,
    "sig": {
-    "age_days": 671,
-    "views_per_day": 10534,
-    "recent_per_day": 353,
+    "age_days": 672,
+    "views_per_day": 10519,
+    "recent_per_day": 316,
     "engagement": 0.0549,
-    "subs": 9490000,
+    "subs": 9500000,
     "views_per_sub": 0.7
    }
   },
@@ -1620,8 +1764,8 @@
    "channel_id": "UCRK94t3l-EfTrdtUSuMgNoA",
    "date": "2026-09-19",
    "seconds": 17,
-   "views": 6995171,
-   "likes": 21265,
+   "views": 7017697,
+   "likes": 21283,
    "comments": 30,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -1634,16 +1778,20 @@
     {
      "d": "2026-12-31",
      "v": 6995171
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7017697
     }
    ],
-   "subs": 5890,
+   "subs": 5900,
    "sig": {
-    "age_days": 103,
-    "views_per_day": 67914,
-    "recent_per_day": 49889,
+    "age_days": 104,
+    "views_per_day": 67478,
+    "recent_per_day": 36208,
     "engagement": 0.003,
-    "subs": 5890,
-    "views_per_sub": 1187.6
+    "subs": 5900,
+    "views_per_sub": 1189.4
    }
   },
   {
@@ -1653,9 +1801,9 @@
    "channel_id": "UCDt1J6i4eVNLxZgvuhcQbjw",
    "date": "2025-03-15",
    "seconds": 31,
-   "views": 6721179,
-   "likes": 191613,
-   "comments": 1618,
+   "views": 6722544,
+   "likes": 191628,
+   "comments": 1619,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/N3W3n3eIHBU/hqdefault.jpg",
@@ -1667,13 +1815,17 @@
     {
      "d": "2026-12-31",
      "v": 6721179
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6722544
     }
    ],
    "subs": 404000,
    "sig": {
-    "age_days": 656,
-    "views_per_day": 10246,
-    "recent_per_day": 1379,
+    "age_days": 657,
+    "views_per_day": 10232,
+    "recent_per_day": 1372,
     "engagement": 0.0287,
     "subs": 404000,
     "views_per_sub": 16.6
@@ -1686,7 +1838,7 @@
    "channel_id": "UCFDWtW_Th2HhZhpmChh6d8w",
    "date": "2025-06-15",
    "seconds": 50,
-   "views": 6659865,
+   "views": 6659947,
    "likes": 0,
    "comments": 1411,
    "query": "weird science facts",
@@ -1700,13 +1852,17 @@
     {
      "d": "2026-12-31",
      "v": 6659865
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6659947
     }
    ],
    "subs": 4810,
    "sig": {
-    "age_days": 564,
-    "views_per_day": 11808,
-    "recent_per_day": 85,
+    "age_days": 565,
+    "views_per_day": 11788,
+    "recent_per_day": 84,
     "engagement": 0.0002,
     "subs": 4810,
     "views_per_sub": 1384.6
@@ -1719,9 +1875,9 @@
    "channel_id": "UCUTSsHCHHLX8K1nUM8MbcvQ",
    "date": "2025-06-24",
    "seconds": 1339,
-   "views": 6489441,
-   "likes": 39222,
-   "comments": 1227,
+   "views": 6505917,
+   "likes": 39284,
+   "comments": 1229,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/cDf98hISlDA/hqdefault.jpg",
@@ -1733,16 +1889,20 @@
     {
      "d": "2026-12-31",
      "v": 6489441
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6505917
     }
    ],
-   "subs": 50300,
+   "subs": 50400,
    "sig": {
-    "age_days": 555,
-    "views_per_day": 11693,
-    "recent_per_day": 16982,
+    "age_days": 556,
+    "views_per_day": 11701,
+    "recent_per_day": 16729,
     "engagement": 0.0062,
-    "subs": 50300,
-    "views_per_sub": 129.0
+    "subs": 50400,
+    "views_per_sub": 129.1
    }
   },
   {
@@ -1752,8 +1912,8 @@
    "channel_id": "UCBINYCmwE29fBXCpUI8DgTA",
    "date": "2026-04-26",
    "seconds": 144,
-   "views": 6244991,
-   "likes": 90809,
+   "views": 6246940,
+   "likes": 90826,
    "comments": 6178,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -1766,13 +1926,17 @@
     {
      "d": "2026-12-31",
      "v": 6244991
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6246940
     }
    ],
    "subs": 7850000,
    "sig": {
-    "age_days": 249,
-    "views_per_day": 25080,
-    "recent_per_day": 408,
+    "age_days": 250,
+    "views_per_day": 24988,
+    "recent_per_day": 1178,
     "engagement": 0.0155,
     "subs": 7850000,
     "views_per_sub": 0.8
@@ -1785,8 +1949,8 @@
    "channel_id": "UC415bOPUcGSamy543abLmRA",
    "date": "2026-09-04",
    "seconds": 50,
-   "views": 5117166,
-   "likes": 295085,
+   "views": 5119749,
+   "likes": 295153,
    "comments": 1580,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -1799,15 +1963,19 @@
     {
      "d": "2026-12-31",
      "v": 5117166
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5119749
     }
    ],
-   "subs": 9490000,
+   "subs": 9500000,
    "sig": {
-    "age_days": 118,
-    "views_per_day": 43366,
-    "recent_per_day": 3695,
+    "age_days": 119,
+    "views_per_day": 43023,
+    "recent_per_day": 3139,
     "engagement": 0.058,
-    "subs": 9490000,
+    "subs": 9500000,
     "views_per_sub": 0.5
    }
   },
@@ -1818,9 +1986,9 @@
    "channel_id": "UCS3k3REGEKMNp9FeErKOlDA",
    "date": "2026-05-06",
    "seconds": 40,
-   "views": 5026377,
-   "likes": 154763,
-   "comments": 644,
+   "views": 5027770,
+   "likes": 154783,
+   "comments": 645,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/RXoSetAcViE/hqdefault.jpg",
@@ -1832,13 +2000,17 @@
     {
      "d": "2026-12-31",
      "v": 5026377
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5027770
     }
    ],
    "subs": 384000,
    "sig": {
-    "age_days": 239,
-    "views_per_day": 21031,
-    "recent_per_day": 1533,
+    "age_days": 240,
+    "views_per_day": 20949,
+    "recent_per_day": 1463,
     "engagement": 0.0309,
     "subs": 384000,
     "views_per_sub": 13.1
@@ -1851,8 +2023,8 @@
    "channel_id": "UC_2XL2lThI85UYxtLSwk18w",
    "date": "2026-10-22",
    "seconds": 43,
-   "views": 5019280,
-   "likes": 134053,
+   "views": 5021997,
+   "likes": 134068,
    "comments": 517,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -1865,15 +2037,19 @@
     {
      "d": "2026-12-31",
      "v": 5019280
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5021997
     }
    ],
-   "subs": 490000,
+   "subs": 491000,
    "sig": {
-    "age_days": 70,
-    "views_per_day": 71704,
-    "recent_per_day": 2815,
+    "age_days": 71,
+    "views_per_day": 70732,
+    "recent_per_day": 2766,
     "engagement": 0.0268,
-    "subs": 490000,
+    "subs": 491000,
     "views_per_sub": 10.2
    }
   },
@@ -1884,8 +2060,8 @@
    "channel_id": "UCWBWgCD4oAqT3hUeq40SCUw",
    "date": "2025-09-24",
    "seconds": 58,
-   "views": 4661411,
-   "likes": 178720,
+   "views": 4661843,
+   "likes": 178728,
    "comments": 2813,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -1898,13 +2074,17 @@
     {
      "d": "2026-12-31",
      "v": 4661411
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4661843
     }
    ],
    "subs": 12500000,
    "sig": {
-    "age_days": 463,
-    "views_per_day": 10068,
-    "recent_per_day": 541,
+    "age_days": 464,
+    "views_per_day": 10047,
+    "recent_per_day": 486,
     "engagement": 0.0389,
     "subs": 12500000,
     "views_per_sub": 0.4
@@ -1917,9 +2097,9 @@
    "channel_id": "UCSCtfxKDdvraC0w0fzkeP_w",
    "date": "2025-11-30",
    "seconds": 40,
-   "views": 4613297,
-   "likes": 110120,
-   "comments": 2843,
+   "views": 4614051,
+   "likes": 110130,
+   "comments": 2842,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/WXLFl3oxzd0/hqdefault.jpg",
@@ -1931,13 +2111,17 @@
     {
      "d": "2026-12-31",
      "v": 4613297
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4614051
     }
    ],
    "subs": 28000,
    "sig": {
-    "age_days": 396,
-    "views_per_day": 11650,
-    "recent_per_day": 829,
+    "age_days": 397,
+    "views_per_day": 11622,
+    "recent_per_day": 792,
     "engagement": 0.0245,
     "subs": 28000,
     "views_per_sub": 164.8
@@ -1950,8 +2134,8 @@
    "channel_id": "UC3wmheybwSk_GMMapnPGl0Q",
    "date": "2026-04-28",
    "seconds": 66,
-   "views": 4157270,
-   "likes": 118963,
+   "views": 4162129,
+   "likes": 119034,
    "comments": 397,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -1964,13 +2148,17 @@
     {
      "d": "2026-12-31",
      "v": 4157270
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4162129
     }
    ],
    "subs": 1110000,
    "sig": {
-    "age_days": 247,
-    "views_per_day": 16831,
-    "recent_per_day": 7054,
+    "age_days": 248,
+    "views_per_day": 16783,
+    "recent_per_day": 5956,
     "engagement": 0.0287,
     "subs": 1110000,
     "views_per_sub": 3.7
@@ -1983,9 +2171,9 @@
    "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
    "date": "2026-01-26",
    "seconds": 3020,
-   "views": 3932234,
-   "likes": 36634,
-   "comments": 1199,
+   "views": 3937578,
+   "likes": 36651,
+   "comments": 1200,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/NEHssvf9goQ/hqdefault.jpg",
@@ -1997,13 +2185,17 @@
     {
      "d": "2026-12-31",
      "v": 3932234
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3937578
     }
    ],
    "subs": 2930000,
    "sig": {
-    "age_days": 339,
-    "views_per_day": 11600,
-    "recent_per_day": 6361,
+    "age_days": 340,
+    "views_per_day": 11581,
+    "recent_per_day": 5852,
     "engagement": 0.0096,
     "subs": 2930000,
     "views_per_sub": 1.3
@@ -2016,9 +2208,9 @@
    "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
    "date": "2026-06-16",
    "seconds": 836,
-   "views": 3881080,
-   "likes": 124168,
-   "comments": 4593,
+   "views": 3885430,
+   "likes": 124208,
+   "comments": 4594,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/PqtggjVAi8M/hqdefault.jpg",
@@ -2030,16 +2222,20 @@
     {
      "d": "2026-12-31",
      "v": 3881080
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3885430
     }
    ],
    "subs": 25900000,
    "sig": {
-    "age_days": 198,
-    "views_per_day": 19601,
-    "recent_per_day": 4705,
-    "engagement": 0.0332,
+    "age_days": 199,
+    "views_per_day": 19525,
+    "recent_per_day": 4528,
+    "engagement": 0.0331,
     "subs": 25900000,
-    "views_per_sub": 0.1
+    "views_per_sub": 0.2
    }
   },
   {
@@ -2049,9 +2245,9 @@
    "channel_id": "UCj_2_t-iugOjrhv4XUwVFYg",
    "date": "2025-09-13",
    "seconds": 42,
-   "views": 3361707,
-   "likes": 38528,
-   "comments": 511,
+   "views": 3396481,
+   "likes": 38752,
+   "comments": 514,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/Tr2OkeZOP_w/hqdefault.jpg",
@@ -2063,13 +2259,17 @@
     {
      "d": "2026-12-31",
      "v": 3361707
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3396481
     }
    ],
    "subs": 1460000,
    "sig": {
-    "age_days": 474,
-    "views_per_day": 7092,
-    "recent_per_day": 32389,
+    "age_days": 475,
+    "views_per_day": 7150,
+    "recent_per_day": 33582,
     "engagement": 0.0116,
     "subs": 1460000,
     "views_per_sub": 2.3
@@ -2082,8 +2282,8 @@
    "channel_id": "UCbrSe4uBIeqJweOYnJAOsrw",
    "date": "2025-09-03",
    "seconds": 858,
-   "views": 2889044,
-   "likes": 37458,
+   "views": 2891366,
+   "likes": 37468,
    "comments": 1228,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -2096,13 +2296,17 @@
     {
      "d": "2026-12-31",
      "v": 2889044
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2891366
     }
    ],
    "subs": 736000,
    "sig": {
-    "age_days": 484,
-    "views_per_day": 5969,
-    "recent_per_day": 2740,
+    "age_days": 485,
+    "views_per_day": 5962,
+    "recent_per_day": 2531,
     "engagement": 0.0134,
     "subs": 736000,
     "views_per_sub": 3.9
@@ -2115,8 +2319,8 @@
    "channel_id": "UCnwUjPK7dXety-AJ4fNw_RQ",
    "date": "2026-01-10",
    "seconds": 1143,
-   "views": 2817114,
-   "likes": 48661,
+   "views": 2817650,
+   "likes": 48665,
    "comments": 2139,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -2129,13 +2333,17 @@
     {
      "d": "2026-12-31",
      "v": 2817114
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2817650
     }
    ],
    "subs": 2020000,
    "sig": {
-    "age_days": 355,
-    "views_per_day": 7936,
-    "recent_per_day": 499,
+    "age_days": 356,
+    "views_per_day": 7915,
+    "recent_per_day": 518,
     "engagement": 0.018,
     "subs": 2020000,
     "views_per_sub": 1.4
@@ -2148,9 +2356,9 @@
    "channel_id": "UCMCab0eSTDppQmhAZvo4Bvg",
    "date": "2025-03-23",
    "seconds": 77,
-   "views": 2699782,
-   "likes": 56319,
-   "comments": 1097,
+   "views": 2709185,
+   "likes": 56446,
+   "comments": 1101,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/_9Qu9QoyOJQ/hqdefault.jpg",
@@ -2162,14 +2370,18 @@
     {
      "d": "2026-12-31",
      "v": 2699782
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2709185
     }
    ],
    "subs": 301000,
    "sig": {
-    "age_days": 648,
-    "views_per_day": 4166,
-    "recent_per_day": 9264,
-    "engagement": 0.0213,
+    "age_days": 649,
+    "views_per_day": 4174,
+    "recent_per_day": 9334,
+    "engagement": 0.0212,
     "subs": 301000,
     "views_per_sub": 9.0
    }
@@ -2181,9 +2393,9 @@
    "channel_id": "UCPAtCitq_7Al95AWv5yMAwg",
    "date": "2025-01-05",
    "seconds": 35,
-   "views": 2548400,
-   "likes": 87824,
-   "comments": 794,
+   "views": 2548512,
+   "likes": 87823,
+   "comments": 793,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/3fWlkw3FUaU/hqdefault.jpg",
@@ -2195,13 +2407,17 @@
     {
      "d": "2026-12-31",
      "v": 2548400
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2548512
     }
    ],
    "subs": 1040000,
    "sig": {
-    "age_days": 725,
-    "views_per_day": 3515,
-    "recent_per_day": 78,
+    "age_days": 726,
+    "views_per_day": 3510,
+    "recent_per_day": 95,
     "engagement": 0.0348,
     "subs": 1040000,
     "views_per_sub": 2.5
@@ -2214,8 +2430,8 @@
    "channel_id": "UCouD8uM_hrbWtVdDIWf4LFg",
    "date": "2026-06-06",
    "seconds": 161,
-   "views": 2293748,
-   "likes": 21759,
+   "views": 2297141,
+   "likes": 21774,
    "comments": 1188,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -2228,15 +2444,19 @@
     {
      "d": "2026-12-31",
      "v": 2293748
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2297141
     }
    ],
-   "subs": 992000,
+   "subs": 993000,
    "sig": {
-    "age_days": 208,
-    "views_per_day": 11028,
-    "recent_per_day": 3249,
+    "age_days": 209,
+    "views_per_day": 10991,
+    "recent_per_day": 3321,
     "engagement": 0.01,
-    "subs": 992000,
+    "subs": 993000,
     "views_per_sub": 2.3
    }
   },
@@ -2247,8 +2467,8 @@
    "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
    "date": "2026-08-22",
    "seconds": 71,
-   "views": 2193873,
-   "likes": 107342,
+   "views": 2194790,
+   "likes": 107363,
    "comments": 1108,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -2261,13 +2481,17 @@
     {
      "d": "2026-12-31",
      "v": 2193873
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2194790
     }
    ],
    "subs": 25900000,
    "sig": {
-    "age_days": 131,
-    "views_per_day": 16747,
-    "recent_per_day": 1241,
+    "age_days": 132,
+    "views_per_day": 16627,
+    "recent_per_day": 1079,
     "engagement": 0.0494,
     "subs": 25900000,
     "views_per_sub": 0.1
@@ -2280,9 +2504,9 @@
    "channel_id": "UCNZegH5HQPx_chNsPqJw1Rw",
    "date": "2025-08-31",
    "seconds": 8565,
-   "views": 2150104,
-   "likes": 20222,
-   "comments": 1262,
+   "views": 2153868,
+   "likes": 20243,
+   "comments": 1264,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/Qj64lJcse4k/hqdefault.jpg",
@@ -2294,13 +2518,17 @@
     {
      "d": "2026-12-31",
      "v": 2150104
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2153868
     }
    ],
    "subs": 377000,
    "sig": {
-    "age_days": 487,
-    "views_per_day": 4415,
-    "recent_per_day": 4483,
+    "age_days": 488,
+    "views_per_day": 4414,
+    "recent_per_day": 4124,
     "engagement": 0.01,
     "subs": 377000,
     "views_per_sub": 5.7
@@ -2313,7 +2541,7 @@
    "channel_id": "UC1kQHKdz40IIiV1ZFL7vPTg",
    "date": "2025-05-23",
    "seconds": 637,
-   "views": 2074257,
+   "views": 2074524,
    "likes": 22191,
    "comments": 869,
    "query": "weird science facts",
@@ -2327,16 +2555,57 @@
     {
      "d": "2026-12-31",
      "v": 2074257
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2074524
     }
    ],
    "subs": 110000,
    "sig": {
-    "age_days": 587,
-    "views_per_day": 3534,
+    "age_days": 588,
+    "views_per_day": 3528,
     "recent_per_day": 266,
     "engagement": 0.0111,
     "subs": 110000,
     "views_per_sub": 18.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OkzLRwFWHAQ",
+   "title": "How AI Actually Works (3D Animation)",
+   "creator": "Exploded Works",
+   "channel_id": "UCbtcMFuRIpCfgLI9rHwRCXw",
+   "date": "2026-12-15",
+   "seconds": 1678,
+   "views": 2121186,
+   "likes": 21026,
+   "comments": 743,
+   "query": "how the brain works animation",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/OkzLRwFWHAQ/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 1962886
+    },
+    {
+     "d": "2026-12-31",
+     "v": 2036939
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2121186
+    }
+   ],
+   "subs": 63300,
+   "sig": {
+    "age_days": 17,
+    "views_per_day": 124776,
+    "recent_per_day": 79150,
+    "engagement": 0.0103,
+    "subs": 63300,
+    "views_per_sub": 33.5
    }
   },
   {
@@ -2346,8 +2615,8 @@
    "channel_id": "UCLtMUQg6pGJPJCu4mCyq7fA",
    "date": "2026-04-06",
    "seconds": 1878,
-   "views": 1977616,
-   "likes": 40987,
+   "views": 1984704,
+   "likes": 41056,
    "comments": 0,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -2360,49 +2629,20 @@
     {
      "d": "2026-12-31",
      "v": 1977616
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1984704
     }
    ],
    "subs": 248000,
    "sig": {
-    "age_days": 269,
-    "views_per_day": 7352,
-    "recent_per_day": 4074,
+    "age_days": 270,
+    "views_per_day": 7351,
+    "recent_per_day": 5581,
     "engagement": 0.0207,
     "subs": 248000,
     "views_per_sub": 8.0
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=OkzLRwFWHAQ",
-   "title": "How AI Actually Works (3D Animation)",
-   "creator": "Exploded Works",
-   "channel_id": "UCbtcMFuRIpCfgLI9rHwRCXw",
-   "date": "2026-12-15",
-   "seconds": 1678,
-   "views": 2036939,
-   "likes": 20367,
-   "comments": 730,
-   "query": "how the brain works animation",
-   "seen": "2026-12-30",
-   "thumb": "https://i.ytimg.com/vi/OkzLRwFWHAQ/hqdefault.jpg",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 1962886
-    },
-    {
-     "d": "2026-12-31",
-     "v": 2036939
-    }
-   ],
-   "subs": 62400,
-   "sig": {
-    "age_days": 16,
-    "views_per_day": 127309,
-    "recent_per_day": 74053,
-    "engagement": 0.0104,
-    "subs": 62400,
-    "views_per_sub": 32.6
    }
   },
   {
@@ -2412,9 +2652,9 @@
    "channel_id": "UCq5kGeiEq4eC9sdEUyjxvRg",
    "date": "2025-09-28",
    "seconds": 27,
-   "views": 1915649,
-   "likes": 51435,
-   "comments": 216,
+   "views": 1915784,
+   "likes": 51436,
+   "comments": 218,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/Xs_7oSNTEXQ/hqdefault.jpg",
@@ -2426,13 +2666,17 @@
     {
      "d": "2026-12-31",
      "v": 1915649
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1915784
     }
    ],
    "subs": 764000,
    "sig": {
-    "age_days": 459,
-    "views_per_day": 4174,
-    "recent_per_day": 147,
+    "age_days": 460,
+    "views_per_day": 4165,
+    "recent_per_day": 141,
     "engagement": 0.027,
     "subs": 764000,
     "views_per_sub": 2.5
@@ -2445,9 +2689,9 @@
    "channel_id": "UC4GYgpgZzfMhYr9y6rs5O6Q",
    "date": "2025-09-19",
    "seconds": 1214,
-   "views": 1838728,
-   "likes": 37295,
-   "comments": 1993,
+   "views": 1839945,
+   "likes": 37303,
+   "comments": 1992,
    "query": "weird science facts",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/lczVMeA4gAQ/hqdefault.jpg",
@@ -2459,13 +2703,17 @@
     {
      "d": "2026-12-31",
      "v": 1838728
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1839945
     }
    ],
    "subs": 1470000,
    "sig": {
-    "age_days": 468,
-    "views_per_day": 3929,
-    "recent_per_day": 1499,
+    "age_days": 469,
+    "views_per_day": 3923,
+    "recent_per_day": 1358,
     "engagement": 0.0214,
     "subs": 1470000,
     "views_per_sub": 1.3
@@ -2478,8 +2726,8 @@
    "channel_id": "UCVkkfmmSSGHvslBGnsPLaMg",
    "date": "2025-08-05",
    "seconds": 567,
-   "views": 1836522,
-   "likes": 10810,
+   "views": 1839717,
+   "likes": 10820,
    "comments": 637,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -2492,16 +2740,20 @@
     {
      "d": "2026-12-31",
      "v": 1836522
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1839717
     }
    ],
    "subs": 16500,
    "sig": {
-    "age_days": 513,
-    "views_per_day": 3580,
-    "recent_per_day": 2365,
+    "age_days": 514,
+    "views_per_day": 3579,
+    "recent_per_day": 2780,
     "engagement": 0.0062,
     "subs": 16500,
-    "views_per_sub": 111.3
+    "views_per_sub": 111.5
    }
   },
   {
@@ -2511,8 +2763,8 @@
    "channel_id": "UC1xn6WgXIxqS7JrtW0NCBHw",
    "date": "2025-08-19",
    "seconds": 15,
-   "views": 1810458,
-   "likes": 18763,
+   "views": 1811267,
+   "likes": 18767,
    "comments": 66,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -2525,13 +2777,17 @@
     {
      "d": "2026-12-31",
      "v": 1810458
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1811267
     }
    ],
    "subs": 512000,
    "sig": {
-    "age_days": 499,
-    "views_per_day": 3628,
-    "recent_per_day": 949,
+    "age_days": 500,
+    "views_per_day": 3623,
+    "recent_per_day": 879,
     "engagement": 0.0104,
     "subs": 512000,
     "views_per_sub": 3.5
@@ -2544,8 +2800,8 @@
    "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
    "date": "2026-08-20",
    "seconds": 78,
-   "views": 1466969,
-   "likes": 72304,
+   "views": 1468130,
+   "likes": 72341,
    "comments": 1343,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -2558,13 +2814,17 @@
     {
      "d": "2026-12-31",
      "v": 1466969
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1468130
     }
    ],
    "subs": 25900000,
    "sig": {
-    "age_days": 133,
-    "views_per_day": 11030,
-    "recent_per_day": 1583,
+    "age_days": 134,
+    "views_per_day": 10956,
+    "recent_per_day": 1372,
     "engagement": 0.0502,
     "subs": 25900000,
     "views_per_sub": 0.1
@@ -2577,9 +2837,9 @@
    "channel_id": "UCazt1yoq8tZqz3wtydCHhUQ",
    "date": "2026-11-18",
    "seconds": 53,
-   "views": 1423710,
-   "likes": 27465,
-   "comments": 278,
+   "views": 1424215,
+   "likes": 27475,
+   "comments": 279,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/GW5CFT7wj4s/hqdefault.jpg",
@@ -2591,16 +2851,20 @@
     {
      "d": "2026-12-31",
      "v": 1423710
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1424215
     }
    ],
-   "subs": 126000,
+   "subs": 127000,
    "sig": {
-    "age_days": 43,
-    "views_per_day": 33110,
-    "recent_per_day": 578,
+    "age_days": 44,
+    "views_per_day": 32369,
+    "recent_per_day": 542,
     "engagement": 0.0195,
-    "subs": 126000,
-    "views_per_sub": 11.3
+    "subs": 127000,
+    "views_per_sub": 11.2
    }
   },
   {
@@ -2610,8 +2874,8 @@
    "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
    "date": "2026-04-13",
    "seconds": 72,
-   "views": 1406395,
-   "likes": 61974,
+   "views": 1406780,
+   "likes": 61985,
    "comments": 1030,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
@@ -2624,13 +2888,17 @@
     {
      "d": "2026-12-31",
      "v": 1406395
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1406780
     }
    ],
    "subs": 25900000,
    "sig": {
-    "age_days": 262,
-    "views_per_day": 5368,
-    "recent_per_day": 379,
+    "age_days": 263,
+    "views_per_day": 5349,
+    "recent_per_day": 382,
     "engagement": 0.0448,
     "subs": 25900000,
     "views_per_sub": 0.1
@@ -2643,9 +2911,9 @@
    "channel_id": "UCUbm1MBzlUg7nr8XSBFNxfQ",
    "date": "2025-10-19",
    "seconds": 31,
-   "views": 1246554,
-   "likes": 16477,
-   "comments": 568,
+   "views": 1247144,
+   "likes": 16483,
+   "comments": 569,
    "query": "how the brain works animation",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/oElizWPMsBM/hqdefault.jpg",
@@ -2657,13 +2925,17 @@
     {
      "d": "2026-12-31",
      "v": 1246554
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1247144
     }
    ],
    "subs": 647000,
    "sig": {
-    "age_days": 438,
-    "views_per_day": 2846,
-    "recent_per_day": 609,
+    "age_days": 439,
+    "views_per_day": 2841,
+    "recent_per_day": 600,
     "engagement": 0.0137,
     "subs": 647000,
     "views_per_sub": 1.9
@@ -2676,8 +2948,8 @@
    "channel_id": "UCSIn74AJBN5oWfB2PBRI7Kw",
    "date": "2025-10-18",
    "seconds": 721,
-   "views": 1156982,
-   "likes": 20763,
+   "views": 1157025,
+   "likes": 20762,
    "comments": 1687,
    "query": "weird science facts",
    "seen": "2026-12-30",
@@ -2690,13 +2962,17 @@
     {
      "d": "2026-12-31",
      "v": 1156982
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1157025
     }
    ],
    "subs": 33400,
    "sig": {
-    "age_days": 439,
-    "views_per_day": 2635,
-    "recent_per_day": 37,
+    "age_days": 440,
+    "views_per_day": 2630,
+    "recent_per_day": 40,
     "engagement": 0.0194,
     "subs": 33400,
     "views_per_sub": 34.6

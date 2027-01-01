@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "accounts": [
   "kurzgesagt",
   "asapscience"
@@ -15,38 +15,45 @@
  ],
  "why": [
   {
-   "what": "Start the first line with a concrete number or statistic that quantifies the subject.",
-   "why": "Numbers create an instant sense of specificity and magnitude, triggering the brain's appetite for concrete information and making the claim feel more credible.",
-   "apply": "Begin our psychology reels with data‑driven hooks like \"90% of people\" or \"3 habits that\" to frame the topic with measurable weight.",
+   "what": "Open the reel with a concrete number or statistic in the first line.",
+   "why": "Numbers create an instant sense of specificity and scarcity, triggering the brain's desire for quantifiable insight and making the viewer think, “I need to know what this figure means.”",
+   "apply": "Start our psychology explainers with a numeric hook, e.g., “3 daily habits that sabotage confidence,” to promise a clear, bite‑size takeaway.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Address the viewer directly with \"you\" in the opening line.",
-   "why": "Personal pronouns activate self‑referential processing, making the audience feel the content is relevant to their own life and increasing intrinsic motivation to watch.",
-   "apply": "Write openings such as \"You can rewire your confidence in 5 minutes\" to speak straight to the learner’s personal experience.",
+   "what": "Address the viewer directly with “you” in the opening sentence.",
+   "why": "Second‑person language personalizes the content, activating self‑referential processing and making the audience feel the video is speaking to their own experience.",
+   "apply": "Frame our reels as advice to the viewer, such as “You’re probably doing this one habit that erodes willpower,” to boost relevance and engagement.",
    "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Use a declarative curiosity statement rather than a question to spark intrigue.",
-   "why": "A bold claim or surprising fact creates a knowledge gap that the viewer wants to close, leveraging the curiosity‑driven “information gap” effect without the mental effort of parsing a question.",
-   "apply": "Craft lines like \"The single habit that sabotages every decision you make\" to present a mystery that promises resolution inside the reel.",
-   "kind": "hook",
+   "what": "Lead with a surprising or counter‑intuitive fact that challenges a common belief.",
+   "why": "Unexpected information creates a curiosity gap; the brain experiences mild tension and is motivated to resolve it by watching the video.",
+   "apply": "Begin our reels with statements like “Most people think willpower is a muscle, but it’s actually a decision‑making shortcut,” to spark intrigue about the psychology behind it.",
+   "kind": "topic",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Provide a longer, descriptive caption (≈35 words) that expands on the hook with context or a mini‑story.",
-   "why": "Extended captions give the algorithm more textual signals and give viewers additional hooks to click, while also satisfying the need for background that reinforces the curiosity gap.",
-   "apply": "Add a concise paragraph after the hook that outlines the psychological principle, a relatable example, and a tease of the payoff, staying around 30‑40 words.",
+   "what": "Use longer, descriptive captions (≈35 words) that outline the promise and context of the reel.",
+   "why": "Extended captions give the algorithm more textual signals and signal depth to the viewer, increasing perceived value and likelihood of the post being shared.",
+   "apply": "Write captions that briefly explain the hook, e.g., “Discover why this everyday habit tricks your brain into feeling less confident and how to rewire it in just 5 minutes.”",
    "kind": "format",
    "label": "AI ESTIMATE from captions + numbers"
   },
   {
-   "what": "Publish breakout reels on Sundays.",
-   "why": "Weekend usage spikes on short‑form platforms; posting when users have more leisure time increases the chance of organic discovery and higher view counts.",
-   "apply": "Schedule our highest‑potential psychology reels for Sunday evenings to capture the weekend audience surge.",
+   "what": "Publish breakout‑type reels on Sundays.",
+   "why": "Weekend posting aligns with higher leisure‑time usage, giving the reel a larger initial audience pool and a stronger algorithmic boost.",
+   "apply": "Schedule our highest‑impact psychology reels for Sunday evenings, reserving weekday slots for lighter or follow‑up content.",
    "kind": "timing",
+   "label": "AI ESTIMATE from captions + numbers"
+  },
+  {
+   "what": "Prefer declarative statements over question‑style hooks.",
+   "why": "Statements convey confidence and immediacy, reducing decision fatigue; viewers are more inclined to watch when the premise is presented as a fact they can verify.",
+   "apply": "Craft opening lines like “Your brain tricks you into procrastination every time you check your phone,” rather than asking a question.",
+   "kind": "hook",
    "label": "AI ESTIMATE from captions + numbers"
   }
  ],

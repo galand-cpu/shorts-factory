@@ -1,10 +1,10 @@
 {
  "date": "2026-12-31",
- "refreshed": "2026-12-31",
+ "refreshed": "2027-01-01",
  "threshold": 1000000,
  "next_query": 3,
  "measured": [
-  "52 top videos (median 184,401,396); compared with 23 under 1M from the same searches",
+  "52 top videos (median 185,535,118); compared with 23 under 1M from the same searches",
   "length: median 35 s on 1M+ videos; 27 of 52 are 60 s or shorter (under 1M: median 259 s)",
   "a number in the title: 10% of 1M+ vs 22% under 1M",
   "a question in the title: 4% of 1M+ vs 9% under 1M",
@@ -75,61 +75,61 @@
     "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
     "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
     "creator": "Lalafun - Nursery Rhymes",
-    "value": 3073413679
+    "value": 3077536725
    },
    {
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 2186474015
+    "value": 2196179432
    },
    {
     "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
     "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
     "creator": "KIDZOKI",
-    "value": 1856120340
+    "value": 1856214072
    },
    {
     "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
     "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
     "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 1672415257
+    "value": 1673691753
    },
    {
     "url": "https://www.youtube.com/watch?v=-UgEN038rWk",
     "title": "Opposite Words in English 5 🇬🇧 #learning #kids #beginner #easy #education #vocabulary",
     "creator": "Kidi Fun",
-    "value": 1259687663
+    "value": 1259810273
    },
    {
     "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
     "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
     "creator": "Pancake Manor - Kids Songs",
-    "value": 1237481784
+    "value": 1237493260
    },
    {
     "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
     "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
     "creator": "The Knewies",
-    "value": 1221054244
+    "value": 1221714719
    },
    {
     "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
     "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
     "creator": "Lagu Kita",
-    "value": 1050072117
+    "value": 1055601091
    },
    {
     "url": "https://www.youtube.com/watch?v=4Mky-RMO1ZM",
     "title": "MATH TRICK! 🌈🔢 Watch This Colorful Box Do Math MAGIC! #fun #kidsvideo",
     "creator": "Fizzle Wop",
-    "value": 802612880
+    "value": 802709065
    },
    {
     "url": "https://www.youtube.com/watch?v=CdT3LV5aemE",
     "title": "Silly English Words for Kids! What’s a Booger?👃 What’s Ear Wax? 🤢",
     "creator": "Maya and Mary",
-    "value": 765260908
+    "value": 765987976
    }
   ],
   "fastest_now": [
@@ -137,61 +137,61 @@
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 7386737
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
-    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
-    "creator": "Lalafun - Nursery Rhymes",
-    "value": 5537682
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
-    "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
-    "creator": "KIDZOKI",
-    "value": 3795747
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
-    "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
-    "creator": "The Knewies",
-    "value": 3468904
+    "value": 9705417
    },
    {
     "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
     "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
     "creator": "Lagu Kita",
-    "value": 3344179
+    "value": 5528974
    },
    {
-    "url": "https://www.youtube.com/watch?v=nWYkLCch_VA",
-    "title": "LEARN ARABIC NUMBER ‼️✨#shorts #education #kids #kidslearning #preschool #learning",
-    "creator": "Pixel ART",
-    "value": 2981275
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
-    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
-    "creator": "Nono Kids TV",
-    "value": 2898001
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
-    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
-    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 2499873
+    "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
+    "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
+    "creator": "Anokha",
+    "value": 4803289
    },
    {
     "url": "https://www.youtube.com/watch?v=9_32377B1IU",
     "title": "Fire + Truck = Fire Truck 🚒 / Compound Words in English #learn #kids #vocabulary",
     "creator": "Kidi Fun",
-    "value": 2447359
+    "value": 4692152
    },
    {
-    "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
-    "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
-    "creator": "Pancake Manor - Kids Songs",
-    "value": 2171021
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 4123046
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 2220108
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z_QjTAoHbbs",
+    "title": "Learn English Actions with Fun! Push, Pull, Climb and More! 🎉",
+    "creator": "Alzhana STAR ⭐️ ",
+    "value": 1326217
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 1276496
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OUkVaHNzNwY",
+    "title": "Toddler Learning Video with Ms Rachel - Educational Videos for Toddlers - Farm Animals & Colors",
+    "creator": "Ms Rachel - Toddler Learning Videos",
+    "value": 996719
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SEhRdrz4irk",
+    "title": "Finger Family Song | Learn Colors | Nursery Rhymes & Kids Songs | NuNu Tv",
+    "creator": "NuNu Tv Nursery Rhymes",
+    "value": 909181
    }
   ],
   "views_per_day": [
@@ -199,61 +199,61 @@
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 7386737
+    "value": 7394544
    },
    {
     "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
     "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
     "creator": "Lalafun - Nursery Rhymes",
-    "value": 5537682
+    "value": 5535138
    },
    {
     "url": "https://www.youtube.com/watch?v=FvpJ8-fJsOQ",
     "title": "🌈🚚 Refill the Truck with Colors! 🎨 #kids #fun",
     "creator": "KIDZOKI",
-    "value": 3795747
+    "value": 3788192
    },
    {
     "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
     "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
     "creator": "The Knewies",
-    "value": 3468904
+    "value": 3460948
    },
    {
     "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
     "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
     "creator": "Lagu Kita",
-    "value": 3344179
+    "value": 3351115
    },
    {
     "url": "https://www.youtube.com/watch?v=nWYkLCch_VA",
     "title": "LEARN ARABIC NUMBER ‼️✨#shorts #education #kids #kidslearning #preschool #learning",
     "creator": "Pixel ART",
-    "value": 2981275
+    "value": 2960434
    },
    {
     "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
     "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
     "creator": "Nono Kids TV",
-    "value": 2898001
+    "value": 2888586
    },
    {
     "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
     "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
     "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 2499873
+    "value": 2498047
    },
    {
     "url": "https://www.youtube.com/watch?v=9_32377B1IU",
     "title": "Fire + Truck = Fire Truck 🚒 / Compound Words in English #learn #kids #vocabulary",
     "creator": "Kidi Fun",
-    "value": 2447359
+    "value": 2469585
    },
    {
     "url": "https://www.youtube.com/watch?v=kBeSSY9aKbk",
     "title": "Count to ten with EGGS!🪺 #preschool #kidssongs #kidsvideo #counting",
     "creator": "Pancake Manor - Kids Songs",
-    "value": 2171021
+    "value": 2167239
    }
   ],
   "engagement": [
@@ -323,37 +323,37 @@
     "url": "https://www.youtube.com/watch?v=_isc4YvsKqY",
     "title": "Safari Animal Sounds Song | Nursery Rhyme for Kids | Learn Animal Names and Sounds #inmelife",
     "creator": "inmelifeKids",
-    "value": 1885.5
+    "value": 1886.1
    },
    {
     "url": "https://www.youtube.com/watch?v=Z_QjTAoHbbs",
     "title": "Learn English Actions with Fun! Push, Pull, Climb and More! 🎉",
     "creator": "Alzhana STAR ⭐️ ",
-    "value": 1667.8
+    "value": 1647.4
    },
    {
     "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
     "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
     "creator": "Nono Kids TV",
-    "value": 1155.9
+    "value": 1155.4
    },
    {
     "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
     "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
     "creator": "The Knewies",
-    "value": 897.8
+    "value": 898.3
    },
    {
     "url": "https://www.youtube.com/watch?v=b9nxnU1GkTg",
     "title": "Animal Song | The Sounds of the Animals (FUN Kids Song!)",
     "creator": "The Kids Cool World",
-    "value": 747.0
+    "value": 746.8
    },
    {
     "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
     "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
     "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 511.4
+    "value": 511.8
    },
    {
     "url": "https://www.youtube.com/watch?v=x6XOASWoW2U",
@@ -371,13 +371,13 @@
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 339.5
+    "value": 341.0
    },
    {
     "url": "https://www.youtube.com/watch?v=-CnuJ7mhqO4",
     "title": "The Animal Sounds Song 🦁 Fun Kids Song & Nursery Rhymes",
     "creator": "The Kids Cool World",
-    "value": 268.6
+    "value": 271.5
    }
   ],
   "small_creators": [
@@ -385,37 +385,37 @@
     "url": "https://www.youtube.com/watch?v=_isc4YvsKqY",
     "title": "Safari Animal Sounds Song | Nursery Rhyme for Kids | Learn Animal Names and Sounds #inmelife",
     "creator": "inmelifeKids",
-    "value": 1885.5
+    "value": 1886.1
    },
    {
     "url": "https://www.youtube.com/watch?v=b9nxnU1GkTg",
     "title": "Animal Song | The Sounds of the Animals (FUN Kids Song!)",
     "creator": "The Kids Cool World",
-    "value": 747.0
+    "value": 746.8
    },
    {
     "url": "https://www.youtube.com/watch?v=-CnuJ7mhqO4",
     "title": "The Animal Sounds Song 🦁 Fun Kids Song & Nursery Rhymes",
     "creator": "The Kids Cool World",
-    "value": 268.6
+    "value": 271.5
    },
    {
     "url": "https://www.youtube.com/watch?v=B2HSYOq_m5Y",
     "title": "🐛 The Very Hungry Caterpillar | Eric Carle | Gentle Fan Animated Story for Toddlers | StoryGaze Kids",
     "creator": "StoryGaze Kids",
-    "value": 206.2
+    "value": 205.6
    },
    {
     "url": "https://www.youtube.com/watch?v=DVoGkmEjFbw",
     "title": "Wiggle Like The Animals @musictravelkids Fun Educational Songs for Kids (MTK)",
     "creator": "Music Travel Kids",
-    "value": 201.0
+    "value": 204.5
    },
    {
     "url": "https://www.youtube.com/watch?v=SgsMrQez2XU",
     "title": "Learn Colors with Play Doh Ice Cream and Animal Names | Preschool Toddler Learning Video",
     "creator": "Fun Playhouse Kids",
-    "value": 155.5
+    "value": 155.2
    }
   ]
  },
@@ -427,8 +427,8 @@
    "channel_id": "UC5mNk1y0O1awxC8DucC8r0w",
    "date": "2025-06-24",
    "seconds": 17,
-   "views": 3073413679,
-   "likes": 17302542,
+   "views": 3077536725,
+   "likes": 17324896,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -437,16 +437,20 @@
     {
      "d": "2026-12-31",
      "v": 3073413679
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3077536725
     }
    ],
    "subs": 15800000,
    "sig": {
-    "age_days": 555,
-    "views_per_day": 5537682,
-    "recent_per_day": null,
+    "age_days": 556,
+    "views_per_day": 5535138,
+    "recent_per_day": 4123046,
     "engagement": 0.0056,
     "subs": 15800000,
-    "views_per_sub": 194.5
+    "views_per_sub": 194.8
    }
   },
   {
@@ -456,8 +460,8 @@
    "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
    "date": "2026-03-10",
    "seconds": 22,
-   "views": 2186474015,
-   "likes": 10079887,
+   "views": 2196179432,
+   "likes": 10117807,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -466,16 +470,20 @@
     {
      "d": "2026-12-31",
      "v": 2186474015
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2196179432
     }
    ],
    "subs": 6440000,
    "sig": {
-    "age_days": 296,
-    "views_per_day": 7386737,
-    "recent_per_day": null,
+    "age_days": 297,
+    "views_per_day": 7394544,
+    "recent_per_day": 9705417,
     "engagement": 0.0046,
     "subs": 6440000,
-    "views_per_sub": 339.5
+    "views_per_sub": 341.0
    }
   },
   {
@@ -485,8 +493,8 @@
    "channel_id": "UCkMeKbUvJ7D881mMcYqsNMQ",
    "date": "2025-08-29",
    "seconds": 42,
-   "views": 1856120340,
-   "likes": 12124158,
+   "views": 1856214072,
+   "likes": 12124466,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -495,13 +503,17 @@
     {
      "d": "2026-12-31",
      "v": 1856120340
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1856214072
     }
    ],
    "subs": 10400000,
    "sig": {
-    "age_days": 489,
-    "views_per_day": 3795747,
-    "recent_per_day": null,
+    "age_days": 490,
+    "views_per_day": 3788192,
+    "recent_per_day": 93732,
     "engagement": 0.0065,
     "subs": 10400000,
     "views_per_sub": 178.5
@@ -514,8 +526,8 @@
    "channel_id": "UCl_o8T7iF9FJCHO5F1guNqA",
    "date": "2025-03-02",
    "seconds": 18,
-   "views": 1672415257,
-   "likes": 6541293,
+   "views": 1673691753,
+   "likes": 6545895,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -524,16 +536,20 @@
     {
      "d": "2026-12-31",
      "v": 1672415257
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1673691753
     }
    ],
    "subs": 3270000,
    "sig": {
-    "age_days": 669,
-    "views_per_day": 2499873,
-    "recent_per_day": null,
+    "age_days": 670,
+    "views_per_day": 2498047,
+    "recent_per_day": 1276496,
     "engagement": 0.0039,
     "subs": 3270000,
-    "views_per_sub": 511.4
+    "views_per_sub": 511.8
    }
   },
   {
@@ -543,8 +559,8 @@
    "channel_id": "UCKG_7KqdGT4YceIh-lCfNUA",
    "date": "2025-05-25",
    "seconds": 21,
-   "views": 1259687663,
-   "likes": 5963762,
+   "views": 1259810273,
+   "likes": 5964044,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -553,13 +569,17 @@
     {
      "d": "2026-12-31",
      "v": 1259687663
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1259810273
     }
    ],
    "subs": 12600000,
    "sig": {
-    "age_days": 585,
-    "views_per_day": 2153312,
-    "recent_per_day": null,
+    "age_days": 586,
+    "views_per_day": 2149847,
+    "recent_per_day": 122610,
     "engagement": 0.0047,
     "subs": 12600000,
     "views_per_sub": 100.0
@@ -572,8 +592,8 @@
    "channel_id": "UCDBQdJsUA9i8Had_jXCP0bg",
    "date": "2025-06-09",
    "seconds": 13,
-   "views": 1237481784,
-   "likes": 4309750,
+   "views": 1237493260,
+   "likes": 4309768,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -582,13 +602,17 @@
     {
      "d": "2026-12-31",
      "v": 1237481784
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1237493260
     }
    ],
    "subs": 3370000,
    "sig": {
-    "age_days": 570,
-    "views_per_day": 2171021,
-    "recent_per_day": null,
+    "age_days": 571,
+    "views_per_day": 2167239,
+    "recent_per_day": 11476,
     "engagement": 0.0035,
     "subs": 3370000,
     "views_per_sub": 367.2
@@ -601,8 +625,8 @@
    "channel_id": "UCImD5U39LcQMPNaiUpnrfig",
    "date": "2026-01-13",
    "seconds": 15,
-   "views": 1221054244,
-   "likes": 6596178,
+   "views": 1221714719,
+   "likes": 6598127,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -611,16 +635,20 @@
     {
      "d": "2026-12-31",
      "v": 1221054244
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1221714719
     }
    ],
    "subs": 1360000,
    "sig": {
-    "age_days": 352,
-    "views_per_day": 3468904,
-    "recent_per_day": null,
+    "age_days": 353,
+    "views_per_day": 3460948,
+    "recent_per_day": 660475,
     "engagement": 0.0054,
     "subs": 1360000,
-    "views_per_sub": 897.8
+    "views_per_sub": 898.3
    }
   },
   {
@@ -630,8 +658,8 @@
    "channel_id": "UC6KZBu5wlFeSQDwv9_078TA",
    "date": "2026-02-20",
    "seconds": 21,
-   "views": 1050072117,
-   "likes": 5422502,
+   "views": 1055601091,
+   "likes": 5446367,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -640,16 +668,20 @@
     {
      "d": "2026-12-31",
      "v": 1050072117
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1055601091
     }
    ],
-   "subs": 6220000,
+   "subs": 6230000,
    "sig": {
-    "age_days": 314,
-    "views_per_day": 3344179,
-    "recent_per_day": null,
+    "age_days": 315,
+    "views_per_day": 3351115,
+    "recent_per_day": 5528974,
     "engagement": 0.0052,
-    "subs": 6220000,
-    "views_per_sub": 168.8
+    "subs": 6230000,
+    "views_per_sub": 169.4
    }
   },
   {
@@ -659,8 +691,8 @@
    "channel_id": "UCW24VzH4Np5j597p8yzfD8A",
    "date": "2025-04-07",
    "seconds": 28,
-   "views": 802612880,
-   "likes": 4129334,
+   "views": 802709065,
+   "likes": 4129643,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -669,13 +701,17 @@
     {
      "d": "2026-12-31",
      "v": 802612880
+    },
+    {
+     "d": "2027-01-01",
+     "v": 802709065
     }
    ],
    "subs": 10900000,
    "sig": {
-    "age_days": 633,
-    "views_per_day": 1267951,
-    "recent_per_day": null,
+    "age_days": 634,
+    "views_per_day": 1266103,
+    "recent_per_day": 96185,
     "engagement": 0.0051,
     "subs": 10900000,
     "views_per_sub": 73.6
@@ -688,7 +724,7 @@
    "channel_id": "UC50vBAtklUoJF1Wx5q0pmuw",
    "date": "2025-07-01",
    "seconds": 17,
-   "views": 765260908,
+   "views": 765987976,
    "likes": 0,
    "comments": 0,
    "query": "toddler learning cartoon",
@@ -698,16 +734,20 @@
     {
      "d": "2026-12-31",
      "v": 765260908
+    },
+    {
+     "d": "2027-01-01",
+     "v": 765987976
     }
    ],
    "subs": 27200000,
    "sig": {
-    "age_days": 548,
-    "views_per_day": 1396462,
-    "recent_per_day": null,
+    "age_days": 549,
+    "views_per_day": 1395242,
+    "recent_per_day": 727068,
     "engagement": 0.0,
     "subs": 27200000,
-    "views_per_sub": 28.1
+    "views_per_sub": 28.2
    }
   },
   {
@@ -717,8 +757,8 @@
    "channel_id": "UC09cuppOi5VxxLyykSpdnlw",
    "date": "2025-10-28",
    "seconds": 26,
-   "views": 667015464,
-   "likes": 4461896,
+   "views": 667027546,
+   "likes": 4461927,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -727,13 +767,17 @@
     {
      "d": "2026-12-31",
      "v": 667015464
+    },
+    {
+     "d": "2027-01-01",
+     "v": 667027546
     }
    ],
    "subs": 1780000,
    "sig": {
-    "age_days": 429,
-    "views_per_day": 1554815,
-    "recent_per_day": null,
+    "age_days": 430,
+    "views_per_day": 1551227,
+    "recent_per_day": 12082,
     "engagement": 0.0067,
     "subs": 1780000,
     "views_per_sub": 374.7
@@ -746,8 +790,8 @@
    "channel_id": "UCbCmjCuTUZos6Inko4u57UQ",
    "date": "2025-07-01",
    "seconds": 21,
-   "views": 629686573,
-   "likes": 3265671,
+   "views": 629765569,
+   "likes": 3266497,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -756,13 +800,17 @@
     {
      "d": "2026-12-31",
      "v": 629686573
+    },
+    {
+     "d": "2027-01-01",
+     "v": 629765569
     }
    ],
    "subs": 204000000,
    "sig": {
-    "age_days": 548,
-    "views_per_day": 1149063,
-    "recent_per_day": null,
+    "age_days": 549,
+    "views_per_day": 1147114,
+    "recent_per_day": 78996,
     "engagement": 0.0052,
     "subs": 204000000,
     "views_per_sub": 3.1
@@ -775,8 +823,8 @@
    "channel_id": "UCnAh77mRKbACPlEEEdSFAFw",
    "date": "2026-03-06",
    "seconds": 21,
-   "views": 558494777,
-   "likes": 2249627,
+   "views": 563298066,
+   "likes": 2267000,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -785,16 +833,20 @@
     {
      "d": "2026-12-31",
      "v": 558494777
+    },
+    {
+     "d": "2027-01-01",
+     "v": 563298066
     }
    ],
    "subs": 6690000,
    "sig": {
-    "age_days": 300,
-    "views_per_day": 1861649,
-    "recent_per_day": null,
+    "age_days": 301,
+    "views_per_day": 1871422,
+    "recent_per_day": 4803289,
     "engagement": 0.004,
     "subs": 6690000,
-    "views_per_sub": 83.5
+    "views_per_sub": 84.2
    }
   },
   {
@@ -804,8 +856,8 @@
    "channel_id": "UCOQkBQnCF49tFvBuiBDOaiA",
    "date": "2025-07-27",
    "seconds": 11,
-   "views": 541766582,
-   "likes": 2751072,
+   "views": 541996516,
+   "likes": 2752579,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -814,16 +866,20 @@
     {
      "d": "2026-12-31",
      "v": 541766582
+    },
+    {
+     "d": "2027-01-01",
+     "v": 541996516
     }
    ],
-   "subs": 2490000,
+   "subs": 2500000,
    "sig": {
-    "age_days": 522,
-    "views_per_day": 1037867,
-    "recent_per_day": null,
+    "age_days": 523,
+    "views_per_day": 1036322,
+    "recent_per_day": 229934,
     "engagement": 0.0051,
-    "subs": 2490000,
-    "views_per_sub": 217.6
+    "subs": 2500000,
+    "views_per_sub": 216.8
    }
   },
   {
@@ -833,8 +889,8 @@
    "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
    "date": "2025-06-17",
    "seconds": 25,
-   "views": 390426962,
-   "likes": 1546854,
+   "views": 390553529,
+   "likes": 1547562,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -843,13 +899,17 @@
     {
      "d": "2026-12-31",
      "v": 390426962
+    },
+    {
+     "d": "2027-01-01",
+     "v": 390553529
     }
    ],
    "subs": 26800000,
    "sig": {
-    "age_days": 562,
-    "views_per_day": 694710,
-    "recent_per_day": null,
+    "age_days": 563,
+    "views_per_day": 693701,
+    "recent_per_day": 126567,
     "engagement": 0.004,
     "subs": 26800000,
     "views_per_sub": 14.6
@@ -862,8 +922,8 @@
    "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
    "date": "2025-12-06",
    "seconds": 20,
-   "views": 385063797,
-   "likes": 1387715,
+   "views": 385068254,
+   "likes": 1387706,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -872,13 +932,17 @@
     {
      "d": "2026-12-31",
      "v": 385063797
+    },
+    {
+     "d": "2027-01-01",
+     "v": 385068254
     }
    ],
    "subs": 6440000,
    "sig": {
-    "age_days": 390,
-    "views_per_day": 987343,
-    "recent_per_day": null,
+    "age_days": 391,
+    "views_per_day": 984829,
+    "recent_per_day": 4457,
     "engagement": 0.0036,
     "subs": 6440000,
     "views_per_sub": 59.8
@@ -891,8 +955,8 @@
    "channel_id": "UCZ5FV000uOKva7-9p34bVQw",
    "date": "2025-09-11",
    "seconds": 24,
-   "views": 375475425,
-   "likes": 1917898,
+   "views": 375475989,
+   "likes": 1917872,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -901,13 +965,17 @@
     {
      "d": "2026-12-31",
      "v": 375475425
+    },
+    {
+     "d": "2027-01-01",
+     "v": 375475989
     }
    ],
    "subs": 13100000,
    "sig": {
-    "age_days": 476,
-    "views_per_day": 788814,
-    "recent_per_day": null,
+    "age_days": 477,
+    "views_per_day": 787161,
+    "recent_per_day": 564,
     "engagement": 0.0051,
     "subs": 13100000,
     "views_per_sub": 28.7
@@ -920,8 +988,8 @@
    "channel_id": "UCMEVZK5J38upc4XiRO3sqWQ",
    "date": "2025-02-18",
    "seconds": 163,
-   "views": 351770635,
-   "likes": 378754,
+   "views": 352679816,
+   "likes": 379196,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -930,16 +998,20 @@
     {
      "d": "2026-12-31",
      "v": 351770635
+    },
+    {
+     "d": "2027-01-01",
+     "v": 352679816
     }
    ],
    "subs": 30500000,
    "sig": {
-    "age_days": 681,
-    "views_per_day": 516550,
-    "recent_per_day": null,
+    "age_days": 682,
+    "views_per_day": 517126,
+    "recent_per_day": 909181,
     "engagement": 0.0011,
     "subs": 30500000,
-    "views_per_sub": 11.5
+    "views_per_sub": 11.6
    }
   },
   {
@@ -949,8 +1021,8 @@
    "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
    "date": "2026-02-07",
    "seconds": 22,
-   "views": 326916846,
-   "likes": 1456258,
+   "views": 326944295,
+   "likes": 1456324,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -959,13 +1031,17 @@
     {
      "d": "2026-12-31",
      "v": 326916846
+    },
+    {
+     "d": "2027-01-01",
+     "v": 326944295
     }
    ],
    "subs": 6440000,
    "sig": {
-    "age_days": 327,
-    "views_per_day": 999746,
-    "recent_per_day": null,
+    "age_days": 328,
+    "views_per_day": 996781,
+    "recent_per_day": 27449,
     "engagement": 0.0045,
     "subs": 6440000,
     "views_per_sub": 50.8
@@ -978,8 +1054,8 @@
    "channel_id": "UCL7MuTlNvVhCwQnAvj5dc4Q",
    "date": "2026-09-22",
    "seconds": 21,
-   "views": 298127469,
-   "likes": 1145977,
+   "views": 299003807,
+   "likes": 1148629,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -988,16 +1064,20 @@
     {
      "d": "2026-12-31",
      "v": 298127469
+    },
+    {
+     "d": "2027-01-01",
+     "v": 299003807
     }
    ],
-   "subs": 1540000,
+   "subs": 1550000,
    "sig": {
-    "age_days": 100,
-    "views_per_day": 2981275,
-    "recent_per_day": null,
+    "age_days": 101,
+    "views_per_day": 2960434,
+    "recent_per_day": 876338,
     "engagement": 0.0038,
-    "subs": 1540000,
-    "views_per_sub": 193.6
+    "subs": 1550000,
+    "views_per_sub": 192.9
    }
   },
   {
@@ -1007,8 +1087,8 @@
    "channel_id": "UC0mjkaOeQl7eYYE_zxiH9Rw",
    "date": "2026-08-06",
    "seconds": 17,
-   "views": 295201175,
-   "likes": 1432649,
+   "views": 296527392,
+   "likes": 1438801,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1017,16 +1097,20 @@
     {
      "d": "2026-12-31",
      "v": 295201175
+    },
+    {
+     "d": "2027-01-01",
+     "v": 296527392
     }
    ],
-   "subs": 177000,
+   "subs": 180000,
    "sig": {
-    "age_days": 147,
-    "views_per_day": 2008171,
-    "recent_per_day": null,
+    "age_days": 148,
+    "views_per_day": 2003563,
+    "recent_per_day": 1326217,
     "engagement": 0.0049,
-    "subs": 177000,
-    "views_per_sub": 1667.8
+    "subs": 180000,
+    "views_per_sub": 1647.4
    }
   },
   {
@@ -1036,7 +1120,7 @@
    "channel_id": "UC-sj1v3LgczXhz6ExdDpjEg",
    "date": "2026-03-15",
    "seconds": 15,
-   "views": 278534561,
+   "views": 279191476,
    "likes": 0,
    "comments": 0,
    "query": "preschool cartoon animals",
@@ -1046,16 +1130,20 @@
     {
      "d": "2026-12-31",
      "v": 278534561
+    },
+    {
+     "d": "2027-01-01",
+     "v": 279191476
     }
    ],
    "subs": 2520000,
    "sig": {
-    "age_days": 291,
-    "views_per_day": 957163,
-    "recent_per_day": null,
+    "age_days": 292,
+    "views_per_day": 956135,
+    "recent_per_day": 656915,
     "engagement": 0.0,
     "subs": 2520000,
-    "views_per_sub": 110.5
+    "views_per_sub": 110.8
    }
   },
   {
@@ -1065,8 +1153,8 @@
    "channel_id": "UCiwCBFaFhHdhbHPK5aq1G3g",
    "date": "2025-05-14",
    "seconds": 28,
-   "views": 262790358,
-   "likes": 1298595,
+   "views": 262790966,
+   "likes": 1298588,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1075,13 +1163,17 @@
     {
      "d": "2026-12-31",
      "v": 262790358
+    },
+    {
+     "d": "2027-01-01",
+     "v": 262790966
     }
    ],
    "subs": 1430000,
    "sig": {
-    "age_days": 596,
-    "views_per_day": 440923,
-    "recent_per_day": null,
+    "age_days": 597,
+    "views_per_day": 440186,
+    "recent_per_day": 608,
     "engagement": 0.0049,
     "subs": 1430000,
     "views_per_sub": 183.8
@@ -1094,8 +1186,8 @@
    "channel_id": "UCKG_7KqdGT4YceIh-lCfNUA",
    "date": "2026-09-22",
    "seconds": 23,
-   "views": 244735915,
-   "likes": 1275254,
+   "views": 249428067,
+   "likes": 1295067,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1104,16 +1196,20 @@
     {
      "d": "2026-12-31",
      "v": 244735915
+    },
+    {
+     "d": "2027-01-01",
+     "v": 249428067
     }
    ],
    "subs": 12600000,
    "sig": {
-    "age_days": 100,
-    "views_per_day": 2447359,
-    "recent_per_day": null,
+    "age_days": 101,
+    "views_per_day": 2469585,
+    "recent_per_day": 4692152,
     "engagement": 0.0052,
     "subs": 12600000,
-    "views_per_sub": 19.4
+    "views_per_sub": 19.8
    }
   },
   {
@@ -1123,8 +1219,8 @@
    "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
    "date": "2025-05-31",
    "seconds": 2289,
-   "views": 230548076,
-   "likes": 256906,
+   "views": 230809413,
+   "likes": 257020,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1133,13 +1229,17 @@
     {
      "d": "2026-12-31",
      "v": 230548076
+    },
+    {
+     "d": "2027-01-01",
+     "v": 230809413
     }
    ],
    "subs": 22400000,
    "sig": {
-    "age_days": 579,
-    "views_per_day": 398183,
-    "recent_per_day": null,
+    "age_days": 580,
+    "views_per_day": 397947,
+    "recent_per_day": 261337,
     "engagement": 0.0011,
     "subs": 22400000,
     "views_per_sub": 10.3
@@ -1152,8 +1252,8 @@
    "channel_id": "UCqpS-Jrtt9ea12du6aa5a-w",
    "date": "2026-10-21",
    "seconds": 75,
-   "views": 205758083,
-   "likes": 2005547,
+   "views": 207978191,
+   "likes": 2024032,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1162,16 +1262,20 @@
     {
      "d": "2026-12-31",
      "v": 205758083
+    },
+    {
+     "d": "2027-01-01",
+     "v": 207978191
     }
    ],
-   "subs": 178000,
+   "subs": 180000,
    "sig": {
-    "age_days": 71,
-    "views_per_day": 2898001,
-    "recent_per_day": null,
+    "age_days": 72,
+    "views_per_day": 2888586,
+    "recent_per_day": 2220108,
     "engagement": 0.0097,
-    "subs": 178000,
-    "views_per_sub": 1155.9
+    "subs": 180000,
+    "views_per_sub": 1155.4
    }
   },
   {
@@ -1181,8 +1285,8 @@
    "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
    "date": "2025-11-08",
    "seconds": 21,
-   "views": 163044708,
-   "likes": 613550,
+   "views": 163092045,
+   "likes": 613674,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1191,13 +1295,17 @@
     {
      "d": "2026-12-31",
      "v": 163044708
+    },
+    {
+     "d": "2027-01-01",
+     "v": 163092045
     }
    ],
    "subs": 6440000,
    "sig": {
-    "age_days": 418,
-    "views_per_day": 390059,
-    "recent_per_day": null,
+    "age_days": 419,
+    "views_per_day": 389241,
+    "recent_per_day": 47337,
     "engagement": 0.0038,
     "subs": 6440000,
     "views_per_sub": 25.3
@@ -1210,8 +1318,8 @@
    "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
    "date": "2025-01-09",
    "seconds": 3746,
-   "views": 160544908,
-   "likes": 204494,
+   "views": 160724878,
+   "likes": 204582,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1220,13 +1328,17 @@
     {
      "d": "2026-12-31",
      "v": 160544908
+    },
+    {
+     "d": "2027-01-01",
+     "v": 160724878
     }
    ],
    "subs": 22400000,
    "sig": {
-    "age_days": 721,
-    "views_per_day": 222670,
-    "recent_per_day": null,
+    "age_days": 722,
+    "views_per_day": 222611,
+    "recent_per_day": 179970,
     "engagement": 0.0013,
     "subs": 22400000,
     "views_per_sub": 7.2
@@ -1239,8 +1351,8 @@
    "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
    "date": "2026-02-26",
    "seconds": 3677,
-   "views": 140810151,
-   "likes": 168250,
+   "views": 141223032,
+   "likes": 168508,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1249,13 +1361,17 @@
     {
      "d": "2026-12-31",
      "v": 140810151
+    },
+    {
+     "d": "2027-01-01",
+     "v": 141223032
     }
    ],
    "subs": 22400000,
    "sig": {
-    "age_days": 308,
-    "views_per_day": 457176,
-    "recent_per_day": null,
+    "age_days": 309,
+    "views_per_day": 457032,
+    "recent_per_day": 412881,
     "engagement": 0.0012,
     "subs": 22400000,
     "views_per_sub": 6.3
@@ -1268,8 +1384,8 @@
    "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
    "date": "2025-10-23",
    "seconds": 3601,
-   "views": 128390808,
-   "likes": 148666,
+   "views": 128782065,
+   "likes": 149055,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1278,13 +1394,17 @@
     {
      "d": "2026-12-31",
      "v": 128390808
+    },
+    {
+     "d": "2027-01-01",
+     "v": 128782065
     }
    ],
    "subs": 22400000,
    "sig": {
-    "age_days": 434,
-    "views_per_day": 295831,
-    "recent_per_day": null,
+    "age_days": 435,
+    "views_per_day": 296051,
+    "recent_per_day": 391257,
     "engagement": 0.0012,
     "subs": 22400000,
     "views_per_sub": 5.7
@@ -1297,8 +1417,8 @@
    "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
    "date": "2026-05-06",
    "seconds": 9088,
-   "views": 86317966,
-   "likes": 104558,
+   "views": 86536175,
+   "likes": 104647,
    "comments": 0,
    "query": "toddler learning cartoon",
    "seen": "2026-12-31",
@@ -1307,13 +1427,17 @@
     {
      "d": "2026-12-31",
      "v": 86317966
+    },
+    {
+     "d": "2027-01-01",
+     "v": 86536175
     }
    ],
    "subs": 22400000,
    "sig": {
-    "age_days": 239,
-    "views_per_day": 361163,
-    "recent_per_day": null,
+    "age_days": 240,
+    "views_per_day": 360567,
+    "recent_per_day": 218209,
     "engagement": 0.0012,
     "subs": 22400000,
     "views_per_sub": 3.9
@@ -1326,8 +1450,8 @@
    "channel_id": "UCLsooMJoIpl_7ux2jvdPB-Q",
    "date": "2026-02-12",
    "seconds": 188,
-   "views": 67036555,
-   "likes": 29261,
+   "views": 67321707,
+   "likes": 29339,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1336,13 +1460,17 @@
     {
      "d": "2026-12-31",
      "v": 67036555
+    },
+    {
+     "d": "2027-01-01",
+     "v": 67321707
     }
    ],
    "subs": 47500000,
    "sig": {
-    "age_days": 322,
-    "views_per_day": 208188,
-    "recent_per_day": null,
+    "age_days": 323,
+    "views_per_day": 208426,
+    "recent_per_day": 285152,
     "engagement": 0.0004,
     "subs": 47500000,
     "views_per_sub": 1.4
@@ -1355,9 +1483,9 @@
    "channel_id": "UCsVoGVrb6kl9PTPQpquZ8iQ",
    "date": "2025-06-11",
    "seconds": 16,
-   "views": 57300752,
-   "likes": 573088,
-   "comments": 13986,
+   "views": 57308067,
+   "likes": 573158,
+   "comments": 13985,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/JFZTJreD2kc/hqdefault.jpg",
@@ -1365,13 +1493,17 @@
     {
      "d": "2026-12-31",
      "v": 57300752
+    },
+    {
+     "d": "2027-01-01",
+     "v": 57308067
     }
    ],
    "subs": 4090000,
    "sig": {
-    "age_days": 568,
-    "views_per_day": 100882,
-    "recent_per_day": null,
+    "age_days": 569,
+    "views_per_day": 100717,
+    "recent_per_day": 7315,
     "engagement": 0.0102,
     "subs": 4090000,
     "views_per_sub": 14.0
@@ -1384,8 +1516,8 @@
    "channel_id": "UC66D92nl_IcOq9q70h0x7xQ",
    "date": "2025-09-08",
    "seconds": 966,
-   "views": 55973775,
-   "likes": 19678,
+   "views": 56129353,
+   "likes": 19710,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1394,13 +1526,17 @@
     {
      "d": "2026-12-31",
      "v": 55973775
+    },
+    {
+     "d": "2027-01-01",
+     "v": 56129353
     }
    ],
    "subs": 5000000,
    "sig": {
-    "age_days": 479,
-    "views_per_day": 116855,
-    "recent_per_day": null,
+    "age_days": 480,
+    "views_per_day": 116936,
+    "recent_per_day": 155578,
     "engagement": 0.0004,
     "subs": 5000000,
     "views_per_sub": 11.2
@@ -1413,8 +1549,8 @@
    "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
    "date": "2025-09-10",
    "seconds": 227,
-   "views": 48009848,
-   "likes": 37117,
+   "views": 48078690,
+   "likes": 37140,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1423,13 +1559,17 @@
     {
      "d": "2026-12-31",
      "v": 48009848
+    },
+    {
+     "d": "2027-01-01",
+     "v": 48078690
     }
    ],
    "subs": 26800000,
    "sig": {
-    "age_days": 477,
-    "views_per_day": 100650,
-    "recent_per_day": null,
+    "age_days": 478,
+    "views_per_day": 100583,
+    "recent_per_day": 68842,
     "engagement": 0.0008,
     "subs": 26800000,
     "views_per_sub": 1.8
@@ -1442,8 +1582,8 @@
    "channel_id": "UCUamVL0L_lgG720vqmdZqoA",
    "date": "2025-02-12",
    "seconds": 123,
-   "views": 38615600,
-   "likes": 15716,
+   "views": 38689673,
+   "likes": 15732,
    "comments": 0,
    "query": "gentle cartoon for toddlers",
    "seen": "2026-12-31",
@@ -1452,16 +1592,20 @@
     {
      "d": "2026-12-31",
      "v": 38615600
+    },
+    {
+     "d": "2027-01-01",
+     "v": 38689673
     }
    ],
    "subs": 2830000,
    "sig": {
-    "age_days": 687,
-    "views_per_day": 56209,
-    "recent_per_day": null,
+    "age_days": 688,
+    "views_per_day": 56235,
+    "recent_per_day": 74073,
     "engagement": 0.0004,
     "subs": 2830000,
-    "views_per_sub": 13.6
+    "views_per_sub": 13.7
    }
   },
   {
@@ -1471,8 +1615,8 @@
    "channel_id": "UC92k1yo504Y9pQ_StVOW_6Q",
    "date": "2025-05-18",
    "seconds": 21,
-   "views": 37673894,
-   "likes": 191802,
+   "views": 37674642,
+   "likes": 191806,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1481,15 +1625,19 @@
     {
      "d": "2026-12-31",
      "v": 37673894
+    },
+    {
+     "d": "2027-01-01",
+     "v": 37674642
     }
    ],
-   "subs": 996000,
+   "subs": 997000,
    "sig": {
-    "age_days": 592,
-    "views_per_day": 63638,
-    "recent_per_day": null,
+    "age_days": 593,
+    "views_per_day": 63532,
+    "recent_per_day": 748,
     "engagement": 0.0051,
-    "subs": 996000,
+    "subs": 997000,
     "views_per_sub": 37.8
    }
   },
@@ -1500,8 +1648,8 @@
    "channel_id": "UCXIvAXVdbUDzIFhVwB9RR-g",
    "date": "2025-09-28",
    "seconds": 1597,
-   "views": 23038813,
-   "likes": 16201,
+   "views": 23095977,
+   "likes": 16224,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1510,13 +1658,17 @@
     {
      "d": "2026-12-31",
      "v": 23038813
+    },
+    {
+     "d": "2027-01-01",
+     "v": 23095977
     }
    ],
    "subs": 11000000,
    "sig": {
-    "age_days": 459,
-    "views_per_day": 50193,
-    "recent_per_day": null,
+    "age_days": 460,
+    "views_per_day": 50209,
+    "recent_per_day": 57164,
     "engagement": 0.0007,
     "subs": 11000000,
     "views_per_sub": 2.1
@@ -1529,8 +1681,8 @@
    "channel_id": "UCQedelpSlzRRZVr1PoVJ76Q",
    "date": "2026-09-02",
    "seconds": 181,
-   "views": 19279409,
-   "likes": 9010,
+   "views": 19737284,
+   "likes": 9146,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1539,16 +1691,20 @@
     {
      "d": "2026-12-31",
      "v": 19279409
+    },
+    {
+     "d": "2027-01-01",
+     "v": 19737284
     }
    ],
-   "subs": 95900,
+   "subs": 96500,
    "sig": {
-    "age_days": 120,
-    "views_per_day": 160662,
-    "recent_per_day": null,
+    "age_days": 121,
+    "views_per_day": 163118,
+    "recent_per_day": 457875,
     "engagement": 0.0005,
-    "subs": 95900,
-    "views_per_sub": 201.0
+    "subs": 96500,
+    "views_per_sub": 204.5
    }
   },
   {
@@ -1558,8 +1714,8 @@
    "channel_id": "UCsJc7QlhPsnklWIP-SiLYxw",
    "date": "2025-03-31",
    "seconds": 1087,
-   "views": 17608381,
-   "likes": 26703,
+   "views": 17616561,
+   "likes": 26710,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1568,16 +1724,20 @@
     {
      "d": "2026-12-31",
      "v": 17608381
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17616561
     }
    ],
    "subs": 126000,
    "sig": {
-    "age_days": 640,
-    "views_per_day": 27513,
-    "recent_per_day": null,
+    "age_days": 641,
+    "views_per_day": 27483,
+    "recent_per_day": 8180,
     "engagement": 0.0015,
     "subs": 126000,
-    "views_per_sub": 139.7
+    "views_per_sub": 139.8
    }
   },
   {
@@ -1587,8 +1747,8 @@
    "channel_id": "UCK5Q72Uyo73uRPk8PmM2A3w",
    "date": "2025-09-09",
    "seconds": 604,
-   "views": 16255381,
-   "likes": 4043,
+   "views": 16265879,
+   "likes": 4042,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1597,13 +1757,17 @@
     {
      "d": "2026-12-31",
      "v": 16255381
+    },
+    {
+     "d": "2027-01-01",
+     "v": 16265879
     }
    ],
    "subs": 51500000,
    "sig": {
-    "age_days": 478,
-    "views_per_day": 34007,
-    "recent_per_day": null,
+    "age_days": 479,
+    "views_per_day": 33958,
+    "recent_per_day": 10498,
     "engagement": 0.0002,
     "subs": 51500000,
     "views_per_sub": 0.3
@@ -1616,8 +1780,8 @@
    "channel_id": "UCG2CL6EUjG8TVT1Tpl9nJdg",
    "date": "2026-12-17",
    "seconds": 2682,
-   "views": 15717839,
-   "likes": 23598,
+   "views": 16714558,
+   "likes": 24725,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1626,13 +1790,17 @@
     {
      "d": "2026-12-31",
      "v": 15717839
+    },
+    {
+     "d": "2027-01-01",
+     "v": 16714558
     }
    ],
    "subs": 22400000,
    "sig": {
-    "age_days": 14,
-    "views_per_day": 1122703,
-    "recent_per_day": null,
+    "age_days": 15,
+    "views_per_day": 1114304,
+    "recent_per_day": 996719,
     "engagement": 0.0015,
     "subs": 22400000,
     "views_per_sub": 0.7
@@ -1645,8 +1813,8 @@
    "channel_id": "UCPLY6yqMevx19do-LopQVIQ",
    "date": "2025-08-21",
    "seconds": 189,
-   "views": 13371466,
-   "likes": 13810,
+   "views": 13442367,
+   "likes": 13851,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1655,16 +1823,20 @@
     {
      "d": "2026-12-31",
      "v": 13371466
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13442367
     }
    ],
-   "subs": 17900,
+   "subs": 18000,
    "sig": {
-    "age_days": 497,
-    "views_per_day": 26904,
-    "recent_per_day": null,
+    "age_days": 498,
+    "views_per_day": 26993,
+    "recent_per_day": 70901,
     "engagement": 0.001,
-    "subs": 17900,
-    "views_per_sub": 747.0
+    "subs": 18000,
+    "views_per_sub": 746.8
    }
   },
   {
@@ -1674,8 +1846,8 @@
    "channel_id": "UCxRACbuEb7wutAAiPJ4ikHg",
    "date": "2026-05-26",
    "seconds": 978,
-   "views": 13142261,
-   "likes": 12271,
+   "views": 13216100,
+   "likes": 12312,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1684,16 +1856,20 @@
     {
      "d": "2026-12-31",
      "v": 13142261
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13216100
     }
    ],
-   "subs": 239000,
+   "subs": 240000,
    "sig": {
-    "age_days": 219,
-    "views_per_day": 60010,
-    "recent_per_day": null,
+    "age_days": 220,
+    "views_per_day": 60073,
+    "recent_per_day": 73839,
     "engagement": 0.0009,
-    "subs": 239000,
-    "views_per_sub": 55.0
+    "subs": 240000,
+    "views_per_sub": 55.1
    }
   },
   {
@@ -1703,8 +1879,8 @@
    "channel_id": "UCCUU3UgXuB9LMbvZyJKwwsg",
    "date": "2026-09-02",
    "seconds": 14,
-   "views": 12172019,
-   "likes": 57013,
+   "views": 12282038,
+   "likes": 57376,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1713,16 +1889,20 @@
     {
      "d": "2026-12-31",
      "v": 12172019
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12282038
     }
    ],
-   "subs": 173000,
+   "subs": 174000,
    "sig": {
-    "age_days": 120,
-    "views_per_day": 101433,
-    "recent_per_day": null,
+    "age_days": 121,
+    "views_per_day": 101504,
+    "recent_per_day": 110019,
     "engagement": 0.0047,
-    "subs": 173000,
-    "views_per_sub": 70.4
+    "subs": 174000,
+    "views_per_sub": 70.6
    }
   },
   {
@@ -1732,8 +1912,8 @@
    "channel_id": "UCpYye8D5fFMUPf9nSfgd4bA",
    "date": "2026-01-11",
    "seconds": 1193,
-   "views": 11893740,
-   "likes": 10619,
+   "views": 11927086,
+   "likes": 10634,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1742,13 +1922,17 @@
     {
      "d": "2026-12-31",
      "v": 11893740
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11927086
     }
    ],
    "subs": 44200000,
    "sig": {
-    "age_days": 354,
-    "views_per_day": 33598,
-    "recent_per_day": null,
+    "age_days": 355,
+    "views_per_day": 33597,
+    "recent_per_day": 33346,
     "engagement": 0.0009,
     "subs": 44200000,
     "views_per_sub": 0.3
@@ -1761,8 +1945,8 @@
    "channel_id": "UCgQ5UnBuqjjmC_BB2Z13FAA",
    "date": "2025-08-20",
    "seconds": 106,
-   "views": 10975810,
-   "likes": 8044,
+   "views": 10980972,
+   "likes": 8041,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1771,16 +1955,20 @@
     {
      "d": "2026-12-31",
      "v": 10975810
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10980972
     }
    ],
    "subs": 169000,
    "sig": {
-    "age_days": 498,
-    "views_per_day": 22040,
-    "recent_per_day": null,
+    "age_days": 499,
+    "views_per_day": 22006,
+    "recent_per_day": 5162,
     "engagement": 0.0007,
     "subs": 169000,
-    "views_per_sub": 64.9
+    "views_per_sub": 65.0
    }
   },
   {
@@ -1790,8 +1978,8 @@
    "channel_id": "UCoyGYMT0bQtitGdOLp5J1PQ",
    "date": "2026-07-25",
    "seconds": 148,
-   "views": 10558792,
-   "likes": 3860,
+   "views": 10580939,
+   "likes": 3869,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1800,16 +1988,20 @@
     {
      "d": "2026-12-31",
      "v": 10558792
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10580939
     }
    ],
-   "subs": 5600,
+   "subs": 5610,
    "sig": {
-    "age_days": 159,
-    "views_per_day": 66407,
-    "recent_per_day": null,
+    "age_days": 160,
+    "views_per_day": 66131,
+    "recent_per_day": 22147,
     "engagement": 0.0004,
-    "subs": 5600,
-    "views_per_sub": 1885.5
+    "subs": 5610,
+    "views_per_sub": 1886.1
    }
   },
   {
@@ -1819,8 +2011,8 @@
    "channel_id": "UCpYye8D5fFMUPf9nSfgd4bA",
    "date": "2025-11-26",
    "seconds": 1472,
-   "views": 8052533,
-   "likes": 9272,
+   "views": 8062927,
+   "likes": 9274,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1829,13 +2021,17 @@
     {
      "d": "2026-12-31",
      "v": 8052533
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8062927
     }
    ],
    "subs": 44200000,
    "sig": {
-    "age_days": 400,
-    "views_per_day": 20131,
-    "recent_per_day": null,
+    "age_days": 401,
+    "views_per_day": 20107,
+    "recent_per_day": 10394,
     "engagement": 0.0012,
     "subs": 44200000,
     "views_per_sub": 0.2
@@ -1848,8 +2044,8 @@
    "channel_id": "UCYKqvUMk_1H2y1BufYvtbcQ",
    "date": "2026-06-24",
    "seconds": 509,
-   "views": 6268462,
-   "likes": 7334,
+   "views": 6286393,
+   "likes": 7353,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1858,16 +2054,20 @@
     {
      "d": "2026-12-31",
      "v": 6268462
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6286393
     }
    ],
-   "subs": 40300,
+   "subs": 40500,
    "sig": {
-    "age_days": 190,
-    "views_per_day": 32992,
-    "recent_per_day": null,
+    "age_days": 191,
+    "views_per_day": 32913,
+    "recent_per_day": 17931,
     "engagement": 0.0012,
-    "subs": 40300,
-    "views_per_sub": 155.5
+    "subs": 40500,
+    "views_per_sub": 155.2
    }
   },
   {
@@ -1877,8 +2077,8 @@
    "channel_id": "UCPLY6yqMevx19do-LopQVIQ",
    "date": "2026-02-22",
    "seconds": 185,
-   "views": 4808825,
-   "likes": 2007,
+   "views": 4886689,
+   "likes": 2028,
    "comments": 0,
    "query": "preschool cartoon animals",
    "seen": "2026-12-31",
@@ -1887,16 +2087,20 @@
     {
      "d": "2026-12-31",
      "v": 4808825
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4886689
     }
    ],
-   "subs": 17900,
+   "subs": 18000,
    "sig": {
-    "age_days": 312,
-    "views_per_day": 15413,
-    "recent_per_day": null,
+    "age_days": 313,
+    "views_per_day": 15612,
+    "recent_per_day": 77864,
     "engagement": 0.0004,
-    "subs": 17900,
-    "views_per_sub": 268.6
+    "subs": 18000,
+    "views_per_sub": 271.5
    }
   },
   {
@@ -1906,8 +2110,8 @@
    "channel_id": "UCC4Uxyq9ybqwbZTfcL4huWQ",
    "date": "2025-07-10",
    "seconds": 395,
-   "views": 2577879,
-   "likes": 7349,
+   "views": 2590088,
+   "likes": 7375,
    "comments": 0,
    "query": "gentle cartoon for toddlers",
    "seen": "2026-12-31",
@@ -1916,16 +2120,20 @@
     {
      "d": "2026-12-31",
      "v": 2577879
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2590088
     }
    ],
-   "subs": 12500,
+   "subs": 12600,
    "sig": {
-    "age_days": 539,
-    "views_per_day": 4783,
-    "recent_per_day": null,
-    "engagement": 0.0029,
-    "subs": 12500,
-    "views_per_sub": 206.2
+    "age_days": 540,
+    "views_per_day": 4796,
+    "recent_per_day": 12209,
+    "engagement": 0.0028,
+    "subs": 12600,
+    "views_per_sub": 205.6
    }
   }
  ],

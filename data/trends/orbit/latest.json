@@ -1,6 +1,6 @@
 {
  "page": "orbit",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "profile": {
   "niche": "kids animation",
   "sub_niche": "3D cartoon for kids 3-10: a space crew, songs and simple science",
@@ -33,7 +33,7 @@
    "url": "https://www.instagram.com/reel/Dfz5Q8sDxdH/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "17895934500653944",
@@ -46,7 +46,7 @@
    "url": "https://www.instagram.com/reel/DgXyM7YhTa9/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "18650682778021799",
@@ -59,7 +59,7 @@
    "url": "https://www.instagram.com/reel/DezGAaFBWoX/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "18099343460539459",
@@ -72,7 +72,7 @@
    "url": "https://www.instagram.com/reel/DgIOg-vhwwO/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "18118456673030879",
@@ -85,7 +85,7 @@
    "url": "https://www.instagram.com/reel/DgKzU2whPt0/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "18200202457392918",
@@ -98,7 +98,7 @@
    "url": "https://www.instagram.com/reel/Dgc7xJlBJ4l/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "18648859054027434",
@@ -111,7 +111,7 @@
    "url": "https://www.instagram.com/reel/DgXkTjQgDxL/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "17996331930066204",
@@ -124,7 +124,7 @@
    "url": "https://www.instagram.com/reel/DgQOLoqsCm7/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "18089709914651333",
@@ -137,7 +137,7 @@
    "url": "https://www.instagram.com/reel/DgpzwayhlKu/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   {
    "id": "17914875882598915",
@@ -150,19 +150,19 @@
    "url": "https://www.instagram.com/reel/DhGJtSGs7VH/",
    "audio": null,
    "source": "business_discovery",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   }
  ],
  "formats": [
   "caption hooks of the best 10 Reels: 0 open with a question, 0 with a number, 0 speak to 'you'",
-  "pattern: Relatable daily struggle followed by an emotional reaction emoji",
-  "pattern: Question format introducing a surprising or mysterious scenario",
-  "pattern: Statement about a cherished tradition combined with a specific life context",
-  "pattern: Hyperbolic declaration about a recurring event paired with a humorous consequence",
+  "pattern: Combine a beloved character reference with a relatable daily frustration or weather condition to create immediate empathy and humor.",
+  "pattern: State a universal physical or emotional pain point directly, using short, blunt phrasing to validate the viewer's current struggle.",
+  "pattern: Present a recurring, exhausting behavioral loop or decision fatigue scenario, highlighting the absurdity of the repetition for comedic effect.",
+  "pattern: Frame a seasonal or cultural event as an emotional anchor, connecting it to family unity or specific traditions to evoke nostalgia.",
   "editing style and audio: no free API gives these - open the best Reels' links (manual)"
  ],
  "learned": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "accounts": [
    "pocoyo",
    "cocomelon",
@@ -177,37 +177,37 @@
   ],
   "why": [
    {
-    "what": "Captions frame the content as a relatable struggle or failure rather than a polished success.",
-    "why": "Viewers seek validation and shared experience; admitting a 'loss' or 'pain' (e.g., back pain, hosting stress) creates immediate empathy and lowers the barrier to engagement.",
-    "apply": "Frame space missions as 'challenging' or 'messy' moments (e.g., 'When the rocket launch goes sideways') to let parents and kids relate to the difficulty of learning, rather than just showing the perfect outcome.",
-    "kind": "emotion",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Captions use open-ended questions or suspenseful setups that imply a hidden outcome or twist.",
-    "why": "Curiosity gaps compel viewers to watch the video to resolve the uncertainty; phrases like 'found the culprit' or 'haunted house' promise a specific narrative payoff that static images cannot provide.",
-    "apply": "Use captions that pose a mystery about the science or space environment (e.g., 'What did the astronaut find in the black hole?') to drive viewers to watch the full clip for the answer.",
-    "kind": "hook",
-    "label": "AI ESTIMATE from captions + numbers"
-   },
-   {
-    "what": "Captions leverage universal, high-stress life events (holidays, family gatherings) as the primary context for the content.",
-    "why": "Tying niche content (kids animation) to broad, emotionally charged real-world events (Thanksgiving, Christmas) expands the audience beyond just parents of toddlers to anyone experiencing those seasonal stresses.",
-    "apply": "Connect space themes to seasonal or universal milestones (e.g., 'New Year's Eve countdown in space' or 'Holiday travel chaos on the moon') to tap into the same broad emotional resonance.",
+    "what": "Captions that target the adult caregiver's daily frustrations rather than the child's perspective.",
+    "why": "Parents are the primary curators of content; acknowledging their shared struggles creates immediate relatability and a desire to share.",
+    "apply": "Create captions about the chaos of teaching science to toddlers or the struggle of managing a high-energy household.",
     "kind": "topic",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Captions employ self-deprecating humor or 'parent life' tropes to signal that the content is for adults, not just children.",
-    "why": "Parents are the primary sharers of kids' content; humor that acknowledges the exhaustion or absurdity of parenting (e.g., 'infinite loop of agreeing') encourages shares within parent communities.",
-    "apply": "Include captions that acknowledge the 'parental' side of learning science (e.g., 'Explaining gravity for the 100th time') to encourage parents to share the video with other caregivers.",
+    "what": "Using open-ended questions or mysterious setups to initiate the caption.",
+    "why": "This creates an information gap that triggers curiosity, compelling the viewer to watch the video to resolve the mystery.",
+    "apply": "Start captions with a question about a strange planetary discovery or a mysterious sound on the spaceship.",
+    "kind": "hook",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Employing hyperbolic expressions of exhaustion or strong negative emotions.",
+    "why": "High-arousal emotions, such as shared frustration, are more likely to stop a scroll than generic positive sentiments.",
+    "apply": "Use captions that humorously exaggerate the 'disaster' of a failed science experiment or the 'exhaustion' of a space mission.",
     "kind": "emotion",
     "label": "AI ESTIMATE from captions + numbers"
    },
    {
-    "what": "Breakout posts frequently cluster on Mondays, suggesting a timing advantage for start-of-week content.",
-    "why": "Viewers may have higher availability or a desire for light, entertaining content at the start of the week, leading to higher initial engagement that boosts algorithmic distribution.",
-    "apply": "Prioritize scheduling high-potential, curiosity-driven space science reels for Monday mornings to capitalize on the observed traffic spike.",
+    "what": "Prioritizing specific, situational observations over generic seasonal greetings.",
+    "why": "Specificity feels authentic and personal, whereas generic messages are often perceived as promotional and ignored.",
+    "apply": "Replace general holiday wishes with a specific, funny observation about a space crew's holiday tradition.",
+    "kind": "format",
+    "label": "AI ESTIMATE from captions + numbers"
+   },
+   {
+    "what": "Scheduling high-impact, relatable content for the beginning of the work week.",
+    "why": "Viewers may be more prone to seeking relatable distractions or 'parenting solidarity' during the Monday transition back to routine.",
+    "apply": "Release the most relatable 'parent-struggle' science clips on Mondays to maximize breakout potential.",
     "kind": "timing",
     "label": "AI ESTIMATE from captions + numbers"
    }

@@ -1,10 +1,10 @@
 {
  "date": "2026-12-31",
- "refreshed": "2026-12-31",
+ "refreshed": "2027-01-01",
  "threshold": 1000000,
  "next_query": 0,
  "measured": [
-  "80 top videos (median 14,885,930); compared with 34 under 1M from the same searches",
+  "80 top videos (median 15,181,448); compared with 34 under 1M from the same searches",
   "length: median 42 s on 1M+ videos; 61 of 80 are 60 s or shorter (under 1M: median 90 s)",
   "a number in the title: 6% of 1M+ vs 32% under 1M",
   "a question in the title: 9% of 1M+ vs 3% under 1M",
@@ -68,123 +68,123 @@
     "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
     "title": "Comfort Grows Weak Roots",
     "creator": "Never Draw Back",
-    "value": 71886562
+    "value": 73243638
    },
    {
     "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
     "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
     "creator": "Blame Animation",
-    "value": 66760274
+    "value": 73202471
    },
    {
     "url": "https://www.youtube.com/watch?v=87qHBPt6mJ4",
     "title": "Don't Follow the Crowd",
     "creator": "Simply Animated",
-    "value": 66164402
+    "value": 66218789
    },
    {
     "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
     "title": "Discipline Doesn't Negotiate",
     "creator": "Simply Animated",
-    "value": 61744102
+    "value": 62016052
    },
    {
     "url": "https://www.youtube.com/watch?v=iFmr4i2EAB4",
     "title": "Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline",
     "creator": "DeepThought Animation",
-    "value": 56634982
+    "value": 56644677
    },
    {
     "url": "https://www.youtube.com/watch?v=06RKl8vjdhk",
     "title": "Same Class, Same Age, Different Destinies.😳 #motivation #inspiration #explorepage #shortsfeed",
     "creator": "EllevnX ",
-    "value": 53784099
+    "value": 53784169
    },
    {
     "url": "https://www.youtube.com/watch?v=rjou6-OISP4",
     "title": "When artists stop being relatable  #shorts #funny #animations #art #rapper",
     "creator": "vfunkerv",
-    "value": 51247575
+    "value": 51274455
    },
    {
     "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
     "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
     "creator": "Mind Frame",
-    "value": 49284881
+    "value": 49702465
    },
    {
     "url": "https://www.youtube.com/watch?v=nZH-1mOFd-8",
     "title": "I Believe in Myself with Baby DB | D Billions Kids Songs",
     "creator": "D Billions",
-    "value": 42820232
+    "value": 43425037
    },
    {
     "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
     "title": "Be Kind For No Reason",
     "creator": "MandorixEditz",
-    "value": 40949198
+    "value": 42234460
    }
   ],
   "fastest_now": [
    {
-    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
-    "title": "Every Failure Lifted Him Higher 🔥",
-    "creator": "Lafta",
-    "value": 1554653
+    "url": "https://www.youtube.com/watch?v=eO_nExzT7Vc",
+    "title": "You Can’t Turn Your Own Key #motivation #discipline",
+    "creator": "Crownd Mentality",
+    "value": 10094877
    },
    {
-    "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
-    "title": "Be Kind For No Reason",
-    "creator": "MandorixEditz",
-    "value": 1189297
+    "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
+    "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+    "creator": "Blame Animation",
+    "value": 6442197
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
+    "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
+    "creator": "Stick Figure It Out",
+    "value": 3477741
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ChfgVSCWap8",
+    "title": "Comfort Grows Weak Roots #discipline #animation #motivation",
+    "creator": "Two Paths",
+    "value": 2831264
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JcPbVZ07wL0",
+    "title": "Talent vs Hard Work 💪 Who Really Wins? #shorts",
+    "creator": "Grit in Motion",
+    "value": 1973392
    },
    {
     "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
     "title": "Everyone Was Smiling… Until One Mask Broke 🎭💔 #animation #shorts",
     "creator": "Nobody told you this",
-    "value": 1116345
+    "value": 1493808
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
+    "title": "Every Failure Lifted Him Higher 🔥",
+    "creator": "Lafta",
+    "value": 1467129
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
+    "title": "Be Kind For No Reason",
+    "creator": "MandorixEditz",
+    "value": 1237280
    },
    {
     "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
     "title": "Comfort Grows Weak Roots",
     "creator": "Never Draw Back",
-    "value": 1116240
+    "value": 1236658
    },
    {
-    "url": "https://www.youtube.com/watch?v=nZH-1mOFd-8",
-    "title": "I Believe in Myself with Baby DB | D Billions Kids Songs",
-    "creator": "D Billions",
-    "value": 485356
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=57SoAE4AjBE",
-    "title": "You Can't Turn Your Own Key 🔑",
-    "creator": "Lafta",
-    "value": 472028
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=7y8h3HoLoYI",
-    "title": "#nevergiveup #motivation #comeback #success #shorts",
-    "creator": "Red Scarf Visuals",
-    "value": 308726
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=KJgZsW-fDOQ",
-    "title": "Aarambh hai prachand|Viral teacher|Shalini Rajput|motivational#viral#viralvideo#short#video#short",
-    "creator": "Shalini Rajput Official",
-    "value": 263813
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
-    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
-    "creator": "Mind Frame",
-    "value": 226866
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=wZlbVtOumi8",
-    "title": "Who are you smiling for? #shorts #motivation #animation #stickman",
-    "creator": "Alteron",
-    "value": 186986
+    "url": "https://www.youtube.com/watch?v=E7hBszBrfJM",
+    "title": "Fake Friend vs Real Friend: Who Falls With You? #motivation #discipline #animation",
+    "creator": "Red Band Films",
+    "value": 821678
    }
   ],
   "views_per_day": [
@@ -192,61 +192,61 @@
     "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
     "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
     "creator": "Blame Animation",
-    "value": 16690068
+    "value": 14640494
    },
    {
     "url": "https://www.youtube.com/watch?v=eO_nExzT7Vc",
     "title": "You Can’t Turn Your Own Key #motivation #discipline",
     "creator": "Crownd Mentality",
-    "value": 9175295
+    "value": 9405190
    },
    {
     "url": "https://www.youtube.com/watch?v=Z7eSDKnpw8I",
     "title": "Comfort Grows Weak Roots",
     "creator": "Never Draw Back",
-    "value": 7987396
+    "value": 7324364
    },
    {
     "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
     "title": "Everyone Was Smiling… Until One Mask Broke 🎭💔 #animation #shorts",
     "creator": "Nobody told you this",
-    "value": 7182293
+    "value": 6297122
    },
    {
     "url": "https://www.youtube.com/watch?v=87qHBPt6mJ4",
     "title": "Don't Follow the Crowd",
     "creator": "Simply Animated",
-    "value": 5513700
+    "value": 5093753
    },
    {
     "url": "https://www.youtube.com/watch?v=8d3aBCnrRLQ",
     "title": "Be Kind For No Reason",
     "creator": "MandorixEditz",
-    "value": 5118650
+    "value": 4692718
    },
    {
     "url": "https://www.youtube.com/watch?v=vwNZPPng43s",
     "title": "They All Walked Over Him #motivation #mindset #boundaries #selfrespect #selfimprovement #shorts",
     "creator": "Unbent Animated",
-    "value": 4656961
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ChfgVSCWap8",
-    "title": "Comfort Grows Weak Roots #discipline #animation #motivation",
-    "creator": "Two Paths",
-    "value": 4212286
+    "value": 4100996
    },
    {
     "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
     "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
     "creator": "Stick Figure It Out",
-    "value": 4025116
+    "value": 3915641
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ChfgVSCWap8",
+    "title": "Comfort Grows Weak Roots #discipline #animation #motivation",
+    "creator": "Two Paths",
+    "value": 3751945
    },
    {
     "url": "https://www.youtube.com/watch?v=kuUzUU8bfqc",
     "title": "He Swore He'd Never Be Like His Dad. Then He Saw His Shadow.",
     "creator": "SilentFrames",
-    "value": 3800216
+    "value": 3302505
    }
   ],
   "engagement": [
@@ -254,13 +254,13 @@
     "url": "https://www.youtube.com/watch?v=Io1ZL0rc2Ac",
     "title": "Brawl Stars x @ElectricCallboy - HYPERCHARGED (Damian Official Music Video)",
     "creator": "Brawl Stars",
-    "value": 0.1612
+    "value": 0.1611
    },
    {
     "url": "https://www.youtube.com/watch?v=F8zqVO8UqTM",
     "title": "[Animation] I’ll Start Tomorrow...",
     "creator": "SkyeWei",
-    "value": 0.0764
+    "value": 0.0763
    },
    {
     "url": "https://www.youtube.com/watch?v=gJctVD_oMx4",
@@ -316,61 +316,61 @@
     "url": "https://www.youtube.com/watch?v=QO5hi2CY7hA",
     "title": "Done is better than perfect. #shorts",
     "creator": "Two Within",
-    "value": 3659.9
+    "value": 3671.4
    },
    {
     "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
     "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
     "creator": "Stick Figure It Out",
-    "value": 2477.0
+    "value": 2552.6
    },
    {
     "url": "https://www.youtube.com/watch?v=vwNZPPng43s",
     "title": "They All Walked Over Him #motivation #mindset #boundaries #selfrespect #selfimprovement #shorts",
     "creator": "Unbent Animated",
-    "value": 2432.7
+    "value": 2430.2
    },
    {
     "url": "https://www.youtube.com/watch?v=A5bmUijGxFU",
     "title": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
     "creator": "SmartMind Studio",
-    "value": 2395.2
+    "value": 2401.5
    },
    {
     "url": "https://www.youtube.com/watch?v=WW1e8kfe15s",
     "title": "lessons most people learn too late. 🔥",
     "creator": "Stix Story",
-    "value": 2165.3
+    "value": 2165.4
    },
    {
     "url": "https://www.youtube.com/watch?v=_cLMKQbcNd4",
     "title": "Talent vs Obsession: Who Forges the Unbreakable Sword? ⚔️ #discipline #obsession #motivation",
     "creator": "DisciplineAnimation",
-    "value": 1900.6
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
-    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
-    "creator": "Mind Frame",
-    "value": 1825.4
+    "value": 1910.3
    },
    {
     "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
     "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
     "creator": "Blame Animation",
-    "value": 1785.0
+    "value": 1839.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 1807.4
    },
    {
     "url": "https://www.youtube.com/watch?v=Hkh2dDCDxiQ",
     "title": "He Saved Everyone. Nobody Saved Him #motivation #shorts",
     "creator": "Wisdom Verse",
-    "value": 1631.1
+    "value": 1627.4
    },
    {
     "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
     "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
     "creator": "Dozen Sticks",
-    "value": 1508.8
+    "value": 1512.5
    }
   ],
   "small_creators": [
@@ -378,61 +378,61 @@
     "url": "https://www.youtube.com/watch?v=QO5hi2CY7hA",
     "title": "Done is better than perfect. #shorts",
     "creator": "Two Within",
-    "value": 3659.9
+    "value": 3671.4
    },
    {
     "url": "https://www.youtube.com/watch?v=Ak7q4oNF28Y",
     "title": "Everyone Waits for Rain. You Shouldn't! #motivation #discipline",
     "creator": "Stick Figure It Out",
-    "value": 2477.0
+    "value": 2552.6
    },
    {
     "url": "https://www.youtube.com/watch?v=vwNZPPng43s",
     "title": "They All Walked Over Him #motivation #mindset #boundaries #selfrespect #selfimprovement #shorts",
     "creator": "Unbent Animated",
-    "value": 2432.7
+    "value": 2430.2
    },
    {
     "url": "https://www.youtube.com/watch?v=A5bmUijGxFU",
     "title": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
     "creator": "SmartMind Studio",
-    "value": 2395.2
+    "value": 2401.5
    },
    {
     "url": "https://www.youtube.com/watch?v=WW1e8kfe15s",
     "title": "lessons most people learn too late. 🔥",
     "creator": "Stix Story",
-    "value": 2165.3
+    "value": 2165.4
    },
    {
     "url": "https://www.youtube.com/watch?v=_cLMKQbcNd4",
     "title": "Talent vs Obsession: Who Forges the Unbreakable Sword? ⚔️ #discipline #obsession #motivation",
     "creator": "DisciplineAnimation",
-    "value": 1900.6
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
-    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
-    "creator": "Mind Frame",
-    "value": 1825.4
+    "value": 1910.3
    },
    {
     "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
     "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
     "creator": "Blame Animation",
-    "value": 1785.0
+    "value": 1839.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "creator": "Mind Frame",
+    "value": 1807.4
    },
    {
     "url": "https://www.youtube.com/watch?v=Hkh2dDCDxiQ",
     "title": "He Saved Everyone. Nobody Saved Him #motivation #shorts",
     "creator": "Wisdom Verse",
-    "value": 1631.1
+    "value": 1627.4
    },
    {
     "url": "https://www.youtube.com/watch?v=WH3ogPbPT4E",
     "title": "What If You Were the Only One Who Looked Up #shorts #motivation",
     "creator": "Dozen Sticks",
-    "value": 1508.8
+    "value": 1512.5
    }
   ]
  },
@@ -444,9 +444,9 @@
    "channel_id": "UCL_wW0SR8VFmaTkq3-xUdwQ",
    "date": "2026-12-22",
    "seconds": 51,
-   "views": 71886562,
-   "likes": 751602,
-   "comments": 1320,
+   "views": 73243638,
+   "likes": 763104,
+   "comments": 1355,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -457,16 +457,20 @@
     {
      "d": "2026-12-31",
      "v": 71886562
+    },
+    {
+     "d": "2027-01-01",
+     "v": 73243638
     }
    ],
-   "subs": 58900,
+   "subs": 60400,
    "sig": {
-    "age_days": 9,
-    "views_per_day": 7987396,
-    "recent_per_day": 1116240,
-    "engagement": 0.0105,
-    "subs": 58900,
-    "views_per_sub": 1220.5
+    "age_days": 10,
+    "views_per_day": 7324364,
+    "recent_per_day": 1236658,
+    "engagement": 0.0104,
+    "subs": 60400,
+    "views_per_sub": 1212.6
    }
   },
   {
@@ -476,9 +480,9 @@
    "channel_id": "UCMGOZsGk6klbmgGQNv_tCbg",
    "date": "2026-12-27",
    "seconds": 41,
-   "views": 66760274,
-   "likes": 553044,
-   "comments": 3254,
+   "views": 73202471,
+   "likes": 591780,
+   "comments": 3458,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/_gygRLgkpIQ/hqdefault.jpg",
@@ -486,16 +490,20 @@
     {
      "d": "2026-12-31",
      "v": 66760274
+    },
+    {
+     "d": "2027-01-01",
+     "v": 73202471
     }
    ],
-   "subs": 37400,
+   "subs": 39800,
    "sig": {
-    "age_days": 4,
-    "views_per_day": 16690068,
-    "recent_per_day": null,
-    "engagement": 0.0083,
-    "subs": 37400,
-    "views_per_sub": 1785.0
+    "age_days": 5,
+    "views_per_day": 14640494,
+    "recent_per_day": 6442197,
+    "engagement": 0.0081,
+    "subs": 39800,
+    "views_per_sub": 1839.3
    }
   },
   {
@@ -505,9 +513,9 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-19",
    "seconds": 43,
-   "views": 66164402,
-   "likes": 625484,
-   "comments": 3355,
+   "views": 66218789,
+   "likes": 625997,
+   "comments": 3354,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/87qHBPt6mJ4/hqdefault.jpg",
@@ -515,16 +523,20 @@
     {
      "d": "2026-12-31",
      "v": 66164402
+    },
+    {
+     "d": "2027-01-01",
+     "v": 66218789
     }
    ],
-   "subs": 707000,
+   "subs": 711000,
    "sig": {
-    "age_days": 12,
-    "views_per_day": 5513700,
-    "recent_per_day": null,
+    "age_days": 13,
+    "views_per_day": 5093753,
+    "recent_per_day": 54387,
     "engagement": 0.0095,
-    "subs": 707000,
-    "views_per_sub": 93.6
+    "subs": 711000,
+    "views_per_sub": 93.1
    }
   },
   {
@@ -534,9 +546,9 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-08",
    "seconds": 37,
-   "views": 61744102,
-   "likes": 905527,
-   "comments": 10098,
+   "views": 62016052,
+   "likes": 907331,
+   "comments": 10110,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -547,16 +559,20 @@
     {
      "d": "2026-12-31",
      "v": 61744102
+    },
+    {
+     "d": "2027-01-01",
+     "v": 62016052
     }
    ],
-   "subs": 707000,
+   "subs": 711000,
    "sig": {
-    "age_days": 23,
-    "views_per_day": 2684526,
-    "recent_per_day": 126978,
+    "age_days": 24,
+    "views_per_day": 2584002,
+    "recent_per_day": 199464,
     "engagement": 0.0148,
-    "subs": 707000,
-    "views_per_sub": 87.3
+    "subs": 711000,
+    "views_per_sub": 87.2
    },
    "thumb": "https://i.ytimg.com/vi/i5G0qYx9_kY/hqdefault.jpg"
   },
@@ -567,8 +583,8 @@
    "channel_id": "UC7BEmuXZn_Y3GHzdfhVP_7Q",
    "date": "2026-12-13",
    "seconds": 36,
-   "views": 56634982,
-   "likes": 342772,
+   "views": 56644677,
+   "likes": 342808,
    "comments": 2621,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
@@ -580,16 +596,20 @@
     {
      "d": "2026-12-31",
      "v": 56634982
+    },
+    {
+     "d": "2027-01-01",
+     "v": 56644677
     }
    ],
-   "subs": 65600,
+   "subs": 65700,
    "sig": {
-    "age_days": 18,
-    "views_per_day": 3146388,
-    "recent_per_day": 7761,
+    "age_days": 19,
+    "views_per_day": 2981299,
+    "recent_per_day": 8728,
     "engagement": 0.0061,
-    "subs": 65600,
-    "views_per_sub": 863.3
+    "subs": 65700,
+    "views_per_sub": 862.2
    },
    "thumb": "https://i.ytimg.com/vi/iFmr4i2EAB4/hqdefault.jpg"
   },
@@ -600,7 +620,7 @@
    "channel_id": "UCH9vhJgNz6hA-OJO_vRaWsw",
    "date": "2025-07-04",
    "seconds": 5,
-   "views": 53784099,
+   "views": 53784169,
    "likes": 0,
    "comments": 2686,
    "query": "motivational animation short",
@@ -613,13 +633,17 @@
     {
      "d": "2026-12-31",
      "v": 53784099
+    },
+    {
+     "d": "2027-01-01",
+     "v": 53784169
     }
    ],
    "subs": 49200,
    "sig": {
-    "age_days": 545,
-    "views_per_day": 98686,
-    "recent_per_day": 72,
+    "age_days": 546,
+    "views_per_day": 98506,
+    "recent_per_day": 71,
     "engagement": 0.0,
     "subs": 49200,
     "views_per_sub": 1093.2
@@ -632,9 +656,9 @@
    "channel_id": "UCJYbKCSTv0Z14UDqNjLLYyw",
    "date": "2025-03-08",
    "seconds": 36,
-   "views": 51247575,
-   "likes": 1488969,
-   "comments": 8098,
+   "views": 51274455,
+   "likes": 1489513,
+   "comments": 8103,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -645,16 +669,20 @@
     {
      "d": "2026-12-31",
      "v": 51247575
+    },
+    {
+     "d": "2027-01-01",
+     "v": 51274455
     }
    ],
    "subs": 405000,
    "sig": {
-    "age_days": 663,
-    "views_per_day": 77296,
-    "recent_per_day": 23264,
+    "age_days": 664,
+    "views_per_day": 77221,
+    "recent_per_day": 25072,
     "engagement": 0.0292,
     "subs": 405000,
-    "views_per_sub": 126.5
+    "views_per_sub": 126.6
    }
   },
   {
@@ -664,9 +692,9 @@
    "channel_id": "UCdjvVX9jsjAe0NzoNiN2frA",
    "date": "2026-12-13",
    "seconds": 22,
-   "views": 49284881,
-   "likes": 282293,
-   "comments": 2608,
+   "views": 49702465,
+   "likes": 284820,
+   "comments": 2641,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -677,16 +705,20 @@
     {
      "d": "2026-12-31",
      "v": 49284881
+    },
+    {
+     "d": "2027-01-01",
+     "v": 49702465
     }
    ],
-   "subs": 27000,
+   "subs": 27500,
    "sig": {
-    "age_days": 18,
-    "views_per_day": 2738049,
-    "recent_per_day": 226866,
+    "age_days": 19,
+    "views_per_day": 2615919,
+    "recent_per_day": 322225,
     "engagement": 0.0058,
-    "subs": 27000,
-    "views_per_sub": 1825.4
+    "subs": 27500,
+    "views_per_sub": 1807.4
    }
   },
   {
@@ -696,8 +728,8 @@
    "channel_id": "UCi3onjs7UU2Z64i3RrVci-Q",
    "date": "2026-10-17",
    "seconds": 189,
-   "views": 42820232,
-   "likes": 21090,
+   "views": 43425037,
+   "likes": 21283,
    "comments": 0,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -709,13 +741,17 @@
     {
      "d": "2026-12-31",
      "v": 42820232
+    },
+    {
+     "d": "2027-01-01",
+     "v": 43425037
     }
    ],
    "subs": 37900000,
    "sig": {
-    "age_days": 75,
-    "views_per_day": 570936,
-    "recent_per_day": 485356,
+    "age_days": 76,
+    "views_per_day": 571382,
+    "recent_per_day": 545080,
     "engagement": 0.0005,
     "subs": 37900000,
     "views_per_sub": 1.1
@@ -728,9 +764,9 @@
    "channel_id": "UCtleKsw6xHW6Qy1eeTiG1Cg",
    "date": "2026-12-23",
    "seconds": 58,
-   "views": 40949198,
-   "likes": 934561,
-   "comments": 14628,
+   "views": 42234460,
+   "likes": 956143,
+   "comments": 14999,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -741,16 +777,20 @@
     {
      "d": "2026-12-31",
      "v": 40949198
+    },
+    {
+     "d": "2027-01-01",
+     "v": 42234460
     }
    ],
-   "subs": 209000,
+   "subs": 215000,
    "sig": {
-    "age_days": 8,
-    "views_per_day": 5118650,
-    "recent_per_day": 1189297,
-    "engagement": 0.0232,
-    "subs": 209000,
-    "views_per_sub": 195.9
+    "age_days": 9,
+    "views_per_day": 4692718,
+    "recent_per_day": 1237280,
+    "engagement": 0.023,
+    "subs": 215000,
+    "views_per_sub": 196.4
    }
   },
   {
@@ -760,8 +800,8 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-08-04",
    "seconds": 34,
-   "views": 38604070,
-   "likes": 433185,
+   "views": 38607958,
+   "likes": 433232,
    "comments": 1352,
    "query": "minimalist motivation short film",
    "seen": "2026-12-31",
@@ -773,16 +813,20 @@
     {
      "d": "2026-12-31",
      "v": 38604070
+    },
+    {
+     "d": "2027-01-01",
+     "v": 38607958
     }
    ],
-   "subs": 707000,
+   "subs": 711000,
    "sig": {
-    "age_days": 149,
-    "views_per_day": 259088,
-    "recent_per_day": 3084,
+    "age_days": 150,
+    "views_per_day": 257386,
+    "recent_per_day": 3486,
     "engagement": 0.0113,
-    "subs": 707000,
-    "views_per_sub": 54.6
+    "subs": 711000,
+    "views_per_sub": 54.3
    },
    "thumb": "https://i.ytimg.com/vi/jL9-mTsGsJE/hqdefault.jpg"
   },
@@ -793,9 +837,9 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-10",
    "seconds": 50,
-   "views": 37004761,
-   "likes": 526712,
-   "comments": 15524,
+   "views": 37150811,
+   "likes": 527745,
+   "comments": 15512,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -806,47 +850,22 @@
     {
      "d": "2026-12-31",
      "v": 37004761
+    },
+    {
+     "d": "2027-01-01",
+     "v": 37150811
     }
    ],
-   "subs": 154000,
+   "subs": 155000,
    "sig": {
-    "age_days": 51,
-    "views_per_day": 725584,
-    "recent_per_day": 62093,
-    "engagement": 0.0147,
-    "subs": 154000,
-    "views_per_sub": 240.3
+    "age_days": 52,
+    "views_per_day": 714439,
+    "recent_per_day": 104072,
+    "engagement": 0.0146,
+    "subs": 155000,
+    "views_per_sub": 239.7
    },
    "thumb": "https://i.ytimg.com/vi/MBghiGJ6Gso/hqdefault.jpg"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=E7hBszBrfJM",
-   "title": "Fake Friend vs Real Friend: Who Falls With You? #motivation #discipline #animation",
-   "creator": "Red Band Films",
-   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
-   "date": "2026-12-18",
-   "seconds": 47,
-   "views": 35779917,
-   "likes": 630002,
-   "comments": 3784,
-   "query": "discipline motivation animation",
-   "seen": "2026-12-31",
-   "thumb": "https://i.ytimg.com/vi/E7hBszBrfJM/hqdefault.jpg",
-   "snaps": [
-    {
-     "d": "2026-12-31",
-     "v": 35779917
-    }
-   ],
-   "subs": 160000,
-   "sig": {
-    "age_days": 13,
-    "views_per_day": 2752301,
-    "recent_per_day": null,
-    "engagement": 0.0177,
-    "subs": 160000,
-    "views_per_sub": 223.6
-   }
   },
   {
    "url": "https://www.youtube.com/watch?v=dww6P70I2f8",
@@ -855,9 +874,9 @@
    "channel_id": "UC4s28Km3knZMwJqdNePEBTA",
    "date": "2026-12-26",
    "seconds": 60,
-   "views": 35911463,
-   "likes": 378406,
-   "comments": 1159,
+   "views": 37782733,
+   "likes": 395456,
+   "comments": 1218,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -868,16 +887,53 @@
     {
      "d": "2026-12-31",
      "v": 35911463
+    },
+    {
+     "d": "2027-01-01",
+     "v": 37782733
     }
    ],
-   "subs": 67700,
+   "subs": 70900,
    "sig": {
-    "age_days": 5,
-    "views_per_day": 7182293,
-    "recent_per_day": 1116345,
-    "engagement": 0.0106,
-    "subs": 67700,
-    "views_per_sub": 530.4
+    "age_days": 6,
+    "views_per_day": 6297122,
+    "recent_per_day": 1493808,
+    "engagement": 0.0105,
+    "subs": 70900,
+    "views_per_sub": 532.9
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=E7hBszBrfJM",
+   "title": "Fake Friend vs Real Friend: Who Falls With You? #motivation #discipline #animation",
+   "creator": "Red Band Films",
+   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
+   "date": "2026-12-18",
+   "seconds": 47,
+   "views": 36601595,
+   "likes": 638562,
+   "comments": 3851,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/E7hBszBrfJM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 35779917
+    },
+    {
+     "d": "2027-01-01",
+     "v": 36601595
+    }
+   ],
+   "subs": 162000,
+   "sig": {
+    "age_days": 14,
+    "views_per_day": 2614400,
+    "recent_per_day": 821678,
+    "engagement": 0.0176,
+    "subs": 162000,
+    "views_per_sub": 225.9
    }
   },
   {
@@ -887,9 +943,9 @@
    "channel_id": "UCjGsNUDu2BaALSJAPwEfA5g",
    "date": "2026-12-24",
    "seconds": 37,
-   "views": 32598728,
-   "likes": 180531,
-   "comments": 789,
+   "views": 32807966,
+   "likes": 181003,
+   "comments": 792,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/vwNZPPng43s/hqdefault.jpg",
@@ -897,16 +953,20 @@
     {
      "d": "2026-12-31",
      "v": 32598728
+    },
+    {
+     "d": "2027-01-01",
+     "v": 32807966
     }
    ],
-   "subs": 13400,
+   "subs": 13500,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 4656961,
-    "recent_per_day": null,
-    "engagement": 0.0056,
-    "subs": 13400,
-    "views_per_sub": 2432.7
+    "age_days": 8,
+    "views_per_day": 4100996,
+    "recent_per_day": 209238,
+    "engagement": 0.0055,
+    "subs": 13500,
+    "views_per_sub": 2430.2
    }
   },
   {
@@ -916,8 +976,8 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-10-24",
    "seconds": 34,
-   "views": 31450490,
-   "likes": 274287,
+   "views": 31453729,
+   "likes": 274314,
    "comments": 485,
    "query": "motivational animation short",
    "seen": "2026-12-28",
@@ -929,16 +989,20 @@
     {
      "d": "2026-12-31",
      "v": 31450490
+    },
+    {
+     "d": "2027-01-01",
+     "v": 31453729
     }
    ],
-   "subs": 707000,
+   "subs": 711000,
    "sig": {
-    "age_days": 68,
-    "views_per_day": 462507,
-    "recent_per_day": 2535,
+    "age_days": 69,
+    "views_per_day": 455851,
+    "recent_per_day": 2887,
     "engagement": 0.0087,
-    "subs": 707000,
-    "views_per_sub": 44.5
+    "subs": 711000,
+    "views_per_sub": 44.2
    }
   },
   {
@@ -948,9 +1012,9 @@
    "channel_id": "UCmXpXR0zU07wz9m6RIBVZxg",
    "date": "2026-12-02",
    "seconds": 36,
-   "views": 31006963,
-   "likes": 300004,
-   "comments": 3450,
+   "views": 31012697,
+   "likes": 300050,
+   "comments": 3439,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -961,16 +1025,20 @@
     {
      "d": "2026-12-31",
      "v": 31006963
+    },
+    {
+     "d": "2027-01-01",
+     "v": 31012697
     }
    ],
-   "subs": 72300,
+   "subs": 73100,
    "sig": {
-    "age_days": 29,
-    "views_per_day": 1069206,
-    "recent_per_day": 3755,
+    "age_days": 30,
+    "views_per_day": 1033757,
+    "recent_per_day": 4744,
     "engagement": 0.0098,
-    "subs": 72300,
-    "views_per_sub": 428.9
+    "subs": 73100,
+    "views_per_sub": 424.3
    },
    "thumb": "https://i.ytimg.com/vi/oKhoUx_J-KQ/hqdefault.jpg"
   },
@@ -981,9 +1049,9 @@
    "channel_id": "UCpDLRr3dtEHOc-vTzlj62mg",
    "date": "2026-12-28",
    "seconds": 47,
-   "views": 27525885,
-   "likes": 132511,
-   "comments": 119,
+   "views": 37620762,
+   "likes": 170077,
+   "comments": 143,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/eO_nExzT7Vc/hqdefault.jpg",
@@ -991,16 +1059,20 @@
     {
      "d": "2026-12-31",
      "v": 27525885
+    },
+    {
+     "d": "2027-01-01",
+     "v": 37620762
     }
    ],
-   "subs": 24000,
+   "subs": 28500,
    "sig": {
-    "age_days": 3,
-    "views_per_day": 9175295,
-    "recent_per_day": null,
-    "engagement": 0.0048,
-    "subs": 24000,
-    "views_per_sub": 1146.9
+    "age_days": 4,
+    "views_per_day": 9405190,
+    "recent_per_day": 10094877,
+    "engagement": 0.0045,
+    "subs": 28500,
+    "views_per_sub": 1320.0
    }
   },
   {
@@ -1010,9 +1082,9 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-15",
    "seconds": 32,
-   "views": 26929948,
-   "likes": 391379,
-   "comments": 15918,
+   "views": 26945384,
+   "likes": 391467,
+   "comments": 15906,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -1023,16 +1095,20 @@
     {
      "d": "2026-12-31",
      "v": 26929948
+    },
+    {
+     "d": "2027-01-01",
+     "v": 26945384
     }
    ],
-   "subs": 154000,
+   "subs": 155000,
    "sig": {
-    "age_days": 46,
-    "views_per_day": 585434,
-    "recent_per_day": 13489,
+    "age_days": 47,
+    "views_per_day": 573306,
+    "recent_per_day": 14462,
     "engagement": 0.0151,
-    "subs": 154000,
-    "views_per_sub": 174.9
+    "subs": 155000,
+    "views_per_sub": 173.8
    },
    "thumb": "https://i.ytimg.com/vi/bcJZ7HANeNY/hqdefault.jpg"
   },
@@ -1043,9 +1119,9 @@
    "channel_id": "UCNT91goU-DeQ7Cj5pFxFu6w",
    "date": "2026-12-22",
    "seconds": 47,
-   "views": 26723115,
-   "likes": 190196,
-   "comments": 903,
+   "views": 27224260,
+   "likes": 193550,
+   "comments": 914,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -1056,16 +1132,20 @@
     {
      "d": "2026-12-31",
      "v": 26723115
+    },
+    {
+     "d": "2027-01-01",
+     "v": 27224260
     }
    ],
-   "subs": 43300,
+   "subs": 43900,
    "sig": {
-    "age_days": 9,
-    "views_per_day": 2969235,
-    "recent_per_day": 186986,
-    "engagement": 0.0072,
-    "subs": 43300,
-    "views_per_sub": 617.2
+    "age_days": 10,
+    "views_per_day": 2722426,
+    "recent_per_day": 344066,
+    "engagement": 0.0071,
+    "subs": 43900,
+    "views_per_sub": 620.1
    }
   },
   {
@@ -1075,9 +1155,9 @@
    "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
    "date": "2026-11-21",
    "seconds": 42,
-   "views": 25731636,
-   "likes": 207533,
-   "comments": 2285,
+   "views": 25822484,
+   "likes": 207844,
+   "comments": 2284,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/tgkHk6v7u6Y/hqdefault.jpg",
@@ -1085,16 +1165,20 @@
     {
      "d": "2026-12-31",
      "v": 25731636
+    },
+    {
+     "d": "2027-01-01",
+     "v": 25822484
     }
    ],
-   "subs": 160000,
+   "subs": 162000,
    "sig": {
-    "age_days": 40,
-    "views_per_day": 643291,
-    "recent_per_day": null,
-    "engagement": 0.0082,
-    "subs": 160000,
-    "views_per_sub": 160.8
+    "age_days": 41,
+    "views_per_day": 629817,
+    "recent_per_day": 90848,
+    "engagement": 0.0081,
+    "subs": 162000,
+    "views_per_sub": 159.4
    }
   },
   {
@@ -1104,9 +1188,9 @@
    "channel_id": "UC4I1GgLxTdZdYp6ZMZOxI0g",
    "date": "2026-05-06",
    "seconds": 32,
-   "views": 22416671,
-   "likes": 240342,
-   "comments": 1152,
+   "views": 22416711,
+   "likes": 240332,
+   "comments": 1151,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/JQSQZERMlrk/hqdefault.jpg",
@@ -1114,13 +1198,17 @@
     {
      "d": "2026-12-31",
      "v": 22416671
+    },
+    {
+     "d": "2027-01-01",
+     "v": 22416711
     }
    ],
    "subs": 47600,
    "sig": {
-    "age_days": 239,
-    "views_per_day": 93794,
-    "recent_per_day": null,
+    "age_days": 240,
+    "views_per_day": 93403,
+    "recent_per_day": 40,
     "engagement": 0.0108,
     "subs": 47600,
     "views_per_sub": 470.9
@@ -1133,9 +1221,9 @@
    "channel_id": "UClAGMt7guAFHHGIVCUin_ew",
    "date": "2025-09-12",
    "seconds": 14,
-   "views": 20851998,
-   "likes": 412295,
-   "comments": 2775,
+   "views": 20866104,
+   "likes": 412485,
+   "comments": 2776,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -1146,16 +1234,20 @@
     {
      "d": "2026-12-31",
      "v": 20851998
+    },
+    {
+     "d": "2027-01-01",
+     "v": 20866104
     }
    ],
    "subs": 219000,
    "sig": {
-    "age_days": 475,
-    "views_per_day": 43899,
-    "recent_per_day": 9709,
+    "age_days": 476,
+    "views_per_day": 43836,
+    "recent_per_day": 11908,
     "engagement": 0.0199,
     "subs": 219000,
-    "views_per_sub": 95.2
+    "views_per_sub": 95.3
    }
   },
   {
@@ -1165,9 +1257,9 @@
    "channel_id": "UCm_AWqeDII1YwXwldGDfNSw",
    "date": "2026-12-17",
    "seconds": 37,
-   "views": 20617637,
-   "likes": 129728,
-   "comments": 711,
+   "views": 20852064,
+   "likes": 130838,
+   "comments": 714,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/4CtfvWWdB7E/hqdefault.jpg",
@@ -1175,16 +1267,20 @@
     {
      "d": "2026-12-31",
      "v": 20617637
+    },
+    {
+     "d": "2027-01-01",
+     "v": 20852064
     }
    ],
-   "subs": 17100,
+   "subs": 17200,
    "sig": {
-    "age_days": 14,
-    "views_per_day": 1472688,
-    "recent_per_day": null,
+    "age_days": 15,
+    "views_per_day": 1390138,
+    "recent_per_day": 234427,
     "engagement": 0.0063,
-    "subs": 17100,
-    "views_per_sub": 1205.7
+    "subs": 17200,
+    "views_per_sub": 1212.3
    }
   },
   {
@@ -1194,8 +1290,8 @@
    "channel_id": "UC_qM1cdfoJBou0W2Q-rs2jg",
    "date": "2025-08-02",
    "seconds": 60,
-   "views": 20493487,
-   "likes": 407953,
+   "views": 20497228,
+   "likes": 408000,
    "comments": 2088,
    "query": "motivational animation short",
    "seen": "2026-12-28",
@@ -1207,13 +1303,17 @@
     {
      "d": "2026-12-31",
      "v": 20493487
+    },
+    {
+     "d": "2027-01-01",
+     "v": 20497228
     }
    ],
    "subs": 5580000,
    "sig": {
-    "age_days": 516,
-    "views_per_day": 39716,
-    "recent_per_day": 2762,
+    "age_days": 517,
+    "views_per_day": 39646,
+    "recent_per_day": 3252,
     "engagement": 0.02,
     "subs": 5580000,
     "views_per_sub": 3.7
@@ -1226,9 +1326,9 @@
    "channel_id": "UCooVYzDxdwTtGYAkcPmOgOw",
    "date": "2026-04-16",
    "seconds": 186,
-   "views": 20448465,
-   "likes": 3112154,
-   "comments": 184894,
+   "views": 20462030,
+   "likes": 3112027,
+   "comments": 184867,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -1239,14 +1339,18 @@
     {
      "d": "2026-12-31",
      "v": 20448465
+    },
+    {
+     "d": "2027-01-01",
+     "v": 20462030
     }
    ],
    "subs": 26800000,
    "sig": {
-    "age_days": 259,
-    "views_per_day": 78952,
-    "recent_per_day": 8661,
-    "engagement": 0.1612,
+    "age_days": 260,
+    "views_per_day": 78700,
+    "recent_per_day": 11113,
+    "engagement": 0.1611,
     "subs": 26800000,
     "views_per_sub": 0.8
    }
@@ -1258,9 +1362,9 @@
    "channel_id": "UCUtdRqy8kepkjTjvD2MQ08g",
    "date": "2026-12-21",
    "seconds": 44,
-   "views": 20170238,
-   "likes": 166297,
-   "comments": 824,
+   "views": 20294530,
+   "likes": 166967,
+   "comments": 826,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -1271,16 +1375,20 @@
     {
      "d": "2026-12-31",
      "v": 20170238
+    },
+    {
+     "d": "2027-01-01",
+     "v": 20294530
     }
    ],
-   "subs": 27600,
+   "subs": 27700,
    "sig": {
-    "age_days": 10,
-    "views_per_day": 2017024,
-    "recent_per_day": 118886,
+    "age_days": 11,
+    "views_per_day": 1844957,
+    "recent_per_day": 121589,
     "engagement": 0.0083,
-    "subs": 27600,
-    "views_per_sub": 730.8
+    "subs": 27700,
+    "views_per_sub": 732.7
    }
   },
   {
@@ -1290,9 +1398,9 @@
    "channel_id": "UC3vW_aywhflXvE2Gss_VsEQ",
    "date": "2026-12-05",
    "seconds": 55,
-   "views": 19832981,
+   "views": 19860184,
    "likes": 0,
-   "comments": 1453,
+   "comments": 1454,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -1303,16 +1411,20 @@
     {
      "d": "2026-12-31",
      "v": 19832981
+    },
+    {
+     "d": "2027-01-01",
+     "v": 19860184
     }
    ],
    "subs": 108000,
    "sig": {
-    "age_days": 26,
-    "views_per_day": 762807,
-    "recent_per_day": 25689,
+    "age_days": 27,
+    "views_per_day": 735562,
+    "recent_per_day": 26446,
     "engagement": 0.0001,
     "subs": 108000,
-    "views_per_sub": 183.6
+    "views_per_sub": 183.9
    }
   },
   {
@@ -1322,9 +1434,9 @@
    "channel_id": "UCC5A4y6hmjRhQyGAJLFmunA",
    "date": "2026-12-26",
    "seconds": 46,
-   "views": 19001079,
-   "likes": 179009,
-   "comments": 801,
+   "views": 19815030,
+   "likes": 185537,
+   "comments": 823,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/kuUzUU8bfqc/hqdefault.jpg",
@@ -1332,16 +1444,20 @@
     {
      "d": "2026-12-31",
      "v": 19001079
+    },
+    {
+     "d": "2027-01-01",
+     "v": 19815030
     }
    ],
-   "subs": 130000,
+   "subs": 141000,
    "sig": {
-    "age_days": 5,
-    "views_per_day": 3800216,
-    "recent_per_day": null,
-    "engagement": 0.0095,
-    "subs": 130000,
-    "views_per_sub": 146.2
+    "age_days": 6,
+    "views_per_day": 3302505,
+    "recent_per_day": 813951,
+    "engagement": 0.0094,
+    "subs": 141000,
+    "views_per_sub": 140.5
    }
   },
   {
@@ -1351,9 +1467,9 @@
    "channel_id": "UC8m9fY_UuKj0khJt60ucm7Q",
    "date": "2025-09-29",
    "seconds": 30,
-   "views": 18419734,
-   "likes": 561646,
-   "comments": 5767,
+   "views": 18425505,
+   "likes": 561761,
+   "comments": 5763,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -1364,16 +1480,20 @@
     {
      "d": "2026-12-31",
      "v": 18419734
+    },
+    {
+     "d": "2027-01-01",
+     "v": 18425505
     }
    ],
    "subs": 76300,
    "sig": {
-    "age_days": 458,
-    "views_per_day": 40218,
-    "recent_per_day": 3741,
+    "age_days": 459,
+    "views_per_day": 40143,
+    "recent_per_day": 4756,
     "engagement": 0.0308,
     "subs": 76300,
-    "views_per_sub": 241.4
+    "views_per_sub": 241.5
    }
   },
   {
@@ -1383,9 +1503,9 @@
    "channel_id": "UC8sxJJ9XlyesaiPmKJA1L4g",
    "date": "2026-12-24",
    "seconds": 38,
-   "views": 17939859,
-   "likes": 298961,
-   "comments": 1942,
+   "views": 17966325,
+   "likes": 299167,
+   "comments": 1945,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -1396,45 +1516,20 @@
     {
      "d": "2026-12-31",
      "v": 17939859
-    }
-   ],
-   "subs": 21400,
-   "sig": {
-    "age_days": 7,
-    "views_per_day": 2562837,
-    "recent_per_day": 54169,
-    "engagement": 0.0168,
-    "subs": 21400,
-    "views_per_sub": 838.3
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=2Z4zImrreL8",
-   "title": "A Boss Rides. A Leader Pulls. 💎 #motivation #discipline #animation",
-   "creator": "Red Band Films",
-   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
-   "date": "2026-12-06",
-   "seconds": 14,
-   "views": 17692700,
-   "likes": 58996,
-   "comments": 284,
-   "query": "discipline motivation animation",
-   "seen": "2026-12-31",
-   "thumb": "https://i.ytimg.com/vi/2Z4zImrreL8/hqdefault.jpg",
-   "snaps": [
+    },
     {
-     "d": "2026-12-31",
-     "v": 17692700
+     "d": "2027-01-01",
+     "v": 17966325
     }
    ],
-   "subs": 160000,
+   "subs": 21500,
    "sig": {
-    "age_days": 25,
-    "views_per_day": 707708,
-    "recent_per_day": null,
-    "engagement": 0.0034,
-    "subs": 160000,
-    "views_per_sub": 110.6
+    "age_days": 8,
+    "views_per_day": 2245791,
+    "recent_per_day": 40318,
+    "engagement": 0.0168,
+    "subs": 21500,
+    "views_per_sub": 835.6
    }
   },
   {
@@ -1444,9 +1539,9 @@
    "channel_id": "UCakZfXo-I41ai4Bnl_LaCtw",
    "date": "2026-12-04",
    "seconds": 109,
-   "views": 17813017,
-   "likes": 681750,
-   "comments": 13062,
+   "views": 17867498,
+   "likes": 683427,
+   "comments": 13063,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -1457,16 +1552,53 @@
     {
      "d": "2026-12-31",
      "v": 17813017
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17867498
     }
    ],
-   "subs": 297000,
+   "subs": 298000,
    "sig": {
-    "age_days": 27,
-    "views_per_day": 659741,
-    "recent_per_day": 126205,
+    "age_days": 28,
+    "views_per_day": 638125,
+    "recent_per_day": 90343,
     "engagement": 0.039,
-    "subs": 297000,
+    "subs": 298000,
     "views_per_sub": 60.0
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2Z4zImrreL8",
+   "title": "A Boss Rides. A Leader Pulls. 💎 #motivation #discipline #animation",
+   "creator": "Red Band Films",
+   "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
+   "date": "2026-12-06",
+   "seconds": 14,
+   "views": 17798609,
+   "likes": 59247,
+   "comments": 284,
+   "query": "discipline motivation animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/2Z4zImrreL8/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 17692700
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17798609
+    }
+   ],
+   "subs": 162000,
+   "sig": {
+    "age_days": 26,
+    "views_per_day": 684562,
+    "recent_per_day": 105909,
+    "engagement": 0.0033,
+    "subs": 162000,
+    "views_per_sub": 109.9
    }
   },
   {
@@ -1476,8 +1608,8 @@
    "channel_id": "UC_wK8zj78gneQpv_wKtdxsA",
    "date": "2025-10-18",
    "seconds": 58,
-   "views": 16235099,
-   "likes": 299346,
+   "views": 16253985,
+   "likes": 299502,
    "comments": 598,
    "query": "minimalist motivation short film",
    "seen": "2026-12-31",
@@ -1486,13 +1618,17 @@
     {
      "d": "2026-12-31",
      "v": 16235099
+    },
+    {
+     "d": "2027-01-01",
+     "v": 16253985
     }
    ],
    "subs": 1750000,
    "sig": {
-    "age_days": 439,
-    "views_per_day": 36982,
-    "recent_per_day": null,
+    "age_days": 440,
+    "views_per_day": 36941,
+    "recent_per_day": 18886,
     "engagement": 0.0185,
     "subs": 1750000,
     "views_per_sub": 9.3
@@ -1505,9 +1641,9 @@
    "channel_id": "UC80VcwWDczkcdtNCnbMkTRA",
    "date": "2026-11-06",
    "seconds": 14,
-   "views": 16210227,
-   "likes": 172489,
-   "comments": 1511,
+   "views": 16212060,
+   "likes": 172494,
+   "comments": 1508,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -1518,16 +1654,20 @@
     {
      "d": "2026-12-31",
      "v": 16210227
+    },
+    {
+     "d": "2027-01-01",
+     "v": 16212060
     }
    ],
-   "subs": 70800,
+   "subs": 70900,
    "sig": {
-    "age_days": 55,
-    "views_per_day": 294731,
-    "recent_per_day": 1518,
+    "age_days": 56,
+    "views_per_day": 289501,
+    "recent_per_day": 1676,
     "engagement": 0.0107,
-    "subs": 70800,
-    "views_per_sub": 229.0
+    "subs": 70900,
+    "views_per_sub": 228.7
    }
   },
   {
@@ -1537,9 +1677,9 @@
    "channel_id": "UCIe5mH1P9uIoqnPYBAl4HAA",
    "date": "2026-12-27",
    "seconds": 59,
-   "views": 16100462,
-   "likes": 53732,
-   "comments": 58,
+   "views": 19578203,
+   "likes": 62957,
+   "comments": 61,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/Ak7q4oNF28Y/hqdefault.jpg",
@@ -1547,16 +1687,20 @@
     {
      "d": "2026-12-31",
      "v": 16100462
+    },
+    {
+     "d": "2027-01-01",
+     "v": 19578203
     }
    ],
-   "subs": 6500,
+   "subs": 7670,
    "sig": {
-    "age_days": 4,
-    "views_per_day": 4025116,
-    "recent_per_day": null,
-    "engagement": 0.0033,
-    "subs": 6500,
-    "views_per_sub": 2477.0
+    "age_days": 5,
+    "views_per_day": 3915641,
+    "recent_per_day": 3477741,
+    "engagement": 0.0032,
+    "subs": 7670,
+    "views_per_sub": 2552.6
    }
   },
   {
@@ -1566,9 +1710,9 @@
    "channel_id": "UCss1HdV4LelR3oVzp-l6tzw",
    "date": "2025-11-21",
    "seconds": 786,
-   "views": 15877710,
-   "likes": 151489,
-   "comments": 3317,
+   "views": 15973987,
+   "likes": 151623,
+   "comments": 3318,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -1579,16 +1723,20 @@
     {
      "d": "2026-12-31",
      "v": 15877710
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15973987
     }
    ],
    "subs": 31800,
    "sig": {
-    "age_days": 405,
-    "views_per_day": 39204,
-    "recent_per_day": 64353,
+    "age_days": 406,
+    "views_per_day": 39345,
+    "recent_per_day": 80315,
     "engagement": 0.0097,
     "subs": 31800,
-    "views_per_sub": 499.3
+    "views_per_sub": 502.3
    }
   },
   {
@@ -1598,8 +1746,8 @@
    "channel_id": "UClAGMt7guAFHHGIVCUin_ew",
    "date": "2025-09-26",
    "seconds": 14,
-   "views": 15731306,
-   "likes": 338768,
+   "views": 15732427,
+   "likes": 338764,
    "comments": 2870,
    "query": "self improvement animation",
    "seen": "2026-12-31",
@@ -1608,13 +1756,17 @@
     {
      "d": "2026-12-31",
      "v": 15731306
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15732427
     }
    ],
    "subs": 219000,
    "sig": {
-    "age_days": 461,
-    "views_per_day": 34124,
-    "recent_per_day": null,
+    "age_days": 462,
+    "views_per_day": 34053,
+    "recent_per_day": 1121,
     "engagement": 0.0217,
     "subs": 219000,
     "views_per_sub": 71.8
@@ -1627,9 +1779,9 @@
    "channel_id": "UC12JKGoRvWWY1vz-3pCdKZQ",
    "date": "2026-12-03",
    "seconds": 20,
-   "views": 15139080,
-   "likes": 54588,
-   "comments": 389,
+   "views": 15302337,
+   "likes": 54828,
+   "comments": 388,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/IeByfuUX1dg/hqdefault.jpg",
@@ -1637,16 +1789,20 @@
     {
      "d": "2026-12-31",
      "v": 15139080
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15302337
     }
    ],
-   "subs": 160000,
+   "subs": 162000,
    "sig": {
-    "age_days": 28,
-    "views_per_day": 540681,
-    "recent_per_day": null,
+    "age_days": 29,
+    "views_per_day": 527667,
+    "recent_per_day": 163257,
     "engagement": 0.0036,
-    "subs": 160000,
-    "views_per_sub": 94.6
+    "subs": 162000,
+    "views_per_sub": 94.5
    }
   },
   {
@@ -1656,9 +1812,9 @@
    "channel_id": "UCMKdyq9EClsea-Uzgbpp1LA",
    "date": "2026-11-16",
    "seconds": 45,
-   "views": 15056167,
-   "likes": 172191,
-   "comments": 2218,
+   "views": 15060558,
+   "likes": 172241,
+   "comments": 2220,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -1669,18 +1825,58 @@
     {
      "d": "2026-12-31",
      "v": 15056167
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15060558
     }
    ],
-   "subs": 31500,
+   "subs": 31900,
    "sig": {
-    "age_days": 45,
-    "views_per_day": 334581,
-    "recent_per_day": 3055,
+    "age_days": 46,
+    "views_per_day": 327403,
+    "recent_per_day": 3723,
     "engagement": 0.0116,
-    "subs": 31500,
-    "views_per_sub": 478.0
+    "subs": 31900,
+    "views_per_sub": 472.1
    },
    "thumb": "https://i.ytimg.com/vi/xBqCZDzFmog/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
+   "title": "Every Failure Lifted Him Higher 🔥",
+   "creator": "Lafta",
+   "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
+   "date": "2026-12-25",
+   "seconds": 61,
+   "views": 16095299,
+   "likes": 136264,
+   "comments": 301,
+   "query": "stick figure motivation animation",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 13161041
+    },
+    {
+     "d": "2026-12-31",
+     "v": 14715694
+    },
+    {
+     "d": "2027-01-01",
+     "v": 16095299
+    }
+   ],
+   "subs": 63300,
+   "sig": {
+    "age_days": 7,
+    "views_per_day": 2299328,
+    "recent_per_day": 1467129,
+    "engagement": 0.0085,
+    "subs": 63300,
+    "views_per_sub": 254.3
+   }
   },
   {
    "url": "https://www.youtube.com/watch?v=PLfveHG66m8",
@@ -1689,9 +1885,9 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-13",
    "seconds": 42,
-   "views": 14381087,
-   "likes": 168906,
-   "comments": 1212,
+   "views": 14481534,
+   "likes": 169829,
+   "comments": 1219,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -1702,16 +1898,20 @@
     {
      "d": "2026-12-31",
      "v": 14381087
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14481534
     }
    ],
-   "subs": 707000,
+   "subs": 711000,
    "sig": {
-    "age_days": 18,
-    "views_per_day": 798949,
-    "recent_per_day": 103478,
+    "age_days": 19,
+    "views_per_day": 762186,
+    "recent_per_day": 101962,
     "engagement": 0.0118,
-    "subs": 707000,
-    "views_per_sub": 20.3
+    "subs": 711000,
+    "views_per_sub": 20.4
    },
    "thumb": "https://i.ytimg.com/vi/PLfveHG66m8/hqdefault.jpg"
   },
@@ -1722,9 +1922,9 @@
    "channel_id": "UCQS7hQPXKmFokIHCVFpUDJA",
    "date": "2026-10-31",
    "seconds": 26,
-   "views": 14294467,
-   "likes": 120980,
-   "comments": 760,
+   "views": 14299054,
+   "likes": 121017,
+   "comments": 762,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -1735,16 +1935,20 @@
     {
      "d": "2026-12-31",
      "v": 14294467
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14299054
     }
    ],
-   "subs": 43700,
+   "subs": 44500,
    "sig": {
-    "age_days": 61,
-    "views_per_day": 234336,
-    "recent_per_day": 5691,
+    "age_days": 62,
+    "views_per_day": 230630,
+    "recent_per_day": 5139,
     "engagement": 0.0085,
-    "subs": 43700,
-    "views_per_sub": 327.1
+    "subs": 44500,
+    "views_per_sub": 321.3
    }
   },
   {
@@ -1754,9 +1958,9 @@
    "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
    "date": "2026-12-24",
    "seconds": 63,
-   "views": 14255939,
-   "likes": 122964,
-   "comments": 298,
+   "views": 14563626,
+   "likes": 125691,
+   "comments": 311,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -1767,16 +1971,20 @@
     {
      "d": "2026-12-31",
      "v": 14255939
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14563626
     }
    ],
-   "subs": 59600,
+   "subs": 63300,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 2036563,
-    "recent_per_day": 472028,
-    "engagement": 0.0086,
-    "subs": 59600,
-    "views_per_sub": 239.2
+    "age_days": 8,
+    "views_per_day": 1820453,
+    "recent_per_day": 389858,
+    "engagement": 0.0087,
+    "subs": 63300,
+    "views_per_sub": 230.1
    },
    "thumb": "https://i.ytimg.com/vi/57SoAE4AjBE/hqdefault.jpg"
   },
@@ -1787,9 +1995,9 @@
    "channel_id": "UCAqQL3q6EY8P2rU_y6T0jzw",
    "date": "2026-12-24",
    "seconds": 35,
-   "views": 13665002,
-   "likes": 74141,
-   "comments": 200,
+   "views": 13964210,
+   "likes": 75298,
+   "comments": 203,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/_cLMKQbcNd4/hqdefault.jpg",
@@ -1797,16 +2005,20 @@
     {
      "d": "2026-12-31",
      "v": 13665002
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13964210
     }
    ],
-   "subs": 7190,
+   "subs": 7310,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 1952143,
-    "recent_per_day": null,
+    "age_days": 8,
+    "views_per_day": 1745526,
+    "recent_per_day": 299208,
     "engagement": 0.0054,
-    "subs": 7190,
-    "views_per_sub": 1900.6
+    "subs": 7310,
+    "views_per_sub": 1910.3
    }
   },
   {
@@ -1816,9 +2028,9 @@
    "channel_id": "UC-4VtHunDnsLx8oIkkph2yg",
    "date": "2026-12-25",
    "seconds": 38,
-   "views": 13547145,
-   "likes": 158095,
-   "comments": 475,
+   "views": 14158361,
+   "likes": 165372,
+   "comments": 510,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/YF8AG2EvlTw/hqdefault.jpg",
@@ -1826,16 +2038,20 @@
     {
      "d": "2026-12-31",
      "v": 13547145
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14158361
     }
    ],
-   "subs": 21900,
+   "subs": 22600,
    "sig": {
-    "age_days": 6,
-    "views_per_day": 2257858,
-    "recent_per_day": null,
+    "age_days": 7,
+    "views_per_day": 2022623,
+    "recent_per_day": 611216,
     "engagement": 0.0117,
-    "subs": 21900,
-    "views_per_sub": 618.6
+    "subs": 22600,
+    "views_per_sub": 626.5
    }
   },
   {
@@ -1845,9 +2061,9 @@
    "channel_id": "UChvEI38kri-KFHrASEuPwBg",
    "date": "2026-12-13",
    "seconds": 39,
-   "views": 13435661,
-   "likes": 121855,
-   "comments": 1121,
+   "views": 13480468,
+   "likes": 122300,
+   "comments": 1123,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/XvbceS2TMWs/hqdefault.jpg",
@@ -1855,16 +2071,20 @@
     {
      "d": "2026-12-31",
      "v": 13435661
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13480468
     }
    ],
-   "subs": 9870,
+   "subs": 9880,
    "sig": {
-    "age_days": 18,
-    "views_per_day": 746426,
-    "recent_per_day": null,
+    "age_days": 19,
+    "views_per_day": 709498,
+    "recent_per_day": 44807,
     "engagement": 0.0092,
-    "subs": 9870,
-    "views_per_sub": 1361.3
+    "subs": 9880,
+    "views_per_sub": 1364.4
    }
   },
   {
@@ -1874,8 +2094,8 @@
    "channel_id": "UCAOtE1V7Ots4DjM8JLlrYgg",
    "date": "2025-09-26",
    "seconds": 7279,
-   "views": 13275435,
-   "likes": 14907,
+   "views": 13284510,
+   "likes": 14910,
    "comments": 0,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -1887,13 +2107,17 @@
     {
      "d": "2026-12-31",
      "v": 13275435
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13284510
     }
    ],
    "subs": 45300000,
    "sig": {
-    "age_days": 461,
-    "views_per_day": 28797,
-    "recent_per_day": 6203,
+    "age_days": 462,
+    "views_per_day": 28754,
+    "recent_per_day": 7639,
     "engagement": 0.0011,
     "subs": 45300000,
     "views_per_sub": 0.3
@@ -1906,9 +2130,9 @@
    "channel_id": "UCk0NIyT3T9Puh9jC6tEgDbQ",
    "date": "2025-09-02",
    "seconds": 19,
-   "views": 13241327,
-   "likes": 384770,
-   "comments": 8549,
+   "views": 13242958,
+   "likes": 384788,
+   "comments": 8547,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -1919,48 +2143,20 @@
     {
      "d": "2026-12-31",
      "v": 13241327
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13242958
     }
    ],
    "subs": 443000,
    "sig": {
-    "age_days": 485,
-    "views_per_day": 27302,
-    "recent_per_day": 1400,
+    "age_days": 486,
+    "views_per_day": 27249,
+    "recent_per_day": 1516,
     "engagement": 0.0297,
     "subs": 443000,
     "views_per_sub": 29.9
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=XVIINomUzU8",
-   "title": "Every Failure Lifted Him Higher 🔥",
-   "creator": "Lafta",
-   "channel_id": "UCrW6jk7EetfKbwHofqJq2uw",
-   "date": "2026-12-25",
-   "seconds": 61,
-   "views": 14715694,
-   "likes": 126120,
-   "comments": 250,
-   "query": "stick figure motivation animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 13161041
-    },
-    {
-     "d": "2026-12-31",
-     "v": 14715694
-    }
-   ],
-   "subs": 59600,
-   "sig": {
-    "age_days": 6,
-    "views_per_day": 2452616,
-    "recent_per_day": 1554653,
-    "engagement": 0.0086,
-    "subs": 59600,
-    "views_per_sub": 246.9
    }
   },
   {
@@ -1970,8 +2166,8 @@
    "channel_id": "UCvyhFIvRjESBZ-DEyGrzsYg",
    "date": "2026-09-06",
    "seconds": 280,
-   "views": 13093629,
-   "likes": 20465,
+   "views": 13186319,
+   "likes": 20579,
    "comments": 0,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -1983,77 +2179,20 @@
     {
      "d": "2026-12-31",
      "v": 13093629
-    }
-   ],
-   "subs": 33500,
-   "sig": {
-    "age_days": 116,
-    "views_per_day": 112876,
-    "recent_per_day": 66256,
-    "engagement": 0.0016,
-    "subs": 33500,
-    "views_per_sub": 390.9
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=SM4QObhG7yw",
-   "title": "You fell. now get up. #motivation #obsession #humanity #stickman #discipline #foryou#inspiration",
-   "creator": "True Frames",
-   "channel_id": "UC4PNRquA4lpoG0vBrUsPyFw",
-   "date": "2026-12-27",
-   "seconds": 61,
-   "views": 12610602,
-   "likes": 0,
-   "comments": 307,
-   "query": "discipline motivation animation",
-   "seen": "2026-12-31",
-   "thumb": "https://i.ytimg.com/vi/SM4QObhG7yw/hqdefault.jpg",
-   "snaps": [
-    {
-     "d": "2026-12-31",
-     "v": 12610602
-    }
-   ],
-   "subs": 19100,
-   "sig": {
-    "age_days": 4,
-    "views_per_day": 3152650,
-    "recent_per_day": null,
-    "engagement": 0.0,
-    "subs": 19100,
-    "views_per_sub": 660.2
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gOFdeyq2BTM",
-   "title": "He Wasn't Better. He Just Started Again.",
-   "creator": "MindFrame Animation ",
-   "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
-   "date": "2026-12-19",
-   "seconds": 35,
-   "views": 12616315,
-   "likes": 94344,
-   "comments": 720,
-   "query": "stick figure motivation animation",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 12551134
     },
     {
-     "d": "2026-12-31",
-     "v": 12616315
+     "d": "2027-01-01",
+     "v": 13186319
     }
    ],
-   "subs": 154000,
+   "subs": 33700,
    "sig": {
-    "age_days": 12,
-    "views_per_day": 1051360,
-    "recent_per_day": 65181,
-    "engagement": 0.0075,
-    "subs": 154000,
-    "views_per_sub": 81.9
+    "age_days": 117,
+    "views_per_day": 112704,
+    "recent_per_day": 79473,
+    "engagement": 0.0016,
+    "subs": 33700,
+    "views_per_sub": 391.3
    }
   },
   {
@@ -2063,9 +2202,9 @@
    "channel_id": "UCQeKU3-SyI5gioUe-3KO-0w",
    "date": "2026-12-16",
    "seconds": 40,
-   "views": 12713492,
-   "likes": 133517,
-   "comments": 1018,
+   "views": 13016549,
+   "likes": 136515,
+   "comments": 1042,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -2076,45 +2215,89 @@
     {
      "d": "2026-12-31",
      "v": 12713492
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13016549
     }
    ],
-   "subs": 707000,
+   "subs": 711000,
    "sig": {
-    "age_days": 15,
-    "views_per_day": 847566,
-    "recent_per_day": 186801,
+    "age_days": 16,
+    "views_per_day": 813534,
+    "recent_per_day": 244929,
     "engagement": 0.0106,
-    "subs": 707000,
-    "views_per_sub": 18.0
+    "subs": 711000,
+    "views_per_sub": 18.3
    }
   },
   {
-   "url": "https://www.youtube.com/watch?v=rxV-41MMmsM",
-   "title": "You don’t need to be perfect — just be consistent.#motivation #mindset #selfimprovement",
-   "creator": "The Mind Power",
-   "channel_id": "UCYkbyRFCrtkgo6T7T13QP_g",
-   "date": "2025-10-27",
-   "seconds": 15,
-   "views": 12498864,
-   "likes": 91267,
-   "comments": 1725,
-   "query": "self improvement animation",
+   "url": "https://www.youtube.com/watch?v=gOFdeyq2BTM",
+   "title": "He Wasn't Better. He Just Started Again.",
+   "creator": "MindFrame Animation ",
+   "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
+   "date": "2026-12-19",
+   "seconds": 35,
+   "views": 12654211,
+   "likes": 94556,
+   "comments": 721,
+   "query": "stick figure motivation animation",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12551134
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12616315
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12654211
+    }
+   ],
+   "subs": 155000,
+   "sig": {
+    "age_days": 13,
+    "views_per_day": 973401,
+    "recent_per_day": 51538,
+    "engagement": 0.0075,
+    "subs": 155000,
+    "views_per_sub": 81.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SM4QObhG7yw",
+   "title": "You fell. now get up. #motivation #obsession #humanity #stickman #discipline #foryou#inspiration",
+   "creator": "True Frames",
+   "channel_id": "UC4PNRquA4lpoG0vBrUsPyFw",
+   "date": "2026-12-27",
+   "seconds": 61,
+   "views": 12865320,
+   "likes": 0,
+   "comments": 310,
+   "query": "discipline motivation animation",
    "seen": "2026-12-31",
-   "thumb": "https://i.ytimg.com/vi/rxV-41MMmsM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/SM4QObhG7yw/hqdefault.jpg",
    "snaps": [
     {
      "d": "2026-12-31",
-     "v": 12498864
+     "v": 12610602
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12865320
     }
    ],
-   "subs": 9420,
+   "subs": 22300,
    "sig": {
-    "age_days": 430,
-    "views_per_day": 29067,
-    "recent_per_day": null,
-    "engagement": 0.0074,
-    "subs": 9420,
-    "views_per_sub": 1326.8
+    "age_days": 5,
+    "views_per_day": 2573064,
+    "recent_per_day": 254718,
+    "engagement": 0.0,
+    "subs": 22300,
+    "views_per_sub": 576.9
    }
   },
   {
@@ -2124,8 +2307,8 @@
    "channel_id": "UC8oNm70OiXXs5g6tZk3m2jg",
    "date": "2026-12-23",
    "seconds": 37,
-   "views": 12516960,
-   "likes": 51618,
+   "views": 12739856,
+   "likes": 52242,
    "comments": 185,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -2137,16 +2320,89 @@
     {
      "d": "2026-12-31",
      "v": 12516960
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12739856
     }
    ],
-   "subs": 3420,
+   "subs": 3470,
    "sig": {
-    "age_days": 8,
-    "views_per_day": 1564620,
-    "recent_per_day": 108358,
+    "age_days": 9,
+    "views_per_day": 1415540,
+    "recent_per_day": 165627,
     "engagement": 0.0041,
-    "subs": 3420,
-    "views_per_sub": 3659.9
+    "subs": 3470,
+    "views_per_sub": 3671.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rxV-41MMmsM",
+   "title": "You don’t need to be perfect — just be consistent.#motivation #mindset #selfimprovement",
+   "creator": "The Mind Power",
+   "channel_id": "UCYkbyRFCrtkgo6T7T13QP_g",
+   "date": "2025-10-27",
+   "seconds": 15,
+   "views": 12502036,
+   "likes": 91287,
+   "comments": 1724,
+   "query": "self improvement animation",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/rxV-41MMmsM/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 12498864
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12502036
+    }
+   ],
+   "subs": 9420,
+   "sig": {
+    "age_days": 431,
+    "views_per_day": 29007,
+    "recent_per_day": 3172,
+    "engagement": 0.0074,
+    "subs": 9420,
+    "views_per_sub": 1327.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KJgZsW-fDOQ",
+   "title": "Aarambh hai prachand|Viral teacher|Shalini Rajput|motivational#viral#viralvideo#short#video#short",
+   "creator": "Shalini Rajput Official",
+   "channel_id": "UCJ70wprIz3KCmz5bSyz-GxA",
+   "date": "2026-11-18",
+   "seconds": 62,
+   "views": 12752109,
+   "likes": 312977,
+   "comments": 2776,
+   "query": "motivational animation short",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 12062205
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12326018
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12752109
+    }
+   ],
+   "subs": 925000,
+   "sig": {
+    "age_days": 44,
+    "views_per_day": 289821,
+    "recent_per_day": 344952,
+    "engagement": 0.0248,
+    "subs": 925000,
+    "views_per_sub": 13.8
    }
   },
   {
@@ -2156,7 +2412,7 @@
    "channel_id": "UCzrp2MsFNzcRBc5Iy_tQ2Gw",
    "date": "2025-03-11",
    "seconds": 8,
-   "views": 12315743,
+   "views": 12316468,
    "likes": 0,
    "comments": 1116,
    "query": "motivational animation short",
@@ -2169,48 +2425,20 @@
     {
      "d": "2026-12-31",
      "v": 12315743
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12316468
     }
    ],
    "subs": 114000,
    "sig": {
-    "age_days": 660,
-    "views_per_day": 18660,
-    "recent_per_day": 515,
+    "age_days": 661,
+    "views_per_day": 18633,
+    "recent_per_day": 620,
     "engagement": 0.0001,
     "subs": 114000,
     "views_per_sub": 108.0
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=KJgZsW-fDOQ",
-   "title": "Aarambh hai prachand|Viral teacher|Shalini Rajput|motivational#viral#viralvideo#short#video#short",
-   "creator": "Shalini Rajput Official",
-   "channel_id": "UCJ70wprIz3KCmz5bSyz-GxA",
-   "date": "2026-11-18",
-   "seconds": 62,
-   "views": 12326018,
-   "likes": 304700,
-   "comments": 2720,
-   "query": "motivational animation short",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 12062205
-    },
-    {
-     "d": "2026-12-31",
-     "v": 12326018
-    }
-   ],
-   "subs": 919000,
-   "sig": {
-    "age_days": 43,
-    "views_per_day": 286652,
-    "recent_per_day": 263813,
-    "engagement": 0.0249,
-    "subs": 919000,
-    "views_per_sub": 13.4
    }
   },
   {
@@ -2220,7 +2448,7 @@
    "channel_id": "UC1ZOGjRy8X7ZSP-BHHNxwFg",
    "date": "2026-12-23",
    "seconds": 58,
-   "views": 11994921,
+   "views": 12085043,
    "likes": 0,
    "comments": 127,
    "query": "stick figure motivation animation",
@@ -2233,16 +2461,20 @@
     {
      "d": "2026-12-31",
      "v": 11994921
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12085043
     }
    ],
-   "subs": 7950,
+   "subs": 7990,
    "sig": {
-    "age_days": 8,
-    "views_per_day": 1499365,
-    "recent_per_day": 61683,
+    "age_days": 9,
+    "views_per_day": 1342783,
+    "recent_per_day": 75902,
     "engagement": 0.0,
-    "subs": 7950,
-    "views_per_sub": 1508.8
+    "subs": 7990,
+    "views_per_sub": 1512.5
    }
   },
   {
@@ -2252,9 +2484,9 @@
    "channel_id": "UC8Wuq1IOdd6lvOJ5FrgoqoQ",
    "date": "2026-12-23",
    "seconds": 38,
-   "views": 10420429,
-   "likes": 209403,
-   "comments": 2435,
+   "views": 10537239,
+   "likes": 210540,
+   "comments": 2452,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -2265,16 +2497,20 @@
     {
      "d": "2026-12-31",
      "v": 10420429
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10537239
     }
    ],
-   "subs": 118000,
+   "subs": 124000,
    "sig": {
-    "age_days": 8,
-    "views_per_day": 1302554,
-    "recent_per_day": 89388,
-    "engagement": 0.0203,
-    "subs": 118000,
-    "views_per_sub": 88.3
+    "age_days": 9,
+    "views_per_day": 1170804,
+    "recent_per_day": 103099,
+    "engagement": 0.0202,
+    "subs": 124000,
+    "views_per_sub": 85.0
    }
   },
   {
@@ -2284,9 +2520,9 @@
    "channel_id": "UCsOav-uzO3ENpoft3VnDIeQ",
    "date": "2026-03-29",
    "seconds": 265,
-   "views": 9984974,
-   "likes": 747806,
-   "comments": 15424,
+   "views": 9999416,
+   "likes": 748022,
+   "comments": 15429,
    "query": "motivational animation short",
    "seen": "2026-12-28",
    "snaps": [
@@ -2297,14 +2533,18 @@
     {
      "d": "2026-12-31",
      "v": 9984974
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9999416
     }
    ],
    "subs": 1150000,
    "sig": {
-    "age_days": 277,
-    "views_per_day": 36047,
-    "recent_per_day": 12538,
-    "engagement": 0.0764,
+    "age_days": 278,
+    "views_per_day": 35969,
+    "recent_per_day": 13490,
+    "engagement": 0.0763,
     "subs": 1150000,
     "views_per_sub": 8.7
    }
@@ -2316,8 +2556,8 @@
    "channel_id": "UC1kuPkP0SvBKzt2LADuzSfw",
    "date": "2026-12-25",
    "seconds": 61,
-   "views": 9649989,
-   "likes": 74595,
+   "views": 9683473,
+   "likes": 74773,
    "comments": 253,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -2329,16 +2569,20 @@
     {
      "d": "2026-12-31",
      "v": 9649989
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9683473
     }
    ],
-   "subs": 17800,
+   "subs": 18100,
    "sig": {
-    "age_days": 6,
-    "views_per_day": 1608332,
-    "recent_per_day": 39629,
-    "engagement": 0.0078,
-    "subs": 17800,
-    "views_per_sub": 542.1
+    "age_days": 7,
+    "views_per_day": 1383353,
+    "recent_per_day": 36556,
+    "engagement": 0.0077,
+    "subs": 18100,
+    "views_per_sub": 535.0
    }
   },
   {
@@ -2348,8 +2592,8 @@
    "channel_id": "UCRebdHSR0v4fLqEz9PkbIAw",
    "date": "2026-12-23",
    "seconds": 40,
-   "views": 9532711,
-   "likes": 35699,
+   "views": 9581812,
+   "likes": 35774,
    "comments": 34,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -2361,16 +2605,20 @@
     {
      "d": "2026-12-31",
      "v": 9532711
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9581812
     }
    ],
-   "subs": 3980,
+   "subs": 3990,
    "sig": {
-    "age_days": 8,
-    "views_per_day": 1191589,
-    "recent_per_day": 31605,
+    "age_days": 9,
+    "views_per_day": 1064646,
+    "recent_per_day": 40353,
     "engagement": 0.0037,
-    "subs": 3980,
-    "views_per_sub": 2395.2
+    "subs": 3990,
+    "views_per_sub": 2401.5
    }
   },
   {
@@ -2380,7 +2628,7 @@
    "channel_id": "UCTAelqAgoraAuJEPT2BCiAQ",
    "date": "2026-12-10",
    "seconds": 31,
-   "views": 9289054,
+   "views": 9289526,
    "likes": 44234,
    "comments": 86,
    "query": "stick figure motivation animation",
@@ -2393,16 +2641,20 @@
     {
      "d": "2026-12-31",
      "v": 9289054
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9289526
     }
    ],
    "subs": 4290,
    "sig": {
-    "age_days": 21,
-    "views_per_day": 442336,
-    "recent_per_day": 365,
+    "age_days": 22,
+    "views_per_day": 422251,
+    "recent_per_day": 418,
     "engagement": 0.0048,
     "subs": 4290,
-    "views_per_sub": 2165.3
+    "views_per_sub": 2165.4
    }
   },
   {
@@ -2412,8 +2664,8 @@
    "channel_id": "UCFKmmZI53tGtO9GBOg3aTcQ",
    "date": "2026-12-24",
    "seconds": 34,
-   "views": 9281007,
-   "likes": 38551,
+   "views": 9292627,
+   "likes": 38566,
    "comments": 73,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -2425,16 +2677,20 @@
     {
      "d": "2026-12-31",
      "v": 9281007
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9292627
     }
    ],
-   "subs": 5690,
+   "subs": 5710,
    "sig": {
-    "age_days": 7,
-    "views_per_day": 1325858,
-    "recent_per_day": 28385,
+    "age_days": 8,
+    "views_per_day": 1161578,
+    "recent_per_day": 20002,
     "engagement": 0.0042,
-    "subs": 5690,
-    "views_per_sub": 1631.1
+    "subs": 5710,
+    "views_per_sub": 1627.4
    }
   },
   {
@@ -2444,8 +2700,8 @@
    "channel_id": "UCMpR6KFywYkwlbXgzsbjGfg",
    "date": "2026-12-20",
    "seconds": 43,
-   "views": 8568634,
-   "likes": 65711,
+   "views": 8579590,
+   "likes": 65743,
    "comments": 154,
    "query": "stick figure motivation animation",
    "seen": "2026-12-28",
@@ -2457,16 +2713,20 @@
     {
      "d": "2026-12-31",
      "v": 8568634
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8579590
     }
    ],
    "subs": 10100,
    "sig": {
-    "age_days": 11,
-    "views_per_day": 778967,
-    "recent_per_day": 12754,
+    "age_days": 12,
+    "views_per_day": 714966,
+    "recent_per_day": 11855,
     "engagement": 0.0077,
     "subs": 10100,
-    "views_per_sub": 848.4
+    "views_per_sub": 849.5
    }
   },
   {
@@ -2476,9 +2736,9 @@
    "channel_id": "UCVd8EraEBnJRWH1vneR099g",
    "date": "2026-12-29",
    "seconds": 51,
-   "views": 8424572,
-   "likes": 45031,
-   "comments": 56,
+   "views": 11255836,
+   "likes": 56734,
+   "comments": 68,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/ChfgVSCWap8/hqdefault.jpg",
@@ -2486,16 +2746,20 @@
     {
      "d": "2026-12-31",
      "v": 8424572
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11255836
     }
    ],
-   "subs": 12200,
+   "subs": 15700,
    "sig": {
-    "age_days": 2,
-    "views_per_day": 4212286,
-    "recent_per_day": null,
-    "engagement": 0.0054,
-    "subs": 12200,
-    "views_per_sub": 690.5
+    "age_days": 3,
+    "views_per_day": 3751945,
+    "recent_per_day": 2831264,
+    "engagement": 0.005,
+    "subs": 15700,
+    "views_per_sub": 716.9
    }
   },
   {
@@ -2505,9 +2769,9 @@
    "channel_id": "UCUWG17RpxXBZ4avKIqPX6CQ",
    "date": "2026-09-27",
    "seconds": 159,
-   "views": 8035361,
-   "likes": 136737,
-   "comments": 3386,
+   "views": 8091100,
+   "likes": 137250,
+   "comments": 3407,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/8atK0pF4oJY/hqdefault.jpg",
@@ -2515,16 +2779,20 @@
     {
      "d": "2026-12-31",
      "v": 8035361
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8091100
     }
    ],
    "subs": 131000,
    "sig": {
-    "age_days": 95,
-    "views_per_day": 84583,
-    "recent_per_day": null,
+    "age_days": 96,
+    "views_per_day": 84282,
+    "recent_per_day": 55739,
     "engagement": 0.0174,
     "subs": 131000,
-    "views_per_sub": 61.3
+    "views_per_sub": 61.8
    }
   },
   {
@@ -2534,9 +2802,9 @@
    "channel_id": "UCn5TuJCCsQo1RtWARgoWsbw",
    "date": "2025-01-24",
    "seconds": 5063,
-   "views": 7205194,
-   "likes": 230225,
-   "comments": 4475,
+   "views": 7211020,
+   "likes": 230296,
+   "comments": 4477,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "snaps": [
@@ -2547,16 +2815,20 @@
     {
      "d": "2026-12-31",
      "v": 7205194
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7211020
     }
    ],
-   "subs": 294000,
+   "subs": 295000,
    "sig": {
-    "age_days": 706,
-    "views_per_day": 10206,
-    "recent_per_day": 5155,
+    "age_days": 707,
+    "views_per_day": 10199,
+    "recent_per_day": 5490,
     "engagement": 0.0326,
-    "subs": 294000,
-    "views_per_sub": 24.5
+    "subs": 295000,
+    "views_per_sub": 24.4
    },
    "thumb": "https://i.ytimg.com/vi/8Sm0A1IQZNY/hqdefault.jpg"
   },
@@ -2567,9 +2839,9 @@
    "channel_id": "UCwopcJUpuDGdDnyEtyfWPAg",
    "date": "2026-12-28",
    "seconds": 22,
-   "views": 7104005,
-   "likes": 31267,
-   "comments": 42,
+   "views": 9077397,
+   "likes": 38219,
+   "comments": 56,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/JcPbVZ07wL0/hqdefault.jpg",
@@ -2577,16 +2849,20 @@
     {
      "d": "2026-12-31",
      "v": 7104005
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9077397
     }
    ],
-   "subs": 8460,
+   "subs": 9570,
    "sig": {
-    "age_days": 3,
-    "views_per_day": 2368002,
-    "recent_per_day": null,
-    "engagement": 0.0044,
-    "subs": 8460,
-    "views_per_sub": 839.7
+    "age_days": 4,
+    "views_per_day": 2269349,
+    "recent_per_day": 1973392,
+    "engagement": 0.0042,
+    "subs": 9570,
+    "views_per_sub": 948.5
    }
   },
   {
@@ -2596,9 +2872,9 @@
    "channel_id": "UC4kHd77BeKOVhfJY6Wqd0xw",
    "date": "2026-11-17",
    "seconds": 46,
-   "views": 6862291,
-   "likes": 119947,
-   "comments": 2378,
+   "views": 6868194,
+   "likes": 120056,
+   "comments": 2377,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -2609,16 +2885,20 @@
     {
      "d": "2026-12-31",
      "v": 6862291
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6868194
     }
    ],
-   "subs": 154000,
+   "subs": 155000,
    "sig": {
-    "age_days": 44,
-    "views_per_day": 155961,
-    "recent_per_day": 3450,
+    "age_days": 45,
+    "views_per_day": 152627,
+    "recent_per_day": 4676,
     "engagement": 0.0178,
-    "subs": 154000,
-    "views_per_sub": 44.6
+    "subs": 155000,
+    "views_per_sub": 44.3
    }
   },
   {
@@ -2628,8 +2908,8 @@
    "channel_id": "UC6pGDc4bFGD1_36IKv3FnYg",
    "date": "2025-04-16",
    "seconds": 97,
-   "views": 6718120,
-   "likes": 70302,
+   "views": 6721451,
+   "likes": 70319,
    "comments": 1545,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -2641,15 +2921,19 @@
     {
      "d": "2026-12-31",
      "v": 6718120
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6721451
     }
    ],
-   "subs": 9610000,
+   "subs": 9620000,
    "sig": {
-    "age_days": 624,
-    "views_per_day": 10766,
-    "recent_per_day": 1882,
+    "age_days": 625,
+    "views_per_day": 10754,
+    "recent_per_day": 2606,
     "engagement": 0.0107,
-    "subs": 9610000,
+    "subs": 9620000,
     "views_per_sub": 0.7
    }
   },
@@ -2660,8 +2944,8 @@
    "channel_id": "UCR7j7XeuVljxHzoPE9rY4UQ",
    "date": "2025-03-16",
    "seconds": 9,
-   "views": 6714171,
-   "likes": 132198,
+   "views": 6714405,
+   "likes": 132199,
    "comments": 928,
    "query": "self improvement animation",
    "seen": "2026-12-31",
@@ -2670,13 +2954,17 @@
     {
      "d": "2026-12-31",
      "v": 6714171
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6714405
     }
    ],
    "subs": 6310,
    "sig": {
-    "age_days": 655,
-    "views_per_day": 10251,
-    "recent_per_day": null,
+    "age_days": 656,
+    "views_per_day": 10235,
+    "recent_per_day": 234,
     "engagement": 0.0198,
     "subs": 6310,
     "views_per_sub": 1064.1
@@ -2689,9 +2977,9 @@
    "channel_id": "UC7ogBsKt4AoJBu8bObb0QiA",
    "date": "2026-07-30",
    "seconds": 885,
-   "views": 6512636,
-   "likes": 123526,
-   "comments": 2224,
+   "views": 6589080,
+   "likes": 124410,
+   "comments": 2240,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/CkP_8bkjf1E/hqdefault.jpg",
@@ -2699,16 +2987,20 @@
     {
      "d": "2026-12-31",
      "v": 6512636
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6589080
     }
    ],
-   "subs": 258000,
+   "subs": 259000,
    "sig": {
-    "age_days": 154,
-    "views_per_day": 42290,
-    "recent_per_day": null,
-    "engagement": 0.0193,
-    "subs": 258000,
-    "views_per_sub": 25.2
+    "age_days": 155,
+    "views_per_day": 42510,
+    "recent_per_day": 76444,
+    "engagement": 0.0192,
+    "subs": 259000,
+    "views_per_sub": 25.4
    }
   },
   {
@@ -2718,9 +3010,9 @@
    "channel_id": "UCsdwGr4SXFJrDx-eVUx-UKQ",
    "date": "2026-12-26",
    "seconds": 49,
-   "views": 6316954,
-   "likes": 32610,
-   "comments": 86,
+   "views": 6847166,
+   "likes": 34864,
+   "comments": 89,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/OVvNglVKerE/hqdefault.jpg",
@@ -2728,16 +3020,20 @@
     {
      "d": "2026-12-31",
      "v": 6316954
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6847166
     }
    ],
-   "subs": 23800,
+   "subs": 26500,
    "sig": {
-    "age_days": 5,
-    "views_per_day": 1263391,
-    "recent_per_day": null,
-    "engagement": 0.0052,
-    "subs": 23800,
-    "views_per_sub": 265.4
+    "age_days": 6,
+    "views_per_day": 1141194,
+    "recent_per_day": 530212,
+    "engagement": 0.0051,
+    "subs": 26500,
+    "views_per_sub": 258.4
    }
   },
   {
@@ -2747,9 +3043,9 @@
    "channel_id": "UC-6IQO6g1NuJiaS3uTId3oQ",
    "date": "2025-10-12",
    "seconds": 1632,
-   "views": 6094185,
-   "likes": 246577,
-   "comments": 5878,
+   "views": 6103425,
+   "likes": 246701,
+   "comments": 5880,
    "query": "discipline motivation animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/gJctVD_oMx4/hqdefault.jpg",
@@ -2757,13 +3053,17 @@
     {
      "d": "2026-12-31",
      "v": 6094185
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6103425
     }
    ],
    "subs": 870000,
    "sig": {
-    "age_days": 445,
-    "views_per_day": 13695,
-    "recent_per_day": null,
+    "age_days": 446,
+    "views_per_day": 13685,
+    "recent_per_day": 9240,
     "engagement": 0.0414,
     "subs": 870000,
     "views_per_sub": 7.0
@@ -2776,9 +3076,9 @@
    "channel_id": "UCuMsclwAQJB432ktsonY52w",
    "date": "2026-12-29",
    "seconds": 33,
-   "views": 5641446,
-   "likes": 27003,
-   "comments": 39,
+   "views": 6297330,
+   "likes": 29212,
+   "comments": 41,
    "query": "self improvement animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/8crGkyd4QbQ/hqdefault.jpg",
@@ -2786,16 +3086,20 @@
     {
      "d": "2026-12-31",
      "v": 5641446
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6297330
     }
    ],
-   "subs": 13200,
+   "subs": 13900,
    "sig": {
-    "age_days": 2,
-    "views_per_day": 2820723,
-    "recent_per_day": null,
-    "engagement": 0.0048,
-    "subs": 13200,
-    "views_per_sub": 427.4
+    "age_days": 3,
+    "views_per_day": 2099110,
+    "recent_per_day": 655884,
+    "engagement": 0.0046,
+    "subs": 13900,
+    "views_per_sub": 453.0
    }
   },
   {
@@ -2805,8 +3109,8 @@
    "channel_id": "UCy-3MUXkovGrm4kp43V78bQ",
    "date": "2025-09-07",
    "seconds": 409,
-   "views": 5625647,
-   "likes": 224002,
+   "views": 5627301,
+   "likes": 224013,
    "comments": 4648,
    "query": "self improvement animation",
    "seen": "2026-12-31",
@@ -2815,13 +3119,17 @@
     {
      "d": "2026-12-31",
      "v": 5625647
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5627301
     }
    ],
    "subs": 173000,
    "sig": {
-    "age_days": 480,
-    "views_per_day": 11720,
-    "recent_per_day": null,
+    "age_days": 481,
+    "views_per_day": 11699,
+    "recent_per_day": 1654,
     "engagement": 0.0406,
     "subs": 173000,
     "views_per_sub": 32.5
@@ -2834,8 +3142,8 @@
    "channel_id": "UCAs1Iid9NLPxkQYdk0jyU3Q",
    "date": "2025-06-30",
    "seconds": 22,
-   "views": 5500872,
-   "likes": 145594,
+   "views": 5501150,
+   "likes": 145598,
    "comments": 3950,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -2847,16 +3155,20 @@
     {
      "d": "2026-12-31",
      "v": 5500872
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5501150
     }
    ],
    "subs": 11500,
    "sig": {
-    "age_days": 549,
-    "views_per_day": 10020,
-    "recent_per_day": 287,
+    "age_days": 550,
+    "views_per_day": 10002,
+    "recent_per_day": 282,
     "engagement": 0.0272,
     "subs": 11500,
-    "views_per_sub": 478.3
+    "views_per_sub": 478.4
    }
   },
   {
@@ -2866,8 +3178,8 @@
    "channel_id": "UCHJUxszT9SNH8503Ag554hA",
    "date": "2026-12-06",
    "seconds": 141,
-   "views": 5136698,
-   "likes": 161808,
+   "views": 5137928,
+   "likes": 161819,
    "comments": 1513,
    "query": "never give up animation",
    "seen": "2026-12-28",
@@ -2879,16 +3191,20 @@
     {
      "d": "2026-12-31",
      "v": 5136698
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5137928
     }
    ],
    "subs": 10200,
    "sig": {
-    "age_days": 25,
-    "views_per_day": 205468,
-    "recent_per_day": 1290,
+    "age_days": 26,
+    "views_per_day": 197613,
+    "recent_per_day": 1260,
     "engagement": 0.0318,
     "subs": 10200,
-    "views_per_sub": 503.6
+    "views_per_sub": 503.7
    }
   },
   {
@@ -2898,9 +3214,9 @@
    "channel_id": "UCrECpkS7cLG2EuP1lD4AXZw",
    "date": "2026-12-21",
    "seconds": 39,
-   "views": 5132904,
+   "views": 5496865,
    "likes": 0,
-   "comments": 14,
+   "comments": 17,
    "query": "never give up animation",
    "seen": "2026-12-28",
    "snaps": [
@@ -2911,16 +3227,20 @@
     {
      "d": "2026-12-31",
      "v": 5132904
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5496865
     }
    ],
-   "subs": 4530,
+   "subs": 5080,
    "sig": {
-    "age_days": 10,
-    "views_per_day": 513290,
-    "recent_per_day": 308726,
+    "age_days": 11,
+    "views_per_day": 499715,
+    "recent_per_day": 336344,
     "engagement": 0.0,
-    "subs": 4530,
-    "views_per_sub": 1133.1
+    "subs": 5080,
+    "views_per_sub": 1082.1
    }
   }
  ],

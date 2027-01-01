@@ -1,0 +1,44 @@
+{
+ "brand": "tmrw",
+ "version": 2,
+ "date": "2026-12-31",
+ "fixed": [
+  "Explain one real future technology or trend per video: what exists today vs what is still a forecast, clearly labelled.",
+  "Curious, optimistic narrator (the owner's chosen voice); never present predictions as facts."
+ ],
+ "learned": [
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The Why/How Exploratory Short (Our page tmrw will produce snappy under-60-second shorts addressing scientific and technological curiosities, beginning our titles explicitly with 'Why' or 'How' to drive immediate algorithmic curiosity.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
+   "added": "2026-12-30",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: The Definitive Deep-Dive Series (tmrw will launch a recurring thematic series focusing on emerging futuristic infrastructure, maintaining consistent formatting across installments while covering entirely new technical subjects.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 4 top videos",
+   "added": "2026-12-30",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise pacing towards 10+: 7/10 on our last 4 videos; give every line its own new picture and change the shot or camera at least every 2-3 seconds.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise visual towards 10+: 8.5/10 on our last 4 videos; raise contrast, fill the frame and never hold a still or black picture for long.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  }
+ ],
+ "changes": [
+  "added: Raise pacing towards 10+: 7/10 on our last 4 videos; give every line its own new picture and change the shot or camera at least every 2-3 seconds. (because worker/learning/av.py scores)",
+  "added: Raise visual towards 10+: 8.5/10 on our last 4 videos; raise contrast, fill the frame and never hold a still or black picture for long. (because worker/learning/av.py scores)"
+ ],
+ "reason": "daily learning 2026-12-31"
+}

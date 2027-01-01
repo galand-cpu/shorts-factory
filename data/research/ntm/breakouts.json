@@ -1,16 +1,16 @@
 {
  "date": "2026-12-31",
- "refreshed": "2026-12-31",
+ "refreshed": "2027-01-01",
  "threshold": 1000000,
  "next_query": 6,
  "measured": [
-  "80 top videos (median 5,434,326); compared with 37 under 1M from the same searches",
+  "80 top videos (median 5,443,425); compared with 45 under 1M from the same searches",
   "length: median 64 s on 1M+ videos; 38 of 80 are 60 s or shorter (under 1M: median 75 s)",
-  "a number in the title: 46% of 1M+ vs 35% under 1M",
-  "a question in the title: 1% of 1M+ vs 5% under 1M",
-  "\"you/your\" in the title: 25% of 1M+ vs 22% under 1M",
-  "the title starts with \"why/how\": 23% of 1M+ vs 27% under 1M",
-  "a word in CAPITALS: 20% of 1M+ vs 11% under 1M",
+  "a number in the title: 46% of 1M+ vs 38% under 1M",
+  "a question in the title: 1% of 1M+ vs 11% under 1M",
+  "\"you/your\" in the title: 25% of 1M+ vs 18% under 1M",
+  "the title starts with \"why/how\": 23% of 1M+ vs 22% under 1M",
+  "a word in CAPITALS: 20% of 1M+ vs 16% under 1M",
   "title words: median 10 on 1M+ vs 9 under 1M",
   "SERIES: The Diary Of A CEO has 5 million-view videos in the library (a repeatable format), e.g. Psychopath Expert: Why Their Happy Smile Is A Massive Warnin | Former FBI Agent: If They Do This Please RUN! Narcissists Fa | Chase Hughes: The 3 \"Dark Psychology\" Tricks To Read Anyone'",
   "SERIES: The Alpha Mind has 5 million-view videos in the library (a repeatable format), e.g. Only a Psychopath Thinks Like This #humanbehavior #psycholog | Ask This to Spot a Liar Instantly #lifeadvice #psychology #h | Why the CIA Fears Quiet People #powerofsilence #humanbehavio",
@@ -69,123 +69,123 @@
     "url": "https://www.youtube.com/watch?v=UJ1jksjtVFk",
     "title": "Office body language (Look confident & dominating)",
     "creator": "SantwinderSinghWaraich",
-    "value": 82847668
+    "value": 82848442
    },
    {
     "url": "https://www.youtube.com/watch?v=4lMy6qWXYnk",
     "title": "How to Look More Confident With Your Body Language",
     "creator": "Pierre Dalati",
-    "value": 49647746
+    "value": 49688607
    },
    {
     "url": "https://www.youtube.com/watch?v=lMrCh-Uec6g",
     "title": "If Someone Roasts You in Front of Girls 🤫 #psychology #roast",
     "creator": "Unlock The Mind",
-    "value": 20328094
+    "value": 20335842
    },
    {
     "url": "https://www.youtube.com/watch?v=sViOq3Fmr1A",
     "title": "This Reverse Psychology Trick Actually Worked 😂💊 #Shorts",
     "creator": "Silent Mood ",
-    "value": 18270550
+    "value": 18270646
    },
    {
     "url": "https://www.youtube.com/watch?v=jZRGXaaxrIU",
     "title": "How To Read People ⚠️ | Mind Reading Techniques|@self_Chron  |#manipulation #shortfeed",
     "creator": "SELF_CHRONCILES",
-    "value": 17852028
+    "value": 17852112
    },
    {
     "url": "https://www.youtube.com/watch?v=-Vd-iFHi5hY",
     "title": "How to control Emotions psychology tips. #shortsviral #viral #blackpink #healingmindset #psychology",
     "creator": "Healingmindset",
-    "value": 15288039
+    "value": 15289100
    },
    {
     "url": "https://www.youtube.com/watch?v=HyZa_VdGTx8",
     "title": "Top Psychology Tricks That You Must Know",
     "creator": "Facts' Mine",
-    "value": 13754767
+    "value": 13756657
    },
    {
     "url": "https://www.youtube.com/watch?v=CqOBCI84x00",
     "title": "How Elon Musk Masters Reverse Psychology to Inspire and Innovate 💡🚀",
     "creator": "Ascencion Guzman",
-    "value": 12632601
+    "value": 12632763
    },
    {
     "url": "https://www.youtube.com/watch?v=wHRiRc2fed8",
     "title": "3 Signs to catch a LIAR! #liar #bodylanguage #psychology",
     "creator": "Vaibhav Kadnar",
-    "value": 12625630
+    "value": 12625847
    },
    {
     "url": "https://www.youtube.com/watch?v=jd66OvcZajI",
     "title": "Dark Psychology Secrets To Read Anyone Instantly 🧠👁️ #shorts #viral",
     "creator": "MindHacker_X",
-    "value": 11858118
+    "value": 11858884
    }
   ],
   "fastest_now": [
    {
-    "url": "https://www.youtube.com/watch?v=CkP_8bkjf1E",
-    "title": "Psychology of Discipline (And How to Trick Your Brain Into Craving It)",
-    "creator": "PsychToons",
-    "value": 60929
-   },
-   {
     "url": "https://www.youtube.com/watch?v=BGqgrUKdr1s",
     "title": "10 Psychology Tricks That Make You Difficult to Manipuate",
     "creator": "Abhasa - Mental Health",
-    "value": 45703
+    "value": 76416
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CkP_8bkjf1E",
+    "title": "Psychology of Discipline (And How to Trick Your Brain Into Craving It)",
+    "creator": "PsychToons",
+    "value": 68688
    },
    {
     "url": "https://www.youtube.com/watch?v=G67UNsjpRSo",
     "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology #viral",
     "creator": "DARK LINE X ",
-    "value": 36394
+    "value": 65120
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4lMy6qWXYnk",
+    "title": "How to Look More Confident With Your Body Language",
+    "creator": "Pierre Dalati",
+    "value": 40861
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AcK_zgJjnoo",
+    "title": "Psychopath Expert: Why Their Happy Smile Is A Massive Warning Sign! | Leanne ten Brinke",
+    "creator": "The Diary Of A CEO",
+    "value": 40759
    },
    {
     "url": "https://www.youtube.com/watch?v=ybrv66DM9Dw",
     "title": "The Manipulation Expert: 4 Hidden Signs You’re Dealing With a Toxic Person",
     "creator": "Mel Robbins",
-    "value": 33495
+    "value": 32420
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nMMRtDpn_Xs",
+    "title": "Psychology Tricks That Can Help You",
+    "creator": "Facts' Mine",
+    "value": 21142
    },
    {
     "url": "https://www.youtube.com/watch?v=p4qPp_3_f2Y",
     "title": "The Psychology Of Seduction: How To Become Impossible To Ignore | Robert Greene | FO565 Raj Shamani",
     "creator": "Raj Shamani",
-    "value": 17855
+    "value": 21090
    },
    {
     "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
     "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
     "creator": "DetectiveCbi",
-    "value": 16831
+    "value": 20106
    },
    {
     "url": "https://www.youtube.com/watch?v=h3M00JI8Iwo",
     "title": "The Art of Reading Minds | Oz Pearlman | TED",
     "creator": "TED",
-    "value": 10125
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=2ZgUTX3VNQ4",
-    "title": "Elicitation: CIA’s Technique to Make People Talk Without Them Realizing #humanbehavior #chasehughes",
-    "creator": "True Value",
-    "value": 9133
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=9uSXOr-AdAU",
-    "title": "Chase Hughes: The 3 \"Dark Psychology\" Tricks To Read Anyone's Mind!",
-    "creator": "The Diary Of A CEO",
-    "value": 8955
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=gJctVD_oMx4",
-    "title": "How to Trick Your Brain Into Liking Discipline",
-    "creator": "Psyphoria",
-    "value": 7753
+    "value": 11599
    }
   ],
   "views_per_day": [
@@ -193,61 +193,61 @@
     "url": "https://www.youtube.com/watch?v=_ihghltSrZc",
     "title": "The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts",
     "creator": "Ak Facts Yt",
-    "value": 229930
+    "value": 221723
    },
    {
     "url": "https://www.youtube.com/watch?v=uEQbz6EPgrk",
     "title": "How Patrick Jane Spots Liars",
     "creator": "HP",
-    "value": 193185
+    "value": 188308
    },
    {
     "url": "https://www.youtube.com/watch?v=UJ1jksjtVFk",
     "title": "Office body language (Look confident & dominating)",
     "creator": "SantwinderSinghWaraich",
-    "value": 174416
+    "value": 174051
    },
    {
     "url": "https://www.youtube.com/watch?v=4lMy6qWXYnk",
     "title": "How to Look More Confident With Your Body Language",
     "creator": "Pierre Dalati",
-    "value": 132748
+    "value": 132503
    },
    {
     "url": "https://www.youtube.com/watch?v=G67UNsjpRSo",
     "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology #viral",
     "creator": "DARK LINE X ",
-    "value": 132213
+    "value": 130737
    },
    {
     "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
     "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
     "creator": "DetectiveCbi",
-    "value": 120066
+    "value": 118308
    },
    {
     "url": "https://www.youtube.com/watch?v=nMMRtDpn_Xs",
     "title": "Psychology Tricks That Can Help You",
     "creator": "Facts' Mine",
-    "value": 118841
+    "value": 114933
    },
    {
     "url": "https://www.youtube.com/watch?v=sViOq3Fmr1A",
     "title": "This Reverse Psychology Trick Actually Worked 😂💊 #Shorts",
     "creator": "Silent Mood ",
-    "value": 111406
+    "value": 110731
    },
    {
     "url": "https://www.youtube.com/watch?v=p4qPp_3_f2Y",
     "title": "The Psychology Of Seduction: How To Become Impossible To Ignore | Robert Greene | FO565 Raj Shamani",
     "creator": "Raj Shamani",
-    "value": 104688
+    "value": 103892
    },
    {
     "url": "https://www.youtube.com/watch?v=AcK_zgJjnoo",
     "title": "Psychopath Expert: Why Their Happy Smile Is A Massive Warning Sign! | Leanne ten Brinke",
     "creator": "The Diary Of A CEO",
-    "value": 86527
+    "value": 86132
    }
   ],
   "engagement": [
@@ -291,7 +291,7 @@
     "url": "https://www.youtube.com/watch?v=nMMRtDpn_Xs",
     "title": "Psychology Tricks That Can Help You",
     "creator": "Facts' Mine",
-    "value": 0.0483
+    "value": 0.0482
    },
    {
     "url": "https://www.youtube.com/watch?v=26d9nYJ5g6E",
@@ -323,19 +323,19 @@
     "url": "https://www.youtube.com/watch?v=CqOBCI84x00",
     "title": "How Elon Musk Masters Reverse Psychology to Inspire and Innovate 💡🚀",
     "creator": "Ascencion Guzman",
-    "value": 1597.0
+    "value": 1597.1
    },
    {
     "url": "https://www.youtube.com/watch?v=AdrC_7-S8uY",
     "title": "Otopia - Psychology",
     "creator": "Otopia",
-    "value": 594.0
+    "value": 595.3
    },
    {
     "url": "https://www.youtube.com/watch?v=uEQbz6EPgrk",
     "title": "How Patrick Jane Spots Liars",
     "creator": "HP",
-    "value": 525.6
+    "value": 522.3
    },
    {
     "url": "https://www.youtube.com/watch?v=GUoy2pCcL8s",
@@ -347,13 +347,13 @@
     "url": "https://www.youtube.com/watch?v=_ihghltSrZc",
     "title": "The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts",
     "creator": "Ak Facts Yt",
-    "value": 217.1
+    "value": 211.2
    },
    {
     "url": "https://www.youtube.com/watch?v=lMrCh-Uec6g",
     "title": "If Someone Roasts You in Front of Girls 🤫 #psychology #roast",
     "creator": "Unlock The Mind",
-    "value": 186.5
+    "value": 186.6
    },
    {
     "url": "https://www.youtube.com/watch?v=-Vd-iFHi5hY",
@@ -385,19 +385,19 @@
     "url": "https://www.youtube.com/watch?v=CqOBCI84x00",
     "title": "How Elon Musk Masters Reverse Psychology to Inspire and Innovate 💡🚀",
     "creator": "Ascencion Guzman",
-    "value": 1597.0
+    "value": 1597.1
    },
    {
     "url": "https://www.youtube.com/watch?v=AdrC_7-S8uY",
     "title": "Otopia - Psychology",
     "creator": "Otopia",
-    "value": 594.0
+    "value": 595.3
    },
    {
     "url": "https://www.youtube.com/watch?v=uEQbz6EPgrk",
     "title": "How Patrick Jane Spots Liars",
     "creator": "HP",
-    "value": 525.6
+    "value": 522.3
    },
    {
     "url": "https://www.youtube.com/watch?v=GUoy2pCcL8s",
@@ -409,7 +409,7 @@
     "url": "https://www.youtube.com/watch?v=_ihghltSrZc",
     "title": "The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts",
     "creator": "Ak Facts Yt",
-    "value": 217.1
+    "value": 211.2
    },
    {
     "url": "https://www.youtube.com/watch?v=-Vd-iFHi5hY",
@@ -433,7 +433,7 @@
     "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
     "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
     "creator": "DetectiveCbi",
-    "value": 115.4
+    "value": 115.8
    }
   ]
  },
@@ -445,8 +445,8 @@
    "channel_id": "UCKvBD4rHWwlFpOhQZVXR95g",
    "date": "2025-09-12",
    "seconds": 14,
-   "views": 82847668,
-   "likes": 571747,
+   "views": 82848442,
+   "likes": 571751,
    "comments": 1126,
    "query": "body language psychology",
    "seen": "2026-12-31",
@@ -455,13 +455,17 @@
     {
      "d": "2026-12-31",
      "v": 82847668
+    },
+    {
+     "d": "2027-01-01",
+     "v": 82848442
     }
    ],
    "subs": 2230000,
    "sig": {
-    "age_days": 475,
-    "views_per_day": 174416,
-    "recent_per_day": null,
+    "age_days": 476,
+    "views_per_day": 174051,
+    "recent_per_day": 774,
     "engagement": 0.0069,
     "subs": 2230000,
     "views_per_sub": 37.2
@@ -474,9 +478,9 @@
    "channel_id": "UC8Av1tO-ha143nNYzxmf1Fg",
    "date": "2025-12-22",
    "seconds": 35,
-   "views": 49647746,
-   "likes": 1198252,
-   "comments": 7928,
+   "views": 49688607,
+   "likes": 1198920,
+   "comments": 7930,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/4lMy6qWXYnk/hqdefault.jpg",
@@ -484,16 +488,20 @@
     {
      "d": "2026-12-31",
      "v": 49647746
+    },
+    {
+     "d": "2027-01-01",
+     "v": 49688607
     }
    ],
-   "subs": 3320000,
+   "subs": 3330000,
    "sig": {
-    "age_days": 374,
-    "views_per_day": 132748,
-    "recent_per_day": null,
+    "age_days": 375,
+    "views_per_day": 132503,
+    "recent_per_day": 40861,
     "engagement": 0.0243,
-    "subs": 3320000,
-    "views_per_sub": 15.0
+    "subs": 3330000,
+    "views_per_sub": 14.9
    }
   },
   {
@@ -503,9 +511,9 @@
    "channel_id": "UC40XwqLiF_lS5EetCtZsgxw",
    "date": "2026-05-03",
    "seconds": 32,
-   "views": 20328094,
+   "views": 20335842,
    "likes": 0,
-   "comments": 2841,
+   "comments": 2844,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
@@ -516,16 +524,20 @@
     {
      "d": "2026-12-31",
      "v": 20328094
+    },
+    {
+     "d": "2027-01-01",
+     "v": 20335842
     }
    ],
    "subs": 109000,
    "sig": {
-    "age_days": 242,
-    "views_per_day": 84000,
-    "recent_per_day": 6108,
+    "age_days": 243,
+    "views_per_day": 83687,
+    "recent_per_day": 6928,
     "engagement": 0.0001,
     "subs": 109000,
-    "views_per_sub": 186.5
+    "views_per_sub": 186.6
    }
   },
   {
@@ -535,7 +547,7 @@
    "channel_id": "UC6JV9G11YeW_WLns3NJw9ug",
    "date": "2026-07-20",
    "seconds": 21,
-   "views": 18270550,
+   "views": 18270646,
    "likes": 74789,
    "comments": 122,
    "query": "dark psychology tricks",
@@ -548,13 +560,17 @@
     {
      "d": "2026-12-31",
      "v": 18270550
+    },
+    {
+     "d": "2027-01-01",
+     "v": 18270646
     }
    ],
    "subs": 10400,
    "sig": {
-    "age_days": 164,
-    "views_per_day": 111406,
-    "recent_per_day": 79,
+    "age_days": 165,
+    "views_per_day": 110731,
+    "recent_per_day": 88,
     "engagement": 0.0041,
     "subs": 10400,
     "views_per_sub": 1756.8
@@ -567,9 +583,9 @@
    "channel_id": "UCaH_Tr3pgCcX2uzAc-fGojQ",
    "date": "2026-01-17",
    "seconds": 26,
-   "views": 17852028,
-   "likes": 379212,
-   "comments": 3990,
+   "views": 17852112,
+   "likes": 379207,
+   "comments": 3991,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/jZRGXaaxrIU/hqdefault.jpg",
@@ -577,13 +593,17 @@
     {
      "d": "2026-12-31",
      "v": 17852028
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17852112
     }
    ],
    "subs": 110000,
    "sig": {
-    "age_days": 348,
-    "views_per_day": 51299,
-    "recent_per_day": null,
+    "age_days": 349,
+    "views_per_day": 51152,
+    "recent_per_day": 84,
     "engagement": 0.0215,
     "subs": 110000,
     "views_per_sub": 162.3
@@ -596,9 +616,9 @@
    "channel_id": "UCI9XxOL6Ji0xlG3RJ6rL4WA",
    "date": "2026-04-02",
    "seconds": 42,
-   "views": 15288039,
-   "likes": 327966,
-   "comments": 1779,
+   "views": 15289100,
+   "likes": 327946,
+   "comments": 1780,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
@@ -609,13 +629,17 @@
     {
      "d": "2026-12-31",
      "v": 15288039
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15289100
     }
    ],
    "subs": 89400,
    "sig": {
-    "age_days": 273,
-    "views_per_day": 56000,
-    "recent_per_day": 666,
+    "age_days": 274,
+    "views_per_day": 55800,
+    "recent_per_day": 864,
     "engagement": 0.0216,
     "subs": 89400,
     "views_per_sub": 171.0
@@ -628,9 +652,9 @@
    "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
    "date": "2025-11-24",
    "seconds": 49,
-   "views": 13754767,
-   "likes": 634618,
-   "comments": 6017,
+   "views": 13756657,
+   "likes": 634655,
+   "comments": 6012,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
@@ -641,13 +665,17 @@
     {
      "d": "2026-12-31",
      "v": 13754767
+    },
+    {
+     "d": "2027-01-01",
+     "v": 13756657
     }
    ],
    "subs": 19500000,
    "sig": {
-    "age_days": 402,
-    "views_per_day": 34216,
-    "recent_per_day": 795,
+    "age_days": 403,
+    "views_per_day": 34136,
+    "recent_per_day": 1342,
     "engagement": 0.0466,
     "subs": 19500000,
     "views_per_sub": 0.7
@@ -660,8 +688,8 @@
    "channel_id": "UCMiqohM0ASN536DJmWolVwQ",
    "date": "2025-01-27",
    "seconds": 25,
-   "views": 12632601,
-   "likes": 355481,
+   "views": 12632763,
+   "likes": 355475,
    "comments": 771,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
@@ -673,16 +701,20 @@
     {
      "d": "2026-12-31",
      "v": 12632601
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12632763
     }
    ],
    "subs": 7910,
    "sig": {
-    "age_days": 703,
-    "views_per_day": 17970,
-    "recent_per_day": 131,
+    "age_days": 704,
+    "views_per_day": 17944,
+    "recent_per_day": 146,
     "engagement": 0.0282,
     "subs": 7910,
-    "views_per_sub": 1597.0
+    "views_per_sub": 1597.1
    }
   },
   {
@@ -692,8 +724,8 @@
    "channel_id": "UCYoUuK_uXILQmvip-6jDZ-A",
    "date": "2026-03-30",
    "seconds": 63,
-   "views": 12625630,
-   "likes": 425412,
+   "views": 12625847,
+   "likes": 425403,
    "comments": 953,
    "query": "body language psychology",
    "seen": "2026-12-31",
@@ -705,13 +737,17 @@
     {
      "d": "2026-12-31",
      "v": 12625630
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12625847
     }
    ],
    "subs": 7000000,
    "sig": {
-    "age_days": 276,
-    "views_per_day": 45745,
-    "recent_per_day": 226,
+    "age_days": 277,
+    "views_per_day": 45581,
+    "recent_per_day": 222,
     "engagement": 0.0338,
     "subs": 7000000,
     "views_per_sub": 1.8
@@ -725,9 +761,9 @@
    "channel_id": "UCLDQMM-C4yOtjQuZkdC0ydQ",
    "date": "2026-05-29",
    "seconds": 65,
-   "views": 11858118,
-   "likes": 328976,
-   "comments": 403,
+   "views": 11858884,
+   "likes": 328974,
+   "comments": 402,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -738,13 +774,17 @@
     {
      "d": "2026-12-31",
      "v": 11858118
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11858884
     }
    ],
    "subs": 247000,
    "sig": {
-    "age_days": 216,
-    "views_per_day": 54899,
-    "recent_per_day": 278,
+    "age_days": 217,
+    "views_per_day": 54649,
+    "recent_per_day": 522,
     "engagement": 0.0278,
     "subs": 247000,
     "views_per_sub": 48.0
@@ -757,8 +797,8 @@
    "channel_id": "UCaPD7Ft6t8obevqMNHh2LKA",
    "date": "2025-07-16",
    "seconds": 41,
-   "views": 11853891,
-   "likes": 126615,
+   "views": 11855202,
+   "likes": 126627,
    "comments": 638,
    "query": "body language psychology",
    "seen": "2026-12-31",
@@ -767,13 +807,17 @@
     {
      "d": "2026-12-31",
      "v": 11853891
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11855202
     }
    ],
    "subs": 50300,
    "sig": {
-    "age_days": 533,
-    "views_per_day": 22240,
-    "recent_per_day": null,
+    "age_days": 534,
+    "views_per_day": 22201,
+    "recent_per_day": 1311,
     "engagement": 0.0107,
     "subs": 50300,
     "views_per_sub": 235.7
@@ -786,9 +830,9 @@
    "channel_id": "UC8TikOjFoYElzb8ILaXTyfg",
    "date": "2026-08-25",
    "seconds": 43,
-   "views": 10872311,
-   "likes": 213435,
-   "comments": 1680,
+   "views": 10979441,
+   "likes": 215098,
+   "comments": 1687,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "snaps": [
@@ -799,16 +843,20 @@
     {
      "d": "2026-12-31",
      "v": 10872311
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10979441
     }
    ],
-   "subs": 718000,
+   "subs": 720000,
    "sig": {
-    "age_days": 128,
-    "views_per_day": 84940,
-    "recent_per_day": 45703,
-    "engagement": 0.0198,
-    "subs": 718000,
-    "views_per_sub": 15.1
+    "age_days": 129,
+    "views_per_day": 85112,
+    "recent_per_day": 76416,
+    "engagement": 0.0197,
+    "subs": 720000,
+    "views_per_sub": 15.2
    },
    "thumb": "https://i.ytimg.com/vi/BGqgrUKdr1s/hqdefault.jpg"
   },
@@ -819,8 +867,8 @@
    "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
    "date": "2025-06-21",
    "seconds": 61,
-   "views": 10721178,
-   "likes": 452375,
+   "views": 10722876,
+   "likes": 452418,
    "comments": 1250,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
@@ -832,13 +880,17 @@
     {
      "d": "2026-12-31",
      "v": 10721178
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10722876
     }
    ],
    "subs": 4890000,
    "sig": {
-    "age_days": 558,
-    "views_per_day": 19214,
-    "recent_per_day": 1064,
+    "age_days": 559,
+    "views_per_day": 19182,
+    "recent_per_day": 1381,
     "engagement": 0.0423,
     "subs": 4890000,
     "views_per_sub": 2.2
@@ -852,9 +904,9 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2026-09-22",
    "seconds": 6362,
-   "views": 10468774,
-   "likes": 119268,
-   "comments": 3619,
+   "views": 10493099,
+   "likes": 119543,
+   "comments": 3622,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "snaps": [
@@ -865,13 +917,17 @@
     {
      "d": "2026-12-31",
      "v": 10468774
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10493099
     }
    ],
    "subs": 23900000,
    "sig": {
-    "age_days": 100,
-    "views_per_day": 104688,
-    "recent_per_day": 17855,
+    "age_days": 101,
+    "views_per_day": 103892,
+    "recent_per_day": 21090,
     "engagement": 0.0117,
     "subs": 23900000,
     "views_per_sub": 0.4
@@ -885,8 +941,8 @@
    "channel_id": "UCcDcn4rfCoJfQZZXnzv3SQQ",
    "date": "2025-01-29",
    "seconds": 50,
-   "views": 9983551,
-   "likes": 338480,
+   "views": 9984154,
+   "likes": 338491,
    "comments": 3640,
    "query": "body language psychology",
    "seen": "2026-12-31",
@@ -898,13 +954,17 @@
     {
      "d": "2026-12-31",
      "v": 9983551
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9984154
     }
    ],
    "subs": 285000,
    "sig": {
-    "age_days": 701,
-    "views_per_day": 14242,
-    "recent_per_day": 439,
+    "age_days": 702,
+    "views_per_day": 14222,
+    "recent_per_day": 521,
     "engagement": 0.0343,
     "subs": 285000,
     "views_per_sub": 35.0
@@ -918,9 +978,9 @@
    "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "date": "2026-09-07",
    "seconds": 6349,
-   "views": 9950577,
-   "likes": 124476,
-   "comments": 8628,
+   "views": 9991336,
+   "likes": 124780,
+   "comments": 8640,
    "query": "how to spot a manipulator",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/AcK_zgJjnoo/hqdefault.jpg",
@@ -928,13 +988,17 @@
     {
      "d": "2026-12-31",
      "v": 9950577
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9991336
     }
    ],
    "subs": 22700000,
    "sig": {
-    "age_days": 115,
-    "views_per_day": 86527,
-    "recent_per_day": null,
+    "age_days": 116,
+    "views_per_day": 86132,
+    "recent_per_day": 40759,
     "engagement": 0.0134,
     "subs": 22700000,
     "views_per_sub": 0.4
@@ -947,9 +1011,9 @@
    "channel_id": "UCcDcn4rfCoJfQZZXnzv3SQQ",
    "date": "2025-03-22",
    "seconds": 402,
-   "views": 9529450,
-   "likes": 202870,
-   "comments": 5719,
+   "views": 9541361,
+   "likes": 202932,
+   "comments": 5722,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "snaps": [
@@ -960,16 +1024,20 @@
     {
      "d": "2026-12-31",
      "v": 9529450
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9541361
     }
    ],
    "subs": 285000,
    "sig": {
-    "age_days": 649,
-    "views_per_day": 14683,
-    "recent_per_day": 9133,
+    "age_days": 650,
+    "views_per_day": 14679,
+    "recent_per_day": 10522,
     "engagement": 0.0219,
     "subs": 285000,
-    "views_per_sub": 33.4
+    "views_per_sub": 33.5
    },
    "thumb": "https://i.ytimg.com/vi/2ZgUTX3VNQ4/hqdefault.jpg"
   },
@@ -980,8 +1048,8 @@
    "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
    "date": "2025-03-21",
    "seconds": 45,
-   "views": 9313362,
-   "likes": 631363,
+   "views": 9313726,
+   "likes": 631361,
    "comments": 1048,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
@@ -993,13 +1061,17 @@
     {
      "d": "2026-12-31",
      "v": 9313362
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9313726
     }
    ],
    "subs": 19500000,
    "sig": {
-    "age_days": 650,
-    "views_per_day": 14328,
-    "recent_per_day": 272,
+    "age_days": 651,
+    "views_per_day": 14307,
+    "recent_per_day": 318,
     "engagement": 0.0679,
     "subs": 19500000,
     "views_per_sub": 0.5
@@ -1012,7 +1084,7 @@
    "channel_id": "UC2XVyJEy-nGL9TCrw2TtWew",
    "date": "2026-04-20",
    "seconds": 26,
-   "views": 8174594,
+   "views": 8174958,
    "likes": 0,
    "comments": 490,
    "query": "dark psychology tricks",
@@ -1025,13 +1097,17 @@
     {
      "d": "2026-12-31",
      "v": 8174594
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8174958
     }
    ],
    "subs": 252000,
    "sig": {
-    "age_days": 255,
-    "views_per_day": 32057,
-    "recent_per_day": 203,
+    "age_days": 256,
+    "views_per_day": 31933,
+    "recent_per_day": 284,
     "engagement": 0.0001,
     "subs": 252000,
     "views_per_sub": 32.4
@@ -1044,9 +1120,9 @@
    "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
    "date": "2025-03-18",
    "seconds": 35,
-   "views": 8046512,
-   "likes": 379881,
-   "comments": 920,
+   "views": 8047051,
+   "likes": 379883,
+   "comments": 921,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "snaps": [
@@ -1057,13 +1133,17 @@
     {
      "d": "2026-12-31",
      "v": 8046512
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8047051
     }
    ],
    "subs": 4890000,
    "sig": {
-    "age_days": 653,
-    "views_per_day": 12322,
-    "recent_per_day": 355,
+    "age_days": 654,
+    "views_per_day": 12304,
+    "recent_per_day": 447,
     "engagement": 0.0473,
     "subs": 4890000,
     "views_per_sub": 1.6
@@ -1077,9 +1157,9 @@
    "channel_id": "UCgoyBmLOMNWmsiVkj-MezyQ",
    "date": "2025-04-27",
    "seconds": 599,
-   "views": 7954781,
-   "likes": 261320,
-   "comments": 29065,
+   "views": 7962576,
+   "likes": 261419,
+   "comments": 29067,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
@@ -1090,13 +1170,17 @@
     {
      "d": "2026-12-31",
      "v": 7954781
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7962576
     }
    ],
    "subs": 12600000,
    "sig": {
-    "age_days": 613,
-    "views_per_day": 12977,
-    "recent_per_day": 4856,
+    "age_days": 614,
+    "views_per_day": 12968,
+    "recent_per_day": 6326,
     "engagement": 0.0365,
     "subs": 12600000,
     "views_per_sub": 0.6
@@ -1109,8 +1193,8 @@
    "channel_id": "UC8Av1tO-ha143nNYzxmf1Fg",
    "date": "2025-11-18",
    "seconds": 47,
-   "views": 7855728,
-   "likes": 243885,
+   "views": 7859996,
+   "likes": 243942,
    "comments": 839,
    "query": "body language psychology",
    "seen": "2026-12-31",
@@ -1122,15 +1206,19 @@
     {
      "d": "2026-12-31",
      "v": 7855728
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7859996
     }
    ],
-   "subs": 3320000,
+   "subs": 3330000,
    "sig": {
-    "age_days": 408,
-    "views_per_day": 19254,
-    "recent_per_day": 4959,
-    "engagement": 0.0312,
-    "subs": 3320000,
+    "age_days": 409,
+    "views_per_day": 19218,
+    "recent_per_day": 4614,
+    "engagement": 0.0311,
+    "subs": 3330000,
     "views_per_sub": 2.4
    },
    "thumb": "https://i.ytimg.com/vi/cWZy5awnyZ8/hqdefault.jpg"
@@ -1142,9 +1230,9 @@
    "channel_id": "UCybLp8ilBD6IRqzxdi1vkpw",
    "date": "2025-08-04",
    "seconds": 58,
-   "views": 7805620,
+   "views": 7805655,
    "likes": 126406,
-   "comments": 5782,
+   "comments": 5778,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/XAxCFEElD-Q/hqdefault.jpg",
@@ -1152,13 +1240,17 @@
     {
      "d": "2026-12-31",
      "v": 7805620
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7805655
     }
    ],
    "subs": 1150000,
    "sig": {
-    "age_days": 514,
-    "views_per_day": 15186,
-    "recent_per_day": null,
+    "age_days": 515,
+    "views_per_day": 15157,
+    "recent_per_day": 35,
     "engagement": 0.0169,
     "subs": 1150000,
     "views_per_sub": 6.8
@@ -1171,8 +1263,8 @@
    "channel_id": "UCI9XxOL6Ji0xlG3RJ6rL4WA",
    "date": "2026-04-06",
    "seconds": 53,
-   "views": 7749646,
-   "likes": 161714,
+   "views": 7749959,
+   "likes": 161710,
    "comments": 1832,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
@@ -1184,13 +1276,17 @@
     {
      "d": "2026-12-31",
      "v": 7749646
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7749959
     }
    ],
    "subs": 89400,
    "sig": {
-    "age_days": 269,
-    "views_per_day": 28809,
-    "recent_per_day": 201,
+    "age_days": 270,
+    "views_per_day": 28704,
+    "recent_per_day": 257,
     "engagement": 0.0211,
     "subs": 89400,
     "views_per_sub": 86.7
@@ -1203,9 +1299,9 @@
    "channel_id": "UCaPD7Ft6t8obevqMNHh2LKA",
    "date": "2025-07-15",
    "seconds": 33,
-   "views": 7695842,
-   "likes": 109387,
-   "comments": 247,
+   "views": 7697237,
+   "likes": 109399,
+   "comments": 248,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/tjSznYrIGVI/hqdefault.jpg",
@@ -1213,13 +1309,17 @@
     {
      "d": "2026-12-31",
      "v": 7695842
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7697237
     }
    ],
    "subs": 50300,
    "sig": {
-    "age_days": 534,
-    "views_per_day": 14412,
-    "recent_per_day": null,
+    "age_days": 535,
+    "views_per_day": 14387,
+    "recent_per_day": 1395,
     "engagement": 0.0142,
     "subs": 50300,
     "views_per_sub": 153.0
@@ -1232,9 +1332,9 @@
    "channel_id": "UCybLp8ilBD6IRqzxdi1vkpw",
    "date": "2025-04-29",
    "seconds": 57,
-   "views": 7682680,
-   "likes": 183758,
-   "comments": 8175,
+   "views": 7683133,
+   "likes": 183765,
+   "comments": 8172,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/Hqe_e2fjJAY/hqdefault.jpg",
@@ -1242,13 +1342,17 @@
     {
      "d": "2026-12-31",
      "v": 7682680
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7683133
     }
    ],
    "subs": 1150000,
    "sig": {
-    "age_days": 611,
-    "views_per_day": 12574,
-    "recent_per_day": null,
+    "age_days": 612,
+    "views_per_day": 12554,
+    "recent_per_day": 453,
     "engagement": 0.025,
     "subs": 1150000,
     "views_per_sub": 6.7
@@ -1261,9 +1365,9 @@
    "channel_id": "UCLS93v8Q2HBdF2tAuzrT3Hw",
    "date": "2026-11-24",
    "seconds": 75,
-   "views": 7147852,
-   "likes": 148311,
-   "comments": 1157,
+   "views": 7155705,
+   "likes": 148443,
+   "comments": 1167,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/uEQbz6EPgrk/hqdefault.jpg",
@@ -1271,16 +1375,20 @@
     {
      "d": "2026-12-31",
      "v": 7147852
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7155705
     }
    ],
-   "subs": 13600,
+   "subs": 13700,
    "sig": {
-    "age_days": 37,
-    "views_per_day": 193185,
-    "recent_per_day": null,
+    "age_days": 38,
+    "views_per_day": 188308,
+    "recent_per_day": 7853,
     "engagement": 0.0209,
-    "subs": 13600,
-    "views_per_sub": 525.6
+    "subs": 13700,
+    "views_per_sub": 522.3
    }
   },
   {
@@ -1290,9 +1398,9 @@
    "channel_id": "UCybLp8ilBD6IRqzxdi1vkpw",
    "date": "2025-08-31",
    "seconds": 36,
-   "views": 7126220,
-   "likes": 175811,
-   "comments": 3414,
+   "views": 7126433,
+   "likes": 175807,
+   "comments": 3415,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/sw0GCeDx_zc/hqdefault.jpg",
@@ -1300,14 +1408,18 @@
     {
      "d": "2026-12-31",
      "v": 7126220
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7126433
     }
    ],
    "subs": 1150000,
    "sig": {
-    "age_days": 487,
-    "views_per_day": 14633,
-    "recent_per_day": null,
-    "engagement": 0.0252,
+    "age_days": 488,
+    "views_per_day": 14603,
+    "recent_per_day": 213,
+    "engagement": 0.0251,
     "subs": 1150000,
     "views_per_sub": 6.2
    }
@@ -1319,8 +1431,8 @@
    "channel_id": "UCL5dMrVE7GoEbfGWYVApBsw",
    "date": "2025-07-09",
    "seconds": 49,
-   "views": 6912381,
-   "likes": 308128,
+   "views": 6912535,
+   "likes": 308114,
    "comments": 445,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
@@ -1329,13 +1441,17 @@
     {
      "d": "2026-12-31",
      "v": 6912381
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6912535
     }
    ],
    "subs": 91000,
    "sig": {
-    "age_days": 540,
-    "views_per_day": 12801,
-    "recent_per_day": null,
+    "age_days": 541,
+    "views_per_day": 12777,
+    "recent_per_day": 154,
     "engagement": 0.0446,
     "subs": 91000,
     "views_per_sub": 76.0
@@ -1348,7 +1464,7 @@
    "channel_id": "UCt4SQjRhKOv6hLqyNo5G6hw",
    "date": "2025-06-25",
    "seconds": 55,
-   "views": 6618507,
+   "views": 6618872,
    "likes": 0,
    "comments": 1572,
    "query": "dark psychology tricks",
@@ -1361,48 +1477,20 @@
     {
      "d": "2026-12-31",
      "v": 6618507
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6618872
     }
    ],
    "subs": 1310000,
    "sig": {
-    "age_days": 554,
-    "views_per_day": 11947,
-    "recent_per_day": 458,
+    "age_days": 555,
+    "views_per_day": 11926,
+    "recent_per_day": 412,
     "engagement": 0.0002,
     "subs": 1310000,
     "views_per_sub": 5.1
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
-   "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
-   "creator": "DetectiveCbi",
-   "channel_id": "UCjxBG7lvYuCyKwoxEOQZnUg",
-   "date": "2026-11-07",
-   "seconds": 40,
-   "views": 6483551,
-   "likes": 121347,
-   "comments": 682,
-   "query": "dark psychology tricks",
-   "seen": "2026-12-28",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 6466720
-    },
-    {
-     "d": "2026-12-31",
-     "v": 6483551
-    }
-   ],
-   "subs": 56200,
-   "sig": {
-    "age_days": 54,
-    "views_per_day": 120066,
-    "recent_per_day": 16831,
-    "engagement": 0.0188,
-    "subs": 56200,
-    "views_per_sub": 115.4
    }
   },
   {
@@ -1412,9 +1500,9 @@
    "channel_id": "UC7ogBsKt4AoJBu8bObb0QiA",
    "date": "2026-07-30",
    "seconds": 885,
-   "views": 6513012,
-   "likes": 123528,
-   "comments": 2224,
+   "views": 6589460,
+   "likes": 124416,
+   "comments": 2240,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
@@ -1425,16 +1513,56 @@
     {
      "d": "2026-12-31",
      "v": 6513012
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6589460
     }
    ],
-   "subs": 258000,
+   "subs": 259000,
    "sig": {
-    "age_days": 154,
-    "views_per_day": 42292,
-    "recent_per_day": 60929,
-    "engagement": 0.0193,
-    "subs": 258000,
-    "views_per_sub": 25.2
+    "age_days": 155,
+    "views_per_day": 42513,
+    "recent_per_day": 68688,
+    "engagement": 0.0192,
+    "subs": 259000,
+    "views_per_sub": 25.4
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=azhxqrr3YDE",
+   "title": "Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane",
+   "creator": "DetectiveCbi",
+   "channel_id": "UCjxBG7lvYuCyKwoxEOQZnUg",
+   "date": "2026-11-07",
+   "seconds": 40,
+   "views": 6506931,
+   "likes": 121656,
+   "comments": 697,
+   "query": "dark psychology tricks",
+   "seen": "2026-12-28",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 6466720
+    },
+    {
+     "d": "2026-12-31",
+     "v": 6483551
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6506931
+    }
+   ],
+   "subs": 56200,
+   "sig": {
+    "age_days": 55,
+    "views_per_day": 118308,
+    "recent_per_day": 20106,
+    "engagement": 0.0188,
+    "subs": 56200,
+    "views_per_sub": 115.8
    }
   },
   {
@@ -1444,9 +1572,9 @@
    "channel_id": "UCYoUuK_uXILQmvip-6jDZ-A",
    "date": "2025-06-11",
    "seconds": 30,
-   "views": 6235412,
-   "likes": 219905,
-   "comments": 538,
+   "views": 6236776,
+   "likes": 219936,
+   "comments": 539,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/bGYryQp_fac/hqdefault.jpg",
@@ -1454,13 +1582,17 @@
     {
      "d": "2026-12-31",
      "v": 6235412
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6236776
     }
    ],
    "subs": 7000000,
    "sig": {
-    "age_days": 568,
-    "views_per_day": 10978,
-    "recent_per_day": null,
+    "age_days": 569,
+    "views_per_day": 10961,
+    "recent_per_day": 1364,
     "engagement": 0.0354,
     "subs": 7000000,
     "views_per_sub": 0.9
@@ -1473,7 +1605,7 @@
    "channel_id": "UCyqRBTBqDiUT3I5eD5NSm_g",
    "date": "2026-12-04",
    "seconds": 97,
-   "views": 6208112,
+   "views": 6208237,
    "likes": 0,
    "comments": 135,
    "query": "psychology facts manipulation",
@@ -1483,16 +1615,20 @@
     {
      "d": "2026-12-31",
      "v": 6208112
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6208237
     }
    ],
-   "subs": 28600,
+   "subs": 29400,
    "sig": {
-    "age_days": 27,
-    "views_per_day": 229930,
-    "recent_per_day": null,
+    "age_days": 28,
+    "views_per_day": 221723,
+    "recent_per_day": 125,
     "engagement": 0.0,
-    "subs": 28600,
-    "views_per_sub": 217.1
+    "subs": 29400,
+    "views_per_sub": 211.2
    }
   },
   {
@@ -1502,9 +1638,9 @@
    "channel_id": "UCybLp8ilBD6IRqzxdi1vkpw",
    "date": "2025-03-04",
    "seconds": 59,
-   "views": 6177229,
-   "likes": 216185,
-   "comments": 3490,
+   "views": 6179186,
+   "likes": 216200,
+   "comments": 3487,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/2MHYiqOOt50/hqdefault.jpg",
@@ -1512,13 +1648,17 @@
     {
      "d": "2026-12-31",
      "v": 6177229
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6179186
     }
    ],
    "subs": 1150000,
    "sig": {
-    "age_days": 667,
-    "views_per_day": 9261,
-    "recent_per_day": null,
+    "age_days": 668,
+    "views_per_day": 9250,
+    "recent_per_day": 1957,
     "engagement": 0.0356,
     "subs": 1150000,
     "views_per_sub": 5.4
@@ -1531,9 +1671,9 @@
    "channel_id": "UC-6IQO6g1NuJiaS3uTId3oQ",
    "date": "2025-10-12",
    "seconds": 1632,
-   "views": 6094220,
-   "likes": 246577,
-   "comments": 5878,
+   "views": 6103531,
+   "likes": 246704,
+   "comments": 5880,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
@@ -1544,13 +1684,17 @@
     {
      "d": "2026-12-31",
      "v": 6094220
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6103531
     }
    ],
    "subs": 870000,
    "sig": {
-    "age_days": 445,
-    "views_per_day": 13695,
-    "recent_per_day": 7753,
+    "age_days": 446,
+    "views_per_day": 13685,
+    "recent_per_day": 8532,
     "engagement": 0.0414,
     "subs": 870000,
     "views_per_sub": 7.0
@@ -1563,9 +1707,9 @@
    "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "date": "2025-04-21",
    "seconds": 8727,
-   "views": 5879448,
-   "likes": 136736,
-   "comments": 6632,
+   "views": 5886101,
+   "likes": 136826,
+   "comments": 6638,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/ZuiIvevLg40/hqdefault.jpg",
@@ -1573,13 +1717,17 @@
     {
      "d": "2026-12-31",
      "v": 5879448
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5886101
     }
    ],
    "subs": 22700000,
    "sig": {
-    "age_days": 619,
-    "views_per_day": 9498,
-    "recent_per_day": null,
+    "age_days": 620,
+    "views_per_day": 9494,
+    "recent_per_day": 6653,
     "engagement": 0.0244,
     "subs": 22700000,
     "views_per_sub": 0.3
@@ -1592,9 +1740,9 @@
    "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "date": "2026-03-19",
    "seconds": 6981,
-   "views": 5707626,
-   "likes": 98482,
-   "comments": 4963,
+   "views": 5717849,
+   "likes": 98567,
+   "comments": 4966,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "snaps": [
@@ -1605,13 +1753,17 @@
     {
      "d": "2026-12-31",
      "v": 5707626
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5717849
     }
    ],
    "subs": 22700000,
    "sig": {
-    "age_days": 287,
-    "views_per_day": 19887,
-    "recent_per_day": 8955,
+    "age_days": 288,
+    "views_per_day": 19854,
+    "recent_per_day": 9589,
     "engagement": 0.0181,
     "subs": 22700000,
     "views_per_sub": 0.3
@@ -1625,7 +1777,7 @@
    "channel_id": "UCZHR8X2wRAeIL1Dnlw0_PZQ",
    "date": "2025-04-04",
    "seconds": 59,
-   "views": 5480852,
+   "views": 5480899,
    "likes": 0,
    "comments": 918,
    "query": "psychology facts manipulation",
@@ -1638,47 +1790,22 @@
     {
      "d": "2026-12-31",
      "v": 5480852
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5480899
     }
    ],
    "subs": 278000,
    "sig": {
-    "age_days": 636,
-    "views_per_day": 8618,
-    "recent_per_day": 34,
+    "age_days": 637,
+    "views_per_day": 8604,
+    "recent_per_day": 40,
     "engagement": 0.0002,
     "subs": 278000,
     "views_per_sub": 19.7
    },
    "thumb": "https://i.ytimg.com/vi/m8JZdr2S7ao/hqdefault.jpg"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=SrMqGibe-9U",
-   "title": "5 Tips to Improve Your Communication Skills🔥|The Secret of Body Language| Prashant Kirad",
-   "creator": "ExpHub - Prashant Kirad",
-   "channel_id": "UCgoyBmLOMNWmsiVkj-MezyQ",
-   "date": "2025-01-10",
-   "seconds": 845,
-   "views": 5429857,
-   "likes": 215355,
-   "comments": 14382,
-   "query": "body language psychology",
-   "seen": "2026-12-31",
-   "thumb": "https://i.ytimg.com/vi/SrMqGibe-9U/hqdefault.jpg",
-   "snaps": [
-    {
-     "d": "2026-12-31",
-     "v": 5429857
-    }
-   ],
-   "subs": 12600000,
-   "sig": {
-    "age_days": 720,
-    "views_per_day": 7541,
-    "recent_per_day": null,
-    "engagement": 0.0423,
-    "subs": 12600000,
-    "views_per_sub": 0.4
-   }
   },
   {
    "url": "https://www.youtube.com/watch?v=h3M00JI8Iwo",
@@ -1687,9 +1814,9 @@
    "channel_id": "UCAuUUnT6oDeKwE6v1NGQxug",
    "date": "2025-11-02",
    "seconds": 862,
-   "views": 5438796,
-   "likes": 98525,
-   "comments": 2892,
+   "views": 5451869,
+   "likes": 98628,
+   "comments": 2893,
    "query": "dark psychology tricks",
    "seen": "2026-12-28",
    "snaps": [
@@ -1700,16 +1827,53 @@
     {
      "d": "2026-12-31",
      "v": 5438796
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5451869
     }
    ],
    "subs": 28100000,
    "sig": {
-    "age_days": 424,
-    "views_per_day": 12827,
-    "recent_per_day": 10125,
+    "age_days": 425,
+    "views_per_day": 12828,
+    "recent_per_day": 11599,
     "engagement": 0.0186,
     "subs": 28100000,
     "views_per_sub": 0.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SrMqGibe-9U",
+   "title": "5 Tips to Improve Your Communication Skills🔥|The Secret of Body Language| Prashant Kirad",
+   "creator": "ExpHub - Prashant Kirad",
+   "channel_id": "UCgoyBmLOMNWmsiVkj-MezyQ",
+   "date": "2025-01-10",
+   "seconds": 845,
+   "views": 5434981,
+   "likes": 215436,
+   "comments": 14384,
+   "query": "body language psychology",
+   "seen": "2026-12-31",
+   "thumb": "https://i.ytimg.com/vi/SrMqGibe-9U/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-31",
+     "v": 5429857
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5434981
+    }
+   ],
+   "subs": 12600000,
+   "sig": {
+    "age_days": 721,
+    "views_per_day": 7538,
+    "recent_per_day": 5124,
+    "engagement": 0.0423,
+    "subs": 12600000,
+    "views_per_sub": 0.4
    }
   },
   {
@@ -1719,9 +1883,9 @@
    "channel_id": "UCgXNTp0FnXCl-p1U1SV-LTQ",
    "date": "2025-06-05",
    "seconds": 694,
-   "views": 5290993,
-   "likes": 134210,
-   "comments": 3293,
+   "views": 5295167,
+   "likes": 134242,
+   "comments": 3295,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/yPwwrt5fOZg/hqdefault.jpg",
@@ -1729,16 +1893,20 @@
     {
      "d": "2026-12-31",
      "v": 5290993
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5295167
     }
    ],
    "subs": 316000,
    "sig": {
-    "age_days": 574,
-    "views_per_day": 9218,
-    "recent_per_day": null,
+    "age_days": 575,
+    "views_per_day": 9209,
+    "recent_per_day": 4174,
     "engagement": 0.026,
     "subs": 316000,
-    "views_per_sub": 16.7
+    "views_per_sub": 16.8
    }
   },
   {
@@ -1748,8 +1916,8 @@
    "channel_id": "UC3WnigkP1FwNNtYVYUFXf_w",
    "date": "2026-06-09",
    "seconds": 57,
-   "views": 5036420,
-   "likes": 108555,
+   "views": 5036488,
+   "likes": 108551,
    "comments": 613,
    "query": "dark psychology",
    "seen": "2026-12-28",
@@ -1761,13 +1929,17 @@
     {
      "d": "2026-12-31",
      "v": 5036420
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5036488
     }
    ],
    "subs": 551000,
    "sig": {
-    "age_days": 205,
-    "views_per_day": 24568,
-    "recent_per_day": 36,
+    "age_days": 206,
+    "views_per_day": 24449,
+    "recent_per_day": 52,
     "engagement": 0.0217,
     "subs": 551000,
     "views_per_sub": 9.1
@@ -1780,9 +1952,9 @@
    "channel_id": "UChKc14-vtKI4m7UcFFjl_IQ",
    "date": "2025-09-17",
    "seconds": 864,
-   "views": 4834511,
+   "views": 4840132,
    "likes": 0,
-   "comments": 6405,
+   "comments": 6404,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/TtNrfOMyEUs/hqdefault.jpg",
@@ -1790,13 +1962,17 @@
     {
      "d": "2026-12-31",
      "v": 4834511
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4840132
     }
    ],
    "subs": 564000,
    "sig": {
-    "age_days": 470,
-    "views_per_day": 10286,
-    "recent_per_day": null,
+    "age_days": 471,
+    "views_per_day": 10276,
+    "recent_per_day": 5621,
     "engagement": 0.0013,
     "subs": 564000,
     "views_per_sub": 8.6
@@ -1809,8 +1985,8 @@
    "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
    "date": "2025-03-16",
    "seconds": 47,
-   "views": 4596600,
-   "likes": 260476,
+   "views": 4598639,
+   "likes": 260525,
    "comments": 1189,
    "query": "dark psychology",
    "seen": "2026-12-28",
@@ -1822,13 +1998,17 @@
     {
      "d": "2026-12-31",
      "v": 4596600
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4598639
     }
    ],
    "subs": 4890000,
    "sig": {
-    "age_days": 655,
-    "views_per_day": 7018,
-    "recent_per_day": 1229,
+    "age_days": 656,
+    "views_per_day": 7010,
+    "recent_per_day": 1634,
     "engagement": 0.0569,
     "subs": 4890000,
     "views_per_sub": 0.9
@@ -1841,9 +2021,9 @@
    "channel_id": "UCnCS0XNLmBhlGLURM9iCggg",
    "date": "2025-06-14",
    "seconds": 1583,
-   "views": 4553803,
-   "likes": 104737,
-   "comments": 2975,
+   "views": 4565854,
+   "likes": 104986,
+   "comments": 2978,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "snaps": [
@@ -1854,16 +2034,20 @@
     {
      "d": "2026-12-31",
      "v": 4553803
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4565854
     }
    ],
    "subs": 143000,
    "sig": {
-    "age_days": 565,
-    "views_per_day": 8060,
-    "recent_per_day": 7492,
-    "engagement": 0.0237,
+    "age_days": 566,
+    "views_per_day": 8067,
+    "recent_per_day": 9772,
+    "engagement": 0.0236,
     "subs": 143000,
-    "views_per_sub": 31.8
+    "views_per_sub": 31.9
    },
    "thumb": "https://i.ytimg.com/vi/iYfPqg7aXH8/hqdefault.jpg"
   },
@@ -1874,8 +2058,8 @@
    "channel_id": "UCuDQAkkjknfLoZpE3iAydow",
    "date": "2025-05-13",
    "seconds": 446,
-   "views": 4342088,
-   "likes": 39960,
+   "views": 4357386,
+   "likes": 40023,
    "comments": 361,
    "query": "dark psychology",
    "seen": "2026-12-28",
@@ -1887,16 +2071,20 @@
     {
      "d": "2026-12-31",
      "v": 4342088
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4357386
     }
    ],
-   "subs": 7310,
+   "subs": 7320,
    "sig": {
-    "age_days": 597,
-    "views_per_day": 7273,
-    "recent_per_day": 7016,
+    "age_days": 598,
+    "views_per_day": 7287,
+    "recent_per_day": 11157,
     "engagement": 0.0093,
-    "subs": 7310,
-    "views_per_sub": 594.0
+    "subs": 7320,
+    "views_per_sub": 595.3
    }
   },
   {
@@ -1906,9 +2094,9 @@
    "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "date": "2025-03-10",
    "seconds": 8809,
-   "views": 4263791,
-   "likes": 109896,
-   "comments": 4432,
+   "views": 4265261,
+   "likes": 109903,
+   "comments": 4431,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/oIiv_335yus/hqdefault.jpg",
@@ -1916,13 +2104,17 @@
     {
      "d": "2026-12-31",
      "v": 4263791
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4265261
     }
    ],
    "subs": 22700000,
    "sig": {
-    "age_days": 661,
-    "views_per_day": 6451,
-    "recent_per_day": null,
+    "age_days": 662,
+    "views_per_day": 6443,
+    "recent_per_day": 1470,
     "engagement": 0.0268,
     "subs": 22700000,
     "views_per_sub": 0.2
@@ -1935,7 +2127,7 @@
    "channel_id": "UCeX0yCWJmWHMTsPW1pJ3DpA",
    "date": "2025-10-07",
    "seconds": 27,
-   "views": 4077165,
+   "views": 4077934,
    "likes": 0,
    "comments": 873,
    "query": "dark psychology",
@@ -1948,13 +2140,17 @@
     {
      "d": "2026-12-31",
      "v": 4077165
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4077934
     }
    ],
    "subs": 181000,
    "sig": {
-    "age_days": 450,
-    "views_per_day": 9060,
-    "recent_per_day": 510,
+    "age_days": 451,
+    "views_per_day": 9042,
+    "recent_per_day": 640,
     "engagement": 0.0002,
     "subs": 181000,
     "views_per_sub": 22.5
@@ -1967,8 +2163,8 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2025-04-03",
    "seconds": 5574,
-   "views": 3902374,
-   "likes": 76643,
+   "views": 3907091,
+   "likes": 76706,
    "comments": 2327,
    "query": "body language psychology",
    "seen": "2026-12-31",
@@ -1977,13 +2173,17 @@
     {
      "d": "2026-12-31",
      "v": 3902374
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3907091
     }
    ],
    "subs": 23900000,
    "sig": {
-    "age_days": 637,
-    "views_per_day": 6126,
-    "recent_per_day": null,
+    "age_days": 638,
+    "views_per_day": 6124,
+    "recent_per_day": 4717,
     "engagement": 0.0202,
     "subs": 23900000,
     "views_per_sub": 0.2
@@ -1996,9 +2196,9 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2025-09-11",
    "seconds": 5756,
-   "views": 3817786,
-   "likes": 66278,
-   "comments": 2938,
+   "views": 3827253,
+   "likes": 66331,
+   "comments": 2940,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/mcp_fX9TSYg/hqdefault.jpg",
@@ -2006,13 +2206,17 @@
     {
      "d": "2026-12-31",
      "v": 3817786
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3827253
     }
    ],
    "subs": 23900000,
    "sig": {
-    "age_days": 476,
-    "views_per_day": 8021,
-    "recent_per_day": null,
+    "age_days": 477,
+    "views_per_day": 8024,
+    "recent_per_day": 9467,
     "engagement": 0.0181,
     "subs": 23900000,
     "views_per_sub": 0.2
@@ -2025,9 +2229,9 @@
    "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "date": "2025-02-03",
    "seconds": 8063,
-   "views": 3690790,
-   "likes": 74402,
-   "comments": 3934,
+   "views": 3694007,
+   "likes": 74432,
+   "comments": 3935,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/zg4Ta7vXiIM/hqdefault.jpg",
@@ -2035,13 +2239,17 @@
     {
      "d": "2026-12-31",
      "v": 3690790
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3694007
     }
    ],
    "subs": 22700000,
    "sig": {
-    "age_days": 696,
-    "views_per_day": 5303,
-    "recent_per_day": null,
+    "age_days": 697,
+    "views_per_day": 5300,
+    "recent_per_day": 3217,
     "engagement": 0.0212,
     "subs": 22700000,
     "views_per_sub": 0.2
@@ -2054,9 +2262,9 @@
    "channel_id": "UC2XVyJEy-nGL9TCrw2TtWew",
    "date": "2026-04-26",
    "seconds": 36,
-   "views": 3461357,
+   "views": 3461965,
    "likes": 0,
-   "comments": 649,
+   "comments": 648,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2067,13 +2275,17 @@
     {
      "d": "2026-12-31",
      "v": 3461357
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3461965
     }
    ],
    "subs": 252000,
    "sig": {
-    "age_days": 249,
-    "views_per_day": 13901,
-    "recent_per_day": 357,
+    "age_days": 250,
+    "views_per_day": 13848,
+    "recent_per_day": 482,
     "engagement": 0.0002,
     "subs": 252000,
     "views_per_sub": 13.7
@@ -2086,8 +2298,8 @@
    "channel_id": "UCQUnqaW8Q33siyLYhisN7HQ",
    "date": "2025-04-18",
    "seconds": 2954,
-   "views": 3399960,
-   "likes": 48182,
+   "views": 3403479,
+   "likes": 48207,
    "comments": 427,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
@@ -2096,15 +2308,19 @@
     {
      "d": "2026-12-31",
      "v": 3399960
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3403479
     }
    ],
-   "subs": 353000,
+   "subs": 354000,
    "sig": {
-    "age_days": 622,
-    "views_per_day": 5466,
-    "recent_per_day": null,
+    "age_days": 623,
+    "views_per_day": 5463,
+    "recent_per_day": 3519,
     "engagement": 0.0143,
-    "subs": 353000,
+    "subs": 354000,
     "views_per_sub": 9.6
    }
   },
@@ -2115,9 +2331,9 @@
    "channel_id": "UCFRCiFkWWJN2rO6dsKU9-1A",
    "date": "2025-03-06",
    "seconds": 8126,
-   "views": 3376486,
-   "likes": 117344,
-   "comments": 5143,
+   "views": 3378367,
+   "likes": 117360,
+   "comments": 5122,
    "query": "body language psychology",
    "seen": "2026-12-31",
    "snaps": [
@@ -2128,13 +2344,17 @@
     {
      "d": "2026-12-31",
      "v": 3376486
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3378367
     }
    ],
    "subs": 3550000,
    "sig": {
-    "age_days": 665,
-    "views_per_day": 5077,
-    "recent_per_day": 1537,
+    "age_days": 666,
+    "views_per_day": 5073,
+    "recent_per_day": 1709,
     "engagement": 0.0363,
     "subs": 3550000,
     "views_per_sub": 1.0
@@ -2148,9 +2368,9 @@
    "channel_id": "UCkU9HmXzticnLZamoXpR6vA",
    "date": "2026-12-06",
    "seconds": 45,
-   "views": 3305327,
-   "likes": 84687,
-   "comments": 155,
+   "views": 3399172,
+   "likes": 86570,
+   "comments": 162,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2161,16 +2381,20 @@
     {
      "d": "2026-12-31",
      "v": 3305327
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3399172
     }
    ],
-   "subs": 56100,
+   "subs": 56600,
    "sig": {
-    "age_days": 25,
-    "views_per_day": 132213,
-    "recent_per_day": 36394,
-    "engagement": 0.0257,
-    "subs": 56100,
-    "views_per_sub": 58.9
+    "age_days": 26,
+    "views_per_day": 130737,
+    "recent_per_day": 65120,
+    "engagement": 0.0255,
+    "subs": 56600,
+    "views_per_sub": 60.1
    }
   },
   {
@@ -2180,9 +2404,9 @@
    "channel_id": "UCeovcmqzOxXAtXCUx62e9Xw",
    "date": "2025-06-22",
    "seconds": 339,
-   "views": 3261817,
-   "likes": 117813,
-   "comments": 1509,
+   "views": 3267690,
+   "likes": 117984,
+   "comments": 1510,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "snaps": [
@@ -2193,13 +2417,17 @@
     {
      "d": "2026-12-31",
      "v": 3261817
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3267690
     }
    ],
    "subs": 249000,
    "sig": {
-    "age_days": 557,
+    "age_days": 558,
     "views_per_day": 5856,
-    "recent_per_day": 3589,
+    "recent_per_day": 4731,
     "engagement": 0.0366,
     "subs": 249000,
     "views_per_sub": 13.1
@@ -2213,9 +2441,9 @@
    "channel_id": "UCbrSe4uBIeqJweOYnJAOsrw",
    "date": "2025-07-30",
    "seconds": 745,
-   "views": 3075753,
-   "likes": 105428,
-   "comments": 4821,
+   "views": 3078113,
+   "likes": 105458,
+   "comments": 4822,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "snaps": [
@@ -2226,13 +2454,17 @@
     {
      "d": "2026-12-31",
      "v": 3075753
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3078113
     }
    ],
    "subs": 736000,
    "sig": {
-    "age_days": 519,
-    "views_per_day": 5926,
-    "recent_per_day": 1763,
+    "age_days": 520,
+    "views_per_day": 5919,
+    "recent_per_day": 2062,
     "engagement": 0.0358,
     "subs": 736000,
     "views_per_sub": 4.2
@@ -2246,9 +2478,9 @@
    "channel_id": "UCIyCXxOCbPa5uZGNTU4H-Ww",
    "date": "2025-07-11",
    "seconds": 81,
-   "views": 3025895,
-   "likes": 259324,
-   "comments": 5582,
+   "views": 3026230,
+   "likes": 259333,
+   "comments": 5584,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2259,13 +2491,17 @@
     {
      "d": "2026-12-31",
      "v": 3025895
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3026230
     }
    ],
    "subs": 4890000,
    "sig": {
-    "age_days": 538,
-    "views_per_day": 5624,
-    "recent_per_day": 258,
+    "age_days": 539,
+    "views_per_day": 5615,
+    "recent_per_day": 296,
     "engagement": 0.0875,
     "subs": 4890000,
     "views_per_sub": 0.6
@@ -2278,9 +2514,9 @@
    "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
    "date": "2026-12-07",
    "seconds": 44,
-   "views": 2852175,
-   "likes": 136948,
-   "comments": 777,
+   "views": 2873317,
+   "likes": 137664,
+   "comments": 779,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/nMMRtDpn_Xs/hqdefault.jpg",
@@ -2288,14 +2524,18 @@
     {
      "d": "2026-12-31",
      "v": 2852175
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2873317
     }
    ],
    "subs": 19500000,
    "sig": {
-    "age_days": 24,
-    "views_per_day": 118841,
-    "recent_per_day": null,
-    "engagement": 0.0483,
+    "age_days": 25,
+    "views_per_day": 114933,
+    "recent_per_day": 21142,
+    "engagement": 0.0482,
     "subs": 19500000,
     "views_per_sub": 0.1
    }
@@ -2307,9 +2547,9 @@
    "channel_id": "UCZHR8X2wRAeIL1Dnlw0_PZQ",
    "date": "2025-04-02",
    "seconds": 404,
-   "views": 2706899,
+   "views": 2708344,
    "likes": 0,
-   "comments": 1605,
+   "comments": 1606,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "snaps": [
@@ -2320,13 +2560,17 @@
     {
      "d": "2026-12-31",
      "v": 2706899
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2708344
     }
    ],
    "subs": 278000,
    "sig": {
-    "age_days": 638,
-    "views_per_day": 4243,
-    "recent_per_day": 970,
+    "age_days": 639,
+    "views_per_day": 4238,
+    "recent_per_day": 1208,
     "engagement": 0.0006,
     "subs": 278000,
     "views_per_sub": 9.7
@@ -2340,9 +2584,9 @@
    "channel_id": "UCDYq8s2gxA-TshcZ8SbNj2Q",
    "date": "2026-01-30",
    "seconds": 2125,
-   "views": 2590144,
-   "likes": 60904,
-   "comments": 6603,
+   "views": 2593072,
+   "likes": 60972,
+   "comments": 6605,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2353,13 +2597,17 @@
     {
      "d": "2026-12-31",
      "v": 2590144
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2593072
     }
    ],
    "subs": 282000,
    "sig": {
-    "age_days": 335,
-    "views_per_day": 7732,
-    "recent_per_day": 2080,
+    "age_days": 336,
+    "views_per_day": 7717,
+    "recent_per_day": 2504,
     "engagement": 0.0261,
     "subs": 282000,
     "views_per_sub": 9.2
@@ -2372,9 +2620,9 @@
    "channel_id": "UCybLp8ilBD6IRqzxdi1vkpw",
    "date": "2025-03-14",
    "seconds": 60,
-   "views": 2489466,
-   "likes": 90204,
-   "comments": 2661,
+   "views": 2489538,
+   "likes": 90202,
+   "comments": 2660,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/qwtG4nyu6Uw/hqdefault.jpg",
@@ -2382,13 +2630,17 @@
     {
      "d": "2026-12-31",
      "v": 2489466
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2489538
     }
    ],
    "subs": 1150000,
    "sig": {
-    "age_days": 657,
-    "views_per_day": 3789,
-    "recent_per_day": null,
+    "age_days": 658,
+    "views_per_day": 3783,
+    "recent_per_day": 72,
     "engagement": 0.0373,
     "subs": 1150000,
     "views_per_sub": 2.2
@@ -2401,9 +2653,9 @@
    "channel_id": "UCGjoMbj6eU0XKF6UnKHARAg",
    "date": "2026-07-22",
    "seconds": 49,
-   "views": 2402296,
-   "likes": 102388,
-   "comments": 19382,
+   "views": 2402864,
+   "likes": 102401,
+   "comments": 19374,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2414,16 +2666,20 @@
     {
      "d": "2026-12-31",
      "v": 2402296
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2402864
     }
    ],
-   "subs": 63300,
+   "subs": 63400,
    "sig": {
-    "age_days": 162,
-    "views_per_day": 14829,
-    "recent_per_day": 338,
+    "age_days": 163,
+    "views_per_day": 14741,
+    "recent_per_day": 453,
     "engagement": 0.0507,
-    "subs": 63300,
-    "views_per_sub": 38.0
+    "subs": 63400,
+    "views_per_sub": 37.9
    }
   },
   {
@@ -2433,9 +2689,9 @@
    "channel_id": "UCk2U-Oqn7RXf-ydPqfSxG5g",
    "date": "2026-07-20",
    "seconds": 3801,
-   "views": 2376057,
-   "likes": 39635,
-   "comments": 3143,
+   "views": 2407403,
+   "likes": 39826,
+   "comments": 3162,
    "query": "how to spot a manipulator",
    "seen": "2026-12-31",
    "snaps": [
@@ -2446,15 +2702,19 @@
     {
      "d": "2026-12-31",
      "v": 2376057
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2407403
     }
    ],
-   "subs": 6660000,
+   "subs": 6670000,
    "sig": {
-    "age_days": 164,
-    "views_per_day": 14488,
-    "recent_per_day": 33495,
-    "engagement": 0.018,
-    "subs": 6660000,
+    "age_days": 165,
+    "views_per_day": 14590,
+    "recent_per_day": 32420,
+    "engagement": 0.0179,
+    "subs": 6670000,
     "views_per_sub": 0.4
    },
    "thumb": "https://i.ytimg.com/vi/ybrv66DM9Dw/hqdefault.jpg"
@@ -2466,9 +2726,9 @@
    "channel_id": "UCcDcn4rfCoJfQZZXnzv3SQQ",
    "date": "2025-02-20",
    "seconds": 154,
-   "views": 2241583,
-   "likes": 132240,
-   "comments": 1544,
+   "views": 2241716,
+   "likes": 132244,
+   "comments": 1545,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
    "snaps": [
@@ -2479,13 +2739,17 @@
     {
      "d": "2026-12-31",
      "v": 2241583
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2241716
     }
    ],
    "subs": 285000,
    "sig": {
-    "age_days": 679,
-    "views_per_day": 3301,
-    "recent_per_day": 118,
+    "age_days": 680,
+    "views_per_day": 3297,
+    "recent_per_day": 126,
     "engagement": 0.0597,
     "subs": 285000,
     "views_per_sub": 7.9
@@ -2498,9 +2762,9 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2026-06-16",
    "seconds": 8294,
-   "views": 2013848,
-   "likes": 40988,
-   "comments": 1926,
+   "views": 2015913,
+   "likes": 41002,
+   "comments": 1925,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2511,13 +2775,17 @@
     {
      "d": "2026-12-31",
      "v": 2013848
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2015913
     }
    ],
    "subs": 23900000,
    "sig": {
-    "age_days": 198,
-    "views_per_day": 10171,
-    "recent_per_day": 1615,
+    "age_days": 199,
+    "views_per_day": 10130,
+    "recent_per_day": 1840,
     "engagement": 0.0213,
     "subs": 23900000,
     "views_per_sub": 0.1
@@ -2530,9 +2798,9 @@
    "channel_id": "UCeir7Wbzzfg43c1eL7PSa3g",
    "date": "2025-08-20",
    "seconds": 4542,
-   "views": 1985258,
-   "likes": 24825,
-   "comments": 2798,
+   "views": 1988358,
+   "likes": 24841,
+   "comments": 2801,
    "query": "how to spot a manipulator",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/0GJdPRUAxeA/hqdefault.jpg",
@@ -2540,13 +2808,17 @@
     {
      "d": "2026-12-31",
      "v": 1985258
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1988358
     }
    ],
    "subs": 1700000,
    "sig": {
-    "age_days": 498,
-    "views_per_day": 3986,
-    "recent_per_day": null,
+    "age_days": 499,
+    "views_per_day": 3985,
+    "recent_per_day": 3100,
     "engagement": 0.0139,
     "subs": 1700000,
     "views_per_sub": 1.2
@@ -2559,9 +2831,9 @@
    "channel_id": "UCDYq8s2gxA-TshcZ8SbNj2Q",
    "date": "2025-08-28",
    "seconds": 2507,
-   "views": 1953865,
-   "likes": 40447,
-   "comments": 1745,
+   "views": 1955770,
+   "likes": 40473,
+   "comments": 1746,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "snaps": [
@@ -2572,13 +2844,17 @@
     {
      "d": "2026-12-31",
      "v": 1953865
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1955770
     }
    ],
    "subs": 282000,
    "sig": {
-    "age_days": 490,
-    "views_per_day": 3987,
-    "recent_per_day": 1588,
+    "age_days": 491,
+    "views_per_day": 3983,
+    "recent_per_day": 1746,
     "engagement": 0.0216,
     "subs": 282000,
     "views_per_sub": 6.9
@@ -2592,8 +2868,8 @@
    "channel_id": "UCjPH5FTJsPZHDrbxDlo_WNw",
    "date": "2025-09-26",
    "seconds": 52,
-   "views": 1936462,
-   "likes": 57163,
+   "views": 1936861,
+   "likes": 57167,
    "comments": 1972,
    "query": "how to spot a manipulator",
    "seen": "2026-12-31",
@@ -2602,13 +2878,17 @@
     {
      "d": "2026-12-31",
      "v": 1936462
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1936861
     }
    ],
    "subs": 15800,
    "sig": {
-    "age_days": 461,
-    "views_per_day": 4201,
-    "recent_per_day": null,
+    "age_days": 462,
+    "views_per_day": 4192,
+    "recent_per_day": 399,
     "engagement": 0.0305,
     "subs": 15800,
     "views_per_sub": 122.6
@@ -2621,9 +2901,9 @@
    "channel_id": "UCDYq8s2gxA-TshcZ8SbNj2Q",
    "date": "2025-08-04",
    "seconds": 1832,
-   "views": 1917737,
-   "likes": 40901,
-   "comments": 1744,
+   "views": 1926253,
+   "likes": 41044,
+   "comments": 1746,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2634,13 +2914,17 @@
     {
      "d": "2026-12-31",
      "v": 1917737
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1926253
     }
    ],
    "subs": 282000,
    "sig": {
-    "age_days": 514,
-    "views_per_day": 3731,
-    "recent_per_day": 5929,
+    "age_days": 515,
+    "views_per_day": 3740,
+    "recent_per_day": 7222,
     "engagement": 0.0222,
     "subs": 282000,
     "views_per_sub": 6.8
@@ -2653,9 +2937,9 @@
    "channel_id": "UCg8nfgT3BjtT4I9GVErWzGg",
    "date": "2025-08-15",
    "seconds": 486,
-   "views": 1864510,
-   "likes": 33887,
-   "comments": 3296,
+   "views": 1865566,
+   "likes": 33893,
+   "comments": 3297,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2666,13 +2950,17 @@
     {
      "d": "2026-12-31",
      "v": 1864510
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1865566
     }
    ],
    "subs": 67600,
    "sig": {
-    "age_days": 503,
-    "views_per_day": 3707,
-    "recent_per_day": 845,
+    "age_days": 504,
+    "views_per_day": 3702,
+    "recent_per_day": 950,
     "engagement": 0.0199,
     "subs": 67600,
     "views_per_sub": 27.6
@@ -2685,8 +2973,8 @@
    "channel_id": "UCsguRUxh-0DiryIdPPWFeCQ",
    "date": "2025-05-26",
    "seconds": 404,
-   "views": 1729582,
-   "likes": 43381,
+   "views": 1730791,
+   "likes": 43400,
    "comments": 823,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
@@ -2698,13 +2986,17 @@
     {
      "d": "2026-12-31",
      "v": 1729582
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1730791
     }
    ],
    "subs": 152000,
    "sig": {
-    "age_days": 584,
-    "views_per_day": 2962,
-    "recent_per_day": 2037,
+    "age_days": 585,
+    "views_per_day": 2959,
+    "recent_per_day": 1623,
     "engagement": 0.0256,
     "subs": 152000,
     "views_per_sub": 11.4
@@ -2718,9 +3010,9 @@
    "channel_id": "UC6hTWH55msNTkbz0hvsGVgw",
    "date": "2026-01-09",
    "seconds": 907,
-   "views": 1716473,
-   "likes": 53374,
-   "comments": 1107,
+   "views": 1720967,
+   "likes": 53470,
+   "comments": 1108,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2731,16 +3023,20 @@
     {
      "d": "2026-12-31",
      "v": 1716473
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1720967
     }
    ],
    "subs": 178000,
    "sig": {
-    "age_days": 356,
-    "views_per_day": 4822,
-    "recent_per_day": 3250,
+    "age_days": 357,
+    "views_per_day": 4821,
+    "recent_per_day": 3872,
     "engagement": 0.0317,
     "subs": 178000,
-    "views_per_sub": 9.6
+    "views_per_sub": 9.7
    }
   },
   {
@@ -2750,9 +3046,9 @@
    "channel_id": "UCMm3HX0VlUfM_UzU1j-w-BQ",
    "date": "2025-03-24",
    "seconds": 10453,
-   "views": 1703144,
-   "likes": 35704,
-   "comments": 924,
+   "views": 1705929,
+   "likes": 35738,
+   "comments": 926,
    "query": "psychology facts manipulation",
    "seen": "2026-12-31",
    "snaps": [
@@ -2763,13 +3059,17 @@
     {
      "d": "2026-12-31",
      "v": 1703144
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1705929
     }
    ],
    "subs": 212000,
    "sig": {
-    "age_days": 647,
-    "views_per_day": 2632,
-    "recent_per_day": 2496,
+    "age_days": 648,
+    "views_per_day": 2633,
+    "recent_per_day": 2640,
     "engagement": 0.0215,
     "subs": 212000,
     "views_per_sub": 8.0
@@ -2783,9 +3083,9 @@
    "channel_id": "UCJ1424bmoHuSZIH8aXvvpww",
    "date": "2026-06-02",
    "seconds": 757,
-   "views": 1629252,
-   "likes": 45531,
-   "comments": 1142,
+   "views": 1636107,
+   "likes": 45634,
+   "comments": 1144,
    "query": "dark psychology",
    "seen": "2026-12-28",
    "snaps": [
@@ -2796,16 +3096,20 @@
     {
      "d": "2026-12-31",
      "v": 1629252
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1636107
     }
    ],
    "subs": 149000,
    "sig": {
-    "age_days": 212,
-    "views_per_day": 7685,
-    "recent_per_day": 5444,
+    "age_days": 213,
+    "views_per_day": 7681,
+    "recent_per_day": 6150,
     "engagement": 0.0286,
     "subs": 149000,
-    "views_per_sub": 10.9
+    "views_per_sub": 11.0
    }
   },
   {
@@ -2815,7 +3119,7 @@
    "channel_id": "UCoDKTXGLONajQUm_xDupArw",
    "date": "2026-06-21",
    "seconds": 45,
-   "views": 1600862,
+   "views": 1600865,
    "likes": 0,
    "comments": 1209,
    "query": "how to spot a manipulator",
@@ -2825,13 +3129,17 @@
     {
      "d": "2026-12-31",
      "v": 1600862
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1600865
     }
    ],
    "subs": 228000,
    "sig": {
-    "age_days": 193,
-    "views_per_day": 8295,
-    "recent_per_day": null,
+    "age_days": 194,
+    "views_per_day": 8252,
+    "recent_per_day": 3,
     "engagement": 0.0008,
     "subs": 228000,
     "views_per_sub": 7.0
@@ -2844,8 +3152,8 @@
    "channel_id": "UCXRSNxnGdfXAKmlucGIdQ2Q",
    "date": "2025-02-23",
    "seconds": 11492,
-   "views": 1551891,
-   "likes": 48300,
+   "views": 1552377,
+   "likes": 48299,
    "comments": 1678,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
@@ -2857,13 +3165,17 @@
     {
      "d": "2026-12-31",
      "v": 1551891
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1552377
     }
    ],
    "subs": 248000,
    "sig": {
-    "age_days": 676,
-    "views_per_day": 2296,
-    "recent_per_day": 438,
+    "age_days": 677,
+    "views_per_day": 2293,
+    "recent_per_day": 462,
     "engagement": 0.0322,
     "subs": 248000,
     "views_per_sub": 6.3
@@ -2876,8 +3188,8 @@
    "channel_id": "UCim0ZIz8SAQGPvg4mJHG3JA",
    "date": "2026-02-10",
    "seconds": 33,
-   "views": 1491696,
-   "likes": 21885,
+   "views": 1492054,
+   "likes": 21889,
    "comments": 90,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
@@ -2889,13 +3201,17 @@
     {
      "d": "2026-12-31",
      "v": 1491696
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1492054
     }
    ],
    "subs": 5370000,
    "sig": {
-    "age_days": 324,
-    "views_per_day": 4604,
-    "recent_per_day": 386,
+    "age_days": 325,
+    "views_per_day": 4591,
+    "recent_per_day": 372,
     "engagement": 0.0147,
     "subs": 5370000,
     "views_per_sub": 0.3
@@ -2908,8 +3224,8 @@
    "channel_id": "UC8gdRHRSvjS6qParAfjHN_w",
    "date": "2025-08-07",
    "seconds": 59,
-   "views": 1384621,
-   "likes": 90812,
+   "views": 1384875,
+   "likes": 90815,
    "comments": 1053,
    "query": "manipulation tactics",
    "seen": "2026-12-28",
@@ -2921,13 +3237,17 @@
     {
      "d": "2026-12-31",
      "v": 1384621
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1384875
     }
    ],
    "subs": 463000,
    "sig": {
-    "age_days": 511,
-    "views_per_day": 2710,
-    "recent_per_day": 173,
+    "age_days": 512,
+    "views_per_day": 2705,
+    "recent_per_day": 214,
     "engagement": 0.0663,
     "subs": 463000,
     "views_per_sub": 3.0
@@ -3005,6 +3325,28 @@
    "thumb": "https://i.ytimg.com/vi/cpf1lac7SHY/hqdefault.jpg"
   },
   {
+   "url": "https://www.youtube.com/watch?v=0UCxa96xCpA",
+   "title": "Psychology Of Insult Reply #aura #psychology #motivation",
+   "creator": "Mr. Monster",
+   "channel_id": "UCe9zuVPyY67gl_hTvnr8jJg",
+   "date": "2026-12-16",
+   "seconds": 48,
+   "views": 856764,
+   "likes": 26690,
+   "comments": 5541
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RrLo3_vbdWU",
+   "title": "Cops Spot Attacks Seconds Early Using This 4-Letter Trick (COPE) 🔥",
+   "creator": "Motivational Hub ",
+   "channel_id": "UCoDKTXGLONajQUm_xDupArw",
+   "date": "2026-12-18",
+   "seconds": 138,
+   "views": 828639,
+   "likes": 0,
+   "comments": 842
+  },
+  {
    "url": "https://www.youtube.com/watch?v=-rVUKkMUqrU",
    "title": "7 Rare Manipulation Tactics Used by Master Manipulators",
    "creator": "Manipulation Unleashed",
@@ -3017,6 +3359,39 @@
    "query": "how to spot a manipulator",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/-rVUKkMUqrU/hqdefault.jpg"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qNqE_pII8pk",
+   "title": "Uska Haath Kahan Hai? Wahi Sab Bata Deta Hai 👀 Part 1",
+   "creator": "Sowhat Animation ",
+   "channel_id": "UCqxa3ya9Mge4WiyDkDm7RSA",
+   "date": "2026-12-25",
+   "seconds": 35,
+   "views": 820037,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NVLj82opJio",
+   "title": "Decode Their Eyes 👀 | Psychology of Eye Contact",
+   "creator": "Focus Titans",
+   "channel_id": "UC1VbR-7FaT2E4E9NtFEsrAw",
+   "date": "2026-12-17",
+   "seconds": 45,
+   "views": 762559,
+   "likes": 0,
+   "comments": 71
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xkyE13rs5Eg",
+   "title": "Kya Wo Bhi Tumhe Pasand Karta Hai? Ye 3 Signs Dekho ❤️👀 #shorts",
+   "creator": "Motivation Loop",
+   "channel_id": "UClYYpPTpePtGKlK5lS7_XRQ",
+   "date": "2026-12-26",
+   "seconds": 48,
+   "views": 760722,
+   "likes": 0,
+   "comments": 7929
   },
   {
    "url": "https://www.youtube.com/watch?v=vh7TAnbeK70",
@@ -3099,6 +3474,17 @@
    "thumb": "https://i.ytimg.com/vi/JFQ63eUDWpA/hqdefault.jpg"
   },
   {
+   "url": "https://www.youtube.com/watch?v=Xfo7QFGrCcQ",
+   "title": "#zeroviews",
+   "creator": "Yousaf Jokhio",
+   "channel_id": "UCcX1oG3u2IB4f_iV5NJ9PuA",
+   "date": "2026-12-15",
+   "seconds": 101,
+   "views": 589455,
+   "likes": 18512,
+   "comments": 361
+  },
+  {
    "url": "https://www.youtube.com/watch?v=b_9HYPlYVsA",
    "title": "How to Spot Fake Friends  #fakefriends #humanbehavior #envy #psychologyfacts",
    "creator": "The Alpha Mind",
@@ -3119,9 +3505,20 @@
    "channel_id": "UCo3gfrzNZdtZ01KBdvW4q7A",
    "date": "2026-12-15",
    "seconds": 75,
-   "views": 500942,
-   "likes": 28727,
-   "comments": 477
+   "views": 514195,
+   "likes": 29375,
+   "comments": 480
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SD0uf3quYGU",
+   "title": "Trump's DECLINE Gets MUCH WORSE Thinks Election Coming Soon: Psychology & Body Language",
+   "creator": "Dr. G Explains",
+   "channel_id": "UCOmjR-JVOshlZbUoQYOCxWg",
+   "date": "2026-12-05",
+   "seconds": 723,
+   "views": 496926,
+   "likes": 23970,
+   "comments": 3205
   },
   {
    "url": "https://www.youtube.com/watch?v=PTE1Wx0JZRo",
@@ -3147,6 +3544,17 @@
    "views": 467402,
    "likes": 3784,
    "comments": 60
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5P_xSogWlSU",
+   "title": "Trump Having HEALTH ISSUES & Sleeping at G20? Psychology & Body Language",
+   "creator": "Dr. G Explains",
+   "channel_id": "UCOmjR-JVOshlZbUoQYOCxWg",
+   "date": "2026-12-15",
+   "seconds": 681,
+   "views": 466248,
+   "likes": 21415,
+   "comments": 3108
   },
   {
    "url": "https://www.youtube.com/watch?v=ENbmmj4iyHY",

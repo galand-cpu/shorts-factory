@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
- "refreshed": "2026-12-31",
+ "refreshed": "2027-01-01",
  "threshold": 1000000,
  "next_query": 3,
  "measured": [
-  "62 top videos (median 5,470,936); compared with 12 under 1M from the same searches",
+  "62 top videos (median 5,507,124); compared with 12 under 1M from the same searches",
   "length: median 608 s on 1M+ videos; 19 of 62 are 60 s or shorter (under 1M: median 958 s)",
   "a number in the title: 16% of 1M+ vs 33% under 1M",
   "a question in the title: 8% of 1M+ vs 17% under 1M",
@@ -12,7 +12,7 @@
   "the title starts with \"why/how\": 26% of 1M+ vs 0% under 1M",
   "a word in CAPITALS: 32% of 1M+ vs 25% under 1M",
   "title words: median 9 on 1M+ vs 10 under 1M",
-  "SERIES: The Space Race has 7 million-view videos in the library (a repeatable format), e.g. How SpaceX Will Build a City on Mars | How Starlink Actually Works | How NASA Will Build A City On The Moon",
+  "SERIES: The Space Race has 7 million-view videos in the library (a repeatable format), e.g. How Starlink Actually Works | How SpaceX Will Build a City on Mars | How NASA Will Build A City On The Moon",
   "SERIES: Cleo Abram has 4 million-view videos in the library (a repeatable format), e.g. Artemis II Is HOME! Here’s What They Did. | Microsoft's New Quantum Chip, Explained | New NVIDIA and Disney Robot Explained"
  ],
  "recipes": [
@@ -57,61 +57,61 @@
     "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
     "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
     "creator": "What If Arcade",
-    "value": 31733616
+    "value": 31759985
    },
    {
     "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
     "title": "AI Just Crossed the Terrifying Line - Now What?",
     "creator": "Kurzgesagt – In a Nutshell",
-    "value": 25562716
+    "value": 25587345
    },
    {
     "url": "https://www.youtube.com/watch?v=FLcrvMfHUJM",
     "title": "MIT Explains the 12 Possible Endings for AI",
     "creator": "Species | Documenting AGI",
-    "value": 19141363
+    "value": 19180473
    },
    {
     "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
     "title": "Fiber Optics are so much cooler than I thought",
     "creator": "Veritasium",
-    "value": 18849562
+    "value": 18898275
    },
    {
     "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
     "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
     "creator": "MindKnowledgePower",
-    "value": 18662456
+    "value": 18664177
    },
    {
     "url": "https://www.youtube.com/watch?v=nFRYgfitomc",
     "title": "How Does An AI Like ChatGPT Learn 😮",
     "creator": "Zack D. Films",
-    "value": 18399122
+    "value": 18399619
    },
    {
     "url": "https://www.youtube.com/watch?v=ar4bhD5Y910",
     "title": "Here Is How Neural Network Work... | #neuralnetworks #chatgpt #usa #newyork #physics #demo #science",
     "creator": "Awareness",
-    "value": 17761025
+    "value": 17761190
    },
    {
     "url": "https://www.youtube.com/watch?v=oBzVREBxCpw",
     "title": "🚀 India's Toll Revolution is Here! | MLFF Explained #shorts",
     "creator": "Shubham Paliwal",
-    "value": 17362380
+    "value": 17362624
    },
    {
     "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
     "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
     "creator": "WhisperVerse",
-    "value": 17322435
+    "value": 18144052
    },
    {
     "url": "https://www.youtube.com/watch?v=1fneo2gHJAY",
     "title": "This Is How AI Data Centers Keep Servers Cool Using Immersion Cooling Technology 🤯💧",
     "creator": "Techie Sapien",
-    "value": 16069724
+    "value": 16086718
    }
   ],
   "fastest_now": [
@@ -119,61 +119,61 @@
     "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
     "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
     "creator": "WhisperVerse",
-    "value": 834073
+    "value": 827845
    },
    {
     "url": "https://www.youtube.com/watch?v=Z-HYbC9sfGQ",
     "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
     "creator": "VisionX Lab",
-    "value": 113232
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
-    "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
-    "creator": "What If Arcade",
-    "value": 66407
+    "value": 124078
    },
    {
     "url": "https://www.youtube.com/watch?v=9oJySubZRSA",
     "title": "The Ultimate Beginner’s Guide to Claude AI",
     "creator": "Metics Media",
-    "value": 61679
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=FLcrvMfHUJM",
-    "title": "MIT Explains the 12 Possible Endings for AI",
-    "creator": "Species | Documenting AGI",
-    "value": 56181
+    "value": 59346
    },
    {
     "url": "https://www.youtube.com/watch?v=TjPPIf-M6KE",
     "title": "Sam Altman On AI Revolution, Superintelligence & Future Of Humanity | FO583 Raj Shamani",
     "creator": "Raj Shamani",
-    "value": 55858
+    "value": 55351
    },
    {
     "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
     "title": "Fiber Optics are so much cooler than I thought",
     "creator": "Veritasium",
-    "value": 50738
+    "value": 49726
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FLcrvMfHUJM",
+    "title": "MIT Explains the 12 Possible Endings for AI",
+    "creator": "Species | Documenting AGI",
+    "value": 47646
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
+    "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
+    "creator": "What If Arcade",
+    "value": 46388
    },
    {
     "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
     "title": "AI Just Crossed the Terrifying Line - Now What?",
     "creator": "Kurzgesagt – In a Nutshell",
-    "value": 30399
+    "value": 27514
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xsA8S_B8a1Q",
+    "title": "How a Dialysis Catheter Works",
+    "creator": "The Brain Maze",
+    "value": 20926
    },
    {
     "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
     "title": "Deep Dive into LLMs like ChatGPT",
     "creator": "Andrej Karpathy",
-    "value": 23292
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=D1eL1EnxXXQ",
-    "title": "AI Complete OneShot Course for Beginners | Learn AI & ML Fundamentals from Scratch",
-    "creator": "Apna College",
-    "value": 20963
+    "value": 20428
    }
   ],
   "views_per_day": [
@@ -181,61 +181,61 @@
     "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
     "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
     "creator": "WhisperVerse",
-    "value": 692897
+    "value": 697848
    },
    {
     "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
     "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
     "creator": "What If Arcade",
-    "value": 459907
+    "value": 453714
    },
    {
     "url": "https://www.youtube.com/watch?v=Z-HYbC9sfGQ",
     "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
     "creator": "VisionX Lab",
-    "value": 336845
+    "value": 332358
    },
    {
     "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
     "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
     "creator": "MindKnowledgePower",
-    "value": 301007
+    "value": 296257
    },
    {
     "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
     "title": "AI Just Crossed the Terrifying Line - Now What?",
     "creator": "Kurzgesagt – In a Nutshell",
-    "value": 293824
+    "value": 290765
    },
    {
     "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
     "title": "Fiber Optics are so much cooler than I thought",
     "creator": "Veritasium",
-    "value": 235620
+    "value": 233312
    },
    {
     "url": "https://www.youtube.com/watch?v=nVRrtW7EsqY",
     "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
     "creator": "FactTechz",
-    "value": 232973
+    "value": 227401
    },
    {
     "url": "https://www.youtube.com/watch?v=TjPPIf-M6KE",
     "title": "Sam Altman On AI Revolution, Superintelligence & Future Of Humanity | FO583 Raj Shamani",
     "creator": "Raj Shamani",
-    "value": 95042
+    "value": 94361
    },
    {
     "url": "https://www.youtube.com/watch?v=1fneo2gHJAY",
     "title": "This Is How AI Data Centers Keep Servers Cool Using Immersion Cooling Technology 🤯💧",
     "creator": "Techie Sapien",
-    "value": 85477
+    "value": 85115
    },
    {
     "url": "https://www.youtube.com/watch?v=Cyl3X88KEgg",
     "title": "Why Humanity Will Never Leave The Solar System",
     "creator": "Kurzgesagt – In a Nutshell",
-    "value": 83049
+    "value": 82575
    }
   ],
   "engagement": [
@@ -305,7 +305,7 @@
     "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
     "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
     "creator": "What If Arcade",
-    "value": 2144.2
+    "value": 2145.9
    },
    {
     "url": "https://www.youtube.com/watch?v=ar4bhD5Y910",
@@ -323,7 +323,7 @@
     "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
     "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
     "creator": "WhisperVerse",
-    "value": 684.7
+    "value": 682.1
    },
    {
     "url": "https://www.youtube.com/watch?v=M6lmEG5XUr0",
@@ -341,7 +341,7 @@
     "url": "https://www.youtube.com/watch?v=AfknJaZbDXk",
     "title": "Why We Can Travel to the Future But Not the Past #timetravel #astrophysics #briancox",
     "creator": "THE IDEA BEHIND",
-    "value": 370.3
+    "value": 368.1
    },
    {
     "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
@@ -353,13 +353,13 @@
     "url": "https://www.youtube.com/watch?v=uAi6aZjU0Yw",
     "title": "What auto-tune actually does to your voice. #musictheory #music #autotune #singing #jacobcollier",
     "creator": "MichaelsMusicMind",
-    "value": 125.4
+    "value": 125.8
    },
    {
     "url": "https://www.youtube.com/watch?v=0V0mXmBom1U",
     "title": "POV: The future of spacecraft started with a piece of paper. 📄🚀",
     "creator": "space 385",
-    "value": 97.1
+    "value": 97.2
    }
   ],
   "small_creators": [
@@ -367,7 +367,7 @@
     "url": "https://www.youtube.com/watch?v=TD3_Na5fmIw",
     "title": "Only one ghost in Pac-Man is really chasing you 🎮 #pacman #retrogaming #arcade #gaming #explained",
     "creator": "What If Arcade",
-    "value": 2144.2
+    "value": 2145.9
    },
    {
     "url": "https://www.youtube.com/watch?v=ar4bhD5Y910",
@@ -385,7 +385,7 @@
     "url": "https://www.youtube.com/watch?v=33CBdtQI1s8",
     "title": "TRAVEL TO THE FUTURE? 🤯  #space #shorts",
     "creator": "WhisperVerse",
-    "value": 684.7
+    "value": 682.1
    },
    {
     "url": "https://www.youtube.com/watch?v=M6lmEG5XUr0",
@@ -403,19 +403,19 @@
     "url": "https://www.youtube.com/watch?v=AfknJaZbDXk",
     "title": "Why We Can Travel to the Future But Not the Past #timetravel #astrophysics #briancox",
     "creator": "THE IDEA BEHIND",
-    "value": 370.3
+    "value": 368.1
    },
    {
     "url": "https://www.youtube.com/watch?v=uAi6aZjU0Yw",
     "title": "What auto-tune actually does to your voice. #musictheory #music #autotune #singing #jacobcollier",
     "creator": "MichaelsMusicMind",
-    "value": 125.4
+    "value": 125.8
    },
    {
     "url": "https://www.youtube.com/watch?v=0V0mXmBom1U",
     "title": "POV: The future of spacecraft started with a piece of paper. 📄🚀",
     "creator": "space 385",
-    "value": 97.1
+    "value": 97.2
    },
    {
     "url": "https://www.youtube.com/watch?v=nBdjwRmJRbU",
@@ -433,9 +433,9 @@
    "channel_id": "UCp1MAJ17Yv6LPg_APGxpXiA",
    "date": "2026-10-23",
    "seconds": 50,
-   "views": 31733616,
-   "likes": 477989,
-   "comments": 938,
+   "views": 31759985,
+   "likes": 478216,
+   "comments": 937,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/TD3_Na5fmIw/hqdefault.jpg",
@@ -447,16 +447,20 @@
     {
      "d": "2026-12-31",
      "v": 31733616
+    },
+    {
+     "d": "2027-01-01",
+     "v": 31759985
     }
    ],
    "subs": 14800,
    "sig": {
-    "age_days": 69,
-    "views_per_day": 459907,
-    "recent_per_day": 66407,
+    "age_days": 70,
+    "views_per_day": 453714,
+    "recent_per_day": 46388,
     "engagement": 0.0151,
     "subs": 14800,
-    "views_per_sub": 2144.2
+    "views_per_sub": 2145.9
    }
   },
   {
@@ -466,9 +470,9 @@
    "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
    "date": "2026-10-05",
    "seconds": 1304,
-   "views": 25562716,
-   "likes": 544453,
-   "comments": 41329,
+   "views": 25587345,
+   "likes": 544666,
+   "comments": 41342,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/ujkD4SxPKOI/hqdefault.jpg",
@@ -480,13 +484,17 @@
     {
      "d": "2026-12-31",
      "v": 25562716
+    },
+    {
+     "d": "2027-01-01",
+     "v": 25587345
     }
    ],
    "subs": 25900000,
    "sig": {
-    "age_days": 87,
-    "views_per_day": 293824,
-    "recent_per_day": 30399,
+    "age_days": 88,
+    "views_per_day": 290765,
+    "recent_per_day": 27514,
     "engagement": 0.0229,
     "subs": 25900000,
     "views_per_sub": 1.0
@@ -499,9 +507,9 @@
    "channel_id": "UCEENWVBdvDy-QWfuQoXC9HQ",
    "date": "2026-03-29",
    "seconds": 2145,
-   "views": 19141363,
-   "likes": 219406,
-   "comments": 28727,
+   "views": 19180473,
+   "likes": 219709,
+   "comments": 28761,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/FLcrvMfHUJM/hqdefault.jpg",
@@ -513,15 +521,19 @@
     {
      "d": "2026-12-31",
      "v": 19141363
+    },
+    {
+     "d": "2027-01-01",
+     "v": 19180473
     }
    ],
-   "subs": 484000,
+   "subs": 485000,
    "sig": {
-    "age_days": 277,
-    "views_per_day": 69102,
-    "recent_per_day": 56181,
+    "age_days": 278,
+    "views_per_day": 68995,
+    "recent_per_day": 47646,
     "engagement": 0.013,
-    "subs": 484000,
+    "subs": 485000,
     "views_per_sub": 39.5
    }
   },
@@ -532,9 +544,9 @@
    "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
    "date": "2026-10-12",
    "seconds": 2072,
-   "views": 18849562,
-   "likes": 178824,
-   "comments": 6632,
+   "views": 18898275,
+   "likes": 179082,
+   "comments": 6636,
    "query": "future technology explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/NiCgcUTL9_Q/hqdefault.jpg",
@@ -546,13 +558,17 @@
     {
      "d": "2026-12-31",
      "v": 18849562
+    },
+    {
+     "d": "2027-01-01",
+     "v": 18898275
     }
    ],
    "subs": 21500000,
    "sig": {
-    "age_days": 80,
-    "views_per_day": 235620,
-    "recent_per_day": 50738,
+    "age_days": 81,
+    "views_per_day": 233312,
+    "recent_per_day": 49726,
     "engagement": 0.0098,
     "subs": 21500000,
     "views_per_sub": 0.9
@@ -565,9 +581,9 @@
    "channel_id": "UCAjJcMWAUU7_JruoenmhZMA",
    "date": "2026-10-30",
    "seconds": 42,
-   "views": 18662456,
-   "likes": 626877,
-   "comments": 6580,
+   "views": 18664177,
+   "likes": 626876,
+   "comments": 6577,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/0BUdGmL7O_A/hqdefault.jpg",
@@ -579,13 +595,17 @@
     {
      "d": "2026-12-31",
      "v": 18662456
+    },
+    {
+     "d": "2027-01-01",
+     "v": 18664177
     }
    ],
    "subs": 139000,
    "sig": {
-    "age_days": 62,
-    "views_per_day": 301007,
-    "recent_per_day": 1853,
+    "age_days": 63,
+    "views_per_day": 296257,
+    "recent_per_day": 1787,
     "engagement": 0.0339,
     "subs": 139000,
     "views_per_sub": 134.3
@@ -598,9 +618,9 @@
    "channel_id": "UCvz84_Q0BbvZThy75mbd-Dg",
    "date": "2026-04-08",
    "seconds": 65,
-   "views": 18399122,
-   "likes": 843415,
-   "comments": 5807,
+   "views": 18399619,
+   "likes": 843409,
+   "comments": 5806,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/nFRYgfitomc/hqdefault.jpg",
@@ -612,13 +632,17 @@
     {
      "d": "2026-12-31",
      "v": 18399122
+    },
+    {
+     "d": "2027-01-01",
+     "v": 18399619
     }
    ],
    "subs": 30100000,
    "sig": {
-    "age_days": 267,
-    "views_per_day": 68911,
-    "recent_per_day": 538,
+    "age_days": 268,
+    "views_per_day": 68655,
+    "recent_per_day": 518,
     "engagement": 0.0462,
     "subs": 30100000,
     "views_per_sub": 0.6
@@ -631,8 +655,8 @@
    "channel_id": "UCUenus90Ceeb470466CjnCg",
    "date": "2025-04-05",
    "seconds": 24,
-   "views": 17761025,
-   "likes": 364836,
+   "views": 17761190,
+   "likes": 364828,
    "comments": 934,
    "query": "how ai works explained",
    "seen": "2026-12-30",
@@ -645,13 +669,17 @@
     {
      "d": "2026-12-31",
      "v": 17761025
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17761190
     }
    ],
    "subs": 14400,
    "sig": {
-    "age_days": 635,
-    "views_per_day": 27970,
-    "recent_per_day": 254,
+    "age_days": 636,
+    "views_per_day": 27926,
+    "recent_per_day": 210,
     "engagement": 0.0206,
     "subs": 14400,
     "views_per_sub": 1233.4
@@ -664,9 +692,9 @@
    "channel_id": "UC1W9xTt8lY6yDX4DISqknXg",
    "date": "2026-06-03",
    "seconds": 79,
-   "views": 17362380,
-   "likes": 337734,
-   "comments": 3720,
+   "views": 17362624,
+   "likes": 337732,
+   "comments": 3721,
    "query": "future technology explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/oBzVREBxCpw/hqdefault.jpg",
@@ -678,13 +706,17 @@
     {
      "d": "2026-12-31",
      "v": 17362380
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17362624
     }
    ],
    "subs": 20000,
    "sig": {
-    "age_days": 211,
-    "views_per_day": 82286,
-    "recent_per_day": 424,
+    "age_days": 212,
+    "views_per_day": 81899,
+    "recent_per_day": 334,
     "engagement": 0.0197,
     "subs": 20000,
     "views_per_sub": 868.1
@@ -697,9 +729,9 @@
    "channel_id": "UCliIawJxnPyQ8ywsoGfpwQw",
    "date": "2026-12-06",
    "seconds": 15,
-   "views": 17322435,
-   "likes": 123489,
-   "comments": 5709,
+   "views": 18144052,
+   "likes": 128572,
+   "comments": 5972,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/33CBdtQI1s8/hqdefault.jpg",
@@ -711,16 +743,20 @@
     {
      "d": "2026-12-31",
      "v": 17322435
+    },
+    {
+     "d": "2027-01-01",
+     "v": 18144052
     }
    ],
-   "subs": 25300,
+   "subs": 26600,
    "sig": {
-    "age_days": 25,
-    "views_per_day": 692897,
-    "recent_per_day": 834073,
-    "engagement": 0.0075,
-    "subs": 25300,
-    "views_per_sub": 684.7
+    "age_days": 26,
+    "views_per_day": 697848,
+    "recent_per_day": 827845,
+    "engagement": 0.0074,
+    "subs": 26600,
+    "views_per_sub": 682.1
    }
   },
   {
@@ -730,9 +766,9 @@
    "channel_id": "UCwP0VxmVBPPWO9GiMJKn3Vg",
    "date": "2026-06-26",
    "seconds": 8,
-   "views": 16069724,
-   "likes": 131868,
-   "comments": 2275,
+   "views": 16086718,
+   "likes": 131948,
+   "comments": 2272,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/1fneo2gHJAY/hqdefault.jpg",
@@ -744,16 +780,20 @@
     {
      "d": "2026-12-31",
      "v": 16069724
+    },
+    {
+     "d": "2027-01-01",
+     "v": 16086718
     }
    ],
    "subs": 189000,
    "sig": {
-    "age_days": 188,
-    "views_per_day": 85477,
-    "recent_per_day": 15372,
+    "age_days": 189,
+    "views_per_day": 85115,
+    "recent_per_day": 16183,
     "engagement": 0.0083,
     "subs": 189000,
-    "views_per_sub": 85.0
+    "views_per_sub": 85.1
    }
   },
   {
@@ -763,9 +803,9 @@
    "channel_id": "UCVCa-_J1CLBzpT52EwuZ3yQ",
    "date": "2026-11-17",
    "seconds": 67,
-   "views": 14821190,
-   "likes": 287597,
-   "comments": 12104,
+   "views": 14956113,
+   "likes": 289897,
+   "comments": 12247,
    "query": "future technology explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/Z-HYbC9sfGQ/hqdefault.jpg",
@@ -777,15 +817,19 @@
     {
      "d": "2026-12-31",
      "v": 14821190
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14956113
     }
    ],
-   "subs": 240000,
+   "subs": 242000,
    "sig": {
-    "age_days": 44,
-    "views_per_day": 336845,
-    "recent_per_day": 113232,
+    "age_days": 45,
+    "views_per_day": 332358,
+    "recent_per_day": 124078,
     "engagement": 0.0202,
-    "subs": 240000,
+    "subs": 242000,
     "views_per_sub": 61.8
    }
   },
@@ -796,9 +840,9 @@
    "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
    "date": "2026-08-04",
    "seconds": 764,
-   "views": 12374306,
-   "likes": 243380,
-   "comments": 17566,
+   "views": 12386226,
+   "likes": 243450,
+   "comments": 17569,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/Cyl3X88KEgg/hqdefault.jpg",
@@ -810,13 +854,17 @@
     {
      "d": "2026-12-31",
      "v": 12374306
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12386226
     }
    ],
    "subs": 25900000,
    "sig": {
-    "age_days": 149,
-    "views_per_day": 83049,
-    "recent_per_day": 11856,
+    "age_days": 150,
+    "views_per_day": 82575,
+    "recent_per_day": 11888,
     "engagement": 0.0211,
     "subs": 25900000,
     "views_per_sub": 0.5
@@ -829,9 +877,9 @@
    "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "date": "2025-02-05",
    "seconds": 12684,
-   "views": 12165977,
-   "likes": 149642,
-   "comments": 4713,
+   "views": 12183542,
+   "likes": 149774,
+   "comments": 4717,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
@@ -843,13 +891,17 @@
     {
      "d": "2026-12-31",
      "v": 12165977
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12183542
     }
    ],
    "subs": 1840000,
    "sig": {
-    "age_days": 694,
+    "age_days": 695,
     "views_per_day": 17530,
-    "recent_per_day": 23292,
+    "recent_per_day": 20428,
     "engagement": 0.0127,
     "subs": 1840000,
     "views_per_sub": 6.6
@@ -862,9 +914,9 @@
    "channel_id": "UCQXHTFnQYFTqN0MqmNh9EIA",
    "date": "2025-08-01",
    "seconds": 489,
-   "views": 11700019,
-   "likes": 24704,
-   "comments": 6416,
+   "views": 11700511,
+   "likes": 24707,
+   "comments": 6412,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/1UufaK3pQMg/hqdefault.jpg",
@@ -876,13 +928,17 @@
     {
      "d": "2026-12-31",
      "v": 11700019
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11700511
     }
    ],
    "subs": 2320000,
    "sig": {
-    "age_days": 517,
-    "views_per_day": 22631,
-    "recent_per_day": 454,
+    "age_days": 518,
+    "views_per_day": 22588,
+    "recent_per_day": 473,
     "engagement": 0.0027,
     "subs": 2320000,
     "views_per_sub": 5.0
@@ -895,9 +951,9 @@
    "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
    "date": "2025-02-10",
    "seconds": 1492,
-   "views": 11136316,
-   "likes": 325418,
-   "comments": 12933,
+   "views": 11138107,
+   "likes": 325422,
+   "comments": 12932,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/P_fHJIYENdI/hqdefault.jpg",
@@ -909,13 +965,17 @@
     {
      "d": "2026-12-31",
      "v": 11136316
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11138107
     }
    ],
    "subs": 21500000,
    "sig": {
-    "age_days": 689,
-    "views_per_day": 16163,
-    "recent_per_day": 2176,
+    "age_days": 690,
+    "views_per_day": 16142,
+    "recent_per_day": 1984,
     "engagement": 0.0304,
     "subs": 21500000,
     "views_per_sub": 0.5
@@ -928,9 +988,9 @@
    "channel_id": "UCIFtADcWrOApqrsinzPoOfA",
    "date": "2025-01-25",
    "seconds": 2755,
-   "views": 11024301,
-   "likes": 97602,
-   "comments": 6323,
+   "views": 11025089,
+   "likes": 97601,
+   "comments": 6322,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/fSbm5LCJspk/hqdefault.jpg",
@@ -942,13 +1002,17 @@
     {
      "d": "2026-12-31",
      "v": 11024301
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11025089
     }
    ],
    "subs": 2010000,
    "sig": {
-    "age_days": 705,
-    "views_per_day": 15637,
-    "recent_per_day": 764,
+    "age_days": 706,
+    "views_per_day": 15616,
+    "recent_per_day": 776,
     "engagement": 0.0094,
     "subs": 2010000,
     "views_per_sub": 5.5
@@ -961,8 +1025,8 @@
    "channel_id": "UCn87__GHqCVrGbMQlxvLM0Q",
    "date": "2025-08-20",
    "seconds": 53,
-   "views": 10846927,
-   "likes": 242890,
+   "views": 10849445,
+   "likes": 242920,
    "comments": 305,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -975,13 +1039,17 @@
     {
      "d": "2026-12-31",
      "v": 10846927
+    },
+    {
+     "d": "2027-01-01",
+     "v": 10849445
     }
    ],
    "subs": 908000,
    "sig": {
-    "age_days": 498,
-    "views_per_day": 21781,
-    "recent_per_day": 2295,
+    "age_days": 499,
+    "views_per_day": 21742,
+    "recent_per_day": 2406,
     "engagement": 0.0224,
     "subs": 908000,
     "views_per_sub": 11.9
@@ -994,9 +1062,9 @@
    "channel_id": "UCsX5upzW0Tk2riDY1WB887w",
    "date": "2025-03-26",
    "seconds": 115,
-   "views": 9430319,
-   "likes": 322437,
-   "comments": 12089,
+   "views": 9436105,
+   "likes": 322506,
+   "comments": 12092,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/rVlmbhwn0RM/hqdefault.jpg",
@@ -1008,13 +1076,17 @@
     {
      "d": "2026-12-31",
      "v": 9430319
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9436105
     }
    ],
    "subs": 1550000,
    "sig": {
-    "age_days": 645,
-    "views_per_day": 14621,
-    "recent_per_day": 7309,
+    "age_days": 646,
+    "views_per_day": 14607,
+    "recent_per_day": 6548,
     "engagement": 0.0355,
     "subs": 1550000,
     "views_per_sub": 6.1
@@ -1027,8 +1099,8 @@
    "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
    "date": "2025-03-26",
    "seconds": 37,
-   "views": 9321603,
-   "likes": 510198,
+   "views": 9322756,
+   "likes": 510197,
    "comments": 933,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -1041,13 +1113,17 @@
     {
      "d": "2026-12-31",
      "v": 9321603
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9322756
     }
    ],
    "subs": 19500000,
    "sig": {
-    "age_days": 645,
-    "views_per_day": 14452,
-    "recent_per_day": 1184,
+    "age_days": 646,
+    "views_per_day": 14432,
+    "recent_per_day": 1168,
     "engagement": 0.0548,
     "subs": 19500000,
     "views_per_sub": 0.5
@@ -1060,9 +1136,9 @@
    "channel_id": "UCGdPm5Aq081vVD7ih9jZf6Q",
    "date": "2026-11-22",
    "seconds": 52,
-   "views": 9085945,
-   "likes": 279214,
-   "comments": 715,
+   "views": 9096043,
+   "likes": 279470,
+   "comments": 717,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/nVRrtW7EsqY/hqdefault.jpg",
@@ -1074,13 +1150,17 @@
     {
      "d": "2026-12-31",
      "v": 9085945
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9096043
     }
    ],
    "subs": 21800000,
    "sig": {
-    "age_days": 39,
-    "views_per_day": 232973,
-    "recent_per_day": 14560,
+    "age_days": 40,
+    "views_per_day": 227401,
+    "recent_per_day": 12329,
     "engagement": 0.0308,
     "subs": 21800000,
     "views_per_sub": 0.4
@@ -1093,9 +1173,9 @@
    "channel_id": "UCnjgxChqYYnyoqO4k_Q1d6Q",
    "date": "2025-09-27",
    "seconds": 1257,
-   "views": 8656536,
-   "likes": 113984,
-   "comments": 17840,
+   "views": 8665981,
+   "likes": 114030,
+   "comments": 17839,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/5KmopXwjXik/hqdefault.jpg",
@@ -1107,13 +1187,17 @@
     {
      "d": "2026-12-31",
      "v": 8656536
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8665981
     }
    ],
    "subs": 3130000,
    "sig": {
-    "age_days": 460,
-    "views_per_day": 18819,
-    "recent_per_day": 8327,
+    "age_days": 461,
+    "views_per_day": 18798,
+    "recent_per_day": 8886,
     "engagement": 0.0152,
     "subs": 3130000,
     "views_per_sub": 2.8
@@ -1126,9 +1210,9 @@
    "channel_id": "UCKWe3mXbIf4KtETT2mvUBdg",
    "date": "2026-01-14",
    "seconds": 31,
-   "views": 8060682,
-   "likes": 141712,
-   "comments": 2713,
+   "views": 8060997,
+   "likes": 141709,
+   "comments": 2711,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/Z1DAfKfVfPQ/hqdefault.jpg",
@@ -1140,13 +1224,17 @@
     {
      "d": "2026-12-31",
      "v": 8060682
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8060997
     }
    ],
    "subs": 1590000,
    "sig": {
-    "age_days": 351,
-    "views_per_day": 22965,
-    "recent_per_day": 252,
+    "age_days": 352,
+    "views_per_day": 22901,
+    "recent_per_day": 284,
     "engagement": 0.0179,
     "subs": 1590000,
     "views_per_sub": 5.1
@@ -1159,9 +1247,9 @@
    "channel_id": "UCj7mQxv2dAm6mhyx8-kb5Xw",
    "date": "2025-02-06",
    "seconds": 963,
-   "views": 7385846,
-   "likes": 99018,
-   "comments": 7940,
+   "views": 7388107,
+   "likes": 99030,
+   "comments": 7942,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/PenTzO3t2T8/hqdefault.jpg",
@@ -1173,13 +1261,17 @@
     {
      "d": "2026-12-31",
      "v": 7385846
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7388107
     }
    ],
    "subs": 293000,
    "sig": {
-    "age_days": 693,
-    "views_per_day": 10658,
-    "recent_per_day": 2336,
+    "age_days": 694,
+    "views_per_day": 10646,
+    "recent_per_day": 2298,
     "engagement": 0.0145,
     "subs": 293000,
     "views_per_sub": 25.2
@@ -1192,8 +1284,8 @@
    "channel_id": "UC415bOPUcGSamy543abLmRA",
    "date": "2026-04-11",
    "seconds": 61,
-   "views": 7304448,
-   "likes": 265436,
+   "views": 7306965,
+   "likes": 265463,
    "comments": 2581,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -1206,15 +1298,19 @@
     {
      "d": "2026-12-31",
      "v": 7304448
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7306965
     }
    ],
-   "subs": 9490000,
+   "subs": 9500000,
    "sig": {
-    "age_days": 264,
-    "views_per_day": 27668,
-    "recent_per_day": 2632,
+    "age_days": 265,
+    "views_per_day": 27573,
+    "recent_per_day": 2574,
     "engagement": 0.0367,
-    "subs": 9490000,
+    "subs": 9500000,
     "views_per_sub": 0.8
    }
   },
@@ -1225,8 +1321,8 @@
    "channel_id": "UC415bOPUcGSamy543abLmRA",
    "date": "2025-03-11",
    "seconds": 57,
-   "views": 6829909,
-   "likes": 376054,
+   "views": 6829996,
+   "likes": 376052,
    "comments": 2859,
    "query": "future technology explained",
    "seen": "2026-12-30",
@@ -1239,15 +1335,19 @@
     {
      "d": "2026-12-31",
      "v": 6829909
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6829996
     }
    ],
-   "subs": 9490000,
+   "subs": 9500000,
    "sig": {
-    "age_days": 660,
-    "views_per_day": 10348,
-    "recent_per_day": 100,
+    "age_days": 661,
+    "views_per_day": 10333,
+    "recent_per_day": 94,
     "engagement": 0.0555,
-    "subs": 9490000,
+    "subs": 9500000,
     "views_per_sub": 0.7
    }
   },
@@ -1258,8 +1358,8 @@
    "channel_id": "UCXzdClnk--DiuRuDU8KpEwQ",
    "date": "2026-07-16",
    "seconds": 21,
-   "views": 6513815,
-   "likes": 75610,
+   "views": 6513905,
+   "likes": 75605,
    "comments": 341,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -1272,16 +1372,20 @@
     {
      "d": "2026-12-31",
      "v": 6513815
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6513905
     }
    ],
-   "subs": 67100,
+   "subs": 67000,
    "sig": {
-    "age_days": 168,
-    "views_per_day": 38773,
-    "recent_per_day": 102,
+    "age_days": 169,
+    "views_per_day": 38544,
+    "recent_per_day": 96,
     "engagement": 0.0117,
-    "subs": 67100,
-    "views_per_sub": 97.1
+    "subs": 67000,
+    "views_per_sub": 97.2
    }
   },
   {
@@ -1291,9 +1395,9 @@
    "channel_id": "UCBwmMxybNva6P_5VmxjzwqA",
    "date": "2025-10-13",
    "seconds": 3985,
-   "views": 6368518,
-   "likes": 127900,
-   "comments": 2780,
+   "views": 6387288,
+   "likes": 128057,
+   "comments": 2782,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/D1eL1EnxXXQ/hqdefault.jpg",
@@ -1305,13 +1409,17 @@
     {
      "d": "2026-12-31",
      "v": 6368518
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6387288
     }
    ],
    "subs": 8040000,
    "sig": {
-    "age_days": 444,
-    "views_per_day": 14344,
-    "recent_per_day": 20963,
+    "age_days": 445,
+    "views_per_day": 14353,
+    "recent_per_day": 19866,
     "engagement": 0.0205,
     "subs": 8040000,
     "views_per_sub": 0.8
@@ -1324,9 +1432,9 @@
    "channel_id": "UCN9B4503-Z7WWPOCm9BEaqQ",
    "date": "2026-10-13",
    "seconds": 106,
-   "views": 6221261,
-   "likes": 274593,
-   "comments": 1730,
+   "views": 6238526,
+   "likes": 275229,
+   "comments": 1734,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/uAi6aZjU0Yw/hqdefault.jpg",
@@ -1338,16 +1446,20 @@
     {
      "d": "2026-12-31",
      "v": 6221261
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6238526
     }
    ],
    "subs": 49600,
    "sig": {
-    "age_days": 79,
-    "views_per_day": 78750,
-    "recent_per_day": 19268,
+    "age_days": 80,
+    "views_per_day": 77982,
+    "recent_per_day": 18266,
     "engagement": 0.0444,
     "subs": 49600,
-    "views_per_sub": 125.4
+    "views_per_sub": 125.8
    }
   },
   {
@@ -1357,9 +1469,9 @@
    "channel_id": "UCupcdA-jWcBg4Gw2WjjckVQ",
    "date": "2026-09-24",
    "seconds": 168,
-   "views": 6109789,
-   "likes": 80611,
-   "comments": 8716,
+   "views": 6110015,
+   "likes": 80614,
+   "comments": 8714,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/AfknJaZbDXk/hqdefault.jpg",
@@ -1371,16 +1483,20 @@
     {
      "d": "2026-12-31",
      "v": 6109789
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6110015
     }
    ],
-   "subs": 16500,
+   "subs": 16600,
    "sig": {
-    "age_days": 98,
-    "views_per_day": 62345,
-    "recent_per_day": 192,
+    "age_days": 99,
+    "views_per_day": 61717,
+    "recent_per_day": 209,
     "engagement": 0.0146,
-    "subs": 16500,
-    "views_per_sub": 370.3
+    "subs": 16600,
+    "views_per_sub": 368.1
    }
   },
   {
@@ -1390,9 +1506,9 @@
    "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
    "date": "2025-04-08",
    "seconds": 609,
-   "views": 6082285,
-   "likes": 120935,
-   "comments": 3169,
+   "views": 6089133,
+   "likes": 120981,
+   "comments": 3170,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault.jpg",
@@ -1404,13 +1520,17 @@
     {
      "d": "2026-12-31",
      "v": 6082285
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6089133
     }
    ],
    "subs": 1990000,
    "sig": {
-    "age_days": 632,
-    "views_per_day": 9624,
-    "recent_per_day": 8342,
+    "age_days": 633,
+    "views_per_day": 9619,
+    "recent_per_day": 7595,
     "engagement": 0.0204,
     "subs": 1990000,
     "views_per_sub": 3.1
@@ -1423,9 +1543,9 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2026-11-03",
    "seconds": 4081,
-   "views": 5512427,
-   "likes": 81272,
-   "comments": 5491,
+   "views": 5567271,
+   "likes": 81627,
+   "comments": 5503,
    "query": "future technology explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/TjPPIf-M6KE/hqdefault.jpg",
@@ -1437,49 +1557,20 @@
     {
      "d": "2026-12-31",
      "v": 5512427
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5567271
     }
    ],
    "subs": 23900000,
    "sig": {
-    "age_days": 58,
-    "views_per_day": 95042,
-    "recent_per_day": 55858,
+    "age_days": 59,
+    "views_per_day": 94361,
+    "recent_per_day": 55351,
     "engagement": 0.0157,
     "subs": 23900000,
     "views_per_sub": 0.2
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=-_L5ZN-VnD0",
-   "title": "How SpaceX Will Build a City on Mars",
-   "creator": "The Space Race",
-   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
-   "date": "2026-01-10",
-   "seconds": 992,
-   "views": 5425177,
-   "likes": 55997,
-   "comments": 9770,
-   "query": "future of space travel",
-   "seen": "2026-12-30",
-   "thumb": "https://i.ytimg.com/vi/-_L5ZN-VnD0/hqdefault.jpg",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 5412589
-    },
-    {
-     "d": "2026-12-31",
-     "v": 5425177
-    }
-   ],
-   "subs": 976000,
-   "sig": {
-    "age_days": 355,
-    "views_per_day": 15282,
-    "recent_per_day": 12588,
-    "engagement": 0.0121,
-    "subs": 976000,
-    "views_per_sub": 5.6
    }
   },
   {
@@ -1489,9 +1580,9 @@
    "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
    "date": "2026-09-12",
    "seconds": 1116,
-   "views": 5429445,
-   "likes": 32183,
-   "comments": 1650,
+   "views": 5446976,
+   "likes": 32245,
+   "comments": 1654,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/DW-aL_MiUz4/hqdefault.jpg",
@@ -1503,14 +1594,55 @@
     {
      "d": "2026-12-31",
      "v": 5429445
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5446976
     }
    ],
    "subs": 976000,
    "sig": {
-    "age_days": 110,
-    "views_per_day": 49359,
-    "recent_per_day": 18948,
+    "age_days": 111,
+    "views_per_day": 49072,
+    "recent_per_day": 18240,
     "engagement": 0.0062,
+    "subs": 976000,
+    "views_per_sub": 5.6
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-_L5ZN-VnD0",
+   "title": "How SpaceX Will Build a City on Mars",
+   "creator": "The Space Race",
+   "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
+   "date": "2026-01-10",
+   "seconds": 992,
+   "views": 5438074,
+   "likes": 56044,
+   "comments": 9780,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/-_L5ZN-VnD0/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 5412589
+    },
+    {
+     "d": "2026-12-31",
+     "v": 5425177
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5438074
+    }
+   ],
+   "subs": 976000,
+   "sig": {
+    "age_days": 356,
+    "views_per_day": 15275,
+    "recent_per_day": 12742,
+    "engagement": 0.0121,
     "subs": 976000,
     "views_per_sub": 5.6
    }
@@ -1522,8 +1654,8 @@
    "channel_id": "UC_2XL2lThI85UYxtLSwk18w",
    "date": "2026-09-26",
    "seconds": 54,
-   "views": 5049266,
-   "likes": 72876,
+   "views": 5070155,
+   "likes": 73035,
    "comments": 240,
    "query": "how ai works explained",
    "seen": "2026-12-30",
@@ -1536,15 +1668,19 @@
     {
      "d": "2026-12-31",
      "v": 5049266
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5070155
     }
    ],
-   "subs": 490000,
+   "subs": 491000,
    "sig": {
-    "age_days": 96,
-    "views_per_day": 52597,
-    "recent_per_day": 20962,
+    "age_days": 97,
+    "views_per_day": 52270,
+    "recent_per_day": 20926,
     "engagement": 0.0145,
-    "subs": 490000,
+    "subs": 491000,
     "views_per_sub": 10.3
    }
   },
@@ -1555,9 +1691,9 @@
    "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
    "date": "2025-07-03",
    "seconds": 4975,
-   "views": 4928473,
-   "likes": 107506,
-   "comments": 4051,
+   "views": 4932184,
+   "likes": 107527,
+   "comments": 4052,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/0-FUhQKe-eU/hqdefault.jpg",
@@ -1569,13 +1705,17 @@
     {
      "d": "2026-12-31",
      "v": 4928473
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4932184
     }
    ],
    "subs": 23900000,
    "sig": {
-    "age_days": 546,
-    "views_per_day": 9027,
-    "recent_per_day": 4582,
+    "age_days": 547,
+    "views_per_day": 9017,
+    "recent_per_day": 4146,
     "engagement": 0.0226,
     "subs": 23900000,
     "views_per_sub": 0.2
@@ -1588,8 +1728,8 @@
    "channel_id": "UCA2OY1sigEKf-sTJIsssY_A",
    "date": "2026-09-14",
    "seconds": 22,
-   "views": 4908153,
-   "likes": 84198,
+   "views": 4908690,
+   "likes": 84195,
    "comments": 1334,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -1602,16 +1742,20 @@
     {
      "d": "2026-12-31",
      "v": 4908153
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4908690
     }
    ],
-   "subs": 226000,
+   "subs": 227000,
    "sig": {
-    "age_days": 108,
-    "views_per_day": 45446,
-    "recent_per_day": 505,
+    "age_days": 109,
+    "views_per_day": 45034,
+    "recent_per_day": 521,
     "engagement": 0.0174,
-    "subs": 226000,
-    "views_per_sub": 21.7
+    "subs": 227000,
+    "views_per_sub": 21.6
    }
   },
   {
@@ -1621,9 +1765,9 @@
    "channel_id": "UCuwpzP90g1LuGk6JUNms_AQ",
    "date": "2026-08-10",
    "seconds": 3649,
-   "views": 4901898,
-   "likes": 70813,
-   "comments": 951,
+   "views": 4958910,
+   "likes": 71512,
+   "comments": 958,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/9oJySubZRSA/hqdefault.jpg",
@@ -1635,15 +1779,19 @@
     {
      "d": "2026-12-31",
      "v": 4901898
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4958910
     }
    ],
-   "subs": 823000,
+   "subs": 824000,
    "sig": {
-    "age_days": 143,
-    "views_per_day": 34279,
-    "recent_per_day": 61679,
+    "age_days": 144,
+    "views_per_day": 34437,
+    "recent_per_day": 59346,
     "engagement": 0.0146,
-    "subs": 823000,
+    "subs": 824000,
     "views_per_sub": 6.0
    }
   },
@@ -1654,9 +1802,9 @@
    "channel_id": "UCbS84ob_SGok1rUdDE-QjqA",
    "date": "2026-10-12",
    "seconds": 127,
-   "views": 4819241,
-   "likes": 200477,
-   "comments": 3823,
+   "views": 4819405,
+   "likes": 200478,
+   "comments": 3822,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/TrwST7qDyPA/hqdefault.jpg",
@@ -1668,13 +1816,17 @@
     {
      "d": "2026-12-31",
      "v": 4819241
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4819405
     }
    ],
    "subs": 11100,
    "sig": {
-    "age_days": 80,
-    "views_per_day": 60241,
-    "recent_per_day": 180,
+    "age_days": 81,
+    "views_per_day": 59499,
+    "recent_per_day": 172,
     "engagement": 0.0424,
     "subs": 11100,
     "views_per_sub": 434.2
@@ -1687,8 +1839,8 @@
    "channel_id": "UCNtkMAk_Uhd2jJ9P8NWTL5w",
    "date": "2025-10-19",
    "seconds": 1105,
-   "views": 4790024,
-   "likes": 50399,
+   "views": 4791069,
+   "likes": 50404,
    "comments": 8680,
    "query": "future technology explained",
    "seen": "2026-12-30",
@@ -1701,16 +1853,20 @@
     {
      "d": "2026-12-31",
      "v": 4790024
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4791069
     }
    ],
    "subs": 72100,
    "sig": {
-    "age_days": 438,
-    "views_per_day": 10936,
-    "recent_per_day": 748,
+    "age_days": 439,
+    "views_per_day": 10914,
+    "recent_per_day": 896,
     "engagement": 0.0123,
     "subs": 72100,
-    "views_per_sub": 66.4
+    "views_per_sub": 66.5
    }
   },
   {
@@ -1720,9 +1876,9 @@
    "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
    "date": "2026-02-28",
    "seconds": 5613,
-   "views": 4745128,
-   "likes": 79699,
-   "comments": 9017,
+   "views": 4750896,
+   "likes": 79740,
+   "comments": 9016,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/l6ZcFa8pybE/hqdefault.jpg",
@@ -1734,13 +1890,17 @@
     {
      "d": "2026-12-31",
      "v": 4745128
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4750896
     }
    ],
    "subs": 6100000,
    "sig": {
-    "age_days": 306,
-    "views_per_day": 15507,
-    "recent_per_day": 7734,
+    "age_days": 307,
+    "views_per_day": 15475,
+    "recent_per_day": 6751,
     "engagement": 0.0187,
     "subs": 6100000,
     "views_per_sub": 0.8
@@ -1753,9 +1913,9 @@
    "channel_id": "UCVTaRlWRR96slkfLafeU_4Q",
    "date": "2026-07-01",
    "seconds": 1122,
-   "views": 4494611,
-   "likes": 62743,
-   "comments": 14480,
+   "views": 4506493,
+   "likes": 62884,
+   "comments": 14494,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/FS_hLDTDI1w/hqdefault.jpg",
@@ -1767,49 +1927,20 @@
     {
      "d": "2026-12-31",
      "v": 4494611
-    }
-   ],
-   "subs": 74900,
-   "sig": {
-    "age_days": 183,
-    "views_per_day": 24561,
-    "recent_per_day": 13164,
-    "engagement": 0.0172,
-    "subs": 74900,
-    "views_per_sub": 60.0
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=nBdjwRmJRbU",
-   "title": "Artemis II Explained | 2026 Mission to the Moon",
-   "creator": "Digital Astronaut",
-   "channel_id": "UCL3mqmVRwHyaYc0RrwjmC-A",
-   "date": "2026-01-12",
-   "seconds": 607,
-   "views": 4278362,
-   "likes": 64473,
-   "comments": 4832,
-   "query": "future of space travel",
-   "seen": "2026-12-30",
-   "thumb": "https://i.ytimg.com/vi/nBdjwRmJRbU/hqdefault.jpg",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 4278098
     },
     {
-     "d": "2026-12-31",
-     "v": 4278362
+     "d": "2027-01-01",
+     "v": 4506493
     }
    ],
-   "subs": 54700,
+   "subs": 75400,
    "sig": {
-    "age_days": 353,
-    "views_per_day": 12120,
-    "recent_per_day": 264,
-    "engagement": 0.0162,
-    "subs": 54700,
-    "views_per_sub": 78.2
+    "age_days": 184,
+    "views_per_day": 24492,
+    "recent_per_day": 12523,
+    "engagement": 0.0172,
+    "subs": 75400,
+    "views_per_sub": 59.8
    }
   },
   {
@@ -1819,9 +1950,9 @@
    "channel_id": "UCRUdudcEw4Uenxz-MAG7rGA",
    "date": "2026-06-24",
    "seconds": 874,
-   "views": 4288694,
-   "likes": 48637,
-   "comments": 2355,
+   "views": 4307365,
+   "likes": 48698,
+   "comments": 2364,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/aBUniZHgCnE/hqdefault.jpg",
@@ -1833,16 +1964,57 @@
     {
      "d": "2026-12-31",
      "v": 4288694
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4307365
     }
    ],
    "subs": 528000,
    "sig": {
-    "age_days": 190,
-    "views_per_day": 22572,
-    "recent_per_day": 20648,
+    "age_days": 191,
+    "views_per_day": 22552,
+    "recent_per_day": 19660,
     "engagement": 0.0119,
     "subs": 528000,
-    "views_per_sub": 8.1
+    "views_per_sub": 8.2
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nBdjwRmJRbU",
+   "title": "Artemis II Explained | 2026 Mission to the Moon",
+   "creator": "Digital Astronaut",
+   "channel_id": "UCL3mqmVRwHyaYc0RrwjmC-A",
+   "date": "2026-01-12",
+   "seconds": 607,
+   "views": 4278617,
+   "likes": 64475,
+   "comments": 4831,
+   "query": "future of space travel",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/nBdjwRmJRbU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 4278098
+    },
+    {
+     "d": "2026-12-31",
+     "v": 4278362
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4278617
+    }
+   ],
+   "subs": 54700,
+   "sig": {
+    "age_days": 354,
+    "views_per_day": 12086,
+    "recent_per_day": 260,
+    "engagement": 0.0162,
+    "subs": 54700,
+    "views_per_sub": 78.2
    }
   },
   {
@@ -1852,9 +2024,9 @@
    "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
    "date": "2025-09-06",
    "seconds": 882,
-   "views": 4223243,
-   "likes": 47324,
-   "comments": 5102,
+   "views": 4228036,
+   "likes": 47336,
+   "comments": 5106,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/ATgwz_hS3Qg/hqdefault.jpg",
@@ -1866,13 +2038,17 @@
     {
      "d": "2026-12-31",
      "v": 4223243
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4228036
     }
    ],
    "subs": 976000,
    "sig": {
-    "age_days": 481,
-    "views_per_day": 8780,
-    "recent_per_day": 6108,
+    "age_days": 482,
+    "views_per_day": 8772,
+    "recent_per_day": 5450,
     "engagement": 0.0124,
     "subs": 976000,
     "views_per_sub": 4.3
@@ -1885,8 +2061,8 @@
    "channel_id": "UCc8q4B1bj-668LMHyNXnTxQ",
    "date": "2026-07-02",
    "seconds": 676,
-   "views": 4134055,
-   "likes": 52924,
+   "views": 4135704,
+   "likes": 52929,
    "comments": 4567,
    "query": "how ai works explained",
    "seen": "2026-12-30",
@@ -1899,13 +2075,17 @@
     {
      "d": "2026-12-31",
      "v": 4134055
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4135704
     }
    ],
    "subs": 142000,
    "sig": {
-    "age_days": 182,
-    "views_per_day": 22715,
-    "recent_per_day": 1819,
+    "age_days": 183,
+    "views_per_day": 22599,
+    "recent_per_day": 1734,
     "engagement": 0.0139,
     "subs": 142000,
     "views_per_sub": 29.1
@@ -1918,9 +2098,9 @@
    "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
    "date": "2026-04-04",
    "seconds": 842,
-   "views": 4070916,
-   "likes": 64858,
-   "comments": 6663,
+   "views": 4073270,
+   "likes": 64872,
+   "comments": 6664,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/zNv7o8wEJdc/hqdefault.jpg",
@@ -1932,13 +2112,17 @@
     {
      "d": "2026-12-31",
      "v": 4070916
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4073270
     }
    ],
    "subs": 976000,
    "sig": {
-    "age_days": 271,
-    "views_per_day": 15022,
-    "recent_per_day": 2306,
+    "age_days": 272,
+    "views_per_day": 14975,
+    "recent_per_day": 2330,
     "engagement": 0.0176,
     "subs": 976000,
     "views_per_sub": 4.2
@@ -1951,9 +2135,9 @@
    "channel_id": "UC00ifCvU8YOOzbL3RdiSTDw",
    "date": "2025-01-14",
    "seconds": 1600,
-   "views": 4024752,
-   "likes": 79862,
-   "comments": 3038,
+   "views": 4026589,
+   "likes": 79871,
+   "comments": 3037,
    "query": "how ai works explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/FmKe7MyPNx8/hqdefault.jpg",
@@ -1965,13 +2149,17 @@
     {
      "d": "2026-12-31",
      "v": 4024752
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4026589
     }
    ],
    "subs": 9910000,
    "sig": {
-    "age_days": 716,
-    "views_per_day": 5621,
-    "recent_per_day": 1846,
+    "age_days": 717,
+    "views_per_day": 5616,
+    "recent_per_day": 1842,
     "engagement": 0.0206,
     "subs": 9910000,
     "views_per_sub": 0.4
@@ -1984,9 +2172,9 @@
    "channel_id": "UCQXHTFnQYFTqN0MqmNh9EIA",
    "date": "2025-02-07",
    "seconds": 427,
-   "views": 3997276,
-   "likes": 36298,
-   "comments": 8705,
+   "views": 4001020,
+   "likes": 36308,
+   "comments": 8706,
    "query": "future technology explained",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/z7do1hhb6fE/hqdefault.jpg",
@@ -1998,16 +2186,57 @@
     {
      "d": "2026-12-31",
      "v": 3997276
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4001020
     }
    ],
    "subs": 2320000,
    "sig": {
-    "age_days": 692,
-    "views_per_day": 5776,
-    "recent_per_day": 3755,
+    "age_days": 693,
+    "views_per_day": 5773,
+    "recent_per_day": 3750,
     "engagement": 0.0113,
     "subs": 2320000,
     "views_per_sub": 1.7
+   }
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0Tch0N5nsRU",
+   "title": "You’re not behind (yet): How to learn AI in 18 minutes",
+   "creator": "Dan Martell",
+   "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+   "date": "2026-03-05",
+   "seconds": 1069,
+   "views": 3859421,
+   "likes": 95987,
+   "comments": 2287,
+   "query": "how ai works explained",
+   "seen": "2026-12-30",
+   "thumb": "https://i.ytimg.com/vi/0Tch0N5nsRU/hqdefault.jpg",
+   "snaps": [
+    {
+     "d": "2026-12-30",
+     "v": 3834707
+    },
+    {
+     "d": "2026-12-31",
+     "v": 3847759
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3859421
+    }
+   ],
+   "subs": 3220000,
+   "sig": {
+    "age_days": 302,
+    "views_per_day": 12780,
+    "recent_per_day": 12357,
+    "engagement": 0.0255,
+    "subs": 3220000,
+    "views_per_sub": 1.2
    }
   },
   {
@@ -2017,8 +2246,8 @@
    "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
    "date": "2025-05-31",
    "seconds": 805,
-   "views": 3842870,
-   "likes": 38139,
+   "views": 3843682,
+   "likes": 38143,
    "comments": 5596,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -2031,49 +2260,20 @@
     {
      "d": "2026-12-31",
      "v": 3842870
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3843682
     }
    ],
    "subs": 976000,
    "sig": {
-    "age_days": 579,
-    "views_per_day": 6637,
-    "recent_per_day": 993,
+    "age_days": 580,
+    "views_per_day": 6627,
+    "recent_per_day": 902,
     "engagement": 0.0114,
     "subs": 976000,
     "views_per_sub": 3.9
-   }
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=0Tch0N5nsRU",
-   "title": "You’re not behind (yet): How to learn AI in 18 minutes",
-   "creator": "Dan Martell",
-   "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-   "date": "2026-03-05",
-   "seconds": 1069,
-   "views": 3847759,
-   "likes": 95830,
-   "comments": 2281,
-   "query": "how ai works explained",
-   "seen": "2026-12-30",
-   "thumb": "https://i.ytimg.com/vi/0Tch0N5nsRU/hqdefault.jpg",
-   "snaps": [
-    {
-     "d": "2026-12-30",
-     "v": 3834707
-    },
-    {
-     "d": "2026-12-31",
-     "v": 3847759
-    }
-   ],
-   "subs": 3220000,
-   "sig": {
-    "age_days": 301,
-    "views_per_day": 12783,
-    "recent_per_day": 13052,
-    "engagement": 0.0255,
-    "subs": 3220000,
-    "views_per_sub": 1.2
    }
   },
   {
@@ -2083,8 +2283,8 @@
    "channel_id": "UCGdPm5Aq081vVD7ih9jZf6Q",
    "date": "2026-09-09",
    "seconds": 56,
-   "views": 3692241,
-   "likes": 153424,
+   "views": 3692384,
+   "likes": 153427,
    "comments": 1057,
    "query": "how ai works explained",
    "seen": "2026-12-30",
@@ -2097,13 +2297,17 @@
     {
      "d": "2026-12-31",
      "v": 3692241
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3692384
     }
    ],
    "subs": 21800000,
    "sig": {
-    "age_days": 113,
-    "views_per_day": 32675,
-    "recent_per_day": 117,
+    "age_days": 114,
+    "views_per_day": 32389,
+    "recent_per_day": 130,
     "engagement": 0.0418,
     "subs": 21800000,
     "views_per_sub": 0.2
@@ -2116,8 +2320,8 @@
    "channel_id": "UC415bOPUcGSamy543abLmRA",
    "date": "2025-03-10",
    "seconds": 42,
-   "views": 3511329,
-   "likes": 236891,
+   "views": 3511423,
+   "likes": 236892,
    "comments": 2019,
    "query": "future technology explained",
    "seen": "2026-12-30",
@@ -2130,15 +2334,19 @@
     {
      "d": "2026-12-31",
      "v": 3511329
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3511423
     }
    ],
-   "subs": 9490000,
+   "subs": 9500000,
    "sig": {
-    "age_days": 661,
-    "views_per_day": 5312,
-    "recent_per_day": 98,
+    "age_days": 662,
+    "views_per_day": 5304,
+    "recent_per_day": 96,
     "engagement": 0.068,
-    "subs": 9490000,
+    "subs": 9500000,
     "views_per_sub": 0.4
    }
   },
@@ -2149,9 +2357,9 @@
    "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
    "date": "2026-10-10",
    "seconds": 1233,
-   "views": 3276437,
-   "likes": 19431,
-   "comments": 4048,
+   "views": 3280567,
+   "likes": 19441,
+   "comments": 4047,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/qQAM7FvLVio/hqdefault.jpg",
@@ -2163,13 +2371,17 @@
     {
      "d": "2026-12-31",
      "v": 3276437
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3280567
     }
    ],
    "subs": 976000,
    "sig": {
-    "age_days": 82,
-    "views_per_day": 39957,
-    "recent_per_day": 4921,
+    "age_days": 83,
+    "views_per_day": 39525,
+    "recent_per_day": 4526,
     "engagement": 0.0072,
     "subs": 976000,
     "views_per_sub": 3.4
@@ -2182,8 +2394,8 @@
    "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
    "date": "2025-02-10",
    "seconds": 465,
-   "views": 2975456,
-   "likes": 37614,
+   "views": 2977097,
+   "likes": 37618,
    "comments": 0,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -2196,13 +2408,17 @@
     {
      "d": "2026-12-31",
      "v": 2975456
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2977097
     }
    ],
    "subs": 15200000,
    "sig": {
-    "age_days": 689,
-    "views_per_day": 4319,
-    "recent_per_day": 1614,
+    "age_days": 690,
+    "views_per_day": 4315,
+    "recent_per_day": 1628,
     "engagement": 0.0126,
     "subs": 15200000,
     "views_per_sub": 0.2
@@ -2215,8 +2431,8 @@
    "channel_id": "UC415bOPUcGSamy543abLmRA",
    "date": "2026-03-26",
    "seconds": 46,
-   "views": 2554520,
-   "likes": 116995,
+   "views": 2554565,
+   "likes": 116994,
    "comments": 1538,
    "query": "future of space travel",
    "seen": "2026-12-30",
@@ -2229,15 +2445,19 @@
     {
      "d": "2026-12-31",
      "v": 2554520
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2554565
     }
    ],
-   "subs": 9490000,
+   "subs": 9500000,
    "sig": {
-    "age_days": 280,
-    "views_per_day": 9123,
-    "recent_per_day": 85,
+    "age_days": 281,
+    "views_per_day": 9091,
+    "recent_per_day": 65,
     "engagement": 0.0464,
-    "subs": 9490000,
+    "subs": 9500000,
     "views_per_sub": 0.3
    }
   },
@@ -2248,9 +2468,9 @@
    "channel_id": "UCmHWbnzyRvVvkrSXFdZp7tg",
    "date": "2026-04-12",
    "seconds": 1367,
-   "views": 2536780,
-   "likes": 35888,
-   "comments": 2514,
+   "views": 2540035,
+   "likes": 35909,
+   "comments": 2516,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/hh7wfElw4g0/hqdefault.jpg",
@@ -2262,13 +2482,17 @@
     {
      "d": "2026-12-31",
      "v": 2536780
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2540035
     }
    ],
    "subs": 55300,
    "sig": {
-    "age_days": 263,
-    "views_per_day": 9646,
-    "recent_per_day": 2682,
+    "age_days": 264,
+    "views_per_day": 9621,
+    "recent_per_day": 2968,
     "engagement": 0.0151,
     "subs": 55300,
     "views_per_sub": 45.9
@@ -2281,9 +2505,9 @@
    "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
    "date": "2025-09-25",
    "seconds": 871,
-   "views": 2269001,
-   "likes": 49412,
-   "comments": 4135,
+   "views": 2269187,
+   "likes": 49411,
+   "comments": 4134,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/cy_H2BeE_Nk/hqdefault.jpg",
@@ -2295,13 +2519,17 @@
     {
      "d": "2026-12-31",
      "v": 2269001
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2269187
     }
    ],
    "subs": 6100000,
    "sig": {
-    "age_days": 462,
-    "views_per_day": 4911,
-    "recent_per_day": 188,
+    "age_days": 463,
+    "views_per_day": 4901,
+    "recent_per_day": 187,
     "engagement": 0.0236,
     "subs": 6100000,
     "views_per_sub": 0.4
@@ -2314,9 +2542,9 @@
    "channel_id": "UCeMcDx6-rOq_RlKSPehk2tQ",
    "date": "2026-03-07",
    "seconds": 823,
-   "views": 1864710,
-   "likes": 23815,
-   "comments": 3161,
+   "views": 1867721,
+   "likes": 23827,
+   "comments": 3158,
    "query": "future of space travel",
    "seen": "2026-12-30",
    "thumb": "https://i.ytimg.com/vi/5fEFuo5wuZo/hqdefault.jpg",
@@ -2328,14 +2556,18 @@
     {
      "d": "2026-12-31",
      "v": 1864710
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1867721
     }
    ],
    "subs": 976000,
    "sig": {
-    "age_days": 299,
-    "views_per_day": 6236,
-    "recent_per_day": 3287,
-    "engagement": 0.0145,
+    "age_days": 300,
+    "views_per_day": 6226,
+    "recent_per_day": 3149,
+    "engagement": 0.0144,
     "subs": 976000,
     "views_per_sub": 1.9
    }
@@ -2347,8 +2579,8 @@
    "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw",
    "date": "2026-03-19",
    "seconds": 57,
-   "views": 1660902,
-   "likes": 38221,
+   "views": 1661829,
+   "likes": 38230,
    "comments": 823,
    "query": "future technology explained",
    "seen": "2026-12-30",
@@ -2361,13 +2593,17 @@
     {
      "d": "2026-12-31",
      "v": 1660902
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1661829
     }
    ],
    "subs": 17000000,
    "sig": {
-    "age_days": 287,
-    "views_per_day": 5787,
-    "recent_per_day": 940,
+    "age_days": 288,
+    "views_per_day": 5770,
+    "recent_per_day": 934,
     "engagement": 0.0235,
     "subs": 17000000,
     "views_per_sub": 0.1
@@ -2380,7 +2616,7 @@
    "channel_id": "UCAfoYnm5IX2ddpCOswmpI9w",
    "date": "2025-05-28",
    "seconds": 18,
-   "views": 1605221,
+   "views": 1605225,
    "likes": 27177,
    "comments": 37,
    "query": "future technology explained",
@@ -2394,13 +2630,17 @@
     {
      "d": "2026-12-31",
      "v": 1605221
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1605225
     }
    ],
    "subs": 528000,
    "sig": {
-    "age_days": 582,
-    "views_per_day": 2758,
-    "recent_per_day": 6,
+    "age_days": 583,
+    "views_per_day": 2753,
+    "recent_per_day": 5,
     "engagement": 0.017,
     "subs": 528000,
     "views_per_sub": 3.0
@@ -2413,7 +2653,7 @@
    "channel_id": "UCcryWpSyxoMqQRHu2JRnSiQ",
    "date": "2026-02-10",
    "seconds": 54,
-   "views": 1578404,
+   "views": 1578405,
    "likes": 0,
    "comments": 253,
    "query": "future technology explained",
@@ -2427,12 +2667,16 @@
     {
      "d": "2026-12-31",
      "v": 1578404
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1578405
     }
    ],
    "subs": 2620,
    "sig": {
-    "age_days": 324,
-    "views_per_day": 4872,
+    "age_days": 325,
+    "views_per_day": 4857,
     "recent_per_day": 0,
     "engagement": 0.0002,
     "subs": 2620,
@@ -2446,8 +2690,8 @@
    "channel_id": "UCGrsRSfhLjQuEZdfdHHzHsQ",
    "date": "2025-02-25",
    "seconds": 3067,
-   "views": 1112213,
-   "likes": 18398,
+   "views": 1115146,
+   "likes": 18424,
    "comments": 472,
    "query": "future technology explained",
    "seen": "2026-12-30",
@@ -2460,14 +2704,18 @@
     {
      "d": "2026-12-31",
      "v": 1112213
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1115146
     }
    ],
    "subs": 438000,
    "sig": {
-    "age_days": 674,
-    "views_per_day": 1650,
-    "recent_per_day": 2590,
-    "engagement": 0.017,
+    "age_days": 675,
+    "views_per_day": 1652,
+    "recent_per_day": 2762,
+    "engagement": 0.0169,
     "subs": 438000,
     "views_per_sub": 2.5
    }

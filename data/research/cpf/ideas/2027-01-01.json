@@ -1,0 +1,271 @@
+[
+ {
+  "title": "The 7x Surge in FIBC Interest",
+  "angle": "Analyzing the sudden spike in global search interest for Flexible Intermediate Bulk Containers (FIBCs) against the backdrop of stable commodity interest.",
+  "why": "E26 shows a massive jump in Wikipedia views for FIBCs (124 views in last 7 days vs. 17 daily avg before), indicating a specific, urgent market curiosity about bulk packaging that outpaces general polymer interest.",
+  "audience": "Procurement managers, logistics planners, and industrial buyers.",
+  "hooks": [
+   "Search interest for bulk bags just exploded by 700%.",
+   "Why is everyone suddenly looking up FIBCs?"
+  ],
+  "story": "Start with the data spike, then explain the specific industrial use-cases driving this trend, positioning FIBCs as the critical link in modern supply chains.",
+  "format": "Data visualization overlay on a time-lapse of an FIBC being filled.",
+  "evidence": [
+   {
+    "id": "E26",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Flexible intermediate bulk container",
+    "url": "https://en.wikipedia.org/wiki/Flexible_intermediate_bulk_container",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 124,
+     "daily_avg_before": 17
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "cpf",
+  "marks": {
+   "relevance": 7,
+   "hook": 8,
+   "original": 6,
+   "evidence": 4,
+   "fit": 7
+  },
+  "editor_note": "Market search trends are not manufacturing facts from the approved list.",
+  "reason": "below 7: original 6, evidence 4"
+ },
+ {
+  "title": "The $300M Question: Nuclease-Free Tubes",
+  "angle": "Connecting the niche manufacturing of microtubes to the broader 2035 market forecast for nucleic-acid therapies.",
+  "why": "E29 highlights a market demand advancing toward 2035 for nuclease-free microtubes, signaling a high-growth, high-value segment in plastic manufacturing that is often overlooked in favor of commodity plastics.",
+  "audience": "Plastics engineers, medical device manufacturers, and investors in the biotech supply chain.",
+  "hooks": [
+   "Your DNA tests are driving a plastic manufacturing boom.",
+   "By 2035, this tiny tube will be worth millions."
+  ],
+  "story": "Trace the path from a simple plastic tube to the critical requirement for 'nuclease-free' purity in modern medical diagnostics, showing the premium on precision.",
+  "format": "Macro shots of microtube production with text overlays explaining the 'nuclease-free' standard.",
+  "evidence": [
+   {
+    "id": "E29",
+    "source": "google_news",
+    "title": "Nuclease-Free Microtubes Market Demand Advances Toward 2035 as Nucleic-Acid Therapies Expand - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHNUYVlOcmJ2WlY3QmQyaWwzMy1nVnZSSVNTRER6d2VhMW9pX0NHUkV2SFpGbkJScUhJbDJ4MjdPek5vbnhlUTN3ekJ2VTBOeFRGWGtZY241MXJzN0hsejFuZmFmZjJlTGpVc3BNU0JCZUFKZnliVTF4cHl5cDRmazBQcl8tbWx6MmhEVnJQZ3drUFZWMEFrcnhVVEdBNEwzNDNNQ0t3MzJoemdwSEJycEtVU2RLNDk1blAzbEhmNA?oc=5",
+    "date": "2026-12-31",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "cpf",
+  "marks": {
+   "relevance": 6,
+   "hook": 9,
+   "original": 9,
+   "evidence": 5,
+   "fit": 6
+  },
+  "editor_note": "High-purity medical tubes require a COA to prove nuclease-free status, not just a TDS.",
+  "reason": "below 7: relevance 6, evidence 5, fit 6"
+ },
+ {
+  "title": "Polypropylene vs. Polyethylene: The Traffic War",
+  "angle": "Comparing the relative search volume spikes for PP and PE to determine which commodity is currently capturing more industry attention.",
+  "why": "E24 and E25 show significant view spikes for both PP (2,841 views) and PE (2,057 views) in the last 7 days, suggesting a dual focus on these two workhorse polymers in the current market cycle.",
+  "audience": "Resin buyers, commodity traders, and materials scientists.",
+  "hooks": [
+   "PP is winning the search war against PE.",
+   "Which plastic is your factory actually buying more of?"
+  ],
+  "story": "Use the Wikipedia view data as a proxy for market anxiety or interest, breaking down why both materials are seeing renewed attention in late 2026.",
+  "format": "Split-screen comparison of PP and PE applications with live-updating view count graphics.",
+  "evidence": [
+   {
+    "id": "E24",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polypropylene",
+    "url": "https://en.wikipedia.org/wiki/Polypropylene",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 2841,
+     "daily_avg_before": 533
+    }
+   },
+   {
+    "id": "E25",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Polyethylene",
+    "url": "https://en.wikipedia.org/wiki/Polyethylene",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 2057,
+     "daily_avg_before": 390
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "cpf",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 6,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "Perfect opportunity to teach that these two popular polymers cannot be mixed.",
+  "reason": "below 7: original 6, evidence 6"
+ },
+ {
+  "title": "The HDPE Density Spike",
+  "angle": "Isolating the specific surge in interest for High-Density Polyethylene (HDPE) within the broader polyethylene category.",
+  "why": "E27 shows a 5x increase in views for HDPE specifically (963 views vs. 184 daily avg), distinct from general PE interest, pointing to specific demand for rigid packaging or pipe applications.",
+  "audience": "Packaging designers, pipe manufacturers, and injection molding specialists.",
+  "hooks": [
+   "HDPE is on fire. Literally, in search volume.",
+   "Why is rigid plastic suddenly more interesting than flexible?"
+  ],
+  "story": "Highlight the shift from general plastic curiosity to specific HDPE applications, suggesting a market pivot toward durable, rigid goods.",
+  "format": "Fast-paced montage of HDPE products (bottles, pipes, crates) with the view count graph rising in the corner.",
+  "evidence": [
+   {
+    "id": "E27",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: High-density polyethylene",
+    "url": "https://en.wikipedia.org/wiki/High-density_polyethylene",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 963,
+     "daily_avg_before": 184
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "cpf",
+  "marks": {
+   "relevance": 8,
+   "hook": 6,
+   "original": 6,
+   "evidence": 6,
+   "fit": 8
+  },
+  "editor_note": "HDPE's rigid application surge makes it the right time to teach about stress cracking.",
+  "reason": "below 7: hook 6, original 6, evidence 6"
+ },
+ {
+  "title": "Injection Molding's 5x Momentum",
+  "angle": "Examining the surge in educational and professional interest in the injection molding process itself, not just the products.",
+  "why": "E28 indicates a 5.8x jump in Wikipedia views for Injection Molding (914 views vs. 156 daily avg), suggesting a wave of new entrants or engineers seeking to master the core manufacturing technique.",
+  "audience": "Junior engineers, manufacturing students, and process engineers.",
+  "hooks": [
+   "The most searched plastic process in 2026.",
+   "Why is everyone suddenly learning injection molding?"
+  ],
+  "story": "Frame the view spike as a 'knowledge gap' closing, offering a quick, high-level explanation of why this process dominates modern plastics manufacturing.",
+  "format": "POV shot inside an injection molding machine cycle with technical annotations appearing on screen.",
+  "evidence": [
+   {
+    "id": "E28",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Injection moulding",
+    "url": "https://en.wikipedia.org/wiki/Injection_moulding",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 914,
+     "daily_avg_before": 156
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "cpf",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 7,
+   "evidence": 6,
+   "fit": 10
+  },
+  "editor_note": "Interest in the process allows for a lesson on matching resin melt flow to the specific machine.",
+  "reason": "below 7: evidence 6"
+ },
+ {
+  "title": "The Polybutene-1 Niche",
+  "angle": "Spotlighting a lesser-known polymer (Polybutene-1) and its emerging market analysis in Azerbaijan, indicating regional or specialized demand shifts.",
+  "why": "E30 provides a specific market analysis for Polybutene-1 in Azerbaijan, offering a unique geographic and chemical angle that differentiates from the saturated PP/PE content.",
+  "audience": "Specialty chemical buyers, regional logistics experts, and polymer chemists.",
+  "hooks": [
+   "You probably don't know this plastic, but it's growing.",
+   "Azerbaijan is betting big on Polybutene-1."
+  ],
+  "story": "Introduce the 'hidden' polymer, explain its unique properties (high elasticity), and link it to the specific regional market trend mentioned in the news.",
+  "format": "Map animation focusing on Azerbaijan with text overlays explaining Polybutene-1's unique elasticity.",
+  "evidence": [
+   {
+    "id": "E30",
+    "source": "google_news",
+    "title": "Azerbaijan Polybutene-1 - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzR4d2VKY0R3TG9kN1Z0TWhsM29jV0J6QWdsWHVxRFdWY29zbnNWNUtlUmJpOUpkYnRobzBZaUtQZVZTLVlBLU5vZW5aR0pvay1adEVTc0FrVjRib1FDRFVKWnBMUEE5SGJOLV94MlJRcVVNTzVrVmduMmtkeExHdjJxd0M1T0NFUFhkQ2VlUmt0OHRpSXBZLUlGMFl3YnRtZnZDODAyZw?oc=5",
+    "date": "2026-12-31",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "cpf",
+  "marks": {
+   "relevance": 3,
+   "hook": 5,
+   "original": 8,
+   "evidence": 5,
+   "fit": 4
+  },
+  "editor_note": "Too geographically niche and no matching technical fact in the library.",
+  "reason": "below 7: relevance 3, hook 5, evidence 5, fit 4"
+ }
+]

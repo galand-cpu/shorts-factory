@@ -1,10 +1,10 @@
 {
  "date": "2026-12-31",
- "refreshed": "2026-12-31",
+ "refreshed": "2027-01-01",
  "threshold": 1000000,
  "next_query": 3,
  "measured": [
-  "62 top videos (median 14,979,599); compared with 8 under 1M from the same searches",
+  "62 top videos (median 15,045,140); compared with 8 under 1M from the same searches",
   "length: median 364 s on 1M+ videos; 18 of 62 are 60 s or shorter (under 1M: median 4298 s)",
   "a number in the title: 21% of 1M+ vs 12% under 1M",
   "a question in the title: 5% of 1M+ vs 0% under 1M",
@@ -83,61 +83,61 @@
     "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
     "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
     "creator": "Lalafun - Nursery Rhymes",
-    "value": 3073413679
+    "value": 3077536725
    },
    {
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 2186474015
+    "value": 2196179432
    },
    {
     "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
     "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
     "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 1672415257
+    "value": 1673691753
    },
    {
     "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
     "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
     "creator": "Lagu Kita",
-    "value": 1050050693
+    "value": 1055601091
    },
    {
     "url": "https://www.youtube.com/watch?v=6bGrhRbPiK4",
     "title": "Is Mein Machar hai ?  #cartoonseries#Ytshorts#shorts#islamic #cartoon#ghulamrasool",
     "creator": "Kids Land",
-    "value": 711437296
+    "value": 711437891
    },
    {
     "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
     "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
     "creator": "Anokha",
-    "value": 558494777
+    "value": 563298066
    },
    {
     "url": "https://www.youtube.com/watch?v=ImjtV6b_IKY",
     "title": "⭐️ Easy Drawing for Kids #shorts #cartoon #star #kids #art #kidslearning #viralvideo #ytshorts",
     "creator": "Benny Art Studio",
-    "value": 355107109
+    "value": 355171431
    },
    {
     "url": "https://www.youtube.com/watch?v=SEhRdrz4irk",
     "title": "Finger Family Song | Learn Colors | Nursery Rhymes & Kids Songs | NuNu Tv",
     "creator": "NuNu Tv Nursery Rhymes",
-    "value": 351770635
+    "value": 352679816
    },
    {
     "url": "https://www.youtube.com/watch?v=o04HM1InBIM",
     "title": "Learn Colors🔴🟠🟡🟢🔵🟣 with Balls! Uh oh! Catch that ball! #shorts #cocomelon",
     "creator": "Cocomelon - Nursery Rhymes",
-    "value": 233866777
+    "value": 234000050
    },
    {
     "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
     "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
     "creator": "Nono Kids TV",
-    "value": 205758083
+    "value": 207978191
    }
   ],
   "fastest_now": [
@@ -145,61 +145,61 @@
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 7386737
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
-    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
-    "creator": "Lalafun - Nursery Rhymes",
-    "value": 5537682
+    "value": 9705417
    },
    {
     "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
     "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
     "creator": "Lagu Kita",
-    "value": 3344110
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
-    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
-    "creator": "Nono Kids TV",
-    "value": 2898001
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=bXK1usikFac",
-    "title": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
-    "creator": "Kidi Fun",
-    "value": 2618507
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
-    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
-    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 2499873
+    "value": 5550398
    },
    {
     "url": "https://www.youtube.com/watch?v=qjjxIBBe_ec",
     "title": "Bubble Gum Song 🫧 | Kids Funny Songs",
     "creator": "Kids Funny Songs",
-    "value": 2427702
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
-    "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
-    "creator": "GuguBaa",
-    "value": 2270306
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=WqhZB0XgOzc",
-    "title": "Draw a Cute Halloween Ghost from Letters and Numbers for Kids 👻 Easy Drawing #kids #drawing #shorts",
-    "creator": "Whiteboard Drawing EZ",
-    "value": 1899407
+    "value": 5026646
    },
    {
     "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
     "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
     "creator": "Anokha",
-    "value": 1861649
+    "value": 4803289
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
+    "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
+    "creator": "Lalafun - Nursery Rhymes",
+    "value": 4123046
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+    "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+    "creator": "Nono Kids TV",
+    "value": 2220108
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oixhtdMRDHA",
+    "title": "Old MacDonald Had a Farm Morning Routine! 🐄🐕 3D Cartoon for Kids | Animal Song | Animal Sound",
+    "creator": " Peekaboo Songs",
+    "value": 2170511
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
+    "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
+    "creator": "GuguBaa",
+    "value": 1651603
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kwF8QxKkDHo",
+    "title": "Stay Away from Strangers | Police Cartoon 👮 | Kids Safety Song & Kids Rhymes",
+    "creator": "LoloLemon",
+    "value": 1286210
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
+    "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
+    "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
+    "value": 1276496
    }
   ],
   "views_per_day": [
@@ -207,61 +207,61 @@
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 7386737
+    "value": 7394544
    },
    {
     "url": "https://www.youtube.com/watch?v=CvUw-xwfC8U",
     "title": "Baby Lala is sharing his food with Farm Animals | Good Manners for kids",
     "creator": "Lalafun - Nursery Rhymes",
-    "value": 5537682
+    "value": 5535138
    },
    {
     "url": "https://www.youtube.com/watch?v=jXDEpWY7aIE",
     "title": "Slippery Color Slides Song! 🌈 | Fun Learning for Kids #diva  #kidssongs #shorts",
     "creator": "Lagu Kita",
-    "value": 3344110
+    "value": 3351115
    },
    {
     "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
     "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
     "creator": "Nono Kids TV",
-    "value": 2898001
+    "value": 2888586
    },
    {
     "url": "https://www.youtube.com/watch?v=bXK1usikFac",
     "title": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
     "creator": "Kidi Fun",
-    "value": 2618507
+    "value": 2557269
    },
    {
     "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
     "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
     "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 2499873
+    "value": 2498047
    },
    {
     "url": "https://www.youtube.com/watch?v=qjjxIBBe_ec",
     "title": "Bubble Gum Song 🫧 | Kids Funny Songs",
     "creator": "Kids Funny Songs",
-    "value": 2427702
+    "value": 2464829
    },
    {
     "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
     "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
     "creator": "GuguBaa",
-    "value": 2270306
+    "value": 2261592
    },
    {
     "url": "https://www.youtube.com/watch?v=WqhZB0XgOzc",
     "title": "Draw a Cute Halloween Ghost from Letters and Numbers for Kids 👻 Easy Drawing #kids #drawing #shorts",
     "creator": "Whiteboard Drawing EZ",
-    "value": 1899407
+    "value": 1879431
    },
    {
     "url": "https://www.youtube.com/watch?v=yVva17tkmG4",
     "title": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
     "creator": "Anokha",
-    "value": 1861649
+    "value": 1871422
    }
   ],
   "engagement": [
@@ -275,7 +275,7 @@
     "url": "https://www.youtube.com/watch?v=N76m3eAfCYM",
     "title": "SolarBalls: The Solar System Song",
     "creator": "SolarBalls",
-    "value": 0.014
+    "value": 0.0139
    },
    {
     "url": "https://www.youtube.com/watch?v=Ke6XX8FHOHM",
@@ -293,7 +293,7 @@
     "url": "https://www.youtube.com/watch?v=hqC8XcBHXDc",
     "title": "👿 Kiki & Kit Misbehave | Funny Safety Videos For Kids + Seatbelt Safety Song | Music Video For Kids",
     "creator": "OmoBerry",
-    "value": 0.0065
+    "value": 0.0064
    },
    {
     "url": "https://www.youtube.com/watch?v=42tJ5KKcyCM",
@@ -331,55 +331,55 @@
     "url": "https://www.youtube.com/watch?v=kwF8QxKkDHo",
     "title": "Stay Away from Strangers | Police Cartoon 👮 | Kids Safety Song & Kids Rhymes",
     "creator": "LoloLemon",
-    "value": 9033.8
+    "value": 9097.0
    },
    {
     "url": "https://www.youtube.com/watch?v=pWHTyuF2rf4",
     "title": "പപ്പടം പാട്ട് | Pappadam Song for Kids | 3D Malayalam Cartoon Kids Songs",
     "creator": "Twin Toons TV",
-    "value": 1281.6
+    "value": 1284.0
    },
    {
     "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
     "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
     "creator": "Nono Kids TV",
-    "value": 1155.9
+    "value": 1155.4
    },
    {
     "url": "https://www.youtube.com/watch?v=oixhtdMRDHA",
     "title": "Old MacDonald Had a Farm Morning Routine! 🐄🐕 3D Cartoon for Kids | Animal Song | Animal Sound",
     "creator": " Peekaboo Songs",
-    "value": 761.6
+    "value": 777.4
    },
    {
     "url": "https://www.youtube.com/watch?v=4oz8z78C3UA",
     "title": "Lichu Chor | লিচু চোর | কাজী নজরুল ইসলাম | Bangla Cartoon | Kids Songs | GuguBaa",
     "creator": "GuguBaa",
-    "value": 555.7
+    "value": 551.8
    },
    {
     "url": "https://www.youtube.com/watch?v=qTHpKwGTtMw",
     "title": "Bath Song Part 1 Telugu Shorts | Baby Ronnie | Minnu and Mintu Telugu Nursery Rhyme | #youtubeshorts",
     "creator": "Videogyan Telugu - Nursery Rhymes & Kids Songs",
-    "value": 511.4
+    "value": 511.8
    },
    {
     "url": "https://www.youtube.com/watch?v=ImjtV6b_IKY",
     "title": "⭐️ Easy Drawing for Kids #shorts #cartoon #star #kids #art #kidslearning #viralvideo #ytshorts",
     "creator": "Benny Art Studio",
-    "value": 411.0
+    "value": 410.6
    },
    {
     "url": "https://www.youtube.com/watch?v=OpapHLHAs_c",
     "title": "Winter Clothes for Kids ❄️🧥 #english  #kids  #preschool  #learning  #cartoon",
     "creator": "Kidshire",
-    "value": 339.5
+    "value": 341.0
    },
    {
     "url": "https://www.youtube.com/watch?v=WqhZB0XgOzc",
     "title": "Draw a Cute Halloween Ghost from Letters and Numbers for Kids 👻 Easy Drawing #kids #drawing #shorts",
     "creator": "Whiteboard Drawing EZ",
-    "value": 254.8
+    "value": 253.0
    },
    {
     "url": "https://www.youtube.com/watch?v=PYc-8ADT4KQ",
@@ -393,37 +393,37 @@
     "url": "https://www.youtube.com/watch?v=kwF8QxKkDHo",
     "title": "Stay Away from Strangers | Police Cartoon 👮 | Kids Safety Song & Kids Rhymes",
     "creator": "LoloLemon",
-    "value": 9033.8
+    "value": 9097.0
    },
    {
     "url": "https://www.youtube.com/watch?v=pWHTyuF2rf4",
     "title": "പപ്പടം പാട്ട് | Pappadam Song for Kids | 3D Malayalam Cartoon Kids Songs",
     "creator": "Twin Toons TV",
-    "value": 1281.6
+    "value": 1284.0
    },
    {
     "url": "https://www.youtube.com/watch?v=Ab3XwlczAh4",
     "title": "A Terrifying Dragon Stole Our Entire School! 😱�| 3D Adventure cartoon ",
     "creator": "Toodle Berry Kids",
-    "value": 197.5
+    "value": 197.6
    },
    {
     "url": "https://www.youtube.com/watch?v=Y3CGfqetKMQ",
     "title": "The Biggest Thing In The Universe?!😮🙂",
     "creator": "BOU Stories TV",
-    "value": 158.9
+    "value": 158.5
    },
    {
     "url": "https://www.youtube.com/watch?v=IXMsIWsaPiY",
     "title": "Kalari Kids - Battle of the Beasts 🦁🐯 | Chhota Bheem Cartoon | Adventure Videos for Kids",
     "creator": "Kalari Kids",
-    "value": 31.6
+    "value": 31.5
    },
    {
     "url": "https://www.youtube.com/watch?v=42tJ5KKcyCM",
     "title": "Timebot's Adventures | ANIMATION | Full Movie in English",
     "creator": "Boxoffice | ANIMATION | Full Movies",
-    "value": 30.9
+    "value": 30.8
    }
   ]
  },
@@ -435,8 +435,8 @@
    "channel_id": "UC5mNk1y0O1awxC8DucC8r0w",
    "date": "2025-06-24",
    "seconds": 17,
-   "views": 3073413679,
-   "likes": 17302542,
+   "views": 3077536725,
+   "likes": 17324896,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -445,16 +445,20 @@
     {
      "d": "2026-12-31",
      "v": 3073413679
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3077536725
     }
    ],
    "subs": 15800000,
    "sig": {
-    "age_days": 555,
-    "views_per_day": 5537682,
-    "recent_per_day": null,
+    "age_days": 556,
+    "views_per_day": 5535138,
+    "recent_per_day": 4123046,
     "engagement": 0.0056,
     "subs": 15800000,
-    "views_per_sub": 194.5
+    "views_per_sub": 194.8
    }
   },
   {
@@ -464,8 +468,8 @@
    "channel_id": "UCC2Yr-zyp2rGT2NitHeJ0mg",
    "date": "2026-03-10",
    "seconds": 22,
-   "views": 2186474015,
-   "likes": 10079879,
+   "views": 2196179432,
+   "likes": 10117804,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -474,16 +478,20 @@
     {
      "d": "2026-12-31",
      "v": 2186474015
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2196179432
     }
    ],
    "subs": 6440000,
    "sig": {
-    "age_days": 296,
-    "views_per_day": 7386737,
-    "recent_per_day": null,
+    "age_days": 297,
+    "views_per_day": 7394544,
+    "recent_per_day": 9705417,
     "engagement": 0.0046,
     "subs": 6440000,
-    "views_per_sub": 339.5
+    "views_per_sub": 341.0
    }
   },
   {
@@ -493,8 +501,8 @@
    "channel_id": "UCl_o8T7iF9FJCHO5F1guNqA",
    "date": "2025-03-02",
    "seconds": 18,
-   "views": 1672415257,
-   "likes": 6541293,
+   "views": 1673691753,
+   "likes": 6545894,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -503,16 +511,20 @@
     {
      "d": "2026-12-31",
      "v": 1672415257
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1673691753
     }
    ],
    "subs": 3270000,
    "sig": {
-    "age_days": 669,
-    "views_per_day": 2499873,
-    "recent_per_day": null,
+    "age_days": 670,
+    "views_per_day": 2498047,
+    "recent_per_day": 1276496,
     "engagement": 0.0039,
     "subs": 3270000,
-    "views_per_sub": 511.4
+    "views_per_sub": 511.8
    }
   },
   {
@@ -522,8 +534,8 @@
    "channel_id": "UC6KZBu5wlFeSQDwv9_078TA",
    "date": "2026-02-20",
    "seconds": 21,
-   "views": 1050050693,
-   "likes": 5422501,
+   "views": 1055601091,
+   "likes": 5446367,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -532,16 +544,20 @@
     {
      "d": "2026-12-31",
      "v": 1050050693
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1055601091
     }
    ],
-   "subs": 6220000,
+   "subs": 6230000,
    "sig": {
-    "age_days": 314,
-    "views_per_day": 3344110,
-    "recent_per_day": null,
+    "age_days": 315,
+    "views_per_day": 3351115,
+    "recent_per_day": 5550398,
     "engagement": 0.0052,
-    "subs": 6220000,
-    "views_per_sub": 168.8
+    "subs": 6230000,
+    "views_per_sub": 169.4
    }
   },
   {
@@ -551,8 +567,8 @@
    "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
    "date": "2025-08-08",
    "seconds": 27,
-   "views": 711437296,
-   "likes": 3897958,
+   "views": 711437891,
+   "likes": 3897924,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -561,13 +577,17 @@
     {
      "d": "2026-12-31",
      "v": 711437296
+    },
+    {
+     "d": "2027-01-01",
+     "v": 711437891
     }
    ],
    "subs": 22800000,
    "sig": {
-    "age_days": 510,
-    "views_per_day": 1394975,
-    "recent_per_day": null,
+    "age_days": 511,
+    "views_per_day": 1392246,
+    "recent_per_day": 595,
     "engagement": 0.0055,
     "subs": 22800000,
     "views_per_sub": 31.2
@@ -580,8 +600,8 @@
    "channel_id": "UCnAh77mRKbACPlEEEdSFAFw",
    "date": "2026-03-06",
    "seconds": 21,
-   "views": 558494777,
-   "likes": 2249627,
+   "views": 563298066,
+   "likes": 2267000,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -590,16 +610,20 @@
     {
      "d": "2026-12-31",
      "v": 558494777
+    },
+    {
+     "d": "2027-01-01",
+     "v": 563298066
     }
    ],
    "subs": 6690000,
    "sig": {
-    "age_days": 300,
-    "views_per_day": 1861649,
-    "recent_per_day": null,
+    "age_days": 301,
+    "views_per_day": 1871422,
+    "recent_per_day": 4803289,
     "engagement": 0.004,
     "subs": 6690000,
-    "views_per_sub": 83.5
+    "views_per_sub": 84.2
    }
   },
   {
@@ -609,8 +633,8 @@
    "channel_id": "UCCn-jQNqgVP-OLN-m5l0gvw",
    "date": "2025-12-26",
    "seconds": 16,
-   "views": 355107109,
-   "likes": 1280944,
+   "views": 355171431,
+   "likes": 1281094,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -619,16 +643,20 @@
     {
      "d": "2026-12-31",
      "v": 355107109
+    },
+    {
+     "d": "2027-01-01",
+     "v": 355171431
     }
    ],
-   "subs": 864000,
+   "subs": 865000,
    "sig": {
-    "age_days": 370,
-    "views_per_day": 959749,
-    "recent_per_day": null,
+    "age_days": 371,
+    "views_per_day": 957335,
+    "recent_per_day": 64322,
     "engagement": 0.0036,
-    "subs": 864000,
-    "views_per_sub": 411.0
+    "subs": 865000,
+    "views_per_sub": 410.6
    }
   },
   {
@@ -638,8 +666,8 @@
    "channel_id": "UCMEVZK5J38upc4XiRO3sqWQ",
    "date": "2025-02-18",
    "seconds": 163,
-   "views": 351770635,
-   "likes": 378754,
+   "views": 352679816,
+   "likes": 379196,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -648,16 +676,20 @@
     {
      "d": "2026-12-31",
      "v": 351770635
+    },
+    {
+     "d": "2027-01-01",
+     "v": 352679816
     }
    ],
    "subs": 30500000,
    "sig": {
-    "age_days": 681,
-    "views_per_day": 516550,
-    "recent_per_day": null,
+    "age_days": 682,
+    "views_per_day": 517126,
+    "recent_per_day": 909181,
     "engagement": 0.0011,
     "subs": 30500000,
-    "views_per_sub": 11.5
+    "views_per_sub": 11.6
    }
   },
   {
@@ -667,8 +699,8 @@
    "channel_id": "UCbCmjCuTUZos6Inko4u57UQ",
    "date": "2025-03-07",
    "seconds": 22,
-   "views": 233866777,
-   "likes": 1292561,
+   "views": 234000050,
+   "likes": 1293857,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -677,13 +709,17 @@
     {
      "d": "2026-12-31",
      "v": 233866777
+    },
+    {
+     "d": "2027-01-01",
+     "v": 234000050
     }
    ],
    "subs": 204000000,
    "sig": {
-    "age_days": 664,
-    "views_per_day": 352209,
-    "recent_per_day": null,
+    "age_days": 665,
+    "views_per_day": 351880,
+    "recent_per_day": 133273,
     "engagement": 0.0055,
     "subs": 204000000,
     "views_per_sub": 1.1
@@ -696,8 +732,8 @@
    "channel_id": "UCqpS-Jrtt9ea12du6aa5a-w",
    "date": "2026-10-21",
    "seconds": 75,
-   "views": 205758083,
-   "likes": 2005547,
+   "views": 207978191,
+   "likes": 2024032,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -706,16 +742,20 @@
     {
      "d": "2026-12-31",
      "v": 205758083
+    },
+    {
+     "d": "2027-01-01",
+     "v": 207978191
     }
    ],
-   "subs": 178000,
+   "subs": 180000,
    "sig": {
-    "age_days": 71,
-    "views_per_day": 2898001,
-    "recent_per_day": null,
+    "age_days": 72,
+    "views_per_day": 2888586,
+    "recent_per_day": 2220108,
     "engagement": 0.0097,
-    "subs": 178000,
-    "views_per_sub": 1155.9
+    "subs": 180000,
+    "views_per_sub": 1155.4
    }
   },
   {
@@ -725,8 +765,8 @@
    "channel_id": "UCEQEZa79a3rLO45NFwcmXhQ",
    "date": "2026-10-02",
    "seconds": 19,
-   "views": 170946610,
-   "likes": 720939,
+   "views": 171028212,
+   "likes": 721220,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -735,16 +775,20 @@
     {
      "d": "2026-12-31",
      "v": 170946610
+    },
+    {
+     "d": "2027-01-01",
+     "v": 171028212
     }
    ],
-   "subs": 671000,
+   "subs": 676000,
    "sig": {
-    "age_days": 90,
-    "views_per_day": 1899407,
-    "recent_per_day": null,
+    "age_days": 91,
+    "views_per_day": 1879431,
+    "recent_per_day": 81602,
     "engagement": 0.0042,
-    "subs": 671000,
-    "views_per_sub": 254.8
+    "subs": 676000,
+    "views_per_sub": 253.0
    }
   },
   {
@@ -754,8 +798,8 @@
    "channel_id": "UCo0ZBPbg3aVEO88tNwLwdDA",
    "date": "2026-10-23",
    "seconds": 99,
-   "views": 167511408,
-   "likes": 70290,
+   "views": 172538054,
+   "likes": 72173,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -764,16 +808,20 @@
     {
      "d": "2026-12-31",
      "v": 167511408
+    },
+    {
+     "d": "2027-01-01",
+     "v": 172538054
     }
    ],
-   "subs": 8360000,
+   "subs": 8370000,
    "sig": {
-    "age_days": 69,
-    "views_per_day": 2427702,
-    "recent_per_day": null,
+    "age_days": 70,
+    "views_per_day": 2464829,
+    "recent_per_day": 5026646,
     "engagement": 0.0004,
-    "subs": 8360000,
-    "views_per_sub": 20.0
+    "subs": 8370000,
+    "views_per_sub": 20.6
    }
   },
   {
@@ -783,8 +831,8 @@
    "channel_id": "UCfjaMq0X1-s6lRmc4O9BoxA",
    "date": "2026-10-22",
    "seconds": 208,
-   "views": 158921419,
-   "likes": 151346,
+   "views": 160573022,
+   "likes": 152578,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -793,16 +841,20 @@
     {
      "d": "2026-12-31",
      "v": 158921419
+    },
+    {
+     "d": "2027-01-01",
+     "v": 160573022
     }
    ],
-   "subs": 286000,
+   "subs": 291000,
    "sig": {
-    "age_days": 70,
-    "views_per_day": 2270306,
-    "recent_per_day": null,
+    "age_days": 71,
+    "views_per_day": 2261592,
+    "recent_per_day": 1651603,
     "engagement": 0.001,
-    "subs": 286000,
-    "views_per_sub": 555.7
+    "subs": 291000,
+    "views_per_sub": 551.8
    }
   },
   {
@@ -812,8 +864,8 @@
    "channel_id": "UCpFsQcFDd6UxnzFuXn1gDzg",
    "date": "2025-04-02",
    "seconds": 24,
-   "views": 107448942,
-   "likes": 296679,
+   "views": 107533110,
+   "likes": 296847,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -822,13 +874,17 @@
     {
      "d": "2026-12-31",
      "v": 107448942
+    },
+    {
+     "d": "2027-01-01",
+     "v": 107533110
     }
    ],
    "subs": 2510000,
    "sig": {
-    "age_days": 638,
-    "views_per_day": 168415,
-    "recent_per_day": null,
+    "age_days": 639,
+    "views_per_day": 168283,
+    "recent_per_day": 84168,
     "engagement": 0.0028,
     "subs": 2510000,
     "views_per_sub": 42.8
@@ -841,8 +897,8 @@
    "channel_id": "UC229px7FeR-npXuYGZ6KavQ",
    "date": "2026-01-28",
    "seconds": 189,
-   "views": 104333161,
-   "likes": 108510,
+   "views": 106503672,
+   "likes": 109473,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -851,16 +907,20 @@
     {
      "d": "2026-12-31",
      "v": 104333161
+    },
+    {
+     "d": "2027-01-01",
+     "v": 106503672
     }
    ],
    "subs": 137000,
    "sig": {
-    "age_days": 337,
-    "views_per_day": 309594,
-    "recent_per_day": null,
+    "age_days": 338,
+    "views_per_day": 315100,
+    "recent_per_day": 2170511,
     "engagement": 0.001,
     "subs": 137000,
-    "views_per_sub": 761.6
+    "views_per_sub": 777.4
    }
   },
   {
@@ -870,8 +930,8 @@
    "channel_id": "UCKG_7KqdGT4YceIh-lCfNUA",
    "date": "2026-11-23",
    "seconds": 20,
-   "views": 99503269,
-   "likes": 529796,
+   "views": 99733481,
+   "likes": 530866,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -880,13 +940,17 @@
     {
      "d": "2026-12-31",
      "v": 99503269
+    },
+    {
+     "d": "2027-01-01",
+     "v": 99733481
     }
    ],
    "subs": 12600000,
    "sig": {
-    "age_days": 38,
-    "views_per_day": 2618507,
-    "recent_per_day": null,
+    "age_days": 39,
+    "views_per_day": 2557269,
+    "recent_per_day": 230212,
     "engagement": 0.0053,
     "subs": 12600000,
     "views_per_sub": 7.9
@@ -899,8 +963,8 @@
    "channel_id": "UCOQkBQnCF49tFvBuiBDOaiA",
    "date": "2026-09-28",
    "seconds": 14,
-   "views": 68833151,
-   "likes": 274796,
+   "views": 69470779,
+   "likes": 277180,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -909,16 +973,20 @@
     {
      "d": "2026-12-31",
      "v": 68833151
+    },
+    {
+     "d": "2027-01-01",
+     "v": 69470779
     }
    ],
-   "subs": 2490000,
+   "subs": 2500000,
    "sig": {
-    "age_days": 94,
-    "views_per_day": 732268,
-    "recent_per_day": null,
+    "age_days": 95,
+    "views_per_day": 731271,
+    "recent_per_day": 637628,
     "engagement": 0.004,
-    "subs": 2490000,
-    "views_per_sub": 27.6
+    "subs": 2500000,
+    "views_per_sub": 27.8
    }
   },
   {
@@ -928,8 +996,8 @@
    "channel_id": "UCESVaiWqdQKIBt1xBW6-BeQ",
    "date": "2026-04-16",
    "seconds": 19,
-   "views": 65515495,
-   "likes": 282912,
+   "views": 65516096,
+   "likes": 282909,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -938,13 +1006,17 @@
     {
      "d": "2026-12-31",
      "v": 65515495
+    },
+    {
+     "d": "2027-01-01",
+     "v": 65516096
     }
    ],
    "subs": 283000,
    "sig": {
-    "age_days": 259,
-    "views_per_day": 252956,
-    "recent_per_day": null,
+    "age_days": 260,
+    "views_per_day": 251985,
+    "recent_per_day": 601,
     "engagement": 0.0043,
     "subs": 283000,
     "views_per_sub": 231.5
@@ -957,8 +1029,8 @@
    "channel_id": "UCiwCBFaFhHdhbHPK5aq1G3g",
    "date": "2026-04-25",
    "seconds": 49,
-   "views": 58240359,
-   "likes": 375837,
+   "views": 58366107,
+   "likes": 376345,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -967,16 +1039,20 @@
     {
      "d": "2026-12-31",
      "v": 58240359
+    },
+    {
+     "d": "2027-01-01",
+     "v": 58366107
     }
    ],
    "subs": 1430000,
    "sig": {
-    "age_days": 250,
-    "views_per_day": 232961,
-    "recent_per_day": null,
-    "engagement": 0.0065,
+    "age_days": 251,
+    "views_per_day": 232534,
+    "recent_per_day": 125748,
+    "engagement": 0.0064,
     "subs": 1430000,
-    "views_per_sub": 40.7
+    "views_per_sub": 40.8
    }
   },
   {
@@ -986,8 +1062,8 @@
    "channel_id": "UCe1V8yc8ER1oO-ucHk-h48A",
    "date": "2026-11-17",
    "seconds": 195,
-   "views": 40832820,
-   "likes": 4715,
+   "views": 42119030,
+   "likes": 4854,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -996,16 +1072,20 @@
     {
      "d": "2026-12-31",
      "v": 40832820
+    },
+    {
+     "d": "2027-01-01",
+     "v": 42119030
     }
    ],
-   "subs": 4520,
+   "subs": 4630,
    "sig": {
-    "age_days": 44,
-    "views_per_day": 928019,
-    "recent_per_day": null,
+    "age_days": 45,
+    "views_per_day": 935978,
+    "recent_per_day": 1286210,
     "engagement": 0.0001,
-    "subs": 4520,
-    "views_per_sub": 9033.8
+    "subs": 4630,
+    "views_per_sub": 9097.0
    }
   },
   {
@@ -1015,8 +1095,8 @@
    "channel_id": "UCuV-Ut8EfDU7-43U2ukPQaw",
    "date": "2026-02-11",
    "seconds": 25,
-   "views": 35687413,
-   "likes": 206620,
+   "views": 35760167,
+   "likes": 207090,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -1025,15 +1105,19 @@
     {
      "d": "2026-12-31",
      "v": 35687413
+    },
+    {
+     "d": "2027-01-01",
+     "v": 35760167
     }
    ],
-   "subs": 2380000,
+   "subs": 2390000,
    "sig": {
-    "age_days": 323,
-    "views_per_day": 110487,
-    "recent_per_day": null,
+    "age_days": 324,
+    "views_per_day": 110371,
+    "recent_per_day": 72754,
     "engagement": 0.0058,
-    "subs": 2380000,
+    "subs": 2390000,
     "views_per_sub": 15.0
    }
   },
@@ -1044,8 +1128,8 @@
    "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
    "date": "2025-05-29",
    "seconds": 500,
-   "views": 32812854,
-   "likes": 54787,
+   "views": 32860698,
+   "likes": 54840,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -1054,13 +1138,17 @@
     {
      "d": "2026-12-31",
      "v": 32812854
+    },
+    {
+     "d": "2027-01-01",
+     "v": 32860698
     }
    ],
    "subs": 22800000,
    "sig": {
-    "age_days": 581,
-    "views_per_day": 56477,
-    "recent_per_day": null,
+    "age_days": 582,
+    "views_per_day": 56462,
+    "recent_per_day": 47844,
     "engagement": 0.0017,
     "subs": 22800000,
     "views_per_sub": 1.4
@@ -1073,8 +1161,8 @@
    "channel_id": "UC9hVEGaTpAYMVd-bRsOYKwA",
    "date": "2025-02-15",
    "seconds": 430,
-   "views": 28353982,
-   "likes": 59855,
+   "views": 28381832,
+   "likes": 59886,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1083,15 +1171,19 @@
     {
      "d": "2026-12-31",
      "v": 28353982
+    },
+    {
+     "d": "2027-01-01",
+     "v": 28381832
     }
    ],
-   "subs": 7840000,
+   "subs": 7850000,
    "sig": {
-    "age_days": 684,
-    "views_per_day": 41453,
-    "recent_per_day": null,
+    "age_days": 685,
+    "views_per_day": 41433,
+    "recent_per_day": 27850,
     "engagement": 0.0021,
-    "subs": 7840000,
+    "subs": 7850000,
     "views_per_sub": 3.6
    }
   },
@@ -1102,8 +1194,8 @@
    "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
    "date": "2025-05-17",
    "seconds": 441,
-   "views": 25896172,
-   "likes": 60416,
+   "views": 25938042,
+   "likes": 60455,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -1112,13 +1204,17 @@
     {
      "d": "2026-12-31",
      "v": 25896172
+    },
+    {
+     "d": "2027-01-01",
+     "v": 25938042
     }
    ],
    "subs": 22800000,
    "sig": {
-    "age_days": 593,
-    "views_per_day": 43670,
-    "recent_per_day": null,
+    "age_days": 594,
+    "views_per_day": 43667,
+    "recent_per_day": 41870,
     "engagement": 0.0023,
     "subs": 22800000,
     "views_per_sub": 1.1
@@ -1131,8 +1227,8 @@
    "channel_id": "UC_pjSU6cYSWipJkyKRRmoUw",
    "date": "2025-02-11",
    "seconds": 13,
-   "views": 24794894,
-   "likes": 784013,
+   "views": 24796630,
+   "likes": 784025,
    "comments": 2457,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1141,13 +1237,17 @@
     {
      "d": "2026-12-31",
      "v": 24794894
+    },
+    {
+     "d": "2027-01-01",
+     "v": 24796630
     }
    ],
    "subs": 7040000,
    "sig": {
-    "age_days": 688,
-    "views_per_day": 36039,
-    "recent_per_day": null,
+    "age_days": 689,
+    "views_per_day": 35989,
+    "recent_per_day": 1736,
     "engagement": 0.0317,
     "subs": 7040000,
     "views_per_sub": 3.5
@@ -1160,8 +1260,8 @@
    "channel_id": "UCQ3-UPSRCl9d9meKFAz-L4w",
    "date": "2026-06-22",
    "seconds": 143,
-   "views": 24606529,
-   "likes": 18772,
+   "views": 24781916,
+   "likes": 18866,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -1170,16 +1270,20 @@
     {
      "d": "2026-12-31",
      "v": 24606529
+    },
+    {
+     "d": "2027-01-01",
+     "v": 24781916
     }
    ],
-   "subs": 19200,
+   "subs": 19300,
    "sig": {
-    "age_days": 192,
-    "views_per_day": 128159,
-    "recent_per_day": null,
+    "age_days": 193,
+    "views_per_day": 128404,
+    "recent_per_day": 175387,
     "engagement": 0.0008,
-    "subs": 19200,
-    "views_per_sub": 1281.6
+    "subs": 19300,
+    "views_per_sub": 1284.0
    }
   },
   {
@@ -1189,8 +1293,8 @@
    "channel_id": "UClO168z4UVU23j5ReGtFeDQ",
    "date": "2026-11-25",
    "seconds": 193,
-   "views": 24469122,
-   "likes": 27583,
+   "views": 25549104,
+   "likes": 28813,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -1199,16 +1303,20 @@
     {
      "d": "2026-12-31",
      "v": 24469122
+    },
+    {
+     "d": "2027-01-01",
+     "v": 25549104
     }
    ],
-   "subs": 136000,
+   "subs": 138000,
    "sig": {
-    "age_days": 36,
-    "views_per_day": 679698,
-    "recent_per_day": null,
+    "age_days": 37,
+    "views_per_day": 690516,
+    "recent_per_day": 1079982,
     "engagement": 0.0011,
-    "subs": 136000,
-    "views_per_sub": 179.9
+    "subs": 138000,
+    "views_per_sub": 185.1
    }
   },
   {
@@ -1218,8 +1326,8 @@
    "channel_id": "UCRBw8dDHoDbtSYkC_CyTHCA",
    "date": "2025-12-20",
    "seconds": 221,
-   "views": 23200649,
-   "likes": 12861,
+   "views": 23236783,
+   "likes": 12873,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -1228,16 +1336,20 @@
     {
      "d": "2026-12-31",
      "v": 23200649
+    },
+    {
+     "d": "2027-01-01",
+     "v": 23236783
     }
    ],
    "subs": 1330000,
    "sig": {
-    "age_days": 376,
-    "views_per_day": 61704,
-    "recent_per_day": null,
+    "age_days": 377,
+    "views_per_day": 61636,
+    "recent_per_day": 36134,
     "engagement": 0.0006,
     "subs": 1330000,
-    "views_per_sub": 17.4
+    "views_per_sub": 17.5
    }
   },
   {
@@ -1247,8 +1359,8 @@
    "channel_id": "UClUsCEaF7EkbNFLBOwjCK8w",
    "date": "2025-03-07",
    "seconds": 712,
-   "views": 21587844,
-   "likes": 66235,
+   "views": 21590991,
+   "likes": 66243,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1257,13 +1369,17 @@
     {
      "d": "2026-12-31",
      "v": 21587844
+    },
+    {
+     "d": "2027-01-01",
+     "v": 21590991
     }
    ],
    "subs": 8310000,
    "sig": {
-    "age_days": 664,
-    "views_per_day": 32512,
-    "recent_per_day": null,
+    "age_days": 665,
+    "views_per_day": 32468,
+    "recent_per_day": 3147,
     "engagement": 0.0031,
     "subs": 8310000,
     "views_per_sub": 2.6
@@ -1276,8 +1392,8 @@
    "channel_id": "UCn9l4gU5mkmmlC2eiVu0LHw",
    "date": "2026-04-13",
    "seconds": 1508,
-   "views": 16632141,
-   "likes": 22705,
+   "views": 16659271,
+   "likes": 22711,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1286,13 +1402,17 @@
     {
      "d": "2026-12-31",
      "v": 16632141
+    },
+    {
+     "d": "2027-01-01",
+     "v": 16659271
     }
    ],
    "subs": 13200000,
    "sig": {
-    "age_days": 262,
-    "views_per_day": 63481,
-    "recent_per_day": null,
+    "age_days": 263,
+    "views_per_day": 63343,
+    "recent_per_day": 27130,
     "engagement": 0.0014,
     "subs": 13200000,
     "views_per_sub": 1.3
@@ -1305,8 +1425,8 @@
    "channel_id": "UCvlE5gTbOvjiolFlEm-c_Ow",
    "date": "2025-03-15",
    "seconds": 1037,
-   "views": 15850659,
-   "likes": 28829,
+   "views": 15852224,
+   "likes": 28831,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1315,13 +1435,17 @@
     {
      "d": "2026-12-31",
      "v": 15850659
+    },
+    {
+     "d": "2027-01-01",
+     "v": 15852224
     }
    ],
    "subs": 151000000,
    "sig": {
-    "age_days": 656,
-    "views_per_day": 24163,
-    "recent_per_day": null,
+    "age_days": 657,
+    "views_per_day": 24128,
+    "recent_per_day": 1565,
     "engagement": 0.0018,
     "subs": 151000000,
     "views_per_sub": 0.1
@@ -1334,7 +1458,7 @@
    "channel_id": "UCKS1HX4moHCcDBZnM9k4giw",
    "date": "2025-09-11",
    "seconds": 1761,
-   "views": 14108539,
+   "views": 14238056,
    "likes": 0,
    "comments": 0,
    "query": "space cartoon for kids",
@@ -1344,16 +1468,20 @@
     {
      "d": "2026-12-31",
      "v": 14108539
+    },
+    {
+     "d": "2027-01-01",
+     "v": 14238056
     }
    ],
    "subs": 6300000,
    "sig": {
-    "age_days": 476,
-    "views_per_day": 29640,
-    "recent_per_day": null,
+    "age_days": 477,
+    "views_per_day": 29849,
+    "recent_per_day": 129517,
     "engagement": 0.0,
     "subs": 6300000,
-    "views_per_sub": 2.2
+    "views_per_sub": 2.3
    }
   },
   {
@@ -1363,7 +1491,7 @@
    "channel_id": "UCKS1HX4moHCcDBZnM9k4giw",
    "date": "2026-07-17",
    "seconds": 1761,
-   "views": 12235376,
+   "views": 12241829,
    "likes": 0,
    "comments": 0,
    "query": "space cartoon for kids",
@@ -1373,13 +1501,17 @@
     {
      "d": "2026-12-31",
      "v": 12235376
+    },
+    {
+     "d": "2027-01-01",
+     "v": 12241829
     }
    ],
    "subs": 6300000,
    "sig": {
-    "age_days": 167,
-    "views_per_day": 73266,
-    "recent_per_day": null,
+    "age_days": 168,
+    "views_per_day": 72868,
+    "recent_per_day": 6453,
     "engagement": 0.0,
     "subs": 6300000,
     "views_per_sub": 1.9
@@ -1392,8 +1524,8 @@
    "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
    "date": "2025-07-11",
    "seconds": 1446,
-   "views": 11517224,
-   "likes": 10864,
+   "views": 11535005,
+   "likes": 10874,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1402,13 +1534,17 @@
     {
      "d": "2026-12-31",
      "v": 11517224
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11535005
     }
    ],
    "subs": 28900000,
    "sig": {
-    "age_days": 538,
-    "views_per_day": 21407,
-    "recent_per_day": null,
+    "age_days": 539,
+    "views_per_day": 21401,
+    "recent_per_day": 17781,
     "engagement": 0.0009,
     "subs": 28900000,
     "views_per_sub": 0.4
@@ -1421,8 +1557,8 @@
    "channel_id": "UCn9l4gU5mkmmlC2eiVu0LHw",
    "date": "2025-03-30",
    "seconds": 1481,
-   "views": 11399858,
-   "likes": 21513,
+   "views": 11402327,
+   "likes": 21514,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1431,13 +1567,17 @@
     {
      "d": "2026-12-31",
      "v": 11399858
+    },
+    {
+     "d": "2027-01-01",
+     "v": 11402327
     }
    ],
    "subs": 13200000,
    "sig": {
-    "age_days": 641,
-    "views_per_day": 17784,
-    "recent_per_day": null,
+    "age_days": 642,
+    "views_per_day": 17761,
+    "recent_per_day": 2469,
     "engagement": 0.0019,
     "subs": 13200000,
     "views_per_sub": 0.9
@@ -1450,8 +1590,8 @@
    "channel_id": "UCXqgb_iVJtmE73ycq43ZZwA",
    "date": "2026-03-22",
    "seconds": 847,
-   "views": 9928808,
-   "likes": 5578,
+   "views": 9947499,
+   "likes": 5592,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -1460,13 +1600,17 @@
     {
      "d": "2026-12-31",
      "v": 9928808
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9947499
     }
    ],
    "subs": 1940000,
    "sig": {
-    "age_days": 284,
-    "views_per_day": 34961,
-    "recent_per_day": null,
+    "age_days": 285,
+    "views_per_day": 34904,
+    "recent_per_day": 18691,
     "engagement": 0.0006,
     "subs": 1940000,
     "views_per_sub": 5.1
@@ -1479,8 +1623,8 @@
    "channel_id": "UCqfzqMXJ_qKZoDeLVs2vX3w",
    "date": "2026-01-05",
    "seconds": 27,
-   "views": 9556084,
-   "likes": 46292,
+   "views": 9558192,
+   "likes": 46302,
    "comments": 538,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1489,13 +1633,17 @@
     {
      "d": "2026-12-31",
      "v": 9556084
+    },
+    {
+     "d": "2027-01-01",
+     "v": 9558192
     }
    ],
    "subs": 189000,
    "sig": {
-    "age_days": 360,
-    "views_per_day": 26545,
-    "recent_per_day": null,
+    "age_days": 361,
+    "views_per_day": 26477,
+    "recent_per_day": 2108,
     "engagement": 0.0049,
     "subs": 189000,
     "views_per_sub": 50.6
@@ -1508,8 +1656,8 @@
    "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
    "date": "2026-05-20",
    "seconds": 663,
-   "views": 8353822,
-   "likes": 16691,
+   "views": 8364255,
+   "likes": 16707,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1518,13 +1666,17 @@
     {
      "d": "2026-12-31",
      "v": 8353822
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8364255
     }
    ],
    "subs": 22800000,
    "sig": {
-    "age_days": 225,
-    "views_per_day": 37128,
-    "recent_per_day": null,
+    "age_days": 226,
+    "views_per_day": 37010,
+    "recent_per_day": 10433,
     "engagement": 0.002,
     "subs": 22800000,
     "views_per_sub": 0.4
@@ -1537,8 +1689,8 @@
    "channel_id": "UCn9l4gU5mkmmlC2eiVu0LHw",
    "date": "2026-01-24",
    "seconds": 1492,
-   "views": 8279246,
-   "likes": 13411,
+   "views": 8308517,
+   "likes": 13441,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1547,13 +1699,17 @@
     {
      "d": "2026-12-31",
      "v": 8279246
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8308517
     }
    ],
    "subs": 13200000,
    "sig": {
-    "age_days": 341,
-    "views_per_day": 24279,
-    "recent_per_day": null,
+    "age_days": 342,
+    "views_per_day": 24294,
+    "recent_per_day": 29271,
     "engagement": 0.0016,
     "subs": 13200000,
     "views_per_sub": 0.6
@@ -1566,8 +1722,8 @@
    "channel_id": "UCpYye8D5fFMUPf9nSfgd4bA",
    "date": "2025-10-30",
    "seconds": 1079,
-   "views": 7581071,
-   "likes": 10563,
+   "views": 7582236,
+   "likes": 10562,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1576,13 +1732,17 @@
     {
      "d": "2026-12-31",
      "v": 7581071
+    },
+    {
+     "d": "2027-01-01",
+     "v": 7582236
     }
    ],
    "subs": 44200000,
    "sig": {
-    "age_days": 427,
-    "views_per_day": 17754,
-    "recent_per_day": null,
+    "age_days": 428,
+    "views_per_day": 17716,
+    "recent_per_day": 1165,
     "engagement": 0.0014,
     "subs": 44200000,
     "views_per_sub": 0.2
@@ -1595,8 +1755,8 @@
    "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
    "date": "2026-03-30",
    "seconds": 508,
-   "views": 6800732,
-   "likes": 12451,
+   "views": 6811689,
+   "likes": 12462,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1605,13 +1765,17 @@
     {
      "d": "2026-12-31",
      "v": 6800732
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6811689
     }
    ],
    "subs": 22800000,
    "sig": {
-    "age_days": 276,
-    "views_per_day": 24640,
-    "recent_per_day": null,
+    "age_days": 277,
+    "views_per_day": 24591,
+    "recent_per_day": 10957,
     "engagement": 0.0018,
     "subs": 22800000,
     "views_per_sub": 0.3
@@ -1624,8 +1788,8 @@
    "channel_id": "UC9ldJzDyA_k1uDqKD6saAjA",
    "date": "2025-10-05",
    "seconds": 617,
-   "views": 6350661,
-   "likes": 2814,
+   "views": 6355462,
+   "likes": 2816,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1634,13 +1798,17 @@
     {
      "d": "2026-12-31",
      "v": 6350661
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6355462
     }
    ],
    "subs": 1980000,
    "sig": {
-    "age_days": 452,
-    "views_per_day": 14050,
-    "recent_per_day": null,
+    "age_days": 453,
+    "views_per_day": 14030,
+    "recent_per_day": 4801,
     "engagement": 0.0004,
     "subs": 1980000,
     "views_per_sub": 3.2
@@ -1653,8 +1821,8 @@
    "channel_id": "UCt2hIud8DEaGml1loTkWFEQ",
    "date": "2026-10-31",
    "seconds": 14,
-   "views": 6010174,
-   "likes": 21953,
+   "views": 6052519,
+   "likes": 22059,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -1663,14 +1831,18 @@
     {
      "d": "2026-12-31",
      "v": 6010174
+    },
+    {
+     "d": "2027-01-01",
+     "v": 6052519
     }
    ],
    "subs": 9500000,
    "sig": {
-    "age_days": 61,
-    "views_per_day": 98527,
-    "recent_per_day": null,
-    "engagement": 0.0037,
+    "age_days": 62,
+    "views_per_day": 97621,
+    "recent_per_day": 42345,
+    "engagement": 0.0036,
     "subs": 9500000,
     "views_per_sub": 0.6
    }
@@ -1682,8 +1854,8 @@
    "channel_id": "UCX9oTVxKUKkV28fgtdqT4dw",
    "date": "2026-07-04",
    "seconds": 3888,
-   "views": 5916802,
-   "likes": 8160,
+   "views": 5925484,
+   "likes": 8163,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1692,15 +1864,19 @@
     {
      "d": "2026-12-31",
      "v": 5916802
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5925484
     }
    ],
-   "subs": 5270000,
+   "subs": 5280000,
    "sig": {
-    "age_days": 180,
-    "views_per_day": 32871,
-    "recent_per_day": null,
+    "age_days": 181,
+    "views_per_day": 32737,
+    "recent_per_day": 8682,
     "engagement": 0.0014,
-    "subs": 5270000,
+    "subs": 5280000,
     "views_per_sub": 1.1
    }
   },
@@ -1711,8 +1887,8 @@
    "channel_id": "UC229px7FeR-npXuYGZ6KavQ",
    "date": "2026-09-15",
    "seconds": 277,
-   "views": 5585052,
-   "likes": 5134,
+   "views": 5601687,
+   "likes": 5141,
    "comments": 0,
    "query": "3d cartoon for kids learning",
    "seen": "2026-12-31",
@@ -1721,16 +1897,20 @@
     {
      "d": "2026-12-31",
      "v": 5585052
+    },
+    {
+     "d": "2027-01-01",
+     "v": 5601687
     }
    ],
    "subs": 137000,
    "sig": {
-    "age_days": 107,
-    "views_per_day": 52197,
-    "recent_per_day": null,
+    "age_days": 108,
+    "views_per_day": 51867,
+    "recent_per_day": 16635,
     "engagement": 0.0009,
     "subs": 137000,
-    "views_per_sub": 40.8
+    "views_per_sub": 40.9
    }
   },
   {
@@ -1740,8 +1920,8 @@
    "channel_id": "UCRgRxaGa8Qty3V19soBX2GA",
    "date": "2025-10-27",
    "seconds": 416,
-   "views": 4723531,
-   "likes": 4560,
+   "views": 4735103,
+   "likes": 4564,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -1750,15 +1930,19 @@
     {
      "d": "2026-12-31",
      "v": 4723531
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4735103
     }
    ],
-   "subs": 872000,
+   "subs": 873000,
    "sig": {
-    "age_days": 430,
-    "views_per_day": 10985,
-    "recent_per_day": null,
+    "age_days": 431,
+    "views_per_day": 10986,
+    "recent_per_day": 11572,
     "engagement": 0.001,
-    "subs": 872000,
+    "subs": 873000,
     "views_per_sub": 5.4
    }
   },
@@ -1769,7 +1953,7 @@
    "channel_id": "UCZn3GJRxcgrPuHlxSbK00dA",
    "date": "2025-11-30",
    "seconds": 3915,
-   "views": 4616819,
+   "views": 4622784,
    "likes": 7417,
    "comments": 0,
    "query": "kids space adventure animation",
@@ -1779,13 +1963,17 @@
     {
      "d": "2026-12-31",
      "v": 4616819
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4622784
     }
    ],
    "subs": 5440000,
    "sig": {
-    "age_days": 396,
-    "views_per_day": 11659,
-    "recent_per_day": null,
+    "age_days": 397,
+    "views_per_day": 11644,
+    "recent_per_day": 5965,
     "engagement": 0.0016,
     "subs": 5440000,
     "views_per_sub": 0.8
@@ -1798,8 +1986,8 @@
    "channel_id": "UCrWfUORcuZKjSoD8-sfw_MQ",
    "date": "2025-08-06",
    "seconds": 631,
-   "views": 4521693,
-   "likes": 11598,
+   "views": 4535885,
+   "likes": 11631,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -1808,16 +1996,20 @@
     {
      "d": "2026-12-31",
      "v": 4521693
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4535885
     }
    ],
    "subs": 1350000,
    "sig": {
-    "age_days": 512,
-    "views_per_day": 8831,
-    "recent_per_day": null,
+    "age_days": 513,
+    "views_per_day": 8842,
+    "recent_per_day": 14192,
     "engagement": 0.0026,
     "subs": 1350000,
-    "views_per_sub": 3.3
+    "views_per_sub": 3.4
    }
   },
   {
@@ -1827,8 +2019,8 @@
    "channel_id": "UCg35ReVbOzreuv_J9GBFrTQ",
    "date": "2025-08-23",
    "seconds": 3908,
-   "views": 4393729,
-   "likes": 15168,
+   "views": 4395594,
+   "likes": 15171,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1837,13 +2029,17 @@
     {
      "d": "2026-12-31",
      "v": 4393729
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4395594
     }
    ],
    "subs": 7290000,
    "sig": {
-    "age_days": 495,
-    "views_per_day": 8876,
-    "recent_per_day": null,
+    "age_days": 496,
+    "views_per_day": 8862,
+    "recent_per_day": 1865,
     "engagement": 0.0035,
     "subs": 7290000,
     "views_per_sub": 0.6
@@ -1856,8 +2052,8 @@
    "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
    "date": "2025-01-25",
    "seconds": 269,
-   "views": 4341401,
-   "likes": 13660,
+   "views": 4344649,
+   "likes": 13665,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1866,13 +2062,17 @@
     {
      "d": "2026-12-31",
      "v": 4341401
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4344649
     }
    ],
    "subs": 22800000,
    "sig": {
-    "age_days": 705,
-    "views_per_day": 6158,
-    "recent_per_day": null,
+    "age_days": 706,
+    "views_per_day": 6154,
+    "recent_per_day": 3248,
     "engagement": 0.0031,
     "subs": 22800000,
     "views_per_sub": 0.2
@@ -1885,8 +2085,8 @@
    "channel_id": "UCGs5oe7bg1R2hZhuGjUw0Dg",
    "date": "2026-05-21",
    "seconds": 435,
-   "views": 4209727,
-   "likes": 17194,
+   "views": 4215701,
+   "likes": 17203,
    "comments": 0,
    "query": "space cartoon for kids",
    "seen": "2026-12-31",
@@ -1895,16 +2095,20 @@
     {
      "d": "2026-12-31",
      "v": 4209727
+    },
+    {
+     "d": "2027-01-01",
+     "v": 4215701
     }
    ],
-   "subs": 26500,
+   "subs": 26600,
    "sig": {
-    "age_days": 224,
-    "views_per_day": 18793,
-    "recent_per_day": null,
+    "age_days": 225,
+    "views_per_day": 18736,
+    "recent_per_day": 5974,
     "engagement": 0.0041,
-    "subs": 26500,
-    "views_per_sub": 158.9
+    "subs": 26600,
+    "views_per_sub": 158.5
    }
   },
   {
@@ -1914,9 +2118,9 @@
    "channel_id": "UCQF0f62JXnfFSxKDmN8SDUg",
    "date": "2026-08-22",
    "seconds": 210,
-   "views": 3646656,
-   "likes": 44310,
-   "comments": 6773,
+   "views": 3673048,
+   "likes": 44428,
+   "comments": 6794,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
    "thumb": "https://i.ytimg.com/vi/N76m3eAfCYM/hqdefault.jpg",
@@ -1924,14 +2128,18 @@
     {
      "d": "2026-12-31",
      "v": 3646656
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3673048
     }
    ],
    "subs": 2320000,
    "sig": {
-    "age_days": 131,
-    "views_per_day": 27837,
-    "recent_per_day": null,
-    "engagement": 0.014,
+    "age_days": 132,
+    "views_per_day": 27826,
+    "recent_per_day": 26392,
+    "engagement": 0.0139,
     "subs": 2320000,
     "views_per_sub": 1.6
    }
@@ -1943,8 +2151,8 @@
    "channel_id": "UCXIvAXVdbUDzIFhVwB9RR-g",
    "date": "2026-03-13",
    "seconds": 311,
-   "views": 3201822,
-   "likes": 4507,
+   "views": 3205172,
+   "likes": 4510,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -1953,13 +2161,17 @@
     {
      "d": "2026-12-31",
      "v": 3201822
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3205172
     }
    ],
    "subs": 11000000,
    "sig": {
-    "age_days": 293,
-    "views_per_day": 10928,
-    "recent_per_day": null,
+    "age_days": 294,
+    "views_per_day": 10902,
+    "recent_per_day": 3350,
     "engagement": 0.0014,
     "subs": 11000000,
     "views_per_sub": 0.3
@@ -1972,8 +2184,8 @@
    "channel_id": "UCirPEHPAC0YpXhL7yp50FBg",
    "date": "2025-04-12",
    "seconds": 1264,
-   "views": 3101926,
-   "likes": 12479,
+   "views": 3103581,
+   "likes": 12483,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -1982,16 +2194,20 @@
     {
      "d": "2026-12-31",
      "v": 3101926
+    },
+    {
+     "d": "2027-01-01",
+     "v": 3103581
     }
    ],
-   "subs": 98300,
+   "subs": 98400,
    "sig": {
-    "age_days": 628,
-    "views_per_day": 4939,
-    "recent_per_day": null,
+    "age_days": 629,
+    "views_per_day": 4934,
+    "recent_per_day": 1655,
     "engagement": 0.004,
-    "subs": 98300,
-    "views_per_sub": 31.6
+    "subs": 98400,
+    "views_per_sub": 31.5
    }
   },
   {
@@ -2001,8 +2217,8 @@
    "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
    "date": "2025-02-10",
    "seconds": 465,
-   "views": 2975456,
-   "likes": 37614,
+   "views": 2977097,
+   "likes": 37618,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -2011,13 +2227,17 @@
     {
      "d": "2026-12-31",
      "v": 2975456
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2977097
     }
    ],
    "subs": 15200000,
    "sig": {
-    "age_days": 689,
-    "views_per_day": 4319,
-    "recent_per_day": null,
+    "age_days": 690,
+    "views_per_day": 4315,
+    "recent_per_day": 1641,
     "engagement": 0.0126,
     "subs": 15200000,
     "views_per_sub": 0.2
@@ -2030,8 +2250,8 @@
    "channel_id": "UCg35ReVbOzreuv_J9GBFrTQ",
    "date": "2026-02-01",
    "seconds": 3965,
-   "views": 2830940,
-   "likes": 9686,
+   "views": 2833119,
+   "likes": 9689,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -2040,13 +2260,17 @@
     {
      "d": "2026-12-31",
      "v": 2830940
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2833119
     }
    ],
    "subs": 7290000,
    "sig": {
-    "age_days": 333,
-    "views_per_day": 8501,
-    "recent_per_day": null,
+    "age_days": 334,
+    "views_per_day": 8482,
+    "recent_per_day": 2179,
     "engagement": 0.0034,
     "subs": 7290000,
     "views_per_sub": 0.4
@@ -2059,8 +2283,8 @@
    "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
    "date": "2026-10-07",
    "seconds": 3990,
-   "views": 2321234,
-   "likes": 1462,
+   "views": 2325414,
+   "likes": 1470,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -2069,13 +2293,17 @@
     {
      "d": "2026-12-31",
      "v": 2321234
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2325414
     }
    ],
    "subs": 3870000,
    "sig": {
-    "age_days": 85,
-    "views_per_day": 27309,
-    "recent_per_day": null,
+    "age_days": 86,
+    "views_per_day": 27040,
+    "recent_per_day": 4180,
     "engagement": 0.0006,
     "subs": 3870000,
     "views_per_sub": 0.6
@@ -2088,8 +2316,8 @@
    "channel_id": "UCAmia3u27mHY-Y6c-lwakAQ",
    "date": "2025-05-01",
    "seconds": 13473,
-   "views": 2296799,
-   "likes": 1831,
+   "views": 2302149,
+   "likes": 1835,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -2098,13 +2326,17 @@
     {
      "d": "2026-12-31",
      "v": 2296799
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2302149
     }
    ],
    "subs": 6090000,
    "sig": {
-    "age_days": 609,
-    "views_per_day": 3771,
-    "recent_per_day": null,
+    "age_days": 610,
+    "views_per_day": 3774,
+    "recent_per_day": 5350,
     "engagement": 0.0008,
     "subs": 6090000,
     "views_per_sub": 0.4
@@ -2117,8 +2349,8 @@
    "channel_id": "UCRRYFnk6jcVLTy3VfySKS7Q",
    "date": "2026-09-07",
    "seconds": 4232,
-   "views": 1993117,
-   "likes": 3594,
+   "views": 2012403,
+   "likes": 3619,
    "comments": 52,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -2127,16 +2359,20 @@
     {
      "d": "2026-12-31",
      "v": 1993117
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2012403
     }
    ],
    "subs": 173000,
    "sig": {
-    "age_days": 115,
-    "views_per_day": 17331,
-    "recent_per_day": null,
+    "age_days": 116,
+    "views_per_day": 17348,
+    "recent_per_day": 19286,
     "engagement": 0.0018,
     "subs": 173000,
-    "views_per_sub": 11.5
+    "views_per_sub": 11.6
    }
   },
   {
@@ -2146,7 +2382,7 @@
    "channel_id": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
    "date": "2025-09-16",
    "seconds": 927,
-   "views": 1953146,
+   "views": 1964928,
    "likes": 907,
    "comments": 0,
    "query": "kids space adventure animation",
@@ -2156,13 +2392,17 @@
     {
      "d": "2026-12-31",
      "v": 1953146
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1964928
     }
    ],
    "subs": 1990000,
    "sig": {
-    "age_days": 471,
-    "views_per_day": 4147,
-    "recent_per_day": null,
+    "age_days": 472,
+    "views_per_day": 4163,
+    "recent_per_day": 11782,
     "engagement": 0.0005,
     "subs": 1990000,
     "views_per_sub": 1.0
@@ -2175,8 +2415,8 @@
    "channel_id": "UCG6RbiJb4kgJnb7RKMYXhfg",
    "date": "2026-03-28",
    "seconds": 5880,
-   "views": 1369202,
-   "likes": 8317,
+   "views": 1371290,
+   "likes": 8320,
    "comments": 0,
    "query": "kids space adventure animation",
    "seen": "2026-12-31",
@@ -2185,16 +2425,20 @@
     {
      "d": "2026-12-31",
      "v": 1369202
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1371290
     }
    ],
-   "subs": 44300,
+   "subs": 44500,
    "sig": {
-    "age_days": 278,
-    "views_per_day": 4925,
-    "recent_per_day": null,
+    "age_days": 279,
+    "views_per_day": 4915,
+    "recent_per_day": 2088,
     "engagement": 0.0061,
-    "subs": 44300,
-    "views_per_sub": 30.9
+    "subs": 44500,
+    "views_per_sub": 30.8
    }
   },
   {
@@ -2204,7 +2448,7 @@
    "channel_id": "UCUJTM4SbDkMvvUJBskmlXdQ",
    "date": "2026-10-31",
    "seconds": 540,
-   "views": 1362712,
+   "views": 1363284,
    "likes": 2378,
    "comments": 0,
    "query": "kids space adventure animation",
@@ -2214,16 +2458,20 @@
     {
      "d": "2026-12-31",
      "v": 1362712
+    },
+    {
+     "d": "2027-01-01",
+     "v": 1363284
     }
    ],
    "subs": 6900,
    "sig": {
-    "age_days": 61,
-    "views_per_day": 22340,
-    "recent_per_day": null,
+    "age_days": 62,
+    "views_per_day": 21988,
+    "recent_per_day": 572,
     "engagement": 0.0017,
     "subs": 6900,
-    "views_per_sub": 197.5
+    "views_per_sub": 197.6
    }
   }
  ],

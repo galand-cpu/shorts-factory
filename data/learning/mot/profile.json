@@ -1,7 +1,7 @@
 {
  "brand": "mot",
- "version": 2,
- "date": "2026-12-31",
+ "version": 3,
+ "date": "2027-01-01",
  "fixed": [
   "STRICT: one person only, no dialogue, no spoken narration, no voice of any kind.",
   "Cinematic wordless short film: camera movement, light and one visual symbol carry the story; emotional music; a visual payoff at the end.",
@@ -13,45 +13,44 @@
    "rule": "Format proven in the niche: A 30–60 second single-scene stick-film that sets up one contrast (easy vs hard, wait vs start, follow vs lead) and ends on the consequence. The title is a short statement under 10 words with no digits, no all-caps words, and does not open with why/how. (Unstoppable Steps releases a 45-second wordless stick-film where one figure climbs a steep path while another rests at the bottom, then the storm comes. Title: 'The Steep Path Holds. The Flat Path Washed Away.' No digits, no all-caps, no why/how opening.)",
    "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
    "added": "2026-12-31",
-   "confirmed": "2026-12-31"
+   "confirmed": "2027-01-01"
   },
   {
    "kind": "format",
    "rule": "Format proven in the niche: A short stick-film (under 60 s) whose title speaks directly to the viewer with you/your and frames a personal choice or cost. The film shows one stick character facing a decision that only they can make. (Unstoppable Steps makes a 38-second film in which a stick figure holds a key but hesitates at a door. Title: 'Only You Can Turn This Key.' Uses you/your, stays under 60 s, and avoids numbers and all-caps.)",
    "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
    "added": "2026-12-31",
-   "confirmed": "2026-12-31"
+   "confirmed": "2027-01-01"
   },
   {
    "kind": "fix",
-   "rule": "Raise originality towards 10+: 8.0/10 on our last 3 videos; use a fresher angle.",
+   "rule": "Raise originality towards 10+: 7.6/10 on our last 8 videos; use a fresher angle.",
    "evidence": "worker/learning/av.py scores",
-   "added": "2026-12-31",
-   "confirmed": "2026-12-31"
+   "added": "2027-01-01",
+   "confirmed": "2027-01-01"
   },
   {
    "kind": "fix",
-   "rule": "Raise hook towards 10+: 8.2/10 on our last 3 videos; open with a sharper first line about the viewer.",
+   "rule": "Raise hook towards 10+: 7.9/10 on our last 8 videos; open with a sharper first line about the viewer.",
    "evidence": "worker/learning/av.py scores",
-   "added": "2026-12-31",
-   "confirmed": "2026-12-31"
+   "added": "2027-01-01",
+   "confirmed": "2027-01-01"
   },
   {
    "kind": "fix",
-   "rule": "Raise story towards 10+: 8.7/10 on our last 3 videos; build a clearer turn.",
+   "rule": "Raise story towards 10+: 8.8/10 on our last 8 videos; build a clearer turn.",
    "evidence": "worker/learning/av.py scores",
-   "added": "2026-12-31",
-   "confirmed": "2026-12-31"
+   "added": "2027-01-01",
+   "confirmed": "2027-01-01"
   }
  ],
  "changes": [
-  "added: Format proven in the niche: A 30–60 second single-scene stick-film that sets up one contrast (easy vs hard, wait vs start, follow vs lead) and ends on the consequence. The title is a short statement under 10 words with no digits, no all-caps words, and does not open with why/how. (Unstoppable Steps releases a 45-second wordless stick-film where one figure climbs a steep path while another rests at the bottom, then the storm comes. Title: 'The Steep Path Holds. The Flat Path Washed Away.' No digits, no all-caps, no why/how opening.) (because AI ESTIMATE from titles + measured numbers; cites 3 top videos)",
-  "added: Format proven in the niche: A short stick-film (under 60 s) whose title speaks directly to the viewer with you/your and frames a personal choice or cost. The film shows one stick character facing a decision that only they can make. (Unstoppable Steps makes a 38-second film in which a stick figure holds a key but hesitates at a door. Title: 'Only You Can Turn This Key.' Uses you/your, stays under 60 s, and avoids numbers and all-caps.) (because AI ESTIMATE from titles + measured numbers; cites 3 top videos)",
-  "added: Raise originality towards 10+: 8.0/10 on our last 3 videos; use a fresher angle. (because worker/learning/av.py scores)",
-  "added: Raise hook towards 10+: 8.2/10 on our last 3 videos; open with a sharper first line about the viewer. (because worker/learning/av.py scores)",
-  "added: Raise story towards 10+: 8.7/10 on our last 3 videos; build a clearer turn. (because worker/learning/av.py scores)",
-  "retired: Format proven in the niche: The Conceptual Comparison Series. Structure: A comparison of three or more abstract virtues or states. Length: 30-60 seconds. Title pattern: [Concept A] vs [Concept B] vs [Concept C]. (Create a series for Unstoppable Steps titled 'Resilience vs Consistency vs Discipline' using stick figures to demonstrate how each concept handles a specific challenge.) (no longer supported by the data)",
-  "retired: Format proven in the niche: The Dual-Statement Maxim. Structure: Two short, punchy, related truths or a command followed by a consequence. Length: Under 60 seconds. Title pattern: [Short Statement] | [Impactful Truth]. (Produce a short stick-figure film with the title 'Stay Consistent | Results Take Time' to illustrate the value of persistence.) (no longer supported by the data)"
+  "added: Raise originality towards 10+: 7.6/10 on our last 8 videos; use a fresher angle. (because worker/learning/av.py scores)",
+  "added: Raise hook towards 10+: 7.9/10 on our last 8 videos; open with a sharper first line about the viewer. (because worker/learning/av.py scores)",
+  "added: Raise story towards 10+: 8.8/10 on our last 8 videos; build a clearer turn. (because worker/learning/av.py scores)",
+  "retired: Raise originality towards 10+: 8.0/10 on our last 3 videos; use a fresher angle. (no longer supported by the data)",
+  "retired: Raise hook towards 10+: 8.2/10 on our last 3 videos; open with a sharper first line about the viewer. (no longer supported by the data)",
+  "retired: Raise story towards 10+: 8.7/10 on our last 3 videos; build a clearer turn. (no longer supported by the data)"
  ],
- "reason": "daily learning 2026-12-31"
+ "reason": "daily learning 2027-01-01"
 }

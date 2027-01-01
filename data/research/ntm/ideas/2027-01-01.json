@@ -1,0 +1,261 @@
+[
+ {
+  "title": "The 1-Word Trick for 93% Compliance",
+  "angle": "Using a specific verbal trigger to bypass psychological resistance and secure agreement.",
+  "why": "E7 has over 550,000 views and demonstrates a high-success persuasion tactic.",
+  "audience": "Negotiators, sales professionals, and those seeking social influence.",
+  "hooks": [
+   "Want a 93% success rate?",
+   "Use this one word to get an instant 'yes'."
+  ],
+  "story": "A demonstration of how a single word can shift a person's psychological stance from resistance to agreement.",
+  "format": "Direct-to-camera instructional.",
+  "evidence": [
+   {
+    "id": "E7",
+    "source": "youtube",
+    "title": "The Psychology Trick That Makes 93% of People Say YES! 🤯#shorts #youtubeshorts",
+    "url": "https://www.youtube.com/watch?v=fNdglJ6qKw8",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "viewCount": 553720,
+     "commentCount": 8
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 553720,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2027-01-01",
+  "page": "ntm"
+ },
+ {
+  "title": "How to Spot a Dopamine Loop",
+  "angle": "Identifying the behavioral signs of repetitive, addictive compulsion before it takes control.",
+  "why": "E2 has 2.7M views and focuses on the psychology of addiction via the rat experiment.",
+  "audience": "People noticing unhealthy habits in themselves or others.",
+  "hooks": [
+   "Is it a habit, or a loop?",
+   "This is how your brain gets trapped by a single action."
+  ],
+  "story": "Using the metaphor of the rat and the button to explain how modern digital habits hijack the brain.",
+  "format": "Animated metaphor.",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "The Rat That Couldn't Stop Pressing the Button | Psychology of Addiction!  #psychology #addiction",
+    "url": "https://www.youtube.com/watch?v=8Nj5kAyfvr0",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 2722431,
+     "likeCount": 115470,
+     "commentCount": 1973
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2722431,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2027-01-01",
+  "page": "ntm"
+ },
+ {
+  "title": "1 Reason You'll Follow a Crowd Into a Mistake",
+  "angle": "The psychological mechanism where social influence overrides individual logic and survival instincts.",
+  "why": "E3 has 2.9M views and E8 explores the classic smoke-filled room conformity experiment.",
+  "audience": "Individuals looking to strengthen independent decision-making.",
+  "hooks": [
+   "Stop letting the group think for you.",
+   "Here is why your brain ignores the truth when others disagree."
+  ],
+  "story": "Visualizing the internal tension between individual logic and the overwhelming pressure of a group.",
+  "format": "Psychological breakdown.",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Eksperimen Sosial Ini Membuktikan Manusia Mudah Ikut-ikutan",
+    "url": "https://www.youtube.com/watch?v=gYSXQfYZnrY",
+    "date": "2026-12-25",
+    "metrics_verified": {
+     "viewCount": 2958485,
+     "likeCount": 56189,
+     "commentCount": 268
+    }
+   },
+   {
+    "id": "E8",
+    "source": "youtube",
+    "title": "Smoke Filled Room Experiment - Day 48/100",
+    "url": "https://www.youtube.com/watch?v=NbErKw_yr0U",
+    "date": "2026-12-16",
+    "metrics_verified": {
+     "viewCount": 555297,
+     "likeCount": 5931,
+     "commentCount": 42
+    }
+   },
+   {
+    "id": "E38",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Conformity",
+    "url": "https://en.wikipedia.org/wiki/Conformity",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 628,
+     "daily_avg_before": 116
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 3513782,
+   "cited_sources": [
+    "wikipedia_pageviews",
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2027-01-01",
+  "page": "ntm"
+ },
+ {
+  "title": "How to Detect a Social Mimic",
+  "angle": "Identifying 'chameleon' personalities who use calculated mimicry to gain unearned trust.",
+  "why": "E4 has 2.2M views and explores the concept of the chameleon friend.",
+  "audience": "People wary of 'too good to be true' new acquaintances.",
+  "hooks": [
+   "Are they your friend, or just your mirror?",
+   "Watch for this one sign of social mimicry."
+  ],
+  "story": "Comparing the subtle differences between genuine rapport and calculated social mimicry.",
+  "format": "Comparison split-screen.",
+  "evidence": [
+   {
+    "id": "E4",
+    "source": "youtube",
+    "title": "The chameleon friend. #psychologyfacts",
+    "url": "https://www.youtube.com/watch?v=BMTiEydTbBc",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 2212921,
+     "likeCount": 111051,
+     "commentCount": 3054
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 2212921,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2027-01-01",
+  "page": "ntm"
+ },
+ {
+  "title": "Why No One Is Coming to Help",
+  "angle": "The science of the bystander effect and why crowds freeze during emergencies.",
+  "why": "Wikipedia traffic for Bystander Effect shows high interest in this social phenomenon.",
+  "audience": "People interested in social psychology and personal safety.",
+  "hooks": [
+   "The more people watching, the less likely you are to be saved.",
+   "Why crowds choose to do nothing."
+  ],
+  "story": "Explaining the 'diffusion of responsibility' that occurs in high-tension group settings.",
+  "format": "Narrative reenactment.",
+  "evidence": [
+   {
+    "id": "E39",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Bystander effect",
+    "url": "https://en.wikipedia.org/wiki/Bystander_effect",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 1565,
+     "daily_avg_before": 339
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2027-01-01",
+  "page": "ntm"
+ },
+ {
+  "title": "3 Micro-Signals That Reveal Deception",
+  "angle": "Using nonverbal communication and body language to catch lies in real-time.",
+  "why": "High Wikipedia page views for Body Language, Nonverbal Communication, and Deception.",
+  "audience": "People in high-stakes professional or personal environments.",
+  "hooks": [
+   "Stop listening to their words and watch their eyes.",
+   "These 3 signals expose a liar instantly."
+  ],
+  "story": "Analyzing a conversation to highlight subtle nonverbal leaks that contradict spoken words.",
+  "format": "Close-up visual analysis.",
+  "evidence": [
+   {
+    "id": "E32",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Body language",
+    "url": "https://en.wikipedia.org/wiki/Body_language",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 929,
+     "daily_avg_before": 139
+    }
+   },
+   {
+    "id": "E33",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Nonverbal communication",
+    "url": "https://en.wikipedia.org/wiki/Nonverbal_communication",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 975,
+     "daily_avg_before": 178
+    }
+   },
+   {
+    "id": "E34",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Deception",
+    "url": "https://en.wikipedia.org/wiki/Deception",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 1108,
+     "daily_avg_before": 169
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "proposed",
+  "date": "2027-01-01",
+  "page": "ntm"
+ }
+]

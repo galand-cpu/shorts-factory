@@ -486,5 +486,53 @@
  "polypropyleneindustry": {
   "checked": "2026-12-31",
   "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "covestro": {
+  "reels": 5,
+  "median_views": 1165,
+  "best_views": 3277,
+  "engagement": 0.0189,
+  "followers": 9597,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2027-01-01"
+ },
+ "dupont": {
+  "checked": "2027-01-01",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "solvay": {
+  "checked": "2027-01-01",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "arkema": {
+  "checked": "2027-01-01",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "eastmancompany": {
+  "checked": "2027-01-01",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "celanese": {
+  "checked": "2027-01-01",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "trinseo": {
+  "checked": "2027-01-01",
+  "rejected": "business discovery: Graph API 400 Invalid user id"
+ },
+ "lanxess": {
+  "reels": 3,
+  "median_views": 590,
+  "best_views": 650,
+  "engagement": 0.0227,
+  "followers": 3778,
+  "in_niche": false,
+  "consistent": false,
+  "score": 0,
+  "seed": false,
+  "checked": "2027-01-01"
  }
 }

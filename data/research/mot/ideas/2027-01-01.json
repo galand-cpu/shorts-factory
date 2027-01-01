@@ -1,0 +1,364 @@
+[
+ {
+  "title": "The 0% Negotiation Rule",
+  "angle": "Treating discipline as a non-negotiable law rather than a daily choice.",
+  "why": "E1 has 62M views on the concept of discipline not negotiating.",
+  "audience": "People struggling with self-discipline and willpower.",
+  "hooks": [
+   "Stop negotiating with your excuses.",
+   "Discipline doesn't take meetings."
+  ],
+  "story": "A stick figure tries to bargain with a shadow version of themselves for more sleep, but the shadow version simply stands up and walks.",
+  "format": "Wordless stick-figure animation",
+  "evidence": [
+   {
+    "id": "E1",
+    "source": "youtube",
+    "title": "Discipline Doesn't Negotiate",
+    "url": "https://www.youtube.com/watch?v=i5G0qYx9_kY",
+    "date": "2026-12-08",
+    "metrics_verified": {
+     "viewCount": 62016052,
+     "likeCount": 907331,
+     "commentCount": 10110
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 62016052,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 6,
+   "evidence": 10,
+   "fit": 9
+  },
+  "editor_note": "Strong evidence and clear visual conflict between two versions of self.",
+  "reason": "below 7: original 6"
+ },
+ {
+  "title": "The Consistency Gap",
+  "angle": "Why consistency is the only way to turn a head start into a finish line.",
+  "why": "E3 and E11 demonstrate massive interest in the talent vs. discipline debate.",
+  "audience": "High achievers and students.",
+  "hooks": [
+   "Talent is only a 1% head start.",
+   "Watch what happens when talent stops working."
+  ],
+  "story": "A gifted stick figure stops practicing because they are ahead, while a consistent figure slowly climbs past them.",
+  "format": "Wordless stick-figure animation",
+  "evidence": [
+   {
+    "id": "E3",
+    "source": "youtube",
+    "title": "Talent vs Motivation vs Discipline #shorts #discipline #motivation",
+    "url": "https://www.youtube.com/watch?v=NO1dkOTUp8Y",
+    "date": "2026-12-13",
+    "metrics_verified": {
+     "viewCount": 49702465,
+     "likeCount": 284819,
+     "commentCount": 2641
+    }
+   },
+   {
+    "id": "E11",
+    "source": "youtube",
+    "title": "Talent vs Hard Work 💪 Who Really Wins? #shorts",
+    "url": "https://www.youtube.com/watch?v=JcPbVZ07wL0",
+    "date": "2026-12-28",
+    "metrics_verified": {
+     "viewCount": 9077397,
+     "likeCount": 38219,
+     "commentCount": 56
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 58779862,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "mot",
+  "marks": {
+   "relevance": 9,
+   "hook": 8,
+   "original": 4,
+   "evidence": 9,
+   "fit": 10
+  },
+  "editor_note": "Classic trope that translates perfectly to stick-figure pacing.",
+  "reason": "below 7: original 4"
+ },
+ {
+  "title": "The Wealth Illusion",
+  "angle": "Skills and grit are the only permanent assets compared to temporary money.",
+  "why": "E2 shows 67M views for the concept of hard work beating money.",
+  "audience": "Entrepreneurs and workers.",
+  "hooks": [
+   "Money can be lost in a day.",
+   "Hard work is the only currency that stays."
+  ],
+  "story": "A character loses a mountain of gold but uses their hard-earned tools and grit to rebuild a taller mountain.",
+  "format": "Wordless stick-figure animation",
+  "evidence": [
+   {
+    "id": "E2",
+    "source": "youtube",
+    "title": "Hard Work Beats Money",
+    "url": "https://www.youtube.com/watch?v=vS8BYQWDlJM",
+    "date": "2026-12-14",
+    "metrics_verified": {
+     "viewCount": 67545722,
+     "likeCount": 756722,
+     "commentCount": 7035
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 67545722,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "mot",
+  "marks": {
+   "relevance": 7,
+   "hook": 7,
+   "original": 5,
+   "evidence": 10,
+   "fit": 8
+  },
+  "editor_note": "High demand but no matching fact regarding financial assets.",
+  "reason": "below 7: original 5"
+ },
+ {
+  "title": "The Procrastination Debt",
+  "angle": "Delaying tasks creates a heavy mental load that grows over time.",
+  "why": "E20 shows a significant spike in Wikipedia views for procrastination.",
+  "audience": "Students and procrastinators.",
+  "hooks": [
+   "You are borrowing from your future self.",
+   "Stop paying the procrastination tax."
+  ],
+  "story": "A character pushes a small rock away to avoid work, only for it to grow into a massive boulder that blocks their path.",
+  "format": "Wordless stick-figure animation",
+  "evidence": [
+   {
+    "id": "E20",
+    "source": "wikipedia_pageviews",
+    "title": "Wikipedia: Procrastination",
+    "url": "https://en.wikipedia.org/wiki/Procrastination",
+    "date": "2026-12-31",
+    "metrics_verified": {
+     "views_last_7_days": 2312,
+     "daily_avg_before": 400
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "wikipedia_pageviews"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "mot",
+  "marks": {
+   "relevance": 10,
+   "hook": 9,
+   "original": 7,
+   "evidence": 5,
+   "fit": 10
+  },
+  "editor_note": "Perfect alignment with the 'later-weight' fact and a strong visual metaphor.",
+  "reason": "below 7: evidence 5"
+ },
+ {
+  "title": "The Freedom Trade-Off",
+  "angle": "Short-term discomfort is the down payment on long-term liberty.",
+  "why": "E8 and E13 highlight the tension between discipline and comfort.",
+  "audience": "People stuck in ruts or comfort zones.",
+  "hooks": [
+   "Pay now, or pay later.",
+   "Comfort is the enemy of freedom."
+  ],
+  "story": "A character chooses a soft couch over a difficult climb, while their disciplined counterpart reaches the summit.",
+  "format": "Wordless stick-figure animation",
+  "evidence": [
+   {
+    "id": "E8",
+    "source": "youtube",
+    "title": "Discipline Now, Freedom Later",
+    "url": "https://www.youtube.com/watch?v=OJBWUSpkjlk",
+    "date": "2026-12-04",
+    "metrics_verified": {
+     "viewCount": 8881678,
+     "likeCount": 179667,
+     "commentCount": 2232
+    }
+   },
+   {
+    "id": "E13",
+    "source": "youtube",
+    "title": "Every Morning, Comfort Fights You",
+    "url": "https://www.youtube.com/watch?v=N3_6x-JAqAc",
+    "date": "2026-12-18",
+    "metrics_verified": {
+     "viewCount": 7007876,
+     "likeCount": 150007,
+     "commentCount": 1239
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 15889554,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 7,
+   "original": 4,
+   "evidence": 7,
+   "fit": 9
+  },
+  "editor_note": "Concept is too generic to map to a specific provided fact without stretching.",
+  "reason": "below 7: original 4"
+ },
+ {
+  "title": "The Resilience Cycle",
+  "angle": "Resilience is defined by the speed of recovery, not the absence of failure.",
+  "why": "E24, E28, and E30 show trending news interest in personal resilience stories.",
+  "audience": "People going through hard times or setbacks.",
+  "hooks": [
+   "It's not about the fall.",
+   "The comeback is in the recovery."
+  ],
+  "story": "A character is repeatedly hit by various obstacles but learns to bounce back faster with every impact.",
+  "format": "Wordless stick-figure animation",
+  "evidence": [
+   {
+    "id": "E24",
+    "source": "google_news",
+    "title": "Jennifer Goldman shares story of survival, resilience after devastating stroke - LI Press",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xZ2dVU2w1VnpobmM1NHZFQWt5WVEtd0xCUGtNNi1icGtlY3JmSm5ES19QUzRhT2IzRENZMnROYUlRalYyOXFvQWVTNEd3akNsTFJnaVRBcUgtT3dUU29ILTBXdlJ2aDRDa1lzWkxfV2xaMVVX?oc=5",
+    "date": "2026-12-28",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E28",
+    "source": "google_news",
+    "title": "Erin Mark Returns to Upstate Living to Share Her Inspiring Story of Resilience and Hope - NEWS10 ABC",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcjRrb1ZpSndRbU5OZVh2dlRKS1dzMi14X204UUFJMDVzV3dqaW1UYlgtSllHTFBKUl82elctYWFVSkZtOEZmMnM2QzRKS1hfZnUwZ21pMjZsZVVoZnROS0RqSDdrdzNfV2U3ZUs2cFYtZEhDdlBWQjU5U0Q5WE5WSUVINi1uMWpIU3VDZmdYTEl1S0RLV3h0SHctcTA0cGtiWFI3RlZLR2J6R1lOMnhFVUN4clIyU0tEVnAydTBLeV9ta0Zr0gHKAUFVX3lxTE9vZ3V4SG94NTdFNVFjcVdFUjk2NlAyRTBSbFNzNnlWTElTYTBUZTR1d1BJQXE4elR0RWl5QVBHdENMY3JKOEtKOElmVy1kcnBVSUZuSkI5QVZ2YlJlamtEZmZEb1RQS2tvVDY3M1JSbkp0N3F5TVZLYjBvT3FpQ2lvUlVJdmh0bHpRaDVwQlpkM0gwaHV5cldER0cweUtaUTFxMTFXNm1UYV9nbGFfLU8xbWhwX0x1M0NibWtxSDZMeEpQRTVIdXpvdWc?oc=5",
+    "date": "2026-12-28",
+    "metrics_verified": {}
+   },
+   {
+    "id": "E30",
+    "source": "google_news",
+    "title": "Resilience, hope and heart: News4JAX’s top Positively Jax stories of 2026 - News4JAX",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1VkbFRjRWZhUDl0bTJsQ1YwajhBby00d2dxZl9sNDR5Y0VydjBkQndQejJwaVpwRHQxenNWUUk5R0E1OGFaekl3ODRPUmc4M3g4bjBIckZEb3JGOUdtZ1ktSWU0emJmRU9TWWRXeW16Skxfb1NhSDNCcWo5d3BzTk5od2RmeDNIY1VGZy0tVWlnNkpkT0x4UW5lYnFQV0d5Ujhxdkd2RkxUalN6UlEtcldFVXFkSzh1ejREMzM2aw?oc=5",
+    "date": "2026-12-30",
+    "metrics_verified": {}
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 0,
+   "cited_sources": [
+    "google_news"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 5,
+   "original": 5,
+   "evidence": 4,
+   "fit": 8
+  },
+  "editor_note": "Weak hook and evidence, though the visual of bouncing back is clear.",
+  "reason": "below 7: hook 5, original 5, evidence 4"
+ },
+ {
+  "title": "The Outlier's Path",
+  "angle": "The strength found in choosing growth over social conformity.",
+  "why": "E9 and E15 show high interest in not following the crowd or fitting in.",
+  "audience": "Individuals feeling pressured to conform.",
+  "hooks": [
+   "The crowd is comfortable, but it's crowded.",
+   "Walking alone is the only way to lead."
+  ],
+  "story": "A line of stick figures walks in a single direction, while one figure breaks off to climb a different peak.",
+  "format": "Wordless stick-figure animation",
+  "evidence": [
+   {
+    "id": "E9",
+    "source": "youtube",
+    "title": "Don't Follow The Crowd #shorts #discipline #consistency #motivation #inspiration #foryou #mindset",
+    "url": "https://www.youtube.com/watch?v=5RD3SvHqHPw",
+    "date": "2026-12-22",
+    "metrics_verified": {
+     "viewCount": 8160987,
+     "likeCount": 56099,
+     "commentCount": 254
+    }
+   },
+   {
+    "id": "E15",
+    "source": "youtube",
+    "title": "You Were Never Meant to Fit Their Box",
+    "url": "https://www.youtube.com/watch?v=pwP5g78-1hg",
+    "date": "2026-12-29",
+    "metrics_verified": {
+     "viewCount": 6231903,
+     "likeCount": 26656,
+     "commentCount": 27
+    }
+   }
+  ],
+  "signal": {
+   "verified_views_in_cited_videos": 14392890,
+   "cited_sources": [
+    "youtube"
+   ],
+   "label": "VERIFIED numbers come from the sources above; relevance and audience are the AI's ESTIMATE"
+  },
+  "status": "rejected",
+  "date": "2027-01-01",
+  "page": "mot",
+  "marks": {
+   "relevance": 8,
+   "hook": 8,
+   "original": 6,
+   "evidence": 7,
+   "fit": 10
+  },
+  "editor_note": "Strong visual contrast and fits the theme of ignoring the crowd.",
+  "reason": "below 7: original 6"
+ }
+]

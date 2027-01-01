@@ -1,0 +1,50 @@
+{
+ "brand": "ntm",
+ "version": 2,
+ "date": "2026-12-31",
+ "fixed": [
+  "Teach one real, sourced psychology fact per video; mainly dark psychology (at least 3 of every 5), across the owner's seven areas.",
+  "Open with a strong statement or question about the viewer in the first second; suspenseful music under a calm narrator.",
+  "Black-and-white stick people; never fabricate studies, numbers or quotes."
+ ],
+ "learned": [
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: Rapid Numbered Detection Listicle (Short-Form) (Notice the Mind will create 30 to 45-second original shorts breaking down exactly three distinct nonverbal tells of covert hostility or covert manipulation, framed under concise numbered titles such as '3 Subconscious Tells Someone Is Testing Your Boundaries'.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "format",
+   "rule": "Format proven in the niche: Ultra-Short Physical Dominance & Nonverbal Authority Guide (Notice the Mind will publish 15 to 30-second guides focusing on physical alignment, deliberate gaze stabilization, and high-status room navigation during social confrontations, titled with direct functional outcomes like 'High-Status Body Language to Halt an Interruption'.)",
+   "evidence": "AI ESTIMATE from titles + measured numbers; cites 3 top videos",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "URGENT - fix pacing: 4.5/10 on our last 6 videos is under the 7/10 minimum; give every line its own new picture and change the shot or camera at least every 2-3 seconds.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  },
+  {
+   "kind": "fix",
+   "rule": "Raise hook towards 10+: 7.3/10 on our last 6 videos; open with a sharper first line about the viewer.",
+   "evidence": "worker/learning/av.py scores",
+   "added": "2026-12-31",
+   "confirmed": "2026-12-31"
+  }
+ ],
+ "changes": [
+  "added: Format proven in the niche: Rapid Numbered Detection Listicle (Short-Form) (Notice the Mind will create 30 to 45-second original shorts breaking down exactly three distinct nonverbal tells of covert hostility or covert manipulation, framed under concise numbered titles such as '3 Subconscious Tells Someone Is Testing Your Boundaries'.) (because AI ESTIMATE from titles + measured numbers; cites 3 top videos)",
+  "added: Format proven in the niche: Ultra-Short Physical Dominance & Nonverbal Authority Guide (Notice the Mind will publish 15 to 30-second guides focusing on physical alignment, deliberate gaze stabilization, and high-status room navigation during social confrontations, titled with direct functional outcomes like 'High-Status Body Language to Halt an Interruption'.) (because AI ESTIMATE from titles + measured numbers; cites 3 top videos)",
+  "added: URGENT - fix pacing: 4.5/10 on our last 6 videos is under the 7/10 minimum; give every line its own new picture and change the shot or camera at least every 2-3 seconds. (because worker/learning/av.py scores)",
+  "added: Raise hook towards 10+: 7.3/10 on our last 6 videos; open with a sharper first line about the viewer. (because worker/learning/av.py scores)",
+  "retired: Format proven in the niche: Rapid-Fire Listicle: Length under 60s, numbered list in title, uses 'Tricks' or 'Facts' keywords, and follows a repeatable series structure. (Notice the Mind can create a 'Mind Nuggets' series featuring 30-second videos with titles like '3 Psychological Facts about [Topic]'.) (no longer supported by the data)",
+  "retired: Format proven in the niche: Authority Deep-Dive: Long-form length, hook based on historical figures or expert techniques, and title patterns referencing 'Lessons' or 'Secrets'. (Notice the Mind can develop 'The Power Lessons' series, analyzing psychological principles through the lens of historical figures.) (no longer supported by the data)",
+  "retired: Fix pacing: it has averaged 5.5/10 on our last 2 videos - change the shot or camera more often. (no longer supported by the data)"
+ ],
+ "reason": "daily learning 2026-12-31"
+}
