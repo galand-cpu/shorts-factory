@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-01-0225-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "3DEE39",
+  "created": "2027-01-01T02:25:09",
+  "given_script": true,
+  "ideaId": "story-why-gratitude-actually-rewires-your-brain",
+  "updated": "2027-01-01T02:41:55",
+  "title": "Why Gratitude Actually Rewires Your Brain",
+  "summary": "",
+  "sources": [],
+  "slug": "why-gratitude-actually-rewires-your-brain",
+  "voice_engine": "qwen:lab_narr_a",
+  "shots": 12,
+  "shot_change": 11.2,
+  "kind": "explain",
+  "form": "short",
+  "plot": "gratitude-writing",
+  "duration_s": 48.9,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.8,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "4uiXMMlLtSA",
+  "youtube_url": "https://youtube.com/shorts/4uiXMMlLtSA",
+  "privacy": "private",
+  "publish_at": "2027-01-02T00:00:00Z",
+  "media_run": "53106407785"
+}

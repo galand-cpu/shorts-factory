@@ -5181,5 +5181,36 @@
 "zoom",
 "dissolve"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-gratitude-actually-rewires-your-brain",
+"cam": [
+"crane_down",
+"push_detail",
+"crane_up",
+"push_detail",
+"crane_up",
+"push_detail",
+"crane_up",
+"crash",
+"push_detail",
+"crane_up",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"zoom",
+"slide",
+"zoom",
+"slide",
+"zoom",
+"slide",
+"flash",
+"zoom",
+"slide",
+"dissolve",
+"zoom"
+]
 }
 ]

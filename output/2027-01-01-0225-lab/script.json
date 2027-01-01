@@ -1,0 +1,286 @@
+{
+  "title": "Why Gratitude Actually Rewires Your Brain",
+  "lines": [
+    {
+      "text": "You probably miss most of the good things happening around you every single day.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Where is the good stuff?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain naturally spots threats instead of rewards to keep you safe from harm.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Threat detector active"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That ancient survival trick leaves you feeling drained when life is actually okay.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Low mental energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers tested a simple fix to trick this constant negativity bias.",
+      "view": "title",
+      "items": [
+        "The simple experiment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "People who wrote weekly about things they were grateful for reported feeling better.",
+      "view": "stat",
+      "items": [
+        "2003",
+        "Emmons and McCullough study"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Writing forces your busy mind to pause and actually register the positive moments.",
+      "view": "icon",
+      "items": [
+        "book",
+        "Pause and write"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Over time, this tiny habit builds brand new neural pathways for happiness.",
+      "view": "steps",
+      "items": [
+        "|Write it down",
+        "brain|Build new pathways",
+        "heart|Feel better daily"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the wild twist: just thinking about good things is not enough.",
+      "view": "question",
+      "items": [
+        "Why thinking alone fails"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain treats random passing thoughts as noise and instantly deletes them.",
+      "view": "icon",
+      "items": [
+        "cloud",
+        "Fading thoughts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Physical ink on paper locks the memory deep inside your long term storage.",
+      "view": "title",
+      "items": [
+        "Secure the memory"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Grab a notebook tonight and write down three small wins.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Try this tonight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow for more psychology tips to understand your mind better.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover how writing down simple daily gratitudes can physically rewire your brain for a better mood. Learn the surprising science behind why physical ink matters more than passing thoughts.",
+  "tags": [
+    "psychology",
+    "gratitude",
+    "habits",
+    "brain",
+    "mood",
+    "mindset"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "gratitude-writing",
+  "pillar": "emotions",
+  "slug": "why-gratitude-actually-rewires-your-brain",
+  "marks": {
+    "hook": 8,
+    "clear": 9,
+    "true": 9,
+    "pictures": 10,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "short",
+    "lesson": "gratitude-writing",
+    "place": "emotions",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
