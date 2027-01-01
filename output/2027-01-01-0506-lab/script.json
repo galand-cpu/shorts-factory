@@ -1,0 +1,1594 @@
+{
+  "title": "Why Your First Impression Is Wrong (But Sticks)",
+  "description": "Your brain locks in a verdict about people in seconds, often before you have any real facts. This video explains the psychological mechanics of the primacy effect and cognitive confirmation bias. Learn why conflicting evidence rarely changes your mind, and how to spot this trap in your own relationships.",
+  "tags": [
+    "psychology",
+    "bias",
+    "brain",
+    "relationships",
+    "attention",
+    "memory",
+    "behavior",
+    "mind"
+  ],
+  "lines": [
+    {
+      "text": "You size up every new stranger in under 4 seconds, and your mind almost never lets it go.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Who is this stranger?",
+        "person"
+      ],
+      "chapter": "The 4-Second Verdict",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Before they finish their opening sentence, you have already decided if they are brilliant, rude, or boring.",
+      "view": "scale",
+      "items": [
+        "First 4 Seconds",
+        "Everything After",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists call this stubborn glitch the primacy effect.",
+      "view": "title",
+      "items": [
+        "The Primacy Effect",
+        "brain"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Back in 1946, researcher Solomon Asch proved that early information carries dramatically more psychological weight.",
+      "view": "timeline",
+      "items": [
+        "1946|Asch Study",
+        "Later|New Facts Ignored"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain locks onto those opening details and treats later facts like irrelevant background noise.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Early input locks in"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To see how dangerous this really is, meet Sarah on a Friday night dinner date.",
+      "view": "person",
+      "items": [
+        "calm",
+        "Hope this goes well",
+        "heart"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Her date sits down, looks at the table, and mumbles an awkward hello.",
+      "view": "two",
+      "items": [
+        "thinking",
+        "worried",
+        "Nice to meet you",
+        "Uh... hi there"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In less than 4 seconds, Sarah stamps a silent label on him: hopelessly dull.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "Instant mental label"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "He was actually just rattled by brutal traffic, but Sarah’s subconscious does not care.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Traffic was completely insane!",
+        "car"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Once that initial judgment forms, confirmation bias quietly takes the wheel.",
+      "view": "steps",
+      "items": [
+        "eye|First Impression",
+        "shield|Confirmation Bias",
+        "lock|Locked Belief"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 1960, Peter Wason proved people notice confirming traits while ignoring contradictory evidence.",
+      "view": "list",
+      "items": [
+        "check|Notice confirming traits",
+        "cross|Ignore contradictory clues"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When he pauses to sip his water, Sarah thinks: see, he has nothing interesting to say.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Completely silent and boring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Later in the evening, he warms up and shares a witty, brilliant story.",
+      "view": "two",
+      "items": [
+        "thinking",
+        "confident",
+        "Hmm not bad",
+        "Then the guide vanished!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Any objective observer would change their mind, but Sarah brushes it off as an accident.",
+      "view": "versus",
+      "items": [
+        "cross|Fresh Evidence",
+        "check|First 4 Seconds"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain would rather defend an inaccurate first guess than admit it made a mistake.",
+      "view": "scale",
+      "items": [
+        "Initial Judgment",
+        "New Reality",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Next, we will uncover the hidden primacy engine inside your skull that makes you do this.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "The Primacy Engine"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain runs a ruthless survival algorithm called the primacy effect.",
+      "view": "title",
+      "items": [
+        "front"
+      ],
+      "chapter": "The Primacy Engine",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Back in 1946, researcher Solomon Asch discovered this massive mental shortcut.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Back in researcher Solomon Asch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When you meet someone new, your amygdala instantly tags the moment.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Survival tag"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It whispers to your nervous system that this initial file is vital for survival.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Vital file"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Think of Sarah walking into a noisy room and meeting a quiet stranger.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Is he shy or dangerous?",
+        "question"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Within the first sixty seconds, her brain drops a heavy anchor of judgment.",
+      "view": "icon",
+      "items": [
+        "target",
+        "First judgment"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That early information receives a permanent weight marker in your neural pathways.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "Permanent weight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Later details do not stand a chance against that heavy initial anchor.",
+      "view": "scale",
+      "items": [
+        "First impression",
+        "New facts",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine a massive chain where the first link is welded shut of solid steel.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "First link"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every subsequent piece of data simply trails behind that unmovable starting point.",
+      "view": "steps",
+      "items": [
+        "arrow|First impression",
+        "arrow|Ignored facts",
+        "arrow|Locked belief"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your grey matter treats early clues as absolute truth and late clues as noise.",
+      "view": "versus",
+      "items": [
+        "check|Early clues",
+        "cross|Late clues"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This ancient wiring kept our ancestors alive on treacherous savannahs.",
+      "view": "icon",
+      "items": [
+        "globe",
+        "Ancient wiring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Today, it tricks you into misjudging colleagues, friends, and total strangers.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Did I judge too fast?",
+        "question"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So if your internal machinery is permanently biased toward the beginning...",
+      "view": "question",
+      "items": [
+        "How do you override the anchor?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How on earth does your mind filter out contradictory evidence?",
+      "view": "brain",
+      "items": [
+        "reward",
+        "Filter system"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, we expose the sneaky filter trap that seals the deal.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Next chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Enter the filter trap, where your brain stops being a neutral observer.",
+      "view": "title",
+      "items": [
+        "The Filter Trap",
+        "lock"
+      ],
+      "chapter": "The Filter Trap",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Psychologists call this confirmation bias, and it quietly controls how you see everyone.",
+      "view": "brain",
+      "items": [
+        "front",
+        "confirmation bias filter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Back in 1960, researcher Peter Wason demonstrated how ruthlessly this bias works.",
+      "view": "title",
+      "items": [
+        "Back in 1960, researcher Peter Wason"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "He proved people eagerly hunt for clues that confirm their existing ideas.",
+      "view": "icon",
+      "items": [
+        "search",
+        "hunting for proof"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meanwhile, they completely overlook and ignore any evidence showing they were wrong.",
+      "view": "versus",
+      "items": [
+        "check|matching facts",
+        "cross|ignored facts"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remember Sarah from our earlier example, quietly sizing up her new coworker?",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Is he just boring?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Once she labeled him quiet, her brain started collecting evidence.",
+      "view": "list",
+      "items": [
+        "eye|noticing long pauses",
+        "check|logging quiet moments"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every awkward pause or brief reply felt like hard proof.",
+      "view": "scale",
+      "items": [
+        "awkward silence",
+        "normal chat",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Later at lunch, he shared witty, hilarious travel stories.",
+      "view": "two",
+      "items": [
+        "calm",
+        "happy",
+        "...",
+        "That was hilarious!"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet Sarah barely registered his sharp, spontaneous sense of humor.",
+      "view": "person",
+      "items": [
+        "worried",
+        "probably a fluke"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Her internal filter threw out the good stuff to keep her first verdict safe.",
+      "view": "steps",
+      "items": [
+        "chat|funny joke",
+        "shield|filtered out",
+        "cross|discarded"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do the exact same thing without even realizing it.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "selective vision"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are no longer looking at the real person in front of you.",
+      "view": "versus",
+      "items": [
+        "person|real person",
+        "mask|first impression"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are simply watching a projection of your own hasty first thought.",
+      "view": "brain",
+      "items": [
+        "memory",
+        "frozen first impression"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Does this mean your initial gut instinct is always the right one?",
+      "view": "question",
+      "items": [
+        "Is your gut always right?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Not at all, and clinging to it carries a massive hidden price.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "hidden cost"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You feel a vague annoyance you cannot name, because real facts refuse to match your feelings.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Why is this feeling off?",
+        "question"
+      ],
+      "chapter": "The Cost of Rigidity",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain spends valuable energy trying to make contradictory puzzle pieces fit together.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Energy mismatch"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meanwhile, the actual truth sits right there, completely ignored by your stubborn filters.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Missed truth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The real cost hits your relationships and career harder than you might ever realize.",
+      "view": "title",
+      "items": [
+        "The real cost hits your relationships"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You miss out on deep connections because a ten second snapshot judged them forever.",
+      "view": "person",
+      "items": [
+        "sad",
+        "Too quick to judge",
+        "clock"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sometimes that very first vibe is just random background noise, not a signal at all.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Just noise"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Most people eventually change their minds, but your mental bias slows this down to a painful crawl.",
+      "view": "scale",
+      "items": [
+        "Initial Bias",
+        "Slow Truth",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect that awareness alone can speed up this correction process by half.",
+      "view": "title",
+      "items": [
+        "Experts expect that awareness alone can"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch: knowing about the flaw does not automatically turn it off.",
+      "view": "brain",
+      "items": [
+        "amygdala",
+        "Automatic wiring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are fighting millions of years of evolutionary shortcuts designed to keep you safe.",
+      "view": "icon",
+      "items": [
+        "shield",
+        "Evolutionary shortcut"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Safety meant deciding instantly if someone was friend or foe in the wild.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Friend or foe?",
+        "target"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Today, that same survival mechanism ruins modern interviews, dates, and everyday chats.",
+      "view": "icon",
+      "items": [
+        "phone",
+        "Modern ruin"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can you actually beat this automatic wiring and force your mind to hit reset?",
+      "view": "question",
+      "items": [
+        "Can you beat your automatic wiring?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can actually break this mental loop with one simple counter-move.",
+      "view": "title",
+      "items": [
+        "Breaking The Loop",
+        "bolt"
+      ],
+      "chapter": "Breaking The Loop",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You must actively hunt for evidence that proves your first thought wrong.",
+      "view": "icon",
+      "items": [
+        "search",
+        "Seek contradictory proof"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Right after you meet someone new, pause and ask yourself one specific question.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "What did I miss?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "\"What is one thing about them that contradicts my first judgment?\"",
+      "view": "question",
+      "items": [
+        "What contradicts my first judgment?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remember Sarah thinking her quiet dinner date was completely boring?",
+      "view": "two",
+      "items": [
+        "worried",
+        "calm",
+        "He is so quiet",
+        "I am listening closely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What if that silence did not mean boredom, but deep, attentive listening?",
+      "view": "versus",
+      "items": [
+        "cross|Boring date",
+        "check|Attentive listener"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Both stories explain the exact same silence, but your first impression was only a guess.",
+      "view": "scale",
+      "items": [
+        "First impression",
+        "Contradictory facts",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Wason proved in 1960 that confirmation bias tempts you to ignore contradictory facts.",
+      "view": "timeline",
+      "items": [
+        "1946|Asch primacy effect",
+        "1960|Wason confirmation bias"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You can consciously train your prefrontal cortex to resist that automated pull.",
+      "view": "brain",
+      "items": [
+        "front",
+        "Conscious mental control"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain has the plasticity to rewire how much weight it gives to late information.",
+      "view": "steps",
+      "items": [
+        "eye|Notice clues",
+        "brain|Weigh fairly",
+        "target|Update belief"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Just follow these three mental resets every time you encounter someone new.",
+      "view": "list",
+      "items": [
+        "clock|Pause judgment",
+        "search|Find counter-evidence",
+        "heart|Stay curious"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You will quickly discover how often your snap judgments miss what is genuinely true.",
+      "view": "person",
+      "items": [
+        "confident",
+        "Seeing beyond the surface"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By staying curious, you stop defending assumptions and start building deeper connections.",
+      "view": "icon",
+      "items": [
+        "people",
+        "Deeper real connection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Remember: your first impression is just a starting point, never a final verdict.",
+      "view": "title",
+      "items": [
+        "Starting Point Not Verdict",
+        "star"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and hit subscribe to explore your mind with us!",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "lab",
+  "explain": "long",
+  "topic": "why-first-impressions-stick-even-when-they-are-wro",
+  "pillar": "attraction",
+  "slug": "why-your-first-impression-is-wrong-but-sticks",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 7,
+    "pictures": 74,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "why-first-impressions-stick-even-when-they-are-wro",
+    "place": "attraction",
+    "opener": "person",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "zoom_in",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
