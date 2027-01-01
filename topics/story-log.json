@@ -8566,5 +8566,81 @@
 "only",
 "you"
 ]
+},
+{
+"brand": "mot",
+"date": "2027-01-01",
+"title": "Small Choices Build Quiet Walls",
+"slug": "small-choices-build-quiet-walls",
+"plot": "stones film: You keep waiting. / One stone looks like nothing. / The days pass stone by stone. / The house stands finished. / What will you build today?",
+"format": "film",
+"lesson": "one-a-day",
+"shape": "stones",
+"opener": "dark",
+"cast": "she",
+"place": "stones",
+"look": {
+"pal": "teal",
+"bg": "black",
+"fig": "she",
+"head": false,
+"glow": false
+},
+"words_said": "You keep waiting. / One stone looks like nothing. / The days pass stone by stone. / The house stands finished. / What will you build today?",
+"names": [
+"She"
+],
+"plot_words": [
+"build",
+"days",
+"film",
+"finished",
+"house",
+"keep",
+"like",
+"looks",
+"nothing",
+"one",
+"pass",
+"stands",
+"stone",
+"stones",
+"today",
+"waiting",
+"what",
+"will",
+"you"
+],
+"text_words": [
+"build",
+"days",
+"finished",
+"house",
+"keep",
+"like",
+"looks",
+"nothing",
+"one",
+"pass",
+"stands",
+"stone",
+"today",
+"waiting",
+"what",
+"will",
+"you"
+],
+"hook_words": [
+"keep",
+"waiting",
+"you"
+],
+"title_words": [
+"build",
+"choices",
+"quiet",
+"small",
+"walls"
+]
 }
 ]
