@@ -104,8 +104,8 @@ def ask(model: str, part: dict, long: bool) -> tuple[dict, dict]:
         _, b = call("POST", f"{API}/v1beta/models/{model}:generateContent", body)
     except urllib.error.HTTPError as e:
         msg = e.read().decode(errors="replace")[:400]
-        if e.code == 429:
-            raise Limit(msg)
+        if e.code in (402, 429):       # 402 = no free quota / credits: stop at once, never retry
+            raise Limit(f"HTTP {e.code}: {msg}")
         raise RuntimeError(f"HTTP {e.code}: {msg}")
     d = json.loads(b)
     txt = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
@@ -146,9 +146,13 @@ def main() -> None:
                 part = {"file_data": {"file_uri": x["url"]}}
             used += 1
             rec["gemini"], rec["usage"] = ask(model, part, long)
+        except urllib.error.HTTPError as e:
+            rec["error"] = f"HTTP {e.code} at upload: {e.read().decode(errors='replace')[:300]}"
+            if e.code in (402, 429):
+                stopped = "Gemini refused the upload (free limit or no credits) - pilot stopped at once"
         except Limit as e:
-            rec["error"] = f"429 limit reached: {str(e)[:200]}"
-            stopped = "Gemini said a free limit was reached - pilot stopped to protect the key's other users"
+            rec["error"] = f"limit reached: {str(e)[:300]}"
+            stopped = "Gemini refused (free limit or no credits) - pilot stopped at once"
         except Exception as e:  # noqa: BLE001 - recorded, the pilot goes on
             rec["error"] = f"{type(e).__name__}: {str(e)[:300]}"
         finally:
