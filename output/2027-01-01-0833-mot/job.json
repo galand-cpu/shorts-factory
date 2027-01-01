@@ -1,0 +1,65 @@
+{
+  "job_id": "2027-01-01-0833-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "1A6216",
+  "created": "2027-01-01T08:33:01",
+  "given_script": true,
+  "ideaId": "story-only-you-can-make-this-climb",
+  "updated": "2027-01-01T08:40:31",
+  "title": "Only You Can Make This Climb",
+  "summary": "Financial freedom is a long climb. Looking back at how far you have come is part of keeping going.",
+  "sources": [],
+  "slug": "only-you-can-make-this-climb",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 13.4,
+  "kind": "story",
+  "plot": "mountain film: You delay your start. / Every step costs energy. / Doubt whispers pause. / You keep moving. / How far will you go?",
+  "duration_s": 20.8,
+  "lufs": -16.1,
+  "av": {
+    "overall": 8.6,
+    "scores": {
+      "audio": 7,
+      "pacing": 10,
+      "visual": 10,
+      "music": 10,
+      "hook": 8.0,
+      "story": 8.5,
+      "originality": 7.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 7,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 8.5
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 8.5/10 (audio 7, visual 10, pacing 10, music 10)"
+  },
+  "voice_role": null,
+  "scheduled": true,
+  "youtube_id": "smz12bqSetU",
+  "youtube_url": "https://youtube.com/shorts/smz12bqSetU",
+  "privacy": "private",
+  "publish_at": "2027-01-02T12:00:00Z",
+  "ig_due": "2027-01-02T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-02T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53144516538"
+}
