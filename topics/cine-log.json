@@ -5183,28 +5183,32 @@
 ]
 },
 {
-"brand": "ntm",
-"slug": "why-you-think-everyone-notices-your-nervousness",
+"brand": "tmrw",
+"slug": "why-hyperloop-tubes-crack-under-heat",
 "cam": [
+"crane_down",
+"orbit",
+"push_detail",
+"orbit",
+"push_detail",
+"orbit",
+"push_detail",
+"crash",
+"orbit",
 "pull_reveal",
-"tilt_up",
-"crane_up",
-"drift",
-"zoom_in",
-"truck",
-"crane_up",
-"dolly_out",
-"handheld"
+"dolly_out"
 ],
 "tr": [
-"slide",
-"wipe",
-"slide",
-"wipe",
-"whip",
-"slide",
+"cut",
+"cut",
+"cut",
+"iris",
+"cut",
+"cut",
+"flash",
+"cut",
 "dissolve",
-"slide"
+"iris"
 ]
 }
 ]
