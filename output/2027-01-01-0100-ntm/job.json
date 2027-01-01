@@ -1,0 +1,67 @@
+{
+  "job_id": "2027-01-01-0100-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "93A49B",
+  "created": "2027-01-01T01:00:31",
+  "given_script": true,
+  "ideaId": "story-why-you-think-every-little-bump-means-war",
+  "updated": "2027-01-01T01:09:56",
+  "title": "Why You Think Every Little Bump Means War",
+  "summary": "A viewer learns how the hostile attribution bias causes them to read accidents as deliberate hostility and how to check the facts.",
+  "sources": [
+    "Dodge 1980, hostile attribution bias"
+  ],
+  "slug": "why-you-think-every-little-bump-means-war",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 8,
+  "shot_change": 36.2,
+  "kind": "story",
+  "plot": "A viewer learns how the hostile attribution bias causes them to read accidents as deliberate hostility and how to check the facts.",
+  "duration_s": 34.4,
+  "lufs": -14.1,
+  "av": {
+    "overall": 8.7,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 8.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "kopxnU3Vr3w",
+  "youtube_url": "https://youtube.com/shorts/kopxnU3Vr3w",
+  "privacy": "private",
+  "publish_at": "2027-01-01T12:00:00Z",
+  "ig_due": "2027-01-01T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-01T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53094020145"
+}

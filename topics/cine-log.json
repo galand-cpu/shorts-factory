@@ -5160,34 +5160,26 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "how-space-satellites-will-beam-solar-power-to-you",
+"brand": "ntm",
+"slug": "why-you-think-every-little-bump-means-war",
 "cam": [
-"pull_reveal",
-"orbit",
+"crash",
 "push_detail",
-"orbit",
-"push_detail",
+"zoom_in",
+"handheld",
+"dolly_in",
+"truck",
 "dolly_out",
-"orbit",
-"push_detail",
-"orbit",
-"push_detail",
-"dolly_out",
-"crane_up"
+"pan"
 ],
 "tr": [
-"cut",
-"cut",
-"cut",
-"cut",
-"cut",
-"cut",
+"zoom",
 "iris",
-"cut",
-"cut",
 "dissolve",
-"iris"
+"zoom",
+"iris",
+"zoom",
+"dissolve"
 ]
 }
 ]
