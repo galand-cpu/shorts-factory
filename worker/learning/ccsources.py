@@ -38,7 +38,7 @@ PLAYS = "https://wikimedia.org/api/rest_v1/metrics/mediarequests/per-file/all-re
 MAX_MB, MAX_S, MIN_S = 250, 20 * 60, 15
 MAX_TMP_MB = 600              # temporary storage per video (download + frames + transcripts), checked and then wiped
 MIN_FREE_DISK_MB = 2000       # never fill the laptop's disk
-GENERIC = {"explained", "explain", "process", "film", "films", "short", "animation", "animated", "science", "how", "works",
+GENERIC = {"explained", "explain", "process", "film", "films", "short", "animation", "animated", "how", "works",
            "made", "what", "documentary", "for", "kids", "children", "computer", "the", "and", "video", "cartoon"}
 MIN_POP = {"commons": 2000, "ia": 5000}        # plays in 12 months / all-time downloads: below this it is not "high-performing"
 FREE = re.compile(r"\b(cc0|cc[ -]?by(?:[ -]sa)?(?:[ -][\d.]+)?|public domain|pd[- ]|no restrictions)\b", re.I)
@@ -134,13 +134,69 @@ def origin_ia(meta: dict) -> tuple[str | None, str | None]:
 
 def relevant(word: str, *texts: str) -> bool:
     """The file must really be about the channel's category: its meaningful words in the title, description or
-    Commons categories (a search hit on unrelated description text, e.g. a music video for 'psychology', is refused)."""
+    Commons categories (a search hit on unrelated description text, e.g. a music video for 'psychology', is refused).
+    Tightened 2027-01-01: every meaningful word must be there (two-word categories), or 2 of 3 for longer ones - one
+    common word such as 'body' no longer lets a drug-education video into 'body language'."""
     keys = [w for w in re.findall(r"[a-z]{3,}", word.lower()) if w not in GENERIC]
     if not keys:
         return True
-    hay = " ".join(texts).lower()
+    hay = re.sub(r"mould", "mold", re.sub(r"colour", "color", " ".join(texts).lower()))      # British spellings match too
     hits = sum(1 for k in keys if re.search(r"\b" + re.escape(k[:-1] if len(k) > 5 else k), hay))
-    return hits >= max(1, -(-len(keys) // 2))
+    return hits >= (len(keys) if len(keys) <= 2 else -(-len(keys) * 2 // 3))
+
+
+# What each channel is about: at least one of these must be in the TITLE or the Commons CATEGORIES (a description
+# mentions many things; the title and categories say what the video is). Stems, matched at a word start.
+CORE = {
+    "ntm": ["psycholog", "body language", "nonverbal", "non-verbal", "persua", "manipulat", "bias", "emotion", "behavio", "social",
+            "mind", "confiden", "gaslight", "narcissis", "relationship", "communicat", "perception", "liar", "lying", "decision"],
+    "lab": ["psycholog", "brain", "neuro", "memor", "habit", "sleep", "emotion", "mind", "cogniti", "behavio", "trauma", "anxiety",
+            "bias", "decision", "attract", "friend", "mental"],
+    "tmrw": ["future", "technolog", "robot", "space", "mars", "rocket", "artificial intelligence", "industrial revolution", "innovation",
+             "automation", "satellite", "spaceflight", "energy", "housing", "city", "cities", "transport", "nasa"],
+    "cpf": ["plastic", "polymer", "resin", "injection mo", "extru", "recycl", "pellet", "polyethylene", "polypropylene", "pvc", "nylon",
+            "moulding", "molding", "packaging"],
+    "mot": ["climb", "marathon", "mountain", "runner", "running", "inspir", "motivat", "athlet", "journey", "summit", "endurance",
+            "short film", "animated short"],
+    "orbit": ["space", "planet", "rocket", "astronaut", "star", "moon", "orbit", "galaxy", "3d animat", "computer animat", "cgi"],
+    "acorn": ["animal", "bunny", "rabbit", "bear", "fox", "squirrel", "owl", "duck", "cat", "dog", "puppy", "kitten", "bird", "parrot",
+              "mouse", "hedgehog", "farm", "forest", "preschool", "nursery", "toddler"],
+}
+# Never a reference for these channels, whatever the search matched (drug education, coding tutorials, fashion adverts).
+OFF_NICHE = re.compile(r"\b(drugslab|drugs?|cocaine|mdma|lsd|2c-b|thc|weed|cannabis|peyote|mescaline|ketamine|modafinil|temazepam|"
+                       r"html|javascript|programming|coding tutorial|campaign|fashion|advert|commercial)\b", re.I)
+KIDS = {"orbit", "acorn"}
+# Preschool suitability (ages 2-5). A red flag anywhere in the title, description or categories refuses the video.
+KIDS_RED = re.compile(r"\b(violen\w*|war|wartime|blackout|world war|propaganda|nazi\w*|gun\w*|weapon\w*|shoot\w*|kill\w*|murder\w*|"
+                      r"death|dead|dies?|blood\w*|gore|horror|scary|terrif\w*|torment\w*|atormentad\w*|zombie\w*|demon\w*|"
+                      r"police|acab|prison|crime|drugs?|alcohol|beer|wine|drunk\w*|smok\w*|cigar\w*|sex\w*|nud\w*|adult|mature|"
+                      r"racis\w*|minstrel|blackface|stereotyp\w*|bully\w*|fight\w*|bomb\w*|abuse\w*|suicid\w*)\b", re.I)
+# ...and it must say who it is for: an explicit children's / family audience (or be one of the named open films).
+KIDS_OK = re.compile(r"\b(preschool\w*|pre-school|toddler\w*|nursery|kids?|children\w*|child|baby|babies|family|families|"
+                     r"all ages|educational|learning|lullab\w*|rhymes?)\b", re.I)
+OLD_CARTOON = re.compile(r"\b(19[0-5]\d)\b")      # before 1960: common racial and violent stereotypes - never automatic for a kids' channel
+BRAND_OF = {w: b for b, v in CATEGORIES.items() for w in v["commons"]}
+
+
+def suitable(brand: str, title: str, desc: str, cats: str) -> str | None:
+    """None when the video may be studied for this channel, else the reason it may not. Text checks only: they cannot
+    see the pictures, so a kids' reference that passes is 'provisionally suitable', never 'verified safe'."""
+    head, all_ = f"{title} {cats}".lower(), f"{title} {desc} {cats}"
+    if OFF_NICHE.search(f"{title} {cats}"):
+        return "off-niche subject (drugs, coding, advertising)"
+    film = any(f.lower() in title.lower() for f in CATEGORIES.get(brand, {}).get("films", []))      # the named open films
+    core = CORE.get(brand)
+    if core and not film and not any(re.search(r"\b" + re.escape(k), head) for k in core):
+        return "title and categories are not about this channel's subject"
+    if brand in KIDS:
+        m = KIDS_RED.search(all_)
+        if m:
+            return f"not suitable for young children ('{m.group(0)}' in its text)"
+        if OLD_CARTOON.search(f"{title} {cats}"):
+            return "cartoon from before 1960 - needs a human look before any kids' channel studies it"
+        if not KIDS_OK.search(all_) and not film:
+            return "does not say it is made for children or families"
+    return None
 
 
 def origin_commons(em: dict, title: str) -> tuple[str | None, str | None]:
@@ -309,8 +365,12 @@ def resolve(c: dict) -> tuple[dict | None, str]:
         if not lic:
             return None, why
         desc = re.sub(r"<[^>]+>", " ", str((em.get("ImageDescription") or {}).get("value") or ""))
-        if not relevant(c["category"], c["title"], desc, str((em.get("Categories") or {}).get("value") or "")):
+        cats = str((em.get("Categories") or {}).get("value") or "")
+        if not relevant(c["category"], c["title"], desc, cats):
             return None, "not relevant to this channel's category"
+        bad = suitable(c.get("brand") or BRAND_OF.get(c["category"], ""), c["title"], desc, cats)
+        if bad:
+            return None, bad
         dur = next((float(m["value"]) for m in (ii.get("metadata") or []) if m.get("name") == "playtime_seconds"), None)
         if ii.get("size", 0) > MAX_MB * 1e6 or (dur and not MIN_S <= dur <= MAX_S):
             return None, "outside the size/length limits"
