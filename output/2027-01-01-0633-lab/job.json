@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-01-0633-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "19C7AF",
+  "created": "2027-01-01T06:33:53",
+  "given_script": true,
+  "ideaId": "story-why-you-secretly-love-burning-your-tongue",
+  "updated": "2027-01-01T06:53:45",
+  "title": "Why You Secretly Love Burning Your Tongue",
+  "summary": "",
+  "sources": [],
+  "slug": "why-you-secretly-love-burning-your-tongue",
+  "voice_engine": "kokoro:af_heart",
+  "shots": 94,
+  "shot_change": 13.0,
+  "kind": "explain",
+  "form": "long",
+  "plot": "why-do-we-crave-spicy-food",
+  "duration_s": 408.0,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "E3QXqZsAJow",
+  "youtube_url": "https://youtube.com/shorts/E3QXqZsAJow",
+  "privacy": "private",
+  "publish_at": "2027-01-02T15:00:00Z",
+  "media_run": "53131469866"
+}
