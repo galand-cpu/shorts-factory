@@ -282,5 +282,25 @@
    "wrong": "",
    "fix": "Ensure Puddle's feather color is consistently described as yellow rather than blue to avoid confusing young viewers. Add one more direct prompt asking children to mimic shaking off water like a duck."
   }
+ },
+ {
+  "for": "2027-01-01 17",
+  "publish_at": "2027-01-01T22:00:00Z",
+  "youtube": "dpF3UdBVCzk",
+  "short": "DlB4v8yqSSA",
+  "short_at": "2027-01-02T00:00:00Z",
+  "title": "The FOUR SEASONS Turn Round",
+  "lesson": "seasons",
+  "lead": "Granny Moss",
+  "place": "meadow",
+  "editor": {
+   "story": 8.0,
+   "fun": 8.0,
+   "kids": 9.0,
+   "learn": 7.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Fix mismatched visual cards: update Otis's count card to display four leaves instead of three acorns, and change the summer sun card color from red to yellow."
+  }
  }
 ]
