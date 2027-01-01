@@ -5160,32 +5160,34 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "why-35-of-people-agree-with-lies",
+"brand": "tmrw",
+"slug": "how-space-satellites-will-beam-solar-power-to-you",
 "cam": [
-"crane_down",
-"push_detail",
-"crane_up",
-"push_detail",
-"crane_up",
-"push_detail",
-"crane_up",
-"push_detail",
-"crane_up",
 "pull_reveal",
-"dolly_out"
+"orbit",
+"push_detail",
+"orbit",
+"push_detail",
+"dolly_out",
+"orbit",
+"push_detail",
+"orbit",
+"push_detail",
+"dolly_out",
+"crane_up"
 ],
 "tr": [
-"zoom",
-"slide",
-"zoom",
-"slide",
-"zoom",
-"slide",
-"zoom",
-"slide",
+"cut",
+"cut",
+"cut",
+"cut",
+"cut",
+"cut",
+"iris",
+"cut",
+"cut",
 "dissolve",
-"zoom"
+"iris"
 ]
 }
 ]

@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-01-0027-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "29BF71",
+  "created": "2027-01-01T00:27:01",
+  "given_script": true,
+  "ideaId": "story-how-space-satellites-will-beam-solar-power-to-you",
+  "updated": "2027-01-01T00:50:19",
+  "title": "How Space Satellites Will BEAM Solar Power to You",
+  "summary": "",
+  "sources": [],
+  "slug": "how-space-satellites-will-beam-solar-power-to-you",
+  "voice_engine": "qwen:tmrw_narr_a",
+  "shots": 12,
+  "shot_change": 18.8,
+  "kind": "explain",
+  "form": "short",
+  "plot": "space-solar-power",
+  "duration_s": 55.9,
+  "lufs": -14.0,
+  "av": {
+    "overall": 10.0,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 9.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "C2TwcL6ms3o",
+  "youtube_url": "https://youtube.com/shorts/C2TwcL6ms3o",
+  "privacy": "private",
+  "publish_at": "2027-01-01T16:00:00Z",
+  "media_run": "53094020145"
+}

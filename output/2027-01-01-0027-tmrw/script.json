@@ -1,0 +1,279 @@
+{
+  "title": "How Space Satellites Will BEAM Solar Power to You",
+  "lines": [
+    {
+      "text": "You could soon power your city at midnight with solar energy beamed straight from space.",
+      "view": "city",
+      "items": [
+        "night",
+        "Solar power at midnight"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In high orbit, a satellite captures uninterrupted sunlight without clouds or night cycles.",
+      "view": "title",
+      "items": [
+        "In high orbit, a satellite captures"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These orbital panels receive up to eight times more solar energy than rooftop panels.",
+      "view": "versus",
+      "items": [
+        "solar|Space panels 8x",
+        "house|Rooftop panels"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "On Earth, bad weather and darkness constantly cut off your renewable power.",
+      "view": "icon",
+      "items": [
+        "cloud",
+        "Weather blocks solar"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In orbit, collectors harvest clean energy twenty-four hours a day.",
+      "view": "globe",
+      "items": [
+        "Constant solar collection"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So how do you send that electricity down without physical wires?",
+      "view": "question",
+      "items": [
+        "How do we beam power?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Transmitters convert electrical power into invisible microwave beams that pass through clouds.",
+      "view": "icon",
+      "items": [
+        "wifi",
+        "Microwave energy beam"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 2023, Caltech proved this works by beaming detectable microwave power from orbit to Earth.",
+      "view": "timeline",
+      "items": [
+        "2023|Caltech orbital beam",
+        "Future|Full orbital grids"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Future satellites will use ultralight origami designs, unfolding massive solar arrays in space.",
+      "view": "steps",
+      "items": [
+        "satellite|Compact rocket launch",
+        "gear|Origami unfolding",
+        "solar|Massive solar capture"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The big catch is launch costs, which remain extremely high today.",
+      "view": "scale",
+      "items": [
+        "Launch cost",
+        "Energy payoff",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "As rockets get cheaper, beamed space solar could power your life forever.",
+      "view": "city",
+      "items": [
+        "green",
+        "Limitless clean energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Subscribe to Tomorrow Explained for more incredible future technology.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Scientists have proven we can capture uninterrupted sunlight in orbit and wirelessly beam electricity down to Earth. Here is how space-based solar power could transform the future of clean energy.",
+  "tags": [
+    "solar",
+    "space",
+    "energy",
+    "future",
+    "technology",
+    "satellites"
+  ],
+  "brand": "tmrw",
+  "explain": "short",
+  "topic": "space-solar-power",
+  "pillar": "energy",
+  "slug": "how-space-satellites-will-beam-solar-power-to-you",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 10,
+    "pictures": 7,
+    "payoff": 7
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "space-solar-power",
+    "place": "energy",
+    "opener": "city",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "pull_reveal",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
