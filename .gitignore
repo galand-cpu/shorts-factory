@@ -15,3 +15,7 @@ node_modules/
 library/
 # reference videos for the library: local only, never committed (other creators own them)
 references/
+
+# reference library safety copies (local only)
+data/learning/*/references.json.bak
+data/learning/*/references.json.tmp

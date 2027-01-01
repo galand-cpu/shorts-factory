@@ -151,7 +151,8 @@ def _working() -> str:
     try:      # the channel's learned production profile + the niche's top-video formats (worker/learning, daily)
         from worker.learning import profile
         from worker.trends import breakouts
-        out += breakouts.text("orbit") + profile.text("orbit")
+        from worker.learning import reference
+        out += breakouts.text("orbit") + reference.text("orbit") + profile.text("orbit")
     except Exception:  # noqa: BLE001
         pass
     return out
