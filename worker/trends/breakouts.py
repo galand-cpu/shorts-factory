@@ -98,10 +98,19 @@ def measure(lib: list[dict], under: list[dict]) -> list[str]:
     return out
 
 
-def _search(yt, research, q: str) -> list[dict]:
-    if research._units() + 101 > research.YT_UNITS_PER_DAY + EXTRA_UNITS:
+RECENT_DAYS = 30        # the last search of each study looks at the last 30 days only, so new breakouts are not missed
+
+
+def ceiling(research) -> int:
+    """All research YouTube calls together stay under this (unchanged since 2026-12-28); the rest of the project's free
+    10,000 daily units is left for uploads (1,600 each)."""
+    return research.YT_UNITS_PER_DAY + EXTRA_UNITS
+
+
+def _search(yt, research, q: str, days: int = 730) -> list[dict]:
+    if research._units() + 101 > ceiling(research):
         raise research.Skip("YouTube units for today are used up")
-    after = (datetime.now(timezone.utc) - timedelta(days=730)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     s = yt.search().list(part="snippet", q=q, type="video", order="viewCount", maxResults=25, publishedAfter=after, relevanceLanguage="en").execute()
     research._units(100)
     ids = [i["id"]["videoId"] for i in s.get("items", [])]
@@ -117,6 +126,7 @@ def _search(yt, research, q: str) -> list[dict]:
         out.append({"url": f"https://www.youtube.com/watch?v={x['id']}", "title": sn["title"], "creator": sn["channelTitle"], "channel_id": sn["channelId"],
                     "date": sn["publishedAt"][:10], "seconds": secs, "views": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0)),
                     "comments": int(st.get("commentCount", 0)), "query": q, "seen": date.today().isoformat(),
+                    "window": "last 30 days" if days <= RECENT_DAYS else "2 years",
                     "thumb": ((sn.get("thumbnails") or {}).get("high") or (sn.get("thumbnails") or {}).get("medium") or {}).get("url")})
     return out
 
@@ -153,7 +163,7 @@ def refresh(yt, research, lib: list[dict]) -> dict:
     today = date.today().isoformat()
     for i in range(0, min(len(lib), 100), 50):
         part = lib[i:i + 50]
-        if research._units() + 1 > research.YT_UNITS_PER_DAY + EXTRA_UNITS:
+        if research._units() + 1 > ceiling(research):
             break
         got = yt.videos().list(part="statistics", id=",".join(v["url"].split("v=")[1] for v in part)).execute()
         research._units(1)
@@ -166,7 +176,7 @@ def refresh(yt, research, lib: list[dict]) -> dict:
     subs = {}
     ch = sorted({v["channel_id"] for v in lib})[:100]
     for i in range(0, len(ch), 50):
-        if research._units() + 1 > research.YT_UNITS_PER_DAY + EXTRA_UNITS:
+        if research._units() + 1 > ceiling(research):
             break
         r = yt.channels().list(part="statistics", id=",".join(ch[i:i + 50])).execute()
         research._units(1)
@@ -240,22 +250,24 @@ def run(page: str, prof: dict, yt, ask=None, force: bool = False, search: bool =
     old = _load(f, {})
     bar = THRESHOLD.get(page, MILLION)
     due = search and (force or not old.get("date") or (date.today() - date.fromisoformat(old["date"])).days >= EVERY_DAYS)
-    qs = QUERIES[page]
+    from . import competitors
+    qs = QUERIES[page] + [q for q in competitors._load(_data() / page / "competitors.json", {}).get("queries", []) if q not in QUERIES[page]]
     start = int(old.get("next_query", 0)) % len(qs)
     lib = {v["url"]: v for v in old.get("library", [])}
     under = {v["url"]: v for v in old.get("under", [])}
     log = []
     if due:
-        for q in [qs[(start + i) % len(qs)] for i in range(PER_RUN)]:
+        for i, q in enumerate([qs[(start + i) % len(qs)] for i in range(PER_RUN)]):
             try:
-                got = _search(yt, research, q)
+                got = _search(yt, research, q, days=RECENT_DAYS if i == PER_RUN - 1 else 730)
             except research.Skip as e:
                 log.append(f"top-video study: {e}")
                 break
             for v in got:
                 v = {**lib.get(v["url"], {}), **under.get(v["url"], {}), **v}
                 (lib if v["views"] >= bar else under)[v["url"]] = v
-            log.append(f"top-video study '{q}': {sum(v['views'] >= bar for v in got)} of {len(got)} videos have {bar:,}+ views")
+            log.append(f"top-video study '{q}'" + (f" (last {RECENT_DAYS} days)" if i == PER_RUN - 1 else "")
+                       + f": {sum(v['views'] >= bar for v in got)} of {len(got)} videos have {bar:,}+ views")
     for e in _load(sorted((_data() / page / "evidence").glob("*.json"))[-1], []) if (_data() / page / "evidence").exists() and list((_data() / page / "evidence").glob("*.json")) else []:
         if e.get("source") == "youtube" and e.get("url") not in lib and e.get("metrics", {}).get("viewCount", bar) < bar:
             under[e["url"]] = {"url": e["url"], "title": e["title"], "creator": e.get("creator", ""), "channel_id": e.get("channel_id", ""), "date": e.get("date") or date.today().isoformat(),
@@ -289,6 +301,15 @@ def run(page: str, prof: dict, yt, ask=None, force: bool = False, search: bool =
     _save(f, {"date": date.today().isoformat() if due else old.get("date"), "refreshed": date.today().isoformat(), "threshold": bar,
               "next_query": (start + PER_RUN) % len(qs) if due else start, "measured": measured, "recipes": rec, "rankings": ranks,
               "library": lib_l, "under": under_l, "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"})
+    try:        # competitor discovery, each channel's normal, history, improvements, applied check, report - never breaks the study
+        log.extend(competitors.update(page, yt, research, lib_l + under_l, ceiling(research), rec))
+        from worker.learning import applied
+        log.extend(applied.record(page))
+        r = competitors.report(page, prof.get("name") or competitors.NAMES.get(page, page))
+        if r:
+            log.append(f"competitors: report {r.name} written")
+    except Exception as e:  # noqa: BLE001
+        log.append(f"competitors: skipped ({type(e).__name__}: {str(e)[:120]})")
     log.append(f"top-video study: {len(lib_l)} videos with {bar:,}+ views ranked 6 ways, {len(rec)} recipes" + ("" if due else " (numbers refreshed; new searches every 3 days)"))
     return log
 
@@ -301,8 +322,13 @@ def text(page: str) -> str:
     out = "\nFORMATS BEHIND 1M+ VIEW VIDEOS IN THIS NICHE (public YouTube data, measured " + d["date"] + "):\n- " + "\n- ".join(d["measured"][:9])
     for r in d.get("recipes", [])[:5]:
         out += f"\n* RECIPE ({r['label']}): {r['format']} WHY: {r['why']} HOW WE USE IT: {r['apply']}"
+    try:
+        from . import competitors
+        comp = competitors.text(page)
+    except Exception:  # noqa: BLE001 - the writer still gets the study above
+        comp = ""
     return out + ("\nUse these FORMATS. Never reuse their titles, sentences, characters, footage or music; "
-                  "a title almost the same as one of theirs is rejected.\n") + follow_text(page)
+                  "a title almost the same as one of theirs is rejected.\n") + comp + follow_text(page)
 
 
 FOLLOW_TOP = 12        # the model video is picked from the niche's 12 most-viewed
