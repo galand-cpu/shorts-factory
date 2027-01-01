@@ -1,0 +1,65 @@
+{
+  "job_id": "2027-01-01-0029",
+  "brand": "cpf",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "DBECF3",
+  "created": "2027-01-01T00:29:15",
+  "given_script": true,
+  "ideaId": "story-does-recycled-pp-need-compatibilizers-and-why-it-matters",
+  "updated": "2027-01-01T00:41:57",
+  "title": "Does recycled PP need compatibilizers? And why it matters",
+  "summary": "",
+  "sources": [],
+  "slug": "does-recycled-pp-need-compatibilizers-and-why-it-matters",
+  "voice_engine": "kokoro:am_onyx",
+  "shots": 11,
+  "shot_change": 16.8,
+  "kind": "explain",
+  "form": "short",
+  "plot": "does-recycled-pp-need-compatibilizers",
+  "duration_s": 52.4,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "voice": 7,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.7,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10,
+      "voice": 7
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 9.0
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 9.0/10 (audio 10, visual 10, pacing 10, music 10, voice 7)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "wmT_fKNNa9Y",
+  "youtube_url": "https://youtube.com/shorts/wmT_fKNNa9Y",
+  "privacy": "private",
+  "publish_at": "2027-01-01T12:00:00Z",
+  "ig_due": "2027-01-01T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-01T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53094020145"
+}
