@@ -1,0 +1,65 @@
+{
+  "job_id": "2027-01-01-1235-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "7C2B1E",
+  "created": "2027-01-01T12:35:46",
+  "given_script": true,
+  "ideaId": "story-small-choices-build-quiet-walls",
+  "updated": "2027-01-01T12:43:55",
+  "title": "Small Choices Build Quiet Walls",
+  "summary": "Big things are often small things done every day for a long time.",
+  "sources": [],
+  "slug": "small-choices-build-quiet-walls",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 6.5,
+  "kind": "story",
+  "plot": "stones film: You keep waiting. / One stone looks like nothing. / The days pass stone by stone. / The house stands finished. / What will you build today?",
+  "duration_s": 18.2,
+  "lufs": -14.8,
+  "av": {
+    "overall": 8.7,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "music": 10,
+      "hook": 8.0,
+      "story": 9.0,
+      "originality": 7.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10)"
+  },
+  "voice_role": null,
+  "scheduled": true,
+  "youtube_id": "xaf32XU1bLg",
+  "youtube_url": "https://youtube.com/shorts/xaf32XU1bLg",
+  "privacy": "private",
+  "publish_at": "2027-01-02T17:00:00Z",
+  "ig_due": "2027-01-02T17:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-02T17:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53172997296"
+}
