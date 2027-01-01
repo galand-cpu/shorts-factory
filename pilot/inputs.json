@@ -1,0 +1,491 @@
+{
+ "competitors": [
+  {
+   "brand": "ntm",
+   "why": "recent breakout (45 days or less)",
+   "url": "https://www.youtube.com/watch?v=uEQbz6EPgrk",
+   "title": "How Patrick Jane Spots Liars",
+   "creator": "HP",
+   "views": 7147852,
+   "normal": 15088,
+   "ratio": 473.7,
+   "age_days": 37,
+   "subs": 13600,
+   "seconds": 75
+  },
+  {
+   "brand": "ntm",
+   "why": "smaller creator breakout (under 100K subscribers)",
+   "url": "https://www.youtube.com/watch?v=sViOq3Fmr1A",
+   "title": "This Reverse Psychology Trick Actually Worked 😂💊 #Shorts",
+   "creator": "Silent Mood ",
+   "views": 18270550,
+   "normal": 1807,
+   "ratio": 10111.0,
+   "age_days": 164,
+   "subs": 10400,
+   "seconds": 21
+  },
+  {
+   "brand": "mot",
+   "why": "recent breakout (45 days or less)",
+   "url": "https://www.youtube.com/watch?v=_gygRLgkpIQ",
+   "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+   "creator": "Blame Animation",
+   "views": 66760274,
+   "normal": 29079,
+   "ratio": 2295.8,
+   "age_days": 4,
+   "subs": 37400,
+   "seconds": 41
+  },
+  {
+   "brand": "mot",
+   "why": "smaller creator breakout (under 100K subscribers)",
+   "url": "https://www.youtube.com/watch?v=B4EPW7JUMTM",
+   "title": "FOREVERGREEN — Academy Award®–Nominated Animated Short Film | Now Streaming for a Limited Time",
+   "creator": "Forevergreen Film",
+   "views": 15877710,
+   "normal": 3718,
+   "ratio": 4270.5,
+   "age_days": 405,
+   "subs": 31800,
+   "seconds": 786
+  },
+  {
+   "brand": "cpf",
+   "why": "recent breakout (45 days or less)",
+   "url": "https://www.youtube.com/watch?v=NUSJDuiYCCQ",
+   "title": "How Plastic Pellets Are Made | Waste Plastic Recycling Process In Factory",
+   "creator": "Low Budget Process",
+   "views": 2161710,
+   "normal": 19693,
+   "ratio": 109.8,
+   "age_days": 20,
+   "subs": 137000,
+   "seconds": 22
+  },
+  {
+   "brand": "cpf",
+   "why": "smaller creator breakout (under 100K subscribers)",
+   "url": "https://www.youtube.com/watch?v=HQXv-Ml0EXE",
+   "title": "Automatic Plastic Injection Molding Machine – Full Production Process!",
+   "creator": "OpenCreating Tech",
+   "views": 4822798,
+   "normal": 1005,
+   "ratio": 4798.8,
+   "age_days": 534,
+   "subs": 2650,
+   "seconds": 8
+  },
+  {
+   "brand": "lab",
+   "why": "recent breakout (45 days or less)",
+   "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc",
+   "title": "You Can't Build This Animal",
+   "creator": "Who Built It?",
+   "views": 24912193,
+   "normal": 346646,
+   "ratio": 71.9,
+   "age_days": 17,
+   "subs": 85000,
+   "seconds": 75
+  },
+  {
+   "brand": "lab",
+   "why": "smaller creator breakout (under 100K subscribers)",
+   "url": "https://www.youtube.com/watch?v=6Ij0mL5vmM8",
+   "title": "How Does a Chicken Make an Egg? The Incredible Process 🥚 #science #chicken #egg #facts #experiment",
+   "creator": "EcoplanturUSA",
+   "views": 17154259,
+   "normal": 1117,
+   "ratio": 15357.4,
+   "age_days": 107,
+   "subs": 58200,
+   "seconds": 41
+  },
+  {
+   "brand": "tmrw",
+   "why": "smaller creator breakout (under 100K subscribers)",
+   "url": "https://www.youtube.com/watch?v=AfknJaZbDXk",
+   "title": "Why We Can Travel to the Future But Not the Past #timetravel #astrophysics #briancox",
+   "creator": "THE IDEA BEHIND",
+   "views": 6109789,
+   "normal": 1395,
+   "ratio": 4379.8,
+   "age_days": 98,
+   "subs": 16500,
+   "seconds": 168
+  },
+  {
+   "brand": "tmrw",
+   "why": "breakout",
+   "url": "https://www.youtube.com/watch?v=0BUdGmL7O_A",
+   "title": "\"We can Time Travel to the Future, But Not The Past\" - NeildeGrasse",
+   "creator": "MindKnowledgePower",
+   "views": 18662456,
+   "normal": 4651,
+   "ratio": 4012.6,
+   "age_days": 62,
+   "subs": 139000,
+   "seconds": 42
+  },
+  {
+   "brand": "orbit",
+   "why": "recent breakout (45 days or less)",
+   "url": "https://www.youtube.com/watch?v=kwF8QxKkDHo",
+   "title": "Stay Away from Strangers | Police Cartoon 👮 | Kids Safety Song & Kids Rhymes",
+   "creator": "LoloLemon",
+   "views": 40832820,
+   "normal": 3067,
+   "ratio": 13313.6,
+   "age_days": 44,
+   "subs": 4520,
+   "seconds": 195
+  },
+  {
+   "brand": "orbit",
+   "why": "breakout (smaller creator)",
+   "url": "https://www.youtube.com/watch?v=vFYBhXduLnE",
+   "title": "Magic Color Eggs | Learn Colors for Kids #Shorts #kidshorts",
+   "creator": "Nono Kids TV",
+   "views": 205758083,
+   "normal": 4806,
+   "ratio": 42812.8,
+   "age_days": 71,
+   "subs": 178000,
+   "seconds": 75
+  },
+  {
+   "brand": "acorn",
+   "why": "smaller creator breakout (under 100K subscribers)",
+   "url": "https://www.youtube.com/watch?v=b9nxnU1GkTg",
+   "title": "Animal Song | The Sounds of the Animals (FUN Kids Song!)",
+   "creator": "The Kids Cool World",
+   "views": 13371466,
+   "normal": 3744,
+   "ratio": 3571.4,
+   "age_days": 497,
+   "subs": 17900,
+   "seconds": 189
+  },
+  {
+   "brand": "acorn",
+   "why": "breakout",
+   "url": "https://www.youtube.com/watch?v=ujWNf4uhraA",
+   "title": "Nose Mess? Fixed! 🤧✨ Kids Learn Hygiene #kids #learning",
+   "creator": "The Knewies",
+   "views": 1221054244,
+   "normal": 39493,
+   "ratio": 30918.2,
+   "age_days": 352,
+   "subs": 1360000,
+   "seconds": 15
+  }
+ ],
+ "own": [
+  {
+   "brand": "ntm",
+   "title": "Did Your Question Just Rewrite Your Memory?",
+   "url": "https://www.youtube.com/watch?v=EG12-vVVCWQ",
+   "measured": {
+    "duration_s": 34.6,
+    "hard_cuts": 6,
+    "wpm": 149.0,
+    "speech_starts_s": 0.0,
+    "music_share": 0.059,
+    "still_share": 0.0,
+    "has_speech": true,
+    "first_words": "Did you see a blue car park outside? Wait, was there a blue car?"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "own"
+  },
+  {
+   "brand": "ntm",
+   "title": "Why Being Ignored Literally Hurts",
+   "url": "https://www.youtube.com/watch?v=wqlMu2LgFUQ",
+   "measured": {
+    "duration_s": 40.6,
+    "hard_cuts": 6,
+    "wpm": 144.7,
+    "speech_starts_s": 0.0,
+    "music_share": 0.025,
+    "still_share": 0.0,
+    "has_speech": true,
+    "first_words": "Your brain feels a cold text as a burn. You stare at your phone"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "own"
+  },
+  {
+   "brand": "lab",
+   "title": "Why You Love Things You Built Yourself",
+   "url": "https://www.youtube.com/watch?v=D7L4f_vYGCU",
+   "measured": {
+    "duration_s": 346.8,
+    "hard_cuts": 14,
+    "wpm": 176.9,
+    "speech_starts_s": 0.0,
+    "music_share": 0.004,
+    "still_share": 0.0,
+    "has_speech": true,
+    "first_words": "You proudly show off a crooked shelf, you spend all weekend building. Your friend"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "own"
+  },
+  {
+   "brand": "orbit",
+   "title": "Incoming call, pinging on our big screen.",
+   "url": "https://www.youtube.com/watch?v=qxCVeCn8FiE",
+   "kind": "own",
+   "source": "own-video measurement (av.py: FFmpeg, PySceneDetect, faster-whisper)",
+   "measured": {
+    "duration_s": 467.89,
+    "shots": 90,
+    "cuts_per_min": 11.4,
+    "changes_per_min": 68.2,
+    "wpm": 98.4,
+    "speech_starts_s": 10.29,
+    "first_words": "Incoming call, pinging on our big screen.",
+    "still_share": 0.0,
+    "talk_share": 0.96
+   }
+  },
+  {
+   "brand": "orbit",
+   "title": "Almost finished! My new underwater suction gadget can lift s",
+   "url": "https://www.youtube.com/watch?v=s-SxiZHto0Y",
+   "kind": "own",
+   "source": "own-video measurement (av.py: FFmpeg, PySceneDetect, faster-whisper)",
+   "measured": {
+    "duration_s": 538.2,
+    "shots": 79,
+    "cuts_per_min": 8.7,
+    "changes_per_min": 38.3,
+    "wpm": 105.0,
+    "speech_starts_s": 9.01,
+    "first_words": "Almost finished! My new underwater suction gadget can lift super heavy stones easily.",
+    "still_share": 0.0,
+    "talk_share": 0.95
+   }
+  },
+  {
+   "brand": "acorn",
+   "title": "Acorn lane pals, Otis welcomes sleepy Bramble.",
+   "url": "https://www.youtube.com/watch?v=3Qk6hm3zuIE",
+   "kind": "own",
+   "source": "own-video measurement (av.py: FFmpeg, PySceneDetect, faster-whisper)",
+   "measured": {
+    "duration_s": 646.13,
+    "shots": 39,
+    "cuts_per_min": 3.5,
+    "changes_per_min": 15.4,
+    "wpm": 140.3,
+    "speech_starts_s": 0.46,
+    "first_words": "Acorn lane pals, Otis welcomes sleepy Bramble.",
+    "still_share": 0.0,
+    "talk_share": 0.99
+   }
+  },
+  {
+   "brand": "acorn",
+   "title": "Acorn lane pals, Hazel and the helping paws.",
+   "url": "https://www.youtube.com/watch?v=3ympYt3zX8A",
+   "kind": "own",
+   "source": "own-video measurement (av.py: FFmpeg, PySceneDetect, faster-whisper)",
+   "measured": {
+    "duration_s": 533.71,
+    "shots": 61,
+    "cuts_per_min": 6.7,
+    "changes_per_min": null,
+    "wpm": 135.3,
+    "speech_starts_s": 0.46,
+    "first_words": "Acorn lane pals, Hazel and the helping paws.",
+    "still_share": 0.0,
+    "talk_share": 0.99
+   }
+  },
+  {
+   "brand": "acorn",
+   "title": "Acorn lane pals, Otis and the sleeping seed.",
+   "url": "https://www.youtube.com/watch?v=JPNnQY4e0c8",
+   "kind": "own",
+   "source": "own-video measurement (av.py: FFmpeg, PySceneDetect, faster-whisper)",
+   "measured": {
+    "duration_s": 569.46,
+    "shots": 33,
+    "cuts_per_min": 3.4,
+    "changes_per_min": null,
+    "wpm": 144.0,
+    "speech_starts_s": 0.46,
+    "first_words": "Acorn lane pals, Otis and the sleeping seed.",
+    "still_share": 0.0,
+    "talk_share": 0.99
+   }
+  }
+ ],
+ "cc": [
+  {
+   "brand": "ntm",
+   "title": "The Dunning Kruger Effect (explainer video by Sprouts).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_Dunning_Kruger_Effect_%28explainer_video_by_Sprouts%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "measured": {
+    "duration_s": 260.9,
+    "hard_cuts": 7,
+    "wpm": 142.2,
+    "speech_starts_s": 2.96,
+    "music_share": 0.075,
+    "still_share": 0.38,
+    "has_speech": true,
+    "first_words": "On April 19th, 1995, McArthur Wheeler robbed a bank with his face glazed with"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Dunning_Kruger_Effect_(explainer_video_by_Sprouts).webm",
+   "licence": "CC BY 3.0",
+   "attribution": "\"The Dunning Kruger Effect (explainer video by Sprouts).webm\" by Sprouts, CC BY 3.0, https://commons.wikimedia.org/wiki/File:The_Dunning_Kruger_Effect_(explainer_video_by_Sprouts).webm"
+  },
+  {
+   "brand": "mot",
+   "title": "Cosmos Laundromat: First Cycle",
+   "url": "https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.mp4",
+   "measured": {
+    "duration_s": 730.6,
+    "hard_cuts": 92,
+    "wpm": 70.6,
+    "speech_starts_s": 152.2,
+    "music_share": 0.652,
+    "still_share": 0.09,
+    "has_speech": true,
+    "first_words": "Excuse me. Excuse me sir. Excuse me. You have a moment sir. I'm kind"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://archive.org/details/CosmosLaundromatFirstCycle",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Cosmos Laundromat: First Cycle\" by Blender Foundation, http://creativecommons.org/licenses/by/4.0/, https://archive.org/details/CosmosLaundromatFirstCycle"
+  },
+  {
+   "brand": "cpf",
+   "title": "Industry on Parade: Plastic Age Anniversary",
+   "url": "https://archive.org/download/plastic_age_anniversary/plastic_age_anniversary_512kb.mp4",
+   "measured": {
+    "duration_s": 507.1,
+    "hard_cuts": 121,
+    "wpm": 124.0,
+    "speech_starts_s": 3.7,
+    "music_share": 0.257,
+    "still_share": 0.0,
+    "has_speech": true,
+    "first_words": "Industry on Parade, a pictorial review of events in business and industry, produced each"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://archive.org/details/plastic_age_anniversary",
+   "licence": "http://creativecommons.org/licenses/publicdomain/",
+   "attribution": "\"Industry on Parade: Plastic Age Anniversary\" by National Association of Manufacturers, http://creativecommons.org/licenses/publicdomain/, https://archive.org/details/plastic_age_anniversary"
+  },
+  {
+   "brand": "lab",
+   "title": "Human Auditory System.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Human_Auditory_System.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "measured": {
+    "duration_s": 652.0,
+    "hard_cuts": 15,
+    "wpm": 158.6,
+    "speech_starts_s": 5.2,
+    "music_share": 0.021,
+    "still_share": 0.91,
+    "has_speech": true,
+    "first_words": "In this video we explain the underlying anatomy and physiology of the human auditory"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://commons.wikimedia.org/wiki/File:Human_Auditory_System.webm",
+   "licence": "CC BY-SA 4.0",
+   "attribution": "\"Human Auditory System.webm\" by Alexander Hess & Fabrice Göldi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Human_Auditory_System.webm"
+  },
+  {
+   "brand": "tmrw",
+   "title": "NASA Why? Files - History of Electricity",
+   "url": "https://archive.org/download/NasaWhyFiles-HistoryOfElectricity/NASAWF-HistoryOfElectricity_512kb.mp4",
+   "measured": {
+    "duration_s": 102.0,
+    "hard_cuts": 6,
+    "wpm": 144.8,
+    "speech_starts_s": 6.63,
+    "music_share": 0.147,
+    "still_share": 0.0,
+    "has_speech": true,
+    "first_words": "And now, the history of electricity. Here's Dr. Textbook. Hello. Maybe you think that"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://archive.org/details/NasaWhyFiles-HistoryOfElectricity",
+   "licence": "public domain (US government work, NASA)",
+   "attribution": "\"NASA Why? Files - History of Electricity\" by NASA LaRC Office of Education, public domain (US government work, NASA), https://archive.org/details/NasaWhyFiles-HistoryOfElectricity"
+  },
+  {
+   "brand": "tmrw",
+   "title": "Animation: To the Moon",
+   "url": "https://archive.org/download/CX_Mission_Short3b_HDweb.wmv/CX_Mission_Short3b_HDweb_512kb.mp4",
+   "measured": {
+    "duration_s": 217.2,
+    "hard_cuts": 40,
+    "wpm": 151.5,
+    "speech_starts_s": 9.65,
+    "music_share": 0.946,
+    "still_share": 0.0,
+    "has_speech": true,
+    "first_words": "Copy during next turn. Bye-bye."
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://archive.org/details/CX_Mission_Short3b_HDweb.wmv",
+   "licence": "public domain (US government work, NASA)",
+   "attribution": "\"Animation: To the Moon\" by NASA, public domain (US government work, NASA), https://archive.org/details/CX_Mission_Short3b_HDweb.wmv"
+  },
+  {
+   "brand": "orbit",
+   "title": "Sprite Fright Open Movie 804p",
+   "url": "https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4",
+   "measured": {
+    "duration_s": 629.9,
+    "hard_cuts": 82,
+    "wpm": 44.9,
+    "speech_starts_s": 20.05,
+    "music_share": 0.701,
+    "still_share": 0.05,
+    "has_speech": true,
+    "first_words": "A cute little corny was sparesome. That name... Oh, can't believe we got stuck"
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://archive.org/details/sprite-fright",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Sprite Fright Open Movie 804p\" by Blender Studio, https://creativecommons.org/licenses/by/4.0/, https://archive.org/details/sprite-fright"
+  },
+  {
+   "brand": "acorn",
+   "title": "Big Buck Bunny",
+   "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+   "measured": {
+    "duration_s": 596.5,
+    "hard_cuts": 149,
+    "wpm": null,
+    "speech_starts_s": null,
+    "music_share": 0.857,
+    "still_share": 0.02,
+    "has_speech": false,
+    "first_words": ""
+   },
+   "source": "reference library (WatchReel + FFmpeg)",
+   "kind": "cc",
+   "page": "https://archive.org/details/BigBuckBunny_124",
+   "licence": "http://creativecommons.org/licenses/by/3.0/",
+   "attribution": "\"Big Buck Bunny\" by jake@archive.org, http://creativecommons.org/licenses/by/3.0/, https://archive.org/details/BigBuckBunny_124"
+  }
+ ]
+}

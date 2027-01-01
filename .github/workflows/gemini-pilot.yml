@@ -1,0 +1,25 @@
+# ONE-OFF pilot (owner approved 2026-12-31). Runs only on a push to branch gemini-pilot that changes pilot/.
+# Read-only token: it cannot commit or push anything. Output = the "gemini-pilot" artifact (14 days). Never on main.
+name: gemini-pilot
+on:
+  push:
+    branches: [gemini-pilot]
+    paths: ["pilot/**"]
+permissions:
+  contents: read
+concurrency: { group: gemini-pilot, cancel-in-progress: false }
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Study videos with Gemini (free key, pinned non-writer model, stops at the first limit)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python pilot/run.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: gemini-pilot, path: pilot-out, retention-days: 14 }
