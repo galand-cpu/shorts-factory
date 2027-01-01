@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-01-0836-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "F6EF65",
+  "created": "2027-01-01T08:36:05",
+  "given_script": true,
+  "ideaId": "story-why-space-debris-is-threatening-your-future",
+  "updated": "2027-01-01T09:10:52",
+  "title": "Why Space Debris Is Threatening Your Future",
+  "summary": "",
+  "sources": [],
+  "slug": "why-space-debris-is-threatening-your-future",
+  "voice_engine": "kokoro:am_michael",
+  "shots": 85,
+  "shot_change": 19.3,
+  "kind": "explain",
+  "form": "long",
+  "plot": "space-debris-harvesters",
+  "duration_s": 436.1,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.0,
+    "scores": {
+      "audio": 6,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 7.6,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 6,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 8.7
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 8.7/10 (audio 6, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "sPq9fVYPB5Y",
+  "youtube_url": "https://youtube.com/shorts/sPq9fVYPB5Y",
+  "privacy": "private",
+  "publish_at": "2027-01-02T14:00:00Z",
+  "media_run": "53144516538"
+}

@@ -1,0 +1,1645 @@
+{
+  "title": "Why Space Debris Is Threatening Your Future",
+  "description": "Discover the engineering marvels of autonomous robotic harvesters designed to clean up low Earth orbit. We explore the growing crisis of orbital debris and how new missions aim to prevent catastrophe. Join us as we examine the cutting-edge technology clearing the skies above us.",
+  "tags": [
+    "space",
+    "debris",
+    "robots",
+    "satellites",
+    "technology",
+    "future",
+    "engineering",
+    "orbit"
+  ],
+  "lines": [
+    {
+      "text": "Over 36,500 pieces of artificial orbital debris larger than 10 centimeters are currently tracked circling Earth.",
+      "view": "lab",
+      "items": [
+        "Thousands of fast moving fragments in orbit"
+      ],
+      "chapter": "The Overcrowded Sky",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your daily reliance on satellite communication depends on an increasingly fragile orbital environment.",
+      "view": "globe",
+      "items": [
+        "Glowing communication routes crossing a crowded planet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How did our quiet night sky turn into a high-speed cosmic junkyard?",
+      "view": "question",
+      "items": [
+        "How did orbit become a junkyard?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every rocket launch and defunct payload leaves behind a permanent metallic ghost.",
+      "view": "lab",
+      "items": [
+        "Dead metal husks drifting silently in vacuum"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "At seven point eight kilometers per second, even a tiny paint fleak hits with explosive force.",
+      "view": "title",
+      "items": [
+        "At seven point eight kilometers per"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not see them from the ground, but they are multiplying up there every single day.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "Invisible danger waiting above our heads",
+        "eye"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts warn that low Earth orbit is reaching a critical threshold of congestion.",
+      "view": "title",
+      "items": [
+        "Experts warn that low Earth orbit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If we do not clear the path, modern navigation and weather forecasting could simply stop.",
+      "view": "icon",
+      "items": [
+        "star",
+        "If we do not clear the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This is not science fiction. The European Space Agency tracks every dangerous fragment continuously.",
+      "view": "title",
+      "items": [
+        "This is not science fiction. The"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A single uncontrolled collision creates thousands of new, untrackable shrapnel pieces.",
+      "view": "lab",
+      "items": [
+        "Impact creating a massive expanding debris c"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The Kessler Syndrome outlines a terrifying tipping point where the cascade becomes unstoppable.",
+      "view": "scale",
+      "items": [
+        "Stable Orbit",
+        "Unstoppable Cascade",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When the debris density crosses that line, space becomes completely impassable for generations.",
+      "view": "globe",
+      "items": [
+        "A locked planet sealed behind an orbital wall"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can robotic harvesters catch up to the metal ghosts before it is too late?",
+      "view": "question",
+      "items": [
+        "Can robotic harvesters clean our orbit?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are now racing to build autonomous hunters designed to grab dead satellites.",
+      "view": "title",
+      "items": [
+        "Engineers are now racing to build"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The ClearSpace-one mission is scheduled to execute the very first active robotic removal.",
+      "view": "lab",
+      "items": [
+        "ClearSpace capture vehicle approaching a dea"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Let us look inside the daring engineering required to clean up our cosmic backyard.",
+      "view": "title",
+      "items": [
+        "Engineers analyzing debris capture simul"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But space isn't just messy.",
+      "view": "globe",
+      "items": [
+        "A crowded orbit"
+      ],
+      "chapter": "The Tipping Point",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It's reaching a theoretical tipping point.",
+      "view": "scale",
+      "items": [
+        "Safety",
+        "Chaos",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In 1978, NASA scientist Donald Kessler warned us.",
+      "view": "title",
+      "items": [
+        "In 1978, NASA scientist Donald Kessler"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "He called it the Kessler Syndrome.",
+      "view": "cell",
+      "items": [
+        "warning",
+        "warning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine one dead satellite smashing into another.",
+      "view": "icon",
+      "items": [
+        "warning",
+        "Orbital Collision"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That single crash creates thousands of tiny shards.",
+      "view": "lab",
+      "items": [
+        "Debris cloud expanding"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These fragments fly at bullet speeds.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Hyper-velocity"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They don't just float; they hunt.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "It's like a minefield"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "One shard can shred a billion-dollar telescope.",
+      "view": "icon",
+      "items": [
+        "target",
+        "Critical Impact"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That wreck then breaks into more pieces.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Chain reaction"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It's a self-sustaining cascade of destruction.",
+      "view": "title",
+      "items": [
+        "It's a self-sustaining cascade of destructio"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Soon, every orbit becomes a minefield.",
+      "view": "globe",
+      "items": [
+        "A ring of debris"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If this happens, you lose more than just satellites.",
+      "view": "person",
+      "items": [
+        "worried",
+        "What about my phone?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your GPS, weather alerts, and global internet could vanish.",
+      "view": "list",
+      "items": [
+        "wifi|Internet",
+        "satellite|GPS",
+        "cloud|Weather"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Earth would be trapped under a shell of orbiting scrap.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "The orbital cage"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Low Earth orbit would become completely impassable.",
+      "view": "question",
+      "items": [
+        "Will we be trapped?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We would be locked out of our own stars.",
+      "view": "space",
+      "items": [
+        "earth",
+        "The final barrier"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "To stop the cascade, we need more than just a plan.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "The solution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "We need a way to hunt the hunters.",
+      "view": "title",
+      "items": [
+        "We need a way to hunt"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But how do you catch a bullet moving at thousands of miles per hour?",
+      "view": "question",
+      "items": [
+        "How to catch it?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are building autonomous robotic harvesters to chase and capture defunct space hardware.",
+      "view": "title",
+      "items": [
+        "Engineers are building autonomous robotic ha"
+      ],
+      "chapter": "Hunting Dead Satellites",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Right now, your future in orbit depends on cleaning up the mess we left behind.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Can we clean the sky in time?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Over 36,500 pieces of artificial orbital debris larger than ten centimeters are currently tracked circling Earth.",
+      "view": "stat",
+      "items": [
+        "36,500",
+        "Pieces of debris tracked circling Earth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is metal shrapnel moving fast enough to punch through armor like paper.",
+      "view": "space",
+      "items": [
+        "earth",
+        "High speed orbital hazards"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The ClearSpace-1 mission is scheduled to execute the first active robotic capture and controlled atmospheric deorbit.",
+      "view": "title",
+      "items": [
+        "The ClearSpace-1 mission is scheduled to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A specialized machine will launch into orbit to hunt a heavy abandoned rocket upper stage.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Targeting a derelict rocket stage"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. Your target is tumbling out of control.",
+      "view": "person",
+      "items": [
+        "shocked",
+        "A spinning target in orbit"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do you grab a tumbling rocket upper stage moving at seventeen thousand miles per hour?",
+      "view": "question",
+      "items": [
+        "How do you catch a spinning rocket?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not use nets that can tear or hooks that might bounce off.",
+      "view": "icon",
+      "items": [
+        "cross",
+        "No simple nets or hooks"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, engineers designed giant four armed mechanical tentacles to wrap around the hull.",
+      "view": "title",
+      "items": [
+        "Instead, engineers designed giant four armed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sensors calculate every spin, every wobble, and every tiny shift in weight.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Sensors calculate every spin, every wobb"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The robotic arms match the exact rotation of the dead hardware before clamping down.",
+      "view": "title",
+      "items": [
+        "The robotic arms match the exact"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Once locked in a death grip, both spacecraft fire their thrusters downward.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Firing thrusters for controlled descent"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They plunge into the atmosphere and burn up safely above the ocean.",
+      "view": "globe",
+      "items": [
+        "Burning up safely in the atmosphere"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It sounds like science fiction, but the hardware is sitting in cleanrooms right now.",
+      "view": "lab",
+      "items": [
+        "Testing the capture mechanism today"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet catching one piece of trash is only the very beginning.",
+      "view": "scale",
+      "items": [
+        "One captured piece",
+        "Thousands more waiting",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when thousands of dead satellites refuse to come down quietly?",
+      "view": "question",
+      "items": [
+        "What happens when thousands more refuse?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your future depends on how we catch what is already floating up there.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "How do we grab space trash?"
+      ],
+      "chapter": "Engineering the Grab",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Advanced robotic arms and optical sensors calculate the exact spin and trajectory.",
+      "view": "title",
+      "items": [
+        "Advanced robotic arms and optical sensors"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every piece of metal moves unpredictably in the vacuum of space.",
+      "view": "space",
+      "items": [
+        "earth",
+        "Unpredictable movement"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Autonomous algorithms compensate for micro-gravity physics in real time.",
+      "view": "title",
+      "items": [
+        "Autonomous algorithms compensate for micro-g"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Sensors map the tumbling target while lasers measure the exact distance.",
+      "view": "icon",
+      "items": [
+        "search",
+        "Laser measurement active"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch. A single missed grasp sends the target spinning away.",
+      "view": "scale",
+      "items": [
+        "Capture",
+        "Loss",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The margin for error is measured in millimeters at seventeen thousand miles per hour.",
+      "view": "title",
+      "items": [
+        "The margin for error is measured"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers build custom grippers designed to lock onto metal nozzle rings securely.",
+      "view": "lab",
+      "items": [
+        "Testing custom grippers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The ClearSpace-1 mission is scheduled to execute the first active robotic capture.",
+      "view": "space",
+      "items": [
+        "earth",
+        "ClearSpace-1 mission"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It will grab a rocket upper stage and pull it down into the atmosphere.",
+      "view": "title",
+      "items": [
+        "It will grab a rocket upper"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Controlled atmospheric deorbit turns dangerous debris into harmless shooting stars.",
+      "view": "globe",
+      "items": [
+        "Safe atmospheric entry"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Over 36,500 pieces of artificial orbital debris larger than ten centimeters are tracked.",
+      "view": "stat",
+      "items": [
+        "36,500",
+        "Tracked pieces"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is a huge parking lot of high-speed hazards circling our planet.",
+      "view": "title",
+      "items": [
+        "That is a huge parking lot"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can robotic precision solve a crisis created by decades of human exploration?",
+      "view": "question",
+      "items": [
+        "Can robots clean orbit?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder if one robotic arm is enough to save low Earth orbit.",
+      "view": "person",
+      "items": [
+        "worried",
+        "Is one arm enough?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The next chapter reveals what happens when hundreds of harvesters deploy together.",
+      "view": "space",
+      "items": [
+        "mars",
+        "Fleet deployment ahead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Over 36,500 pieces of artificial orbital debris larger than 10 centimeters are currently tracked circling Earth.",
+      "view": "globe",
+      "items": [
+        "tracking debris routes"
+      ],
+      "chapter": "Clearing the Cosmic Backyard",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every fragment is a high-speed bullet waiting to shatter vital communication networks.",
+      "view": "title",
+      "items": [
+        "Every fragment is a high-speed bullet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You depend on satellite signals every single day for weather updates and global communication.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "relying on satellites"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Without active intervention, low Earth orbit could soon become completely impassable.",
+      "view": "space",
+      "items": [
+        "earth",
+        "congested orbital lanes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The ClearSpace-1 mission is scheduled to execute the first active robotic capture and controlled atmospheric deorbit.",
+      "view": "title",
+      "items": [
+        "The ClearSpace-1 mission is scheduled to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This groundbreaking test will target a derelict rocket upper stage left behind in orbit.",
+      "view": "space",
+      "items": [
+        "earth",
+        "targeting rocket stage"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Controlled atmospheric deorbit burns the captured debris safely away from populated areas.",
+      "view": "title",
+      "items": [
+        "Controlled atmospheric deorbit burns the cap"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Friction from the upper atmosphere turns the dangerous metal fragments into harmless shooting stars.",
+      "view": "space",
+      "items": [
+        "earth",
+        "burning up safely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Protecting low Earth orbit ensures future generations can continue launching vital global infrastructure.",
+      "view": "globe",
+      "items": [
+        "clean orbital paths"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect hundreds of autonomous harvesters will be needed to clean up our cosmic backyard.",
+      "view": "title",
+      "items": [
+        "Experts expect hundreds of autonomous harves"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The Kessler Syndrome outlines a theoretical tipping point where orbital collision density creates a self-sustaining cascade.",
+      "view": "icon",
+      "items": [
+        "star",
+        "The Kessler Syndrome outlines a theoreti"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Once that cascade begins, human spaceflight could be grounded for generations.",
+      "view": "person",
+      "items": [
+        "worried",
+        "grounded on Earth"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is why engineering autonomous garbage trucks for space is the ultimate technological necessity.",
+      "view": "title",
+      "items": [
+        "That is why engineering autonomous garbage"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How will robotic garbage trucks preserve your window to the stars?",
+      "view": "question",
+      "items": [
+        "Protecting your future in space"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Clean orbits mean your future among the stars remains open.",
+      "view": "space",
+      "items": [
+        "mars",
+        "clear cosmic future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for watching, and remember to subscribe for more journeys into tomorrow.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "space-debris-harvesters",
+  "pillar": "space",
+  "slug": "why-space-debris-is-threatening-your-future",
+  "marks": {
+    "hook": 8,
+    "clear": 7,
+    "true": 9,
+    "pictures": 75,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "space-debris-harvesters",
+    "place": "space",
+    "opener": "space",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
