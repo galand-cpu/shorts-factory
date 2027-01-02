@@ -1,0 +1,186 @@
+{
+ "title": "Why Are They Pulling Away? 4 Subtle Signs",
+ "lines": [
+  {
+   "text": "You’ve heard “I” replace “we” three times this week?",
+   "view": "question",
+   "items": [
+    "I vs. we shift?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "That tiny language change predicts breakup, research says.",
+   "view": "brain",
+   "items": [
+    "front|amygdala|language|shift|back|whole",
+    "Pronoun shift warning"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Next, notice if they stop sharing tiny victories.",
+   "view": "person",
+   "items": [
+    "sad",
+    "No more happy stories"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "When you argue, they go silent—Gottman calls it stonewalling.",
+   "view": "icon",
+   "items": [
+    "shield",
+    "Stonewalling"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Stonewalling means they hide their feelings, no micro‑smiles.",
+   "view": "brain",
+   "items": [
+    "front|amygdala|hidden feelings|none|back|whole",
+    "Emotion hidden"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Their phone becomes a secret vault—no longer shows you their screen.",
+   "view": "icon",
+   "items": [
+    "phone",
+    "Secret vault"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "They cancel plans last minute, but give vague excuses.",
+   "view": "list",
+   "items": [
+    "clock|Last‑minute cancel",
+    "|Vague excuse",
+    "mask|Hidden plans",
+    "chat|No reply"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You feel a growing empty space, like a cold room.",
+   "view": "scale",
+   "items": [
+    "connection",
+    "distance",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "All these signs add up, warning of emotional drift.",
+   "view": "stat",
+   "items": [
+    "4",
+    "Warning signs"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "The catch: sometimes it’s just stress, not a breakup.",
+   "view": "two",
+   "items": [
+    "calm",
+    "calm",
+    "It’s stress?",
+    "Maybe breakup?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Ask yourself: are you hearing the silent goodbye?",
+   "view": "question",
+   "items": [
+    "Silent goodbye?"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "If you see three or more, it’s time to talk.",
+   "view": "steps",
+   "items": [
+    "chat|Calm talk",
+    "|Share feelings",
+    "arrow|Decide next"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Open a calm chat, share your feelings, listen.",
+   "view": "person",
+   "items": [
+    "happy",
+    "Open chat, listen"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Re‑connect, or decide what’s next—your choice.",
+   "view": "versus",
+   "items": [
+    "heart|Stay together",
+    "|Move on"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more relationship insights!",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Your partner's behavior might be silently drifting away. Learn the four subtle cues and how to respond.",
+ "tags": [
+  "relationships",
+  "psychology",
+  "detachment",
+  "signs",
+  "love",
+  "advice"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "4-signs-that-your-partner-is-pulling-away",
+ "pillar": "relationships",
+ "slug": "why-are-they-pulling-away-4-subtle-signs",
+ "marks": {
+  "hook": 8,
+  "clear": 9,
+  "true": 10,
+  "pictures": 9,
+  "payoff": 8
+ },
+ "editor": 8,
+ "ingredients": {
+  "format": "short",
+  "lesson": "4-signs-that-your-partner-is-pulling-away",
+  "place": "relationships",
+  "opener": "question",
+  "cast": "lab"
+ },
+ "people": {}
+}
