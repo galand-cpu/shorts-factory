@@ -322,5 +322,25 @@
    "wrong": "",
    "fix": "Ensure all interactive count cards consistently match the correct target item as berries rather than acorns, and keep the counting cadence strictly sequential from one to five throughout every repetition."
   }
+ },
+ {
+  "for": "2027-01-02 12",
+  "publish_at": "2027-01-02T17:00:00Z",
+  "youtube": "87xOi5VmZ2I",
+  "short": null,
+  "short_at": null,
+  "title": "🌬️ BREATHE TIME! | #acorn #kids #learning",
+  "lesson": "feeling-angry",
+  "lead": "Otis",
+  "place": "garden",
+  "editor": {
+   "story": 8.0,
+   "fun": 8.0,
+   "kids": 9.0,
+   "learn": 9.0,
+   "characters": 8.0,
+   "wrong": "",
+   "fix": "At the very end, Puddle says 'Look at this pretty yellow flower' but the card says color: red. Make the card color match the spoken word 'yellow' to avoid confusing preschoolers learning basic colors."
+  }
  }
 ]
