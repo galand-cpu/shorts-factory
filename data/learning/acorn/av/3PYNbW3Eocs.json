@@ -1,0 +1,67 @@
+{
+ "measured": {
+  "brand": "acorn",
+  "lufs": -17.4,
+  "true_peak": -1.8,
+  "loudness_range": 4.9,
+  "silence_s": 0,
+  "duration": 440.5,
+  "shots": 83,
+  "avg_shot_s": 5.31,
+  "brightness": 196.0,
+  "contrast": 50.1,
+  "colourfulness": 43.5,
+  "motion": 11.48,
+  "still_share": 0.0,
+  "black_share": 0.0,
+  "changes_per_min": 21.4,
+  "words": 875,
+  "wpm": 120.7,
+  "first_word_s": 0.46,
+  "hook_heard": "Acorn lane pals. Otis counts winter berries snowflake.",
+  "talk_share": 0.99,
+  "cuts_per_min": 11.2,
+  "missing": []
+ },
+ "scores": {
+  "audio": 7,
+  "pacing": 4,
+  "visual": 10,
+  "voice": 10,
+  "music": 10,
+  "hook": 9.0,
+  "story": 9.0,
+  "originality": 9.0
+ },
+ "why": {
+  "audio": "-17.4 LUFS, peak -1.8 dBFS (target -16..-13 LUFS, peak <= -1)",
+  "pacing": "21.4 new pictures/min (11.2 hard cuts/min, 21.4 picture changes/min)",
+  "visual": "contrast 50.1, colourfulness 43.5, still frames 0.0, black frames 0.0",
+  "voice": "120.7 words/min, first word at 0.46 s",
+  "music": "0% of the video is near-silent (music/sound bed coverage)",
+  "hook": "from the 7/10 editor's marks: fun 9.0",
+  "story": "from the 7/10 editor's marks: story 9.0, learn 9.0",
+  "originality": "from the 7/10 editor's marks: characters 9.0"
+ },
+ "overall": 8.5,
+ "no_evidence": [],
+ "script": 9.0,
+ "look_sound": {
+  "grade": 8.3,
+  "passed": true,
+  "faults": [],
+  "parts": {
+   "audio": 7,
+   "visual": 10,
+   "pacing": 4,
+   "music": 10,
+   "voice": 10
+  },
+  "bars": {
+   "script": 9.0,
+   "visuals": 7.0,
+   "sound": 9.0
+  },
+  "summary": "script 9.0/10 | visuals 7.0/10 | sound 9.0/10 (audio 7, visual 10, pacing 4, music 10, voice 10)"
+ }
+}
