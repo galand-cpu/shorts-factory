@@ -4,6 +4,9 @@ name: kids-reserve
 on:
   schedule:
     - cron: "0 4 * * *"       # 11 PM Toronto: after Acorn's evening slots, before the factory's first run (05:23 UTC)
+  push:      # branch test only (Acorn); remove before merging
+    branches: [kids-fallback]
+    paths: [".github/workflows/kids-reserve.yml"]
   workflow_dispatch:
     inputs:
       brands: {description: "channels to fill", default: "acorn orbit"}
@@ -27,7 +30,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
           mkdir -p config/secrets && printf '%s\n' "$WORKER_ENV" > config/secrets/worker.env
-          for b in ${{ inputs.brands || 'acorn orbit' }}; do python -m worker.reserve fill $b 1 || true; done
+          for b in ${{ inputs.brands || (github.event_name == 'push' && 'acorn') || 'acorn orbit' }}; do python -m worker.reserve fill $b 1 || true; done
           rm -f config/secrets/worker.env
           python -m worker.reserve status
       - name: Save the reserve
