@@ -1,0 +1,78 @@
+{
+ "slug": "when-every-door-says-no-until-one-opens",
+ "title": "When Every Door Says No Until One Opens",
+ "plot": "doors film: You keep knocking. / Nothing happens here. / Door after door vanishes fast. / Almost ready to stop. / Who will you tell first?",
+ "summary": "In business you hear many nos before the first yes. One customer who says yes can change the whole year.",
+ "description": "A quiet look at the long stretch of effort before business finally turns around.\n\nSave this for the day you need it.",
+ "tags": [
+  "business",
+  "doors",
+  "effort",
+  "turning",
+  "point"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "look": {
+  "pal": "mono",
+  "bg": "black",
+  "fig": "he",
+  "head": true,
+  "glow": true
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You keep knocking. / Nothing happens here. / Door after door vanishes fast. / Almost ready to stop. / Who will you tell first?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "doors"
+ },
+ "words": {
+  "open": "You keep knocking.",
+  "first": "Nothing happens here.",
+  "many": "Door after door vanishes fast.",
+  "still": "Almost ready to stop.",
+  "end": "Who will you tell first?"
+ },
+ "sources": [],
+ "words_said": "You keep knocking. / Nothing happens here. / Door after door vanishes fast. / Almost ready to stop. / Who will you tell first?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "first-client",
+  "shape": "doors",
+  "opener": "dark",
+  "cast": "he",
+  "place": "doors",
+  "look": {
+   "pal": "mono",
+   "bg": "black",
+   "fig": "he",
+   "head": true,
+   "glow": true
+  },
+  "words_said": "You keep knocking. / Nothing happens here. / Door after door vanishes fast. / Almost ready to stop. / Who will you tell first?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 7,
+  "fresh": 8,
+  "turn": 8,
+  "hook": 7,
+  "tension": 8,
+  "reply": 9
+ },
+ "headline": {
+  "top": "THE LONG",
+  "big": "WAIT"
+ },
+ "below_a_plus": true
+}

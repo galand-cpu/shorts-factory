@@ -1,0 +1,78 @@
+{
+ "slug": "when-the-wind-refuses-to-help",
+ "title": "When the Wind Refuses to Help",
+ "plot": "kite film: You keep running alone. / It drops again. / Fatigue whispers to quit. / The breeze catches fire. / Where will your line lead you?",
+ "summary": "Things rise against the wind, not with it.",
+ "description": "True momentum is forged against the strongest resistance.\n\nSave this for the day you need it.",
+ "tags": [
+  "momentum",
+  "effort",
+  "struggle",
+  "growth",
+  "wind"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "look": {
+  "pal": "emerald",
+  "bg": "plum",
+  "fig": "he",
+  "head": true,
+  "glow": true
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You keep running alone. / It drops again. / Fatigue whispers to quit. / The breeze catches fire. / Where will your line lead you?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "kite"
+ },
+ "words": {
+  "open": "You keep running alone.",
+  "crash": "It drops again.",
+  "again": "Fatigue whispers to quit.",
+  "wind": "The breeze catches fire.",
+  "end": "Where will your line lead you?"
+ },
+ "sources": [],
+ "words_said": "You keep running alone. / It drops again. / Fatigue whispers to quit. / The breeze catches fire. / Where will your line lead you?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "into-the-wind",
+  "shape": "kite",
+  "opener": "dark",
+  "cast": "he",
+  "place": "kite",
+  "look": {
+   "pal": "emerald",
+   "bg": "plum",
+   "fig": "he",
+   "head": true,
+   "glow": true
+  },
+  "words_said": "You keep running alone. / It drops again. / Fatigue whispers to quit. / The breeze catches fire. / Where will your line lead you?"
+ },
+ "editor": {
+  "send": 7,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 7,
+  "tension": 8,
+  "reply": 9
+ },
+ "headline": {
+  "top": "FIGHTING THE",
+  "big": "CURRENT"
+ },
+ "below_a_plus": true
+}

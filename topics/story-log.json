@@ -8848,5 +8848,157 @@
 "signs",
 "true"
 ]
+},
+{
+"brand": "mot",
+"date": "2027-01-02",
+"title": "When the Wind Refuses to Help",
+"slug": "when-the-wind-refuses-to-help",
+"plot": "kite film: You keep running alone. / It drops again. / Fatigue whispers to quit. / The breeze catches fire. / Where will your line lead you?",
+"format": "film",
+"lesson": "into-the-wind",
+"shape": "kite",
+"opener": "dark",
+"cast": "he",
+"place": "kite",
+"look": {
+"pal": "emerald",
+"bg": "plum",
+"fig": "he",
+"head": true,
+"glow": true
+},
+"words_said": "You keep running alone. / It drops again. / Fatigue whispers to quit. / The breeze catches fire. / Where will your line lead you?",
+"names": [
+"He"
+],
+"plot_words": [
+"again",
+"alone",
+"breeze",
+"catches",
+"drops",
+"fatigue",
+"film",
+"fire",
+"keep",
+"kite",
+"lead",
+"line",
+"quit",
+"running",
+"where",
+"whispers",
+"will",
+"you",
+"your"
+],
+"text_words": [
+"again",
+"alone",
+"breeze",
+"catches",
+"drops",
+"fatigue",
+"fire",
+"keep",
+"lead",
+"line",
+"quit",
+"running",
+"where",
+"whispers",
+"will",
+"you",
+"your"
+],
+"hook_words": [
+"alone",
+"keep",
+"running",
+"you"
+],
+"title_words": [
+"help",
+"refuses",
+"when",
+"wind"
+]
+},
+{
+"brand": "mot",
+"date": "2027-01-02",
+"title": "When Every Door Says No Until One Opens",
+"slug": "when-every-door-says-no-until-one-opens",
+"plot": "doors film: You keep knocking. / Nothing happens here. / Door after door vanishes fast. / Almost ready to stop. / Who will you tell first?",
+"format": "film",
+"lesson": "first-client",
+"shape": "doors",
+"opener": "dark",
+"cast": "he",
+"place": "doors",
+"look": {
+"pal": "mono",
+"bg": "black",
+"fig": "he",
+"head": true,
+"glow": true
+},
+"words_said": "You keep knocking. / Nothing happens here. / Door after door vanishes fast. / Almost ready to stop. / Who will you tell first?",
+"names": [
+"He"
+],
+"plot_words": [
+"after",
+"almost",
+"door",
+"doors",
+"fast",
+"film",
+"first",
+"happens",
+"here",
+"keep",
+"knocking",
+"nothing",
+"ready",
+"stop",
+"tell",
+"vanishes",
+"will",
+"you"
+],
+"text_words": [
+"after",
+"almost",
+"door",
+"fast",
+"first",
+"happens",
+"here",
+"keep",
+"knocking",
+"nothing",
+"ready",
+"stop",
+"tell",
+"vanishes",
+"will",
+"you"
+],
+"hook_words": [
+"keep",
+"knocking",
+"you"
+],
+"title_words": [
+"door",
+"every",
+"one",
+"opens",
+"says",
+"until",
+"when"
+]
 }
 ]
