@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-02-0638-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "E4868F",
+  "created": "2027-01-02T06:38:37",
+  "given_script": true,
+  "ideaId": "story-why-your-partner-is-quietly-pulling-away",
+  "updated": "2027-01-02T07:00:52",
+  "title": "Why Your Partner Is Quietly Pulling Away",
+  "summary": "",
+  "sources": [],
+  "slug": "why-your-partner-is-quietly-pulling-away",
+  "voice_engine": "kokoro:af_heart",
+  "shots": 82,
+  "shot_change": 13.0,
+  "kind": "explain",
+  "form": "long",
+  "plot": "4-signs-that-your-partner-is-pulling-away",
+  "duration_s": 353.3,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.8,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "3noVlhD2Brk",
+  "youtube_url": "https://youtube.com/shorts/3noVlhD2Brk",
+  "privacy": "private",
+  "publish_at": "2027-01-02T21:00:00Z",
+  "media_run": "53290419071"
+}
