@@ -1,0 +1,281 @@
+{
+  "title": "Why They Make You Doubt Your Eyes",
+  "description": "Learn what gaslighting is, why it makes you doubt your reality, and how writing things down helps you trust your memory.",
+  "tags": [
+    "psychology",
+    "gaslighting",
+    "mental health",
+    "manipulation",
+    "notice the mind"
+  ],
+  "hook": "They denied it ever happened.",
+  "plot": "A viewer learns how gaslighting causes self-doubt and how writing things down restores reality.",
+  "people": {
+    "a": {
+      "name": "Jordan",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 2,
+      "outfit": "hoodie",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Taylor",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "long",
+      "hair_color": 3,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "green"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "Why do you instantly erase your own memory when challenged?",
+      "how": "curious, sharp",
+      "pause": 0.4,
+      "view": "title",
+      "items": [
+        "Memory erased",
+        "Reality shifted"
+      ],
+      "place": "kitchen",
+      "place2": "",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Someone insists you never said what you clearly typed and sent.",
+      "how": "calm, steady",
+      "pause": 0.5,
+      "view": "phone",
+      "items": [
+        "me: I told you yesterday",
+        "them: You never said that"
+      ],
+      "big": "Taylor",
+      "place": "kitchen",
+      "place2": "",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Wait, did I imagine the whole conversation?",
+      "how": "panicked",
+      "pause": 0.2,
+      "view": "brain",
+      "items": [],
+      "place": "kitchen",
+      "place2": "",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "That is gaslighting. Manipulation that slowly erodes your trust in your own perception.",
+      "how": "serious, dry",
+      "pause": 0.6,
+      "view": "title",
+      "items": [
+        "Gaslighting",
+        "Doubt planted"
+      ],
+      "place": "kitchen",
+      "place2": "",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "You expect your mind to hold firm, but social pressure makes you surrender the truth.",
+      "how": "explanatory",
+      "pause": 0.5,
+      "view": "head",
+      "items": [
+        "Seeking consensus",
+        "Facts denied"
+      ],
+      "place": "kitchen",
+      "place2": "",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "In studies on social influence, researchers found people readily adopt false memories under persistent pressure.",
+      "how": "factual",
+      "pause": 0.6,
+      "view": "cards",
+      "items": [
+        "Pressure applied",
+        "Memory bends"
+      ],
+      "big": "False memory",
+      "place": "kitchen",
+      "place2": "",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "To protect your reality, write things down immediately. Keep an objective record.",
+      "how": "kind, actionable",
+      "pause": 0.5,
+      "view": "check",
+      "items": [
+        "Write it down",
+        "Check your notes"
+      ],
+      "big": "Your shield",
+      "place": "kitchen",
+      "place2": "",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Pen and paper don't gaslight me.",
+      "how": "smug",
+      "pause": 0.2,
+      "view": "end",
+      "items": [],
+      "prop": "book",
+      "slow": false,
+      "typing": false,
+      "place": "kitchen",
+      "faces": {}
+    }
+  ],
+  "slug": "why-they-make-you-doubt-your-eyes",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 9,
+    "pictures": 8,
+    "fix": "Sharpen the hook by focusing directly on the text-message example rather than the abstract memory question. Give the Brain a slightly punchier reaction line before the final call to action to boost tension."
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 1,
+  "ingredients": {
+    "format": "study",
+    "lesson": "gaslighting",
+    "shape": "SALES PITCH: the brain sells the hero a bad idea like a TV salesman.",
+    "opener": "start with 'Why do you...?' about a secret habit",
+    "cast": "two old friends",
+    "place": "kitchen"
+  },
+  "lesson": {
+    "id": "gaslighting",
+    "name": "Gaslighting",
+    "fact": "Gaslighting is manipulation that makes a person doubt their own memory or perception, for example by repeatedly denying things that happened. Writing things down helps you trust your own record.",
+    "source": "Sweet 2019, American Sociological Review",
+    "cat": "dark"
+  },
+  "summary": "A viewer learns how gaslighting causes self-doubt and how writing things down restores reality.",
+  "sources": [
+    "Sweet 2019, American Sociological Review"
+  ],
+  "writer_tries": 6,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "push_detail",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "pan",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    }
+  ]
+}

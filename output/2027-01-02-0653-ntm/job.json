@@ -1,0 +1,67 @@
+{
+  "job_id": "2027-01-02-0653-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "05BC00",
+  "created": "2027-01-02T06:53:56",
+  "given_script": true,
+  "ideaId": "story-why-they-make-you-doubt-your-eyes",
+  "updated": "2027-01-02T06:59:42",
+  "title": "Why They Make You Doubt Your Eyes",
+  "summary": "A viewer learns how gaslighting causes self-doubt and how writing things down restores reality.",
+  "sources": [
+    "Sweet 2019, American Sociological Review"
+  ],
+  "slug": "why-they-make-you-doubt-your-eyes",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 8,
+  "shot_change": 33.4,
+  "kind": "story",
+  "plot": "A viewer learns how gaslighting causes self-doubt and how writing things down restores reality.",
+  "duration_s": 38.5,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 7,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 8.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 7,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 10, pacing 7, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "jZouXvqD3CU",
+  "youtube_url": "https://youtube.com/shorts/jZouXvqD3CU",
+  "privacy": "private",
+  "publish_at": "2027-01-03T13:00:00Z",
+  "ig_due": "2027-01-03T13:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-03T13:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53290419071"
+}
