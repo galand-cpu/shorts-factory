@@ -1,0 +1,37 @@
+# Keeps a small reserve of APPROVED backup scripts for Little Orbit and Acorn Lane Pals (same writers, same 7/10 editors).
+# Runs when the factory is idle, stops at the first sign the free AI is out. Schedules only run from main (after the owner merges).
+name: kids-reserve
+on:
+  schedule:
+    - cron: "0 4 * * *"       # 11 PM Toronto: after Acorn's evening slots, before the factory's first run (05:23 UTC)
+  workflow_dispatch:
+    inputs:
+      brands: {description: "channels to fill", default: "acorn orbit"}
+permissions:
+  contents: write
+concurrency: {group: kids-reserve, cancel-in-progress: false}
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Write approved backup scripts while the free AI answers
+        env:
+          WORKER_ENV: ${{ secrets.WORKER_ENV }}
+          GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
+          GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          mkdir -p config/secrets && printf '%s\n' "$WORKER_ENV" > config/secrets/worker.env
+          for b in ${{ inputs.brands || 'acorn orbit' }}; do python -m worker.reserve fill $b 1 || true; done
+          rm -f config/secrets/worker.env
+          python -m worker.reserve status
+      - name: Save the reserve
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reserve 2>/dev/null && git commit -q -m "Kids reserve: approved backup scripts" || { echo "nothing new"; exit 0; }
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done

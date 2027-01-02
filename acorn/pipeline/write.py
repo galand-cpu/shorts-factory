@@ -109,6 +109,8 @@ def ask(prompt: str, schema: dict, temp: float = 0.9) -> dict:
         try:
             d = ai.story(body, timeout=1000, log=lambda *a: print(*a, flush=True))      # 600 s let a stuck gateway use it all, so Groq/OpenRouter never got a turn (2026-12-30)
             break
+        except ai.Exhausted:      # every free AI is out for a long while: waiting cannot help, the reserve takes over
+            raise
         except Exception as e:  # noqa: BLE001
             err = e
     else:
@@ -294,6 +296,14 @@ def write(slot: int = 1, tries: int = 4, seed=None) -> dict:
 if __name__ == "__main__":
     out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
     slot = int(sys.argv[2]) if len(sys.argv) > 2 else 1
-    s = write(slot)
+    try:
+        s = write(slot)
+    except (Exception, SystemExit) as e:  # noqa: BLE001 - no new script reached 7/10: an approved reserve script, or fail as before
+        from worker import reserve
+        s = reserve.take("acorn")
+        if s is None:
+            print(f"no new script and the reserve is empty: {str(e)[:300]}", flush=True)
+            raise
+        s.pop("reserve", None)
     (out / "script.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
     print("wrote", s["title"], sum(len(x["lines"]) for x in s["scenes"]), "lines")

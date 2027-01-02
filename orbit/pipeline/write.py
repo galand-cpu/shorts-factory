@@ -103,6 +103,8 @@ def gateway(body: dict, timeout: int = 960) -> str:
             d = ai.story(body, timeout=timeout, log=lambda *a: print(*a, flush=True))
             print("  draft by", d.get("via"), flush=True)
             return d["text"]
+        except ai.Exhausted:      # every free AI is out for a long while: waiting cannot help, the reserve takes over
+            raise
         except ai.Failed as e:
             if i == len(waits):
                 raise
@@ -399,6 +401,8 @@ def write(seed=None, tries: int = 6) -> dict:
         except (ValueError, KeyError, TypeError, AttributeError) as e:
             problems = f"the reply was not complete ({type(e).__name__}: {str(e)[:120]})"
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:     # the free AI stayed busy: lose this try, not the episode
+            if type(e).__name__ == "Exhausted":
+                raise
             print(f"  try {n + 1}: the free AI route stayed busy ({str(e)[:80]}); waiting 5 min", flush=True)
             time.sleep(300)
             continue
@@ -431,7 +435,16 @@ def jobs(ep: dict) -> tuple[list, dict]:
 
 if __name__ == '__main__':
     d = Path(sys.argv[1]); d.mkdir(parents=True, exist_ok=True)
-    ep = write()
+    try:
+        ep = write()
+    except (Exception, SystemExit) as e:  # noqa: BLE001 - no new script reached the bar: an approved reserve script, or fail as before
+        sys.path.insert(0, str(ROOT))
+        from worker import reserve
+        ep = reserve.take("orbit")
+        if ep is None:
+            print(f"no new script and the reserve is empty: {str(e)[:300]}", flush=True)
+            raise
+        ep.pop("reserve", None)
     (d / 'script.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False), encoding='utf-8')
     j, g = jobs(ep)
     (d / 'jobs.json').write_text(json.dumps(j, indent=1, ensure_ascii=False), encoding='utf-8')

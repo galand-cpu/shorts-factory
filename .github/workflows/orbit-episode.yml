@@ -32,8 +32,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python -m orbit.pipeline.write ep
+      - name: Write (free AI chain incl. OpenRouter; an approved reserve script if every free AI is out)
+        run: |
+          mkdir -p config/secrets && printf '%s\n' "$WORKER_ENV" > config/secrets/worker.env      # the factory's free keys (OpenRouter); masked, never committed
+          python -m orbit.pipeline.write ep; rc=$?; rm -f config/secrets/worker.env; exit $rc
         env:
+          WORKER_ENV: ${{ secrets.WORKER_ENV }}
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}      # optional free AI Studio key (project without billing)

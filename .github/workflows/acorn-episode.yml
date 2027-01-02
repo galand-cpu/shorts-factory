@@ -77,9 +77,12 @@ jobs:
           echo "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin" | sha256sum -c -
       - name: Stagger the slots so the free AI is not asked three times at once
         run: sleep $(( (${{ matrix.s.slot }} - 1) * 900 ))
-      - name: Write (free AI + kids' editor 7/10)
-        run: python -m acorn.pipeline.write ep ${{ matrix.s.slot }}
+      - name: Write (free AI + kids' editor 7/10; an approved reserve script if every free AI is out)
+        run: |
+          mkdir -p config/secrets && printf '%s\n' "$WORKER_ENV" > config/secrets/worker.env      # the factory's free keys (OpenRouter); masked, never committed
+          python -m acorn.pipeline.write ep ${{ matrix.s.slot }}; rc=$?; rm -f config/secrets/worker.env; exit $rc
         env:
+          WORKER_ENV: ${{ secrets.WORKER_ENV }}
           GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
           GATEWAY_TOKEN: ${{ secrets.GATEWAY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

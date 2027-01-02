@@ -34,6 +34,46 @@ class Failed(ConnectionError):      # callers already treat a lost connection as
     pass
 
 
+class Exhausted(Failed):            # every free provider is out for a long while: stop asking, use an approved reserve script
+    pass
+
+
+ENV_FILE = __import__("pathlib").Path(__file__).resolve().parents[1] / "config" / "secrets" / "worker.env"
+_DOWN: dict = {}                    # provider -> (until epoch, why): a circuit breaker, so a dead route is not asked again and again
+_STRIKES: dict = {}
+LONG = 600                          # a provider down for longer than this counts as out for this run
+
+
+def key(name: str) -> str:
+    """A free key from the environment, else from the factory's secrets file (written by the workflow, never committed)."""
+    v = os.environ.get(name, "").strip()
+    if v or not ENV_FILE.exists():
+        return v
+    for line in ENV_FILE.read_text(encoding="utf-8", errors="ignore").splitlines():
+        k, _, val = line.partition("=")
+        if k.strip() == name:
+            return val.strip().strip('"').strip("'")
+    return ""
+
+
+def down(name: str, secs: float, why: str, log=print) -> None:
+    _DOWN[name] = (time.time() + secs, why)
+    log(f"  AI: {name} paused for {secs / 60:.0f} min ({why})")
+
+
+def is_down(name: str) -> float:
+    until = _DOWN.get(name, (0, ""))[0]
+    return max(0.0, until - time.time())
+
+
+def _retry_after(e) -> float | None:
+    try:
+        v = e.headers.get("retry-after") if getattr(e, "headers", None) else None
+        return float(v) if v else None
+    except (TypeError, ValueError):
+        return None
+
+
 # ------------------------------------------------------------------ helpers
 def _post(url: str, body: dict, headers: dict, timeout: float) -> dict:
     from worker.trends import net
@@ -108,10 +148,10 @@ def gemma_name(key: str) -> list[str]:
 
 
 def gemini(req: dict, timeout: float, log) -> tuple[str, str]:
-    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    key = globals()["key"]("GEMINI_API_KEY")
     if not key:
         raise LookupError("no GEMINI_API_KEY")
-    as_json, last = wants_json(req), None
+    as_json, last, codes = wants_json(req), None, []
     for m in GEMINI_MODELS + gemma_name(key):
         body = req
         if m.startswith("gemma"):        # Gemma has no system role or schema mode: spell both out in the prompt
@@ -123,7 +163,14 @@ def gemini(req: dict, timeout: float, log) -> tuple[str, str]:
             return clean(_gemini_text(d), as_json), f"{m} (direct)"
         except Exception as e:  # noqa: BLE001 - quota, overload or a bad reply: the next model tries
             last = e
+            codes.append(getattr(e, "code", None))
             log(f"  AI: {m} skipped ({_why(e)})")
+            if getattr(e, "code", None) in (401, 402, 403):      # billing / key refusal: the other models of this key refuse too
+                break
+    if codes and all(c in (401, 402, 403) for c in codes):
+        down("gemini", 6 * 3600, f"HTTP {codes[0]}: the key is refused (billing or permission), not busy", log)
+    elif codes and all(c == 429 for c in codes):
+        down("gemini", max(300, _retry_after(last) or 0), "HTTP 429 on every model", log)
     raise Failed(f"Gemini direct: {_why(last)}")
 
 
@@ -133,7 +180,7 @@ def _chat(url: str, headers: dict, models: list[str], name: str, req: dict, time
     s, t = flatten(req)
     msgs = ([{"role": "system", "content": s}] if s else []) + [{"role": "user", "content": t}]
     temp = (req.get("generationConfig") or {}).get("temperature", .7)
-    last = None
+    last, codes, waits = None, [], []
     for m in models:
         try:
             if before:
@@ -144,12 +191,18 @@ def _chat(url: str, headers: dict, models: list[str], name: str, req: dict, time
             raise
         except Exception as e:  # noqa: BLE001
             last = e
+            codes.append(getattr(e, "code", None))
+            waits.append(_retry_after(e) or 0)
             log(f"  AI: {name} {m} skipped ({_why(e)})")
+    if codes and all(c == 429 for c in codes):
+        down(name.lower(), max(120, min(waits) if all(waits) else 300), "free limit reached (HTTP 429)" + (f", it asks to wait {min(waits):.0f} s" if all(waits) else ""), log)
+    elif codes and all(c in (401, 403) for c in codes):
+        down(name.lower(), 6 * 3600, f"HTTP {codes[0]}: key refused", log)
     raise Failed(f"{name}: {_why(last)}")
 
 
 def groq(req: dict, timeout: float, log) -> tuple[str, str]:
-    key = os.environ.get("GROQ_API_KEY", "").strip()
+    key = globals()["key"]("GROQ_API_KEY")
     if not key:
         raise LookupError("no GROQ_API_KEY")
     return _chat(GROQ, {"Authorization": f"Bearer {key}"}, GROQ_MODELS, "Groq", req, timeout, log)
@@ -168,7 +221,7 @@ def openrouter_models() -> list[str]:
 
 def openrouter(req: dict, timeout: float, log) -> tuple[str, str]:
     from worker import council
-    key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    key = globals()["key"]("OPENROUTER_API_KEY")
     if not key:
         raise LookupError("no OPENROUTER_API_KEY")
 
@@ -203,20 +256,25 @@ def _why(e) -> str:
 def order() -> list[tuple[str, object, float]]:
     """(name, provider, the most seconds it may use). With no Gemini key yet the old gateway keeps its place at the front."""
     backups = [("groq", groq, 150), ("openrouter", openrouter, 240)]
-    if os.environ.get("GEMINI_API_KEY", "").strip():
+    if key("GEMINI_API_KEY"):
         return [("gemini", gemini, 300)] + backups + [("gateway", gateway, 600)]
     return [("gateway", gateway, 600)] + backups
 
 
 def story(req: dict, timeout: float = 960, log=print) -> dict:
     """One answer from the first free provider that gives a usable one, within `timeout` seconds in all."""
-    end, tried = time.time() + timeout, []
+    end, tried, paused, usable = time.time() + timeout, [], [], 0
     for name, fn, most in order():
         left = end - time.time()
         if left < 20:
             break
+        if is_down(name):
+            paused.append(name)
+            usable += 1
+            continue
         try:
             text, via = fn(req, min(most, left), log)
+            _STRIKES.pop(name, None)
             if tried:
                 log(f"  AI: answered by {via} after {', '.join(tried)} failed")
             return {"text": text, "via": via}
@@ -224,6 +282,16 @@ def story(req: dict, timeout: float = 960, log=print) -> dict:
             if name in ("gemini", "gateway"):
                 log(f"  AI: {name} not used ({e})")
         except Exception as e:  # noqa: BLE001
+            usable += 1
             tried.append(name)
             log(f"  AI: {name} failed ({_why(e)})")
-    raise Failed("every free AI was busy or unreachable: " + (", ".join(tried) or "none set up"))
+            if name == "gateway" and isinstance(e, (TimeoutError, OSError)) and not isinstance(e, urllib.error.HTTPError):
+                _STRIKES[name] = _STRIKES.get(name, 0) + 1
+                if _STRIKES[name] >= 2:      # two timeouts in a row: the gateway is stuck, stop spending 10 minutes on it each time
+                    down("gateway", 1800, "timed out twice in a row", log)
+    if paused:
+        log("  AI: paused now: " + ", ".join(f"{n} ({is_down(n) / 60:.0f} min left: {_DOWN[n][1]})" for n in paused))
+    names = [n for n, _, _ in order() if n in tried or n in paused]
+    if usable and names and all(is_down(n) > LONG for n in names):
+        raise Exhausted("every free AI is out for a while: " + ", ".join(f"{n} ({_DOWN[n][1]})" for n in names))
+    raise Failed("every free AI was busy or unreachable: " + (", ".join(tried + paused) or "none set up"))
