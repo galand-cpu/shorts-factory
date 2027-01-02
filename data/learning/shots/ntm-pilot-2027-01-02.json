@@ -1,0 +1,428 @@
+{
+ "channel": "ntm",
+ "file": "6 Phrases Manipulators Say To Make You Feel Crazy.webm",
+ "commons_page": "https://commons.wikimedia.org/wiki/File:6_Phrases_Manipulators_Say_To_Make_You_Feel_Crazy.webm",
+ "licence": "CC BY 3.0",
+ "creator": "Psych2Go",
+ "origin": "attributed to the named creator (Psych2Go), source linked",
+ "commons_plays_12_months": 3148,
+ "analysed_seconds": 120.0,
+ "youtube_performance": "NOT VERIFIED (no research YouTube key)",
+ "cuts_found": 6,
+ "shots": [
+  {
+   "shot": 0,
+   "start": 0.0,
+   "end": 8.2,
+   "cut_at_start": true,
+   "seconds_to_answer": 95.3,
+   "seen": {
+    "what_happens": "The scene transitions from a happy, welcoming ghost to two stick figures in a conversation, then to the ghost looking confused and surrounded by question marks.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The ghost in Image 1 is static, smiling. In Image 2, two stick figures are standing and facing each other, suggesting a conversation. In Image 4, the ghost is standing alone with a confused expression, surrounded by question marks, indicating puzzlement.",
+    "camera": "The shot size is medium, focusing on the characters. The camera remains static, with no movement or change in angle.",
+    "on_screen_text": "The word 'Hello' is visible in Image 1, and question marks are present in Image 4.",
+    "colour_and_light": "The palette is soft and pastel, with a light blue background in Image 1, transitioning to a darker blue in Images 2 and 4.",
+    "transition_in": "The transition from Image 1 to Image 2 is a hard cut, as the scene changes from a single character to two characters in conversation.",
+    "why_it_holds_attention": "The contrast between the welcoming ghost and the subsequent confusion creates curiosity and keeps the viewer engaged."
+   }
+  },
+  {
+   "shot": 1,
+   "start": 8.2,
+   "end": 16.5,
+   "cut_at_start": false,
+   "seconds_to_answer": 73.3,
+   "seen": {
+    "what_happens": "The character is watching a video of a robot and a small figure on screen. The character's expression changes from neutral to a slight smile.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character remains stationary, watching the video on a screen. The character's expression changes slightly, indicating a reaction to the video.",
+    "camera": "Close-up, static",
+    "on_screen_text": "None",
+    "colour_and_light": "Dark background with light blue question marks, white and light blue for the character and screen, and a brown background in the video.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The contrast between the character's initial neutral expression and the slight smile suggests a change in mood or realization."
+   }
+  },
+  {
+   "shot": 2,
+   "start": 16.5,
+   "end": 24.7,
+   "cut_at_start": false,
+   "seconds_to_answer": 67.6,
+   "seen": {
+    "what_happens": "The scene shows two characters in lab coats standing in front of a chalkboard. The word 'charm' is written on the chalkboard in image 4.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The characters remain stationary, with one holding a clipboard and the other appearing to think or speak.",
+    "camera": "Close-up, static",
+    "on_screen_text": "charm",
+    "colour_and_light": "Soft pastel colors, evenly lit",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The simplicity and focus on the word 'charm' create intrigue."
+   }
+  },
+  {
+   "shot": 3,
+   "start": 24.7,
+   "end": 32.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 85.7,
+   "seen": {
+    "what_happens": "The scene transitions from a classroom setting with two characters discussing 'charm' to a single character reading a book under a desk lamp.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The characters in the classroom are static, while the single character under the desk lamp is reading, with no significant movement.",
+    "camera": "The camera remains static, focusing on the characters in the classroom and then on the single character under the desk lamp.",
+    "on_screen_text": "The word 'charm' is visible in the classroom, and 'regression' appears in the third image, suggesting a shift in the topic or context.",
+    "colour_and_light": "The palette is muted with pastel tones in the classroom and darker, more subdued tones under the desk lamp, with a focused light source.",
+    "transition_in": "Hard cut from the classroom scene to the single character under the desk lamp.",
+    "why_it_holds_attention": "The transition from a group discussion to a solitary study scene creates a contrast in focus and mood."
+   }
+  },
+  {
+   "shot": 4,
+   "start": 32.9,
+   "end": 41.2,
+   "cut_at_start": false,
+   "seconds_to_answer": 66.0,
+   "seen": {
+    "what_happens": "The character remains seated at the desk, reading the book, but the image becomes increasingly blurry, eventually obscuring the character and the desk.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character remains stationary, focused on reading the book.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The word 'kum' appears in the last image.",
+    "colour_and_light": "Cool tones, dim lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The gradual blurring creates a sense of disorientation and mystery."
+   }
+  },
+  {
+   "shot": 5,
+   "start": 41.2,
+   "end": 49.4,
+   "cut_at_start": false,
+   "seconds_to_answer": 74.2,
+   "seen": {
+    "what_happens": "The scene transitions from a blurry image of a logo to a clear view of two characters in a kitchen, with the character on the left moving closer to the camera.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character on the left moves closer to the camera, while the character on the right remains stationary.",
+    "camera": "The shot size is medium, and the camera movement is a zoom-in on the character on the left.",
+    "on_screen_text": "None",
+    "colour_and_light": "The palette is warm with reds and oranges, and the lighting is soft and even.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The character's movement and the clear transition from a blurry to a clear image."
+   }
+  },
+  {
+   "shot": 6,
+   "start": 49.4,
+   "end": 60.6,
+   "cut_at_start": true,
+   "seconds_to_answer": 70.8,
+   "seen": {
+    "what_happens": "The scene transitions from a boy in a kitchen to a girl sitting at a table, then to the boy joining her, and finally to the girl with a surprised expression.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The boy moves from the kitchen to join the girl at the table, and the girl's expression changes from neutral to surprised.",
+    "camera": "Close-up, static",
+    "on_screen_text": "None",
+    "colour_and_light": "Bright, cartoonish colors with soft lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The change in the girl's expression and the introduction of the boy adds a dynamic element to the scene."
+   }
+  },
+  {
+   "shot": 7,
+   "start": 60.6,
+   "end": 62.9,
+   "cut_at_start": true,
+   "seconds_to_answer": 74.1,
+   "seen": {
+    "what_happens": "The image shows a character watching a cartoon of two characters, one of whom is the same as in image 1. The character's expression changes from a smile to a more relaxed, contented look.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character remains stationary, watching the cartoon on the laptop screen. The character's expression changes subtly from a smile to a more relaxed, contented look.",
+    "camera": "Close-up, static",
+    "on_screen_text": "None",
+    "colour_and_light": "Soft pastel colors, warm lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The character's changing expression and the familiar cartoon character from image 1 create a sense of continuity and connection."
+   }
+  },
+  {
+   "shot": 8,
+   "start": 62.9,
+   "end": 69.6,
+   "cut_at_start": true,
+   "seconds_to_answer": 77.2,
+   "seen": {
+    "what_happens": "The character on screen changes from a cartoonish figure to a person with blonde hair and a green bow. The character on screen is initially watching a cartoon, then the person appears to be writing or drawing something.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The cartoonish character is lying down and watching a cartoon. The person with blonde hair and a green bow is sitting up, leaning forward, and appears to be writing or drawing something on a piece of paper.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text on the paper reads 'To: Flom'.",
+    "colour_and_light": "Soft pastel colors, evenly lit",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The change in the character and the introduction of the new activity on screen."
+   }
+  },
+  {
+   "shot": 9,
+   "start": 69.6,
+   "end": 76.3,
+   "cut_at_start": false,
+   "seconds_to_answer": 82.1,
+   "seen": {
+    "what_happens": "The character on the couch is holding a pen and paper, and the character on the floor is looking at a laptop. In image 4, the paper in the character's hand changes to show a drawing of a face with a speech bubble, indicating a conversation or thought process.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character on the couch is gesturing with the pen, while the character on the floor remains stationary, focused on the laptop.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text on the paper changes from 'To: From:' to a drawing of a face with a speech bubble containing text.",
+    "colour_and_light": "Soft, pastel colors with a warm, indoor lighting ambiance.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The evolving content on the paper and the static, contemplative expressions of the characters create intrigue."
+   }
+  },
+  {
+   "shot": 10,
+   "start": 76.3,
+   "end": 85.1,
+   "cut_at_start": true,
+   "seconds_to_answer": 69.0,
+   "seen": {
+    "what_happens": "The scene transitions from a character with a thought bubble to two characters interacting, then to a checkmark appearing above the second character, indicating agreement or approval.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The second character's expression changes from neutral to approving as a checkmark appears above their head.",
+    "camera": "Close-up, static",
+    "on_screen_text": "Silent Treatment",
+    "colour_and_light": "Pastel colors, soft lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The checkmark and change in expression create a clear visual cue of agreement."
+   }
+  },
+  {
+   "shot": 11,
+   "start": 85.1,
+   "end": 93.8,
+   "cut_at_start": false,
+   "seconds_to_answer": 70.0,
+   "seen": {
+    "what_happens": "Two characters, one in a blue hoodie and the other in a green outfit, are shown in a static scene. The blue character's expression changes from neutral to angry, while the green character's expression remains neutral.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The blue character's facial expression changes from neutral to angry, while the green character remains stationary with a neutral expression.",
+    "camera": "Static shot",
+    "on_screen_text": "None",
+    "colour_and_light": "Purple background, flat lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The contrast in expressions between the two characters."
+   }
+  },
+  {
+   "shot": 12,
+   "start": 93.8,
+   "end": 102.6,
+   "cut_at_start": false,
+   "seconds_to_answer": 76.7,
+   "seen": {
+    "what_happens": "The scene transitions from a blurry view of two characters to a clear view where one character is holding a phone and the other is smiling with a speech bubble, indicating a conversation. The setting appears to be a party, as indicated by the party hat and decorations.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character holding the phone moves slightly as if talking, while the other character's expression changes to a smile, indicating a conversation. The background remains static.",
+    "camera": "Close-up, static",
+    "on_screen_text": "I'M HAPPY",
+    "colour_and_light": "Pastel colors, soft lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The change from a blurry to a clear image and the interaction between the characters."
+   }
+  },
+  {
+   "shot": 13,
+   "start": 102.6,
+   "end": 111.3,
+   "cut_at_start": false,
+   "seconds_to_answer": 92.3,
+   "seen": {
+    "what_happens": "The character in the party hat is initially holding a sign with a smiley face and a no-no symbol. In the next two images, the character is seen in a different setting, looking sad and holding a small object, while another character with a green sprout on their head appears beside them.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character in the party hat moves from holding a sign to holding a small object and looking sad. Another character with a green sprout on their head appears beside the first character.",
+    "camera": "The shot size is medium, and the camera remains static, focusing on the characters and their expressions.",
+    "on_screen_text": "The text 'I'M HAPPY' is visible on the party hat.",
+    "colour_and_light": "The palette is soft and pastel, with a light and airy feel, and the lighting is even and bright.",
+    "transition_in": "The transition is a hard cut from image 1 to image 2.",
+    "why_it_holds_attention": "The contrast between the initial happy expression and the subsequent sad expressions creates a sense of intrigue and emotional depth."
+   }
+  }
+ ],
+ "narration_measured": {
+  "language": "en",
+  "words": 391,
+  "first_word_s": 0.0,
+  "words_per_minute": 196,
+  "pauses_0_3s_plus": 40,
+  "speech_share": 0.77
+ },
+ "transcript_timed": "[0.0]Hey, Psych2Goers. Thank you for joining us again. [3.3]Have you ever been gas -lipped before? How'd [6.0]you feel? Chances are you felt like you [8.3]were losing your mind. You might have been [10.4]confused about events or things that the other [12.3]person did. Manipulators use different tactics to get [15.7]you to believe them and abandon truth and [17.7]fact. In 1987, researchers defined the six most [22.0]used tactics by manipulators as charm, giving the [25.7]silent treatment, coercion, reason, regression, and debasement. Let's [31.6]take a look at what these tactics are [33.2]and some phrases that a manipulator may use [35.6]to make you feel crazy. 1. Oh, but [39.5]you're so good at it. Think back to [41.9]when you were a kid. When you were [43.5]about to ask for something from a parent, [45.2]but you knew you had to make sure [47.1]they were in a good mood to get [48.3]them to say yes. So what do you [50.2]do? You start complimenting them. Wow mom, last [53.0]night's dinner was really good and your hair [55.5]looks amazing today. By the way, can I [58.8]go over to my friend's house on Saturday? [60.8]In this situation, it's innocent. In the context [63.6]of a manipulator, they may ask you to [66.3]do something that you don't want or feel [67.8]comfortable doing, but when you resist the manipulator, [70.6]they may tell you, oh, but you're so [72.8]good at it. To butter you up and [74.6]get what they want. This is called charm, [77.1]and it may not always be sincere. This [79.6]can make you second guess what actually happened [81.3]and make you feel nuts. 2. They say [84.4]nothing at all. I think we're all pretty [87.2]familiar with the silent treatment. This is a [89.5]common manipulation tactic to punish the other person [91.8]for not going along with them. Say you [94.3]wake up on your birthday and your partner [95.9]doesn't say anything. You might be upset that [98.3]they didn't say anything about your birthday. In [100.5]return, you might not answer any texts, calls, [103.2]or speak with them until they wish you [104.9]happy birthday. You may feel like you're getting [107.2]even, but this is actually toxic. Think about [110.3]the other person. They may be racking their [112.4]brain, driving themselves crazy, trying to figure out [114.8]what they did to upset you so much, [116.6]only to come up with nothing. Next time [118.9]you want to get this silent treatment.",
+ "sound_estimates": [
+  {
+   "t": 0,
+   "music": "piano music (0.56)",
+   "effects": "whoosh transition sound (0.84)",
+   "voice": "calm warm narration (0.97)"
+  },
+  {
+   "t": 5,
+   "music": "piano music (0.44)",
+   "effects": "whoosh transition sound (0.66)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 10,
+   "music": "electronic beat (0.65)",
+   "effects": "no sound effects (0.67)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 15,
+   "music": "electronic beat (0.43)",
+   "effects": "whoosh transition sound (0.77)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 20,
+   "music": "electronic beat (0.62)",
+   "effects": "whoosh transition sound (0.70)",
+   "voice": "calm warm narration (0.83)"
+  },
+  {
+   "t": 25,
+   "music": "electronic beat (0.86)",
+   "effects": "whoosh transition sound (0.64)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 30,
+   "music": "electronic beat (0.76)",
+   "effects": "no sound effects (0.53)",
+   "voice": "calm warm narration (0.97)"
+  },
+  {
+   "t": 35,
+   "music": "electronic beat (0.82)",
+   "effects": "no sound effects (0.65)",
+   "voice": "calm warm narration (0.85)"
+  },
+  {
+   "t": 40,
+   "music": "electronic beat (0.77)",
+   "effects": "whoosh transition sound (0.82)",
+   "voice": "calm warm narration (0.97)"
+  },
+  {
+   "t": 45,
+   "music": "electronic beat (0.86)",
+   "effects": "no sound effects (0.87)",
+   "voice": "calm warm narration (0.96)"
+  },
+  {
+   "t": 50,
+   "music": "electronic beat (0.61)",
+   "effects": "whoosh transition sound (0.63)",
+   "voice": "calm warm narration (0.91)"
+  },
+  {
+   "t": 55,
+   "music": "electronic beat (0.80)",
+   "effects": "whoosh transition sound (0.76)",
+   "voice": "calm warm narration (0.88)"
+  },
+  {
+   "t": 60,
+   "music": "electronic beat (0.46)",
+   "effects": "whoosh transition sound (0.90)",
+   "voice": "calm warm narration (0.92)"
+  },
+  {
+   "t": 65,
+   "music": "electronic beat (0.68)",
+   "effects": "whoosh transition sound (0.88)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 70,
+   "music": "no music (0.46)",
+   "effects": "no sound effects (0.93)",
+   "voice": "calm warm narration (0.82)"
+  },
+  {
+   "t": 75,
+   "music": "electronic beat (0.32)",
+   "effects": "no sound effects (0.51)",
+   "voice": "calm warm narration (0.90)"
+  },
+  {
+   "t": 80,
+   "music": "electronic beat (0.61)",
+   "effects": "whoosh transition sound (0.69)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 85,
+   "music": "electronic beat (0.44)",
+   "effects": "no sound effects (0.60)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 90,
+   "music": "no music (0.71)",
+   "effects": "no sound effects (0.96)",
+   "voice": "calm warm narration (0.96)"
+  },
+  {
+   "t": 95,
+   "music": "no music (0.59)",
+   "effects": "no sound effects (0.80)",
+   "voice": "calm warm narration (0.91)"
+  },
+  {
+   "t": 100,
+   "music": "electronic beat (0.76)",
+   "effects": "whoosh transition sound (0.46)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 105,
+   "music": "electronic beat (0.83)",
+   "effects": "whoosh transition sound (0.62)",
+   "voice": "calm warm narration (0.96)"
+  },
+  {
+   "t": 110,
+   "music": "electronic beat (0.56)",
+   "effects": "whoosh transition sound (0.46)",
+   "voice": "calm warm narration (0.91)"
+  },
+  {
+   "t": 115,
+   "music": "electronic beat (0.43)",
+   "effects": "no sound effects (0.53)",
+   "voice": "calm warm narration (0.97)"
+  }
+ ],
+ "whole_video": {
+  "hook": "The scene opens with a welcoming ghost, setting a mysterious tone that draws viewers in.",
+  "storytelling": "The story unfolds through a series of vignettes, each highlighting different characters and their interactions, building intrigue and emotional engagement.",
+  "animation_style": "2D flat vector animation, creating a clean and simple visual style.",
+  "character_movement": "Characters are mostly static, with subtle movements like changing expressions or slight shifts in posture, enhancing the storytelling.",
+  "camera_language": "The camera remains static, focusing on the characters, which keeps the viewer's attention on the narrative and character development.",
+  "editing_and_transitions": "Hard cuts are used between scenes, providing clear transitions and maintaining a steady pace.",
+  "narration_and_delivery": "The tone is calm and warm, with a steady pace that allows the viewer to absorb the information and emotional content.",
+  "music_and_sfx": "The use of electronic beats and whoosh transition sounds creates a dynamic and engaging rhythm, while piano music adds a calming effect.",
+  "techniques_to_borrow": [
+   "Use of static camera shots to focus on character expressions and interactions.",
+   "Employ hard cuts to transition between scenes, maintaining a clear and steady narrative flow.",
+   "Utilize 2D flat vector animation for a clean and simple visual style.",
+   "Incorporate subtle character movements to enhance storytelling and emotional engagement.",
+   "Employ a calm and warm tone in narration to maintain viewer interest and convey information effectively."
+  ],
+  "uncertain": [
+   "The specific emotional impact of certain sound effects and their contribution to the overall tone and pacing of the video."
+  ]
+ },
+ "whole_seconds": 159.7
+}

@@ -493,6 +493,12 @@ def too_similar(s: dict, brand: str) -> str:
 def _finish(s: dict, brand: str, p: dict, tries: int) -> dict:
     s.update(brand=brand, music=p["format"]["music"], theme=len([x for x in _log() if x["brand"] == brand]) % 5, ingredients={("outline" if k == "outline_id" else k): (v["id"] if isinstance(v, dict) else v) for k, v in p.items() if k != "outline"}, lesson=p["lesson"],
              summary=s.get("plot", ""), sources=[x for x in [p["lesson"]["source"]] if x], writer_tries=tries)
+    try:                      # did the finished script use the shot-level research? measured, recorded with the script
+        from .learning import shots
+        if shots.directions(brand):
+            s["shot_research_check"] = shots.check(brand, s)
+    except Exception:  # noqa: BLE001
+        pass
     return s
 
 

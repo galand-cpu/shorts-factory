@@ -350,6 +350,11 @@ def text(brand: str) -> str:
     if cc:
         out += ("\nREFERENCE LIBRARY - CREATIVE COMMONS VIDEOS IN THIS CHANNEL'S NICHE (studied with permission of their licence; "
                 "techniques only; this channel's own research, no other channel's):\n- " + "\n- ".join(cc) + "\n")
+    try:
+        from . import shots      # shot-level, verified observations only (owner 2027-01-02)
+        out += shots.text(brand, DATA / "shots")
+    except Exception:  # noqa: BLE001 - research is a help; a bad file must never stop a video
+        pass
     return out + ("This channel's own rules, format and audience always come first - use these only where they fit them. "
                   "Use these as techniques for THIS channel's own identity. Several approaches can succeed - pick the one that fits this video's idea, never force one editing style. Never reuse anyone's words, footage, music, characters or voice; "
                   "never repeat a recent video's idea.\n" if out else "")

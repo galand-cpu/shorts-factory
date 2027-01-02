@@ -1,0 +1,419 @@
+{
+ "channel": "acorn",
+ "file": "The Parrot - Toyor Baby English.webm",
+ "commons_page": "https://commons.wikimedia.org/wiki/File:The_Parrot_-_Toyor_Baby_English.webm",
+ "licence": "CC BY 3.0",
+ "creator": "Toyor Baby English",
+ "origin": "licence-reviewed import of Toyor Baby English's upload",
+ "commons_plays_12_months": 5818,
+ "analysed_seconds": 120.0,
+ "youtube_performance": "NOT VERIFIED (no research YouTube key)",
+ "cuts_found": 25,
+ "shots": [
+  {
+   "shot": 0,
+   "start": 0.0,
+   "end": 8.0,
+   "cut_at_start": true,
+   "seconds_to_answer": 74.2,
+   "seen": {
+    "what_happens": "The video transitions from a close-up of abstract shapes to a colorful logo featuring a baby and musical notes, indicating the start of a children's show.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "No characters or movement are present in the images.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text 'Baby' and 'My Beautiful World' are visible in the logo.",
+    "colour_and_light": "Bright yellow background with colorful elements, creating a vibrant and engaging atmosphere.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The bright colors and playful design are likely to capture the attention of a young audience."
+   }
+  },
+  {
+   "shot": 1,
+   "start": 8.0,
+   "end": 14.9,
+   "cut_at_start": true,
+   "seconds_to_answer": 80.2,
+   "seen": {
+    "what_happens": "The scene transitions from a clear blue sky to a lush green forest with a parrot appearing in the foreground.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves into the scene, likely lip-syncing to the word 'parrot' as it appears on screen.",
+    "camera": "The shot size is medium, and the camera remains static, focusing on the parrot as it enters the frame.",
+    "on_screen_text": "The word 'parrot' appears on screen.",
+    "colour_and_light": "Bright and vibrant colors, with a clear blue sky and lush green forest.",
+    "transition_in": "Hard cut from image 1 to image 2.",
+    "why_it_holds_attention": "The introduction of the parrot and the word 'parrot' creates curiosity and engagement."
+   }
+  },
+  {
+   "shot": 2,
+   "start": 14.9,
+   "end": 18.8,
+   "cut_at_start": true,
+   "seconds_to_answer": 68.3,
+   "seen": {
+    "what_happens": "The parrot is initially standing still, then it starts walking and then it stops and looks around.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves from standing still to walking and then stopping to look around.",
+    "camera": "Close-up, static",
+    "on_screen_text": "parrot parrot",
+    "colour_and_light": "Bright, cartoonish colors, well-lit",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The parrot's actions and the simple, engaging animation style."
+   }
+  },
+  {
+   "shot": 3,
+   "start": 18.8,
+   "end": 21.9,
+   "cut_at_start": true,
+   "seconds_to_answer": 78.3,
+   "seen": {
+    "what_happens": "The parrot is shown hanging upside down from a tree branch in Images 2 and 3, and then right side up in Image 4.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves from hanging upside down to right side up while maintaining its position on the branch.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The word 'parrot' is visible in Image 2 and 3, and 'p p parrot' appears in Image 4.",
+    "colour_and_light": "Bright and vibrant colors, typical of children's animation, with soft lighting.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The parrot's changing orientation and the text appearing on screen."
+   }
+  },
+  {
+   "shot": 4,
+   "start": 26.2,
+   "end": 31.0,
+   "cut_at_start": true,
+   "seconds_to_answer": 79.0,
+   "seen": {
+    "raw": "```json\n{\n  \"what_happens\": \"A blue parrot is shown enjoying the good weather and feeling glad that he is beautiful. The parrot's expression changes from content to slightly surprised or thoughtful.\",\n  \"style\": \"2D flat vector animation\",\n  \"characters_and_movement\": \"The parrot moves from hanging on a branch to standing on the ground, and his facial expressions change slightly.\",\n  \"camera\": \"Close-up, static\",\n  \"on_screen_text\": \"enjoying the good weather\", \"\\n& glad that he's beautiful\", \"\\nonce upon a time the parrot\",\n  \"colour_and_light\": \"Bright, vibrant colors with a clear, sunny atmosphere\",\n  \"transition_in\": \"Hard cut\",\n  \"why_it_holds_attention\": \"The changing expressions and the text providing context and narrative\"\n}\n```"
+   }
+  },
+  {
+   "shot": 5,
+   "start": 34.1,
+   "end": 35.9,
+   "cut_at_start": true,
+   "seconds_to_answer": 77.2,
+   "seen": {
+    "what_happens": "The parrot, initially perched on a branch, shifts its position slightly, leaning back and closing its eyes, appearing to enjoy the good weather.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves by shifting its position and closing its eyes, indicating relaxation and enjoyment.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text 'enjoying the good weather' is visible in yellow at the bottom of the screen.",
+    "colour_and_light": "Bright and vibrant colors, with a clear blue sky and lush green foliage, suggesting a sunny day.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The parrot's relaxed posture and the serene environment create a calming and engaging scene."
+   }
+  },
+  {
+   "shot": 6,
+   "start": 37.9,
+   "end": 41.7,
+   "cut_at_start": true,
+   "seconds_to_answer": 81.7,
+   "seen": {
+    "what_happens": "The parrot is shown in three different frames, starting with it perched on a branch, then standing on the ground, and finally looking directly at the camera with a cheerful expression.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves from perched on a branch to standing on the ground and then turns its head to face the camera, displaying a cheerful expression.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text 'his feather has many colors' appears in images 2 and 3, and 'and whoever meets him says' in image 4.",
+    "colour_and_light": "Bright and vibrant colors, typical of animated children's content, with a well-lit scene.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The cheerful parrot and the playful text captions engage the viewer."
+   }
+  },
+  {
+   "shot": 7,
+   "start": 46.2,
+   "end": 48.0,
+   "cut_at_start": true,
+   "seconds_to_answer": 69.2,
+   "seen": {
+    "what_happens": "The parrot remains on the branch, and the text 'parrot parrot' appears and disappears in the bottom left corner.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot remains stationary, with no visible movement.",
+    "camera": "Close-up, static",
+    "on_screen_text": "parrot parrot",
+    "colour_and_light": "Bright, cartoonish colors with a clear blue sky and green foliage in the background.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The simple animation and the repetitive text create a playful and engaging visual."
+   }
+  },
+  {
+   "shot": 8,
+   "start": 51.0,
+   "end": 54.1,
+   "cut_at_start": true,
+   "seconds_to_answer": 72.1,
+   "seen": {
+    "what_happens": "The parrot, initially perched on a branch, takes flight, spreading its wings wide in the third frame.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves from a stationary position to flying, with its wings extended in the third frame.",
+    "camera": "Close-up, static",
+    "on_screen_text": "parrot parrot, p p parrot",
+    "colour_and_light": "Bright, cartoonish colors with a soft, natural light",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The transition from a still image to the parrot's flight creates a dynamic shift in the scene."
+   }
+  },
+  {
+   "shot": 9,
+   "start": 55.9,
+   "end": 64.7,
+   "cut_at_start": true,
+   "seconds_to_answer": 89.4,
+   "seen": {
+    "what_happens": "The scene shows a parrot and a pink monkey in a jungle setting. The parrot, initially seen alone in image 1, is now accompanied by the monkey in image 2. By image 4, the parrot appears more animated and is shown with a surprised expression.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves from being alone to interacting with the monkey, showing various expressions and gestures. The monkey appears to be speaking or reacting to the parrot.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text visible in image 3 and 4 reads 'the parrot kept repeating' and 'the parrot repeated it', respectively.",
+    "colour_and_light": "Bright, vibrant colors with a cartoonish style, typical of children's animation. The lighting is even and bright, suggesting a sunny day in the jungle.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The expressions and interactions between the characters are engaging and dynamic."
+   }
+  },
+  {
+   "shot": 10,
+   "start": 65.9,
+   "end": 67.2,
+   "cut_at_start": true,
+   "seconds_to_answer": 79.6,
+   "seen": {
+    "what_happens": "The parrot repeats the word 'hello' in image 2, then says a string of expletives in image 4, while a lioness passes by in image 3.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot's beak moves as it speaks, and the lioness appears in the background in image 3.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The parrot repeats 'hello' and 'a lioness was passing by' in the text.",
+    "colour_and_light": "Bright, cartoonish colors with a clear, well-lit environment.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The parrot's exaggerated expressions and the sudden appearance of the lioness create a humorous and unexpected twist."
+   }
+  },
+  {
+   "shot": 11,
+   "start": 72.1,
+   "end": 74.2,
+   "cut_at_start": true,
+   "seconds_to_answer": 80.2,
+   "seen": {
+    "what_happens": "The image sequence shows a bear character expressing anger and frustration, with the text indicating he got angry when he heard something and then threatened the parrot.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The bear character is the main focus, with his facial expressions changing from anger to a more intense expression of frustration and threat.",
+    "camera": "Close-up, static",
+    "on_screen_text": "Text indicating the bear's reaction and threat to the parrot.",
+    "colour_and_light": "Vibrant colors, with a red and orange background, suggesting a dramatic or intense scene.",
+    "transition_in": "Hard cut from the previous scene.",
+    "why_it_holds_attention": "The bear's exaggerated facial expressions and the text indicating his emotional state create a sense of anticipation and drama."
+   }
+  },
+  {
+   "shot": 12,
+   "start": 75.8,
+   "end": 78.7,
+   "cut_at_start": true,
+   "seconds_to_answer": 86.6,
+   "seen": {
+    "what_happens": "The lion character, previously shown in a threatening stance, now appears to be thinking or reacting to something, as indicated by his changing facial expressions and the text suggesting a dialogue or internal monologue.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The lion character's facial expressions change from a menacing glare to a more contemplative or surprised look, indicating a shift in his emotional state or reaction.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text changes from 'he threatened the parrot & said' to 'respect yourself, never say that' and finally to 'parrot parrot', suggesting dialogue or internal thoughts.",
+    "colour_and_light": "Bright, cartoonish colors with a clear blue sky background, indicating a daytime setting.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The changing facial expressions and text provide a narrative progression, keeping the viewer engaged."
+   }
+  },
+  {
+   "shot": 13,
+   "start": 88.6,
+   "end": 98.5,
+   "cut_at_start": false,
+   "seconds_to_answer": 79.2,
+   "seen": {
+    "what_happens": "The scene transitions from a lion to a parrot, then to a turtle and parrot together, with the parrot speaking and the turtle gesturing.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The parrot moves from a static pose to speaking, while the turtle gestures with its arms as it speaks.",
+    "camera": "Close-up, static",
+    "on_screen_text": "Subtitles appear with phrases like 'don't copy the words of others', 'let your beauty be from your heart', and 'If you want people to love you'.",
+    "colour_and_light": "Bright, vibrant colors with a clear, sunny atmosphere.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The colorful animation and the engaging dialogue."
+   }
+  }
+ ],
+ "narration_measured": {
+  "language": "en",
+  "words": 6,
+  "first_word_s": 3.12,
+  "words_per_minute": 96,
+  "pauses_0_3s_plus": 0,
+  "speech_share": 0.03
+ },
+ "transcript_timed": "[3.1]The Baby English, my beautiful world!",
+ "sound_estimates": [
+  {
+   "t": 0,
+   "music": "upbeat cheerful music (0.36)",
+   "effects": "cartoon sound effects (0.99)",
+   "voice": "excited energetic voice (0.92)"
+  },
+  {
+   "t": 5,
+   "music": "no music (0.48)",
+   "effects": "whoosh transition sound (0.77)",
+   "voice": "calm warm narration (0.76)"
+  },
+  {
+   "t": 10,
+   "music": "upbeat cheerful music (0.92)",
+   "effects": "cartoon sound effects (0.75)",
+   "voice": "excited energetic voice (0.70)"
+  },
+  {
+   "t": 15,
+   "music": "upbeat cheerful music (0.54)",
+   "effects": "cartoon sound effects (0.91)",
+   "voice": "excited energetic voice (0.62)"
+  },
+  {
+   "t": 20,
+   "music": "no music (0.72)",
+   "effects": "cartoon sound effects (0.76)",
+   "voice": "excited energetic voice (0.62)"
+  },
+  {
+   "t": 25,
+   "music": "no music (0.79)",
+   "effects": "no sound effects (0.58)",
+   "voice": "singing voice (0.42)"
+  },
+  {
+   "t": 30,
+   "music": "no music (0.76)",
+   "effects": "cartoon sound effects (0.73)",
+   "voice": "excited energetic voice (0.54)"
+  },
+  {
+   "t": 35,
+   "music": "no music (0.79)",
+   "effects": "cartoon sound effects (0.58)",
+   "voice": "excited energetic voice (0.64)"
+  },
+  {
+   "t": 40,
+   "music": "no music (0.79)",
+   "effects": "no sound effects (0.78)",
+   "voice": "excited energetic voice (0.50)"
+  },
+  {
+   "t": 45,
+   "music": "upbeat cheerful music (0.76)",
+   "effects": "cartoon sound effects (0.85)",
+   "voice": "excited energetic voice (0.67)"
+  },
+  {
+   "t": 50,
+   "music": "no music (0.70)",
+   "effects": "cartoon sound effects (0.79)",
+   "voice": "singing voice (0.59)"
+  },
+  {
+   "t": 55,
+   "music": "no music (0.69)",
+   "effects": "cartoon sound effects (0.63)",
+   "voice": "excited energetic voice (0.38)"
+  },
+  {
+   "t": 60,
+   "music": "no music (0.64)",
+   "effects": "cartoon sound effects (0.81)",
+   "voice": "excited energetic voice (0.54)"
+  },
+  {
+   "t": 65,
+   "music": "no music (0.75)",
+   "effects": "cartoon sound effects (0.87)",
+   "voice": "excited energetic voice (0.46)"
+  },
+  {
+   "t": 70,
+   "music": "no music (0.81)",
+   "effects": "no sound effects (0.56)",
+   "voice": "singing voice (0.50)"
+  },
+  {
+   "t": 75,
+   "music": "no music (0.81)",
+   "effects": "cartoon sound effects (0.52)",
+   "voice": "excited energetic voice (0.82)"
+  },
+  {
+   "t": 80,
+   "music": "upbeat cheerful music (0.73)",
+   "effects": "cartoon sound effects (0.90)",
+   "voice": "excited energetic voice (0.73)"
+  },
+  {
+   "t": 85,
+   "music": "no music (0.63)",
+   "effects": "cartoon sound effects (0.73)",
+   "voice": "singing voice (0.47)"
+  },
+  {
+   "t": 90,
+   "music": "no music (0.67)",
+   "effects": "no sound effects (0.79)",
+   "voice": "singing voice (0.59)"
+  },
+  {
+   "t": 95,
+   "music": "no music (0.81)",
+   "effects": "no sound effects (0.50)",
+   "voice": "excited energetic voice (0.76)"
+  },
+  {
+   "t": 100,
+   "music": "no music (0.57)",
+   "effects": "no sound effects (0.48)",
+   "voice": "singing voice (0.47)"
+  },
+  {
+   "t": 105,
+   "music": "upbeat cheerful music (0.41)",
+   "effects": "cartoon sound effects (0.88)",
+   "voice": "excited energetic voice (0.89)"
+  },
+  {
+   "t": 110,
+   "music": "electronic beat (0.97)",
+   "effects": "whoosh transition sound (0.78)",
+   "voice": "singing voice (0.75)"
+  },
+  {
+   "t": 115,
+   "music": "electronic beat (0.55)",
+   "effects": "cartoon sound effects (0.63)",
+   "voice": "singing voice (0.66)"
+  }
+ ],
+ "whole_video": {
+  "hook": "[WORDS 3.2 s], The Baby English, my beautiful world! - Engages with a catchy title and vibrant animation.",
+  "storytelling": "[NARRATION], [SOUND 10 s] - Uses a simple, engaging narrative with upbeat music and sound effects to maintain attention.",
+  "animation_style": "[style 2D flat vector animation] - Utilizes bright, flat animation to create a playful and child-friendly atmosphere.",
+  "character_movement": "[characters_and_movement] - Characters move in simple, expressive ways to convey emotion and action, maintaining a focus on the parrot.",
+  "camera_language": "[camera] - Camera remains static, focusing on the characters to keep the viewer engaged with the story.",
+  "editing_and_transitions": "[transition_in] - Hard cuts are used to transition between scenes, ensuring a fast-paced and dynamic viewing experience.",
+  "narration_and_delivery": "[speech_share] - The narration is delivered with a light, energetic tone that matches the upbeat music and sound effects.",
+  "music_and_sfx": "[music] - Upbeat music and cartoon sound effects are used to enhance the lively and engaging tone of the video.",
+  "techniques_to_borrow": [
+   "Start with a vibrant and engaging logo to capture attention.",
+   "Use simple yet expressive character movements to tell the story.",
+   "Maintain a static camera to focus on the characters and their actions.",
+   "Employ hard cuts for dynamic transitions between scenes.",
+   "Combine upbeat music and sound effects to create an engaging and lively atmosphere."
+  ],
+  "uncertain": "[SOUND] - The specific emotional impact of the sound effects and their contribution to the overall tone are not measured."
+ },
+ "whole_seconds": 138.4
+}

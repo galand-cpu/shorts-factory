@@ -1,0 +1,428 @@
+{
+ "channel": "cpf",
+ "file": "Plastic Injection Molding.webm",
+ "commons_page": "https://commons.wikimedia.org/wiki/File:Plastic_Injection_Molding.webm",
+ "licence": "CC BY 3.0",
+ "creator": "engineerguy",
+ "origin": "attributed to the named creator (engineerguy), source linked",
+ "commons_plays_12_months": 369364,
+ "analysed_seconds": 120.0,
+ "youtube_performance": "NOT VERIFIED (no research YouTube key)",
+ "cuts_found": 1,
+ "shots": [
+  {
+   "shot": 0,
+   "start": 0.0,
+   "end": 8.0,
+   "cut_at_start": true,
+   "seconds_to_answer": 70.1,
+   "seen": {
+    "what_happens": "The scene remains static with the same man and objects, but a name and affiliation text appear in image 3.",
+    "style": "live-action footage",
+    "characters_and_movement": "The man remains seated and stationary throughout the sequence.",
+    "camera": "static, medium shot",
+    "on_screen_text": "The text 'Bill Hammack University of Illinois' appears in image 3.",
+    "colour_and_light": "The lighting is consistent and neutral, with a black background and colorful objects in the foreground.",
+    "transition_in": "hard cut",
+    "why_it_holds_attention": "The appearance of the text adds a new element of information to the scene."
+   }
+  },
+  {
+   "shot": 1,
+   "start": 8.0,
+   "end": 15.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 75.6,
+   "seen": {
+    "what_happens": "The scene transitions from a display of toys and a CD player to a man sitting at a table with various objects, including the same toys and CD player.",
+    "style": "live-action footage",
+    "characters_and_movement": "The man is sitting and appears to be speaking or gesturing with his hands, while the toys and CD player remain stationary.",
+    "camera": "medium shot, static",
+    "on_screen_text": "none",
+    "colour_and_light": "dark background with a mix of bright and muted colors from the objects and the man's shirt",
+    "transition_in": "hard cut",
+    "why_it_holds_attention": "The change from a static display of objects to a person interacting with them creates a narrative shift, drawing the viewer's attention to the man's actions."
+   }
+  },
+  {
+   "shot": 2,
+   "start": 15.9,
+   "end": 23.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 86.0,
+   "seen": {
+    "what_happens": "The scene transitions from a man sitting at a table with various objects to a drawing of a pool hall, then to a close-up of an elephant statue.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The man remains seated and gesturing, while the scene transitions to a static drawing and then to a close-up of the elephant statue.",
+    "camera": "The camera starts with a medium shot of the man, transitions to a wide shot of the drawing, and ends with a close-up of the elephant statue.",
+    "on_screen_text": "None",
+    "colour_and_light": "The first image has a dark background with muted colors, the second image is a monochromatic drawing, and the third image is a close-up with a black background and a focus on the elephant's texture.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The transition from a real-life scene to a drawing and then to a close-up of a statue creates a visual contrast and draws attention to the objects being presented."
+   }
+  },
+  {
+   "shot": 3,
+   "start": 23.9,
+   "end": 31.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 82.5,
+   "seen": {
+    "what_happens": "The scene transitions from a close-up of a toy elephant to a medium shot of a man sitting at a table with various objects, including the toy elephant, a green chair, and other items.",
+    "style": "live-action footage",
+    "characters_and_movement": "The man is sitting and appears to be speaking, with slight hand movements. The toy elephant remains stationary.",
+    "camera": "The shot size changes from a close-up to a medium shot, with the camera remaining static.",
+    "on_screen_text": "The text \"$3 million in 2015 dollars\" is visible in image 3.",
+    "colour_and_light": "The lighting is even and neutral, with a dark background to highlight the objects on the table.",
+    "transition_in": "hard cut",
+    "why_it_holds_attention": "The transition from a close-up of a toy to a medium shot of a man discussing the toy creates curiosity about the context and the man's commentary."
+   }
+  },
+  {
+   "shot": 4,
+   "start": 31.9,
+   "end": 39.8,
+   "cut_at_start": false,
+   "seconds_to_answer": 90.5,
+   "seen": {
+    "what_happens": "The video shows a man sitting at a table with various objects, including a green plastic chair, a sword, and a toy figure. The scene transitions to a close-up of a medal with a man's profile, and then back to the man at the table, now holding an orange object.",
+    "style": "live-action footage",
+    "characters_and_movement": "The man is the main character, and he is seen sitting and then holding an orange object. The objects on the table and the medal remain static.",
+    "camera": "The camera starts with a medium shot of the man at the table, transitions to a close-up of the medal, and then returns to a medium shot of the man at the table.",
+    "on_screen_text": "The text on the medal reads 'The John Wesley Hyatt Award for the Advancement of Plastics'.",
+    "colour_and_light": "The scene has a neutral color palette with black backgrounds and natural lighting.",
+    "transition_in": "hard cut",
+    "why_it_holds_attention": "The transition to the close-up of the medal and the man's interaction with the orange object create interest."
+   }
+  },
+  {
+   "shot": 5,
+   "start": 39.8,
+   "end": 47.8,
+   "cut_at_start": false,
+   "seconds_to_answer": 80.6,
+   "seen": {
+    "what_happens": "The scene transitions from a close-up of a patent document to a medium shot of a man speaking at a table with various objects.",
+    "style": "live-action footage",
+    "characters_and_movement": "The man is seated at a table and gestures with his hands as he speaks, indicating a presentation or explanation.",
+    "camera": "The camera transitions from a close-up to a medium shot, focusing on the man and the objects on the table.",
+    "on_screen_text": "United States Patent Office text and patent details are visible in image 1, while text and objects are visible in images 2-4.",
+    "colour_and_light": "The lighting is even and bright, highlighting the man and the objects on the table against a dark background.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The man's gestures and the variety of objects on the table suggest an engaging explanation or demonstration."
+   }
+  },
+  {
+   "shot": 6,
+   "start": 47.8,
+   "end": 55.8,
+   "cut_at_start": true,
+   "seconds_to_answer": 83.0,
+   "seen": {
+    "what_happens": "The man continues his explanation, and the scene transitions from a live-action shot to a 3D animation of a scientific experiment.",
+    "style": "3D CGI",
+    "characters_and_movement": "The man gestures with his hands as he speaks, and the scene transitions to a 3D model of a scientific experiment with a syringe and a chamber.",
+    "camera": "The camera remains static, focusing on the man in the first image and then switching to a 3D model in the subsequent images.",
+    "on_screen_text": "None",
+    "colour_and_light": "The first image has a dark background with a mix of colors from the objects on the table, while the 3D animation has a neutral gray background.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The transition from a real-life demonstration to a 3D animation of a scientific concept captures the viewer's interest by bridging the gap between theory and practice."
+   }
+  },
+  {
+   "shot": 7,
+   "start": 55.8,
+   "end": 63.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 81.4,
+   "seen": {
+    "what_happens": "The scene transitions from a man speaking in a studio setting to a 3D animation of a machine, with the text 'mold' and 'injection unit' appearing on screen.",
+    "style": "3D CGI",
+    "characters_and_movement": "The man in image 1 is stationary, speaking. In images 2-4, the 3D machine model rotates slightly to showcase different angles.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The words 'mold' and 'injection unit' appear on the 3D model.",
+    "colour_and_light": "Bright, clean, and technical, with a focus on the machine's components.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The transition from a real-world setting to a detailed 3D model captures the viewer's attention by shifting focus to a technical subject."
+   }
+  },
+  {
+   "shot": 8,
+   "start": 63.9,
+   "end": 71.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 79.4,
+   "seen": {
+    "what_happens": "The video shows a plastic injection molding process. In image 2, the hopper is shown feeding plastic pellets into the injection unit. By image 4, the screw inside the injection unit is shown, indicating the pellets are being pushed forward.",
+    "style": "3D CGI",
+    "characters_and_movement": "The plastic pellets move from the hopper into the injection unit, and the screw inside the injection unit rotates to push the pellets forward.",
+    "camera": "Static shot, focusing on the injection unit and the process within it.",
+    "on_screen_text": "hopper, plastic pellets, screw",
+    "colour_and_light": "Bright, clean, and technical, typical of 3D CGI visualizations.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The clear progression of the plastic injection molding process is easy to follow and visually engaging."
+   }
+  },
+  {
+   "shot": 9,
+   "start": 71.9,
+   "end": 79.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 78.4,
+   "seen": {
+    "what_happens": "The scene transitions from a screw being inserted into a tube in Image 1 to heater bands being added around the tube in Image 4.",
+    "style": "3D CGI",
+    "characters_and_movement": "The screw and heater bands are static objects in the scene, with no movement.",
+    "camera": "The camera remains static, focusing on the tube and its components from a consistent angle.",
+    "on_screen_text": "The words 'screw' and 'heater bands' are visible in Image 3 and Image 4, respectively.",
+    "colour_and_light": "The scene has a neutral color palette with soft lighting, typical of 3D renderings.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The transition from the screw to the heater bands provides a clear progression in the manufacturing process."
+   }
+  },
+  {
+   "shot": 10,
+   "start": 79.9,
+   "end": 87.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 82.7,
+   "seen": {
+    "what_happens": "The video shows a 3D CGI model of a machine, likely a manufacturing or processing device. From image 2 to image 4, the text 'molten' appears inside the yellow cylinder, indicating a change in the state or material being processed.",
+    "style": "3D CGI",
+    "characters_and_movement": "The machine remains static throughout the sequence, with no movement or changes in its components.",
+    "camera": "The camera remains static, focusing on the machine from a consistent angle and distance.",
+    "on_screen_text": "The word 'molten' appears in image 3.",
+    "colour_and_light": "The scene is brightly lit with a neutral palette, emphasizing the machine and its components.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The appearance of the word 'molten' adds a dynamic element to the otherwise static scene, drawing attention to the process being depicted."
+   }
+  },
+  {
+   "shot": 11,
+   "start": 87.9,
+   "end": 96.0,
+   "cut_at_start": false,
+   "seconds_to_answer": 85.3,
+   "seen": {
+    "what_happens": "The video shows a close-up of a mechanical device, likely a part of a machine or engine, with a focus on a cavity. The cavity is highlighted in the third image with a label 'cavity image', indicating a specific area of interest. The device appears to be in a stationary position throughout the sequence.",
+    "style": "3D CGI",
+    "characters_and_movement": "The mechanical device remains stationary throughout the sequence. There is no movement or action from any characters.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text 'cavity image' appears in the third image, pointing to the highlighted area.",
+    "colour_and_light": "The palette is primarily composed of neutral tones with some colored highlights, and the lighting is even and clear, typical of 3D CGI renderings.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The use of a label to draw attention to a specific part of the device."
+   }
+  },
+  {
+   "shot": 12,
+   "start": 96.0,
+   "end": 104.0,
+   "cut_at_start": false,
+   "seconds_to_answer": 68.8,
+   "seen": {
+    "what_happens": "The cavity image is compressed and then expanded in a series of frames, demonstrating a mechanical process.",
+    "style": "3D CGI",
+    "characters_and_movement": "The cavity image is the only object moving, compressing and then expanding.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text 'cavity image' is visible in image 1 and 2.",
+    "colour_and_light": "Neutral, with a focus on the mechanical components.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The mechanical process and the changing shape of the cavity image."
+   }
+  },
+  {
+   "shot": 13,
+   "start": 104.0,
+   "end": 112.0,
+   "cut_at_start": false,
+   "seconds_to_answer": 74.6,
+   "seen": {
+    "what_happens": "The video transitions from a close-up of a mechanical device to a series of frames showing plastic pellets in different colors, highlighting the material's properties and variety.",
+    "style": "3D CGI",
+    "characters_and_movement": "The mechanical device remains static, while the plastic pellets are shown in static frames, emphasizing their color and texture.",
+    "camera": "Close-up, static",
+    "on_screen_text": "plastic pellets",
+    "colour_and_light": "Neutral tones with a focus on the vibrant colors of the plastic pellets, well-lit to highlight details.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The transition from a complex mechanical device to the simple yet visually striking plastic pellets creates contrast and draws attention to the material's characteristics."
+   }
+  }
+ ],
+ "narration_measured": {
+  "language": "en",
+  "words": 327,
+  "first_word_s": 0.4,
+  "words_per_minute": 164,
+  "pauses_0_3s_plus": 36,
+  "speech_share": 0.83
+ },
+ "transcript_timed": "[0.4]Injection molding is the most common method for [3.0]mass manufacturing plastic products. Examples include chairs, toys, [7.9]cases for consumer electronics, disposable cutlery, and my [11.6]favorite, Lego bricks. Injection molding was invented to [15.1]solve a problem for billiards. In the 19th [18.1]century, billiard balls were composed of ivory harvested [20.7]from the tusks of African elephants. This devastated [23.8]the elephant population, so a billiards manufacturer offered [27.3]a $10 ,000 prize for a replacement for [30.6]ivory. And this spurred John Wesley Hyatt to [33.9]develop one of the first plastics, celluloid, to [36.3]create billiard balls. He patented an apparatus for [39.8]molding products from celluloid. This apparatus was the [43.2]birth of plastic injection molding. In principle, injection [46.9]molding is simple. Melt plastic, inject it into [49.8]a mold, let it cool, and then out [52.3]pops a plastic product. In reality, injection molding [56.0]is an intricate and complex process. An injection [59.1]molding machine has three main parts, the injection [62.4]unit, the mold, and the clamp. Plastic pellets [66.3]in the hopper feed into the barrel of [68.3]the injection unit. Inside the barrel, a screw [71.0]transports the pellets forward. Heater bands wrapped around [74.5]the barrel warm up the plastic pellets. As [77.2]the pellets are moved forward by the screw, [79.3]they gradually melt and are entirely molten by [81.9]the time they reach the front of the [83.2]barrel. Once enough molten plastic is in front [86.0]of the screw, it rams forward like the [88.1]plunger of a syringe. In a manner of [90.6]seconds, the screw injects the molten plastic into [93.3]the empty part of the mold called the [95.3]cavity image. The plastic solidifies in under a [98.3]minute. The mold opens and the part is [100.5]ejected. The mold then closes and the process [103.5]repeats. All injection molded objects start with these [107.1]plastic pellets, which are a few millimeters in [109.7]diameter. They can be mixed with small amounts [111.9]of pigment called colorant, or with up to [114.3]15 % recycled material then fed into the [117.1]injection molding machine. Before the mid -",
+ "sound_estimates": [
+  {
+   "t": 0,
+   "music": "electronic beat (0.36)",
+   "effects": "whoosh transition sound (0.77)",
+   "voice": "calm warm narration (1.00)"
+  },
+  {
+   "t": 5,
+   "music": "upbeat cheerful music (0.28)",
+   "effects": "whoosh transition sound (0.93)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 10,
+   "music": "upbeat cheerful music (0.34)",
+   "effects": "whoosh transition sound (0.64)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 15,
+   "music": "upbeat cheerful music (0.33)",
+   "effects": "whoosh transition sound (0.86)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 20,
+   "music": "upbeat cheerful music (0.29)",
+   "effects": "whoosh transition sound (0.64)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 25,
+   "music": "no music (0.31)",
+   "effects": "whoosh transition sound (0.64)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 30,
+   "music": "no music (0.48)",
+   "effects": "whoosh transition sound (0.77)",
+   "voice": "calm warm narration (0.97)"
+  },
+  {
+   "t": 35,
+   "music": "calm gentle music (0.38)",
+   "effects": "whoosh transition sound (0.83)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 40,
+   "music": "piano music (0.24)",
+   "effects": "whoosh transition sound (0.88)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 45,
+   "music": "upbeat cheerful music (0.55)",
+   "effects": "whoosh transition sound (0.74)",
+   "voice": "calm warm narration (1.00)"
+  },
+  {
+   "t": 50,
+   "music": "electronic beat (0.23)",
+   "effects": "whoosh transition sound (0.94)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 55,
+   "music": "no music (0.31)",
+   "effects": "whoosh transition sound (0.72)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 60,
+   "music": "upbeat cheerful music (0.34)",
+   "effects": "whoosh transition sound (0.93)",
+   "voice": "calm warm narration (1.00)"
+  },
+  {
+   "t": 65,
+   "music": "no music (0.45)",
+   "effects": "whoosh transition sound (0.63)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 70,
+   "music": "no music (0.37)",
+   "effects": "whoosh transition sound (0.75)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 75,
+   "music": "electronic beat (0.30)",
+   "effects": "whoosh transition sound (0.80)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 80,
+   "music": "electronic beat (0.65)",
+   "effects": "whoosh transition sound (0.62)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 85,
+   "music": "no music (0.31)",
+   "effects": "whoosh transition sound (0.85)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 90,
+   "music": "upbeat cheerful music (0.41)",
+   "effects": "whoosh transition sound (0.57)",
+   "voice": "calm warm narration (1.00)"
+  },
+  {
+   "t": 95,
+   "music": "electronic beat (0.31)",
+   "effects": "whoosh transition sound (0.88)",
+   "voice": "calm warm narration (1.00)"
+  },
+  {
+   "t": 100,
+   "music": "upbeat cheerful music (0.35)",
+   "effects": "whoosh transition sound (0.85)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 105,
+   "music": "no music (0.69)",
+   "effects": "no sound effects (0.47)",
+   "voice": "calm warm narration (0.98)"
+  },
+  {
+   "t": 110,
+   "music": "electronic beat (0.48)",
+   "effects": "whoosh transition sound (0.50)",
+   "voice": "calm warm narration (0.99)"
+  },
+  {
+   "t": 115,
+   "music": "calm gentle music (0.46)",
+   "effects": "whoosh transition sound (0.64)",
+   "voice": "calm warm narration (0.98)"
+  }
+ ],
+ "whole_video": {
+  "hook": "The scene remains static with the same man and objects, but a name and affiliation text appear in image 3, adding a new element of information to the scene.",
+  "storytelling": "The scene transitions from a static display of objects to a person speaking, then to a drawing and a close-up of an elephant statue, and finally back to the man at the table with various objects.",
+  "animation_style": "The animation style shifts from live-action footage to 2D flat vector animation and then to 3D CGI.",
+  "character_movement": "The man remains seated and stationary throughout the sequence, with slight hand movements.",
+  "camera_language": "The camera remains static, focusing on the man and the objects on the table, with occasional close-ups and wide shots.",
+  "editing_and_transitions": "The rhythm is steady with hard cuts between different types of content, maintaining a consistent pace.",
+  "narration_and_delivery": "The tone is calm and warm, with a steady pace and no significant emotional shifts.",
+  "music_and_sfx": "The music and sound effects are varied, including electronic beats, upbeat cheerful music, and whoosh transition sounds, enhancing the visual transitions.",
+  "techniques_to_borrow": [
+   "Use hard cuts to transition between different types of content.",
+   "Incorporate text overlays to provide additional information.",
+   "Vary the animation style to keep the audience engaged.",
+   "Maintain a consistent camera angle and focus on the main subject.",
+   "Use sound effects and music to enhance transitions and emphasize key points."
+  ],
+  "uncertain": [
+   "The exact emotional tone of the narration, as it is described as 'calm and warm' but not explicitly detailed in the sound data."
+  ]
+ },
+ "whole_seconds": 165.1
+}
