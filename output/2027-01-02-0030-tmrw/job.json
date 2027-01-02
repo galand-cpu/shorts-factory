@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-02-0030-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "A0AC35",
+  "created": "2027-01-02T00:30:49",
+  "given_script": true,
+  "ideaId": "story-how-quiet-supersonic-jets-will-halve-your-flight-time",
+  "updated": "2027-01-02T00:48:58",
+  "title": "How Quiet Supersonic Jets Will Halve YOUR Flight Time",
+  "summary": "",
+  "sources": [],
+  "slug": "how-quiet-supersonic-jets-will-halve-your-flight-time",
+  "voice_engine": "qwen:tmrw_narr_a",
+  "shots": 11,
+  "shot_change": 20.0,
+  "kind": "explain",
+  "form": "short",
+  "plot": "quiet-supersonic-flight",
+  "duration_s": 65.4,
+  "lufs": -14.0,
+  "av": {
+    "overall": 10.0,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 9.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "-XFA4sceKOc",
+  "youtube_url": "https://youtube.com/shorts/-XFA4sceKOc",
+  "privacy": "private",
+  "publish_at": "2027-01-02T16:00:00Z",
+  "media_run": "53254049169"
+}

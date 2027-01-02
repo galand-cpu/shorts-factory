@@ -5709,34 +5709,32 @@
 ]
 },
 {
-"brand": "lab",
-"slug": "the-brain-trick-that-makes-you-buy-useless-stuff",
+"brand": "tmrw",
+"slug": "how-quiet-supersonic-jets-will-halve-your-flight-time",
 "cam": [
-"crash",
+"crane_down",
+"truck",
+"crane_up",
 "truck",
 "zoom_in",
 "truck",
-"zoom_in",
-"truck",
-"zoom_in",
-"truck",
+"crane_up",
 "zoom_in",
 "truck",
 "pull_reveal",
 "dolly_out"
 ],
 "tr": [
-"iris",
-"whip",
-"iris",
-"whip",
-"iris",
-"flash",
-"iris",
-"whip",
-"iris",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
+"zoom",
+"wipe",
 "dissolve",
-"iris"
+"zoom"
 ]
 }
 ]
