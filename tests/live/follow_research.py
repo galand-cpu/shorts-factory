@@ -3,8 +3,10 @@ Writes one Short per explainer channel with the free AI (Groq, then OpenRouter o
 stay for production), checks each against the targets, and saves everything to follow-out/. Nothing is rendered,
 voiced, uploaded or committed."""
 import json
+import os
 import sys
 import time
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,6 +21,15 @@ calls = []
 
 
 def ask(req):
+    if os.environ.get("LOCAL_LLM"):      # an open model on this runner (Apache-2.0 Qwen 7B): no shared quota at all
+        sys_, text = ai.flatten(req)
+        body = {"messages": ([{"role": "system", "content": sys_}] if sys_ else []) + [{"role": "user", "content": text}],
+                "temperature": .6, "max_tokens": 1800, "response_format": {"type": "json_object"}}
+        r = urllib.request.Request("http://127.0.0.1:8080/v1/chat/completions", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(r, timeout=1800) as x:
+            out = json.load(x)["choices"][0]["message"]["content"]
+        calls.append("local qwen2.5-vl-7b (text)")
+        return ai.clean(out, True)
     r = ai.story(req, timeout=400)
     calls.append(r["via"])
     return r["text"]
@@ -28,7 +39,7 @@ res = {}
 for brand in sys.argv[1:] or ["cpf", "lab", "tmrw"]:
     t = R.targets(brand, "short")
     try:
-        s = explain.write(brand, ask, "short", tries=3)
+        s = explain.write(brand, ask, "short", tries=2)
         res[brand] = {"targets": t, "targets_text": R.targets_text(t), "title": s.get("title"), "editor": s.get("editor"),
                       "below_a_plus": s.get("below_a_plus", False), "research_check": s.get("research_check"),
                       "lines": [{"text": l["text"], "view": l["view"], "pause": l["pause"]} for l in s["lines"]]}

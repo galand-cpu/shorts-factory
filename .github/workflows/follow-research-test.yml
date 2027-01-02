@@ -11,17 +11,23 @@ concurrency: {group: follow-research-test, cancel-in-progress: false}
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: unit tests
         run: python tests/test_explain_targets.py && python tests/test_reference.py
+      - name: open model on the runner (Groq's free limit was used up by production)
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release download b13895 -R ggml-org/llama.cpp -p "llama-b13895-bin-ubuntu-x64.tar.gz" -O llama.tgz
+          mkdir llama && tar -xzf llama.tgz -C llama --strip-components=1
+          curl -sSfL -o m.gguf https://huggingface.co/ggml-org/Qwen2.5-VL-7B-Instruct-GGUF/resolve/main/Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf
+          nohup ./llama/llama-server -m m.gguf -c 12288 -t $(nproc) --port 8080 > server.log 2>&1 &
+          for i in $(seq 1 120); do curl -sf localhost:8080/health && break; sleep 5; done
       - name: write one Short per explainer channel and check it
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        env: {LOCAL_LLM: "1"}
         run: python tests/live/follow_research.py cpf lab tmrw
       - uses: actions/upload-artifact@v4
         if: always()
