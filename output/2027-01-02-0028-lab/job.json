@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-02-0028-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "D97934",
+  "created": "2027-01-02T00:28:25",
+  "given_script": true,
+  "ideaId": "story-the-brain-trick-that-makes-you-buy-useless-stuff",
+  "updated": "2027-01-02T00:43:13",
+  "title": "The Brain Trick That Makes You Buy Useless Stuff",
+  "summary": "",
+  "sources": [],
+  "slug": "the-brain-trick-that-makes-you-buy-useless-stuff",
+  "voice_engine": "qwen:lab_narr_a",
+  "shots": 12,
+  "shot_change": 11.8,
+  "kind": "explain",
+  "form": "short",
+  "plot": "why-we-keep-buying-things-we-never-use",
+  "duration_s": 37.4,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.8,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "8OEGhUAlvHM",
+  "youtube_url": "https://youtube.com/shorts/8OEGhUAlvHM",
+  "privacy": "private",
+  "publish_at": "2027-01-02T17:00:00Z",
+  "media_run": "53254049169"
+}
