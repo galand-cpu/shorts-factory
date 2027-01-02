@@ -1,0 +1,67 @@
+{
+  "job_id": "2027-01-02-0309-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "A4A0CA",
+  "created": "2027-01-02T03:09:01",
+  "given_script": true,
+  "ideaId": "story-why-random-rewards-hook-you-instantly",
+  "updated": "2027-01-02T03:18:19",
+  "title": "Why Random Rewards Hook You Instantly",
+  "summary": "Explaining intermittent reinforcement through shop rewards.",
+  "sources": [
+    "Ferster & Skinner (1957); Dutton & Painter (1981), Victimology"
+  ],
+  "slug": "why-random-rewards-hook-you-instantly",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 9,
+  "shot_change": 34.7,
+  "kind": "story",
+  "plot": "Explaining intermittent reinforcement through shop rewards.",
+  "duration_s": 37.0,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.5,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 7.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "maoWDPLy5eg",
+  "youtube_url": "https://youtube.com/shorts/maoWDPLy5eg",
+  "privacy": "private",
+  "publish_at": "2027-01-02T18:00:00Z",
+  "ig_due": "2027-01-02T18:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-02T18:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53266379862"
+}

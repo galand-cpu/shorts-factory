@@ -1,0 +1,292 @@
+{
+  "title": "Why Random Rewards Hook You Instantly",
+  "description": "Discover why unpredictable rewards build unbreakable habits and keep you hooked.",
+  "tags": [
+    "psychology",
+    "habits",
+    "rewards",
+    "notice the mind"
+  ],
+  "hook": "Unpredictable rewards build unbreakable habits.",
+  "plot": "Explaining intermittent reinforcement through shop rewards.",
+  "people": {
+    "a": {
+      "name": "Alex",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Sam",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "long",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "red"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "When you pull a shop lever and sometimes get nothing.",
+      "how": "calm, exact",
+      "pause": 0.3,
+      "view": "wild",
+      "items": [
+        "occasional win"
+      ],
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "That random payout is called intermittent reinforcement.",
+      "how": "dry",
+      "pause": 0.5,
+      "view": "title",
+      "items": [
+        "unpredictable reward",
+        "strong habit"
+      ],
+      "big": "Variable Reward",
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Your brain releases more dopamine when the win is uncertain.",
+      "how": "curious",
+      "pause": 0.4,
+      "view": "head",
+      "items": [
+        "dopamine spike",
+        "uncertainty"
+      ],
+      "place": "livingroom",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "Just one more pull will definitely pay out!",
+      "how": "excited",
+      "pause": 0.6,
+      "view": "brain",
+      "items": [
+        "lever",
+        "spin"
+      ],
+      "hat": "party",
+      "place": "control",
+      "faces": {
+        "brain": "happy"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "In a classic study, pigeons pressed buttons faster when food appeared randomly.",
+      "how": "flat",
+      "pause": 0.4,
+      "view": "cards",
+      "items": [
+        "pigeon study",
+        "random food",
+        "fast pecks"
+      ],
+      "big": "Study",
+      "place": "control",
+      "faces": {
+        "brain": "worried"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Steady rewards make you bored, but unpredictable ones trap you.",
+      "how": "kind",
+      "pause": 0.5,
+      "view": "split",
+      "items": [
+        "steady = bored",
+        "random = hooked"
+      ],
+      "place": "shop",
+      "place2": "shop",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Notice when an app or relationship gives affection on and off.",
+      "how": "calm",
+      "pause": 0.5,
+      "view": "phone",
+      "items": [
+        "no reply",
+        "maybe later"
+      ],
+      "big": "Chat",
+      "typing": true,
+      "place": "shop",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Step back and ask yourself if you are staying just for the surprise.",
+      "how": "gentle",
+      "pause": 0.5,
+      "view": "solo",
+      "items": [
+        "check motives"
+      ],
+      "focus": "a",
+      "hat": "none",
+      "place": "shop",
+      "faces": {
+        "a": "bored"
+      }
+    },
+    {
+      "who": "brain",
+      "text": "My favorite coin slot is judging me right now.",
+      "how": "smug",
+      "pause": 0.1,
+      "view": "end",
+      "items": [],
+      "prop": "trophy",
+      "place": "shop",
+      "faces": {}
+    }
+  ],
+  "slug": "why-random-rewards-hook-you-instantly",
+  "editor": {
+    "hook": 7,
+    "surprise": 7,
+    "fun": 7,
+    "clear": 8,
+    "pictures": 8,
+    "fix": "Start with a quick, flashy slot‑machine win/loss cut to grab attention. End with a clear prompt: “What’s this called? Intermittent reinforcement – and how can you break its hold?”"
+  },
+  "brand": "ntm",
+  "music": "warm",
+  "theme": 4,
+  "ingredients": {
+    "format": "wild",
+    "lesson": "hot-and-cold",
+    "shape": "COUNTDOWN: the hero has one minute to decide and the brain keeps interrupting.",
+    "opener": "start with 'When you...' and a moment everybody knows",
+    "cast": "a parent and a teenager",
+    "place": "shop"
+  },
+  "lesson": {
+    "id": "hot-and-cold",
+    "name": "Hot and cold",
+    "fact": "Rewards that come unpredictably build stronger, harder-to-break habits than steady ones; the same on-and-off pattern of affection is linked to strong attachment to an abusive partner.",
+    "source": "Ferster & Skinner (1957); Dutton & Painter (1981), Victimology",
+    "cat": "dark"
+  },
+  "summary": "Explaining intermittent reinforcement through shop rewards.",
+  "sources": [
+    "Ferster & Skinner (1957); Dutton & Painter (1981), Victimology"
+  ],
+  "writer_tries": 1,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "pull_reveal",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "cut",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "push_detail",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "handheld",
+      "tr": "slide",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

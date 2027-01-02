@@ -5738,36 +5738,28 @@
 ]
 },
 {
-"brand": "tmrw",
-"slug": "you-ll-feel-digital-worlds",
+"brand": "ntm",
+"slug": "why-random-rewards-hook-you-instantly",
 "cam": [
-"crash",
+"pull_reveal",
 "crane_up",
+"dolly_in",
 "handheld",
-"crane_up",
-"handheld",
+"push_detail",
 "crane_up",
 "truck",
-"crane_up",
-"zoom_in",
-"crane_up",
-"zoom_in",
-"pull_reveal",
-"dolly_out"
+"dolly_out",
+"handheld"
 ],
 "tr": [
-"zoom",
-"flash",
-"zoom",
-"smash",
-"iris",
-"zoom",
-"iris",
-"zoom",
-"iris",
-"zoom",
+"wipe",
+"slide",
+"cut",
+"wipe",
+"slide",
+"wipe",
 "dissolve",
-"iris"
+"slide"
 ]
 }
 ]
