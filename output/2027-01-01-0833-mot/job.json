@@ -8,7 +8,7 @@
   "created": "2027-01-01T08:33:01",
   "given_script": true,
   "ideaId": "story-only-you-can-make-this-climb",
-  "updated": "2027-01-01T08:40:31",
+  "updated": "2027-01-02T07:01:18",
   "title": "Only You Can Make This Climb",
   "summary": "Financial freedom is a long climb. Looking back at how far you have come is part of keeping going.",
   "sources": [],
@@ -56,10 +56,74 @@
   "privacy": "private",
   "publish_at": "2027-01-02T12:00:00Z",
   "ig_due": "2027-01-02T12:00:00Z",
-  "ig_status": "waiting",
+  "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2027-01-02T12:00:00Z",
   "fb_status": "waiting",
-  "fb_tries": 0,
-  "media_run": "53144516538"
+  "fb_tries": 1,
+  "media_run": "53144516538",
+  "ig_audio_rec": {
+    "options": [
+      {
+        "audio_id": "4222440554715903",
+        "title": "Christmas Cheer",
+        "artist": "Mandy Madison",
+        "url": "https://www.instagram.com/reels/audio/4222440554715903/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "2260124787862624",
+        "title": "Funny Screaming Santa Is Coming shorts",
+        "artist": "Con Ech Xanh",
+        "url": "https://www.instagram.com/reels/audio/2260124787862624/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      },
+      {
+        "audio_id": "675991622951253",
+        "title": "Back In Black",
+        "artist": "AC/DC",
+        "url": "https://www.instagram.com/reels/audio/675991622951253/",
+        "score": 4.0,
+        "emerging": false,
+        "sources": [
+          "instagram_audio_api"
+        ],
+        "ads_eligible": null,
+        "role": "primary",
+        "attach": true,
+        "audio_volume": 45,
+        "video_volume": 85,
+        "rights": "returned by Instagram's Audio API to this account as authorized for third-party use; not a legal copyright clearance",
+        "how": "attached automatically when this page's attach_music is on",
+        "timing": "starts at the track's beginning (the API has no start offset); the video's own sound stays underneath"
+      }
+    ],
+    "why": "20 fitting tracks for a 21 s wordless video, mood 'emotional, rising, hopeful'"
+  },
+  "ig_media_id": "18128506906949137",
+  "ig_url": "https://www.instagram.com/reel/DhsU-_3Thc3/"
 }
