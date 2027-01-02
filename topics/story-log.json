@@ -8745,5 +8745,76 @@
 "why",
 "you"
 ]
+},
+{
+"brand": "mot",
+"date": "2027-01-02",
+"title": "Only You Can Open This Door",
+"slug": "only-you-can-open-this-door",
+"plot": "doors film: You keep knocking. / Nothing opens. / Faster past closed doors. / One breath left. / Warm light takes you in.",
+"format": "film",
+"lesson": "first-client",
+"shape": "doors",
+"opener": "dark",
+"cast": "he",
+"place": "doors",
+"look": {
+"pal": "emerald",
+"bg": "plum",
+"fig": "he",
+"head": true,
+"glow": true
+},
+"words_said": "You keep knocking. / Nothing opens. / Faster past closed doors. / One breath left. / Warm light takes you in.",
+"names": [
+"He"
+],
+"plot_words": [
+"breath",
+"closed",
+"doors",
+"faster",
+"film",
+"keep",
+"knocking",
+"left",
+"light",
+"nothing",
+"one",
+"opens",
+"past",
+"takes",
+"warm",
+"you"
+],
+"text_words": [
+"breath",
+"closed",
+"doors",
+"faster",
+"keep",
+"knocking",
+"left",
+"light",
+"nothing",
+"one",
+"opens",
+"past",
+"takes",
+"warm",
+"you"
+],
+"hook_words": [
+"keep",
+"knocking",
+"you"
+],
+"title_words": [
+"can",
+"door",
+"only",
+"open",
+"you"
+]
 }
 ]

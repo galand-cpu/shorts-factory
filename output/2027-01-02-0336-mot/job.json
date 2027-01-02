@@ -1,0 +1,65 @@
+{
+  "job_id": "2027-01-02-0336-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "A8FBFA",
+  "created": "2027-01-02T03:36:58",
+  "given_script": true,
+  "ideaId": "story-only-you-can-open-this-door",
+  "updated": "2027-01-02T03:45:05",
+  "title": "Only You Can Open This Door",
+  "summary": "In business you hear many nos before the first yes. One customer who says yes can change the whole year.",
+  "sources": [],
+  "slug": "only-you-can-open-this-door",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 7.3,
+  "kind": "story",
+  "plot": "doors film: You keep knocking. / Nothing opens. / Faster past closed doors. / One breath left. / Warm light takes you in.",
+  "duration_s": 19.2,
+  "lufs": -14.7,
+  "av": {
+    "overall": 9.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "music": 10,
+      "hook": 7.5,
+      "story": 9.0,
+      "originality": 8.0
+    }
+  },
+  "look_sound": {
+    "grade": 9.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10)"
+  },
+  "voice_role": null,
+  "scheduled": true,
+  "youtube_id": "PfG6ep6-le8",
+  "youtube_url": "https://youtube.com/shorts/PfG6ep6-le8",
+  "privacy": "private",
+  "publish_at": "2027-01-02T23:00:00Z",
+  "ig_due": "2027-01-02T23:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-02T23:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53266887910"
+}
