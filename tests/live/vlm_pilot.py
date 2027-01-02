@@ -6,7 +6,7 @@
   whole:  the same Qwen model, text only, turns shots + words + sound into hook / story / editing / techniques
 Licence re-checked with worker.learning.ccsources before download; media deleted after analysis; frames kept small
 for review with attribution. No YouTube, no downloads from anywhere but Wikimedia Commons."""
-import base64, json, re, shutil, subprocess, sys, time, urllib.request
+import base64, json, os, re, shutil, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -92,6 +92,8 @@ SHOTS (time, what the vision model saw): {shots}
 WORDS (transcript with timing): {words}
 NARRATION (measured): {narr}
 SOUND (CLAP zero-shot estimates per 5 s window): {sound}
+STRICT RULES: every statement must point to its evidence in brackets, e.g. [shot 0-8 s], [WORDS 3.2 s], [NARRATION], [SOUND 10 s].
+If the evidence does not show something (for example SOUND is empty), write "not measured" - never guess. Keep each field under 60 words.
 Answer ONLY with JSON: {{"hook": "what happens in the first 3 s and why it works", "storytelling": "structure, in order",
 "animation_style": "...", "character_movement": "...", "camera_language": "...", "editing_and_transitions": "rhythm and transition types",
 "narration_and_delivery": "tone, pace, emotion", "music_and_sfx": "how music and effects are used", "techniques_to_borrow": ["5 concrete,
@@ -128,7 +130,7 @@ def audio(clip):
         row = {"t": t0}
         for g, labels in groups.items():
             with torch.no_grad():
-                pr = m(**p(text=labels, audios=[seg], sampling_rate=48000, return_tensors="pt", padding=True)).logits_per_audio.softmax(-1)[0]
+                pr = m(**p(text=labels, audio=[seg], sampling_rate=48000, return_tensors="pt", padding=True)).logits_per_audio.softmax(-1)[0]
             k = int(pr.argmax())
             row[g] = f"{labels[k]} ({float(pr[k]):.2f})"
         out.append(row)
@@ -155,6 +157,10 @@ def one(brand, fname, cat):
     fr = d / "frames"
     fr.mkdir(exist_ok=True)
     res, prev = [], None
+    saved = ROOT / "tests" / "live" / "pilot_shots" / f"{brand}.json"
+    if os.environ.get("AUDIO_ONLY") and saved.exists():      # the vision answers of the earlier run (3 h on CPU) are reused
+        keep = json.loads(saved.read_text(encoding="utf-8"))
+        res, n_cuts, plan = keep["shots"], keep["cuts_found"], []
     for i, (a, b, new_shot) in enumerate(plan):
         fs = [frame(clip, t, fr / f"s{i:02d}_{j}.jpg") for j, t in enumerate((a + .15, (a + b) / 2, max(a + .2, b - .2)))]
         prev = prev or fs[0]

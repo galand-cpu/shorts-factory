@@ -3,7 +3,7 @@ name: vlm-pilot
 on:
   push:
     branches: [vlm-pilot]
-    paths: ["tests/live/vlm_pilot.py", ".github/workflows/vlm-pilot.yml"]
+    paths: ["tests/live/vlm_pilot.py", ".github/workflows/vlm-pilot.yml", "tests/live/pilot_shots/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -41,6 +41,7 @@ jobs:
           nohup ./llama/llama-server -m models/m.gguf --mmproj models/mmproj.gguf -c 16384 -t $(nproc) --port 8080 > server.log 2>&1 &
           for i in $(seq 1 120); do curl -sf localhost:8080/health && break; sleep 5; done; tail -5 server.log
       - name: pilot
+        env: {AUDIO_ONLY: "1"}
         run: python tests/live/vlm_pilot.py
       - if: always()
         run: mkdir -p pilot-out && tail -60 server.log > pilot-out/server-tail.log || true

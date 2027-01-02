@@ -1,0 +1,244 @@
+{
+ "file": "6 Phrases Manipulators Say To Make You Feel Crazy.webm",
+ "cuts_found": 6,
+ "shots": [
+  {
+   "shot": 0,
+   "start": 0.0,
+   "end": 8.2,
+   "cut_at_start": true,
+   "seconds_to_answer": 95.3,
+   "seen": {
+    "what_happens": "The scene transitions from a happy, welcoming ghost to two stick figures in a conversation, then to the ghost looking confused and surrounded by question marks.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The ghost in Image 1 is static, smiling. In Image 2, two stick figures are standing and facing each other, suggesting a conversation. In Image 4, the ghost is standing alone with a confused expression, surrounded by question marks, indicating puzzlement.",
+    "camera": "The shot size is medium, focusing on the characters. The camera remains static, with no movement or change in angle.",
+    "on_screen_text": "The word 'Hello' is visible in Image 1, and question marks are present in Image 4.",
+    "colour_and_light": "The palette is soft and pastel, with a light blue background in Image 1, transitioning to a darker blue in Images 2 and 4.",
+    "transition_in": "The transition from Image 1 to Image 2 is a hard cut, as the scene changes from a single character to two characters in conversation.",
+    "why_it_holds_attention": "The contrast between the welcoming ghost and the subsequent confusion creates curiosity and keeps the viewer engaged."
+   }
+  },
+  {
+   "shot": 1,
+   "start": 8.2,
+   "end": 16.5,
+   "cut_at_start": false,
+   "seconds_to_answer": 73.3,
+   "seen": {
+    "what_happens": "The character is watching a video of a robot and a small figure on screen. The character's expression changes from neutral to a slight smile.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character remains stationary, watching the video on a screen. The character's expression changes slightly, indicating a reaction to the video.",
+    "camera": "Close-up, static",
+    "on_screen_text": "None",
+    "colour_and_light": "Dark background with light blue question marks, white and light blue for the character and screen, and a brown background in the video.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The contrast between the character's initial neutral expression and the slight smile suggests a change in mood or realization."
+   }
+  },
+  {
+   "shot": 2,
+   "start": 16.5,
+   "end": 24.7,
+   "cut_at_start": false,
+   "seconds_to_answer": 67.6,
+   "seen": {
+    "what_happens": "The scene shows two characters in lab coats standing in front of a chalkboard. The word 'charm' is written on the chalkboard in image 4.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The characters remain stationary, with one holding a clipboard and the other appearing to think or speak.",
+    "camera": "Close-up, static",
+    "on_screen_text": "charm",
+    "colour_and_light": "Soft pastel colors, evenly lit",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The simplicity and focus on the word 'charm' create intrigue."
+   }
+  },
+  {
+   "shot": 3,
+   "start": 24.7,
+   "end": 32.9,
+   "cut_at_start": false,
+   "seconds_to_answer": 85.7,
+   "seen": {
+    "what_happens": "The scene transitions from a classroom setting with two characters discussing 'charm' to a single character reading a book under a desk lamp.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The characters in the classroom are static, while the single character under the desk lamp is reading, with no significant movement.",
+    "camera": "The camera remains static, focusing on the characters in the classroom and then on the single character under the desk lamp.",
+    "on_screen_text": "The word 'charm' is visible in the classroom, and 'regression' appears in the third image, suggesting a shift in the topic or context.",
+    "colour_and_light": "The palette is muted with pastel tones in the classroom and darker, more subdued tones under the desk lamp, with a focused light source.",
+    "transition_in": "Hard cut from the classroom scene to the single character under the desk lamp.",
+    "why_it_holds_attention": "The transition from a group discussion to a solitary study scene creates a contrast in focus and mood."
+   }
+  },
+  {
+   "shot": 4,
+   "start": 32.9,
+   "end": 41.2,
+   "cut_at_start": false,
+   "seconds_to_answer": 66.0,
+   "seen": {
+    "what_happens": "The character remains seated at the desk, reading the book, but the image becomes increasingly blurry, eventually obscuring the character and the desk.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character remains stationary, focused on reading the book.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The word 'kum' appears in the last image.",
+    "colour_and_light": "Cool tones, dim lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The gradual blurring creates a sense of disorientation and mystery."
+   }
+  },
+  {
+   "shot": 5,
+   "start": 41.2,
+   "end": 49.4,
+   "cut_at_start": false,
+   "seconds_to_answer": 74.2,
+   "seen": {
+    "what_happens": "The scene transitions from a blurry image of a logo to a clear view of two characters in a kitchen, with the character on the left moving closer to the camera.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character on the left moves closer to the camera, while the character on the right remains stationary.",
+    "camera": "The shot size is medium, and the camera movement is a zoom-in on the character on the left.",
+    "on_screen_text": "None",
+    "colour_and_light": "The palette is warm with reds and oranges, and the lighting is soft and even.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The character's movement and the clear transition from a blurry to a clear image."
+   }
+  },
+  {
+   "shot": 6,
+   "start": 49.4,
+   "end": 60.6,
+   "cut_at_start": true,
+   "seconds_to_answer": 70.8,
+   "seen": {
+    "what_happens": "The scene transitions from a boy in a kitchen to a girl sitting at a table, then to the boy joining her, and finally to the girl with a surprised expression.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The boy moves from the kitchen to join the girl at the table, and the girl's expression changes from neutral to surprised.",
+    "camera": "Close-up, static",
+    "on_screen_text": "None",
+    "colour_and_light": "Bright, cartoonish colors with soft lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The change in the girl's expression and the introduction of the boy adds a dynamic element to the scene."
+   }
+  },
+  {
+   "shot": 7,
+   "start": 60.6,
+   "end": 62.9,
+   "cut_at_start": true,
+   "seconds_to_answer": 74.1,
+   "seen": {
+    "what_happens": "The image shows a character watching a cartoon of two characters, one of whom is the same as in image 1. The character's expression changes from a smile to a more relaxed, contented look.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character remains stationary, watching the cartoon on the laptop screen. The character's expression changes subtly from a smile to a more relaxed, contented look.",
+    "camera": "Close-up, static",
+    "on_screen_text": "None",
+    "colour_and_light": "Soft pastel colors, warm lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The character's changing expression and the familiar cartoon character from image 1 create a sense of continuity and connection."
+   }
+  },
+  {
+   "shot": 8,
+   "start": 62.9,
+   "end": 69.6,
+   "cut_at_start": true,
+   "seconds_to_answer": 77.2,
+   "seen": {
+    "what_happens": "The character on screen changes from a cartoonish figure to a person with blonde hair and a green bow. The character on screen is initially watching a cartoon, then the person appears to be writing or drawing something.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The cartoonish character is lying down and watching a cartoon. The person with blonde hair and a green bow is sitting up, leaning forward, and appears to be writing or drawing something on a piece of paper.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text on the paper reads 'To: Flom'.",
+    "colour_and_light": "Soft pastel colors, evenly lit",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The change in the character and the introduction of the new activity on screen."
+   }
+  },
+  {
+   "shot": 9,
+   "start": 69.6,
+   "end": 76.3,
+   "cut_at_start": false,
+   "seconds_to_answer": 82.1,
+   "seen": {
+    "what_happens": "The character on the couch is holding a pen and paper, and the character on the floor is looking at a laptop. In image 4, the paper in the character's hand changes to show a drawing of a face with a speech bubble, indicating a conversation or thought process.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character on the couch is gesturing with the pen, while the character on the floor remains stationary, focused on the laptop.",
+    "camera": "Close-up, static",
+    "on_screen_text": "The text on the paper changes from 'To: From:' to a drawing of a face with a speech bubble containing text.",
+    "colour_and_light": "Soft, pastel colors with a warm, indoor lighting ambiance.",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The evolving content on the paper and the static, contemplative expressions of the characters create intrigue."
+   }
+  },
+  {
+   "shot": 10,
+   "start": 76.3,
+   "end": 85.1,
+   "cut_at_start": true,
+   "seconds_to_answer": 69.0,
+   "seen": {
+    "what_happens": "The scene transitions from a character with a thought bubble to two characters interacting, then to a checkmark appearing above the second character, indicating agreement or approval.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The second character's expression changes from neutral to approving as a checkmark appears above their head.",
+    "camera": "Close-up, static",
+    "on_screen_text": "Silent Treatment",
+    "colour_and_light": "Pastel colors, soft lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The checkmark and change in expression create a clear visual cue of agreement."
+   }
+  },
+  {
+   "shot": 11,
+   "start": 85.1,
+   "end": 93.8,
+   "cut_at_start": false,
+   "seconds_to_answer": 70.0,
+   "seen": {
+    "what_happens": "Two characters, one in a blue hoodie and the other in a green outfit, are shown in a static scene. The blue character's expression changes from neutral to angry, while the green character's expression remains neutral.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The blue character's facial expression changes from neutral to angry, while the green character remains stationary with a neutral expression.",
+    "camera": "Static shot",
+    "on_screen_text": "None",
+    "colour_and_light": "Purple background, flat lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The contrast in expressions between the two characters."
+   }
+  },
+  {
+   "shot": 12,
+   "start": 93.8,
+   "end": 102.6,
+   "cut_at_start": false,
+   "seconds_to_answer": 76.7,
+   "seen": {
+    "what_happens": "The scene transitions from a blurry view of two characters to a clear view where one character is holding a phone and the other is smiling with a speech bubble, indicating a conversation. The setting appears to be a party, as indicated by the party hat and decorations.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character holding the phone moves slightly as if talking, while the other character's expression changes to a smile, indicating a conversation. The background remains static.",
+    "camera": "Close-up, static",
+    "on_screen_text": "I'M HAPPY",
+    "colour_and_light": "Pastel colors, soft lighting",
+    "transition_in": "Hard cut",
+    "why_it_holds_attention": "The change from a blurry to a clear image and the interaction between the characters."
+   }
+  },
+  {
+   "shot": 13,
+   "start": 102.6,
+   "end": 111.3,
+   "cut_at_start": false,
+   "seconds_to_answer": 92.3,
+   "seen": {
+    "what_happens": "The character in the party hat is initially holding a sign with a smiley face and a no-no symbol. In the next two images, the character is seen in a different setting, looking sad and holding a small object, while another character with a green sprout on their head appears beside them.",
+    "style": "2D flat vector animation",
+    "characters_and_movement": "The character in the party hat moves from holding a sign to holding a small object and looking sad. Another character with a green sprout on their head appears beside the first character.",
+    "camera": "The shot size is medium, and the camera remains static, focusing on the characters and their expressions.",
+    "on_screen_text": "The text 'I'M HAPPY' is visible on the party hat.",
+    "colour_and_light": "The palette is soft and pastel, with a light and airy feel, and the lighting is even and bright.",
+    "transition_in": "The transition is a hard cut from image 1 to image 2.",
+    "why_it_holds_attention": "The contrast between the initial happy expression and the subsequent sad expressions creates a sense of intrigue and emotional depth."
+   }
+  }
+ ]
+}
