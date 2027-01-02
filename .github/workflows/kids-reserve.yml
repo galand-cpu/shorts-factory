@@ -6,7 +6,7 @@ on:
     - cron: "0 4 * * *"       # 11 PM Toronto: after Acorn's evening slots, before the factory's first run (05:23 UTC)
   push:      # branch test only (Acorn); remove before merging
     branches: [kids-fallback]
-    paths: [".github/workflows/kids-reserve.yml"]
+    paths: [".github/workflows/kids-reserve.yml", "worker/reserve.py"]
   workflow_dispatch:
     inputs:
       brands: {description: "channels to fill", default: "acorn orbit"}
@@ -21,6 +21,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
+      - name: Tools the writers import (Acorn draws with cairo)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libcairo2-dev pkg-config > /dev/null
+          pip install -q pycairo numpy
       - name: Write approved backup scripts while the free AI answers
         env:
           WORKER_ENV: ${{ secrets.WORKER_ENV }}
