@@ -1,0 +1,65 @@
+{
+  "job_id": "2027-01-02-0733-mot",
+  "brand": "mot",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "DA43EE",
+  "created": "2027-01-02T07:33:51",
+  "given_script": true,
+  "ideaId": "story-quiet-proof-you-built-it",
+  "updated": "2027-01-02T07:39:13",
+  "title": "Quiet Proof You Built It",
+  "summary": "Noticing a small win makes it easier to come back tomorrow. Say it out loud or write it down.",
+  "sources": [],
+  "slug": "quiet-proof-you-built-it",
+  "voice_engine": "none",
+  "shots": 5,
+  "shot_change": 10.0,
+  "kind": "story",
+  "plot": "bridge film: You survived this week quietly. / Your hands built every plank. / One snapped below you. / You placed another anyway. / What did you finish today?",
+  "duration_s": 17.6,
+  "lufs": -14.5,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 10,
+      "music": 10,
+      "hook": 8.5,
+      "story": 9.0,
+      "originality": 8.0
+    }
+  },
+  "look_sound": {
+    "grade": 9.3,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 10,
+      "music": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 10.0,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 10.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 10, music 10)"
+  },
+  "voice_role": null,
+  "scheduled": true,
+  "youtube_id": "vqLM0zrk6nE",
+  "youtube_url": "https://youtube.com/shorts/vqLM0zrk6nE",
+  "privacy": "private",
+  "publish_at": "2027-01-03T12:00:00Z",
+  "ig_due": "2027-01-03T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-03T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53296936213"
+}
