@@ -301,7 +301,7 @@ def run(page: str, prof: dict, yt, ask=None, force: bool = False, search: bool =
     _save(f, {"date": date.today().isoformat() if due else old.get("date"), "refreshed": date.today().isoformat(), "threshold": bar,
               "next_query": (start + PER_RUN) % len(qs) if due else start, "measured": measured, "recipes": rec, "rankings": ranks,
               "library": lib_l, "under": under_l, "note": "public YouTube data; recipes are AI estimates; formats only, never copied content"})
-    try:        # competitor discovery, each channel's normal, history, improvements, applied check, report - never breaks the study
+    try:        # competitor discovery, reported figures (30-day retention), improvements, applied check, report - never breaks the study
         log.extend(competitors.update(page, yt, research, lib_l + under_l, ceiling(research), rec))
         from worker.learning import applied
         log.extend(applied.record(page))
