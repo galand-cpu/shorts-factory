@@ -1,0 +1,152 @@
+{
+ "title": "Why Your Brain Tricks You Into Boredom",
+ "lines": [
+  {
+   "text": "Your brain is tricking you into boredom and that is actually a good thing.",
+   "view": "brain",
+   "items": [
+    "front",
+    "Your brain's secret alarm"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You might hate feeling restless when you have nothing to do.",
+   "view": "person",
+   "items": [
+    "calm",
+    "So much nothing to do"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "University of Waterloo researchers found this happens due to low arousal and dissatisfaction.",
+   "view": "stat",
+   "items": [
+    "2012",
+    "University of Waterloo study"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Your attention networks fail to successfully engage with the world around you.",
+   "view": "brain",
+   "items": [
+    "attention",
+    "Attention networks stalling"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It feels uncomfortable because your mind craves meaningful pursuits.",
+   "view": "icon",
+   "items": [
+    "bulb",
+    "Craving deep engagement"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Think of boredom as an evolutionary alarm system designed to protect you.",
+   "view": "title",
+   "items": [
+    "Built-in alarm system"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It pushes you away from stagnation and toward rewarding novelty.",
+   "view": "scale",
+   "items": [
+    "Stagnation",
+    "Novelty",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "A University of Central Lancashire study showed surprising creative benefits.",
+   "view": "stat",
+   "items": [
+    "2013",
+    "University of Central Lancashire"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Experiencing short bouts of boredom significantly increased divergent thinking capacities.",
+   "view": "title",
+   "items": [
+    "Experiencing short bouts of boredom signific"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You can use this by giving your mind five minutes to wander.",
+   "view": "steps",
+   "items": [
+    "clock|Pause",
+    "bulb|Wander"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Next time you feel restless, lean into the quiet space.",
+   "view": "person",
+   "items": [
+    "calm",
+    "Embrace the quiet"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more psychology secrets that help you understand your mind.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover the surprising evolutionary purpose of boredom and how it sparks your creativity. Learn why your brain craves engagement and how to use downtime to your advantage.",
+ "tags": [
+  "psychology",
+  "boredom",
+  "brain",
+  "creativity",
+  "science",
+  "mind"
+ ],
+ "brand": "lab",
+ "explain": "short",
+ "topic": "the-psychology-of-boredom",
+ "pillar": "emotions",
+ "slug": "why-your-brain-tricks-you-into-boredom",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 8,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "the-psychology-of-boredom",
+  "place": "emotions",
+  "opener": "brain",
+  "cast": "lab"
+ },
+ "people": {}
+}
