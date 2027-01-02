@@ -28,24 +28,37 @@ def ask(req):
         r = urllib.request.Request("http://127.0.0.1:8080/v1/chat/completions", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(r, timeout=1800) as x:
             out = json.load(x)["choices"][0]["message"]["content"]
-        calls.append("local qwen2.5-vl-7b (text)")
+        calls.append("local qwen2.5-14b-instruct")
         return ai.clean(out, True)
     r = ai.story(req, timeout=400)
     calls.append(r["via"])
     return r["text"]
 
 
+drafts = {}
+_val = explain._validate
+
+
+def _seen(s, brand, form):      # every draft, accepted or not: did the writer write the research's pauses?
+    bad = _val(s, brand, form)
+    drafts.setdefault(brand, []).append({"problems": bad, "words": sum(len(l["text"].split()) for l in s.get("lines") or []),
+                                         "pauses": [l["pause"] for l in s.get("lines") or []],
+                                         "research_check": R.check(s, R.targets(brand, form))})
+    return bad
+
+
+explain._validate = _seen
 res = {}
 for brand in sys.argv[1:] or ["cpf", "lab", "tmrw"]:
     t = R.targets(brand, "short")
     try:
-        s = explain.write(brand, ask, "short", tries=2)
+        s = explain.write(brand, ask, "short", tries=3)
         res[brand] = {"targets": t, "targets_text": R.targets_text(t), "title": s.get("title"), "editor": s.get("editor"),
                       "below_a_plus": s.get("below_a_plus", False), "research_check": s.get("research_check"),
                       "lines": [{"text": l["text"], "view": l["view"], "pause": l["pause"]} for l in s["lines"]]}
     except Exception as e:  # noqa: BLE001
         res[brand] = {"targets": t, "error": str(e)[:400]}
-    (OUT / "results.json").write_text(json.dumps({"results": res, "ai_calls": calls}, indent=1, ensure_ascii=False), encoding="utf-8")
+    (OUT / "results.json").write_text(json.dumps({"results": res, "drafts": drafts, "ai_calls": calls}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(brand, json.dumps(res[brand].get("research_check") or res[brand].get("error"))[:600], flush=True)
     time.sleep(20)
 print("AI calls:", len(calls), sorted(set(calls)))
