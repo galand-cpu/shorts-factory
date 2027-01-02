@@ -1,7 +1,7 @@
 """The daily learning cycle (owner 2026-12-29: "the next video should benefit from what the system learned yesterday").
 
 For Notice the Mind, Unstoppable Steps and CanPolymer, every day:
- 1. the niche's top videos (worker/trends/breakouts.py: 6 rankings, refreshed daily, new searches every 3 days)
+ 1. the niche's top videos (worker/trends/breakouts.py: listed by reported views, refreshed daily, kept 30 days, new searches every 3 days)
  2. our own finished videos: measured audio/visual numbers + production scores (worker/learning/av.py) and their
     public 72-hour views (ci/run.py record_views)
  3. compare: where our videos differ from the niche's best (length, title style), what worked on our own channel
@@ -278,8 +278,7 @@ def report(results: list[dict]) -> Path:
         ranks = top.get("rankings") or {}
         if ranks:
             L.append(f"**Highest-performing videos studied** ({len(top.get('library', []))} with {top.get('threshold', 1_000_000):,}+ views; refreshed {top.get('refreshed', '?')}):")
-            for k, label in (("lifetime_views", "most viewed"), ("fastest_now", "fastest growing now"), ("engagement", "highest engagement"),
-                             ("beats_audience_size", "most views for the creator's size"), ("small_creators", "small creators outperforming")):
+            for k, label in (("lifetime_views", "most viewed (views as reported by YouTube)"), ("small_creators", "most viewed from channels under 100K subscribers")):
                 for x in ranks.get(k, [])[:2]:
                     L.append(f"- {label}: [{x['title'][:70]}]({x['url']}) - {x['creator']} ({x['value']:,})" if isinstance(x["value"], int)
                              else f"- {label}: [{x['title'][:70]}]({x['url']}) - {x['creator']} ({x['value']})")

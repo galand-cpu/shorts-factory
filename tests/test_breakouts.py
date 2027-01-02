@@ -62,9 +62,12 @@ again = breakouts.run("ntm", {}, YT(), ask)
 assert len(SEARCHES) == n and "numbers refreshed" in again[-1], "new searches only every few days; numbers refreshed daily"
 d = json.loads((tmp / "ntm" / "breakouts.json").read_text(encoding="utf-8"))
 r = d["rankings"]
-assert set(r) == {"lifetime_views", "fastest_now", "views_per_day", "engagement", "beats_audience_size", "small_creators"}
+assert set(r) == {"lifetime_views", "small_creators"}, "only reported figures: no derived rankings (YouTube policy III.E.4.h)"
 assert r["small_creators"] and r["small_creators"][0]["creator"] == "Mind Co", "a 40K-subscriber channel with million-view videos is found"
-assert all(v["sig"]["views_per_sub"] for v in d["library"])
+assert all(set(v["sig"]) == {"age_days", "subs"} and "snaps" not in v and v["reported_on"] for v in d["library"]), d["library"][0]
+assert not any(k in json.dumps(d) for k in ("views_per_day", "views_per_sub", "engagement\"", "recent_per_day", "(median ")), "a derived metric was stored"
+stale = {**d["library"][0], "url": "https://www.youtube.com/watch?v=STALE", "reported_on": "2000-01-01"}
+assert breakouts.fresh([stale, d["library"][1]], d["refreshed"]) == [d["library"][1]], "figures older than 30 days must be dropped"
 t = breakouts.text("ntm")
 assert "Never reuse their titles" in t and "numbered signs list" in t
 assert breakouts.too_close("ntm", "3 Signs Someone Is Manipulating You") and not breakouts.too_close("ntm", "The quiet trick behind every guilt trip")
