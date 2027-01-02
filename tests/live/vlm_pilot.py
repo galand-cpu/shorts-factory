@@ -101,8 +101,13 @@ general techniques our channel could use without copying"], "uncertain": ["what 
 def audio(clip):
     wav = WORK / "a.wav"
     sh("ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", clip, "-ac", "1", "-ar", "48000", wav)
+    w16 = WORK / "a16.wav"      # Whisper gets a 16 kHz array: its own file loader breaks with the runner's PyAV version
+    sh("ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", clip, "-ac", "1", "-ar", "16000", w16)
+    import soundfile as _sf
     from faster_whisper import WhisperModel
-    segs, info = WhisperModel("small", device="cpu", compute_type="int8").transcribe(str(wav), word_timestamps=True, vad_filter=True)
+    a16, _ = _sf.read(str(w16), dtype="float32")
+    w16.unlink(missing_ok=True)
+    segs, info = WhisperModel("small", device="cpu", compute_type="int8").transcribe(a16, word_timestamps=True, vad_filter=True)
     words = [w for s in segs for w in (s.words or [])]
     gaps = [b.start - a.end for a, b in zip(words, words[1:])]
     speech = sum(w.end - w.start for w in words)
@@ -157,8 +162,13 @@ def one(brand, fname, cat):
         res.append({"shot": i, "start": round(a, 1), "end": round(b, 1), "cut_at_start": new_shot, "seconds_to_answer": secs,
                     "seen": as_json(ans) or {"raw": ans[:800]}})
         log(brand, f"shot {i} {a:.1f}-{b:.1f}s answered in {secs}s")
+        (d / "shots-so-far.json").write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")      # never lose finished work
         prev = fs[-1]
-    narr, words, sound = audio(clip)
+    try:
+        narr, words, sound = audio(clip)
+    except Exception as e:  # noqa: BLE001 - the pictures are still worth the whole-video answer
+        narr, words, sound = {"error": str(e)[:300]}, "", []
+        log(brand, "audio failed:", e)
     clip.unlink(missing_ok=True)
     short = [f"{r['start']}-{r['end']}s: " + "; ".join(f"{k}={v}" for k, v in (r["seen"] or {}).items() if k != "raw")[:600] for r in res]
     whole, secs = ask([{"type": "text", "text": WHOLE_Q.format(kind="licensed", lic=info["licence"], creator=info["creator"],
