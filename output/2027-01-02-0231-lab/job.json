@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-02-0231-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "1B0330",
+  "created": "2027-01-02T02:31:43",
+  "given_script": true,
+  "ideaId": "story-why-1-simple-sentence-makes-plans-stick",
+  "updated": "2027-01-02T02:41:32",
+  "title": "Why 1 Simple Sentence Makes Plans Stick",
+  "summary": "",
+  "sources": [],
+  "slug": "why-1-simple-sentence-makes-plans-stick",
+  "voice_engine": "qwen:lab_narr_a",
+  "shots": 11,
+  "shot_change": 15.8,
+  "kind": "explain",
+  "form": "short",
+  "plot": "implementation-intentions",
+  "duration_s": 38.2,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.8,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 7,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.2,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 7
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 9.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 9.0/10 (audio 10, visual 7, pacing 10, music 10, voice 7)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "9WRl2sAXRGo",
+  "youtube_url": "https://youtube.com/shorts/9WRl2sAXRGo",
+  "privacy": "private",
+  "publish_at": "2027-01-03T00:00:00Z",
+  "media_run": "53266379862"
+}

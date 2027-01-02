@@ -5736,5 +5736,34 @@
 "dissolve",
 "zoom"
 ]
+},
+{
+"brand": "lab",
+"slug": "why-1-simple-sentence-makes-plans-stick",
+"cam": [
+"crane_down",
+"truck",
+"crash",
+"truck",
+"zoom_in",
+"truck",
+"dolly_in",
+"truck",
+"zoom_in",
+"pull_reveal",
+"dolly_out"
+],
+"tr": [
+"iris",
+"smash",
+"iris",
+"whip",
+"iris",
+"whip",
+"iris",
+"whip",
+"dissolve",
+"iris"
+]
 }
 ]

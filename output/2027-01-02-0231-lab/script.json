@@ -1,0 +1,265 @@
+{
+  "title": "Why 1 Simple Sentence Makes Plans Stick",
+  "lines": [
+    {
+      "text": "90% of your big plans fail because you leave when and where up to chance.",
+      "view": "title",
+      "items": [
+        "of your big plans fail"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You think motivation will carry you through every single time.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "I will just remember to do it."
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But your brain needs an exact trigger to act without hesitation.",
+      "view": "brain",
+      "items": [
+        "front",
+        "needs an exact trigger"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That is where implementation intentions change the game completely.",
+      "view": "icon",
+      "items": [
+        "bulb",
+        "Implementation intentions"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You build a bridge using a simple if-then structure.",
+      "view": "steps",
+      "items": [
+        "clock|When X happens",
+        "target|I will do Y"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "If my phone alarm rings at 7am, then I will run.",
+      "view": "two",
+      "items": [
+        "happy",
+        "calm",
+        "If alarm rings",
+        "Then I run"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers found this tiny mental trick drastically boosts follow through.",
+      "view": "title",
+      "items": [
+        "Researchers found this tiny mental trick"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your brain stops negotiating and treats the plan like a reflex.",
+      "view": "icon",
+      "items": [
+        "bolt",
+        "Automatic reflex"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You no longer waste precious energy deciding when to start.",
+      "view": "scale",
+      "items": [
+        "Energy wasted",
+        "Zero friction",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Try writing down just one if-then plan for tomorrow morning.",
+      "view": "question",
+      "items": [
+        "What will you trigger tomorrow?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Follow our lab for more secrets to master your habits.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "description": "Discover how a single if-then sentence can completely transform your follow-through and make your daily plans stick effortlessly. Learn the psychology behind implementation intentions and start building better habits today.",
+  "tags": [
+    "habits",
+    "psychology",
+    "mind",
+    "goals",
+    "focus",
+    "productivity"
+  ],
+  "brand": "lab",
+  "explain": "short",
+  "topic": "implementation-intentions",
+  "pillar": "habits",
+  "slug": "why-1-simple-sentence-makes-plans-stick",
+  "marks": {
+    "hook": 7,
+    "clear": 8,
+    "true": 9,
+    "pictures": 8,
+    "payoff": 8
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "short",
+    "lesson": "implementation-intentions",
+    "place": "habits",
+    "opener": "title",
+    "cast": "lab"
+  },
+  "people": {},
+  "size": [
+    1080,
+    1920
+  ],
+  "fonts": [
+    "900 80px Nunito",
+    "800 80px Nunito"
+  ],
+  "music": "playful",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    }
+  ]
+}
