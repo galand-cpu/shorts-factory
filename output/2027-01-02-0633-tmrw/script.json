@@ -1,0 +1,1560 @@
+{
+  "title": "How Perovskite Crystals Shatter Solar Limits",
+  "description": "Discover how tandem solar cells combining silicon and perovskite crystals are shattering traditional energy limits. Researchers have achieved over 33 percent energy conversion efficiency using this new breakthrough. Learn how low-cost liquid solution manufacturing could soon transform global power generation.",
+  "tags": [
+    "solar",
+    "energy",
+    "perovskite",
+    "crystals",
+    "efficiency",
+    "technology",
+    "future",
+    "power"
+  ],
+  "lines": [
+    {
+      "text": "Your rooftop solar panels are wasting most of the sunlight hitting them.",
+      "view": "globe",
+      "items": [
+        "Global solar capacity limits reached"
+      ],
+      "chapter": "The Solar Efficiency Wall",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional silicon crystals have nearly hit their absolute physical efficiency wall.",
+      "view": "title",
+      "items": [
+        "Traditional silicon crystals have nearly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Decades of engineering tweaks have only squeezed out tiny fractional gains.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Decades of engineering tweaks have only"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "So how can we possibly generate enough clean energy for our entire civilization?",
+      "view": "question",
+      "items": [
+        "How do we break the solar ceiling?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The answer might be hiding inside a completely different kind of crystal.",
+      "view": "title",
+      "items": [
+        "The answer might be hiding inside"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meet perovskites, a material family reshaping the future of physics.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Meet perovskites, a material family resh"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When researchers combined perovskite with traditional silicon, everything changed.",
+      "view": "globe",
+      "items": [
+        "Tandem cell laboratory breakthrough"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They achieved over 33 percent energy conversion efficiency in laboratory tests.",
+      "view": "stat",
+      "items": [
+        "33%",
+        "Record energy conversion efficiency"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That massive jump shatters old limits and opens up a brand new era.",
+      "view": "title",
+      "items": [
+        "That massive jump shatters old limits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Unlike rigid silicon, perovskites can be manufactured using low-cost liquid solutions.",
+      "view": "lab",
+      "items": [
+        "Low-cost liquid solution manufacturing process"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not need extreme high-temperature melting chambers anymore.",
+      "view": "scale",
+      "items": [
+        "High heat",
+        "Liquid solution",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That means production costs could plummet while output skyrockets.",
+      "view": "city",
+      "items": [
+        "green",
+        "Affordable clean power everywhere"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch that has kept engineers awake at night.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Solving the degradation problem"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Early perovskite cells degraded quickly when exposed to moisture and heat.",
+      "view": "title",
+      "items": [
+        "Early perovskite cells degraded quickly when"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can modern chemistry make these delicate crystals tough enough for real-world weather?",
+      "view": "question",
+      "items": [
+        "Can we make perovskite weather-resistant?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, we look at how scientists are finally cracking durability.",
+      "view": "title",
+      "items": [
+        "In the next chapter, we look"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your rooftop solar panels are missing a massive chunk of sunlight every single day.",
+      "view": "icon",
+      "items": [
+        "sun",
+        "Missing sunlight"
+      ],
+      "chapter": "Enter Perovskite Crystals",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional silicon can only capture specific parts of the solar spectrum.",
+      "view": "stat",
+      "items": [
+        "33%",
+        "Silicon limits"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Enter perovskite crystals, a material with a unique atomic structure.",
+      "view": "title",
+      "items": [
+        "Enter perovskite crystals, a material with"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These crystals absorb light in a completely different way than silicon.",
+      "view": "icon",
+      "items": [
+        "star",
+        "These crystals absorb light in a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "They snatch up wavelengths that traditional panels let slip right past.",
+      "view": "globe",
+      "items": [
+        "Capturing energy"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "By stacking perovskite on top of silicon, scientists build a tandem solar cell.",
+      "view": "lab",
+      "items": [
+        "Stacked tandem design"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Each layer handles a different slice of sunlight.",
+      "view": "title",
+      "items": [
+        "Each layer handles a different slice"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers at HZB Berlin achieved over 33 percent energy conversion efficiency.",
+      "view": "stat",
+      "items": [
+        "33%",
+        "Efficiency milestone"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That shatters traditional efficiency limits in a single leap.",
+      "view": "scale",
+      "items": [
+        "Old limit",
+        "New breakthrough",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine your home running on half again as much power from the exact same roof space.",
+      "view": "city",
+      "items": [
+        "green",
+        "Powered future city"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But stacking two fragile materials creates a brand new engineering challenge.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Can we manufacture this at scale?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do you bond them without losing the gains?",
+      "view": "question",
+      "items": [
+        "How to bond tandem layers?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, we look at how liquid solution processes make these crystals dirt cheap to build.",
+      "view": "title",
+      "items": [
+        "In the next chapter, we look"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional silicon solar cells require extreme heat and multi-million dollar cleanrooms.",
+      "view": "lab",
+      "items": [
+        "Silicon manufacturing cleanroom"
+      ],
+      "chapter": "Low Cost Liquid Manufacturing",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Melting pure silicon demands massive furnaces burning through immense amounts of energy.",
+      "view": "icon",
+      "items": [
+        "fire",
+        "High heat melting"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every single wafer takes precision cutting and costly industrial processing.",
+      "view": "scale",
+      "items": [
+        "Low cost",
+        "High cost",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That old manufacturing wall is exactly why solar power still has strict price limits.",
+      "view": "title",
+      "items": [
+        "That old manufacturing wall is exactly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But perovskite crystals completely change how you make clean energy.",
+      "view": "icon",
+      "items": [
+        "star",
+        "But perovskite crystals completely chang"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead of melting rocks, scientists dissolve the raw ingredients into simple liquids.",
+      "view": "lab",
+      "items": [
+        "Liquid solution mixing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Perovskite materials can be manufactured using low-cost liquid solution processes.",
+      "view": "title",
+      "items": [
+        "Perovskite materials can be manufactured usi"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This means you can print solar layers just like ink running through a newspaper press.",
+      "view": "icon",
+      "items": [
+        "film",
+        "Printing solar ink"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "NREL studies show this liquid deposition drastically reduces production complexity.",
+      "view": "title",
+      "items": [
+        "NREL studies show this liquid deposition"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You do not need massive vacuum chambers or towering industrial plants anymore.",
+      "view": "city",
+      "items": [
+        "green",
+        "Simple manufacturing hubs"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Just a liquid coating applied smoothly across flexible glass or lightweight plastic sheets.",
+      "view": "lab",
+      "items": [
+        "Coating flexible solar film"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Factories can scale up production lines in a fraction of the usual time.",
+      "view": "steps",
+      "items": [
+        "|Mix liquid",
+        "film|Print layer",
+        "sun|Dry panel"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens when solar panels become as cheap to print as paper?",
+      "view": "question",
+      "items": [
+        "Panels cheap as paper?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your roof, your car, and your backpack could all generate electricity autonomously.",
+      "view": "globe",
+      "items": [
+        "Global solar integration"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Manufacturing costs plummet while your potential energy harvest climbs higher.",
+      "view": "scale",
+      "items": [
+        "Traditional Cost",
+        "Printed Yield",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet, a liquid solution brings a fragile flaw you need to know about.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Moisture destroys the crystal layers"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, we look at how engineers stop moisture from destroying these crystals.",
+      "view": "timeline",
+      "items": [
+        "Now|Liquid printing",
+        "Next|Stability fix"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Early perovskite crystals degraded rapidly when exposed to moisture and heat.",
+      "view": "title",
+      "items": [
+        "Early perovskite crystals degraded rapidly w"
+      ],
+      "chapter": "Overcoming Stability Hurdles",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Water molecules slip inside the atomic structure and break the delicate bonds.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Water molecules slip inside the atomic"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Engineers are developing chemical stabilizers to lock the crystal lattice in place.",
+      "view": "title",
+      "items": [
+        "Engineers are developing chemical stabilizer"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Special protective layers now shield the active material from environmental decay.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Special protective layers now shield the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Laboratory tests now show remarkable durability under harsh simulated sunlight.",
+      "view": "lab",
+      "items": [
+        "Testing durability under harsh sun"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers achieved over 33 percent energy conversion efficiency using perovskite-silicon tandem solar cells.",
+      "view": "stat",
+      "items": [
+        "33%",
+        "Efficiency record achieved"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Perovskite materials can be manufactured using low-cost liquid solution processes rather than high-temperature melting.",
+      "view": "scale",
+      "items": [
+        "Liquid solution",
+        "High temperature",
+        "left"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This drastic shift in production reduces both financial costs and carbon footprints.",
+      "view": "globe",
+      "items": [
+        "Reducing global carbon footprints"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder how these resilient panels handle extreme weather conditions.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Handling extreme weather"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Accelerated weathering chambers simulate decades of heavy rain and baking ultraviolet rays.",
+      "view": "title",
+      "items": [
+        "Accelerated weathering chambers simulate dec"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The results surprise even veteran materials scientists.",
+      "view": "icon",
+      "items": [
+        "star",
+        "The results surprise even veteran materi"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Commercial pilot lines are scaling up production right now.",
+      "view": "city",
+      "items": [
+        "day",
+        "Pilot lines scaling up"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Factories prepare to roll out flexible sheets that bend around any architectural curve.",
+      "view": "title",
+      "items": [
+        "Factories prepare to roll out flexible"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How close are we to commercializing these resilient tandem panels in your local market?",
+      "view": "question",
+      "items": [
+        "How close are resilient panels?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your future home could harness double the electricity from the exact same space.",
+      "view": "city",
+      "items": [
+        "green",
+        "Rooftop solar transformation"
+      ],
+      "chapter": "The Future Power Grid",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Integrating perovskite layers on top of existing silicon upgrades old factories.",
+      "view": "title",
+      "items": [
+        "Integrating perovskite layers on top of"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Higher efficiency means more power generated from smaller rooftop surfaces.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Higher efficiency means more power gener"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Researchers achieved over 33 percent energy conversion efficiency using perovskite-silicon tandem solar cells.",
+      "view": "lab",
+      "items": [
+        "Record efficiency achieved"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Perovskite materials can be manufactured using low-cost liquid solution processes.",
+      "view": "title",
+      "items": [
+        "Liquid solution printing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This avoids the energy-heavy high-temperature melting used for traditional silicon wafers.",
+      "view": "scale",
+      "items": [
+        "High heat",
+        "Low temperature liquid",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Flexible sheets can now be printed quickly and cheaply like newspaper ink.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Roll-to-roll production"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch that engineers had to solve first.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Solving the durability challenge"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Early crystals degraded rapidly when exposed to moisture and heat outdoors.",
+      "view": "title",
+      "items": [
+        "Early crystals degraded rapidly when exposed"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "New chemical coatings now lock the unstable atomic lattice firmly in place.",
+      "view": "icon",
+      "items": [
+        "star",
+        "New chemical coatings now lock the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Accelerated weathering tests prove these panels withstand decades of harsh sunlight.",
+      "view": "stat",
+      "items": [
+        "33%",
+        "Efficiency record proven"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Commercial pilot lines are scaling up production right now across the globe.",
+      "view": "globe",
+      "items": [
+        "Scaling global manufacturing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Factories prepare to roll out flexible panels that bend around any architectural curve.",
+      "view": "city",
+      "items": [
+        "day",
+        "Curved solar architecture"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This crystal breakthrough marks a turning point for clean energy worldwide.",
+      "view": "title",
+      "items": [
+        "This crystal breakthrough marks a turning"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How close are we to commercializing these resilient tandem panels in your local market?",
+      "view": "question",
+      "items": [
+        "When will you get tandem solar?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The energy transition is accelerating faster than anyone predicted.",
+      "view": "title",
+      "items": [
+        "The energy transition is accelerating faster"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Brilliant crystal innovations will power our cities for generations to come.",
+      "view": "city",
+      "items": [
+        "green",
+        "Sustainable urban future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Subscribe for more deep dives into the future of technology.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "perovskite-solar-cells",
+  "pillar": "energy",
+  "slug": "how-perovskite-crystals-shatter-solar-limits",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 9,
+    "pictures": 10,
+    "payoff": 7
+  },
+  "editor": 7,
+  "below_a_plus": true,
+  "ingredients": {
+    "format": "long",
+    "lesson": "perovskite-solar-cells",
+    "place": "energy",
+    "opener": "globe",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}

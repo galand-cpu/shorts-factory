@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-02-0633-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "EFE108",
+  "created": "2027-01-02T06:33:16",
+  "given_script": true,
+  "ideaId": "story-how-perovskite-crystals-shatter-solar-limits",
+  "updated": "2027-01-02T07:25:14",
+  "title": "How Perovskite Crystals Shatter Solar Limits",
+  "summary": "",
+  "sources": [],
+  "slug": "how-perovskite-crystals-shatter-solar-limits",
+  "voice_engine": "kokoro:am_michael",
+  "shots": 78,
+  "shot_change": 22.8,
+  "kind": "explain",
+  "form": "long",
+  "plot": "perovskite-solar-cells",
+  "duration_s": 410.9,
+  "lufs": -14.1,
+  "av": {
+    "overall": 8.2,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 7,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 7.7,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 7
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 9.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 9.0/10 (audio 10, visual 10, pacing 4, music 10, voice 7)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "4IEtvuEtQ4c",
+  "youtube_url": "https://youtube.com/shorts/4IEtvuEtQ4c",
+  "privacy": "private",
+  "publish_at": "2027-01-02T20:00:00Z",
+  "media_run": "53290419071"
+}
