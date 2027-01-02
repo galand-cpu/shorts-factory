@@ -302,5 +302,25 @@
    "wrong": "",
    "fix": "Fix mismatched visual cards: update Otis's count card to display four leaves instead of three acorns, and change the summer sun card color from red to yellow."
   }
+ },
+ {
+  "for": "2027-01-02 17",
+  "publish_at": "2027-01-02T22:00:00Z",
+  "youtube": "3PYNbW3Eocs",
+  "short": "2PfTnahW03s",
+  "short_at": "2027-01-03T00:00:00Z",
+  "title": "Otis COUNTS Winter Berries ❄️",
+  "lesson": "count-5",
+  "lead": "Otis",
+  "place": "pond",
+  "editor": {
+   "story": 9.0,
+   "fun": 9.0,
+   "kids": 10.0,
+   "learn": 9.0,
+   "characters": 9.0,
+   "wrong": "",
+   "fix": "Ensure all interactive count cards consistently match the correct target item as berries rather than acorns, and keep the counting cadence strictly sequential from one to five throughout every repetition."
+  }
  }
 ]
