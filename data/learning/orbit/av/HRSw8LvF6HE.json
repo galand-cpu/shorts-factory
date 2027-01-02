@@ -1,0 +1,67 @@
+{
+ "measured": {
+  "brand": "orbit",
+  "lufs": -14.3,
+  "true_peak": -1.2,
+  "loudness_range": 4.2,
+  "silence_s": 0,
+  "duration": 408.19,
+  "shots": 81,
+  "avg_shot_s": 5.04,
+  "brightness": 164.6,
+  "contrast": 49.6,
+  "colourfulness": 53.6,
+  "motion": 14.19,
+  "still_share": 0.0,
+  "black_share": 0.0,
+  "changes_per_min": 58.8,
+  "words": 508,
+  "wpm": 100.7,
+  "first_word_s": 9.71,
+  "hook_heard": "Who? Look! A bright message is on the big screen!",
+  "talk_share": 0.74,
+  "cuts_per_min": 11.8,
+  "missing": []
+ },
+ "scores": {
+  "audio": 10,
+  "pacing": 4,
+  "visual": 10,
+  "voice": 10,
+  "music": 10,
+  "hook": 7.0,
+  "story": 8.0,
+  "originality": 7.0
+ },
+ "why": {
+  "audio": "-14.3 LUFS, peak -1.2 dBFS (target -16..-13 LUFS, peak <= -1)",
+  "pacing": "58.8 new pictures/min (11.8 hard cuts/min, 58.8 picture changes/min)",
+  "visual": "contrast 49.6, colourfulness 53.6, still frames 0.0, black frames 0.0",
+  "voice": "100.7 words/min, first word at 9.71 s",
+  "music": "0% of the video is near-silent (music/sound bed coverage)",
+  "hook": "from the 7/10 editor's marks: fun 7",
+  "story": "from the 7/10 editor's marks: story 8, learn 8",
+  "originality": "from the 7/10 editor's marks: characters 7"
+ },
+ "overall": 8.2,
+ "no_evidence": [],
+ "script": 7.0,
+ "look_sound": {
+  "grade": 8.0,
+  "passed": true,
+  "faults": [],
+  "parts": {
+   "audio": 10,
+   "visual": 10,
+   "pacing": 4,
+   "music": 10,
+   "voice": 10
+  },
+  "bars": {
+   "script": 7.0,
+   "visuals": 7.0,
+   "sound": 10.0
+  },
+  "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+ }
+}
