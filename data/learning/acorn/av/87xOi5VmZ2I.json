@@ -1,0 +1,67 @@
+{
+ "measured": {
+  "brand": "acorn",
+  "lufs": -17.6,
+  "true_peak": -1.9,
+  "loudness_range": 5.2,
+  "silence_s": 0,
+  "duration": 520.67,
+  "shots": 49,
+  "avg_shot_s": 10.63,
+  "brightness": 159.2,
+  "contrast": 43.8,
+  "colourfulness": 51.7,
+  "motion": 9.12,
+  "still_share": 0.0,
+  "black_share": 0.0,
+  "changes_per_min": 20.5,
+  "words": 1041,
+  "wpm": 121.7,
+  "first_word_s": 0.46,
+  "hook_heard": "Acorn lane pals, wind-breathed time, hash acorn hash kids hash learning.",
+  "talk_share": 0.99,
+  "cuts_per_min": 5.5,
+  "missing": []
+ },
+ "scores": {
+  "audio": 7,
+  "pacing": 4,
+  "visual": 10,
+  "voice": 10,
+  "music": 10,
+  "hook": 8.0,
+  "story": 8.5,
+  "originality": 8.0
+ },
+ "why": {
+  "audio": "-17.6 LUFS, peak -1.9 dBFS (target -16..-13 LUFS, peak <= -1)",
+  "pacing": "20.5 new pictures/min (5.5 hard cuts/min, 20.5 picture changes/min)",
+  "visual": "contrast 43.8, colourfulness 51.7, still frames 0.0, black frames 0.0",
+  "voice": "121.7 words/min, first word at 0.46 s",
+  "music": "0% of the video is near-silent (music/sound bed coverage)",
+  "hook": "from the 7/10 editor's marks: fun 8.0",
+  "story": "from the 7/10 editor's marks: story 8.0, learn 9.0",
+  "originality": "from the 7/10 editor's marks: characters 8.0"
+ },
+ "overall": 8.2,
+ "no_evidence": [],
+ "script": 8.0,
+ "look_sound": {
+  "grade": 8.0,
+  "passed": true,
+  "faults": [],
+  "parts": {
+   "audio": 7,
+   "visual": 10,
+   "pacing": 4,
+   "music": 10,
+   "voice": 10
+  },
+  "bars": {
+   "script": 8.0,
+   "visuals": 7.0,
+   "sound": 9.0
+  },
+  "summary": "script 8.0/10 | visuals 7.0/10 | sound 9.0/10 (audio 7, visual 10, pacing 4, music 10, voice 10)"
+ }
+}
