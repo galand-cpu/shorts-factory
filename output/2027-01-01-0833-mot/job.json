@@ -8,7 +8,7 @@
   "created": "2027-01-01T08:33:01",
   "given_script": true,
   "ideaId": "story-only-you-can-make-this-climb",
-  "updated": "2027-01-02T07:01:18",
+  "updated": "2027-01-02T07:11:13",
   "title": "Only You Can Make This Climb",
   "summary": "Financial freedom is a long climb. Looking back at how far you have come is part of keeping going.",
   "sources": [],
@@ -59,7 +59,7 @@
   "ig_status": "posted",
   "ig_tries": 0,
   "fb_due": "2027-01-02T12:00:00Z",
-  "fb_status": "waiting",
+  "fb_status": "posted",
   "fb_tries": 1,
   "media_run": "53144516538",
   "ig_audio_rec": {
@@ -125,5 +125,7 @@
     "why": "20 fitting tracks for a 21 s wordless video, mood 'emotional, rising, hopeful'"
   },
   "ig_media_id": "18128506906949137",
-  "ig_url": "https://www.instagram.com/reel/DhsU-_3Thc3/"
+  "ig_url": "https://www.instagram.com/reel/DhsU-_3Thc3/",
+  "fb_video_id": "1197070686036309",
+  "fb_url": "https://www.facebook.com/reel/1197070686036309"
 }
