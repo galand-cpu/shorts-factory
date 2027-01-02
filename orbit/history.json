@@ -77,5 +77,31 @@
    "game": "2027-01-01T17:00:00Z",
    "song": "2027-01-01T00:00:00Z"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "title": "Bolt and Pip's Candy Quest",
+  "idea": "Why sugar is a sometimes food",
+  "place": "candy",
+  "lead": [
+   "bolt",
+   "pip"
+  ],
+  "guest": "gummy",
+  "gag": "Tumble mistakes a shiny, colorful candy-rock for a treat and makes a very funny sour face.",
+  "editor": {
+   "story": 8,
+   "fun": 7,
+   "kids": 9,
+   "learn": 8,
+   "characters": 7,
+   "fix": "Add a visual of plaque on Gummy's teeth before brushing to reinforce the cavity concept. Vary Tumble's gag with a new silly mishap so it feels fresh. Insert a brief reminder for parents to supervise kids when using toothbrushes."
+  },
+  "youtube": {
+   "episode": "HRSw8LvF6HE"
+  },
+  "publish": {
+   "episode": "2027-01-02T15:00:00Z"
+  }
  }
 ]
