@@ -1,0 +1,120 @@
+{
+ "title": "How AI Is Inventing Millions Of New Materials",
+ "lines": [
+  {
+   "text": "Your next device could be built from an unknown substance discovered today by artificial intelligence.",
+   "view": "network",
+   "items": [
+    "AI discovering brand new stable crystal structures"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Traditional trial and error takes over a decade to find a single new material.",
+   "view": "timeline",
+   "items": [
+    "2012|Traditional trial and error",
+    "2022|Over a decade per material"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Google DeepMind's GNoME AI tool changed the timeline completely.",
+   "view": "lab",
+   "items": [
+    "Researchers analyzing automated crystal simulation data"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "It discovered 2.2 million new stable materials in fractions of a second.",
+   "view": "stat",
+   "items": [
+    "2.2 million",
+    "stable materials found instantly"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This incredible leap expanded humanity's known stable crystals tenfold in a single step.",
+   "view": "globe",
+   "items": [
+    "Global database of crystal structures expanding rapidly"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "AI models can now simulate thousands of candidate structures simultaneously.",
+   "view": "robot",
+   "items": [
+    "work",
+    "Simulating thousand candidates simultaneously"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here's the catch: synthesis in a physical lab still requires careful human verification.",
+   "view": "scale",
+   "items": [
+    "Digital prediction",
+    "Physical lab synthesis",
+    "right"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You will soon hold energy systems and electronics powered by these machine-predicted compounds.",
+   "view": "title",
+   "items": [
+    "You will soon hold energy systems"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow for more daily breakthroughs in technology and science.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how advanced machine learning models are predicting millions of stable new crystal structures in seconds. Learn how artificial intelligence is transforming materials science forever.",
+ "tags": [
+  "materials",
+  "science",
+  "artificial",
+  "intelligence",
+  "crystals",
+  "technology"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "ai-generated-materials",
+ "pillar": "AI",
+ "slug": "how-ai-is-inventing-millions-of-new-materials",
+ "marks": {
+  "hook": 8,
+  "clear": 8,
+  "true": 8,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "ai-generated-materials",
+  "place": "AI",
+  "opener": "network",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

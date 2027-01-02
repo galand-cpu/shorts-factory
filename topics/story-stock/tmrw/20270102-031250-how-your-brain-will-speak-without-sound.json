@@ -1,0 +1,111 @@
+{
+ "title": "How Your Brain Will Speak Without Sound",
+ "lines": [
+  {
+   "text": "Your brain can soon talk directly to the outside world without making a single sound.",
+   "view": "title",
+   "items": [
+    "Mind Speech Tech",
+    "brain"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Paralyzed individuals can already communicate at rates exceeding 60 words per minute.",
+   "view": "stat",
+   "items": [
+    "60 words per minute",
+    "Communication Speed"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "High density electrode arrays record electrical spikes from populations of individual neurons inside your mind.",
+   "view": "cell",
+   "items": [
+    "High density electrode arrays record electri"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Advanced recurrent neural networks then decode those hidden electrical signals directly into clear phonetic sounds.",
+   "view": "icon",
+   "items": [
+    "star",
+    "Advanced recurrent neural networks then "
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "This technology is rapidly approaching natural conversation speeds found in everyday human life today.",
+   "view": "person",
+   "items": [
+    "confident",
+    "Real time speech translation"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "But here is the catch: building arrays that last decades inside living tissue remains a major engineering challenge.",
+   "view": "lab",
+   "items": [
+    "Long term biocompatibility testing"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "You could soon see seamless thought to speech devices transforming medicine across the globe.",
+   "view": "dna",
+   "items": [
+    "spin",
+    "You could soon see seamless thought"
+   ],
+   "who": "narr",
+   "pause": 0.22
+  },
+  {
+   "text": "Follow our channel for more deep dives into the future of technology.",
+   "view": "end",
+   "items": [],
+   "who": "narr",
+   "pause": 0.22
+  }
+ ],
+ "description": "Discover how cutting edge brain computer interfaces translate silent neural signals into real time synthesized speech. Learn the science behind this incredible medical breakthrough.",
+ "tags": [
+  "brain",
+  "technology",
+  "neuroscience",
+  "future",
+  "science",
+  "speech"
+ ],
+ "brand": "tmrw",
+ "explain": "short",
+ "topic": "bci-speech-decoding",
+ "pillar": "medicine and the body",
+ "slug": "how-your-brain-will-speak-without-sound",
+ "marks": {
+  "hook": 7,
+  "clear": 8,
+  "true": 9,
+  "pictures": 7,
+  "payoff": 8
+ },
+ "editor": 7,
+ "below_a_plus": true,
+ "ingredients": {
+  "format": "short",
+  "lesson": "bci-speech-decoding",
+  "place": "medicine and the body",
+  "opener": "title",
+  "cast": "tmrw"
+ },
+ "people": {}
+}

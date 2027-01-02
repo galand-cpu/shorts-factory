@@ -686,5 +686,21 @@
 "pillar": "space",
 "form": "long",
 "title": "Why Space Debris Is Threatening Your Future"
+},
+{
+"brand": "tmrw",
+"date": "2027-01-02",
+"topic": "bci-speech-decoding",
+"pillar": "medicine and the body",
+"form": "short",
+"title": "How Your Brain Will Speak Without Sound"
+},
+{
+"brand": "tmrw",
+"date": "2027-01-02",
+"topic": "ai-generated-materials",
+"pillar": "AI",
+"form": "short",
+"title": "How AI Is Inventing Millions Of New Materials"
 }
 ]
