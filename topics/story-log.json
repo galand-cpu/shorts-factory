@@ -8816,5 +8816,162 @@
 "open",
 "you"
 ]
+},
+{
+"brand": "mot",
+"date": "2027-01-02",
+"title": "Quiet Proof You Built It",
+"slug": "quiet-proof-you-built-it",
+"plot": "bridge film: You survived this week quietly. / Your hands built every plank. / One snapped below you. / You placed another anyway. / What did you finish today?",
+"format": "film",
+"lesson": "small-win",
+"shape": "bridge",
+"opener": "dark",
+"cast": "she",
+"place": "bridge",
+"look": {
+"pal": "gold",
+"bg": "black",
+"fig": "she",
+"head": true,
+"glow": true
+},
+"words_said": "You survived this week quietly. / Your hands built every plank. / One snapped below you. / You placed another anyway. / What did you finish today?",
+"names": [
+"She"
+],
+"plot_words": [
+"another",
+"anyway",
+"below",
+"bridge",
+"built",
+"did",
+"every",
+"film",
+"finish",
+"hands",
+"one",
+"placed",
+"plank",
+"quietly",
+"snapped",
+"survived",
+"today",
+"week",
+"what",
+"you",
+"your"
+],
+"text_words": [
+"another",
+"anyway",
+"below",
+"built",
+"did",
+"every",
+"finish",
+"hands",
+"one",
+"placed",
+"plank",
+"quietly",
+"snapped",
+"survived",
+"today",
+"week",
+"what",
+"you",
+"your"
+],
+"hook_words": [
+"quietly",
+"survived",
+"week",
+"you"
+],
+"title_words": [
+"built",
+"proof",
+"quiet",
+"you"
+]
+},
+{
+"brand": "mot",
+"date": "2027-01-02",
+"title": "The pile becomes the runway",
+"slug": "the-pile-becomes-the-runway",
+"plot": "plane film: Your first try fails. / It just drops. / Most people stop here. / One small tweak. / What will you adjust today?",
+"format": "film",
+"lesson": "adjust",
+"shape": "plane",
+"opener": "dark",
+"cast": "he",
+"place": "plane",
+"look": {
+"pal": "mono",
+"bg": "forest",
+"fig": "he",
+"head": false,
+"glow": false
+},
+"words_said": "Your first try fails. / It just drops. / Most people stop here. / One small tweak. / What will you adjust today?",
+"names": [
+"He"
+],
+"plot_words": [
+"adjust",
+"drops",
+"fails",
+"film",
+"first",
+"here",
+"just",
+"most",
+"one",
+"people",
+"plane",
+"small",
+"stop",
+"today",
+"try",
+"tweak",
+"what",
+"will",
+"you",
+"your"
+],
+"text_words": [
+"adjust",
+"drops",
+"fails",
+"first",
+"here",
+"just",
+"most",
+"one",
+"people",
+"small",
+"stop",
+"today",
+"try",
+"tweak",
+"what",
+"will",
+"you",
+"your"
+],
+"hook_words": [
+"fails",
+"first",
+"try",
+"your"
+],
+"title_words": [
+"becomes",
+"pile",
+"runway"
+]
 }
 ]

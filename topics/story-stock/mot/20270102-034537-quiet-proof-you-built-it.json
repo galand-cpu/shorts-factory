@@ -1,0 +1,77 @@
+{
+ "slug": "quiet-proof-you-built-it",
+ "title": "Quiet Proof You Built It",
+ "plot": "bridge film: You survived this week quietly. / Your hands built every plank. / One snapped below you. / You placed another anyway. / What did you finish today?",
+ "summary": "Noticing a small win makes it easier to come back tomorrow. Say it out loud or write it down.",
+ "description": "A single stick figure crosses a vast gap by laying planks one by one, proving every small effort compounds over time.\n\nSave this for the day you need it.",
+ "tags": [
+  "progress",
+  "habits",
+  "effort",
+  "patience",
+  "focus"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "She"
+  }
+ },
+ "look": {
+  "pal": "gold",
+  "bg": "black",
+  "fig": "she",
+  "head": true,
+  "glow": true
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "You survived this week quietly. / Your hands built every plank. / One snapped below you. / You placed another anyway. / What did you finish today?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "bridge"
+ },
+ "words": {
+  "open": "You survived this week quietly.",
+  "lay": "Your hands built every plank.",
+  "break": "One snapped below you.",
+  "again": "You placed another anyway.",
+  "end": "What did you finish today?"
+ },
+ "sources": [],
+ "words_said": "You survived this week quietly. / Your hands built every plank. / One snapped below you. / You placed another anyway. / What did you finish today?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "small-win",
+  "shape": "bridge",
+  "opener": "dark",
+  "cast": "she",
+  "place": "bridge",
+  "look": {
+   "pal": "gold",
+   "bg": "black",
+   "fig": "she",
+   "head": true,
+   "glow": true
+  },
+  "words_said": "You survived this week quietly. / Your hands built every plank. / One snapped below you. / You placed another anyway. / What did you finish today?"
+ },
+ "editor": {
+  "send": 9,
+  "fits": 9,
+  "fresh": 8,
+  "turn": 9,
+  "hook": 8,
+  "tension": 9,
+  "reply": 9
+ },
+ "headline": {
+  "top": "EVERY STEP",
+  "big": "MATTERS"
+ }
+}

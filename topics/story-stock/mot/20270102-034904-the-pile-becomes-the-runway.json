@@ -1,0 +1,74 @@
+{
+ "slug": "the-pile-becomes-the-runway",
+ "title": "The pile becomes the runway",
+ "plot": "plane film: Your first try fails. / It just drops. / Most people stop here. / One small tweak. / What will you adjust today?",
+ "summary": "Each try teaches you something the last one could not.",
+ "description": "A simple animation about the power of small adjustments.\n\nSave this for the day you need it.",
+ "tags": [
+  "adjust",
+  "growth",
+  "persistence",
+  "learning",
+  "mindset"
+ ],
+ "brand": "mot",
+ "hook": "",
+ "people": {
+  "a": {
+   "name": "He"
+  }
+ },
+ "look": {
+  "pal": "mono",
+  "bg": "forest",
+  "fig": "he",
+  "head": false,
+  "glow": false
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Your first try fails. / It just drops. / Most people stop here. / One small tweak. / What will you adjust today?",
+   "view": "film",
+   "items": []
+  }
+ ],
+ "film": {
+  "scene": "plane"
+ },
+ "words": {
+  "open": "Your first try fails.",
+  "fall": "It just drops.",
+  "pile": "Most people stop here.",
+  "last": "One small tweak.",
+  "end": "What will you adjust today?"
+ },
+ "sources": [],
+ "words_said": "Your first try fails. / It just drops. / Most people stop here. / One small tweak. / What will you adjust today?",
+ "ingredients": {
+  "format": "film",
+  "lesson": "adjust",
+  "shape": "plane",
+  "opener": "dark",
+  "cast": "he",
+  "place": "plane",
+  "look": {
+   "pal": "mono",
+   "bg": "forest",
+   "fig": "he",
+   "head": false,
+   "glow": false
+  },
+  "words_said": "Your first try fails. / It just drops. / Most people stop here. / One small tweak. / What will you adjust today?"
+ },
+ "editor": {
+  "send": 8,
+  "fits": 9,
+  "fresh": 7,
+  "turn": 8,
+  "hook": 8,
+  "tension": 7,
+  "reply": 9
+ },
+ "below_a_plus": true
+}
