@@ -1,0 +1,67 @@
+{
+  "job_id": "2027-01-02-0350-ntm",
+  "brand": "ntm",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "8D33A6",
+  "created": "2027-01-02T03:50:00",
+  "given_script": true,
+  "ideaId": "story-3-signs-of-love-bombing-that-look-like-true-love",
+  "updated": "2027-01-02T03:58:27",
+  "title": "3 Signs of Love Bombing That Look Like True Love",
+  "summary": "A viewer lying in bed realizes that a new acquaintance's overwhelming praise and attention is actually love bombing tied to narcissistic traits.",
+  "sources": [
+    "Strutzenberg et al. 2017"
+  ],
+  "slug": "3-signs-of-love-bombing-that-look-like-true-love",
+  "voice_engine": "kokoro:bm_lewis",
+  "shots": 8,
+  "shot_change": 32.4,
+  "kind": "story",
+  "plot": "A viewer lying in bed realizes that a new acquaintance's overwhelming praise and attention is actually love bombing tied to narcissistic traits.",
+  "duration_s": 33.3,
+  "lufs": -14.1,
+  "av": {
+    "overall": 8.7,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10,
+      "hook": 8.0
+    }
+  },
+  "look_sound": {
+    "grade": 8.0,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "primary",
+  "scheduled": true,
+  "youtube_id": "TfXPREUGwJQ",
+  "youtube_url": "https://youtube.com/shorts/TfXPREUGwJQ",
+  "privacy": "private",
+  "publish_at": "2027-01-03T12:00:00Z",
+  "ig_due": "2027-01-03T12:00:00Z",
+  "ig_status": "waiting",
+  "ig_tries": 0,
+  "fb_due": "2027-01-03T12:00:00Z",
+  "fb_status": "waiting",
+  "fb_tries": 0,
+  "media_run": "53266887910"
+}

@@ -1,0 +1,279 @@
+{
+  "title": "3 Signs of Love Bombing That Look Like True Love",
+  "description": "Discover why getting showered with too much praise early on might be a warning sign. Studies link love bombing to narcissistic traits.",
+  "tags": [
+    "psychology",
+    "love bombing",
+    "relationships",
+    "notice the mind",
+    "narcissism"
+  ],
+  "hook": "Too much love too soon",
+  "plot": "A viewer lying in bed realizes that a new acquaintance's overwhelming praise and attention is actually love bombing tied to narcissistic traits.",
+  "people": {
+    "a": {
+      "name": "You",
+      "voice": "ntm_him",
+      "beard": false,
+      "glasses": false,
+      "hair": "short",
+      "hair_color": 1,
+      "outfit": "plain",
+      "skin": 1,
+      "top": "blue"
+    },
+    "b": {
+      "name": "Stranger",
+      "voice": "ntm_her",
+      "beard": false,
+      "glasses": false,
+      "hair": "long",
+      "hair_color": 2,
+      "outfit": "plain",
+      "skin": 2,
+      "top": "red"
+    }
+  },
+  "lines": [
+    {
+      "who": "narr",
+      "text": "They call you their soulmate on day 2.",
+      "how": "calmly, slightly warning",
+      "pause": 0.5,
+      "view": "bed",
+      "items": [
+        "soulmate on day 2",
+        "too fast"
+      ],
+      "faces": {
+        "a": "worried"
+      },
+      "place": "bedroom"
+    },
+    {
+      "who": "narr",
+      "text": "You wake up to expensive gifts and endless adoration.",
+      "how": "warmly",
+      "pause": 0.3,
+      "view": "phone",
+      "items": [
+        "gift delivery",
+        "you are amazing"
+      ],
+      "big": "INBOX",
+      "typing": false,
+      "place": "bedroom",
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "That feels like winning romance, but it is actually love bombing.",
+      "how": "evenly, dryly",
+      "pause": 0.6,
+      "view": "title",
+      "items": [
+        "excessive praise",
+        "rapid influence"
+      ],
+      "faces": {
+        "a": "thinking"
+      },
+      "place": "cafe"
+    },
+    {
+      "who": "brain",
+      "text": "Wait, is buying me a yacht normal for a Tuesday?",
+      "how": "panicked",
+      "pause": 0.4,
+      "view": "brain",
+      "items": [],
+      "hat": "party",
+      "place": "control",
+      "prop": "coffee",
+      "slow": false,
+      "typing": false,
+      "faces": {
+        "brain": "panic"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Healthy emotional closeness typically builds slowly through shared time and tested trust.",
+      "how": "kindly",
+      "pause": 0.4,
+      "view": "walk",
+      "items": [],
+      "alone": true,
+      "place": "park",
+      "prop": "plant",
+      "slow": false,
+      "typing": false,
+      "faces": {}
+    },
+    {
+      "who": "narr",
+      "text": "Studies link heavy early love bombing directly to underlying narcissistic traits.",
+      "how": "neutrally",
+      "pause": 0.5,
+      "view": "cards",
+      "items": [
+        "early praise",
+        "narcissism links"
+      ],
+      "big": "STUDY",
+      "place": "park",
+      "faces": {
+        "brain": "shocked"
+      }
+    },
+    {
+      "who": "narr",
+      "text": "Step back when affection outpaces actual acquaintance.",
+      "how": "firmly",
+      "pause": 0.3,
+      "view": "check",
+      "items": [
+        "ok: slow down",
+        "ok: check pace",
+        "x: rush in"
+      ],
+      "big": "CHECK",
+      "prop": "book",
+      "slow": false,
+      "typing": false,
+      "place": "park",
+      "faces": {}
+    },
+    {
+      "who": "brain",
+      "text": "I will take the slow lane. My wallet thanks you.",
+      "how": "relieved",
+      "pause": 0.2,
+      "view": "end",
+      "items": [],
+      "prop": "coffee",
+      "slow": false,
+      "typing": false,
+      "place": "park",
+      "faces": {}
+    }
+  ],
+  "slug": "3-signs-of-love-bombing-that-look-like-true-love",
+  "editor": {
+    "hook": 8,
+    "surprise": 7,
+    "fun": 8,
+    "clear": 9,
+    "pictures": 8,
+    "fix": "Enhance the surprise element by making the brain's first line punchier. Tighten the pacing in the middle to emphasize the contrast between the fake romance and the narcissism link."
+  },
+  "brand": "ntm",
+  "music": "playful",
+  "theme": 0,
+  "ingredients": {
+    "format": "caught",
+    "lesson": "love-bombing",
+    "shape": "HEIST: the hero and the brain plan something ordinary like a bank robbery; it goes wrong for a psychological reason.",
+    "opener": "start with a true sentence that sounds wrong",
+    "cast": "teammates",
+    "place": "cafe"
+  },
+  "lesson": {
+    "id": "love-bombing",
+    "name": "Love bombing",
+    "fact": "Love bombing means showering someone with too much attention and praise very early to gain influence over them; studies link it to narcissistic traits. Healthy closeness usually grows slowly.",
+    "source": "Strutzenberg et al. 2017",
+    "cat": "dark"
+  },
+  "summary": "A viewer lying in bed realizes that a new acquaintance's overwhelming praise and attention is actually love bombing tied to narcissistic traits.",
+  "sources": [
+    "Strutzenberg et al. 2017"
+  ],
+  "writer_tries": 2,
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crash",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "crane_up",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "tilt_up",
+      "tr": "iris",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "zoom_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "truck",
+      "tr": "zoom",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Every Frame Is Code"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "iris",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "scene",
+      "cam": "drift",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code"
+      ]
+    }
+  ]
+}

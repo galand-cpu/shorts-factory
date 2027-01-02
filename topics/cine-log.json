@@ -5761,5 +5761,28 @@
 "dissolve",
 "slide"
 ]
+},
+{
+"brand": "ntm",
+"slug": "3-signs-of-love-bombing-that-look-like-true-love",
+"cam": [
+"crash",
+"zoom_in",
+"crane_up",
+"tilt_up",
+"zoom_in",
+"truck",
+"dolly_out",
+"drift"
+],
+"tr": [
+"iris",
+"zoom",
+"iris",
+"whip",
+"zoom",
+"iris",
+"whip"
+]
 }
 ]
