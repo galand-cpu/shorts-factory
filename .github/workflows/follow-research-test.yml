@@ -2,8 +2,8 @@
 name: follow-research-test
 on:
   push:
-    branches: [explainer-directions]
-    paths: ["tests/live/follow_research.py", ".github/workflows/follow-research-test.yml"]
+    branches: [explainer-directions, writer-length]
+    paths: ["tests/live/follow_research.py", ".github/workflows/follow-research-test.yml", "worker/explain.py"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: unit tests
-        run: python tests/test_explain_targets.py && python tests/test_reference.py
+        run: python tests/test_explain_targets.py && python tests/test_writer_length.py && python tests/test_reference.py
       - name: open model on the runner (Groq's free limit was used up by production)
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |

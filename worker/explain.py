@@ -239,7 +239,8 @@ WHAT WORKS (learned from successful channels; use the techniques, never their sc
 - Allowed icons: {', '.join(ICONS)}. Allowed moods: {', '.join(sorted(MOODS))}.
 VIEWS:
 {_views(brand)}
-""" + (SEARCH_RULES if b.get("search") else "") + ("SHORT: 11-15 lines, 110-150 words in total. The last line uses the end view and invites the viewer to follow for more.\n" if form == "short" else "")
+""" + (SEARCH_RULES if b.get("search") else "") + ("SHORT: exactly 12 lines, each line 9-13 spoken words (count them: about 130 words in total; under 100 is rejected), at least 6 different views. "
+       "The last line uses the end view and invites the viewer to follow for more.\n" if form == "short" else "")
 
 
 def _fit_views(s: dict, topic: dict) -> int:
@@ -411,6 +412,67 @@ Write a YouTube Short. "title": max 60 characters, a curiosity title in one of t
     return json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .9 if not problems else .7}}))
 
 
+FIXABLE = ("words (needs", "kinds of view", "must use the end view", "only the last line may use the end view", "first line must be at most")
+
+
+def _expand(s: dict, brand: str, form: str, ask, topic: dict, bad: list[str], aim: dict) -> dict:
+    """A draft that fails only on length, view variety, the end view or a long hook is repaired, not thrown away:
+    the same story, facts and pictures, rewritten to the required size. One call."""
+    n, lo, hi = (12, 9, 13) if form == "short" else (len(s["lines"]), 10, 16)
+    script = "\n".join(f"{i + 1}. [{l['view']}: {' / '.join(l.get('items') or [])}] (pause {l.get('pause', .22)}) {l['text']}" for i, l in enumerate(s["lines"]))
+    text = _rules(brand, form) + f"""
+TOPIC: {topic['title']}
+FACTS (the only numbers you may use):
+""" + "\n".join(f"- {f}" for f in topic.get("facts", [])) + (_ref_text(aim) if aim else "") + f"""
+YOUR DRAFT:
+{script}
+
+It was rejected only for: {'; '.join(bad)}.
+Rewrite it as exactly {n} lines, each line {lo}-{hi} spoken words (count every line; too short is rejected). Keep the same story, hook
+idea and facts; add a concrete example, image or consequence from the FACTS where a line is thin - never invent numbers.
+The first line is at most {aim.get('hook_words', 14) if aim else 14} words. Use at least {6 if form == 'short' else 10} different views, never the same view twice in a row;
+only the last line uses the end view. Give every line its "pause" as in RESEARCH TARGETS."""
+    schema = {"type": "OBJECT", "required": ["lines"], "properties": {"lines": {"type": "ARRAY", "items": _line_schema(brand)}}}
+    r = json.loads(ask({"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "temperature": .6}}))
+    out = json.loads(json.dumps(s))
+    out["lines"] = r.get("lines") or s["lines"]
+    return out
+
+
+def _ref_text(aim: dict) -> str:
+    from .learning import reference as _r
+    return _r.targets_text(aim)
+
+
+def _tune_pauses(s: dict, aim: dict) -> int:
+    """If the writer still missed the researched pauses, set them by rule on the beats that carry weight: after the hook,
+    on questions, before a turn ('But', 'So', 'Here'...), before the takeaway. Returns how many lines changed. Recorded."""
+    from .learning import reference as _r
+    lines = s.get("lines") or []
+    if len(lines) < 4 or not aim:
+        return 0
+    words = sum(len(str(l.get("text", "")).split()) for l in lines)
+    k = max(2, round(aim["pauses_per_min"] * words / _r.SPOKEN_WPM))
+    turn = re.compile(r"^(but|so|here|now|that is why|that's why|this is why|the catch|instead|yet)\b", re.I)
+    score = {0: 5}
+    for i, l in enumerate(lines[:-1]):
+        t = str(l.get("text", "")).strip()
+        if t.endswith("?"):
+            score[i] = score.get(i, 0) + 3
+        if i + 1 < len(lines) - 1 and turn.match(str(lines[i + 1].get("text", "")).strip()):
+            score[i] = score.get(i, 0) + 4
+    score[len(lines) - 2] = score.get(len(lines) - 2, 0) + 2      # before the ending
+    rank = sorted(range(len(lines) - 1), key=lambda i: (-score.get(i, 0), i))
+    new = [.22] * len(lines)
+    for j, i in enumerate(rank[:k]):
+        new[i] = .7 if j < 2 else .45
+    new[-1] = float(lines[-1].get("pause") or .3)
+    changed = sum(abs(float(l.get("pause") or 0) - v) > .01 for l, v in zip(lines, new))
+    for l, v in zip(lines, new):
+        l["pause"] = v
+    return changed
+
+
 def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
     """A checked script. ask(request) -> the model's text (the gateway to the free model)."""
     topic = pick_topic(brand, form)
@@ -436,6 +498,24 @@ def write(brand: str, ask, form: str = "short", tries: int = 0) -> dict:
         _true_numbers(s, topic)
         _fit_views(s, topic)
         bad = _validate(s, brand, form)
+        if aim and s.get("lines") and len(str(s["lines"][0].get("text", "")).split()) > aim.get("hook_words", 99):
+            bad.append(f"the first line must be at most {aim['hook_words']} words")
+        if bad and form == "short" and all(any(f in b for f in FIXABLE) for b in bad):      # repair the draft instead of starting over
+            try:
+                fixed = _expand(s, brand, form, ask, topic, bad, aim)
+                _true_numbers(fixed, topic)
+                _fit_views(fixed, topic)
+                bad2 = _validate(fixed, brand, form)
+                print(f"{brand} {form} try {n + 1}: repaired ({'; '.join(bad)[:120]}) -> {'; '.join(bad2)[:120] or 'passes the checks'}", flush=True)
+                if len(bad2) <= len(bad):
+                    s, bad = fixed, bad2
+            except Exception as e:  # noqa: BLE001 - the repair is a help; the untouched draft's problems stand
+                print(f"{brand} {form} try {n + 1}: repair failed ({str(e)[:100]})", flush=True)
+        if not bad and _ref and aim:
+            first = _ref.check(s, aim)
+            s["research_applied"] = {"by_writer": {k: v["met"] for k, v in first.items() if isinstance(v, dict)}}
+            if not (first["pauses"]["met"] and first["key_beats"]["met"]):
+                s["research_applied"]["pauses_set_by_rule"] = _tune_pauses(s, aim)
         if not bad:
             try:
                 score, notes = critic(s, brand, topic, ask)
