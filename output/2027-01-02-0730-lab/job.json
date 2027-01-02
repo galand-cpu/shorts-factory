@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-02-0730-lab",
+  "brand": "lab",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "F9C4CF",
+  "created": "2027-01-02T07:30:21",
+  "given_script": true,
+  "ideaId": "story-why-your-gut-gives-instant-brain-alerts",
+  "updated": "2027-01-02T07:54:27",
+  "title": "Why Your Gut Gives Instant Brain Alerts",
+  "summary": "",
+  "sources": [],
+  "slug": "why-your-gut-gives-instant-brain-alerts",
+  "voice_engine": "kokoro:af_heart",
+  "shots": 113,
+  "shot_change": 12.6,
+  "kind": "explain",
+  "form": "long",
+  "plot": "what-happens-in-your-brain-during-a-gut-feeling",
+  "duration_s": 510.8,
+  "lufs": -14.0,
+  "av": {
+    "overall": 9.4,
+    "scores": {
+      "audio": 10,
+      "pacing": 10,
+      "visual": 7,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.5,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 7,
+      "pacing": 10,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 7.0,
+      "visuals": 8.5,
+      "sound": 10.0
+    },
+    "summary": "script 7.0/10 | visuals 8.5/10 | sound 10.0/10 (audio 10, visual 7, pacing 10, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "55dPSFS2rZA",
+  "youtube_url": "https://youtube.com/shorts/55dPSFS2rZA",
+  "privacy": "private",
+  "publish_at": "2027-01-03T15:00:00Z",
+  "media_run": "53296936213"
+}
