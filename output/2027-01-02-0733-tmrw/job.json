@@ -1,0 +1,59 @@
+{
+  "job_id": "2027-01-02-0733-tmrw",
+  "brand": "tmrw",
+  "status": "published",
+  "step": "awaiting approval",
+  "error": null,
+  "approve_code": "67EA1D",
+  "created": "2027-01-02T07:33:50",
+  "given_script": true,
+  "ideaId": "story-how-autonomous-cargo-ships-will-rewrite-global-trade",
+  "updated": "2027-01-02T08:19:17",
+  "title": "How Autonomous Cargo Ships Will Rewrite Global Trade",
+  "summary": "",
+  "sources": [],
+  "slug": "how-autonomous-cargo-ships-will-rewrite-global-trade",
+  "voice_engine": "kokoro:am_michael",
+  "shots": 79,
+  "shot_change": 24.4,
+  "kind": "explain",
+  "form": "long",
+  "plot": "autonomous-cargo-ships",
+  "duration_s": 406.2,
+  "lufs": -14.0,
+  "av": {
+    "overall": 8.8,
+    "scores": {
+      "audio": 10,
+      "pacing": 4,
+      "visual": 10,
+      "voice": 10,
+      "music": 10
+    }
+  },
+  "look_sound": {
+    "grade": 8.3,
+    "passed": true,
+    "faults": [],
+    "parts": {
+      "audio": 10,
+      "visual": 10,
+      "pacing": 4,
+      "music": 10,
+      "voice": 10
+    },
+    "bars": {
+      "script": 8.0,
+      "visuals": 7.0,
+      "sound": 10.0
+    },
+    "summary": "script 8.0/10 | visuals 7.0/10 | sound 10.0/10 (audio 10, visual 10, pacing 4, music 10, voice 10)"
+  },
+  "voice_role": "backup",
+  "scheduled": true,
+  "youtube_id": "yOY7AeBgVp8",
+  "youtube_url": "https://youtube.com/shorts/yOY7AeBgVp8",
+  "privacy": "private",
+  "publish_at": "2027-01-03T14:00:00Z",
+  "media_run": "53296936213"
+}

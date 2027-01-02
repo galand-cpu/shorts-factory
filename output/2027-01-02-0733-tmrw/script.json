@@ -1,0 +1,1580 @@
+{
+  "title": "How Autonomous Cargo Ships Will Rewrite Global Trade",
+  "description": "Discover how crewless container vessels powered by artificial intelligence and advanced sensor fusion are transforming maritime logistics. Explore the groundbreaking technology behind autonomous fleets and what they mean for the future of global shipping. Journey inside the modern ports and smart vessels shaping international supply chains.",
+  "tags": [
+    "shipping",
+    "autonomous",
+    "cargo",
+    "vessels",
+    "logistics",
+    "future",
+    "trade",
+    "technology"
+  ],
+  "lines": [
+    {
+      "text": "Your future imports will cross oceans without a single human hand on deck.",
+      "view": "lab",
+      "items": [
+        "Global trade routes shifting"
+      ],
+      "chapter": "The Unmanned Ocean",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Traditional shipping lanes are facing a massive technological shift driven by artificial intelligence.",
+      "view": "title",
+      "items": [
+        "Traditional shipping lanes are facing a"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "How do massive container ships navigate the open sea entirely by themselves?",
+      "view": "question",
+      "items": [
+        "How do autonomous ships navigate?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine a steel leviathan cutting through giant waves with zero crew members aboard.",
+      "view": "title",
+      "items": [
+        "Imagine a steel leviathan cutting through"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The Yara Birkeland already began commercial operations in Norway as the world's first fully electric and autonomous container ship.",
+      "view": "lab",
+      "items": [
+        "Yara Birkeland commercial operations"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This electric pioneer proves that zero-emission autonomous transport is fully real today.",
+      "view": "icon",
+      "items": [
+        "battery",
+        "Electric zero emission cargo"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But how does a giant vessel avoid collisions in the middle of the pitch-black ocean?",
+      "view": "question",
+      "items": [
+        "How do ships avoid collisions?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Autonomous maritime navigation relies on advanced sensor fusion combining radar, lidar, and high-definition thermal cameras.",
+      "view": "road",
+      "items": [
+        "self",
+        "Sensors scanning ocean hazards"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "These eyes of the ship never blink, never get tired, and never look away from the horizon.",
+      "view": "icon",
+      "items": [
+        "eye",
+        "Continuous 360 degree sensor coverage"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Radar maps the surrounding waters while lidar paints a precise 3D model of every nearby wave and obstacle.",
+      "view": "lab",
+      "items": [
+        "Radar maps the surrounding waters while"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Meanwhile, thermal cameras track hidden heat signatures in complete darkness or thick fog.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Thermal cameras scanning through fog"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every second, algorithms process millions of data points to calculate the safest route forward.",
+      "view": "title",
+      "items": [
+        "Every second, algorithms process millions of"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet, navigating the open ocean is only half the battle.",
+      "view": "scale",
+      "items": [
+        "Open ocean",
+        "Port operations",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The real test happens when these floating giants finally reach the crowded coastline.",
+      "view": "city",
+      "items": [
+        "green",
+        "Approaching busy modern ports"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ports are about to undergo a transformation as radical as the ships themselves.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Automated port infrastructure"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect global supply chains to accelerate faster than ever before.",
+      "view": "lab",
+      "items": [
+        "Accelerating global supply chains"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, you will see inside the automated ports that never sleep.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Ready for the next chapter"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your global supply chain is changing faster than you realize right now.",
+      "view": "city",
+      "items": [
+        "green",
+        "Global trade revolution starts here"
+      ],
+      "chapter": "Electric Pioneers",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The Yara Birkeland, the world's first fully electric and autonomous container ship, began commercial operations in Norway.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Electric Pioneer operational"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This groundbreaking vessel operates entirely without human hands on deck.",
+      "view": "lab",
+      "items": [
+        "This groundbreaking vessel operates entirely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Removing the crew eliminates massive living quarters from the design completely.",
+      "view": "road",
+      "items": [
+        "self",
+        "Design optimization in progress"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Heavy diesel engines and traditional bridge infrastructure are left behind in history.",
+      "view": "globe",
+      "items": [
+        "Zero emission maritime future"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Battery power drives these floating giants silently across the dark open water.",
+      "view": "title",
+      "items": [
+        "Battery power drives these floating giants"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But here is the catch about scaling this revolutionary technology worldwide.",
+      "view": "question",
+      "items": [
+        "Scaling the fleet safely"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Ports must handle these self-docking vessels with pinpoint precision every single day.",
+      "view": "city",
+      "items": [
+        "day",
+        "Automated port precision docking"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "What happens to global trade when ships park themselves without a crew?",
+      "view": "question",
+      "items": [
+        "The future of port efficiency"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect port turnaround times to drop significantly in the coming years.",
+      "view": "title",
+      "items": [
+        "Experts expect port turnaround times to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every terminal is upgrading its software to communicate directly with incoming cargo.",
+      "view": "icon",
+      "items": [
+        "star",
+        "Every terminal is upgrading its software"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might soon see autonomous electric vessels arriving at coastal hubs near you.",
+      "view": "road",
+      "items": [
+        "traffic",
+        "Local maritime transformation"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The economics of shipping are shifting beneath your feet as we speak.",
+      "view": "globe",
+      "items": [
+        "Global economic shift"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Efficiency gains could soon reshape the cost of every item you buy.",
+      "view": "scale",
+      "items": [
+        "Traditional shipping",
+        "Autonomous logistics",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, you will discover how artificial intelligence navigates treacherous waters without human eyes.",
+      "view": "robot",
+      "items": [
+        "think",
+        "Next: AI vision systems"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your journey across the dark ocean is guided by silent silicon eyes.",
+      "view": "title",
+      "items": [
+        "Your journey across the dark ocean"
+      ],
+      "chapter": "Seeing Through the Fog",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Autonomous maritime navigation relies on sensor fusion combining radar, lidar, and high-definition thermal cameras.",
+      "view": "road",
+      "items": [
+        "self",
+        "scanning ocean hazards ahead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every wave, obstacle, and vessel is tracked in real-time by computer vision algorithms.",
+      "view": "title",
+      "items": [
+        "Every wave, obstacle, and vessel is"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When thick fog rolls across the water, human sight fails completely.",
+      "view": "icon",
+      "items": [
+        "star",
+        "When thick fog rolls across the"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thermal cameras cut through the mist, sensing heat signatures of distant hulls.",
+      "view": "lab",
+      "items": [
+        "thermal imaging active"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Radar sweeps the horizon, bouncing invisible waves off steel and water.",
+      "view": "icon",
+      "items": [
+        "star",
+        "scanning active"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Lidar fires millions of laser pulses every second to build a 3D world.",
+      "view": "title",
+      "items": [
+        "Lidar fires millions of laser pulses"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Can silicon brains react faster than human sailors in heavy weather?",
+      "view": "question",
+      "items": [
+        "Can silicon brains outpace human reaction?"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Fatigue does not exist for algorithms watching the horizon all night.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "tireless AI monitoring"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A sudden storm churns the North Sea into towering walls of water.",
+      "view": "city",
+      "items": [
+        "green",
+        "rough seas ahead"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The autonomous vessel adjusts its rudder instantly to counter the surge.",
+      "view": "road",
+      "items": [
+        "self",
+        "correcting course instantly"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect sensor technology to eliminate human error entirely.",
+      "view": "scale",
+      "items": [
+        "Human Error",
+        "AI Precision",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You are watching the birth of a totally fearless maritime logistics network.",
+      "view": "globe",
+      "items": [
+        "global automated shipping grid"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the next chapter, you will see how automated ports handle these giant vessels.",
+      "view": "steps",
+      "items": [
+        "|Arrival",
+        "robot|Unloading",
+        "truck|Delivery"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your local port is about to look completely unrecognizable.",
+      "view": "city",
+      "items": [
+        "day",
+        "Modern smart port infrastructure transforming landside operations"
+      ],
+      "chapter": "Redefining Ports",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When an autonomous ship arrives, human crews do not wait on the docks.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Automated docks handling incoming vessels"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Smart systems coordinate every single movement with absolute precision.",
+      "view": "title",
+      "items": [
+        "Smart systems coordinate every single moveme"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Automated cranes lift massive steel containers effortlessly into the air.",
+      "view": "robot",
+      "items": [
+        "work",
+        "Automated cranes moving heavy cargo"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Electric haulers carry the cargo away without burning a single drop of fuel.",
+      "view": "road",
+      "items": [
+        "self",
+        "Electric haulers transporting containers inland"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "There are no coffee breaks, no shift changes, and no fatigue delays.",
+      "view": "title",
+      "items": [
+        "There are no coffee breaks, no"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Operations run continuously through day and night at maximum speed.",
+      "view": "city",
+      "items": [
+        "night",
+        "Fully automated port operating at night"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect port turnaround times to drop by more than half.",
+      "view": "title",
+      "items": [
+        "Experts expect port turnaround times to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "That means ships spend less time docked and more time moving across the ocean.",
+      "view": "icon",
+      "items": [
+        "star",
+        "That means ships spend less time"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "You might wonder what this seamless logistics chain means for your daily life.",
+      "view": "person",
+      "items": [
+        "thinking",
+        "Thinking about shipping costs"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Lower logistics costs flow directly into the price of goods you buy every day.",
+      "view": "scale",
+      "items": [
+        "Traditional Shipping",
+        "Autonomous Logistics",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Every electronic device, appliance, and parcel could become cheaper to import.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "Reduced consumer goods pricing"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The entire supply chain is transforming into a self-driving machine.",
+      "view": "title",
+      "items": [
+        "The entire supply chain is transforming"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Yet managing millions of automated containers creates entirely new cybersecurity challenges.",
+      "view": "icon",
+      "items": [
+        "lock",
+        "Port cybersecurity and digital threats"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "In the final chapter, you will see how the entire global economy adapts to this reality.",
+      "view": "globe",
+      "items": [
+        "Global trade routes lighting up"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But the real shift is in the scale of the network.",
+      "view": "title",
+      "items": [
+        "Global trade network expanding"
+      ],
+      "chapter": "The Horizon of Trade",
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "When shipping costs plunge, the world effectively shrinks.",
+      "view": "scale",
+      "items": [
+        "Shipping costs",
+        "Trade volume",
+        "right"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Products that were once too expensive to move suddenly become viable.",
+      "view": "icon",
+      "items": [
+        "coin",
+        "Lower costs"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Trade routes will stretch into corners of the map we barely use today.",
+      "view": "globe",
+      "items": [
+        "New trade routes"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This isn't just about speed; it's about relentless efficiency.",
+      "view": "icon",
+      "items": [
+        "gear",
+        "Maximum efficiency"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A ghost fleet that never sleeps and never tires.",
+      "view": "robot",
+      "items": [
+        "work",
+        "The ghost fleet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Experts expect these autonomous fleets to dominate major arterial routes by 2040.",
+      "view": "title",
+      "items": [
+        "Experts expect these autonomous fleets to"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Imagine the Atlantic and Pacific as digital highways.",
+      "view": "globe",
+      "items": [
+        "Digital highways"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "No more waiting for crew changes or human error delays.",
+      "view": "icon",
+      "items": [
+        "clock",
+        "No more delays"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Instead, you see a perfectly synchronized dance of steel and code.",
+      "view": "title",
+      "items": [
+        "Instead, you see a perfectly synchronized"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "This means your next phone or favorite snack arrives faster.",
+      "view": "person",
+      "items": [
+        "happy",
+        "phone"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "And likely for a few dollars less.",
+      "view": "icon",
+      "items": [
+        "money",
+        "Cheaper goods"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Your daily life is already tethered to these invisible currents.",
+      "view": "title",
+      "items": [
+        "Your daily life is already tethered"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "A quiet, robotic revolution is unfolding across the high seas.",
+      "view": "robot",
+      "items": [
+        "walk",
+        "Robotic revolution"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "It is a world where the horizon is no longer a limit.",
+      "view": "globe",
+      "items": [
+        "The open horizon"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "But a gateway to a more connected planet.",
+      "view": "city",
+      "items": [
+        "green",
+        "A connected planet"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "The ocean is becoming the world's largest automated conveyor belt.",
+      "view": "steps",
+      "items": [
+        "robot|Ship",
+        "|Route",
+        "city|Port"
+      ],
+      "who": "narr",
+      "pause": 0.22
+    },
+    {
+      "text": "Thanks for exploring the future with us; subscribe to see what's next.",
+      "view": "end",
+      "items": [],
+      "who": "narr",
+      "pause": 0.22
+    }
+  ],
+  "brand": "tmrw",
+  "explain": "long",
+  "topic": "autonomous-cargo-ships",
+  "pillar": "transport",
+  "slug": "how-autonomous-cargo-ships-will-rewrite-global-trade",
+  "marks": {
+    "hook": 8,
+    "clear": 8,
+    "true": 10,
+    "pictures": 79,
+    "payoff": 8
+  },
+  "editor": 8,
+  "ingredients": {
+    "format": "long",
+    "lesson": "autonomous-cargo-ships",
+    "place": "transport",
+    "opener": "globe",
+    "cast": "tmrw"
+  },
+  "people": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "fonts": [
+    "700 80px Oswald",
+    "800 80px Montserrat",
+    "700 40px \"Space Mono\""
+  ],
+  "music": "tense",
+  "cine": [
+    {
+      "role": "hook",
+      "cam": "crane_down",
+      "tr": "none",
+      "fx": [],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "crash",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [
+        "bars"
+      ],
+      "from": [
+        "CineCode",
+        "Every Frame Is Code",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "smash",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "question",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "study",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "orbit",
+      "tr": "wipe",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "fact",
+      "cam": "dolly_in",
+      "tr": "whip",
+      "fx": [],
+      "from": [
+        "CineCode"
+      ]
+    },
+    {
+      "role": "turn",
+      "cam": "handheld",
+      "tr": "flash",
+      "fx": [
+        "pulse"
+      ],
+      "from": [
+        "CineCode",
+        "Video Shotcraft"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "pull_reveal",
+      "tr": "dissolve",
+      "fx": [
+        "leak"
+      ],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    },
+    {
+      "role": "payoff",
+      "cam": "dolly_out",
+      "tr": "zoom",
+      "fx": [],
+      "from": [
+        "CineCode",
+        "Cinematic Video Skill"
+      ]
+    }
+  ]
+}
