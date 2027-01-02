@@ -21,6 +21,7 @@ VIDEOS = [  # (channel, Commons file, search category it was found under)
     ("cpf", "Plastic Injection Molding.webm", "injection molding process"),
     ("acorn", "The Parrot - Toyor Baby English.webm", "cartoon animals"),
 ]
+NP = lambda o: o.item() if hasattr(o, "item") else str(o)      # numpy numbers -> plain JSON
 log = lambda *a: print(time.strftime("%H:%M:%S"), *a, flush=True)
 
 
@@ -179,13 +180,13 @@ def one(brand, fname, cat):
     short = [f"{r['start']}-{r['end']}s: " + "; ".join(f"{k}={v}" for k, v in (r["seen"] or {}).items() if k != "raw")[:600] for r in res]
     whole, secs = ask([{"type": "text", "text": WHOLE_Q.format(kind="licensed", lic=info["licence"], creator=info["creator"],
                         chan=C.NAMES.get(brand, brand) if hasattr(C, "NAMES") else brand, secs=SECONDS, shots="\n".join(short), words=words,
-                        narr=json.dumps(narr), sound=json.dumps(sound))}], n=1100)
+                        narr=json.dumps(narr, default=NP), sound=json.dumps(sound, default=NP))}], n=1100)
     rec = {"channel": brand, "file": fname, "commons_page": info["page"], "licence": info["licence"], "creator": info["creator"],
            "origin": info["origin"], "commons_plays_12_months": info["popularity"], "analysed_seconds": round(dur, 1),
            "youtube_performance": "NOT VERIFIED (no research YouTube key)", "cuts_found": n_cuts, "shots": res,
            "narration_measured": narr, "transcript_timed": words, "sound_estimates": sound,
            "whole_video": as_json(whole) or {"raw": whole}, "whole_seconds": secs}
-    (d / "analysis.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
+    (d / "analysis.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False, default=NP), encoding="utf-8")
     (d / "ATTRIBUTION.txt").write_text(f"Frames from \"{fname}\" by {info['creator']}, {info['licence']}, {info['page']}\n"
                                        "Kept small for reviewing this analysis only.\n", encoding="utf-8")
     return {"ok": True, "shots": len(res)}
